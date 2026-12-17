@@ -1,0 +1,231 @@
+{
+  "sha256_origen": "0985903d16a473dad278c5ec26359004471ccb2c842239814d64102d2a03c541",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0s75vtclekiaqenvlkqhoj5rd8.epk",
+  "entradas": [
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45010",
+      "original": "\"What is it, boy?\"",
+      "traduccion": "\"¿Qué pasa, muchacho?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "45011",
+      "original": "\"I'm getting an intensely bad feeling about this...\"",
+      "traduccion": "\"Tengo un presentimiento muy malo sobre esto...\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "45012",
+      "original": "\"Ha ha ha. I bet you are, Waver Velvet.\"",
+      "traduccion": "\"Ja, ja, ja. Ya me imagino, Waver Velvet.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "45014",
+      "original": "\"Meeting me, Kayneth El-Melloi Archibald, must be the worst encounter you could have imagined.\"",
+      "traduccion": "\"Encontrarte conmigo, Kayneth El-Melloi Archibald, debe de ser lo peor que podrías haber imaginado.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "45016",
+      "original": "\"Well, if it isn't Lancer's Master. Still acting as self-important as ever.\"",
+      "traduccion": "\"Mira nada más, el Master de Lancer. Tan engreído como siempre.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "45017",
+      "original": "\"Hmph! ...Lancer.\"",
+      "traduccion": "\"¡Hum! ...Lancer.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "45018",
+      "original": "\"Here, my lord.\"",
+      "traduccion": "\"Aquí estoy, mi señor.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "45019",
+      "original": "\"It's Lancer!\"",
+      "traduccion": "\"¡Es Lancer!\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "45020",
+      "original": "\"I believe this will be our first duel, Rider. My spears have yet to taste blood tonight... They thirst for yours.\"",
+      "traduccion": "\"Creo que este será nuestro primer duelo, Rider. Mis lanzas aún no han probado sangre esta noche... Están sedientas de la tuya.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "45021",
+      "original": "(Ohmygosh. Lancer, you're so cool!)",
+      "traduccion": "(Ay, Dios. ¡Lancer, qué genial eres!)"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "45023",
+      "original": "\"While Lancer and Rider fight, why don't you and I have a friendly conversation, between teacher and pupil?\"",
+      "traduccion": "\"Mientras Lancer y Rider pelean, ¿por qué no tenemos una charla amistosa entre maestro y alumno?\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "45025",
+      "original": "(And Kayneth...bullying is such a bad look.)",
+      "traduccion": "(Y Kayneth... acosarlo así te hace quedar fatal)."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "45026",
+      "original": "\"Feel free to turn and run, leaving everything unfinished as lowborn bloodlines are wont to do.\"",
+      "traduccion": "\"Siéntete libre de dar media vuelta y huir, dejando todo a medias como suelen hacer los de linaje vulgar.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "45028",
+      "original": "\"Or would you like to get on your knees and beg for mercy?[wvl canskip=false time=200][hffgchg2 chara=ケイネス face=怒2 pos=right time=400 twno=1][hfangry layer=1] In either case, your fate is sealed. Regret your life as you die!\"",
+      "traduccion": "\"¿O prefieres arrodillarte y suplicar clemencia?[wvl canskip=false time=200][hffgchg2 chara=ケイネス face=怒2 pos=right time=400 twno=1][hfangry layer=1] En cualquier caso, tu destino está sellado. ¡Arrepiéntete de haber vivido mientras mueres!\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "45031",
+      "original": "\"...Waver Velvet?\"",
+      "traduccion": "\"...¿Waver Velvet?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "45032",
+      "original": "\"C...C...CAN IT, YOU TOSSER![wvl][hfwww layer=0] You're nothing compared to a Servant!\"",
+      "traduccion": "\"¡C... C... CÁLLATE, IDIOTA![wvl][hfwww layer=0] ¡No eres nada al lado de un Servant!\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "45033",
+      "original": "\"What!?\"",
+      "traduccion": "\"¿¡Qué!?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "45034",
+      "original": "\"That's right! I've fought a Berserker on a fighter jet and a giant sea monster!\"",
+      "traduccion": "\"¡Así es! ¡Me he enfrentado a un Berserker en un avión de combate y a un monstruo marino gigante!\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "45035",
+      "original": "\"Why would I be scared of you, you big jerk!\"",
+      "traduccion": "\"¿¡Por qué habría de tenerte miedo, grandísimo imbécil!?\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "45036",
+      "original": "\"Hahahahaha! That's right, my Master has braved many battlefields at my side!\"",
+      "traduccion": "\"¡Ja, ja, ja, ja! ¡Así es, mi Master ha afrontado muchos campos de batalla a mi lado!\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "45037",
+      "original": "\"He's proven his wisdom, skill, and valor, unlike a Master who lurks in the shadows!\"",
+      "traduccion": "\"¡Ha demostrado sabiduría, destreza y valor, a diferencia de un Master que se esconde en las sombras!\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "45038",
+      "original": "\"How dare you speak to me that way!\"",
+      "traduccion": "\"¡Cómo te atreves a hablarme así!\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "45039",
+      "original": "\"Prof[line len=2]No,[wvl][hfangry layer=0] Kayneth El-Melloi Archibald! I challenge you to a duel!\"",
+      "traduccion": "\"Profe[line len=2] No,[wvl][hfangry layer=0] ¡Kayneth El-Melloi Archibald! ¡Te desafío a un duelo!\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "45040",
+      "original": "\"How DARE you! You utter scum! You are beneath even a third-rate mage!\"",
+      "traduccion": "\"¡Cómo te ATREVES! ¡Eres escoria! ¡No estás ni a la altura de un mago de tercera!\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "45041",
+      "original": "\"Hmph. Sorry, Master of Lancer. Looks like you'll have to give up on curing that receding hairline.\"",
+      "traduccion": "\"Hum. Lo siento, Master de Lancer. Parece que tendrás que olvidarte de curar esa calvicie incipiente.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "45042",
+      "original": "\"W-w-we're not talking about that right now!!!\"",
+      "traduccion": "\"¡¡¡N-n-no estamos hablando de eso ahora!!!\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "45043",
+      "original": "\"It bothers him, huh...\"",
+      "traduccion": "\"Sí que le molesta, ¿eh?...\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "45044",
+      "original": "\"It bothers him...\"",
+      "traduccion": "\"Le molesta...\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "45045",
+      "original": "\"Worry not, my lord! Your hairline is still intact! There is still plenty of hair to lose!\"",
+      "traduccion": "\"¡No se preocupe, mi señor! ¡Todavía conserva su línea de pelo! ¡Le queda mucho cabello por perder!\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "45046",
+      "original": "\"NOBODY ASKED YOU! Dammit, I know what I'm wishing for now! I'll kill everyone who's better looking than meeee!\"",
+      "traduccion": "\"¡NADIE TE PREGUNTÓ! ¡Maldición! ¡Ya sé qué voy a pedir! ¡Mataré a todo el que sea más guapo que yooo!\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "45047",
+      "original": "\"My, Kayneth. Did I just hear you say something silly? Take that back or I'll murder you.\"",
+      "traduccion": "\"Vaya, Kayneth. ¿Acabo de oírte decir una tontería? Retíralo o te mato.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "45048",
+      "original": "\"...Hey, are we having a duel or what?\"",
+      "traduccion": "\"...Oigan, ¿vamos a tener un duelo o qué?\""
+    }
+  ]
+}

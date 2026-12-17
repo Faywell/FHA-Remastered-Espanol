@@ -1,0 +1,378 @@
+{
+  "sha256_origen": "935f3a1a59f341522b5a73f78d0010c5410cf94fb6c0cb4fcfe9be6047ed804e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/288ffrbpak7lqbjkgmroaf4gjc.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "951",
+      "original": "Well.[lr]",
+      "traduccion": "Bueno.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "952",
+      "original": "I have some time, so I'll clean my room.[lr]",
+      "traduccion": "Como tengo tiempo, voy a limpiar mi cuarto.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "953",
+      "original": "It shouldn't be much work. I don't actually own a lot.[lr]",
+      "traduccion": "No debería costar mucho. En realidad no tengo tantas cosas.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "954",
+      "original": "\"Still, though...\"[lr]",
+      "traduccion": "\"Aunque...\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "955",
+      "original": "Strangely, my things have piled up day by day.[lr]",
+      "traduccion": "Lo raro es que mis cosas se han ido acumulando día tras día.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "956",
+      "original": "It's like having a rabbit that gives birth to a litter every time you take your eyes off it.",
+      "traduccion": "Es como tener un conejo que tiene una camada cada vez que dejas de vigilarlo."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "957",
+      "original": "\"...Was it a rabbit or a mouse? Anyway...\"[lr]",
+      "traduccion": "\"...¿Era un conejo o un ratón? Como sea...\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "958",
+      "original": "I know the cause.[lr]",
+      "traduccion": "Sé cuál es la causa.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "959",
+      "original": "I know it very well, and there's nothing I can do to stop it.",
+      "traduccion": "La conozco de sobra y no hay nada que pueda hacer para evitarlo."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "960",
+      "original": "\"Eh, I can at least vacuum the place.\"[lr]",
+      "traduccion": "\"Bueno, al menos puedo pasar la aspiradora\".[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "961",
+      "original": "But I already know that if I get out the vacuum cleaner, I'll want to vacuum the neighboring rooms and won't be content until I've covered the entire building.[lr]",
+      "traduccion": "Pero ya sé lo que pasará si la saco. Querré limpiar las habitaciones de al lado y no me quedaré tranquilo hasta pasarla por todo el edificio.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "962",
+      "original": "...This is supposed to be relaxing. I need to be sure to draw the line and stop somewhere.",
+      "traduccion": "...Se supone que esto es para relajarme. Tengo que poner un límite y saber parar."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "963",
+      "original": "I push the vacuum cleaner around.[se storage=se502.wav][lr]",
+      "traduccion": "Empujo la aspiradora de un lado a otro.[se storage=se502.wav][lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "964",
+      "original": "Ahh, I've found the cause of the increasing stuff, or rather, the hoarding.[lr]",
+      "traduccion": "Ah, acabo de encontrar la causa de tantas cosas, o más bien de que se acumulen.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "965",
+      "original": "Just as I was wondering what she brought today...",
+      "traduccion": "Justo cuando me preguntaba qué habría traído hoy..."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "966",
+      "original": "\"Hey! Whatcha doing, Shirou?\"[lr]",
+      "traduccion": "\"¡Hola! ¿Qué haces, Shirou?\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "967",
+      "original": "\"Vacuuming.\"[lr]",
+      "traduccion": "\"Paso la aspiradora\".[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "968",
+      "original": "\"Got it, well I'll see you later[line len=2]\"[lr]",
+      "traduccion": "\"Entendido. Bueno, nos vemos luego[line len=2]\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "969",
+      "original": "\"Hold it.\"[lr]",
+      "traduccion": "\"Un momento\".[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "970",
+      "original": "Don't just drop a box of junk in my room and then leave.",
+      "traduccion": "No puedes dejar una caja llena de trastos en mi cuarto e irte sin más."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "971",
+      "original": "\"What's that, Fuji-nee?\"[lr]",
+      "traduccion": "\"¿Qué es eso, Fuji-nee?\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "972",
+      "original": "\"Huh? Oh, just something I thought you'd need for your winter hibernation.\"",
+      "traduccion": "\"¿Eh? Ah, algo que pensé que ibas a necesitar para hibernar\"."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "974",
+      "original": "Ha ha. Do I look like I'm really that type?[lr]",
+      "traduccion": "Ja, ja. ¿De verdad parezco de los que hibernan?[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "975",
+      "original": "Also, junk wouldn't help someone hibernate.",
+      "traduccion": "Además, los trastos no ayudan a hibernar."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "976",
+      "original": "\"...Fuji-nee. This is my bedroom, not a beaver's dam... Mm, maybe a crow's nest would be a better metaphor.\"",
+      "traduccion": "\"...Fuji-nee. Este es mi cuarto. No es una presa de castores... Mmm, quizá sería más acertado compararlo con un nido de cuervos\"."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "977",
+      "original": "\"It does look just like one, now that you mention it.[lr]",
+      "traduccion": "\"Ahora que lo dices, sí que se parece.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "978",
+      "original": "Crows these days are no joke, though. They're [font italic=true]wild[font italic=false] in every sense of the word, and they even build their nests out of laundry hangers.\"",
+      "traduccion": "Pero ojo con los cuervos de hoy. Son [font italic=true]salvajes[font italic=false] en todos los sentidos. Hasta hacen nidos con ganchos para la ropa\"."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "979",
+      "original": "Huh. They even use hangers in their nests? That reminds me of a puzzle game.[lr]",
+      "traduccion": "Vaya. ¿Hasta usan ganchos para el nido? Eso me recuerda a un juego de rompecabezas.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "980",
+      "original": "Crows are supposed to be smart, but they're adaptable too.[lr]",
+      "traduccion": "Se supone que los cuervos son inteligentes. Y también saben adaptarse.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "981",
+      "original": "\"Anyway, my point is...\"",
+      "traduccion": "\"En fin, lo que quería decir...\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "982",
+      "original": "My bedroom is not a storage space.[lr]",
+      "traduccion": "Mi cuarto no es un depósito.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "983",
+      "original": "The shed in the yard has already turned into one of Fuji-nee's storerooms. I won't let her take over this space, too. I wish she'd build a nest in her own house...",
+      "traduccion": "El cobertizo del patio ya es uno de los depósitos de Fuji-nee. No voy a dejar que se apodere también de este lugar. Ojalá hiciera su nido en su propia casa..."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "984",
+      "original": "\"...Mgh. Are you planning to hibernate in my room?\"[lr]",
+      "traduccion": "\"...Mmm. ¿Piensas hibernar en mi cuarto?\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "985",
+      "original": "\"Huh? Do tigers hibernate?\"[lr]",
+      "traduccion": "\"¿Eh? ¿Los tigres hibernan?\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "986",
+      "original": "\"Bears do, but tigers don't...I think.\"[lr]",
+      "traduccion": "\"Los osos sí, pero los tigres no... creo\".[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "987",
+      "original": "Is she saying she'd hibernate if she found out that tigers do?[lr]",
+      "traduccion": "¿Está diciendo que hibernaría si descubriera que los tigres lo hacen?[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "988",
+      "original": "...Actually, I can imagine her trying to pull it off.",
+      "traduccion": "...La verdad, sí me la imagino intentándolo."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "989",
+      "original": "\"Hibernating like an animal sounds nice. I wonder what it's like to spend the whooole winter sleeping in a cave.\"[lr]",
+      "traduccion": "\"Eso de hibernar como un animal suena bien. ¿Cómo será dormir toooodo el invierno en una cueva?\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "990",
+      "original": "\"Well, you'd have to eat a lot in the fall, and you would be all skin and bones come spring.\"",
+      "traduccion": "\"Bueno, tendrías que comer mucho en otoño y, cuando llegara la primavera, estarías en los huesos\"."
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "991",
+      "original": "\"So you mean I'd get to scarf down as much as I can during fall when everything's ripe for the taking, and wake up in the spring with a successful diet!?\"[lr]",
+      "traduccion": "\"¡¿O sea que podría comer hasta reventar durante el otoño, cuando todo está en su punto, y despertarme en primavera con la dieta cumplida?!\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "992",
+      "original": "Man, I sometimes wish she'd hand over some of whatever it is that keeps her so upbeat.",
+      "traduccion": "Vaya. A veces me gustaría que compartiera conmigo un poco de lo que la mantiene tan animada."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "993",
+      "original": "\"Now I actually want to try it.\"[lr]",
+      "traduccion": "\"Ahora sí que quiero probarlo\".[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "994",
+      "original": "\"...What about your job?\"[lr]",
+      "traduccion": "\"...¿Y tu trabajo?\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "995",
+      "original": "\"I can just take winter hibernation leave... That doesn't exist, huh.\"[lr]",
+      "traduccion": "\"Pido permiso para hibernar... Eso no existe, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "996",
+      "original": "Just use your paid time off during winter break.[lr]",
+      "traduccion": "Tómate tus días libres pagados durante las vacaciones de invierno.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "997",
+      "original": "And then bury yourself under the kotatsu. I hear it turns people into lazy bums.",
+      "traduccion": "Y luego entiérrate bajo el kotatsu. Dicen que vuelve flojo a cualquiera."
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "998",
+      "original": "\"So, Fuji-nee... That looks like a box for persimmons, but what exactly are you keeping in there?\"[lr]",
+      "traduccion": "\"Entonces, Fuji-nee... Esa parece una caja de caquis, pero ¿qué guardas exactamente ahí?\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "999",
+      "original": "\"Huh? Persimmons, obviously.\"[lr]",
+      "traduccion": "\"¿Eh? Caquis, por supuesto\".[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "1000",
+      "original": "Well, I suppo[line len=2]Wait, no.[lr]",
+      "traduccion": "Bueno, supo[line len=2]Espera.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "1001",
+      "original": "Are they actually persimmons?",
+      "traduccion": "¿De verdad son caquis?"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "1002",
+      "original": "\"It was SUCH a pain to haul them over here!\"[lr]",
+      "traduccion": "\"¡Me costó HORRORES traerlos hasta aquí!\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "1003",
+      "original": "\"Thanks for doing that...but why are you putting them in my room?\"[lr]",
+      "traduccion": "\"Gracias por traerlos... ¿Pero por qué los dejas en mi cuarto?\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "1004",
+      "original": "\"The kitchen's too cramped, so I was looking for a place to park 'em. But I also don't want to leave them where nobody's around. They'd get forgotten, right? So I decided your room was the best place for them.\"",
+      "traduccion": "\"En la cocina no hay espacio, así que busqué dónde ponerlos. Tampoco quiero dejarlos donde no haya nadie. Se nos olvidarían, ¿verdad? Por eso decidí que tu cuarto era el mejor lugar\"."
+    }
+  ]
+}

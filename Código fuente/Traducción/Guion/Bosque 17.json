@@ -1,0 +1,49 @@
+{
+  "sha256_origen": "5693c417f1f78f2601ae00f1b19413968c3a5feab7dd719c7704cb8de3ee310a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/376alkks1q5qd4ohggmf3sjdq7.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "19292",
+      "original": "...Let's ask her about the truth.[lr]",
+      "traduccion": "...Le preguntaré la verdad.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "19293",
+      "original": "No one will interfere here. The resumed Holy Grail War won't have an effect all the way out here, either.",
+      "traduccion": "Aquí no va a interferir nadie. La Holy Grail War reanudada tampoco tendrá efecto tan lejos."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "19294",
+      "original": "Illya's nowhere in sight.[lr]",
+      "traduccion": "No veo a Illya por ningún lado.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "19295",
+      "original": "I'm vaguely confident that she's waiting in the inner courtyard.[lr]",
+      "traduccion": "Tengo la vaga certeza de que espera en el patio interior.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "19296",
+      "original": "Should I call Illya, or go to her myself?[lr]",
+      "traduccion": "¿Llamo a Illya o voy a buscarla?[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "19297",
+      "original": "I...",
+      "traduccion": "Yo..."
+    }
+  ]
+}

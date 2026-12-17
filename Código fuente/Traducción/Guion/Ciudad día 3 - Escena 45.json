@@ -1,0 +1,399 @@
+{
+  "sha256_origen": "5a8e5a770c8a3f83c83cf632bb1662f90b116db2db7272179252ead331501632",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7gkooopgqdb6tian7t2hdktl2j.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "16135",
+      "original": "\"Huh...?\"[lr]",
+      "traduccion": "\"¿Eh...?\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "16136",
+      "original": "On the way to the bridge, something odd comes into view.[lr]",
+      "traduccion": "De camino al puente, veo algo extraño.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "16137",
+      "original": "I stop and observe, but I have a hard time grasping what she's doing or what her intention is.[lr]",
+      "traduccion": "Me detengo a observar, pero me cuesta entender qué hace o qué pretende.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "16138",
+      "original": "\"...What is she doing?\"[lr]",
+      "traduccion": "\"...¿Qué estará haciendo?\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "16139",
+      "original": "Even if I let her be, I'm scared of what's to come.[lr]",
+      "traduccion": "Si la dejo seguir, me da miedo lo que pueda pasar.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "16140",
+      "original": "Maybe I should at least warn her as a friend.",
+      "traduccion": "Tal vez debería advertírselo, al menos como amigo."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "16141",
+      "original": "\"Oh. I thought something suspicious was climbing up like a spider, but if it isn't you, Shirou.[lr]",
+      "traduccion": "\"Ah. Pensé que algo sospechoso trepaba como una araña, pero si eres tú, Shirou.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "16142",
+      "original": "What's wrong? Coming to a place like this[cacheimage storage=凛私服05b(遠)]. [wvl][chgfg textoff=0 time=300 storage=凛私服05b(遠)]We're on a road, so it's dangerous. Oh, were you trying to jump?\"",
+      "traduccion": "¿Qué pasa? Venir a un sitio como este[cacheimage storage=凛私服05b(遠)]. [wvl][chgfg textoff=0 time=300 storage=凛私服05b(遠)]Estamos en plena carretera. Es peligroso. Ah, ¿pensabas saltar?\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "16143",
+      "original": "\"...Ahh.\"[lr]",
+      "traduccion": "\"...Ah.\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "16144",
+      "original": "I feel drained all of a sudden.[lr]",
+      "traduccion": "De pronto me quedo sin fuerzas.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "16145",
+      "original": "Because of the fact that Tohsaka genuinely thought she needed to be worried about me jumping.",
+      "traduccion": "Tohsaka se preocupó de verdad por la posibilidad de que yo fuera a saltar."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "16146",
+      "original": "\"Hey, Tohsaka. I don't think you should react like that towards someone who's worried about the safety of their friend.[lr]",
+      "traduccion": "\"Oye, Tohsaka. No creo que debas reaccionar así con alguien que se preocupa por la seguridad de una amiga.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "16147",
+      "original": "Also, you're the one being dangerous.\"[lr]",
+      "traduccion": "Además, tú eres la que está corriendo peligro.\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "16148",
+      "original": "\"Huh? No way, you were watching, Emiya!?\"",
+      "traduccion": "\"¿Eh? ¡¿No me digas que me estabas mirando, Emiya?!\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "16149",
+      "original": "\"Then did you see...? [cacheimage storage=凛fd特殊03c頬(遠)][wvl][chgfg textoff=0 time=200 storage=凛fd特殊03c頬(遠)]Were you watching the whole time...? [cacheimage storage=凛fd特殊03a(遠)][wvl][chgfg textoff=0 time=200 storage=凛fd特殊03a(遠)]No, you were totally watching me, [cacheimage storage=凛私服17a頬(遠)][wvl][chgfg textoff=0 time=200 storage=凛私服17a頬(遠) last=凛fd特殊03a(遠)]damn you!\"[lr]",
+      "traduccion": "\"¿Entonces me viste...? [cacheimage storage=凛fd特殊03c頬(遠)][wvl][chgfg textoff=0 time=200 storage=凛fd特殊03c頬(遠)]¿Estuviste mirando todo el tiempo...? [cacheimage storage=凛fd特殊03a(遠)][wvl][chgfg textoff=0 time=200 storage=凛fd特殊03a(遠)]¡No, seguro que me estabas mirando, [cacheimage storage=凛私服17a頬(遠)][wvl][chgfg textoff=0 time=200 storage=凛私服17a頬(遠) last=凛fd特殊03a(遠)]maldito!\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "16150",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "16151",
+      "original": "I tilt my head for 0.2 seconds at Tohsaka's erratic behavior.[lr]",
+      "traduccion": "Ante el comportamiento errático de Tohsaka, ladeo la cabeza durante dos décimas de segundo.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "16152",
+      "original": "She throws a punch at my tilted face, like a counterattack.",
+      "traduccion": "Entonces me lanza un puñetazo directo a la cara, como si fuera un contraataque."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "16153",
+      "original": "\"...Sorry, that was a misunderstanding.\"[lr]",
+      "traduccion": "\"...Perdón. Fue un malentendido.\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "16154",
+      "original": "She puts down her arms that were crossed in front of her chest and bows.[lr]",
+      "traduccion": "Baja los brazos que tenía cruzados sobre el pecho y hace una reverencia.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "16155",
+      "original": "It seems like she started karate, in addition to Chinese martial arts.",
+      "traduccion": "Parece que ha empezado a practicar karate, además de artes marciales chinas."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "16156",
+      "original": "\"...Man. That was impressive, Tohsaka. That was an ideal right hook that used your whole body. There might be a crack in my cheekbone.\"[lr]",
+      "traduccion": "\"...Vaya. Fue impresionante, Tohsaka. Un gancho de derecha impecable, con todo el cuerpo. Tal vez me hayas fisurado el pómulo.\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "16157",
+      "original": "[font italic=true]Heheheh.[font italic=false][lr]",
+      "traduccion": "[font italic=true]Je, je, je.[font italic=false][lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "16158",
+      "original": "I won't say it out loud, but I emphasize to her with my stare that her feelings aren't enough.",
+      "traduccion": "No se lo digo en voz alta, pero con la mirada le dejo claro que con lamentarlo no basta."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "16159",
+      "original": "\"I-I said I'm sorry.[lr]",
+      "traduccion": "\"Y-ya dije que lo siento.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "16160",
+      "original": "That was completely my fault. It was my carelessness all the way.\"",
+      "traduccion": "Fue enteramente culpa mía. Me descuidé de principio a fin.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "16161",
+      "original": "Tohsaka actually makes an earnest apology for once.[lr]",
+      "traduccion": "Por una vez, Tohsaka se disculpa de todo corazón.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "16162",
+      "original": "This red devil's hobby is to trouble people, but on the other hand, the moment she accidentally troubles people, she transforms into a weak character.[lr]",
+      "traduccion": "A esta diablesa de rojo le encanta causarle problemas a la gente, pero, en cuanto causa uno por accidente, se vuelve mansita.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "16163",
+      "original": "...I can be as selfish as I want to Tohsaka when she's like this, but unfortunately, there are two lanes, with a speed limit of sixty kilometers per hour, where I could get run over if I let my guard down even a bit.",
+      "traduccion": "...Cuando Tohsaka está así, puedo ponerme tan exigente como quiera. Por desgracia, estoy en una carretera de dos carriles con un límite de sesenta kilómetros por hora. Si bajo la guardia un instante, podrían atropellarme."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "16164",
+      "original": "\"...Well, try to slow down your actions a bit more from now on. I'm worried about your future if you keep punching without thinking.\"[lr]",
+      "traduccion": "\"...Bueno, de ahora en adelante procura pensar un poco antes de actuar. Si sigues repartiendo puñetazos sin pensarlo, me preocupa tu futuro.\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "16165",
+      "original": "Not about Tohsaka herself, but about the good people that may be around her.",
+      "traduccion": "Lo digo por las buenas personas que puedan estar cerca de ella."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "16166",
+      "original": "\"T-That's rude. I'm usually more calm.[lr]",
+      "traduccion": "\"Q-qué grosero. Normalmente soy más tranquila.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "16167",
+      "original": "I would've stopped myself if you weren't the one watching.\"[lr]",
+      "traduccion": "Me habría contenido si quien estaba mirando no hubieras sido tú.\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "16168",
+      "original": "\"What!? S-So, I'm unconditionally guilty to you!?\"",
+      "traduccion": "\"¡¿Qué?! ¡¿O sea que para ti soy culpable por defecto?!\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "16169",
+      "original": "\"Huh? No, that's not it, I wouldn't have panicked if it was someone else, or like it wouldn't have been that embarrassing... Oh, no, anyone would've been guilty no matter who it was, but yeah.\"",
+      "traduccion": "\"¿Eh? No, no es eso. Con otra persona no habría entrado en pánico, o no me habría dado tanta vergüenza... Aunque no, cualquiera habría sido culpable, fuera quien fuera, pero sí.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "16170",
+      "original": "\"...I don't really get it.[lr]",
+      "traduccion": "\"...No lo entiendo muy bien.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "16171",
+      "original": "So, are you saying that only I'm at fault for that misunderstanding just now?\"[lr]",
+      "traduccion": "Entonces, ¿dices que ese malentendido fue culpa mía y de nadie más?\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "16172",
+      "original": "\"R-Right. Umm... Y-yes![cacheimage storage=凛私服07a頬腕a(中)][wvl][chgfg textoff=0 time=300 storage=凛私服07a頬腕a(中)] You have... good eyes.\"",
+      "traduccion": "\"E-exacto. Eh... ¡S-sí![cacheimage storage=凛私服07a頬腕a(中)][wvl][chgfg textoff=0 time=300 storage=凛私服07a頬腕a(中)] Tienes... buena vista.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "16173",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "16174",
+      "original": "I see.[lr]",
+      "traduccion": "Ya veo.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "16175",
+      "original": "Even I'm starting to understand the situation at this point.[lr]",
+      "traduccion": "A estas alturas hasta yo empiezo a entender lo que pasa.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "16176",
+      "original": "After I got punched, when I explained that I had just arrived, Tohsaka got in a bad mood.[lr]",
+      "traduccion": "Después del golpe, le expliqué que acababa de llegar y Tohsaka se puso de mal humor.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "16177",
+      "original": "After that, no matter what I said, she stubbornly insisted that I shouldn't ask why.",
+      "traduccion": "Luego, le dijera lo que le dijera, se empeñó en que no preguntara por qué."
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "16178",
+      "original": "\"...I don't understand. Why were you climbing on top of the steel frame? Is a regular road boring for you?\"[lr]",
+      "traduccion": "\"...No entiendo. ¿Por qué subiste a esa estructura de acero? ¿Te aburre caminar por la carretera como todo el mundo?\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "16179",
+      "original": "Bull's-eye.[lr]",
+      "traduccion": "En el blanco.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "16180",
+      "original": "It seems like before I came, Tohsaka was looking down at the town leisurely from on top of that arched steel frame.",
+      "traduccion": "Parece que, antes de que yo llegara, Tohsaka contemplaba la ciudad sin prisa desde lo alto del arco de acero."
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "16181",
+      "original": "\"Y-You're sharper than usual, Emiya.[lr]",
+      "traduccion": "\"E-estás más perspicaz de lo normal, Emiya.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "16182",
+      "original": "...Were you watching from the start after all...?\"",
+      "traduccion": "...¿Al final sí estuviste mirando desde el principio...?\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "16183",
+      "original": "\"I would've stopped you right away had I been watching you from the start.[lr]",
+      "traduccion": "\"Si hubiera estado mirando desde el principio, te habría detenido enseguida.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "16184",
+      "original": "It's reckless to climb up there, even for you. It's not like you're in the circus, and it won't be funny if you fall from there.[lr]",
+      "traduccion": "Subir ahí es una imprudencia, hasta para ti. No estás en un circo, y si te caes de ahí no va a tener ninguna gracia.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "16185",
+      "original": "...Geez, don't make me worry so much.\"[lr]",
+      "traduccion": "...Caray, no me hagas preocuparme así.\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "16186",
+      "original": "[shock vmax=10 hmax=10 time=600 count=2][chgfg textoff=0 pos=c time=300 storage=凛私服12e(中)]I nudge her head for doing something so stupid.",
+      "traduccion": "[shock vmax=10 hmax=10 time=600 count=2][chgfg textoff=0 pos=c time=300 storage=凛私服12e(中)]Le doy un golpecito en la cabeza por hacer una tontería semejante."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "16187",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "16188",
+      "original": "Tohsaka purposely accepts my karate chop.[lr]",
+      "traduccion": "Tohsaka se deja dar mi golpe de karate.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "16189",
+      "original": "...Well, this might sound inappropriate, but this kind of submissive Tohsaka isn't bad either. ",
+      "traduccion": "...Bueno, quizá suene inapropiado, pero esta faceta dócil de Tohsaka también tiene su encanto. "
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "16190",
+      "original": "\"I don't know what you're trying to do, but please walk normally next time. If you do that, I'll forget about that right hook.\"[lr]",
+      "traduccion": "\"No sé qué intentabas hacer, pero la próxima vez camina normalmente, por favor. Si lo haces, olvidaré ese gancho de derecha.\"[lr]"
+    }
+  ]
+}

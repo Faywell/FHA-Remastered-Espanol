@@ -1,0 +1,175 @@
+{
+  "sha256_origen": "929a02d0637458ffc30fe578b8fb06c2a48e7e3cc836c4b1159845b75cefa44b",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/35jq3j2erjcdv0vmp4p719o8ht.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44979",
+      "original": "\"Oh, it's you, Rider.\"",
+      "traduccion": "\"Ah, eres tú, Rider.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44980",
+      "original": "\"Ah, Saber! What a coincidence...[wvl canskip=false time=100][hffgchg2 chara=ライダー4th face=真剣 pos=right time=300 twno=1] Or perhaps not.\"",
+      "traduccion": "\"¡Ah, Saber! Qué coincidencia...[wvl canskip=false time=100][hffgchg2 chara=ライダー4th face=真剣 pos=right time=300 twno=1] O quizá no.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44981",
+      "original": "\"Hey, it's the little boy.\"",
+      "traduccion": "\"Oye, es el niño.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "44983",
+      "original": "\"What's wrong?\"",
+      "traduccion": "\"¿Qué pasa?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "44984",
+      "original": "\"...Are you talking about me?\"",
+      "traduccion": "\"...¿Estás hablando de mí?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "44985",
+      "original": "\"Well, I clearly don't mean Rider.\"",
+      "traduccion": "\"Bueno, queda claro que no hablo de Rider.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "44986",
+      "original": "\"That's awfully rude! I have a name, you know! It's Waver Velvet!\"",
+      "traduccion": "\"¡Qué grosera! ¡Tengo nombre, para que lo sepas! ¡Es Waver Velvet!\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "44987",
+      "original": "\"Aww, you're so adorable. Illya is cute, but I would've liked a son, too...\"",
+      "traduccion": "\"Ay, qué adorable eres. Illya es linda, pero también me habría gustado tener un hijo...\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "44989",
+      "original": "\"Don't let your guard down, Iri.\"",
+      "traduccion": "\"No bajes la guardia, Iri.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "44990",
+      "original": "\"Kiritsugu?\"",
+      "traduccion": "\"¿Kiritsugu?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "44991",
+      "original": "\"Contrary to appearances, Rider's Master is a cautious and bold...\"",
+      "traduccion": "\"Pese a las apariencias, el Master de Rider es un cauteloso y audaz...\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "44992",
+      "original": "\"...man?[wvl canskip=false time=300] You are a man, right?\"",
+      "traduccion": "\"...¿hombre?[wvl canskip=false time=300] Eres un hombre, ¿verdad?\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "44993",
+      "original": "\"[font italic=true]How is that even a question!?[font italic=false] Yes, I am one hundred percent male!\"",
+      "traduccion": "\"[font italic=true]¿¡Cómo se te ocurre preguntarlo!?[font italic=false] ¡Sí, soy cien por ciento hombre!\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "44994",
+      "original": "\"See, boy? It isn't good to be short. You need to put on another thirty-odd centimeters... And get some meat on those bones, as well.\"",
+      "traduccion": "\"¿Ves, muchacho? No te conviene ser bajo. Tienes que crecer treinta centímetros más... y echar algo de carne sobre esos huesos.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "44996",
+      "original": "\"No, Rider! Then he won't be cute anymore!\"",
+      "traduccion": "\"¡No, Rider! ¡Así dejaría de ser lindo!\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "44997",
+      "original": "\"The boy doesn't need to be lovable. He needs to train his body to be as hard as steel!\"",
+      "traduccion": "\"Al muchacho no le hace falta ser adorable. ¡Le hace falta entrenar para tener un cuerpo duro como el acero!\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "44998",
+      "original": "\"That would be such a waste! Little Waver should stay adorable forever! [wvl canskip=false time=100][hffgchg2 chara=アイリ face=喜 pos=left time=400 twno=1]Don't you think so, Saber!?\"",
+      "traduccion": "\"¡Sería un desperdicio! ¡El pequeño Waver debería seguir siendo adorable para siempre! [wvl canskip=false time=100][hffgchg2 chara=アイリ face=喜 pos=left time=400 twno=1]¿¡No te parece, Saber!?\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "44999",
+      "original": "\"Huh? Uh, um, I don't really care...\"",
+      "traduccion": "\"¿Eh? Eh, bueno, a mí me da igual...\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "45000",
+      "original": "\"Personally, I think he should change his hairstyle.\"",
+      "traduccion": "\"Por mí, debería cambiar de peinado.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "45001",
+      "original": "\"Eh?\"",
+      "traduccion": "\"¿Eh?\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "45002",
+      "original": "\"...I'm afraid I might mistake you for my assistant Maiya.\"",
+      "traduccion": "\"...Me preocupa confundirlo con mi ayudante, Maiya.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "45004",
+      "original": "\"ARRRGH! I'VE HAD IT! You all think you can just say whatever you want about me!?\"",
+      "traduccion": "\"¡ARRRGH! ¡YA ESTOY HARTO! ¿¡Creen que pueden decir lo que les dé la gana de mí!?\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "45005",
+      "original": "\"Let's fight! Throw your cards down!\"",
+      "traduccion": "\"¡A pelear! ¡Pongan sus cartas en la mesa!\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "45006",
+      "original": "\"I feel bad for him, even if he is our enemy...\"",
+      "traduccion": "\"Me da pena, aunque sea nuestro enemigo...\""
+    }
+  ]
+}

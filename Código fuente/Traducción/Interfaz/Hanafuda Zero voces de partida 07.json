@@ -1,0 +1,693 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5081,
+      "columna": "string",
+      "id": "324595",
+      "original": "Cover me, Maiya.",
+      "traduccion": "Cúbreme, Maiya."
+    },
+    {
+      "linea": 5082,
+      "columna": "string",
+      "id": "324596",
+      "original": "I predicted this.",
+      "traduccion": "Lo tenía previsto."
+    },
+    {
+      "linea": 5083,
+      "columna": "string",
+      "id": "324597",
+      "original": "I thought that would happen.",
+      "traduccion": "Supuse que eso pasaría."
+    },
+    {
+      "linea": 5084,
+      "columna": "string",
+      "id": "324598",
+      "original": "That was careless.",
+      "traduccion": "Qué descuido."
+    },
+    {
+      "linea": 5085,
+      "columna": "string",
+      "id": "324599",
+      "original": "It was right under my nose...",
+      "traduccion": "Estaba justo delante de mis narices..."
+    },
+    {
+      "linea": 5086,
+      "columna": "string",
+      "id": "324600",
+      "original": "They got me...",
+      "traduccion": "Me atraparon..."
+    },
+    {
+      "linea": 5087,
+      "columna": "string",
+      "id": "324601",
+      "original": "All right, I'll drive them into a corner.",
+      "traduccion": "Bien, voy a acorralarlos."
+    },
+    {
+      "linea": 5088,
+      "columna": "string",
+      "id": "324602",
+      "original": "That's enough, Iri. Fall back for now.",
+      "traduccion": "Es suficiente, Iri. Retírate por ahora."
+    },
+    {
+      "linea": 5089,
+      "columna": "string",
+      "id": "324603",
+      "original": "Good grief. What a difficult Servant.\tI can't even call this an operation.",
+      "traduccion": "Por todos los cielos. Qué Servant tan difícil.\tA esto ni siquiera puedo llamarlo una operación."
+    },
+    {
+      "linea": 5090,
+      "columna": "string",
+      "id": "324604",
+      "original": "They completely got me...",
+      "traduccion": "Me agarraron por completo..."
+    },
+    {
+      "linea": 5091,
+      "columna": "string",
+      "id": "324605",
+      "original": "Did they take the initiative!?",
+      "traduccion": "¿¡Tomaron la iniciativa!?"
+    },
+    {
+      "linea": 5092,
+      "columna": "string",
+      "id": "324606",
+      "original": "Not yet... Let them expose themselves.",
+      "traduccion": "Todavía no... Deja que se expongan."
+    },
+    {
+      "linea": 5093,
+      "columna": "string",
+      "id": "324607",
+      "original": "Yeah, I'll finish them here!",
+      "traduccion": "Sí, ¡aquí mismo acabaré con ellos!"
+    },
+    {
+      "linea": 5094,
+      "columna": "string",
+      "id": "324608",
+      "original": "I'm used to waiting!",
+      "traduccion": "¡Sé esperar!"
+    },
+    {
+      "linea": 5095,
+      "columna": "string",
+      "id": "324609",
+      "original": "Your next move will be your last.",
+      "traduccion": "Tu siguiente jugada será la última."
+    },
+    {
+      "linea": 5096,
+      "columna": "string",
+      "id": "324610",
+      "original": "Chances come only once... I have to take this shot!",
+      "traduccion": "Una oportunidad así solo se presenta una vez... ¡Tengo que disparar!"
+    },
+    {
+      "linea": 5097,
+      "columna": "string",
+      "id": "324611",
+      "original": "I'm aiming to turn this around with one shot!",
+      "traduccion": "¡Voy a darle la vuelta con un solo disparo!"
+    },
+    {
+      "linea": 5098,
+      "columna": "string",
+      "id": "324612",
+      "original": "Grrr... I'm going to enjoy this!",
+      "traduccion": "Grrr... ¡Voy a disfrutar esto!"
+    },
+    {
+      "linea": 5099,
+      "columna": "string",
+      "id": "324613",
+      "original": "Illya, don't let your hanafuda face crack.",
+      "traduccion": "Illya, no dejes que se te note nada en la cara."
+    },
+    {
+      "linea": 5100,
+      "columna": "string",
+      "id": "324614",
+      "original": "I'll blow you away!",
+      "traduccion": "¡Te haré volar por los aires!"
+    },
+    {
+      "linea": 5101,
+      "columna": "string",
+      "id": "324615",
+      "original": "It's here!",
+      "traduccion": "¡Ya llegó!"
+    },
+    {
+      "linea": 5102,
+      "columna": "string",
+      "id": "324616",
+      "original": "Heh, not bad!",
+      "traduccion": "Je, ¡nada mal!"
+    },
+    {
+      "linea": 5103,
+      "columna": "string",
+      "id": "324617",
+      "original": "I'll put them together.",
+      "traduccion": "Las voy a juntar."
+    },
+    {
+      "linea": 5104,
+      "columna": "string",
+      "id": "324618",
+      "original": "Mine!",
+      "traduccion": "¡Mía!"
+    },
+    {
+      "linea": 5105,
+      "columna": "string",
+      "id": "324619",
+      "original": "Yay, got it!",
+      "traduccion": "¡Bien, la tengo!"
+    },
+    {
+      "linea": 5106,
+      "columna": "string",
+      "id": "324620",
+      "original": "I can still keep going!",
+      "traduccion": "¡Todavía puedo seguir!"
+    },
+    {
+      "linea": 5107,
+      "columna": "string",
+      "id": "324621",
+      "original": "Luck's on my side!",
+      "traduccion": "¡La suerte está de mi lado!"
+    },
+    {
+      "linea": 5108,
+      "columna": "string",
+      "id": "324622",
+      "original": "Ugh, why...",
+      "traduccion": "Uf, por qué..."
+    },
+    {
+      "linea": 5109,
+      "columna": "string",
+      "id": "324623",
+      "original": "That's boring.",
+      "traduccion": "Qué aburrido."
+    },
+    {
+      "linea": 5110,
+      "columna": "string",
+      "id": "324624",
+      "original": "You little...",
+      "traduccion": "Serás..."
+    },
+    {
+      "linea": 5112,
+      "columna": "string",
+      "id": "324626",
+      "original": "Let's calm down and think.",
+      "traduccion": "Calmémonos y pensemos."
+    },
+    {
+      "linea": 5113,
+      "columna": "string",
+      "id": "324627",
+      "original": "Oh, brother.",
+      "traduccion": "Ay, por favor."
+    },
+    {
+      "linea": 5114,
+      "columna": "string",
+      "id": "324628",
+      "original": "Agh, I don't accept this!",
+      "traduccion": "¡Argh, no me resigno!"
+    },
+    {
+      "linea": 5115,
+      "columna": "string",
+      "id": "324629",
+      "original": "What the heck!?",
+      "traduccion": "¿¡Pero qué demonios!?"
+    },
+    {
+      "linea": 5116,
+      "columna": "string",
+      "id": "324630",
+      "original": "Wow, amazing!",
+      "traduccion": "¡Vaya, increíble!"
+    },
+    {
+      "linea": 5117,
+      "columna": "string",
+      "id": "324631",
+      "original": "Can't stop me now!",
+      "traduccion": "¡Ya nadie me detiene!"
+    },
+    {
+      "linea": 5118,
+      "columna": "string",
+      "id": "324632",
+      "original": "Time to aim for a big score.",
+      "traduccion": "Hora de ir por muchos puntos."
+    },
+    {
+      "linea": 5119,
+      "columna": "string",
+      "id": "324633",
+      "original": "I can do this...!",
+      "traduccion": "¡Yo puedo con esto...!"
+    },
+    {
+      "linea": 5120,
+      "columna": "string",
+      "id": "324634",
+      "original": "I wanted that!",
+      "traduccion": "¡Esa la quería yo!"
+    },
+    {
+      "linea": 5121,
+      "columna": "string",
+      "id": "324635",
+      "original": "You...thieving cat!",
+      "traduccion": "Tú... ¡gata ladrona!"
+    },
+    {
+      "linea": 5122,
+      "columna": "string",
+      "id": "324636",
+      "original": "Do you like picking up leftovers?",
+      "traduccion": "¿Te gusta recoger las sobras?"
+    },
+    {
+      "linea": 5123,
+      "columna": "string",
+      "id": "324637",
+      "original": "Oh, you needed that?",
+      "traduccion": "Ah, ¿esa te hacía falta?"
+    },
+    {
+      "linea": 5126,
+      "columna": "string",
+      "id": "324640",
+      "original": "How?",
+      "traduccion": "¿Cómo?"
+    },
+    {
+      "linea": 5127,
+      "columna": "string",
+      "id": "324641",
+      "original": "Oh, a present for me?",
+      "traduccion": "Ah, ¿un regalo para mí?"
+    },
+    {
+      "linea": 5128,
+      "columna": "string",
+      "id": "324642",
+      "original": "Oh, come on!",
+      "traduccion": "¡Ay, vamos!"
+    },
+    {
+      "linea": 5129,
+      "columna": "string",
+      "id": "324643",
+      "original": "What was that!?",
+      "traduccion": "¿¡Qué fue eso!?"
+    },
+    {
+      "linea": 5130,
+      "columna": "string",
+      "id": "324644",
+      "original": "...Nothing for me, Miyu?",
+      "traduccion": "...¿Nada para mí, Miyu?"
+    },
+    {
+      "linea": 5131,
+      "columna": "string",
+      "id": "324645",
+      "original": "Okay, loser has to strip!",
+      "traduccion": "¡Bien, quien pierda se tiene que quitar la ropa!"
+    },
+    {
+      "linea": 5132,
+      "columna": "string",
+      "id": "324646",
+      "original": "That was a letdown. You weren't as strong as I thought.",
+      "traduccion": "Qué decepción. No eras tan fuerte como creía."
+    },
+    {
+      "linea": 5133,
+      "columna": "string",
+      "id": "324647",
+      "original": "I-I won't forget this!",
+      "traduccion": "¡N-no olvidaré esto!"
+    },
+    {
+      "linea": 5134,
+      "columna": "string",
+      "id": "324648",
+      "original": "She's the weakest of the Illyas.",
+      "traduccion": "Es la más débil de las Illyas."
+    },
+    {
+      "linea": 5135,
+      "columna": "string",
+      "id": "324649",
+      "original": "Urgh... Why are we losing!?",
+      "traduccion": "Urgh... ¿¡Por qué vamos perdiendo!?"
+    },
+    {
+      "linea": 5136,
+      "columna": "string",
+      "id": "324650",
+      "original": "Ahhh, they got me!",
+      "traduccion": "¡Aaah, me atraparon!"
+    },
+    {
+      "linea": 5137,
+      "columna": "string",
+      "id": "324651",
+      "original": "...Now you've gone and done it!",
+      "traduccion": "...¡Ahora sí te pasaste!"
+    },
+    {
+      "linea": 5138,
+      "columna": "string",
+      "id": "324652",
+      "original": "I'll pay you back a hundred times worse!",
+      "traduccion": "¡Te lo devolveré cien veces peor!"
+    },
+    {
+      "linea": 5139,
+      "columna": "string",
+      "id": "324653",
+      "original": "Koi koi koi!",
+      "traduccion": "¡Koi koi koi!"
+    },
+    {
+      "linea": 5140,
+      "columna": "string",
+      "id": "324654",
+      "original": "I'm not so nice that I'd eat that head-on!",
+      "traduccion": "¡No soy tan buena como para dejar que me des de frente!"
+    },
+    {
+      "linea": 5141,
+      "columna": "string",
+      "id": "324655",
+      "original": "How long do you plan to make me wait?",
+      "traduccion": "¿Cuánto tiempo piensas tenerme esperando?"
+    },
+    {
+      "linea": 5142,
+      "columna": "string",
+      "id": "324656",
+      "original": "Hey, hurry it up!",
+      "traduccion": "¡Oye, date prisa!"
+    },
+    {
+      "linea": 5143,
+      "columna": "string",
+      "id": "324657",
+      "original": "Stop dawdling and just trust your instincts!",
+      "traduccion": "¡Deja de perder el tiempo y confía en tu instinto!"
+    },
+    {
+      "linea": 5144,
+      "columna": "string",
+      "id": "324658",
+      "original": "Well, it can't hurt! Time to go for broke!",
+      "traduccion": "Bueno, ¡no cuesta nada! ¡Hora de jugárselo todo!"
+    },
+    {
+      "linea": 5145,
+      "columna": "string",
+      "id": "324659",
+      "original": "I am Diarmuid Ua Duibhne, First Spear of the Knights of Fianna!",
+      "traduccion": "¡Soy Diarmuid Ua Duibhne, Primera Lanza de los Caballeros de Fianna!"
+    },
+    {
+      "linea": 5146,
+      "columna": "string",
+      "id": "324660",
+      "original": "The Holy Grail shall go to my lord! Let us duel!",
+      "traduccion": "¡El Holy Grail será de mi señor! ¡Batámonos!"
+    },
+    {
+      "linea": 5147,
+      "columna": "string",
+      "id": "324661",
+      "original": "My lord...",
+      "traduccion": "Mi señor..."
+    },
+    {
+      "linea": 5150,
+      "columna": "string",
+      "id": "324664",
+      "original": "Lord Kayneth, are you sure about that hand?",
+      "traduccion": "Lord Kayneth, ¿está seguro de esa combinación?"
+    },
+    {
+      "linea": 5151,
+      "columna": "string",
+      "id": "324665",
+      "original": "Leave it to me.",
+      "traduccion": "Déjemelo a mí."
+    },
+    {
+      "linea": 5152,
+      "columna": "string",
+      "id": "324666",
+      "original": "That's a flawed strategy.",
+      "traduccion": "Esa estrategia tiene un defecto."
+    },
+    {
+      "linea": 5153,
+      "columna": "string",
+      "id": "324667",
+      "original": "What's wrong? Your offense lacks power.",
+      "traduccion": "¿Qué pasa? A tu ataque le falta fuerza."
+    },
+    {
+      "linea": 5154,
+      "columna": "string",
+      "id": "324668",
+      "original": "Behold, the sharpness of my twin spears.",
+      "traduccion": "Contempla el filo de mis dos lanzas."
+    },
+    {
+      "linea": 5155,
+      "columna": "string",
+      "id": "324669",
+      "original": "This isn't very discreet.",
+      "traduccion": "Esto no es muy discreto."
+    },
+    {
+      "linea": 5156,
+      "columna": "string",
+      "id": "324670",
+      "original": "Well done, Lady Sola-Ui.",
+      "traduccion": "Bien hecho, Lady Sola-Ui."
+    },
+    {
+      "linea": 5157,
+      "columna": "string",
+      "id": "324671",
+      "original": "Wha...",
+      "traduccion": "Qué..."
+    },
+    {
+      "linea": 5158,
+      "columna": "string",
+      "id": "324672",
+      "original": "Lord...",
+      "traduccion": "Señor..."
+    },
+    {
+      "linea": 5160,
+      "columna": "string",
+      "id": "324674",
+      "original": "Behold, my LCK stat.",
+      "traduccion": "Contempla mi atributo de LCK."
+    },
+    {
+      "linea": 5161,
+      "columna": "string",
+      "id": "324675",
+      "original": "You won't give it up easily, I see.",
+      "traduccion": "Ya veo que no vas a soltarla tan fácilmente."
+    },
+    {
+      "linea": 5162,
+      "columna": "string",
+      "id": "324676",
+      "original": "I made a blunder...",
+      "traduccion": "Cometí un error..."
+    },
+    {
+      "linea": 5163,
+      "columna": "string",
+      "id": "324677",
+      "original": "This is not the kind of resolution I hoped for...",
+      "traduccion": "Este no es el desenlace que esperaba..."
+    },
+    {
+      "linea": 5164,
+      "columna": "string",
+      "id": "324678",
+      "original": "Prepare yourself! I will protect it next time!",
+      "traduccion": "¡Prepárate! ¡La próxima vez la protegeré!"
+    },
+    {
+      "linea": 5165,
+      "columna": "string",
+      "id": "324679",
+      "original": "I shall take it!",
+      "traduccion": "¡Me la llevo!"
+    },
+    {
+      "linea": 5166,
+      "columna": "string",
+      "id": "324680",
+      "original": "It seems I'm not out of the fight quite yet.",
+      "traduccion": "Parece que todavía sigo en la pelea."
+    },
+    {
+      "linea": 5167,
+      "columna": "string",
+      "id": "324681",
+      "original": "I have no doubt in my spearwork!",
+      "traduccion": "¡No dudo de mi habilidad con la lanza!"
+    },
+    {
+      "linea": 5168,
+      "columna": "string",
+      "id": "324682",
+      "original": "My gratitude.",
+      "traduccion": "Mi agradecimiento."
+    },
+    {
+      "linea": 5169,
+      "columna": "string",
+      "id": "324683",
+      "original": "Forgive me, my lord.",
+      "traduccion": "Perdóneme, mi señor."
+    },
+    {
+      "linea": 5170,
+      "columna": "string",
+      "id": "324684",
+      "original": "It cannot be helped.",
+      "traduccion": "No hay nada que hacer."
+    },
+    {
+      "linea": 5171,
+      "columna": "string",
+      "id": "324685",
+      "original": "My lord is in mortal danger...",
+      "traduccion": "Mi señor corre peligro de muerte..."
+    },
+    {
+      "linea": 5172,
+      "columna": "string",
+      "id": "324686",
+      "original": "Admirable. You have my praise.",
+      "traduccion": "Admirable. Te felicito."
+    },
+    {
+      "linea": 5173,
+      "columna": "string",
+      "id": "324687",
+      "original": "A knight does not plunder.",
+      "traduccion": "Un caballero no saquea."
+    },
+    {
+      "linea": 5174,
+      "columna": "string",
+      "id": "324688",
+      "original": "Take my curse.",
+      "traduccion": "Recibe mi maldición."
+    },
+    {
+      "linea": 5175,
+      "columna": "string",
+      "id": "324689",
+      "original": "I will go on ahead.",
+      "traduccion": "Me adelantaré."
+    },
+    {
+      "linea": 5176,
+      "columna": "string",
+      "id": "324690",
+      "original": "By your command!",
+      "traduccion": "¡A sus órdenes!"
+    },
+    {
+      "linea": 5177,
+      "columna": "string",
+      "id": "324691",
+      "original": "Let us dispense with the jesting.",
+      "traduccion": "Basta de bromas."
+    },
+    {
+      "linea": 5178,
+      "columna": "string",
+      "id": "324692",
+      "original": "So helpless...",
+      "traduccion": "Qué desamparo..."
+    },
+    {
+      "linea": 5179,
+      "columna": "string",
+      "id": "324693",
+      "original": "Excellently played, my lord.",
+      "traduccion": "Una jugada excelente, mi señor."
+    },
+    {
+      "linea": 5180,
+      "columna": "string",
+      "id": "324694",
+      "original": "I would ask you not to underestimate the Heroic Spirit of the spear.",
+      "traduccion": "Te pediría que no subestimes al Espíritu Heroico de la lanza."
+    },
+    {
+      "linea": 5181,
+      "columna": "string",
+      "id": "324695",
+      "original": "There is no honor in this...",
+      "traduccion": "Esto no tiene honor..."
+    },
+    {
+      "linea": 5182,
+      "columna": "string",
+      "id": "324696",
+      "original": "M-my lord!?",
+      "traduccion": "¿¡M-mi señor!?"
+    },
+    {
+      "linea": 5183,
+      "columna": "string",
+      "id": "324697",
+      "original": "How cowardly!",
+      "traduccion": "¡Qué cobardía!"
+    },
+    {
+      "linea": 5184,
+      "columna": "string",
+      "id": "324698",
+      "original": "I must applaud you, my foe!",
+      "traduccion": "¡Debo aplaudirte, adversario mío!"
+    }
+  ]
+}

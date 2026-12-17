@@ -1,0 +1,84 @@
+{
+  "sha256_origen": "6a9b3c530f4d45dcba1a0b996fda17613b7561176fb897865d1e335027148ea4",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3uori3u05qe6aga7t7hu7o8u28.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42717",
+      "original": "\"Sakura, this correspondence came for you.\"",
+      "traduccion": "\"Sakura, llegó esta carta para ti.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42718",
+      "original": "\"Um... 'To the participants of the Holy Grail War,[lr]",
+      "traduccion": "\"Eh... «A los participantes de la Holy Grail War:[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42719",
+      "original": "welcome to the Holy Grail bath'...?\"",
+      "traduccion": "bienvenidos al baño del Holy Grail»...?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42720",
+      "original": "\"Yes. Apparently, it is in a place only Servants can reach, and the first to enter will find happiness.\"",
+      "traduccion": "\"Sí. Al parecer, queda en un lugar al que solo pueden llegar los Servants, y quien entre primero encontrará la felicidad.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42721",
+      "original": "\"Where'd you get this?\"",
+      "traduccion": "\"¿De dónde la sacaste?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42722",
+      "original": "\"Lancer left it with me. I think he was running errands for Kirei Kotomine.\"",
+      "traduccion": "\"Lancer me la dejó. Creo que estaba haciendo unos mandados para Kirei Kotomine.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42723",
+      "original": "\"Father Kotomine works him really hard, doesn't he?\"",
+      "traduccion": "\"El padre Kotomine sí que lo hace trabajar, ¿verdad?\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42724",
+      "original": "\"As a fellow Servant, I can sympathize. What will you do, Sakura?\"",
+      "traduccion": "\"Como Servant, entiendo por lo que pasa. ¿Qué harás, Sakura?\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42725",
+      "original": "\"Hmm... If I can be happy...I think I'd like to go.\"",
+      "traduccion": "\"Mmm... Si puedo ser feliz... creo que me gustaría ir.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42726",
+      "original": "\"Very well. Then let us be off.[lr]",
+      "traduccion": "\"Muy bien. Entonces vamos.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42727",
+      "original": "I'll do everything to see you win.\"",
+      "traduccion": "Haré todo lo que pueda para que ganes.\""
+    }
+  ]
+}

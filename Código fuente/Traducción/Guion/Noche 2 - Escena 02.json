@@ -1,0 +1,224 @@
+{
+  "sha256_origen": "48498ae2b79f2903105c05d6283c75fedef7e32cef5bedc27dd14818366601ff",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4ekfhpff5jph9mb10oahrb7vjk.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "31861",
+      "original": "There's no one at the mountain gate.[lr]",
+      "traduccion": "No hay nadie en la entrada del templo.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "31862",
+      "original": "Just shy of an hour's walk from town, the mountain is shrouded in silence, and nothing seems particularly amiss here.",
+      "traduccion": "A poco menos de una hora a pie de la ciudad, la montaña está envuelta en silencio y no parece haber nada fuera de lugar."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "31863",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "31864",
+      "original": "Saber's been to Ryudou Temple before, but this is her first time back since the Holy Grail War.[lr]",
+      "traduccion": "Saber ya había venido al templo Ryudou, pero es la primera vez que vuelve desde la Holy Grail War.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "31865",
+      "original": "That's odd. I'd be fine if I were on my own, but I feel a little awkward with Saber here.[lr]",
+      "traduccion": "Qué raro. Por mi cuenta estaría bien, pero, con Saber aquí, me siento un poco incómodo.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "31866",
+      "original": "Something must be slumbering here...[lr]",
+      "traduccion": "Algo debe de estar dormido en este lugar...[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "31867",
+      "original": "...something that won't last much longer.",
+      "traduccion": "...Algo que no va a durar mucho más."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "31868",
+      "original": "\"Shirou?\"[lr]",
+      "traduccion": "\"¿Shirou?\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "31869",
+      "original": "\"Sorry, I got lost in thought. Do you sense anything, Saber?\"[lr]",
+      "traduccion": "\"Perdón, me quedé pensando. ¿Sientes algo, Saber?\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "31870",
+      "original": "\"Nothing seems amiss. Even if there was some new abnormality, I doubt this place would be attacked first.\"",
+      "traduccion": "\"Nada parece fuera de lugar. Aunque hubiera una nueva anomalía, dudo que atacaran primero este sitio.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "31871",
+      "original": "\"This is Caster's stronghold, after all. Its defenses are comprehensive.[lr]",
+      "traduccion": "\"Al fin y al cabo, esta es la fortaleza de Caster. Sus defensas son completas.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "31872",
+      "original": "She would still be cautious against other Servants, even after the war is over.\"",
+      "traduccion": "Incluso terminada la guerra, seguiría tomando precauciones contra otros Servants.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "31873",
+      "original": "\"Yeah. I visit the temple sometimes, but I always get the sense I'm surrounded when I do. Mr. Kuzuki asked me to be patient with her because she isn't used to interacting with strangers, [cacheimage storage=セイバー鎧04e(中)][wvl][chgfg textoff=0 time=300 storage=セイバー鎧04e(中)]though...\"[lr]",
+      "traduccion": "\"Sí. A veces vengo al templo, pero siempre tengo la impresión de que me rodean. El señor Kuzuki me pidió que tuviera paciencia con ella porque no está acostumbrada a tratar con extraños, [cacheimage storage=セイバー鎧04e(中)][wvl][chgfg textoff=0 time=300 storage=セイバー鎧04e(中)]pero...\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "31874",
+      "original": "I suppose I can hardly expect her to have a sudden friendly change of heart, after all the shady stuff she pulled during the Holy Grail War.",
+      "traduccion": "Supongo que no puedo esperar que se vuelva amable de un día para otro, después de todo lo turbio que hizo en la Holy Grail War."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "31875",
+      "original": "\"Saber, what do you think? Does Caster seem like she's involved this time?\"[lr]",
+      "traduccion": "\"¿Qué opinas, Saber? ¿Te parece que Caster está implicada esta vez?\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "31876",
+      "original": "\"I don't mean to come to her defense, but this probably is not her doing. Even if the Holy Grail War were to resume, she doesn't have a wish she wants granted.\"[lr]",
+      "traduccion": "\"No pretendo defenderla, pero probablemente no sea obra suya. Aunque se reanudara la Holy Grail War, ella no tiene ningún deseo que quiera ver cumplido.\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "31877",
+      "original": "\"...Yeah. Caster might want this situation to continue even more than we do. [wvl][seloop volume=25 time=100 storage=se407.wav]This is a peaceful life she's never been able to enjoy before.\"",
+      "traduccion": "\"...Sí. Puede que Caster quiera que todo siga así todavía más que nosotros. [wvl][seloop volume=25 time=100 storage=se407.wav]Nunca había podido disfrutar de una vida tan tranquila.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "31878",
+      "original": "...[sestop time=100 nowait=true]Well, that aside...[lr]",
+      "traduccion": "...[sestop time=100 nowait=true]Bueno, dejando eso de lado...[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "31879",
+      "original": "\"When you mentioned the defenses, did you mean there are measures other than Assassin?\"[lr]",
+      "traduccion": "\"Cuando mencionaste las defensas, ¿querías decir que hay algo más aparte de Assassin?\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "31880",
+      "original": "\"Yes, a concerning amount of defensive Bounded Fields. Assassin may have been initially summoned to guard the gate, but over the last month, Ryudou Temple's defenses have dramatically increased, even though we're at peace.[lr]",
+      "traduccion": "\"Sí, una cantidad preocupante de Bounded Fields defensivos. Tal vez Assassin haya sido invocado para proteger la entrada, pero, durante el último mes, las defensas del templo Ryudou han aumentado drásticamente, aunque estamos en paz.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "31881",
+      "original": "It's enough to make one suspect that Caster is simply experimenting with Bounded Fields out of some bizarre fascination, rather than for protection.\"",
+      "traduccion": "Hasta da para sospechar que Caster experimenta con Bounded Fields por alguna fascinación extraña, más que por protegerse.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "31882",
+      "original": "Huh.[lr]",
+      "traduccion": "Vaya.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "31883",
+      "original": "Saber's pretty harsh on Caster sometimes.[lr]",
+      "traduccion": "Saber a veces es bastante dura con Caster.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "31884",
+      "original": "Even if we were to become friends with Caster through some twist of fate, it's clear that there's tension between them simmering beneath the surface.",
+      "traduccion": "Aunque algún giro del destino nos hiciera amigos de Caster, es evidente que entre ellas hay una tensión latente."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "31885",
+      "original": "\"Still though, we don't need to go all the way inside. Nothing seems wrong for now, and poking the bear might only make things worse.\"[lr]",
+      "traduccion": "\"Aun así, no hace falta que entremos. Por ahora no parece pasar nada, y provocar a Caster solo podría empeorar las cosas.\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "31886",
+      "original": "I'd rather not be mistaken for an enemy attacker.[lr]",
+      "traduccion": "Prefiero que no me confundan con un atacante.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "31887",
+      "original": "If it turns into a Servant battle over a simple mistake, the other Servants might not sit still, either.",
+      "traduccion": "Si un simple malentendido desata un combate entre Servants, es posible que los demás tampoco se queden quietos."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "31888",
+      "original": "\"Yes. Let us leave this to Assassin and return to town. He is somewhat difficult to deal with, but not the sort of man to take underhanded measures.[lr]",
+      "traduccion": "\"Sí. Dejémoslo en manos de Assassin y volvamos a la ciudad. Es un poco difícil de tratar, pero no es de los que recurren a artimañas.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "31889",
+      "original": "He will attempt to murder you for the thrill of a duel to the death, but he enjoys tranquility just as much.\"",
+      "traduccion": "Puede intentar matarte por la emoción de un duelo a muerte, pero disfruta igual de la tranquilidad.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "31890",
+      "original": "Saber's right. No unsavory characters will get through under Assassin's watch.",
+      "traduccion": "Saber tiene razón. Mientras Assassin vigile, no pasará nadie indeseable."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "931861",
+      "original": "There's no one at the mountain gate.",
+      "traduccion": "No hay nadie en la entrada del templo."
+    }
+  ]
+}

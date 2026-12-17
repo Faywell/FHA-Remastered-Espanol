@@ -1,0 +1,455 @@
+{
+  "sha256_origen": "d8bd4785e67cf8aa165d67e354e0cbedee3dfe046ca0f726b92f0903acd82eef",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/727ttqav3hv7on0ra2vvnc7ocr.epk",
+  "entradas": [
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "10113",
+      "original": "\"Did Sakura make my lunch but wasn't able to give it to me or something?\"[lr]",
+      "traduccion": "\"¿Sakura me preparó el almuerzo y no pudo dármelo o algo así?\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "10114",
+      "original": "\"No, she forgot both her own and your lunch. That is why I came to deliver them. I found Sakura right away.\"[lr]",
+      "traduccion": "\"No, olvidó tanto su almuerzo como el tuyo. Por eso vine a traerlos. A Sakura la encontré enseguida\".[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "10115",
+      "original": "I bet she found her around the kyudo club. She's been busy assuming the position of captain, so she must've forgotten... Not like her at all.",
+      "traduccion": "Seguro que la encontró por el club de kyudo. Ha estado ocupada desde que asumió como capitana. Habrá sido por eso... Es raro en ella."
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "10116",
+      "original": "\"It seems like she is busy right now, so she asked me to deliver this to you.\"[lr]",
+      "traduccion": "\"Parece que está ocupada en este momento, así que me pidió que te lo diera\".[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "10117",
+      "original": "\"I see. Thanks.\"[lr]",
+      "traduccion": "\"Entiendo. Gracias\".[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "10118",
+      "original": "I'm grateful that I get to eat lunch that Sakura made.[lr]",
+      "traduccion": "Agradezco poder almorzar algo que hizo Sakura.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "10119",
+      "original": "[clfg textoff=0 pos=all time=300]I open the lid, while expressing my thanks.[lr]",
+      "traduccion": "[clfg textoff=0 pos=all time=300]Abro la tapa mientras le doy las gracias.[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "10120",
+      "original": "Ground meat bowl, eh? Octopus-shaped sausages and bunny-shaped apples.",
+      "traduccion": "Arroz con carne molida, ¿eh? Y salchichas en forma de pulpo y manzanas en forma de conejo."
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "10121",
+      "original": "\"Please thank Sakura, not me.\"[lr]",
+      "traduccion": "\"Dale las gracias a Sakura. Yo solo lo traje\".[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "10122",
+      "original": "\"That's true. But you came to deliver it.\"[lr]",
+      "traduccion": "\"Es cierto. Pero tú viniste hasta aquí a entregármelo\".[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "10123",
+      "original": "Before I know it, Rider is sitting in front of me too.[lr]",
+      "traduccion": "Antes de que me dé cuenta, Rider ya está sentada frente a mí.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "10124",
+      "original": "...I thought she would leave like the wind once she'd delivered the lunch, but today was different.",
+      "traduccion": "...Pensaba que se iría como el viento en cuanto me entregara el almuerzo, pero hoy es distinto."
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "10125",
+      "original": "\"Rider?\"[lr]",
+      "traduccion": "\"¿Rider?\"[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "10126",
+      "original": "\"I figured I would wait until you finish eating.\"[lr]",
+      "traduccion": "\"Pensaba esperar a que termines de comer\".[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "10127",
+      "original": "\"[shock vmax=20 time=400 count=-3]Mgh!?\"[lr]",
+      "traduccion": "\"[shock vmax=20 time=400 count=-3]¡¿Mmm?!\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "10128",
+      "original": "I accidentally swallow the apple that I put in my mouth whole.",
+      "traduccion": "Sin querer me trago entero el trozo de manzana que tenía en la boca."
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "10129",
+      "original": "\"I figured I would leave after collecting the lunch boxes. I have also conveyed this message to Sakura.\"[lr]",
+      "traduccion": "\"Pensaba irme cuando recoja las loncheras. También se lo dije a Sakura\".[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "10130",
+      "original": "\"I guess it wouldn't become extra luggage for me, but that's...\"",
+      "traduccion": "\"Supongo que así no tendré que cargar con esto después, pero...\""
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "10131",
+      "original": "Rider is right in front of me.[lr]",
+      "traduccion": "Rider está justo frente a mí.[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "10132",
+      "original": "[chgfg time=300 storage=ライダー私服01a(近) textoff=0]And a suffocating atmosphere drifts in just with that.[lr]",
+      "traduccion": "[chgfg time=300 storage=ライダー私服01a(近) textoff=0]Y eso basta para que el ambiente se vuelva asfixiante.[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "10133",
+      "original": "I feel as if I'm being monitored by a teacher not to leave any food that I don't like unfinished.",
+      "traduccion": "Es como tener a una maestra vigilando que no deje en el plato nada que no me guste."
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "10134",
+      "original": "\"...Rider, um.\"[lr]",
+      "traduccion": "\"...Rider, eh...\"[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "10135",
+      "original": "\"Yes, what is it?\"[lr]",
+      "traduccion": "\"Sí, ¿qué pasa?\"[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "10136",
+      "original": "\"Do you want some?\"[lr]",
+      "traduccion": "\"¿Quieres un poco?\"[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "10137",
+      "original": "I offer her an octopus sausage held between my chopsticks.",
+      "traduccion": "Le ofrezco con los palillos una salchicha en forma de pulpo."
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "10138",
+      "original": "\"No, that is your lunch.\"[lr]",
+      "traduccion": "\"No, es tu almuerzo\".[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "10139",
+      "original": "\"You don't need lunch?\"[lr]",
+      "traduccion": "\"¿Tú no necesitas almorzar?\"[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "10140",
+      "original": "\"...Please do not worry about my meals.\"[lr]",
+      "traduccion": "\"...Por favor, no te preocupes por mis comidas\".[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "10141",
+      "original": "Even if she says that, it doesn't feel right eating by myself.[lr]",
+      "traduccion": "Aunque diga eso, me incomoda comer solo.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "10142",
+      "original": "I want to share some with Rider, but unfortunately, there's only one set of chopsticks.",
+      "traduccion": "Quiero compartir con Rider, pero, por desgracia, solo hay un par de palillos."
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "10143",
+      "original": "\"All right. Got it, wait right here.\"[lr]",
+      "traduccion": "\"Muy bien. Entiendo. Espera aquí\".[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "10144",
+      "original": "I close my lunch box and start running.[lr]",
+      "traduccion": "Cierro la lonchera y salgo corriendo.[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "10145",
+      "original": "\"Shirou!?\"[lr]",
+      "traduccion": "\"¡¿Shirou?!\"[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "10146",
+      "original": "\"Stay right there and protect my lunch, Rider!\"",
+      "traduccion": "\"¡Quédate ahí y protege mi almuerzo, Rider!\""
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "10147",
+      "original": "\"Haaah haaah, here's a ham sandwich and strawberry milk.\"[lr]",
+      "traduccion": "\"Uf, uf... Aquí tienes un sándwich de jamón y leche de fresa\".[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "10148",
+      "original": "\"...What is this?\"[lr]",
+      "traduccion": "\"...¿Qué es esto?\"[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "10149",
+      "original": "\"I got you lunch.\"",
+      "traduccion": "\"Te compré el almuerzo\"."
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "10150",
+      "original": "I hand over a bag from the cafeteria.",
+      "traduccion": "Le paso una bolsa de la cafetería."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "10151",
+      "original": "\"I said I do not need lunch...\"[lr]",
+      "traduccion": "\"Dije que no necesito almorzar...\"[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "10152",
+      "original": "\"I wouldn't know how to fill the time if you don't eat.[lr]",
+      "traduccion": "\"No sabría qué hacer con el tiempo si tú no comes.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "10153",
+      "original": "If you want to wait until I'm done with lunch, give up and keep me company.\"",
+      "traduccion": "Si vas a esperar a que termine, ríndete y hazme compañía\"."
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "10154",
+      "original": "It sure would be uncomfortable if she just sat there staring blankly at me while I ate.[lr]",
+      "traduccion": "Sería muy incómodo que se quedara ahí, mirándome sin expresión mientras como.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "10155",
+      "original": "With a perplexed expression, Rider takes the triangular sandwich out of the bag.",
+      "traduccion": "Con cara de desconcierto, Rider saca el sándwich triangular de la bolsa."
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "10156",
+      "original": "\"...You say some odd things, Shirou.\"[lr]",
+      "traduccion": "\"...Dices cosas muy raras, Shirou\".[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "10157",
+      "original": "\"Consider it a tip for coming all the way here.\"[lr]",
+      "traduccion": "\"Tómalo como agradecimiento por venir hasta aquí\".[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "10158",
+      "original": "\"...I understand. In that case, thank you very much.\"[lr]",
+      "traduccion": "\"...Entiendo. En ese caso, muchas gracias\".[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "10159",
+      "original": "Rider finally seems convinced.[lr]",
+      "traduccion": "Rider por fin parece convencida.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "10160",
+      "original": "[clfg textoff=0 pos=all time=300]I can eat Sakura's homemade lunch in peace now.",
+      "traduccion": "[clfg textoff=0 pos=all time=300]Ahora puedo comer tranquilo el almuerzo casero de Sakura."
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "10161",
+      "original": "Rider is also nibbling on her sandwich.[lr]",
+      "traduccion": "Rider también está mordisqueando su sándwich.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "10162",
+      "original": "...Well, I suppose nibbling isn't quite the right word.[lr]",
+      "traduccion": "...Bueno, supongo que «mordisquear» no es la palabra exacta.[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "10163",
+      "original": "It's far more...elegant? It's more elegant than that.[lr]",
+      "traduccion": "Lo hace de una forma mucho más... ¿elegante? Sí, mucho más elegante.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "10164",
+      "original": "She finishes her meal in five bites, but there's something cool in the way she manages to put it away. [lr]",
+      "traduccion": "Se acaba el almuerzo en cinco bocados, pero lo hace con cierto estilo. [lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "10165",
+      "original": "I do think she ought to maybe savor the meal a little more, though.",
+      "traduccion": "Aunque sí creo que debería saborearlo un poco más."
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "10166",
+      "original": "\"Shirou. You aren't eating.\"[lr]",
+      "traduccion": "\"Shirou. No estás comiendo\".[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "10167",
+      "original": "\"Oh. Yeah.\"[lr]",
+      "traduccion": "\"Ah. Sí\".[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "10168",
+      "original": "What a distracting lunch.",
+      "traduccion": "Es difícil concentrarse en el almuerzo."
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "10169",
+      "original": "Rider stares at the straw as she drinks her milk...[lr]",
+      "traduccion": "Rider mira el popote mientras se toma la leche...[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "10170",
+      "original": "\"Shirou, you sure are restless today.\"[lr]",
+      "traduccion": "\"Shirou, sí que estás inquieto hoy\".[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "10171",
+      "original": "[clfg textoff=0 pos=all time=300]I hurriedly bury myself into finishing my lunch.[lr]",
+      "traduccion": "[clfg textoff=0 pos=all time=300]Me apresuro a concentrarme en terminar el almuerzo.[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "10172",
+      "original": "Man, I'm a little embarrassed by all this... Should I have eaten by myself?",
+      "traduccion": "Vaya, todo esto me da un poco de vergüenza... ¿Habría sido mejor comer solo?"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "10173",
+      "original": "\"Thank you for the meal.\"[lr]",
+      "traduccion": "\"Gracias por la comida\".[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "10174",
+      "original": "She must've been carefully keeping pace with me, as she finishes at the same time I do.",
+      "traduccion": "Debió de ir midiendo el ritmo, porque termina al mismo tiempo que yo."
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "10175",
+      "original": "\"Me too... Yeah, that was good.[lr]",
+      "traduccion": "\"A ti... Sí, estaba muy bueno.[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "10176",
+      "original": "Tell Sakura I said that it was good.\"[lr]",
+      "traduccion": "Dile a Sakura que me gustó\".[lr]"
+    }
+  ]
+}

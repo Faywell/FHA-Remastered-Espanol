@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "ec879b6fedf8234fc5caf7f6ef34e2700838535690d0650666c4968afaea13fa",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/36urv8g12tm753ftibckd7su1c.epk",
+  "entradas": [
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "8333",
+      "original": "\"I... Hmm, there's nothing to buy. What about you?\"[lr]",
+      "traduccion": "\"Yo... Mmm, no veo nada que quiera comprar. ¿Y tú?\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "8334",
+      "original": "\"Unfortunately, me neither. Let us head down then.\"[lr]",
+      "traduccion": "\"Por desgracia, yo tampoco. Bajemos, entonces.\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "8335",
+      "original": "\"Oh yeah... There's like obanyaki and soft serve.\"[lr]",
+      "traduccion": "\"Ah, cierto... Hay obanyaki y helado suave.\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "8336",
+      "original": "There's an eating area on the side of the food section underground.[lr]",
+      "traduccion": "Junto a la zona de comida del sótano hay mesas para comer.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "8337",
+      "original": "Issei seems to like that spot... I wonder if he likes the feeling of hiding and eating.",
+      "traduccion": "A Issei parece gustarle ese sitio... Me pregunto si disfruta de la sensación de comer a escondidas."
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "8338",
+      "original": "\"Emiya, which obanyaki do you like?\"[lr]",
+      "traduccion": "\"Emiya, ¿qué obanyaki prefieres?\"[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "8339",
+      "original": "\"Whole red bean paste.\"[lr]",
+      "traduccion": "\"El de pasta de frijol rojo con trozos.\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "8340",
+      "original": "\"Hm, not a perfect answer, but you pass. [cacheimage storage=一成02a(中)][wvl][chgfg time=300 storage=一成02a(中) textoff=0]Had you said cheese or custard, I would've had to give you a punishment and teach you the correct answer.\"",
+      "traduccion": "\"Mmm, la respuesta no es perfecta, pero apruebas. [cacheimage storage=一成02a(中)][wvl][chgfg time=300 storage=一成02a(中) textoff=0]Si hubieras dicho queso o crema, te habría tenido que castigar y enseñarte la respuesta correcta.\""
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "8341",
+      "original": "Apparently, he's craving very specific sweets.[lr]",
+      "traduccion": "Al parecer, tiene antojo de dulces muy concretos.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "8342",
+      "original": "I bet Issei would get mad if you made him eat a crepe.[lr]",
+      "traduccion": "Apuesto a que Issei se enojaría si le dieras una crepa.[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "8343",
+      "original": "If it were Tohsaka, it'd be jam obanyaki or crazy stuff like that.",
+      "traduccion": "Si fuera Tohsaka, pediría obanyaki de mermelada o alguna locura por el estilo."
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "8344",
+      "original": "\"All right, I shall specially treat you to a red bean paste one.\"[lr]",
+      "traduccion": "\"Bien. Por esta vez, te invito a uno de pasta de frijol rojo.\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "8345",
+      "original": "\"I owe you one.\"[lr]",
+      "traduccion": "\"Te debo una.\"[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "8346",
+      "original": "If Issei climbs the mountain, I should bring him monaka, or bean jam-filled wafers...",
+      "traduccion": "Cuando Issei suba a la montaña, debería llevarle monaka, unas obleas rellenas de pasta de frijol..."
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "8347",
+      "original": "I put the obanyaki in a bag after all and head home while eating.[lr]",
+      "traduccion": "Al final guardo los obanyaki en una bolsa y vuelvo a casa comiendo por el camino.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "8348",
+      "original": "It is a wonderful down-to-earth taste that doesn't put a dent in the wallet even when buying them as souvenirs.",
+      "traduccion": "Tienen un sabor sencillo y delicioso, y ni siquiera te dejan la billetera temblando si compras para llevar."
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "8349",
+      "original": "\"That's right, Emiya. I will have you keep me company next week, too.\"[lr]",
+      "traduccion": "\"Cierto, Emiya. La próxima semana también vas a acompañarme.\"[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "8350",
+      "original": "\"Would it be taiyaki or something this time?\"[lr]",
+      "traduccion": "\"¿Esta vez serán taiyaki o algo por el estilo?\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "8351",
+      "original": "\"Mrgh, that's not bad either, but the cultural festival is the priority this time. With the knowledge of an executive committee member, I have to patiently explain what I know.[lr]",
+      "traduccion": "\"Mmm, no estaría nada mal, pero esta vez lo primero es el festival cultural. Como miembro del comité organizador, me toca explicar con paciencia lo que sé.[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "8352",
+      "original": "...Well anyway, that's from tomorrow. I shall turn a blind eye for the sake of the obanyaki today.\"",
+      "traduccion": "...Bueno, eso será a partir de mañana. Hoy haré la vista gorda por los obanyaki.\""
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "8353",
+      "original": "...Shoot, I forgot again.[lr]",
+      "traduccion": "...Maldición, otra vez me olvidé.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "8354",
+      "original": "I ended up going home with Issei like this because Mitsuzuri got mad at me in the first place.[lr]",
+      "traduccion": "Si acabé volviendo a casa con Issei es porque Mitsuzuri se enojó conmigo.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "8355",
+      "original": "\"...Man, I'm forgetful...\"[lr]",
+      "traduccion": "\"...Vaya que soy olvidadizo...\"[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "8356",
+      "original": "Especially when it comes to the cultural festival.[lr]",
+      "traduccion": "Sobre todo para las cosas del festival cultural.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "8357",
+      "original": "It's almost as if...[lr]",
+      "traduccion": "Casi parece que...[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "8358",
+      "original": "I'm intentionally trying not to think about it.",
+      "traduccion": "trato de no pensar en ello a propósito."
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "8359",
+      "original": "\"...But well, I guess it's good I remembered.[lr]",
+      "traduccion": "\"...Pero bueno, me alegra haberme acordado.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "8360",
+      "original": "I'll do my best with a fresh mindset starting tomorrow, Issei.\"[lr]",
+      "traduccion": "Desde mañana lo tomaré con otros ánimos y daré lo mejor de mí, Issei.\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "8361",
+      "original": "\"Yeah, I'm counting on you. There's a ton of things you can help out with when it comes to the cultural festival. Let's see...\"[lr]",
+      "traduccion": "\"Sí, cuento contigo. Hay un montón de cosas del festival cultural en las que puedes ayudar. A ver...\"[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "8362",
+      "original": "Issei says, as he puts three obanyakis inside my bag.",
+      "traduccion": "Issei lo dice mientras mete tres obanyaki en mi bolsa."
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "8363",
+      "original": "\"Think of this as the upfront payment.\"[lr]",
+      "traduccion": "\"Tómatelo como un adelanto.\"[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "8364",
+      "original": "\"It's not like I'm working for obanyaki.\"[lr]",
+      "traduccion": "\"Tampoco trabajo a cambio de obanyaki.\"[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "8365",
+      "original": "\"Well, it's not good to reject donations. I'm always causing you some kind of trouble after all.\"",
+      "traduccion": "\"Bueno, no está bien rechazar donaciones. Al fin y al cabo, siempre te estoy causando algún problema.\""
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "8366",
+      "original": "[chgfg time=300 storage=一成01b腕(中) textoff=0]Issei nods in agreement with himself.[lr]",
+      "traduccion": "[chgfg time=300 storage=一成01b腕(中) textoff=0]Issei asiente, conforme con su propio razonamiento.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "8367",
+      "original": "It's like it's a given that I have to help him out if Issei is struggling, or rather, it's already become a routine...[lr]",
+      "traduccion": "Parece que se da por hecho que tengo que ayudarlo si está en apuros. O más bien ya se ha vuelto costumbre...[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "8368",
+      "original": "[chgfg time=300 storage=一成01a(中) textoff=0]Well, I'm also not insensitive enough to return this right back to him.",
+      "traduccion": "[chgfg time=300 storage=一成01a(中) textoff=0]Bueno, tampoco soy tan insensible como para devolvérselos."
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "8369",
+      "original": "\"...I see, well I'll accept this as an offering then.\"[lr]",
+      "traduccion": "\"...Ya veo. Entonces los aceptaré como ofrenda.\"[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "8370",
+      "original": "\"Hahaha, the great god Emiya, huh...? That's right, [cacheimage storage=一成03a(中)][wvl][chgfg storage=一成03a(中) time=300 textoff=0]speaking of offerings and deity incarnation, do you know about this?\"[lr]",
+      "traduccion": "\"Ja, ja, ja, el gran dios Emiya, ¿eh?... Por cierto, [cacheimage storage=一成03a(中)][wvl][chgfg storage=一成03a(中) time=300 textoff=0]hablando de ofrendas y de dioses encarnados, ¿conoces esta historia?\"[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "8371",
+      "original": "Issei must want to show off his knowledge, as he begins to talk.[lr]",
+      "traduccion": "Issei debe de querer presumir de lo que sabe, porque empieza a contarla.[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "8372",
+      "original": "Of course there's no way I would know, so I shake my head.",
+      "traduccion": "Por supuesto, no tengo cómo saberlo y niego con la cabeza."
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "8373",
+      "original": "\"A long time ago, there was this dragon god in this river, and there was this ritual to placate the god in ancient times.\" [lr]",
+      "traduccion": "\"Hace mucho tiempo vivía un dios dragón en este río. En la antigüedad celebraban un rito para apaciguarlo.\" [lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "8374",
+      "original": "\"Wow, I didn't know... Were there things about the dragon gods and so on in the ritual of the fall festival?\"[lr]",
+      "traduccion": "\"Vaya, no tenía idea... ¿El rito del festival de otoño tenía algo que ver con los dioses dragón y cosas así?\"[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "8375",
+      "original": "[chgfg time=300 storage=一成01a(中) textoff=0]I go to the fall festival and the Tori no Ichi, a festival celebrating the coming of winter, at Ryudou Temple, but I've never heard of such an origin. Issei's family owns a temple, so he seems to be knowledgeable about ancient rituals.[lr]",
+      "traduccion": "[chgfg time=300 storage=一成01a(中) textoff=0]Voy al festival de otoño y al Tori no Ichi, que celebra la llegada del invierno en el templo Ryudou, pero nunca había oído nada de ese origen. Como su familia está a cargo de un templo, Issei parece saber mucho de ritos antiguos.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "8376",
+      "original": "I nod, a sponge soaking in all manner of knowledge.",
+      "traduccion": "Asiento, absorbiendo toda clase de conocimientos como una esponja."
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "8377",
+      "original": "\"No, this has nothing to do with the religious festival we have now. The story goes that a monk from Ryudou Temple once used the power of Buddhism to calm and convert the raging dragon god after three days and nights of chanting and prayer. After he passed, the people of Miyama would honor his benevolence every fall...\"[lr]",
+      "traduccion": "\"No, esto no tiene nada que ver con el festival religioso actual. Según cuentan, un monje del templo Ryudou usó el poder del budismo para apaciguar al dios dragón enfurecido y convertirlo tras tres días y tres noches de recitar sutras y rezar. Después de que murió, la gente de Miyama honraba su bondad cada otoño...\"[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "8378",
+      "original": "...Wait, I remember hearing that there have only ever been a few people with such spiritual power at the temple.[lr]",
+      "traduccion": "...Espera. Recuerdo haber oído que en el templo solo ha habido unas pocas personas con semejante poder espiritual.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "8379",
+      "original": "We don't really know what happened in the distant past. I bet lots of different traditions have been mixed up over time.",
+      "traduccion": "No sabemos bien qué pasó en un pasado tan lejano. Seguro que con el tiempo se mezclaron muchas tradiciones."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "8380",
+      "original": "\"What's wrong? Was it boring, Emiya?\"[lr]",
+      "traduccion": "\"¿Qué pasa? ¿Te aburrió, Emiya?\"[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "8381",
+      "original": "\"No, it's interesting. But... There's a dragon god in this river, huh?\"[lr]",
+      "traduccion": "\"No, es interesante. Pero... así que hay un dios dragón en este río, ¿eh?\"[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "8382",
+      "original": "I don't feel any presence even if I stare at the surface of the river.[lr]",
+      "traduccion": "Por más que miro la superficie del río, no siento ninguna presencia.[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "8383",
+      "original": "Most of all, I feel like it would be difficult for the dragon god to live in this muddy river now.",
+      "traduccion": "Sobre todo, me cuesta imaginar que un dios dragón pueda seguir viviendo en un río tan lodoso."
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "8384",
+      "original": "\"We should arrive soon...[cacheimage storage=一成02c(中)][wvl canskip=0 time=400][chgfg time=300 storage=一成02c(中) textoff=0] Hm hm, smooth red bean paste sure is good...\"[lr]",
+      "traduccion": "\"Ya casi llegamos...[cacheimage storage=一成02c(中)][wvl canskip=0 time=400][chgfg time=300 storage=一成02c(中) textoff=0] Mmm, qué rica está la pasta lisa de frijol rojo...\"[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "8385",
+      "original": "\"Are you going to give the rest as souvenirs for Mr. Reikan or Mr. Kuzuki?\"[lr]",
+      "traduccion": "\"¿Vas a llevarles los que sobran a Reikan o al profesor Kuzuki?\"[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "8386",
+      "original": "I take a peek at the leftover obanyaki inside Issei's bag.[lr]",
+      "traduccion": "Echo un vistazo a los obanyaki que quedan en la bolsa de Issei.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "8387",
+      "original": "[chgfg time=300 storage=一成03b(中) textoff=0]I have some left too, but if I split it equally by the number of people, well... On the other hand, the amount Issei has...",
+      "traduccion": "[chgfg time=300 storage=一成03b(中) textoff=0]A mí también me quedan, pero si los reparto por igual entre todos, bueno... En cambio, a Issei le quedan..."
+    }
+  ]
+}

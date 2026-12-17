@@ -1,0 +1,819 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5601,
+      "columna": "string",
+      "id": "325116",
+      "original": "I showed a vulnerability...",
+      "traduccion": "Dejé un flanco expuesto..."
+    },
+    {
+      "linea": 5602,
+      "columna": "string",
+      "id": "325117",
+      "original": "I will use this card.",
+      "traduccion": "Usaré esta carta."
+    },
+    {
+      "linea": 5603,
+      "columna": "string",
+      "id": "325118",
+      "original": "That's a good card. Allow me to borrow it.",
+      "traduccion": "Es una buena carta. Permíteme tomarla prestada."
+    },
+    {
+      "linea": 5604,
+      "columna": "string",
+      "id": "325119",
+      "original": "So we will have the feast another time...?",
+      "traduccion": "Así que dejaremos el banquete para otra ocasión..."
+    },
+    {
+      "linea": 5605,
+      "columna": "string",
+      "id": "325120",
+      "original": "Hmm. A lack of patience.",
+      "traduccion": "Mmm. Te falta paciencia."
+    },
+    {
+      "linea": 5606,
+      "columna": "string",
+      "id": "325121",
+      "original": "Here, Kariya, an energy drink!",
+      "traduccion": "¡Toma, Kariya, una bebida energética!"
+    },
+    {
+      "linea": 5607,
+      "columna": "string",
+      "id": "325122",
+      "original": "There is still a chance. Let us snatch victory from the jaws of defeat.",
+      "traduccion": "Todavía queda una oportunidad. Arranquémosle la victoria a la derrota."
+    },
+    {
+      "linea": 5608,
+      "columna": "string",
+      "id": "325123",
+      "original": "Time to corner them, Kariya.",
+      "traduccion": "Hora de acorralarlos, Kariya."
+    },
+    {
+      "linea": 5609,
+      "columna": "string",
+      "id": "325124",
+      "original": "A knight never dies unarmed. Allow me to show you the pinnacle of martial prowess.",
+      "traduccion": "Un caballero jamás muere desarmado. Permíteme mostrarte la cumbre de la destreza marcial."
+    },
+    {
+      "linea": 5610,
+      "columna": "string",
+      "id": "325125",
+      "original": "Come to think of it, there was a sale today...",
+      "traduccion": "Ahora que lo pienso, hoy había una oferta..."
+    },
+    {
+      "linea": 5611,
+      "columna": "string",
+      "id": "325126",
+      "original": "My king has come to live extravagantly since coming here...",
+      "traduccion": "Mi rey se ha dado una vida de lujos desde que llegó aquí..."
+    },
+    {
+      "linea": 5612,
+      "columna": "string",
+      "id": "325127",
+      "original": "May you screw[line len=1]ahem, apologies. Please, take your time.",
+      "traduccion": "Que te j[line len=1]ejem, disculpa. Por favor, tómate tu tiempo."
+    },
+    {
+      "linea": 5613,
+      "columna": "string",
+      "id": "325128",
+      "original": "Ahhh, pull yourself together, Kariya! Look at the real world!",
+      "traduccion": "¡Aaah, reacciona, Kariya! ¡Mira el mundo real!"
+    },
+    {
+      "linea": 5614,
+      "columna": "string",
+      "id": "325129",
+      "original": "That's the spirit! Allow me, Master!",
+      "traduccion": "¡Así se habla! ¡Permítame, Master!"
+    },
+    {
+      "linea": 5615,
+      "columna": "string",
+      "id": "325130",
+      "original": "I'm counting on you, Kayneth.",
+      "traduccion": "Cuento contigo, Kayneth."
+    },
+    {
+      "linea": 5616,
+      "columna": "string",
+      "id": "325131",
+      "original": "As the wife of Kayneth El-Melloi, I will dedicate the Holy Grail to my husband.\tIn time, that is. If I feel like it.",
+      "traduccion": "Como esposa de Kayneth El-Melloi, dedicaré el Holy Grail a mi marido.\tA su debido tiempo, claro. Si tengo ganas."
+    },
+    {
+      "linea": 5617,
+      "columna": "string",
+      "id": "325132",
+      "original": "Not bad.",
+      "traduccion": "Nada mal."
+    },
+    {
+      "linea": 5618,
+      "columna": "string",
+      "id": "325133",
+      "original": "That's the spirit, Lancer.",
+      "traduccion": "Así se habla, Lancer."
+    },
+    {
+      "linea": 5619,
+      "columna": "string",
+      "id": "325134",
+      "original": "I'll put them together.",
+      "traduccion": "Las voy a juntar."
+    },
+    {
+      "linea": 5620,
+      "columna": "string",
+      "id": "325135",
+      "original": "Even I am a lesser mage, you know.",
+      "traduccion": "Yo también soy una maga de menor rango, ¿sabes?"
+    },
+    {
+      "linea": 5621,
+      "columna": "string",
+      "id": "325136",
+      "original": "This is going well.",
+      "traduccion": "Esto va bien."
+    },
+    {
+      "linea": 5622,
+      "columna": "string",
+      "id": "325137",
+      "original": "Oh, look at that, Lancer.",
+      "traduccion": "Ah, mira eso, Lancer."
+    },
+    {
+      "linea": 5624,
+      "columna": "string",
+      "id": "325139",
+      "original": "I won't give up.",
+      "traduccion": "No me rendiré."
+    },
+    {
+      "linea": 5625,
+      "columna": "string",
+      "id": "325140",
+      "original": "Kayneth?",
+      "traduccion": "¿Kayneth?"
+    },
+    {
+      "linea": 5626,
+      "columna": "string",
+      "id": "325141",
+      "original": "Kayneth... How shameful.",
+      "traduccion": "Kayneth... Qué vergüenza."
+    },
+    {
+      "linea": 5627,
+      "columna": "string",
+      "id": "325142",
+      "original": "Don't blame yourself, Lancer.",
+      "traduccion": "No te culpes, Lancer."
+    },
+    {
+      "linea": 5628,
+      "columna": "string",
+      "id": "325143",
+      "original": "A draw?",
+      "traduccion": "¿Un empate?"
+    },
+    {
+      "linea": 5629,
+      "columna": "string",
+      "id": "325144",
+      "original": "This isn't child's play.",
+      "traduccion": "Esto no es un juego de niños."
+    },
+    {
+      "linea": 5630,
+      "columna": "string",
+      "id": "325145",
+      "original": "Ahh! So easily?",
+      "traduccion": "¡Aaah! ¿Tan fácil?"
+    },
+    {
+      "linea": 5631,
+      "columna": "string",
+      "id": "325146",
+      "original": "That's wonderful, Lancer!",
+      "traduccion": "¡Es maravilloso, Lancer!"
+    },
+    {
+      "linea": 5632,
+      "columna": "string",
+      "id": "325147",
+      "original": "As long as we win.",
+      "traduccion": "Con tal de que ganemos."
+    },
+    {
+      "linea": 5633,
+      "columna": "string",
+      "id": "325148",
+      "original": "This is the perfect chance.",
+      "traduccion": "Es la oportunidad perfecta."
+    },
+    {
+      "linea": 5634,
+      "columna": "string",
+      "id": "325149",
+      "original": "How could this happen?",
+      "traduccion": "¿Cómo pudo pasar esto?"
+    },
+    {
+      "linea": 5635,
+      "columna": "string",
+      "id": "325150",
+      "original": "It's too soon to give up.",
+      "traduccion": "Es demasiado pronto para rendirse."
+    },
+    {
+      "linea": 5636,
+      "columna": "string",
+      "id": "325151",
+      "original": "Cards... My cards...",
+      "traduccion": "Las cartas... Mis cartas..."
+    },
+    {
+      "linea": 5637,
+      "columna": "string",
+      "id": "325152",
+      "original": "Give that to me, won't you?",
+      "traduccion": "Dame eso, ¿quieres?"
+    },
+    {
+      "linea": 5638,
+      "columna": "string",
+      "id": "325153",
+      "original": "Impressive, Kayneth.\tNo wonder they call you the prodigy of the Spiritual Evocation department.",
+      "traduccion": "Impresionante, Kayneth.\tCon razón te llaman el prodigio del departamento de Evocación Espiritual."
+    },
+    {
+      "linea": 5639,
+      "columna": "string",
+      "id": "325154",
+      "original": "Kayneth, your finger.",
+      "traduccion": "Kayneth, tu dedo."
+    },
+    {
+      "linea": 5640,
+      "columna": "string",
+      "id": "325155",
+      "original": "Don't cry, Kayneth.",
+      "traduccion": "No llores, Kayneth."
+    },
+    {
+      "linea": 5641,
+      "columna": "string",
+      "id": "325156",
+      "original": "What's the meaning of this!?",
+      "traduccion": "¿¡Qué significa esto!?"
+    },
+    {
+      "linea": 5642,
+      "columna": "string",
+      "id": "325157",
+      "original": "Now, Lancer!",
+      "traduccion": "¡Ahora, Lancer!"
+    },
+    {
+      "linea": 5643,
+      "columna": "string",
+      "id": "325158",
+      "original": "Look into my eyes and play!",
+      "traduccion": "¡Mírame a los ojos y juega!"
+    },
+    {
+      "linea": 5644,
+      "columna": "string",
+      "id": "325159",
+      "original": "Lancer? Say \"ahh.\"",
+      "traduccion": "¿Lancer? Di «aaah»."
+    },
+    {
+      "linea": 5645,
+      "columna": "string",
+      "id": "325160",
+      "original": "Victory is reserved for the elegant. This is no conflict at all.",
+      "traduccion": "La victoria está reservada a los elegantes. Esto ni siquiera es una contienda."
+    },
+    {
+      "linea": 5646,
+      "columna": "string",
+      "id": "325161",
+      "original": "Yes, Your Majesty. I will extol your name with my victory.",
+      "traduccion": "Sí, Su Majestad. Enalteceré su nombre con mi victoria."
+    },
+    {
+      "linea": 5647,
+      "columna": "string",
+      "id": "325162",
+      "original": "At the end of this war...\tCan I truly open a path to the Root?",
+      "traduccion": "Al final de esta guerra...\t¿De verdad podré abrir un camino a la Root?"
+    },
+    {
+      "linea": 5648,
+      "columna": "string",
+      "id": "325163",
+      "original": "This is the Tohsaka way.",
+      "traduccion": "Así lo hacemos los Tohsaka."
+    },
+    {
+      "linea": 5649,
+      "columna": "string",
+      "id": "325164",
+      "original": "A beautiful arrangement.",
+      "traduccion": "Una disposición hermosa."
+    },
+    {
+      "linea": 5650,
+      "columna": "string",
+      "id": "325165",
+      "original": "Play a card with elegance...",
+      "traduccion": "Juega una carta con elegancia..."
+    },
+    {
+      "linea": 5651,
+      "columna": "string",
+      "id": "325166",
+      "original": "Play a card with confidence...",
+      "traduccion": "Juega una carta con confianza..."
+    },
+    {
+      "linea": 5652,
+      "columna": "string",
+      "id": "325167",
+      "original": "I've taken another step toward victory.",
+      "traduccion": "Di otro paso hacia la victoria."
+    },
+    {
+      "linea": 5654,
+      "columna": "string",
+      "id": "325169",
+      "original": "...I must keep presence of mind. No need to panic.",
+      "traduccion": "...Debo conservar la calma. No hace falta entrar en pánico."
+    },
+    {
+      "linea": 5655,
+      "columna": "string",
+      "id": "325170",
+      "original": "This will have little effect.",
+      "traduccion": "Esto surtirá poco efecto."
+    },
+    {
+      "linea": 5656,
+      "columna": "string",
+      "id": "325171",
+      "original": "How shameful...",
+      "traduccion": "Qué vergüenza..."
+    },
+    {
+      "linea": 5657,
+      "columna": "string",
+      "id": "325172",
+      "original": "This will upset the King of Heroes.",
+      "traduccion": "Esto molestará al Rey de los Héroes."
+    },
+    {
+      "linea": 5658,
+      "columna": "string",
+      "id": "325173",
+      "original": "It wasn't enough?",
+      "traduccion": "¿No fue suficiente?"
+    },
+    {
+      "linea": 5659,
+      "columna": "string",
+      "id": "325174",
+      "original": "What... How could this be!?",
+      "traduccion": "Qué... ¿¡Cómo puede ser!?"
+    },
+    {
+      "linea": 5660,
+      "columna": "string",
+      "id": "325175",
+      "original": "My confident bearing is the Tohsaka ethos.",
+      "traduccion": "Mi aplomo expresa el espíritu de los Tohsaka."
+    },
+    {
+      "linea": 5661,
+      "columna": "string",
+      "id": "325176",
+      "original": "This battle will end in our victory.",
+      "traduccion": "Esta batalla terminará con nuestra victoria."
+    },
+    {
+      "linea": 5662,
+      "columna": "string",
+      "id": "325177",
+      "original": "Of course, it's here.",
+      "traduccion": "Por supuesto, aquí está."
+    },
+    {
+      "linea": 5663,
+      "columna": "string",
+      "id": "325178",
+      "original": "There are suitable ways to win.",
+      "traduccion": "Hay maneras apropiadas de ganar."
+    },
+    {
+      "linea": 5664,
+      "columna": "string",
+      "id": "325179",
+      "original": "This cannot be... Argh!",
+      "traduccion": "Esto no puede ser... ¡Argh!"
+    },
+    {
+      "linea": 5665,
+      "columna": "string",
+      "id": "325180",
+      "original": "What is happening, Kirei!?",
+      "traduccion": "¿¡Qué está ocurriendo, Kirei!?"
+    },
+    {
+      "linea": 5666,
+      "columna": "string",
+      "id": "325181",
+      "original": "You would pick up such a thing?",
+      "traduccion": "¿Tomarías una cosa así?"
+    },
+    {
+      "linea": 5667,
+      "columna": "string",
+      "id": "325182",
+      "original": "That isn't very elegant of you.",
+      "traduccion": "Eso no es muy elegante de tu parte."
+    },
+    {
+      "linea": 5668,
+      "columna": "string",
+      "id": "325183",
+      "original": "How wretched.",
+      "traduccion": "Qué deplorable."
+    },
+    {
+      "linea": 5669,
+      "columna": "string",
+      "id": "325184",
+      "original": "I will redouble my efforts.",
+      "traduccion": "Redoblaré mis esfuerzos."
+    },
+    {
+      "linea": 5670,
+      "columna": "string",
+      "id": "325185",
+      "original": "...I will not overly concern myself with it.",
+      "traduccion": "...No me preocuparé en exceso por eso."
+    },
+    {
+      "linea": 5671,
+      "columna": "string",
+      "id": "325186",
+      "original": "Was I...caught in their trap?",
+      "traduccion": "¿Caí... en su trampa?"
+    },
+    {
+      "linea": 5672,
+      "columna": "string",
+      "id": "325187",
+      "original": "Consider this an act of grace.",
+      "traduccion": "Considéralo un acto de gracia."
+    },
+    {
+      "linea": 5673,
+      "columna": "string",
+      "id": "325188",
+      "original": "Inconceivable! I refuse to accept this outcome!",
+      "traduccion": "¡Inconcebible! ¡Me niego a aceptar este resultado!"
+    },
+    {
+      "linea": 5674,
+      "columna": "string",
+      "id": "325189",
+      "original": "You would stoop to thievery. I'm at a loss for words.",
+      "traduccion": "Te rebajarías a robar. No tengo palabras."
+    },
+    {
+      "linea": 5675,
+      "columna": "string",
+      "id": "325190",
+      "original": "Very well. I will show you the full extent of my secret technique!",
+      "traduccion": "Muy bien. ¡Te mostraré todo el alcance de mi técnica secreta!"
+    },
+    {
+      "linea": 5676,
+      "columna": "string",
+      "id": "325191",
+      "original": "This was...clumsy.",
+      "traduccion": "Esto fue... torpe."
+    },
+    {
+      "linea": 5677,
+      "columna": "string",
+      "id": "325192",
+      "original": "I don't just want to win; I seek an overwhelming victory.",
+      "traduccion": "Quiero ganar por goleada."
+    },
+    {
+      "linea": 5678,
+      "columna": "string",
+      "id": "325193",
+      "original": "You're only dragging out your disgrace.",
+      "traduccion": "Solo estás prolongando tu propia vergüenza."
+    },
+    {
+      "linea": 5679,
+      "columna": "string",
+      "id": "325194",
+      "original": "Well, I'm not impatient enough to rush you.",
+      "traduccion": "Bueno, no soy tan impaciente como para meterte prisa."
+    },
+    {
+      "linea": 5680,
+      "columna": "string",
+      "id": "325195",
+      "original": "...Perhaps it's time for a tea break.",
+      "traduccion": "...Quizá sea hora de hacer una pausa para el té."
+    },
+    {
+      "linea": 5681,
+      "columna": "string",
+      "id": "325196",
+      "original": "I am not in distress. The path to victory lies before me.",
+      "traduccion": "Estoy tranquilo. El camino a la victoria está ante mí."
+    },
+    {
+      "linea": 5682,
+      "columna": "string",
+      "id": "325197",
+      "original": "Darn it, running ahead of me!",
+      "traduccion": "¡Maldición, se me adelantó!"
+    },
+    {
+      "linea": 5683,
+      "columna": "string",
+      "id": "325198",
+      "original": "Argh, this has nothing to do with magecraft!",
+      "traduccion": "¡Argh, esto no tiene nada que ver con la magia!"
+    },
+    {
+      "linea": 5684,
+      "columna": "string",
+      "id": "325199",
+      "original": "Dammit, what kinda Holy Grail War is this!?",
+      "traduccion": "¡Caray! ¿¡Qué clase de Holy Grail War es esta!?"
+    },
+    {
+      "linea": 5685,
+      "columna": "string",
+      "id": "325200",
+      "original": "Fine, I get it!",
+      "traduccion": "¡Está bien, ya entendí!"
+    },
+    {
+      "linea": 5686,
+      "columna": "string",
+      "id": "325201",
+      "original": "I-I'm Waver Velvet! I'm gonna win this!",
+      "traduccion": "¡S-soy Waver Velvet! ¡Voy a ganar!"
+    },
+    {
+      "linea": 5687,
+      "columna": "string",
+      "id": "325202",
+      "original": "All right, I think I can...",
+      "traduccion": "Bien, creo que puedo..."
+    },
+    {
+      "linea": 5688,
+      "columna": "string",
+      "id": "325203",
+      "original": "Okay, good going!",
+      "traduccion": "¡Bien, así se hace!"
+    },
+    {
+      "linea": 5689,
+      "columna": "string",
+      "id": "325204",
+      "original": "Need to organize this.",
+      "traduccion": "Hay que ordenar esto."
+    },
+    {
+      "linea": 5690,
+      "columna": "string",
+      "id": "325205",
+      "original": "Yeah, this could work!",
+      "traduccion": "Sí, ¡podría funcionar!"
+    },
+    {
+      "linea": 5691,
+      "columna": "string",
+      "id": "325206",
+      "original": "Don't panic, be cautious...",
+      "traduccion": "Sin pánico, con cuidado..."
+    },
+    {
+      "linea": 5692,
+      "columna": "string",
+      "id": "325207",
+      "original": "Calm down, Waver.",
+      "traduccion": "Cálmate, Waver."
+    },
+    {
+      "linea": 5693,
+      "columna": "string",
+      "id": "325208",
+      "original": "Huh? Why?",
+      "traduccion": "¿Eh? ¿Por qué?"
+    },
+    {
+      "linea": 5694,
+      "columna": "string",
+      "id": "325209",
+      "original": "Aw, bollocks!",
+      "traduccion": "¡Ay, maldición!"
+    },
+    {
+      "linea": 5695,
+      "columna": "string",
+      "id": "325210",
+      "original": "Time to start over.",
+      "traduccion": "A empezar otra vez."
+    },
+    {
+      "linea": 5696,
+      "columna": "string",
+      "id": "325211",
+      "original": "I haven't lost yet.",
+      "traduccion": "Todavía no he perdido."
+    },
+    {
+      "linea": 5697,
+      "columna": "string",
+      "id": "325212",
+      "original": "Damn, that's not good.",
+      "traduccion": "Maldición, esto no va bien."
+    },
+    {
+      "linea": 5698,
+      "columna": "string",
+      "id": "325213",
+      "original": "For the love of... What am I doing!?",
+      "traduccion": "Por el amor de... ¿¡Qué estoy haciendo!?"
+    },
+    {
+      "linea": 5699,
+      "columna": "string",
+      "id": "325214",
+      "original": "Ahaha, we did it, Rider!",
+      "traduccion": "¡Ja, ja, lo logramos, Rider!"
+    },
+    {
+      "linea": 5701,
+      "columna": "string",
+      "id": "325216",
+      "original": "Nice!",
+      "traduccion": "¡Genial!"
+    },
+    {
+      "linea": 5702,
+      "columna": "string",
+      "id": "325217",
+      "original": "Don't take that, you jerk!",
+      "traduccion": "¡No tomes esa, idiota!"
+    },
+    {
+      "linea": 5704,
+      "columna": "string",
+      "id": "325219",
+      "original": "Hmph. I didn't need that anyway.",
+      "traduccion": "Hum. De todos modos no la necesitaba."
+    },
+    {
+      "linea": 5705,
+      "columna": "string",
+      "id": "325220",
+      "original": "Oh fine, take it.",
+      "traduccion": "Ah, está bien. Tómala."
+    },
+    {
+      "linea": 5706,
+      "columna": "string",
+      "id": "325221",
+      "original": "Can't believe I'm acting like him.",
+      "traduccion": "No puedo creer que me esté portando como él."
+    },
+    {
+      "linea": 5707,
+      "columna": "string",
+      "id": "325222",
+      "original": "Tch, of all the...",
+      "traduccion": "Tsk, de todas las..."
+    },
+    {
+      "linea": 5708,
+      "columna": "string",
+      "id": "325223",
+      "original": "All right, I'll take it!",
+      "traduccion": "¡Muy bien, me la llevo!"
+    },
+    {
+      "linea": 5709,
+      "columna": "string",
+      "id": "325224",
+      "original": "You know what to do, Rider!",
+      "traduccion": "¡Ya sabes qué hacer, Rider!"
+    },
+    {
+      "linea": 5710,
+      "columna": "string",
+      "id": "325225",
+      "original": "Stop laughing and grab it!",
+      "traduccion": "¡Deja de reírte y tómala!"
+    },
+    {
+      "linea": 5711,
+      "columna": "string",
+      "id": "325226",
+      "original": "Crap, back to square one.",
+      "traduccion": "Maldición, otra vez desde el principio."
+    },
+    {
+      "linea": 5712,
+      "columna": "string",
+      "id": "325227",
+      "original": "Oh, COME ON!",
+      "traduccion": "¡Ay, VAMOS!"
+    },
+    {
+      "linea": 5713,
+      "columna": "string",
+      "id": "325228",
+      "original": "Do you admit defeat!?",
+      "traduccion": "¿¡Admites la derrota!?"
+    },
+    {
+      "linea": 5714,
+      "columna": "string",
+      "id": "325229",
+      "original": "How's this!?",
+      "traduccion": "¿¡Qué tal esto!?"
+    },
+    {
+      "linea": 5715,
+      "columna": "string",
+      "id": "325230",
+      "original": "I won't let up!",
+      "traduccion": "¡No voy a aflojar!"
+    },
+    {
+      "linea": 5716,
+      "columna": "string",
+      "id": "325231",
+      "original": "Hey, don't steal our stuff!",
+      "traduccion": "¡Oye, no nos robes lo nuestro!"
+    },
+    {
+      "linea": 5717,
+      "columna": "string",
+      "id": "325232",
+      "original": "W-whoa! Rider!",
+      "traduccion": "¡V-vaya! ¡Rider!"
+    },
+    {
+      "linea": 5718,
+      "columna": "string",
+      "id": "325233",
+      "original": "Hurry up and DO SOMETHING, RIDER!",
+      "traduccion": "¡Date prisa y HAZ ALGO, RIDER!"
+    },
+    {
+      "linea": 5719,
+      "columna": "string",
+      "id": "325234",
+      "original": "Let's go!",
+      "traduccion": "¡Vamos!"
+    },
+    {
+      "linea": 5720,
+      "columna": "string",
+      "id": "325235",
+      "original": "Dammit! Now I'll take care of this!",
+      "traduccion": "¡Maldición! ¡Ahora me hago cargo yo!"
+    }
+  ]
+}

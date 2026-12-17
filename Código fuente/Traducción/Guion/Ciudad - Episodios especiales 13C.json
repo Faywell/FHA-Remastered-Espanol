@@ -1,0 +1,511 @@
+{
+  "sha256_origen": "74489a46cd036effca6543be980cf9d31580a766917ed0eb60a1df7227960b74",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/228p63us5mt0ib64rlcbdj9mbg.epk",
+  "entradas": [
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "40668",
+      "original": "...But, I can finally calm down.[lr]",
+      "traduccion": "...Pero por fin puedo tranquilizarme.[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "40669",
+      "original": "I bet Tohsaka would get mad if I said it's just a fever, but even then, I'm glad it's not some worse illness or injury...",
+      "traduccion": "Seguro que Tohsaka se enojaría si dijera que solo tiene fiebre, pero aun así me alegra que no tenga una lesión ni una enfermedad más grave..."
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "40670",
+      "original": "\"...Emiya? Look at you being all motherly...\"[play storage=bgm133.ogg][lr]",
+      "traduccion": "\"...¿Emiya? Mírate, cuidándome como una mamá...\".[play storage=bgm133.ogg][lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "40671",
+      "original": "\"Well, I'm glad. I was worried that you might've been attacked by someone until just now.\"[lr]",
+      "traduccion": "\"Bueno, me deja más tranquilo. Hasta hace un momento temía que alguien te hubiera atacado\".[lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "40672",
+      "original": "\"I was fine this morning... [cacheimage storage=凛私服12a頬(近)][wvl][chgfg time=300 storage=凛私服12a頬(近) textoff=0]If I gather my spirit, even I[line len=2]\"",
+      "traduccion": "\"Esta mañana estaba bien... [cacheimage storage=凛私服12a頬(近)][wvl][chgfg time=300 storage=凛私服12a頬(近) textoff=0]Si me armo de valor, hasta yo[line len=2]\""
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "40673",
+      "original": "Tohsaka tries to get up for the third time.[lr]",
+      "traduccion": "Tohsaka intenta levantarse por tercera vez.[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "40674",
+      "original": "She's just like a sick person insisting stubbornly that she's fine.",
+      "traduccion": "Parece una enferma que insiste tercamente en que está bien."
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "40675",
+      "original": "\"What's up with that hunched back? You have a cold, right, Tohsaka?[lr]",
+      "traduccion": "\"¿A qué viene esa postura encorvada? Estás resfriada, ¿verdad, Tohsaka?[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "40676",
+      "original": "Come on, let's cancel our date today.\"[wm canskip=0][lr]",
+      "traduccion": "Vamos, cancelemos la cita de hoy\".[wm canskip=0][lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "40677",
+      "original": "\"But...I can't cancel like this when you invited me.\"",
+      "traduccion": "\"Pero... No puedo cancelarla así después de que me invitaste\"."
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "40678",
+      "original": "\"Don't worry about that.[lr]",
+      "traduccion": "\"No te preocupes por eso.[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "40679",
+      "original": "Instead, I'll nurse you today so you won't have to push yourself. That's fine, right?\"",
+      "traduccion": "Hoy te cuidaré para que no tengas que esforzarte. ¿Te parece bien?\""
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "40680",
+      "original": "Tohsaka is sick, and my plans also depend on her.[lr]",
+      "traduccion": "Tohsaka está enferma y mis planes también dependen de ella.[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "40681",
+      "original": "Tohsaka is so stubborn that she might do something reckless at this rate, so it'd be better for me to be by her side.",
+      "traduccion": "Es tan terca que, a este paso, podría hacer alguna imprudencia. Mejor me quedo a su lado."
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "40682",
+      "original": "\"Okay. I'll relax for today, so you...\"[lr]",
+      "traduccion": "\"Bien. Hoy descansaré, así que tú...\".[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "40683",
+      "original": "\"Got it. You can't walk, right? I'll take you to your bedroom.\"[lr]",
+      "traduccion": "\"Entendido. No puedes caminar, ¿verdad? Te llevo a tu cuarto\".[lr]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "40684",
+      "original": "I put my hand in between the sofa and Tohsaka's body.[lr]",
+      "traduccion": "Meto la mano entre el sofá y el cuerpo de Tohsaka.[lr]"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "40685",
+      "original": "Just like that time at school, I pick her up.[rep textoff=0 fliplr=0 tops=66 storages=凛私服10c(近) time=100 flipudr=0 lefts=155 indexes=1000]",
+      "traduccion": "La levanto como aquella vez en la escuela.[rep textoff=0 fliplr=0 tops=66 storages=凛私服10c(近) time=100 flipudr=0 lefts=155 indexes=1000]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "40686",
+      "original": "\"W-w-[wvl][shock vmax=20 time=400 count=-4]what are you doing, Shirou!?\"[lr]",
+      "traduccion": "\"¿¡Q-q-[wvl][shock vmax=20 time=400 count=-4]qué haces, Shirou!?\"[lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "40687",
+      "original": "\"I'm carrying you. This isn't the first time or anything.\"",
+      "traduccion": "\"Te llevo en brazos. Tampoco es la primera vez\"."
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "40688",
+      "original": "Before, it was at school and in front of everyone... Thinking back to it, I did something quite embarrassing.[lr]",
+      "traduccion": "La otra vez fue en la escuela, delante de todos... Ahora que lo pienso, fue bastante vergonzoso.[lr]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "40689",
+      "original": "[shock vmax=25 time=800 count=-3]Compared to that, it's Tohsaka's house where there's no one watching. This is nothing...though I guess I am taking her to her bedroom.",
+      "traduccion": "[shock vmax=25 time=800 count=-3]En comparación, aquí estamos en casa de Tohsaka y nadie mira. Esto no es nada... aunque supongo que la estoy llevando a su dormitorio."
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "40690",
+      "original": "\"...Mrgh.\"[lr]",
+      "traduccion": "\"...Mmm\".[lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "40692",
+      "original": "I'm like a groom carrying the bride.",
+      "traduccion": "Parecemos un novio que carga a la novia en brazos."
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "40693",
+      "original": "\"You won't get anything from me even if you make that face, Emiya.\"[lr]",
+      "traduccion": "\"No vas a conseguir nada de mí con esa cara, Emiya\".[lr]"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "40694",
+      "original": "\"No kidding.\"[lr]",
+      "traduccion": "\"Ya lo sé\".[lr]"
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "40695",
+      "original": "I carry Tohsaka, being careful of my surroundings.[lr]",
+      "traduccion": "Cargo a Tohsaka, con cuidado de no golpear nada a mi alrededor.[lr]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "40696",
+      "original": "[chgfg time=300 storage=凛私服11a頬(近) textoff=0]She must be worried, as she wraps her arms around my neck.[lr]",
+      "traduccion": "[chgfg time=300 storage=凛私服11a頬(近) textoff=0]Debe de estar preocupada, porque me rodea el cuello con los brazos.[lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "40697",
+      "original": "...Tohsaka's flushed face from her fever makes her look embarrassed, which also makes me nervous.",
+      "traduccion": "...Con la cara roja por la fiebre, Tohsaka parece avergonzada, y eso también me pone nervioso."
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "40698",
+      "original": "\"Are you okay, Tohsaka?\"[lr]",
+      "traduccion": "\"¿Estás bien, Tohsaka?\"[lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "40699",
+      "original": "\"Mm...\"",
+      "traduccion": "\"Mmm...\"."
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "40700",
+      "original": "[clfg textoff=0 time=400 pos=all][se storage=se288.wav][shock vmax=25 time=900 count=3]I gently lay her down.[lr]",
+      "traduccion": "[clfg textoff=0 time=400 pos=all][se storage=se288.wav][shock vmax=25 time=900 count=3]La recuesto con cuidado.[lr]"
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "40701",
+      "original": "I also take her shoes off and line them up at the foot of the bed.[lr]",
+      "traduccion": "También le quito los zapatos y los dejo juntos a los pies de la cama.[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "40702",
+      "original": "[splinemove opacity=85 layer=base nospline=1 time=2500 path=(301,300,2.000)(735,300,2.000) storage=i凛の寝室 accel=-1.7]She has her shoes on in the house...as expected from a Western-style house...but putting that all aside...[wsplinemove canskip=0]",
+      "traduccion": "[splinemove opacity=85 layer=base nospline=1 time=2500 path=(301,300,2.000)(735,300,2.000) storage=i凛の寝室 accel=-1.7]Llevaba zapatos dentro de casa... Era de esperarse en una casa de estilo occidental. Pero, dejando eso de lado...[wsplinemove canskip=0]"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "40703",
+      "original": "\"Do you want to sleep here for a while? I think that'll be better if you're not feeling well.\"[lr]",
+      "traduccion": "\"¿Quieres dormir aquí un rato? Creo que será lo mejor si te sientes mal\".[lr]"
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "40704",
+      "original": "\"...I'll get better right away...if I lie down for a bit...\"[lr]",
+      "traduccion": "\"...Me recuperaré enseguida... si me acuesto un rato...\".[lr]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "40705",
+      "original": "\"Is it, um, because of the Magic Crest again?\"",
+      "traduccion": "\"¿Es, eh, por el Magic Crest otra vez?\""
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "40706",
+      "original": "She said that was the cause when she fainted at school, but she seems quite different today.[lr]",
+      "traduccion": "Dijo que fue por eso cuando se desmayó en la escuela, pero hoy se la ve bastante distinta.[lr]"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "40707",
+      "original": "It must not only be because of her Crest.",
+      "traduccion": "No puede ser solo por su Crest."
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "40708",
+      "original": "\"This time, I'm just genuinely not feeling well... I would think I would be able to manage if it was that.\"[lr]",
+      "traduccion": "\"Esta vez sí me siento mal de verdad... Si fuera por eso, creo que podría manejarlo\".[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "40709",
+      "original": "\"You must be tired from returning to Japan... A lot of things happened since you got back, too.\"",
+      "traduccion": "\"Debes estar cansada por el regreso a Japón... Además, han pasado muchas cosas desde que volviste\"."
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "40710",
+      "original": "\"Ugh... How pathetic of me to faint in front of you twice.\"[lr]",
+      "traduccion": "\"Uf... Qué patética. Dos veces que me desmayo delante de ti\".[lr]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "40711",
+      "original": "\"It's a blessing in disguise. I'm glad that it was me.\"[lr]",
+      "traduccion": "\"Míralo por el lado bueno. Me alegra haber sido yo\".[lr]"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "40712",
+      "original": "\"...Meaning?\"[lr]",
+      "traduccion": "\"...¿Qué quieres decir?\"[lr]"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "40713",
+      "original": "\"If it were Sakura or Saber, they would be worried to death.\"",
+      "traduccion": "\"Si te hubieran visto Sakura o Saber, se habrían muerto de preocupación\"."
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "40714",
+      "original": "They wouldn't faint from surprise themselves, but it would still get them super worried.[lr]",
+      "traduccion": "Del susto no se desmayarían ellas también, pero se preocuparían un montón.[lr]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "40715",
+      "original": "Tohsaka agrees weakly, with a bitter smile.",
+      "traduccion": "Tohsaka asiente débilmente con una sonrisa amarga."
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "40716",
+      "original": "\"If I fainted in front of Ryudou, he might even finish me off.\"[lr]",
+      "traduccion": "\"Si me desmayara delante de Ryudou, igual hasta me remata\".[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "40717",
+      "original": "\"That's rude. Issei would actually nurse you.\"[lr]",
+      "traduccion": "\"Qué grosera. Issei sí te cuidaría\".[lr]"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "40718",
+      "original": "\"He might also chant a sutra. Well, I don't want to reveal such a blunder in front of Shinji.\"",
+      "traduccion": "\"Quizá también recitaría un sutra. En fin, tampoco quiero hacer el ridículo delante de Shinji\"."
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "40719",
+      "original": "She's acting strong, yet there's no strength in her voice after all.[lr]",
+      "traduccion": "Se hace la fuerte, pero no le queda energía en la voz.[lr]"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "40720",
+      "original": "Even just by talking like this, I feel like she's forcing herself to unnecessarily consume energy.",
+      "traduccion": "Hasta al hablar así siento que se está obligando a gastar fuerzas de más."
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "40721",
+      "original": "\"...You should be sleeping, Tohsaka.\"[lr]",
+      "traduccion": "\"...Deberías dormir, Tohsaka\".[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "40722",
+      "original": "\"I don't need you to tell me that... Emiya, [cacheimage storage=凛私服08b頬(中)][wvl canskip=false time=400][chgfg time=300 storage=凛私服08b頬(中) textoff=0]um...\"[lr]",
+      "traduccion": "\"No hace falta que me lo digas... Emiya, [cacheimage storage=凛私服08b頬(中)][wvl canskip=false time=400][chgfg time=300 storage=凛私服08b頬(中) textoff=0]eh...\".[lr]"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "40723",
+      "original": "Huh?[lr]",
+      "traduccion": "¿Eh?[lr]"
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "40724",
+      "original": "[chgfg time=300 storage=凛私服11a頬(中) textoff=0]Well, even if she looks at me with such a red face…[l][br]Tohsaka is still wearing her regular clothes in bed... I see. If she's going to sleep, she has to change.",
+      "traduccion": "[chgfg time=300 storage=凛私服11a頬(中) textoff=0]Bueno, aunque me mire con la cara tan roja…[l][br]Tohsaka sigue en la cama con la ropa de calle... Ah, claro. Si va a dormir, tiene que cambiarse."
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "40725",
+      "original": "\"...Should I help you change?\"[lr]",
+      "traduccion": "\"...¿Quieres que te ayude a cambiarte?\"[lr]"
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "40726",
+      "original": "[chgfg time=300 storage=凛私服10c(中) textoff=0]Helping the weakened Tohsaka change.[fg left=94 textoff=0 opacity=0 mono=1 color=0x00e70a0f index=3000 top=99 time=120 storage=凛私服10a頬(中)][lr]",
+      "traduccion": "[chgfg time=300 storage=凛私服10c(中) textoff=0]Ayudar a Tohsaka a cambiarse cuando está tan débil.[fg left=94 textoff=0 opacity=0 mono=1 color=0x00e70a0f index=3000 top=99 time=120 storage=凛私服10a頬(中)][lr]"
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "40727",
+      "original": "[movefg opacity=187 mono=1 color=0xbbe70a0f left=94 top=99 time=2000 accel=0 storage=凛私服10a頬(中) textoff=0][movefg opacity=0 left=94 top=99 time=2000 accel=0 storage=凛私服10c(中) textoff=0]Even if she's like this, taking her clothes off and changing her is too stimulating. On top of that, Tohsaka can't resist, and it's bad how her being that hot makes her even more appealing...[wm canskip=0][wm canskip=0]",
+      "traduccion": "[movefg opacity=187 mono=1 color=0xbbe70a0f left=94 top=99 time=2000 accel=0 storage=凛私服10a頬(中) textoff=0][movefg opacity=0 left=94 top=99 time=2000 accel=0 storage=凛私服10c(中) textoff=0]Incluso en este estado, quitarle la ropa y cambiarla me altera demasiado. Encima no tiene fuerzas para resistirse, y es un problema que con tanto calor me parezca aún más atractiva...[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "40728",
+      "original": "\"Wha...[wvl][shock vmax=10 time=400 count=-3]What are you thinking of, Shirou?\"[lr]",
+      "traduccion": "\"Qué...[wvl][shock vmax=10 time=400 count=-3]¿Qué estás pensando, Shirou?\"[lr]"
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "40729",
+      "original": "\"Y-yeah, it needs to be a girl for this sort of thing, so I need to call Sakura or someone.\"[lr]",
+      "traduccion": "\"S-sí, para esto hace falta una chica. Tengo que llamar a Sakura o a alguien\".[lr]"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "40731",
+      "original": "She suddenly falls silent.[lr]",
+      "traduccion": "Se queda callada de golpe.[lr]"
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "40732",
+      "original": "Sakura is her little sister, so she should be able to rely on her at least at times like this.",
+      "traduccion": "Sakura es su hermana menor. Al menos en momentos así debería poder contar con ella."
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "40733",
+      "original": "\"...It's okay, you don't have to call Sakura.[lr]",
+      "traduccion": "\"...Está bien, no tienes que llamar a Sakura.[lr]"
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "40734",
+      "original": "I'll just change and wipe off my sweat.\"[lr]",
+      "traduccion": "Me cambiaré y me secaré el sudor\".[lr]"
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "40735",
+      "original": "\"That's good... [wvl][shock vmax=15 time=400 count=-3]No, it's not good, ugh, either way, I shouldn't be here.\"",
+      "traduccion": "\"Está bien... [wvl][shock vmax=15 time=400 count=-3]No, no está bien. Uf, como sea, no debería estar aquí\"."
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "40736",
+      "original": "There's no way it's okay for me to watch Tohsaka changing.[lr]",
+      "traduccion": "De ninguna manera está bien que vea a Tohsaka cambiarse.[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "40737",
+      "original": "When I stand from my chair frantically, I make a list in my head of what I need to nurse Tohsaka.",
+      "traduccion": "Me levanto de la silla de golpe y repaso mentalmente qué me hace falta para cuidarla."
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "40738",
+      "original": "\"I-I'll go down and get some ice and a jug.\"[lr]",
+      "traduccion": "\"B-bajaré por hielo y una jarra\".[lr]"
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "40739",
+      "original": "\"...Yeah, the ice pillow is in the top drawer.\"",
+      "traduccion": "\"...Sí, la bolsa de hielo está en el primer cajón\"."
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "40740",
+      "original": "[clfg time=300 rule=シャッター左から pos=all textoff=0]I open the drawer just as I'm told and grab the rubber ice pillow.[lr]",
+      "traduccion": "[clfg time=300 rule=シャッター左から pos=all textoff=0]Abro el cajón que me indica y saco la bolsa de goma.[lr]"
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "40741",
+      "original": "Now I just hope that Tohsaka finishes getting ready while I put ice into this.[lr]",
+      "traduccion": "Ahora solo espero que Tohsaka termine de cambiarse mientras la lleno de hielo.[lr]"
+    }
+  ]
+}

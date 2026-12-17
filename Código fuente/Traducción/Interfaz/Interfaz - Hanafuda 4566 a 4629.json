@@ -1,0 +1,455 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4566,
+      "columna": "string",
+      "id": "324079",
+      "original": "感じ、よくないです",
+      "traduccion": "No me da buena espina."
+    },
+    {
+      "linea": 4567,
+      "columna": "string",
+      "id": "324080",
+      "original": "チャンス、チャンスよセイバー！",
+      "traduccion": "¡Una oportunidad, Saber! ¡Aprovéchala!"
+    },
+    {
+      "linea": 4568,
+      "columna": "string",
+      "id": "324081",
+      "original": "ランサー、仕留めて！",
+      "traduccion": "¡Lancer, remátalo!"
+    },
+    {
+      "linea": 4569,
+      "columna": "string",
+      "id": "324082",
+      "original": "さっすがアーチャーさん、目ざとい！",
+      "traduccion": "¡Como siempre, Archer-san, no se te escapa nada!"
+    },
+    {
+      "linea": 4570,
+      "columna": "string",
+      "id": "324083",
+      "original": "酔っ払い、禁止ですよ",
+      "traduccion": "Aquí no se permiten borrachos."
+    },
+    {
+      "linea": 4571,
+      "columna": "string",
+      "id": "324084",
+      "original": "隠し持っていたのね……！",
+      "traduccion": "¡Así que lo tenías escondido...!"
+    },
+    {
+      "linea": 4572,
+      "columna": "string",
+      "id": "324085",
+      "original": "ありがとう、セイバー",
+      "traduccion": "Gracias, Saber."
+    },
+    {
+      "linea": 4573,
+      "columna": "string",
+      "id": "324086",
+      "original": "おつかれさま、ランサー",
+      "traduccion": "Buen trabajo, Lancer."
+    },
+    {
+      "linea": 4574,
+      "columna": "string",
+      "id": "324087",
+      "original": "えーと……アーチャーさんには、別にないです",
+      "traduccion": "Este... Para ti no hay nada en especial, Archer-san."
+    },
+    {
+      "linea": 4575,
+      "columna": "string",
+      "id": "324088",
+      "original": "う、うん、そのつもり……！",
+      "traduccion": "¡S-sí, eso pensaba hacer...!"
+    },
+    {
+      "linea": 4576,
+      "columna": "string",
+      "id": "324089",
+      "original": "だ、大丈夫、セイバー？",
+      "traduccion": "¿E-estás bien, Saber?"
+    },
+    {
+      "linea": 4577,
+      "columna": "string",
+      "id": "324090",
+      "original": "ランサー、はい、軟膏あげる！",
+      "traduccion": "¡Lancer, toma este ungüento!"
+    },
+    {
+      "linea": 4578,
+      "columna": "string",
+      "id": "324091",
+      "original": "あ、はい……ありがとうございます",
+      "traduccion": "Ah, sí... Muchas gracias."
+    },
+    {
+      "linea": 4579,
+      "columna": "string",
+      "id": "324092",
+      "original": "ああー！　ずるーい！",
+      "traduccion": "¡Aaah! ¡Eso es trampa!"
+    },
+    {
+      "linea": 4580,
+      "columna": "string",
+      "id": "324093",
+      "original": "もうちょっと、いける！",
+      "traduccion": "¡Aún puedo un poco más!"
+    },
+    {
+      "linea": 4581,
+      "columna": "string",
+      "id": "324094",
+      "original": "休憩中ですか？",
+      "traduccion": "¿Estás descansando?"
+    },
+    {
+      "linea": 4582,
+      "columna": "string",
+      "id": "324095",
+      "original": "…………もしもーし？",
+      "traduccion": "............¿Hola?"
+    },
+    {
+      "linea": 4583,
+      "columna": "string",
+      "id": "324096",
+      "original": "長考してる……すごいの、くるかな？",
+      "traduccion": "Se lo está pensando mucho... ¿Tendrá algo increíble preparado?"
+    },
+    {
+      "linea": 4584,
+      "columna": "string",
+      "id": "324097",
+      "original": "セイバー、戸締まりしてくれた？",
+      "traduccion": "Saber, ¿cerraste bien la puerta?"
+    },
+    {
+      "linea": 4585,
+      "columna": "string",
+      "id": "324098",
+      "original": "だ、だいじょうぶ、まかせて！",
+      "traduccion": "¡T-tranquila, déjamelo a mí!"
+    },
+    {
+      "linea": 4586,
+      "columna": "string",
+      "id": "324099",
+      "original": "この程度じゃ終われないのっ！",
+      "traduccion": "¡No puedo dejarlo así!"
+    },
+    {
+      "linea": 4587,
+      "columna": "string",
+      "id": "324100",
+      "original": "ａａａａａａａａａａ！",
+      "traduccion": "¡Aaaaaaaaaa!"
+    },
+    {
+      "linea": 4588,
+      "columna": "string",
+      "id": "324101",
+      "original": "ウォォオオオオオオ―――！",
+      "traduccion": "¡Woooooooh!"
+    },
+    {
+      "linea": 4589,
+      "columna": "string",
+      "id": "324102",
+      "original": "ウオゥ",
+      "traduccion": "¡Uoh!"
+    },
+    {
+      "linea": 4590,
+      "columna": "string",
+      "id": "324103",
+      "original": "アアーーーーーサァアアアアアアアアーーー！",
+      "traduccion": "¡Aaaaaaarthuuuuur!"
+    },
+    {
+      "linea": 4591,
+      "columna": "string",
+      "id": "324104",
+      "original": "アア……サア？",
+      "traduccion": "Ah... ¿Arthur?"
+    },
+    {
+      "linea": 4592,
+      "columna": "string",
+      "id": "324105",
+      "original": "クオオオオオオオオ！",
+      "traduccion": "¡Gwooooooo!"
+    },
+    {
+      "linea": 4593,
+      "columna": "string",
+      "id": "324106",
+      "original": "クオオオオオオオオオ―――！",
+      "traduccion": "¡Gwoooooooooo!"
+    },
+    {
+      "linea": 4594,
+      "columna": "string",
+      "id": "324107",
+      "original": "アアサアアアアアアア！",
+      "traduccion": "¡Arthuuuuur!"
+    },
+    {
+      "linea": 4595,
+      "columna": "string",
+      "id": "324108",
+      "original": "ウォォオオオオオ！",
+      "traduccion": "¡Wooooooh!"
+    },
+    {
+      "linea": 4596,
+      "columna": "string",
+      "id": "324109",
+      "original": "グォオオオオオオオオーーーーー！",
+      "traduccion": "¡Graaaaaaah!"
+    },
+    {
+      "linea": 4597,
+      "columna": "string",
+      "id": "324110",
+      "original": "カァァァリィィィィィヤァァァァァ！",
+      "traduccion": "¡Kaaariiiiyaaaa!"
+    },
+    {
+      "linea": 4598,
+      "columna": "string",
+      "id": "324111",
+      "original": "アアァサァァアアアアア！",
+      "traduccion": "¡Aaarthuuuuur!"
+    },
+    {
+      "linea": 4599,
+      "columna": "string",
+      "id": "324112",
+      "original": "オォオオオオオオーーーーー！",
+      "traduccion": "¡Oooooooooh!"
+    },
+    {
+      "linea": 4600,
+      "columna": "string",
+      "id": "324113",
+      "original": "オォォオオオナァァァアアアーーーー！",
+      "traduccion": "¡Oooooonaaaa!"
+    },
+    {
+      "linea": 4601,
+      "columna": "string",
+      "id": "324114",
+      "original": "クオオオオオオオーーーーー！",
+      "traduccion": "¡Gwooooooooh!"
+    },
+    {
+      "linea": 4602,
+      "columna": "string",
+      "id": "324115",
+      "original": "運の悪い人たち……",
+      "traduccion": "Qué mala suerte tienen..."
+    },
+    {
+      "linea": 4603,
+      "columna": "string",
+      "id": "324116",
+      "original": "みなごろしの　じかん　だぜ",
+      "traduccion": "Llegó la hora de matarlos a todos."
+    },
+    {
+      "linea": 4604,
+      "columna": "string",
+      "id": "324117",
+      "original": "愛歌、まじめにやって",
+      "traduccion": "Manaka, tómatelo en serio."
+    },
+    {
+      "linea": 4605,
+      "columna": "string",
+      "id": "324118",
+      "original": "一役、一殺",
+      "traduccion": "Una combinación, una muerte."
+    },
+    {
+      "linea": 4606,
+      "columna": "string",
+      "id": "324119",
+      "original": "いっぱいあるね",
+      "traduccion": "Hay un montón."
+    },
+    {
+      "linea": 4607,
+      "columna": "string",
+      "id": "324120",
+      "original": "……ゲット、です",
+      "traduccion": "...Ya es mía."
+    },
+    {
+      "linea": 4608,
+      "columna": "string",
+      "id": "324121",
+      "original": "愛歌のコトは気にしないで",
+      "traduccion": "No le hagas caso a Manaka."
+    },
+    {
+      "linea": 4609,
+      "columna": "string",
+      "id": "324122",
+      "original": "人生、こんなものだし",
+      "traduccion": "Así es la vida."
+    },
+    {
+      "linea": 4610,
+      "columna": "string",
+      "id": "324123",
+      "original": "……イラッときます",
+      "traduccion": "...Esto me está irritando."
+    },
+    {
+      "linea": 4611,
+      "columna": "string",
+      "id": "324124",
+      "original": "どっちもヘタレています",
+      "traduccion": "Los dos están acobardados."
+    },
+    {
+      "linea": 4612,
+      "columna": "string",
+      "id": "324125",
+      "original": "ヘタレ極まってます",
+      "traduccion": "La cobardía en su máxima expresión."
+    },
+    {
+      "linea": 4613,
+      "columna": "string",
+      "id": "324126",
+      "original": "て、手加減してあげたの",
+      "traduccion": "T-te dejé ganar."
+    },
+    {
+      "linea": 4614,
+      "columna": "string",
+      "id": "324127",
+      "original": "もはや風前の灯火ですね",
+      "traduccion": "Ya penden de un hilo."
+    },
+    {
+      "linea": 4615,
+      "columna": "string",
+      "id": "324128",
+      "original": "ダブルゲット、です",
+      "traduccion": "Me llevo dos."
+    },
+    {
+      "linea": 4616,
+      "columna": "string",
+      "id": "324129",
+      "original": "失礼、いただきます",
+      "traduccion": "Con permiso, me la llevo."
+    },
+    {
+      "linea": 4617,
+      "columna": "string",
+      "id": "324130",
+      "original": "……許せません",
+      "traduccion": "...No te lo perdono."
+    },
+    {
+      "linea": 4618,
+      "columna": "string",
+      "id": "324131",
+      "original": "……超☆許せません……",
+      "traduccion": "...No te lo perdono por nada del mundo..."
+    },
+    {
+      "linea": 4619,
+      "columna": "string",
+      "id": "324132",
+      "original": "……アナタの頭がハゲマスように……",
+      "traduccion": "...Ojalá te quedes sin pelo..."
+    },
+    {
+      "linea": 4620,
+      "columna": "string",
+      "id": "324133",
+      "original": "ようやく出しましたね",
+      "traduccion": "Por fin la jugaste."
+    },
+    {
+      "linea": 4621,
+      "columna": "string",
+      "id": "324134",
+      "original": "……酔っぱらい、嫌いだし……",
+      "traduccion": "...No soporto a los borrachos..."
+    },
+    {
+      "linea": 4622,
+      "columna": "string",
+      "id": "324135",
+      "original": "隠し預金は　死のかおり",
+      "traduccion": "Los ahorros secretos huelen a muerte."
+    },
+    {
+      "linea": 4623,
+      "columna": "string",
+      "id": "324136",
+      "original": "くらえ　漢字攻撃",
+      "traduccion": "¡Recibe mi ataque de kanji!"
+    },
+    {
+      "linea": 4624,
+      "columna": "string",
+      "id": "324137",
+      "original": "そういうゲームじゃないわ、愛歌",
+      "traduccion": "El juego no va de eso, Manaka."
+    },
+    {
+      "linea": 4625,
+      "columna": "string",
+      "id": "324138",
+      "original": "……そうだったんだ……",
+      "traduccion": "...Conque era así..."
+    },
+    {
+      "linea": 4626,
+      "columna": "string",
+      "id": "324139",
+      "original": "愛歌の触手はまだ甘いわ",
+      "traduccion": "Los tentáculos de Manaka todavía son flojos."
+    },
+    {
+      "linea": 4627,
+      "columna": "string",
+      "id": "324140",
+      "original": "……痛いのには、慣れてます……",
+      "traduccion": "...Ya estoy acostumbrada al dolor..."
+    },
+    {
+      "linea": 4628,
+      "columna": "string",
+      "id": "324141",
+      "original": "……スケール大きすぎです……",
+      "traduccion": "...Esto se sale de toda proporción..."
+    },
+    {
+      "linea": 4629,
+      "columna": "string",
+      "id": "324142",
+      "original": "……シット",
+      "traduccion": "...Mierda."
+    }
+  ]
+}

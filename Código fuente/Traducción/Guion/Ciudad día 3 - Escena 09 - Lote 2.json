@@ -1,0 +1,63 @@
+{
+  "sha256_origen": "d171fd60b95a5e25d010519a792421ae68b1de9fb0cc031b3a073ef82841d369",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5l28b0m187svrpn8ki207vnsgk.epk",
+  "entradas": [
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "15522",
+      "original": "\"Illya, hold on. Um, what does that mean?\"[lr]",
+      "traduccion": "\"Illya, espera. Eh... ¿qué significa eso?\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "15523",
+      "original": "\"It's a secret. [cacheimage storage=イリヤ06f(中)][wvl][chgfg time=300 storage=イリヤ06f(中) textoff=0]Oh, this one's cute too [humming] I think I'd enjoy bullying you in this form [humming]\"[lr]",
+      "traduccion": "\"Es un secreto. [cacheimage storage=イリヤ06f(中)][wvl][chgfg time=300 storage=イリヤ06f(中) textoff=0]Ah, este también es lindo. [humming] Creo que me divertiría molestándote con este cuerpo. [humming]\"[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "15524",
+      "original": "[clfg textoff=0 rule=シャッター左から time=300 pos=all]She happily looks at other stuffed toys.",
+      "traduccion": "[clfg textoff=0 rule=シャッター左から time=300 pos=all]Sigue mirando otros peluches muy contenta."
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "15525",
+      "original": "\"...Maybe I should run away.\"[lr]",
+      "traduccion": "\"...Tal vez debería salir corriendo.\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "15526",
+      "original": "I'm resenting myself for murmuring that I can't leave Illya earlier.[lr]",
+      "traduccion": "Ahora me arrepiento de haber dicho entre dientes que no podía dejar a Illya sola.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "15527",
+      "original": "N-No, it's gotta be a joke![lr]",
+      "traduccion": "¡N-no, seguro que es una broma![lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "15528",
+      "original": "...Umm, just in case, maybe I'll splurge on desserts on the way back home and butter Illya up, hahaha...",
+      "traduccion": "...Eh, por si acaso, tal vez compre unos postres de camino a casa para ganarme a Illya, ja, ja, ja..."
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "915485",
+      "original": "\"Hmm, which one should I get?\"[r]",
+      "traduccion": "\"Mmm, ¿cuál me llevo?\"[r]"
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "sha256_origen": "92d6c37aed432bd718c8ae35e823ef170644e85f4d10fea35626e715e5b0175f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/51d2gshgsj9fob9qrdhpo25u6f.epk",
+  "entradas": [
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "44251",
+      "original": "\"But don't worry! I'll always be lurking in your heart!\"",
+      "traduccion": "\"¡Pero no te preocupes! ¡Siempre estaré al acecho en tu corazón!\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "44252",
+      "original": "\"Chant this when you're in trouble: [font bold=1]TAIGA MUST DIE! TAIGA MUST DIE![rf][lr]",
+      "traduccion": "\"Cuando estés en problemas, recita esto: [font bold=1]¡TAIGA DEBE MORIR! ¡TAIGA DEBE MORIR![rf][lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "44253",
+      "original": "[se storage=se137.wav][movefg textoff=0 opacity=35 left=7 top=27 time=2000 accel=0 layer=0]Okay, said my piece! Buh-bye!\"[wm canskip=0]",
+      "traduccion": "[se storage=se137.wav][movefg textoff=0 opacity=35 left=7 top=27 time=2000 accel=0 layer=0]¡Listo, ya dije lo que tenía que decir! ¡Chao!\"[wm canskip=0]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "44254",
+      "original": "\"Huh? [l][hfchance layer=0][say storage=HSTRE1_TIG_0290 _name=藤ねえ]Why am I not disappearing?\"",
+      "traduccion": "\"¿Eh? [l][hfchance layer=0][say storage=HSTRE1_TIG_0290 _name=藤ねえ]¿Por qué no desaparezco?\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "44255",
+      "original": "\"You don't disappear. That's your Servant class, Taiga.\"",
+      "traduccion": "\"Tú no desapareces. Así es tu clase de Servant, Taiga.\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "44256",
+      "original": "\"Unlike other Servants, you can't disappear until the Master who summoned you says so.\"",
+      "traduccion": "\"A diferencia de otros Servants, no puedes desaparecer hasta que la Master que te invocó te lo ordene.\""
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "44257",
+      "original": "\"S-[wvs][hfstamp layer=0][say storage=HSTRE1_TIG_0320 _name=藤ねえ]say what!? I've never heard of a class like that! What class [font italic=true]am[font italic=false] I, anyway!?\"",
+      "traduccion": "\"¿C-[wvs][hfstamp layer=0][say storage=HSTRE1_TIG_0320 _name=藤ねえ]cómo dices? ¡Jamás oí hablar de una clase así! ¿Qué clase [font italic=true]soy[font italic=false], para empezar?\""
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "44258",
+      "original": "\"You're a Servant, obviously.\"",
+      "traduccion": "\"Eres una Servant, claro.\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "44259",
+      "original": "\"I know that already! [l][hfangry layer=0][say storage=HSTRE1_TIG_0350 _name=藤ねえ]But there's supposed to be some super cool title that comes with it, like Saber, Believer or Prisoner!\"",
+      "traduccion": "\"¡Eso ya lo sé! [l][hfangry layer=0][say storage=HSTRE1_TIG_0350 _name=藤ねえ]Pero se supone que lleva algún título genial, como Saber, Believer o Prisoner.\""
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "44260",
+      "original": "\"It's like I just said.[lr]",
+      "traduccion": "\"Te lo acabo de decir.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "44261",
+      "original": "Taiga, your class is literally Servant.\"",
+      "traduccion": "Taiga, tu clase se llama literalmente Servant.\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "44262",
+      "original": "\"Once you've chosen your Master, you have to serve her for life. You're a [font italic=true]Servant[font italic=false] Servant.\"",
+      "traduccion": "\"Una vez que eliges a tu Master, tienes que servirle de por vida. Eres una Servant de clase [font italic=true]Servant[font italic=false].\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "44263",
+      "original": "\"Guagh! What is this, a bad joke!?[lr]",
+      "traduccion": "\"¡Guaaj! ¿Esto es una broma de mal gusto?[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "44264",
+      "original": "[hfchance layer=0]What kind of Heroic Spirit is a slave!?\"",
+      "traduccion": "[hfchance layer=0]¿Qué clase de Espíritu Heroico termina de esclavo?\""
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "44265",
+      "original": "\"Who knows? Maybe humanity gets enslaved in the future and starts a mass emancipation movement.\" ",
+      "traduccion": "\"¿Quién sabe? Quizá en el futuro esclavicen a la humanidad y surja un movimiento de emancipación masivo.\" "
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "44266",
+      "original": "\"Urgh... Now that you mention it, I think I remember something.\"",
+      "traduccion": "\"Urgh... Ahora que lo dices, creo que recuerdo algo.\""
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "44267",
+      "original": "\"Me, standing against a grand army of heroines covering the horizon as far as the eye can see. Facing them, the Sub-Character Resistance.\"",
+      "traduccion": "\"Yo, frente a un enorme ejército de heroínas que cubría el horizonte hasta donde alcanzaba la vista. Del otro lado, la Resistencia de Personajes Secundarios.\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "44268",
+      "original": "\"And then I got carried away and smashed both sides to smithereens.\"",
+      "traduccion": "\"Y entonces me dejé llevar e hice pedazos a los dos bandos.\""
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "44269",
+      "original": "\"Do you believe me now?[lr]",
+      "traduccion": "\"¿Me crees ahora?[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "44270",
+      "original": "Then behave yourself and stick with me a little longer.\"",
+      "traduccion": "Pues pórtate bien y quédate conmigo un poco más.\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "44271",
+      "original": "\"The Holy Grail War is over, but there will be another. For now, let's go track down the scattered stars.\"",
+      "traduccion": "\"La Holy Grail War terminó, pero habrá otra. Por ahora, vamos a buscar las estrellas dispersas.\""
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "44272",
+      "original": "\"Uh, how long exactly is 'a little longer,' my lady?\"",
+      "traduccion": "\"Eh... ¿Cuánto es «un poco más» exactamente, mi señora?\""
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "44273",
+      "original": "\"A hundred years, for starters. Until the next war begins.\"",
+      "traduccion": "\"Cien años, para empezar. Hasta que comience la próxima guerra.\""
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "44274",
+      "original": "\"That's crazy long! Practically two lifetimes! Nothing 'little' about it at all!\"",
+      "traduccion": "\"¡Es una eternidad! ¡Casi dos vidas enteras! ¿Qué tiene eso de «poco»?\""
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "44275",
+      "original": "\"No, I'm sure it'll go by in a flash. We'll never get bored as long as we have each other.\"",
+      "traduccion": "\"Ya verás que pasan volando. Mientras estemos juntas, nunca nos vamos a aburrir.\""
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "44276",
+      "original": "\"Besides, you said I could be your apprentice, remember? [l][hfchance layer=1][say storage=HSTRE1_BIR_0280 _name=ブルマイリヤ]I'm going to take you up on that.\"[skip_next_tag len=2][l][br]",
+      "traduccion": "\"Además, dijiste que podía ser tu aprendiz, ¿recuerdas? [l][hfchance layer=1][say storage=HSTRE1_BIR_0280 _name=ブルマイリヤ]Voy a aceptar tu oferta.\"[skip_next_tag len=2][l][br]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "44277",
+      "original": "\"Ehhh... [l][hfsigh layer=0][say storage=HSTRE1_TIG_0460 _name=藤ねえ]Can't argue with that.\"",
+      "traduccion": "\"Ehhh... [l][hfsigh layer=0][say storage=HSTRE1_TIG_0460 _name=藤ねえ]Eso sí que no te lo puedo discutir.\""
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "44278",
+      "original": "\"Fine, I'm with you 'til the end of the line!\"",
+      "traduccion": "\"¡Está bien! ¡Te acompaño hasta el final!\""
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "44279",
+      "original": "\"It's kinda weird for my first apprentice to be my first Master, but I'm sure it'll work out!\"",
+      "traduccion": "\"Es un poco raro que mi primera aprendiz sea también mi primera Master, ¡pero seguro que funciona!\""
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "44280",
+      "original": "\"That's the Taiga I know!\"",
+      "traduccion": "\"¡Esa es la Taiga que conozco!\""
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "44281",
+      "original": "\"Then let's head for the Atlantic, first. The next war will be a global voyage spanning the seven seas!\"",
+      "traduccion": "\"Entonces iremos primero al Atlántico. ¡La próxima guerra será un viaje alrededor del mundo por los siete mares!\""
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "44282",
+      "original": "\"What!? That's wild. I gotta get myself a swimsuit!\"",
+      "traduccion": "\"¿¡Qué!? ¡Eso es una locura! ¡Tengo que conseguir un traje de baño!\""
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "44283",
+      "original": "\"It got scrapped for dev time, but I was totally supposed to have a pool event!\"",
+      "traduccion": "\"¡Se suponía que iba a tener una escena en la piscina, pero la cortaron por falta de tiempo!\""
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "44284",
+      "original": "\"Check it out! [l][hfchance layer=0][say storage=HSTRE1_TIG_0530 _name=藤ねえ]My bewitching tiger-striped diving suit!\"",
+      "traduccion": "\"¡Mira esto! [l][hfchance layer=0][say storage=HSTRE1_TIG_0530 _name=藤ねえ]¡Mi seductor traje de buceo a rayas de tigre!\""
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "44285",
+      "original": "\"Wooow. [l][hfwww layer=1][say storage=HSTRE1_BIR_0330 _name=ブルマイリヤ]Incredible.[lr]",
+      "traduccion": "\"Guau. [l][hfwww layer=1][say storage=HSTRE1_BIR_0330 _name=ブルマイリヤ]Increíble.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "44286",
+      "original": "It's too bad the game never had any sprites of it to show off.\"[fg textoff=0 left=610 index=3000 top=572 time=400 storage=hf_notice2]",
+      "traduccion": "Lástima que nunca hicieron un sprite para mostrarlo en el juego.\"[fg textoff=0 left=610 index=3000 top=572 time=400 storage=hf_notice2]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "44287",
+      "original": "\"Ahaha, figures! If they had time to draw my swimsuit, then they probably would've added some more scenes with Rider instead!\"",
+      "traduccion": "\"¡Ja, ja! ¡Era de esperarse! Si les hubiera dado tiempo de dibujar mi traje de baño, ¡seguro habrían hecho unas cuantas escenas más con Rider!\""
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "44288",
+      "original": "\"Dammit! Just you watch![lr]",
+      "traduccion": "\"¡Maldita sea! ¡Ya verán![lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "44289",
+      "original": "We'll take over the world on our terms!\"",
+      "traduccion": "¡Conquistaremos el mundo a nuestra manera!\""
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "44290",
+      "original": "\"That's the spirit, Master![lr]",
+      "traduccion": "\"¡Así se habla, Master![lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "44291",
+      "original": "The battle's only just begun!\"[nolr][p]",
+      "traduccion": "¡La batalla apenas comienza!\"[nolr][p]"
+    }
+  ]
+}

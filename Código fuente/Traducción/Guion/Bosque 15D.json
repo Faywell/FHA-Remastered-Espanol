@@ -1,0 +1,462 @@
+{
+  "sha256_origen": "46d39cb8f06f79021801a6561f6a5b73f5a81db4e717976daf7f22666a26bc7d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3nti3r3srrg1ufsmtps4lc01ag.epk",
+  "entradas": [
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "19079",
+      "original": "\"Um, you too, Senpai... It's my first time seeing you dressed up so formally.\"",
+      "traduccion": "\"Eh, tú también te ves bien, Senpai... Es la primera vez que te veo vestido con tanta elegancia.\""
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "19080",
+      "original": "\"R-really? ...Yeah, it is, huh?[lr]",
+      "traduccion": "\"¿D-de verdad? ...Sí, es la primera vez, ¿no?[lr]"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "19081",
+      "original": "I don't even own a suit.\"[lr]",
+      "traduccion": "Ni siquiera tengo un traje.\"[lr]"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "19082",
+      "original": "I slightly regret not having cared about that until now.[lr]",
+      "traduccion": "Me arrepiento un poco de que hasta ahora me haya dado igual.[lr]"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "19083",
+      "original": "Sakura even [font italic=true]smells[font italic=false] different.[lr]",
+      "traduccion": "Hasta el [font italic=true]aroma[font italic=false] de Sakura es distinto.[lr]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "19084",
+      "original": "I get a whiff and notice she's wearing a different perfume than usual.",
+      "traduccion": "Al acercarme, noto que lleva otro perfume."
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "19085",
+      "original": "\"This doesn't suit me at all. Tohsaka would laugh if she saw this.\"[lr]",
+      "traduccion": "\"Esto no va nada conmigo. Tohsaka se reiría si me viera.\"[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "19086",
+      "original": "\"That's not true. Knowing my sister, she'd probably freeze up instead.[lr]",
+      "traduccion": "\"No es verdad. Conociendo a mi hermana, seguro que se quedaría congelada.[lr]"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "19087",
+      "original": "...Umm. Th-that's how I feel right now, too.[lr]",
+      "traduccion": "...Eh. A-así me siento yo ahora mismo.[lr]"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "19088",
+      "original": "I'm really happy to see you, Senpai.\"",
+      "traduccion": "Me alegra mucho verte, Senpai.\""
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "19089",
+      "original": "Sakura blushes and looks down.[lr]",
+      "traduccion": "Sakura se sonroja y baja la mirada.[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "19090",
+      "original": "\"Why are you so happy, Sakura?\"[lr]",
+      "traduccion": "\"¿Por qué estás tan contenta, Sakura?\"[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "19091",
+      "original": "I'm the one who's happy.",
+      "traduccion": "Aquí el feliz soy yo."
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "19092",
+      "original": "\"Well... Um, I was thinking you look like a prince on a white horse.[lr]",
+      "traduccion": "\"Bueno... Eh, estaba pensando que pareces un príncipe en un caballo blanco.[lr]"
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "19093",
+      "original": "I've always dreamed of having a man in a tuxedo come to greet me.\"",
+      "traduccion": "Siempre soñé con que un hombre de esmoquin saliera a recibirme.\""
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "19094",
+      "original": "Sakura nervously extends her arm.[lr]",
+      "traduccion": "Sakura extiende el brazo con nerviosismo.[lr]"
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "19095",
+      "original": "Her silk-gloved fingers try to touch my arm.",
+      "traduccion": "Sus dedos cubiertos por guantes de seda intentan tocar mi brazo."
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "19096",
+      "original": "\"Um... May I take your arm, Senpai?\"[lr]",
+      "traduccion": "\"Eh... ¿Puedo tomarte del brazo, Senpai?\"[lr]"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "19097",
+      "original": "\"Of course. Wow, we're actually doing this...\"[cacheimage storage=fd20][wvs][fg textoff=0 opacity=0 left=-37 index=2000 top=0 time=200 storage=fd20][lr]",
+      "traduccion": "\"Claro. Vaya, de verdad estamos haciendo esto...\"[cacheimage storage=fd20][wvs][fg textoff=0 opacity=0 left=-37 index=2000 top=0 time=200 storage=fd20][lr]"
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "19098",
+      "original": "Sakura walks arm-in-arm with me.[lr]",
+      "traduccion": "Sakura camina del brazo conmigo.[lr]"
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "19099",
+      "original": "Being with Sakura in a dress in the middle of the hall of the Einzbern Castle is almost like...",
+      "traduccion": "Estar con Sakura en vestido de gala en medio del vestíbulo del castillo de los Einzbern es casi como..."
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "19100",
+      "original": "\"I can't believe we're doing this in Japan.\"[lr]",
+      "traduccion": "\"No puedo creer que estemos haciendo esto en Japón.\"[lr]"
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "19101",
+      "original": "\"Yes, it's like a fairy tale.[lr]",
+      "traduccion": "\"Sí, parece un cuento de hadas.[lr]"
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "19102",
+      "original": "I thought that it would be lovely to go to a ball in a beautiful castle ever since I was little.\"[lr]",
+      "traduccion": "Desde niña pensaba que sería maravilloso ir a un baile en un castillo precioso.\"[lr]"
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "19103",
+      "original": "\"A fairy tale, huh? We have a real witch here, too.\"",
+      "traduccion": "\"Un cuento de hadas, ¿eh? Hasta tenemos una bruja de verdad.\""
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "19104",
+      "original": "\"Heh, so Rin is the evil witch who bullies you two, and I'm the good witch who supports you two.\"[lr]",
+      "traduccion": "\"Je. Entonces Rin es la bruja mala que los molesta y yo soy la bruja buena que los ayuda.\"[lr]"
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "19105",
+      "original": "Illya says proudly.[lr]",
+      "traduccion": "Illya lo dice con orgullo.[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "19106",
+      "original": "Being a step behind Sakura, I escort her down the stairs.[lr]",
+      "traduccion": "A un paso por detrás, acompaño a Sakura escaleras abajo.[lr]"
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "19107",
+      "original": "The hem of her dress slightly brushes the floor.",
+      "traduccion": "El borde del vestido roza suavemente el suelo."
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "19108",
+      "original": "\"Hmm... I was a bit worried, but you two look good together, if I say so myself. [cacheimage storage=イリヤ01f(遠)][wvl][chgfg time=300 storage=イリヤ01f(遠) textoff=0]Pure and innocent.\"[lr]",
+      "traduccion": "\"Mmm... Estaba un poco preocupada, pero, si me permiten decirlo, se ven bien juntos. [cacheimage storage=イリヤ01f(遠)][wvl][chgfg time=300 storage=イリヤ01f(遠) textoff=0]Puros e inocentes.\"[lr]"
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "19109",
+      "original": "\"Oh... Thank you, Illya.\"",
+      "traduccion": "\"Ah... Gracias, Illya.\""
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "19110",
+      "original": "\"Sorry for having you arrange everything.\"[lr]",
+      "traduccion": "\"Perdón por hacerte organizar todo.\"[lr]"
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "19111",
+      "original": "\"Yes, yes, you can tell me all that later.[lr]",
+      "traduccion": "\"Sí, sí, pueden decírmelo después.[lr]"
+    },
+    {
+      "linea": 224,
+      "columna": "text",
+      "id": "19112",
+      "original": "Dinner is ready, so come this way.\"",
+      "traduccion": "La cena está lista. Vengan por aquí.\""
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "19113",
+      "original": "Illya bows gracefully like a mistress and beckons us forward.[lr]",
+      "traduccion": "Illya hace una reverencia elegante, como corresponde a la dueña del castillo, y nos indica que la sigamos.[lr]"
+    },
+    {
+      "linea": 226,
+      "columna": "text",
+      "id": "19114",
+      "original": "Sakura's been linking arms with me the whole time.[lr]",
+      "traduccion": "Sakura no me ha soltado el brazo en todo este tiempo.[lr]"
+    },
+    {
+      "linea": 227,
+      "columna": "text",
+      "id": "19115",
+      "original": "I'm nervous, but I can feel Sakura's heart beating faster than me through my arm. Now's not the time to get flustered.",
+      "traduccion": "Estoy nervioso, pero a través del brazo siento que el corazón de Sakura late más rápido que el mío. No es momento de perder la compostura."
+    },
+    {
+      "linea": 228,
+      "columna": "text",
+      "id": "19116",
+      "original": "The table is set with all the plateware and utensils you can imagine.[lr]",
+      "traduccion": "La mesa está puesta con toda la vajilla y los cubiertos que uno pueda imaginar.[lr]"
+    },
+    {
+      "linea": 229,
+      "columna": "text",
+      "id": "19117",
+      "original": "Illya takes the seat of honor in the back, while Sakura and I sit across from each other. This would make quite a sight if we had enough visitors to fill the table.",
+      "traduccion": "Illya se sienta en el lugar de honor al fondo. Sakura y yo nos sentamos uno frente al otro. Sería todo un espectáculo si hubiera invitados para llenar la mesa."
+    },
+    {
+      "linea": 230,
+      "columna": "text",
+      "id": "19118",
+      "original": "\"...Okay.\"[lr]",
+      "traduccion": "\"...Bien.\"[lr]"
+    },
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "19119",
+      "original": "Then, Sella and Leys work diligently to serve us.[lr]",
+      "traduccion": "Entonces Sella y Leys se esmeran en servirnos.[lr]"
+    },
+    {
+      "linea": 232,
+      "columna": "text",
+      "id": "19120",
+      "original": "I can't relax, thinking that what is about to start is a formal dinner.",
+      "traduccion": "No consigo relajarme pensando que está a punto de empezar una cena formal."
+    },
+    {
+      "linea": 233,
+      "columna": "text",
+      "id": "19121",
+      "original": "When I look over, Sakura who is in front of me also seems restless.",
+      "traduccion": "Cuando miro al frente, Sakura parece tan inquieta como yo."
+    },
+    {
+      "linea": 234,
+      "columna": "text",
+      "id": "19122",
+      "original": "\"...Ahaha. I can't relax at all, Senpai.\"[lr]",
+      "traduccion": "\"...Ja, ja, ja. No consigo relajarme, Senpai.\"[lr]"
+    },
+    {
+      "linea": 235,
+      "columna": "text",
+      "id": "19123",
+      "original": "\"...Me neither. I should've had someone teach me table etiquette for times like this.\"",
+      "traduccion": "\"...Yo tampoco. Debería haberle pedido a alguien que me enseñara modales en la mesa para ocasiones así.\""
+    },
+    {
+      "linea": 236,
+      "columna": "text",
+      "id": "19124",
+      "original": "\"It's fine. I won't tell you to balance green peas on the back of the fork or peel an orange with a fork and knife.\"[lr]",
+      "traduccion": "\"No pasa nada. No les voy a pedir que sostengan arvejas en el dorso del tenedor ni que pelen una naranja con cuchillo y tenedor.\"[lr]"
+    },
+    {
+      "linea": 237,
+      "columna": "text",
+      "id": "19125",
+      "original": "Illya chuckles and picks up her glass.[lr]",
+      "traduccion": "Illya se ríe por lo bajo y toma su copa.[lr]"
+    },
+    {
+      "linea": 238,
+      "columna": "text",
+      "id": "19126",
+      "original": "Leys and Sella pour a cold beverage into our glasses.[se storage=se561.wav]",
+      "traduccion": "Leys y Sella nos sirven una bebida fría en las copas.[se storage=se561.wav]"
+    },
+    {
+      "linea": 239,
+      "columna": "text",
+      "id": "19127",
+      "original": "\"Now, thank you for coming to my dinner party today. [cacheimage storage=イリヤ06e(中)][wvl][chgfg storage=イリヤ06e(中) pos=l time=300 textoff=0]Shirou, Sakura.[lr]",
+      "traduccion": "\"Bueno, gracias por venir hoy a mi cena. [cacheimage storage=イリヤ06e(中)][wvl][chgfg storage=イリヤ06e(中) pos=l time=300 textoff=0]Shirou, Sakura.[lr]"
+    },
+    {
+      "linea": 240,
+      "columna": "text",
+      "id": "19128",
+      "original": "You both look great in the clothes I picked for you.\"[lr]",
+      "traduccion": "A los dos les queda de maravilla la ropa que elegí.\"[lr]"
+    },
+    {
+      "linea": 241,
+      "columna": "text",
+      "id": "19129",
+      "original": "\"I'm honored.\"",
+      "traduccion": "\"Es un honor.\""
+    },
+    {
+      "linea": 242,
+      "columna": "text",
+      "id": "19130",
+      "original": "\"I can't entertain you two properly today, but please make yourselves feel at home.[lr]",
+      "traduccion": "\"Hoy no puedo atenderlos como es debido, pero siéntanse como en casa.[lr]"
+    },
+    {
+      "linea": 243,
+      "columna": "text",
+      "id": "19131",
+      "original": "Okay, you're next, Shirou.\"",
+      "traduccion": "Bien, ahora te toca a ti, Shirou.\""
+    },
+    {
+      "linea": 244,
+      "columna": "text",
+      "id": "19132",
+      "original": "Like a card game, it becomes my turn.[lr]",
+      "traduccion": "Como si estuviéramos jugando a las cartas, me toca el turno.[lr]"
+    },
+    {
+      "linea": 245,
+      "columna": "text",
+      "id": "19133",
+      "original": "...Huh? Does the guest of honor in places like this have to make some speech before their meal?",
+      "traduccion": "...¿Eh? ¿En lugares así el invitado de honor tiene que dar algún discurso antes de comer?"
+    },
+    {
+      "linea": 246,
+      "columna": "text",
+      "id": "19134",
+      "original": "\"Oh...well...\"[lr]",
+      "traduccion": "\"Ah... bueno...\"[lr]"
+    },
+    {
+      "linea": 247,
+      "columna": "text",
+      "id": "19135",
+      "original": "My mind goes blank.[lr]",
+      "traduccion": "Me quedo en blanco.[lr]"
+    },
+    {
+      "linea": 248,
+      "columna": "text",
+      "id": "19136",
+      "original": "I pick up the glass first and try swirling the white liquid for no reason.",
+      "traduccion": "Lo primero que hago es levantar la copa y girar el líquido blanco sin motivo."
+    },
+    {
+      "linea": 249,
+      "columna": "text",
+      "id": "19137",
+      "original": "\"Um...thank you for granting my unreasonable request and preparing such a fine venue.[lr]",
+      "traduccion": "\"Eh... gracias por aceptar mi petición tan desconsiderada y preparar un lugar tan bonito.[lr]"
+    },
+    {
+      "linea": 250,
+      "columna": "text",
+      "id": "19138",
+      "original": "I want to thank you properly, and are you also, um, enjoying this, Sakura?\"[lr]",
+      "traduccion": "Quiero agradecértelo como se merece. Y tú, Sakura, eh... ¿estás disfrutando de esto?\"[lr]"
+    },
+    {
+      "linea": 251,
+      "columna": "text",
+      "id": "19139",
+      "original": "I can't think of anything more than this.",
+      "traduccion": "No se me ocurre nada más."
+    },
+    {
+      "linea": 252,
+      "columna": "text",
+      "id": "19140",
+      "original": "\"Oh... Yes, I am! This dress is beautiful, [cacheimage storage=桜fd特殊03j頬(中)][wvl][chgfg time=200 storage=桜fd特殊03j頬(中) textoff=0]Senpai looks handsome, and this castle and dinner are splendid. For me, it's too...[cacheimage storage=桜fd特殊03k(中)][wvl canskip=false time=400][chgfg time=300 storage=桜fd特殊03k(中) textoff=0]um...\"",
+      "traduccion": "\"Ah... ¡Sí, mucho! El vestido es hermoso, [cacheimage storage=桜fd特殊03j頬(中)][wvl][chgfg time=200 storage=桜fd特殊03j頬(中) textoff=0]Senpai se ve muy guapo y tanto el castillo como la cena son espléndidos. Para mí es demasiado...[cacheimage storage=桜fd特殊03k(中)][wvl canskip=false time=400][chgfg time=300 storage=桜fd特殊03k(中) textoff=0]eh...\""
+    },
+    {
+      "linea": 253,
+      "columna": "text",
+      "id": "19141",
+      "original": "\"...Mm, [wvl canskip=0 time=400]ah, [wvl canskip=0 time=200]I shouldn't cry, even if it's because I'm happy... [wm canskip=0][wm canskip=0][cacheimage storage=桜fd特殊03d頬(近)][wvl][chgfg time=500 storage=桜fd特殊03d頬(近)]Thank you, Senpai, Illya.[lr]",
+      "traduccion": "\"...Mmm, [wvl canskip=0 time=400]ah, [wvl canskip=0 time=200]no debería llorar, aunque sea de alegría... [wm canskip=0][wm canskip=0][cacheimage storage=桜fd特殊03d頬(近)][wvl][chgfg time=500 storage=桜fd特殊03d頬(近)]Gracias, Senpai, Illya.[lr]"
+    },
+    {
+      "linea": 254,
+      "columna": "text",
+      "id": "19142",
+      "original": "I'm very happy to be here.\"[lr]",
+      "traduccion": "Estoy muy feliz de estar aquí.\"[lr]"
+    },
+    {
+      "linea": 255,
+      "columna": "text",
+      "id": "19143",
+      "original": "\"Thank you, Sakura. This is all I can do to help, but I'm glad that you're happy.[lr]",
+      "traduccion": "\"Gracias a ti, Sakura. Es todo lo que puedo hacer para ayudar, pero me alegra que estés feliz.[lr]"
+    }
+  ]
+}

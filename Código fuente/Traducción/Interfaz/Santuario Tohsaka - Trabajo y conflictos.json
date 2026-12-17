@@ -1,0 +1,322 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1556,
+      "columna": "string",
+      "id": "150455",
+      "original": "Employee: Lucky if water is involved",
+      "traduccion": "Empleo: Suerte en asuntos relacionados con el agua"
+    },
+    {
+      "linea": 1557,
+      "columna": "string",
+      "id": "150456",
+      "original": "Employee: Lucky if earth is involved",
+      "traduccion": "Empleo: Suerte en asuntos relacionados con la tierra"
+    },
+    {
+      "linea": 1558,
+      "columna": "string",
+      "id": "150457",
+      "original": "Work: Unlucky to shove it on others",
+      "traduccion": "Trabajo: Pasarles la carga a otros trae mala suerte"
+    },
+    {
+      "linea": 1559,
+      "columna": "string",
+      "id": "150458",
+      "original": "Work: Avoid procrastination",
+      "traduccion": "Trabajo: No dejes las cosas para después"
+    },
+    {
+      "linea": 1560,
+      "columna": "string",
+      "id": "150459",
+      "original": "Work: Be cautious early on",
+      "traduccion": "Trabajo: Actúa con cautela al principio"
+    },
+    {
+      "linea": 1561,
+      "columna": "string",
+      "id": "150460",
+      "original": "Work: Learn from mistakes",
+      "traduccion": "Trabajo: Aprende de tus errores"
+    },
+    {
+      "linea": 1562,
+      "columna": "string",
+      "id": "150461",
+      "original": "Work: Let shame motivate you",
+      "traduccion": "Trabajo: Deja que la vergüenza te motive"
+    },
+    {
+      "linea": 1563,
+      "columna": "string",
+      "id": "150462",
+      "original": "Work: Believe in yourself",
+      "traduccion": "Trabajo: Cree en ti"
+    },
+    {
+      "linea": 1564,
+      "columna": "string",
+      "id": "150463",
+      "original": "Work: Count on people around you",
+      "traduccion": "Trabajo: Cuenta con quienes te rodean"
+    },
+    {
+      "linea": 1565,
+      "columna": "string",
+      "id": "150464",
+      "original": "Work: Take your time",
+      "traduccion": "Trabajo: Tómate tu tiempo"
+    },
+    {
+      "linea": 1566,
+      "columna": "string",
+      "id": "150465",
+      "original": "Work: Look a few months ahead",
+      "traduccion": "Trabajo: Piensa con unos meses de anticipación"
+    },
+    {
+      "linea": 1567,
+      "columna": "string",
+      "id": "150466",
+      "original": "Work: No good no matter what",
+      "traduccion": "Trabajo: Saldrá mal hagas lo que hagas"
+    },
+    {
+      "linea": 1568,
+      "columna": "string",
+      "id": "150467",
+      "original": "Work: Taking any work is lucky",
+      "traduccion": "Trabajo: Aceptar cualquier encargo trae suerte"
+    },
+    {
+      "linea": 1569,
+      "columna": "string",
+      "id": "150468",
+      "original": "Work: No procrastination allowed",
+      "traduccion": "Trabajo: Prohibido dejar las cosas para después"
+    },
+    {
+      "linea": 1570,
+      "columna": "string",
+      "id": "150469",
+      "original": "Work: Picking up interrupted work is lucky",
+      "traduccion": "Trabajo: Retomar lo que dejaste a medias trae suerte"
+    },
+    {
+      "linea": 1571,
+      "columna": "string",
+      "id": "150470",
+      "original": "Work: Don't trust easily",
+      "traduccion": "Trabajo: No confíes tan fácilmente"
+    },
+    {
+      "linea": 1572,
+      "columna": "string",
+      "id": "150471",
+      "original": "Work: Great strides once you have rapport",
+      "traduccion": "Trabajo: Avanzarás mucho cuando haya confianza"
+    },
+    {
+      "linea": 1573,
+      "columna": "string",
+      "id": "150472",
+      "original": "Work: Only your failures stand out",
+      "traduccion": "Trabajo: Solo se notarán tus errores"
+    },
+    {
+      "linea": 1574,
+      "columna": "string",
+      "id": "150473",
+      "original": "Work: Won't go well",
+      "traduccion": "Trabajo: No saldrá bien"
+    },
+    {
+      "linea": 1575,
+      "columna": "string",
+      "id": "150474",
+      "original": "Work: Seek consensus, not persuasion",
+      "traduccion": "Trabajo: Busca el consenso"
+    },
+    {
+      "linea": 1576,
+      "columna": "string",
+      "id": "150475",
+      "original": "Work: Be a coordinator",
+      "traduccion": "Trabajo: Coordina al equipo"
+    },
+    {
+      "linea": 1577,
+      "columna": "string",
+      "id": "150476",
+      "original": "Work: Take it easy",
+      "traduccion": "Trabajo: Tómatelo con calma"
+    },
+    {
+      "linea": 1578,
+      "columna": "string",
+      "id": "150477",
+      "original": "Work: Bold behavior is unlucky",
+      "traduccion": "Trabajo: Actuar con audacia trae mala suerte"
+    },
+    {
+      "linea": 1579,
+      "columna": "string",
+      "id": "150478",
+      "original": "Work: Thoughtfulness is crucial",
+      "traduccion": "Trabajo: Es fundamental ser considerado"
+    },
+    {
+      "linea": 1580,
+      "columna": "string",
+      "id": "150479",
+      "original": "Work: Understand other people",
+      "traduccion": "Trabajo: Comprende a los demás"
+    },
+    {
+      "linea": 1581,
+      "columna": "string",
+      "id": "150480",
+      "original": "Work: Organize your environment",
+      "traduccion": "Trabajo: Pon orden a tu alrededor"
+    },
+    {
+      "linea": 1582,
+      "columna": "string",
+      "id": "150481",
+      "original": "Work: Getting close is lucky",
+      "traduccion": "Trabajo: Acercarte a los demás trae suerte"
+    },
+    {
+      "linea": 1583,
+      "columna": "string",
+      "id": "150482",
+      "original": "Work: Morning greetings are lucky",
+      "traduccion": "Trabajo: Dar los buenos días trae suerte"
+    },
+    {
+      "linea": 1584,
+      "columna": "string",
+      "id": "150483",
+      "original": "Work: Always be kind",
+      "traduccion": "Trabajo: Sé amable siempre"
+    },
+    {
+      "linea": 1585,
+      "columna": "string",
+      "id": "150484",
+      "original": "Work: Going in circles",
+      "traduccion": "Trabajo: Das vueltas sin avanzar"
+    },
+    {
+      "linea": 1586,
+      "columna": "string",
+      "id": "150485",
+      "original": "Work: Your passion will be shunned",
+      "traduccion": "Trabajo: Rechazarán tu entusiasmo"
+    },
+    {
+      "linea": 1587,
+      "columna": "string",
+      "id": "150486",
+      "original": "Work: Fail right off the bat",
+      "traduccion": "Trabajo: Fallarás desde el primer momento"
+    },
+    {
+      "linea": 1588,
+      "columna": "string",
+      "id": "150487",
+      "original": "Work: Confused by intentions of those around you",
+      "traduccion": "Trabajo: Las intenciones de los demás te confunden"
+    },
+    {
+      "linea": 1589,
+      "columna": "string",
+      "id": "150488",
+      "original": "Work: You'll be hated",
+      "traduccion": "Trabajo: Te odiarán"
+    },
+    {
+      "linea": 1590,
+      "columna": "string",
+      "id": "150489",
+      "original": "Work: Loose lips sink ships",
+      "traduccion": "Trabajo: En boca cerrada no entran moscas"
+    },
+    {
+      "linea": 1591,
+      "columna": "string",
+      "id": "150490",
+      "original": "Work: Don't wanna",
+      "traduccion": "Trabajo: No quiero"
+    },
+    {
+      "linea": 1592,
+      "columna": "string",
+      "id": "150491",
+      "original": "Conflict: Selfishness is unlucky",
+      "traduccion": "Conflictos: El egoísmo trae mala suerte"
+    },
+    {
+      "linea": 1593,
+      "columna": "string",
+      "id": "150492",
+      "original": "Conflict: Better left unsaid",
+      "traduccion": "Conflictos: Mejor guárdatelo"
+    },
+    {
+      "linea": 1594,
+      "columna": "string",
+      "id": "150493",
+      "original": "Conflict: Win",
+      "traduccion": "Conflictos: Victoria"
+    },
+    {
+      "linea": 1595,
+      "columna": "string",
+      "id": "150494",
+      "original": "Conflict: Lose",
+      "traduccion": "Conflictos: Derrota"
+    },
+    {
+      "linea": 1596,
+      "columna": "string",
+      "id": "150495",
+      "original": "Conflict: Be discreet",
+      "traduccion": "Conflictos: Sé discreto"
+    },
+    {
+      "linea": 1597,
+      "columna": "string",
+      "id": "150496",
+      "original": "Conflict: Something to be gained by defeat",
+      "traduccion": "Conflictos: Hasta de la derrota se aprende"
+    },
+    {
+      "linea": 1598,
+      "columna": "string",
+      "id": "150497",
+      "original": "Conflict: Emergency",
+      "traduccion": "Conflictos: Emergencia"
+    },
+    {
+      "linea": 1599,
+      "columna": "string",
+      "id": "150498",
+      "original": "Conflict: Hard times create strong men",
+      "traduccion": "Conflictos: Los tiempos difíciles forjan gente fuerte"
+    },
+    {
+      "linea": 1600,
+      "columna": "string",
+      "id": "150499",
+      "original": "Conflict: Seek compromise",
+      "traduccion": "Conflictos: Busca un acuerdo"
+    }
+  ]
+}

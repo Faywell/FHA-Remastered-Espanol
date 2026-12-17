@@ -1,0 +1,546 @@
+{
+  "sha256_origen": "98af27b087ae12e42d436bfe7fac4c34f54887d5df7c42f705ebd92dade864d7",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/73so2eondt6dqdi0kr848aeppi.epk",
+  "entradas": [
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "38530",
+      "original": "I had given up, but I reconsider it thinking that we must do some date-like things after all.[lr]",
+      "traduccion": "Ya me había dado por vencido, pero lo reconsidero. Después de todo, tenemos que hacer alguna cosa propia de una cita.[lr]"
+    },
+    {
+      "linea": 232,
+      "columna": "text",
+      "id": "38531",
+      "original": "It's too dull if we just go straight home, especially since I'm with Rider.",
+      "traduccion": "Sería demasiado aburrido volver directamente a casa, sobre todo ahora que estoy con Rider."
+    },
+    {
+      "linea": 233,
+      "columna": "text",
+      "id": "38532",
+      "original": "\"...[shock vmax=20 time=600 count=-3]All right.\"[lr]",
+      "traduccion": "\"...[shock vmax=20 time=600 count=-3]Bien\".[lr]"
+    },
+    {
+      "linea": 234,
+      "columna": "text",
+      "id": "38533",
+      "original": "I think about what we should do as I head back to the bookstore.[lr]",
+      "traduccion": "Pienso en qué hacer mientras regreso a la librería.[lr]"
+    },
+    {
+      "linea": 235,
+      "columna": "text",
+      "id": "38534",
+      "original": "At this point, I need to use force. Instead of making some bad explanation, I should just take her straight there!",
+      "traduccion": "A estas alturas, tendré que tomar la iniciativa. ¡En vez de darle una explicación torpe, mejor la llevo directamente!"
+    },
+    {
+      "linea": 236,
+      "columna": "text",
+      "id": "38535",
+      "original": "\"Welcome back, Shirou. Did I make you wait?\"[lr]",
+      "traduccion": "\"Ya volviste, Shirou. ¿Te hice esperar?\"[lr]"
+    },
+    {
+      "linea": 237,
+      "columna": "text",
+      "id": "38536",
+      "original": "\"No, and I hope I didn't keep you waiting either. So, come over here, Rider.\"[lr]",
+      "traduccion": "\"No, y espero no haberte hecho esperar yo tampoco. Bueno, ven por aquí, Rider\".[lr]"
+    },
+    {
+      "linea": 238,
+      "columna": "text",
+      "id": "38537",
+      "original": "\"...Okay, do you have some business to attend to, Shirou?\"[lr]",
+      "traduccion": "\"...Está bien. ¿Tienes algún asunto que atender, Shirou?\"[lr]"
+    },
+    {
+      "linea": 239,
+      "columna": "text",
+      "id": "38538",
+      "original": "\"Well more than my business, it's more like Sakura's or your business. Anyway, you'll know once you get there.\"[lr]",
+      "traduccion": "\"Bueno, es más asunto tuyo o de Sakura que mío. En fin, lo sabrás cuando lleguemos\".[lr]"
+    },
+    {
+      "linea": 240,
+      "columna": "text",
+      "id": "38539",
+      "original": "\"Hm...? Your objective is not clear. Are you trying to say that it has to do with us?\"[lr]",
+      "traduccion": "\"¿Mmm...? No me queda claro qué pretendes. ¿Quieres decir que tiene que ver con nosotras?\"[lr]"
+    },
+    {
+      "linea": 241,
+      "columna": "text",
+      "id": "38540",
+      "original": "\"Yeah, that's what I mean. I made a promise with Sakura.\"",
+      "traduccion": "\"Sí, eso digo. Le hice una promesa a Sakura\"."
+    },
+    {
+      "linea": 242,
+      "columna": "text",
+      "id": "38541",
+      "original": "...We reach our destination.[lr]",
+      "traduccion": "...Llegamos a nuestro destino.[lr]"
+    },
+    {
+      "linea": 243,
+      "columna": "text",
+      "id": "38542",
+      "original": "We arrive at the floor for women's fashion, whether Rider likes it or not.",
+      "traduccion": "Estamos en el piso de moda femenina, le guste o no a Rider."
+    },
+    {
+      "linea": 244,
+      "columna": "text",
+      "id": "38543",
+      "original": "\"W-w-what is this!\"[lr]",
+      "traduccion": "\"¡¿Q-q-qué es esto?!\"[lr]"
+    },
+    {
+      "linea": 245,
+      "columna": "text",
+      "id": "38544",
+      "original": "\"What do you mean? It's the ladies' apparel section as you can see.\"[lr]",
+      "traduccion": "\"¿A qué te refieres? Como puedes ver, es la sección de ropa de mujer\".[lr]"
+    },
+    {
+      "linea": 246,
+      "columna": "text",
+      "id": "38545",
+      "original": "\"You tricked me, Shirou...!\"[lr]",
+      "traduccion": "\"Me engañaste, Shirou...\".[lr]"
+    },
+    {
+      "linea": 247,
+      "columna": "text",
+      "id": "38546",
+      "original": "How scandalous.[lr]",
+      "traduccion": "Qué escándalo.[lr]"
+    },
+    {
+      "linea": 248,
+      "columna": "text",
+      "id": "38547",
+      "original": "First off, like I'm sharp enough to get the drop on her like she suggests.",
+      "traduccion": "Para empezar, ni siquiera soy lo bastante hábil para haberla tomado por sorpresa como ella dice."
+    },
+    {
+      "linea": 249,
+      "columna": "text",
+      "id": "38548",
+      "original": "\"I didn't trick you. I just didn't explain. Smooth talking is Tohsaka's specialty; I can't do that.\"[lr]",
+      "traduccion": "\"No te engañé. Solo omití la explicación. A Tohsaka se le da bien envolver a la gente con palabras. A mí, no\".[lr]"
+    },
+    {
+      "linea": 250,
+      "columna": "text",
+      "id": "38549",
+      "original": "\"But you are Rin Tohsaka's pupil, Shirou. Didn't she hand down such strategies to you as a pupil[line len=2]\"[lr]",
+      "traduccion": "\"Pero tú eres alumno de Rin Tohsaka, Shirou. ¿No te enseñó esas estrategias como parte de tu formación[line len=2]\"[lr]"
+    },
+    {
+      "linea": 251,
+      "columna": "text",
+      "id": "38550",
+      "original": "\"No, it really isn't anything like that.\"",
+      "traduccion": "\"No, te digo que no es nada de eso\"."
+    },
+    {
+      "linea": 252,
+      "columna": "text",
+      "id": "38551",
+      "original": "I'm gesticulating for emphasis.[lr]",
+      "traduccion": "Hago gestos para insistir.[lr]"
+    },
+    {
+      "linea": 253,
+      "columna": "text",
+      "id": "38552",
+      "original": "But I don't know how much is getting through, as Rider still glares at me.",
+      "traduccion": "Pero no sé cuánto me cree, porque Rider sigue fulminándome con la mirada."
+    },
+    {
+      "linea": 254,
+      "columna": "text",
+      "id": "38553",
+      "original": "\"...Shirou, this is unfair.\"[lr]",
+      "traduccion": "\"...Shirou, esto no es justo\".[lr]"
+    },
+    {
+      "linea": 255,
+      "columna": "text",
+      "id": "38554",
+      "original": "\"I think so too, but you wouldn't have come unless I did something like this, right, Rider?\"[lr]",
+      "traduccion": "\"Eso mismo pienso. Pero si no hacía algo así, no habrías venido, ¿verdad, Rider?\"[lr]"
+    },
+    {
+      "linea": 256,
+      "columna": "text",
+      "id": "38555",
+      "original": "Rider would refuse before I finish saying the word \"fashion.\" To be honest, my desire to dress Rider up is stronger than any resentment she might hold for me later.",
+      "traduccion": "Rider se negaría antes de que yo terminara de decir «moda». Para ser sincero, tengo más ganas de verla arreglada que miedo a que después me guarde rencor."
+    },
+    {
+      "linea": 257,
+      "columna": "text",
+      "id": "38556",
+      "original": "\"And I promised Sakura already that I would look after you today. It wouldn't be interesting enough if we only watched a movie and went to the bookstore, right?\"[lr]",
+      "traduccion": "\"Además, ya le prometí a Sakura que hoy cuidaría de ti. Solo ver una película y pasar por la librería sería un poco aburrido, ¿no?\"[lr]"
+    },
+    {
+      "linea": 258,
+      "columna": "text",
+      "id": "38557",
+      "original": "\"That is true, but that and this are[line len=2]\"[lr]",
+      "traduccion": "\"Es verdad, pero eso y esto son[line len=2]\"[lr]"
+    },
+    {
+      "linea": 259,
+      "columna": "text",
+      "id": "38558",
+      "original": "\"Besides, coming here and picking clothes was also the original objective anyway.\"",
+      "traduccion": "\"Aparte, el plan desde el principio era venir aquí y elegir ropa\"."
+    },
+    {
+      "linea": 260,
+      "columna": "text",
+      "id": "38559",
+      "original": "Although I had completely given up not too long ago.[lr]",
+      "traduccion": "Aunque hace poco ya me había dado por vencido.[lr]"
+    },
+    {
+      "linea": 261,
+      "columna": "text",
+      "id": "38560",
+      "original": "If Sakura were here, she'd probably have to execute some kind of plan to get her here too.",
+      "traduccion": "Si Sakura estuviera aquí, seguramente también tendría que echar mano de algún plan para traerla."
+    },
+    {
+      "linea": 262,
+      "columna": "text",
+      "id": "38561",
+      "original": "\"And I'm looking after you, so of course we have to pick out your clothes. Sakura trusted me and left you in my care after all.\"[lr]",
+      "traduccion": "\"Y como hoy estoy cuidando de ti, claro que tenemos que elegirte ropa. Al fin y al cabo, Sakura confió en mí y te dejó a mi cargo\".[lr]"
+    },
+    {
+      "linea": 263,
+      "columna": "text",
+      "id": "38562",
+      "original": "\"...You sure are trying to convince me with some odd logic.\"",
+      "traduccion": "\"...Sí que usas una lógica extraña para convencerme\"."
+    },
+    {
+      "linea": 264,
+      "columna": "text",
+      "id": "38563",
+      "original": "\"It's more like an emotionally charged argument, rather than logic.[lr]",
+      "traduccion": "\"Más que lógica, es algo que me hace ilusión.[lr]"
+    },
+    {
+      "linea": 265,
+      "columna": "text",
+      "id": "38564",
+      "original": "I just wanted to see you wearing different kinds of clothes.\"",
+      "traduccion": "Solo quería verte con distintos tipos de ropa\"."
+    },
+    {
+      "linea": 266,
+      "columna": "text",
+      "id": "38565",
+      "original": "I had always been vaguely thinking that from before.[lr]",
+      "traduccion": "Era algo que siempre había pensado vagamente.[lr]"
+    },
+    {
+      "linea": 267,
+      "columna": "text",
+      "id": "38566",
+      "original": "I want to see Rider dressed up at least once.[lr]",
+      "traduccion": "Quiero ver a Rider arreglada al menos una vez.[lr]"
+    },
+    {
+      "linea": 268,
+      "columna": "text",
+      "id": "38567",
+      "original": "...Well, I know exactly how Rider is going to respond to that.",
+      "traduccion": "...Bueno, sé exactamente qué va a responder."
+    },
+    {
+      "linea": 269,
+      "columna": "text",
+      "id": "38568",
+      "original": "\"...But Shirou, I am[line len=2]\"[lr]",
+      "traduccion": "\"...Pero, Shirou, yo soy[line len=2]\"[lr]"
+    },
+    {
+      "linea": 270,
+      "columna": "text",
+      "id": "38569",
+      "original": "\"Not that cute?\"[lr]",
+      "traduccion": "\"¿No eres tan linda?\"[lr]"
+    },
+    {
+      "linea": 272,
+      "columna": "text",
+      "id": "38571",
+      "original": "It must've been spot on, as Rider goes quiet.[lr]",
+      "traduccion": "Debí de dar en el blanco, porque Rider se queda callada.[lr]"
+    },
+    {
+      "linea": 273,
+      "columna": "text",
+      "id": "38572",
+      "original": "It's not true, but Rider's complex is not something that can be wiped away overnight.[lr]",
+      "traduccion": "No es cierto, pero ese complejo no se le va a quitar de un día para otro.[lr]"
+    },
+    {
+      "linea": 274,
+      "columna": "text",
+      "id": "38573",
+      "original": "Rider is stubborn when it comes to this matter.[lr]",
+      "traduccion": "Rider es terca cuando se trata de esto.[lr]"
+    },
+    {
+      "linea": 275,
+      "columna": "text",
+      "id": "38574",
+      "original": "...Lately, I've been starting to think that part of her is especially adorable.",
+      "traduccion": "...Últimamente he empezado a pensar que esa faceta suya es especialmente adorable."
+    },
+    {
+      "linea": 276,
+      "columna": "text",
+      "id": "38575",
+      "original": "\"You should try different kinds of things. First off, you would look good in anything no matter what you wear.\"[lr]",
+      "traduccion": "\"Deberías probar cosas distintas. Para empezar, cualquier cosa que te pongas te va a quedar bien\".[lr]"
+    },
+    {
+      "linea": 278,
+      "columna": "text",
+      "id": "38577",
+      "original": "...If she makes that face, it makes me feel like I've bullied her which makes me blush.[lr]",
+      "traduccion": "...Cuando pone esa cara, siento que la estoy molestando, y me sonrojo.[lr]"
+    },
+    {
+      "linea": 279,
+      "columna": "text",
+      "id": "38578",
+      "original": "In fact, I'm starting to feel like I'm on the brink of a pick-up line.",
+      "traduccion": "De hecho, empiezo a sentir que estoy a punto de soltarle un piropo."
+    },
+    {
+      "linea": 280,
+      "columna": "text",
+      "id": "38579",
+      "original": "\"Oh, no, don't get me wrong, Rider.[lr]",
+      "traduccion": "\"Ah, no, no me malinterpretes, Rider.[lr]"
+    },
+    {
+      "linea": 281,
+      "columna": "text",
+      "id": "38580",
+      "original": "I'm not bullying you, but I want to entertain Sakura by showing different sides of you, and I'm also personally interested. I'm definitely not doing it to make fun of you or anything.\"",
+      "traduccion": "Solo quiero que Sakura se divierta viendo otras facetas tuyas, y a mí también me da curiosidad. De verdad que no intento burlarme de ti ni nada de eso\"."
+    },
+    {
+      "linea": 283,
+      "columna": "text",
+      "id": "38582",
+      "original": "...Crap, I don't even know what I'm trying to say anymore either.[lr]",
+      "traduccion": "...Rayos, ya ni yo sé qué intento decir.[lr]"
+    },
+    {
+      "linea": 284,
+      "columna": "text",
+      "id": "38583",
+      "original": "If I go any further, I'll probably just be digging my own grave. I guess I have to resort to force.",
+      "traduccion": "Si sigo hablando, terminaré cavando mi propia tumba. Supongo que tendré que tomar la iniciativa."
+    },
+    {
+      "linea": 285,
+      "columna": "text",
+      "id": "38584",
+      "original": "\"Ugh, just come over here!\"[lr]",
+      "traduccion": "\"¡Uf, ven por aquí de una vez!\"[lr]"
+    },
+    {
+      "linea": 286,
+      "columna": "text",
+      "id": "38585",
+      "original": "I roll up my sleeves and grab Rider's hand.[lr]",
+      "traduccion": "Me arremango y le tomo la mano a Rider.[lr]"
+    },
+    {
+      "linea": 287,
+      "columna": "text",
+      "id": "38586",
+      "original": "\"...Ah.\"[lr]",
+      "traduccion": "\"...Ah\".[lr]"
+    },
+    {
+      "linea": 288,
+      "columna": "text",
+      "id": "38587",
+      "original": "...I feel a soft hand.[lr]",
+      "traduccion": "...Siento una mano suave.[lr]"
+    },
+    {
+      "linea": 289,
+      "columna": "text",
+      "id": "38588",
+      "original": "My frantic thoughts are quickly replaced.",
+      "traduccion": "Eso me distrae enseguida de mis pensamientos revueltos."
+    },
+    {
+      "linea": 290,
+      "columna": "text",
+      "id": "38589",
+      "original": "...This is bad. Rider's hand is softer and smoother than I'd have thought.[lr]",
+      "traduccion": "...Esto va mal. Su mano es mucho más suave y tersa de lo que me imaginaba.[lr]"
+    },
+    {
+      "linea": 291,
+      "columna": "text",
+      "id": "38590",
+      "original": "I don't know which one of us is blushing. I objectively realize what I'm doing, and hide my face while leading the way.",
+      "traduccion": "No sé quién de los dos se está sonrojando. Caigo en la cuenta de lo que estoy haciendo y escondo la cara mientras la guío."
+    },
+    {
+      "linea": 292,
+      "columna": "text",
+      "id": "38591",
+      "original": "\"Shirou...\"[lr]",
+      "traduccion": "\"Shirou...\".[lr]"
+    },
+    {
+      "linea": 293,
+      "columna": "text",
+      "id": "38592",
+      "original": "I don't look back and just jump into the store in front of me.[lr]",
+      "traduccion": "No miro atrás. Entro de golpe en la tienda que tengo enfrente.[lr]"
+    },
+    {
+      "linea": 294,
+      "columna": "text",
+      "id": "38593",
+      "original": "The store clerk in front of me looks like she's trying to keep her amusement in check.[lr]",
+      "traduccion": "La dependienta parece estar intentando aguantarse la risa.[lr]"
+    },
+    {
+      "linea": 295,
+      "columna": "text",
+      "id": "38594",
+      "original": "Oof, did she see what we were doing over there?",
+      "traduccion": "Uf, ¿habrá visto lo que hacíamos allá afuera?"
+    },
+    {
+      "linea": 296,
+      "columna": "text",
+      "id": "38595",
+      "original": "\"Welcome. What might you be looking for today?\"[lr]",
+      "traduccion": "\"Bienvenidos. ¿Qué están buscando hoy?\"[lr]"
+    },
+    {
+      "linea": 297,
+      "columna": "text",
+      "id": "38596",
+      "original": "\"Well, um, I'm not looking for anything for myself, but this[line len=2]she is, um...\"[lr]",
+      "traduccion": "\"Bueno, eh, no estoy buscando nada para mí, sino para esta[line len=2]ella, este...\".[lr]"
+    },
+    {
+      "linea": 298,
+      "columna": "text",
+      "id": "38597",
+      "original": "My mind panics when the store clerk talks to me.[lr]",
+      "traduccion": "Se me nubla la cabeza en cuanto la dependienta me habla.[lr]"
+    },
+    {
+      "linea": 299,
+      "columna": "text",
+      "id": "38598",
+      "original": "I wasn't even thinking of what kind of response I would say.",
+      "traduccion": "Ni siquiera había pensado qué decirle."
+    },
+    {
+      "linea": 300,
+      "columna": "text",
+      "id": "38599",
+      "original": "\"I was wondering if there were any clothes that would look good on Rider here.\"[lr]",
+      "traduccion": "\"Me preguntaba si tendrían alguna prenda que le quedara bien a Rider\".[lr]"
+    },
+    {
+      "linea": 301,
+      "columna": "text",
+      "id": "38600",
+      "original": "\"Rider? Are you referring to your friend here?\"[lr]",
+      "traduccion": "\"¿Rider? ¿Se refiere a su amiga?\"[lr]"
+    },
+    {
+      "linea": 302,
+      "columna": "text",
+      "id": "38601",
+      "original": "I can only imagine how awkward it feels to be addressed by a stranger like this.[lr]",
+      "traduccion": "Solo puedo imaginar lo incómodo que se siente que una desconocida se dirija así a ella.[lr]"
+    },
+    {
+      "linea": 303,
+      "columna": "text",
+      "id": "38602",
+      "original": "I nod my head.[lr]",
+      "traduccion": "Asiento con la cabeza.[lr]"
+    },
+    {
+      "linea": 304,
+      "columna": "text",
+      "id": "38603",
+      "original": "I'll let this store clerk and Rider talk to each other, and I'll just watch.",
+      "traduccion": "Dejaré que Rider y la dependienta hablen. Yo solo voy a mirar."
+    },
+    {
+      "linea": 305,
+      "columna": "text",
+      "id": "38604",
+      "original": "I look up, praying for them to take care of the rest.[lr]",
+      "traduccion": "Alzo la vista y ruego para que se encarguen del resto.[lr]"
+    },
+    {
+      "linea": 306,
+      "columna": "text",
+      "id": "38605",
+      "original": "I thought that Rider, who was brought here against her will, was looking at me with a fed-up expression, but...",
+      "traduccion": "Creía que, después de arrastrarla hasta aquí, Rider me estaría mirando con hartazgo, pero..."
+    },
+    {
+      "linea": 307,
+      "columna": "text",
+      "id": "38606",
+      "original": "\"...Yes.\"[lr]",
+      "traduccion": "\"...Sí\".[lr]"
+    },
+    {
+      "linea": 308,
+      "columna": "text",
+      "id": "38607",
+      "original": "Huh? Rider, who was so against this up until now, is smiling.[lr]",
+      "traduccion": "¿Eh? Rider, que hasta ahora estaba tan en contra, está sonriendo.[lr]"
+    },
+    {
+      "linea": 309,
+      "columna": "text",
+      "id": "38608",
+      "original": "She must've finally cheered up, and just as I'm about to give a sigh of relief[line len=2]",
+      "traduccion": "Por fin debe de haberse animado. Justo cuando estoy a punto de suspirar de alivio[line len=2]"
+    },
+    {
+      "linea": 310,
+      "columna": "text",
+      "id": "38609",
+      "original": "\"My man is asking to see me in cute clothes.\"[lr]",
+      "traduccion": "\"Mi hombre quiere verme con ropa linda\".[lr]"
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "820cce53f757575a62ea4cd8ccee12f9a50eea236db36a8550c2d7a3a90400b4",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7oj7e43vjesa13o8rhc69c2gk6.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "4026",
+      "original": "I guess I'll go back to my room. Not like I have anything better to do.[lr]",
+      "traduccion": "Supongo que volveré a mi cuarto. Tampoco tengo nada mejor que hacer.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "4027",
+      "original": "I could relax in front of the TV in the living room, but I'd be intruding on Saber and Rider.[lr]",
+      "traduccion": "Podría descansar frente al televisor en la sala, pero interrumpiría a Saber y Rider.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "4028",
+      "original": "They know I don't care about sports or travel programs, so they'd start to feel bad about me being there.",
+      "traduccion": "Saben que no me interesan los deportes ni los programas de viajes, así que se sentirían mal por mí si me quedo."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "4029",
+      "original": "\"Huh...?\"[lr]",
+      "traduccion": "\"¿Eh...?\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "4030",
+      "original": "My bedroom door is open.[lr]",
+      "traduccion": "La puerta de mi cuarto está abierta.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "4031",
+      "original": "Is someone cleaning it for me?[lr]",
+      "traduccion": "¿Alguien me lo estará limpiando?[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "4032",
+      "original": "I don't have anything to hide in there but...",
+      "traduccion": "No tengo nada que esconder ahí, pero..."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "4034",
+      "original": "I silence my footsteps and creep up to the door.[lr]",
+      "traduccion": "Me acerco a la puerta sin hacer ruido.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "4035",
+      "original": "Saber and Rider are in the living room, so that leaves...",
+      "traduccion": "Saber y Rider están en la sala, así que solo queda..."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "4036",
+      "original": "\"...Bingo.\"[lr]",
+      "traduccion": "\"...Bingo.\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "4037",
+      "original": "The person is staring at my desk. I must have left something there.",
+      "traduccion": "La persona está mirando mi escritorio. Debí de dejar algo encima."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "4038",
+      "original": "I could just quietly go back to the living room, but I'm curious what expression Sakura is making.[lr]",
+      "traduccion": "Podría volver en silencio a la sala, pero me da curiosidad ver qué cara pone Sakura.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "4039",
+      "original": "\"...Sakura?\"",
+      "traduccion": "\"...¿Sakura?\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "4040",
+      "original": "Sakura doesn't startle. She just stares back at me.[lr]",
+      "traduccion": "Sakura no se sobresalta. Solo me devuelve la mirada.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "4041",
+      "original": "...For some reason, it feels awkward, as if I've been caught peeping into Sakura's room.[lr]",
+      "traduccion": "...Por algún motivo se hace incómodo, como si me hubiera sorprendido espiando en su cuarto.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "4042",
+      "original": "\"Uh...were you in the middle of something? I'll come back later.\"[lr]",
+      "traduccion": "\"Eh... ¿Estabas haciendo algo? Vuelvo luego.\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "4043",
+      "original": "Even though it's my room, I apologize for intruding and start to retreat.[lr]",
+      "traduccion": "Aunque es mi cuarto, me disculpo por interrumpir y empiezo a retirarme.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "4044",
+      "original": "She seemed so tense that I felt like backing off was the only thing to do...",
+      "traduccion": "Se la veía tan tensa que sentí que lo único sensato era dar marcha atrás..."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "4045",
+      "original": "\"Senpai! [wait canskip=false time=400][clfg][dash textoff=0 page=back mx=-429 opacity=255 layer=base irot=-0.0 cx=641 imag=1.3 time=6300 cy=240 mag=1.3 my=0 storage=i士郎部屋 rot=-0.0 accel=0][fg left=900 index=4000 top=39 storage=桜私服08k(近)][fg left=-100 index=3000 top=-425 storage=シネスコw1000a][fg left=-100 index=2000 top=525 storage=シネスコw1000b][fg index=1000 top=131 left=302 storage=桜私服08k(遠)][movefg textoff=0 page=back opacity=255 left=166 top=39 time=200 accel=1 storage=桜私服08k(近)][movefg textoff=0 page=back opacity=255 time=6200 pos=r accel=0 storage=桜私服08k(遠)][transex textoff=0 rule=走る感じ(右から) time=200][movefg textoff=0 opacity=255 left=13 top=39 time=6000 accel=0 storage=桜私服08k(近)][wvl]Is Tohsaka threatening you!?\"[lr]",
+      "traduccion": "\"¡Senpai! [wait canskip=false time=400][clfg][dash textoff=0 page=back mx=-429 opacity=255 layer=base irot=-0.0 cx=641 imag=1.3 time=6300 cy=240 mag=1.3 my=0 storage=i士郎部屋 rot=-0.0 accel=0][fg left=900 index=4000 top=39 storage=桜私服08k(近)][fg left=-100 index=3000 top=-425 storage=シネスコw1000a][fg left=-100 index=2000 top=525 storage=シネスコw1000b][fg index=1000 top=131 left=302 storage=桜私服08k(遠)][movefg textoff=0 page=back opacity=255 left=166 top=39 time=200 accel=1 storage=桜私服08k(近)][movefg textoff=0 page=back opacity=255 time=6200 pos=r accel=0 storage=桜私服08k(遠)][transex textoff=0 rule=走る感じ(右から) time=200][movefg textoff=0 opacity=255 left=13 top=39 time=6000 accel=0 storage=桜私服08k(近)][wvl]¡¿Tohsaka te está amenazando?!\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "4047",
+      "original": "Okay, isn't this a little too intense?[lr]",
+      "traduccion": "A ver, ¿esto no es un poco exagerado?[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "4048",
+      "original": "...Tohsaka threatening me? What a silly question.",
+      "traduccion": "...¿Tohsaka amenazándome? Vaya pregunta."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "4049",
+      "original": "\"Yep, she sure is. As usual.\"[lr]",
+      "traduccion": "\"Sí, claro que sí. Como siempre.\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "4050",
+      "original": "\"Don't lie to me! [cacheimage storage=桜私服08k(遠)][wvl canskip=false time=300][chgfg storage=桜私服08k(遠) time=300 textoff=0]I-I mean, she even sent you an ultimatum!\"[lr]",
+      "traduccion": "\"¡No me mientas! [cacheimage storage=桜私服08k(遠)][wvl canskip=false time=300][chgfg storage=桜私服08k(遠) time=300 textoff=0]D-Digo, ¡si hasta te mandó un ultimátum!\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "4052",
+      "original": "You're not listening to me, Miss Matou.[lr]",
+      "traduccion": "No me estás escuchando, señorita Matou.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "4053",
+      "original": "But an ultimatum...? I think I've seen the stationery Sakura is holding before...[lr]",
+      "traduccion": "Pero ¿un ultimátum...? Me parece haber visto antes el papel de carta que tiene Sakura en la mano...[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "4054",
+      "original": "\"Sakura, that's...\"",
+      "traduccion": "\"Sakura, eso es...\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "4055",
+      "original": "\"I'm sorry. I was cleaning your room, when [cacheimage storage=桜私服08b(遠)][wvl][chgfg storage=桜私服08b(遠) time=300 textoff=0]I stumbled on this. This letter is from my sister, right?\"",
+      "traduccion": "\"Perdón. Estaba limpiando tu cuarto cuando [cacheimage storage=桜私服08b(遠)][wvl][chgfg storage=桜私服08b(遠) time=300 textoff=0]me encontré con esto. Esta carta es de mi hermana, ¿verdad?\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "4056",
+      "original": "...Hehehe. It's the perfect threatening letter, even when I reread it after all this time.[lr]",
+      "traduccion": "...Je, je, je. Es una carta amenazante perfecta, incluso al releerla después de tanto tiempo.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "4057",
+      "original": "Every time I read it, I can feel the grim reaper breathing down my neck.",
+      "traduccion": "Cada vez que la leo siento el aliento de la muerte en la nuca."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "4058",
+      "original": "\"Oh, yeah. It would give you the wrong idea if you just found it.[lr]",
+      "traduccion": "\"Ah, sí. Si te la encuentras así de golpe, da una impresión equivocada.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "4059",
+      "original": "...I'm impressed you figured out who wrote it, though.\"",
+      "traduccion": "...Me impresiona que hayas adivinado quién la escribió.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "4060",
+      "original": "\"Well, this stationery... No, I mean, she's the only one in all of Fuyuki who would write a letter like this!\"[lr]",
+      "traduccion": "\"Bueno, por el papel... No, digo, ¡es la única persona de todo Fuyuki que escribiría una carta así!\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "4061",
+      "original": "...Ahhh, such dazzling sibling love.[lr]",
+      "traduccion": "...Ahhh, qué deslumbrante amor entre hermanas.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "4062",
+      "original": "One yellow card to Sakura Matou.",
+      "traduccion": "Tarjeta amarilla para Sakura Matou."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "4063",
+      "original": "\"She wrote 'I'm not mad,' but she would never write a letter like this unless she was angry!\"[lr]",
+      "traduccion": "\"Escribió 'no estoy enojada', ¡pero jamás escribiría una carta así si no lo estuviera!\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "4064",
+      "original": "\"Nice. You know her well.\"",
+      "traduccion": "\"Vaya, sí que la conoces.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "4065",
+      "original": "\"And she said she'd k-kill you![lr]",
+      "traduccion": "\"¡Y dijo que te iba a m-matar![lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "4066",
+      "original": "If that isn't a threat, then what is!?\"[lr]",
+      "traduccion": "¡Si eso no es una amenaza, entonces qué es!\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "4067",
+      "original": "She did cross it out, though.[lr]",
+      "traduccion": "Aunque tachó esa parte.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "4068",
+      "original": "I don't think anybody would take this letter at face value.",
+      "traduccion": "No creo que nadie se tome esta carta al pie de la letra."
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "4069",
+      "original": "\"I won't stand for this, even if it's her...[cacheimage storage=桜私服11b(中)][wvl canskip=false time=300][chgfg time=300 storage=桜私服11b(中) textoff=0]I'll protect you, Senpai. This is self-defense, a completely reasonable and proportional use of force, yes...\"[lr]",
+      "traduccion": "\"No voy a tolerarlo, aunque sea ella...[cacheimage storage=桜私服11b(中)][wvl canskip=false time=300][chgfg time=300 storage=桜私服11b(中) textoff=0]Yo te protegeré, Senpai. Es en defensa propia, un uso de la fuerza totalmente razonable y proporcional, sí...\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "4070",
+      "original": "[chgfg time=300 storage=桜私服14b(中) textoff=0]Sakura mutters to herself.[lr]",
+      "traduccion": "[chgfg time=300 storage=桜私服14b(中) textoff=0]Sakura murmura para sí.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "4071",
+      "original": "I'd better clear up this misunderstanding before things get extremely bad.",
+      "traduccion": "Mejor aclaro el malentendido antes de que todo se ponga realmente feo."
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "4072",
+      "original": "\"No, it's okay, Sakura. I'm not being threatened by anyone, and Tohsaka didn't mean it when she wrote this letter.\"[lr]",
+      "traduccion": "\"No pasa nada, Sakura. Nadie me está amenazando y Tohsaka no escribió esa carta en serio.\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "4073",
+      "original": "\"You're lying. Please tell the truth, Senpai.\"[lr]",
+      "traduccion": "\"Estás mintiendo. Dime la verdad, por favor, Senpai.\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "4074",
+      "original": "She answers instantly.[lr]",
+      "traduccion": "Responde sin pensarlo.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "4075",
+      "original": "Second yellow card to Sakura.[lr]",
+      "traduccion": "Segunda amarilla para Sakura.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "4076",
+      "original": "In other words, next card is red.",
+      "traduccion": "En otras palabras, la próxima tarjeta es roja."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "4077",
+      "original": "\"No, it's not like that.[lr]",
+      "traduccion": "\"No, no es así.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "4078",
+      "original": "Just take a breath and calm down, Sakura. Tohsaka's always been off-kilter. She goes overboard in everything she does.\"[lr]",
+      "traduccion": "Respira y tranquilízate, Sakura. Tohsaka siempre ha sido un poco rara. Se pasa de la raya en todo lo que hace.\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "4079",
+      "original": "Oh. That seemed to strike a chord with Sakura, because her anger cools.",
+      "traduccion": "Ah. Eso parece haberle llegado a Sakura, porque se le pasa el enojo."
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "4080",
+      "original": "\"Y-you're right.\"[lr]",
+      "traduccion": "\"T-Tienes razón.\"[lr]"
+    }
+  ]
+}

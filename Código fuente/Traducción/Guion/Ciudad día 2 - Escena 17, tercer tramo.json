@@ -1,0 +1,378 @@
+{
+  "sha256_origen": "37ec4609cf9c20f356d0c577d947367dcdd7fa742b2dc65eb49d9fd875cedd0a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6o847t26icespmqajj6dbrb7vb.epk",
+  "entradas": [
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "14395",
+      "original": "\"H-Hey! [cacheimage storage=凛私服16b(中)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=凛私服16b(中)]What are you doing, Shirou!?\"",
+      "traduccion": "\"¡O-Oye! [cacheimage storage=凛私服16b(中)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=凛私服16b(中)]¡¿Qué estás haciendo, Shirou?!\""
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "14396",
+      "original": "\"Oh, sorry Tohsaka, this is your[line len=3]\"[lr]",
+      "traduccion": "\"Ah, perdón, Tohsaka. Esta es tu[line len=3]\"[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "14397",
+      "original": "\"Just put that away!\"",
+      "traduccion": "\"¡Solo suéltala!\""
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "14398",
+      "original": "Tohsaka attacks me, trying to take it away from me.[lr]",
+      "traduccion": "Tohsaka se me abalanza para quitármela.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "14399",
+      "original": "She could've just had me hand it to her calmly, but I flinch from her fierce look[line len=3]and trip and fall.",
+      "traduccion": "Podría habérmela pedido con calma, pero su mirada feroz me hace retroceder[line len=3]y tropiezo."
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "14400",
+      "original": "\"W-Wait, Tohsaka, don't push me so hard!\"[lr]",
+      "traduccion": "\"¡E-Espera, Tohsaka! ¡No me empujes tan fuerte!\"[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "14401",
+      "original": "If you do that[line len=3]",
+      "traduccion": "Si haces eso[line len=3]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "14402",
+      "original": "\"Woah!\"[lr]",
+      "traduccion": "\"¡Uy!\"[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "14403",
+      "original": "\"Ah!\"[lr]",
+      "traduccion": "\"¡Ah!\"[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "14404",
+      "original": "It would've been fine if only I fell in.[lr]",
+      "traduccion": "No habría pasado nada si solo me hubiera caído yo.[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "14405",
+      "original": "I try to push Tohsaka away and pull my arm away as much as I can[line len=3]",
+      "traduccion": "Intento apartar a Tohsaka y retiro el brazo todo lo que puedo[line len=3]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "14406",
+      "original": "\"Ow[line len=3]!\"[lr]",
+      "traduccion": "\"¡Ay[line len=3]!\"[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "14407",
+      "original": "[line len=3]It has the opposite effect.[lr]",
+      "traduccion": "[line len=3]Consigo justo lo contrario.[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "14408",
+      "original": "The top of Tohsaka's head, who was repelled, crashes into the lid right above her and she falls straight down.",
+      "traduccion": "Al empujar a Tohsaka, la parte de arriba de su cabeza choca con la tapa que tiene justo encima. Cae directamente hacia abajo."
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "14409",
+      "original": "\"...Owww.\"[lr]",
+      "traduccion": "\"...Ayyy.\"[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "14410",
+      "original": "The thing that hit my back hurt.[lr]",
+      "traduccion": "Me duele donde me golpeé la espalda.[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "14411",
+      "original": "In the darkness[line len=3]something soft and smooth is on top of my body.[lr]",
+      "traduccion": "En la oscuridad[line len=3]tengo algo suave y liso encima del cuerpo.[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "14412",
+      "original": "It's Tohsaka without a doubt.",
+      "traduccion": "Es Tohsaka, sin lugar a dudas."
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "14413",
+      "original": "\"[line len=5]Phew.\"[lr]",
+      "traduccion": "\"[line len=5]Uf.\"[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "14414",
+      "original": "I take a deep breath and try to calm my heart down.[lr]",
+      "traduccion": "Respiro hondo e intento calmar los latidos del corazón.[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "14415",
+      "original": "With the ability to switch gears this fast, Shirou Emiya is a dependable man even in a pinch.",
+      "traduccion": "Con semejante capacidad para reaccionar con rapidez, Shirou Emiya es un hombre de fiar hasta en los peores apuros."
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "14416",
+      "original": "\"All right, I'll explain, Tohsaka.[lr]",
+      "traduccion": "\"Bien, Tohsaka. Te lo explico.[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "14417",
+      "original": "It must be hard to understand, but it seems like we're both trapped inside.\"[lr]",
+      "traduccion": "Debe de costar entenderlo, pero parece que nos quedamos atrapados los dos.\"[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "14418",
+      "original": "\"Guh!\"",
+      "traduccion": "\"¡Ghh!\""
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "14419",
+      "original": "\"Why are you so calm!?[lr]",
+      "traduccion": "\"¡¿Cómo puedes estar tan tranquilo?![lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "14420",
+      "original": "After banging my head like that[line len=3]!\"[lr]",
+      "traduccion": "¡Después del golpe que me di en la cabeza[line len=3]!\"[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "14421",
+      "original": "\"Sorry, I tried to at least get you out.[lr]",
+      "traduccion": "\"Perdón. Intenté que al menos tú no cayeras.[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "14422",
+      "original": "It's the lid's fault!\"",
+      "traduccion": "¡Fue culpa de la tapa!\""
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "14423",
+      "original": "I try to convince Tohsaka[se storage=se265.wav] who's going wild on top of my chest.[lr]",
+      "traduccion": "Intento razonar con Tohsaka[se storage=se265.wav], que se agita furiosa sobre mi pecho.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "14424",
+      "original": "[se storage=se232.wav]It must've hurt a lot, [se storage=se138.wav]as she's hitting my stomach like a sandbag with one-inch punches[se storage=se121.wav][line len=3]I hope [se storage=se082.wav]it hasn't turned into a bruise.",
+      "traduccion": "[se storage=se232.wav]Debió de dolerle mucho: [se storage=se138.wav]me golpea el estómago como si fuera un saco de boxeo, con puñetazos a quemarropa[se storage=se121.wav][line len=3]Espero que [se storage=se082.wav]no se le haga un moretón."
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "14425",
+      "original": "\"...Hey, Tohsaka. Are you satisfied?\"[lr]",
+      "traduccion": "\"...Oye, Tohsaka. ¿Ya estás satisfecha?\"[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "14426",
+      "original": "\"Yes, I've calmed down a bit. Give me that back.\"[lr]",
+      "traduccion": "\"Sí, ya me calmé un poco. Devuélvemela.\"[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "14427",
+      "original": "She snatches the wand back and flings it.[lr]",
+      "traduccion": "Me arrebata la varita y la arroja lejos.[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "14428",
+      "original": "It must be an item that's especially important... Is it a memorable item from her childhood?",
+      "traduccion": "Debe de ser un objeto muy importante... ¿Será algo que guarda de su infancia?"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "14429",
+      "original": "\"Emiya...\"[lr]",
+      "traduccion": "\"Emiya...\"[lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "14430",
+      "original": "She whispers near me, and I have trouble breathing.",
+      "traduccion": "Me susurra tan cerca que me cuesta respirar."
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "14431",
+      "original": "\"My arm kinda... [wvl][shock vmax=10 time=400 count=-4]hurts...\"[lr]",
+      "traduccion": "\"Me... [wvl][shock vmax=10 time=400 count=-4]duele un poco el brazo...\"[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "14432",
+      "original": "\"Did you sprain it?\"[lr]",
+      "traduccion": "\"¿Te lo torciste?\"[lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "14433",
+      "original": "\"No, my hand can't reach from this position... [cacheimage storage=凛私服02b(近)][wvl][chgfg textoff=0 storage=凛私服02b(近) time=300]Can you get the case from the pocket of my skirt?\"",
+      "traduccion": "\"No. Desde esta posición no llego con la mano... [cacheimage storage=凛私服02b(近)][wvl][chgfg textoff=0 storage=凛私服02b(近) time=300]¿Puedes sacar el estuche del bolsillo de mi falda?\""
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "14434",
+      "original": "\"Yeah.\"[lr]",
+      "traduccion": "\"Sí.\"[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "14435",
+      "original": "I extend my arm[line len=3]oh man, I feel like I might accidentally touch her in the wrong place from this distance... No, calm down, calm down.",
+      "traduccion": "Estiro el brazo[line len=3]uf, con lo cerca que estamos siento que podría tocarla sin querer donde no debo... No, calma, calma."
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "14436",
+      "original": "\"...Don't touch me in the wrong place, okay?\"[lr]",
+      "traduccion": "\"...No me toques donde no debes, ¿eh?\"[lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "14437",
+      "original": "\"The pocket... Oh, this.\"[lr]",
+      "traduccion": "\"El bolsillo... Ah, esto.\"[lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "14438",
+      "original": "I was about to accidentally pat her butt.[lr]",
+      "traduccion": "Estuve a punto de tocarle el trasero por accidente.[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "14439",
+      "original": "I pull out the case that rubbed against my fingers and pass it to Tohsaka.",
+      "traduccion": "Saco el estuche que me rozó los dedos y se lo paso a Tohsaka."
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "14440",
+      "original": "\"All right...\"[lr]",
+      "traduccion": "\"Bien...\"[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "14441",
+      "original": "I twist my body and distance myself from her.[lr]",
+      "traduccion": "Me giro y me separo un poco de ella.[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "14442",
+      "original": "We can't be entangled forever... Wait, can this treasure box even fit the two of us...?",
+      "traduccion": "No podemos quedarnos enredados para siempre... Espera, ¿de verdad cabemos los dos en este cofre...?"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "14443",
+      "original": "\"Tohsaka. How does this box work?\"[lr]",
+      "traduccion": "\"Tohsaka. ¿Cómo funciona este cofre?\"[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "14444",
+      "original": "\"It's just how it looks.[lr]",
+      "traduccion": "\"Es tal como se ve.[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "14445",
+      "original": "The size doesn't matter, it's a refractive space that can fit whatever goes inside.[lr]",
+      "traduccion": "El tamaño no importa. Es un espacio refractivo que se acomoda a todo lo que entra.[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "14446",
+      "original": "Once you get stored, that's it. It's a box with some magic where you can't get out right away.\"",
+      "traduccion": "Una vez que te guarda dentro, ya está. Tiene un hechizo que impide salir enseguida.\""
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "14447",
+      "original": "\"That's it once you get stored... There's no way to get out?\"[lr]",
+      "traduccion": "\"Una vez que te guarda dentro, ya está... ¿No hay forma de salir?\"[lr]"
+    }
+  ]
+}

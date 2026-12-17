@@ -1,0 +1,455 @@
+{
+  "sha256_origen": "6fab44e50dd3cb14965fb9fbaa074392f5bd9310266576ab930767e0e0f24dd3",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4srpcang4drd31p2frat56b4kl.epk",
+  "entradas": [
+    {
+      "linea": 574,
+      "columna": "text",
+      "id": "36963",
+      "original": "I wonder if I phrased something incorrectly...",
+      "traduccion": "Me pregunto si formulé mal alguna pregunta..."
+    },
+    {
+      "linea": 575,
+      "columna": "text",
+      "id": "36964",
+      "original": "\"If you all let your guards down, Shirou could eat you up at any time!\"",
+      "traduccion": "\"¡Si bajan la guardia, Shirou se las puede comer en cualquier momento!\""
+    },
+    {
+      "linea": 576,
+      "columna": "text",
+      "id": "36965",
+      "original": "\"Ehhhh!?\"",
+      "traduccion": "\"¡¿Eeeeh?!\""
+    },
+    {
+      "linea": 577,
+      "columna": "text",
+      "id": "36966",
+      "original": "\"Ugh... Emiya... That guy...\"",
+      "traduccion": "\"Uf... Emiya... Ese tipo...\""
+    },
+    {
+      "linea": 578,
+      "columna": "text",
+      "id": "36967",
+      "original": "\"No, thank you.\"",
+      "traduccion": "\"No, gracias.\""
+    },
+    {
+      "linea": 579,
+      "columna": "text",
+      "id": "36968",
+      "original": "\"Hey, don't just believe me! Shirou isn't that much of a horndog!\"",
+      "traduccion": "\"¡Oigan, no se lo crean así como así! ¡Shirou no es tan salido!\""
+    },
+    {
+      "linea": 580,
+      "columna": "text",
+      "id": "36969",
+      "original": "\"I adopted him from Kiritsugu and took good care of him, so how could I ever make up for it if he grew up into some pervy kid!\"",
+      "traduccion": "\"Me hice cargo de él por Kiritsugu y lo cuidé bien. ¡¿Cómo se supone que voy a dar la cara si creció y se volvió un pervertido?!\""
+    },
+    {
+      "linea": 581,
+      "columna": "text",
+      "id": "36970",
+      "original": "Ms. Fujimura is quite flustered.[lr]",
+      "traduccion": "La profesora Fujimura está bastante alterada.[lr]"
+    },
+    {
+      "linea": 582,
+      "columna": "text",
+      "id": "36971",
+      "original": "Drat, how should we brib[line len=2]I mean, pacify her?",
+      "traduccion": "Caramba, ¿cómo podremos sobor[line len=2]digo, tranquilizarla?"
+    },
+    {
+      "linea": 583,
+      "columna": "text",
+      "id": "36972",
+      "original": "\"A-are you okay, ma'am?\"",
+      "traduccion": "\"¿E-está bien, profesora?\""
+    },
+    {
+      "linea": 584,
+      "columna": "text",
+      "id": "36973",
+      "original": "\"You don't look all right.\"",
+      "traduccion": "\"No tiene buena cara.\""
+    },
+    {
+      "linea": 585,
+      "columna": "text",
+      "id": "36974",
+      "original": "\"I-I'm totally sane! [large]They're [rf]the crazy ones! The food looks really yummy, though!\"",
+      "traduccion": "\"¡E-estoy perfectamente cuerda! [large]¡Los locos son [rf]ellos! Aunque la comida se ve riquísima.\""
+    },
+    {
+      "linea": 586,
+      "columna": "text",
+      "id": "36975",
+      "original": "Her finger is pointing at the front gate of the Emiya residence.[lr]",
+      "traduccion": "Señala con el dedo la entrada principal de la casa Emiya.[lr]"
+    },
+    {
+      "linea": 587,
+      "columna": "text",
+      "id": "36976",
+      "original": "...I'm impressed that he lives in an estate that resembles a samurai's residence. It's no surprise that he has multiple roommates, then.[lr]",
+      "traduccion": "...Me impresiona que viva en una propiedad que parece la residencia de un samurái. Con razón vive con varias personas.[lr]"
+    },
+    {
+      "linea": 588,
+      "columna": "text",
+      "id": "36977",
+      "original": "...Wait, it's still strange that Lady Tohsaka and Lady Matou live there.[lr]",
+      "traduccion": "...Un momento. Sigue siendo raro que Lady Tohsaka y Lady Matou vivan allí.[lr]"
+    },
+    {
+      "linea": 589,
+      "columna": "text",
+      "id": "36978",
+      "original": "More importantly, we can't proceed with this conversation unless we calm Ms. Fujimura down.[lr]",
+      "traduccion": "Lo más importante es que no podemos seguir hablando hasta que se calme la profesora Fujimura.[lr]"
+    },
+    {
+      "linea": 590,
+      "columna": "text",
+      "id": "36979",
+      "original": "I clap her on the shoulders with both hands, imagining that this is how to treat an older person in a position of respect.",
+      "traduccion": "Le doy una palmada en los hombros con ambas manos. Me imagino que así se trata a una persona mayor en una posición de respeto."
+    },
+    {
+      "linea": 591,
+      "columna": "text",
+      "id": "36980",
+      "original": "\"I'm terribly sorry, Ms. Fujimura. I wasn't trying to pry into Emiya's challenging home environment. I only wanted to ask if he is dating Lady Mitsuzuri.\"",
+      "traduccion": "\"Lo lamento mucho, profesora Fujimura. No intentaba entrometerme en la complicada vida doméstica de Emiya. Solo quería preguntar si sale con Lady Mitsuzuri.\""
+    },
+    {
+      "linea": 592,
+      "columna": "text",
+      "id": "36981",
+      "original": "\"Huh? You mean they aren't already dating?\"",
+      "traduccion": "\"¿Eh? ¿Me dicen que todavía no están saliendo?\""
+    },
+    {
+      "linea": 593,
+      "columna": "text",
+      "id": "36982",
+      "original": "Did I completely misunderstand her dramatic reaction earlier?[lr]",
+      "traduccion": "¿Malinterpreté por completo su reacción dramática de antes?[lr]"
+    },
+    {
+      "linea": 594,
+      "columna": "text",
+      "id": "36983",
+      "original": "I suddenly feel weak at the knees...",
+      "traduccion": "De pronto me flaquean las rodillas..."
+    },
+    {
+      "linea": 595,
+      "columna": "text",
+      "id": "36984",
+      "original": "\"They are, aren't they?\"",
+      "traduccion": "\"Están saliendo, ¿verdad?\""
+    },
+    {
+      "linea": 596,
+      "columna": "text",
+      "id": "36985",
+      "original": "\"Stop confusing her with your wishful thinking, Makino-G.\"",
+      "traduccion": "\"Deja de confundirla con lo que quieres que sea verdad, Makino-G.\""
+    },
+    {
+      "linea": 597,
+      "columna": "text",
+      "id": "36986",
+      "original": "\"W-what do you think, Ms. Fujimura?\"",
+      "traduccion": "\"¿Q-qué cree usted, profesora Fujimura?\""
+    },
+    {
+      "linea": 598,
+      "columna": "text",
+      "id": "36987",
+      "original": "Yukika pipes up while I'm rebuking Makidera.[lr]",
+      "traduccion": "Yukika interviene mientras reprendo a Makidera.[lr]"
+    },
+    {
+      "linea": 599,
+      "columna": "text",
+      "id": "36988",
+      "original": "She suddenly goes quiet, considering the question.",
+      "traduccion": "La profesora se queda de pronto callada, pensando en la pregunta."
+    },
+    {
+      "linea": 600,
+      "columna": "text",
+      "id": "36989",
+      "original": "\"Hm... Now that you mention it, they are friends, but I don't think they're in a romantic relationship.\"",
+      "traduccion": "\"Mmm... Ahora que lo mencionan, son amigos, pero no creo que haya una relación amorosa entre ellos.\""
+    },
+    {
+      "linea": 601,
+      "columna": "text",
+      "id": "36990",
+      "original": "\"Well, we have proof...\"",
+      "traduccion": "\"Bueno, tenemos pruebas...\""
+    },
+    {
+      "linea": 602,
+      "columna": "text",
+      "id": "36991",
+      "original": "\"Really? What proof? Want me to leak it?\"",
+      "traduccion": "\"¿En serio? ¿Qué pruebas? ¿Quieren que las divulgue?\""
+    },
+    {
+      "linea": 603,
+      "columna": "text",
+      "id": "36992",
+      "original": "Ms. Fujimura leans toward Makidera, looking intrigued.[lr]",
+      "traduccion": "La profesora Fujimura se inclina hacia Makidera, intrigada.[lr]"
+    },
+    {
+      "linea": 604,
+      "columna": "text",
+      "id": "36993",
+      "original": "...I think these two may be birds of a feather, but I need to keep this conversation on track.[lr]",
+      "traduccion": "...Creo que estas dos son tal para cual, pero tengo que mantener la conversación en su cauce.[lr]"
+    },
+    {
+      "linea": 605,
+      "columna": "text",
+      "id": "36994",
+      "original": "I get between them, and turn to our expectant teacher.",
+      "traduccion": "Me interpongo entre ambas y me vuelvo hacia nuestra expectante profesora."
+    },
+    {
+      "linea": 606,
+      "columna": "text",
+      "id": "36995",
+      "original": "\"We don't have proof, exactly. After Lady Tohsaka and Emiya had an apparent falling-out, we saw Emiya having a friendly chat with Lady Mitsuzuri.\"",
+      "traduccion": "\"No tenemos pruebas, exactamente. Después de que Lady Tohsaka y Emiya aparentemente se pelearan, vimos a Emiya conversando con Lady Mitsuzuri en tono amistoso.\""
+    },
+    {
+      "linea": 607,
+      "columna": "text",
+      "id": "36996",
+      "original": "\"Isn't that proof enough? We've got circumstantial evidence.\"",
+      "traduccion": "\"¿No basta eso como prueba? Tenemos indicios.\""
+    },
+    {
+      "linea": 608,
+      "columna": "text",
+      "id": "36997",
+      "original": "I deliberately ignore her grumbling.[lr]",
+      "traduccion": "Ignoro deliberadamente su refunfuño.[lr]"
+    },
+    {
+      "linea": 609,
+      "columna": "text",
+      "id": "36998",
+      "original": "Ms. Fujimura thinks about the limited evidence we have.",
+      "traduccion": "La profesora Fujimura reflexiona sobre los pocos indicios que tenemos."
+    },
+    {
+      "linea": 610,
+      "columna": "text",
+      "id": "36999",
+      "original": "\"Hmm... But they're both from the kyudo club, and I think Miss Mitsuzuri still sees Shirou as a rival. They don't dislike each other, though.\"",
+      "traduccion": "\"Mmm... Pero los dos son del club de kyudo, y creo que la señorita Mitsuzuri todavía ve a Shirou como un rival. Aunque no se caen mal.\""
+    },
+    {
+      "linea": 611,
+      "columna": "text",
+      "id": "37000",
+      "original": "\"That's why we weren't positive. We thought you might be able to shed some light on it...\"",
+      "traduccion": "\"Por eso no estábamos seguras. Pensamos que quizá usted podría aclararnos algo...\""
+    },
+    {
+      "linea": 612,
+      "columna": "text",
+      "id": "37001",
+      "original": "I steal a glance at Ms. Fujimura's expression.[lr]",
+      "traduccion": "Miro de reojo la expresión de la profesora Fujimura.[lr]"
+    },
+    {
+      "linea": 613,
+      "columna": "text",
+      "id": "37002",
+      "original": "Earlier, she laughed bashfully when we asked her for help, but now she's harder to read.[lr]",
+      "traduccion": "Antes, cuando le pedimos ayuda, se rio con timidez. Ahora es más difícil saber qué piensa.[lr]"
+    },
+    {
+      "linea": 614,
+      "columna": "text",
+      "id": "37003",
+      "original": "Her attention seems focused on some distant place, rather than us.[lr]",
+      "traduccion": "Parece tener la atención puesta en algún lugar lejano.[lr]"
+    },
+    {
+      "linea": 615,
+      "columna": "text",
+      "id": "37004",
+      "original": "From her earlier furor to her gloom now, it's hard to reconcile this with the Ms. Fujimura we know.",
+      "traduccion": "Entre el furor de antes y esta tristeza, cuesta reconocer a la profesora Fujimura de siempre."
+    },
+    {
+      "linea": 616,
+      "columna": "text",
+      "id": "37005",
+      "original": "\"...I think Miss Mitsuzuri really isn't dating Shirou after all.\"",
+      "traduccion": "\"...Creo que, después de todo, la señorita Mitsuzuri de verdad no está saliendo con Shirou.\""
+    },
+    {
+      "linea": 617,
+      "columna": "text",
+      "id": "37006",
+      "original": "\"Huh... Why do you say that?\"",
+      "traduccion": "\"Ah... ¿Por qué lo dice?\""
+    },
+    {
+      "linea": 618,
+      "columna": "text",
+      "id": "37007",
+      "original": "\"It's my intuition as his big sister, I guess. And as a teacher, too.\"",
+      "traduccion": "\"Supongo que es mi instinto de hermana mayor. Y de profesora, también.\""
+    },
+    {
+      "linea": 619,
+      "columna": "text",
+      "id": "37008",
+      "original": "She tries to laugh it off.[lr]",
+      "traduccion": "Intenta disimularlo con una risa.[lr]"
+    },
+    {
+      "linea": 620,
+      "columna": "text",
+      "id": "37009",
+      "original": "I react with neither dejection nor relief to her conclusion. I just impassively accept what's unfolding before me.",
+      "traduccion": "Su conclusión no me causa desilusión ni alivio. Me limito a aceptar con calma lo que ocurre frente a mí."
+    },
+    {
+      "linea": 621,
+      "columna": "text",
+      "id": "37010",
+      "original": "\"Right now, Miss Tohsaka and Sakura have a soft spot for Shirou, but things would be a lot worse if your theory was true.\"",
+      "traduccion": "\"Ahora mismo la señorita Tohsaka y Sakura tienen debilidad por Shirou. Si su teoría fuera cierta, las cosas estarían mucho peor.\""
+    },
+    {
+      "linea": 622,
+      "columna": "text",
+      "id": "37011",
+      "original": "\"Shirou's always been awkward around girls. Even now he still makes a mess of things, to be honest.\"",
+      "traduccion": "\"Shirou siempre ha sido torpe con las chicas. A decir verdad, todavía mete la pata.\""
+    },
+    {
+      "linea": 623,
+      "columna": "text",
+      "id": "37012",
+      "original": "She muses, with a mixture of nostalgia and tenderness.[lr]",
+      "traduccion": "Lo dice pensativa, con una mezcla de nostalgia y ternura.[lr]"
+    },
+    {
+      "linea": 624,
+      "columna": "text",
+      "id": "37013",
+      "original": "It doesn't feel right to interrupt her right now.",
+      "traduccion": "No parece correcto interrumpirla ahora."
+    },
+    {
+      "linea": 625,
+      "columna": "text",
+      "id": "37014",
+      "original": "\"I didn't raise Shirou to be someone cunning enough to make a move on Miss Mitsuzuri despite all that. [cacheimage storage=藤08d(中)][wvl][chgfg time=300 storage=藤08d(中) textoff=0]Ah, sorry if that makes you uncomfortable.\"",
+      "traduccion": "\"Yo no crié a Shirou para que fuera tan astuto como para intentar algo con la señorita Mitsuzuri a pesar de todo eso. [cacheimage storage=藤08d(中)][wvl][chgfg time=300 storage=藤08d(中) textoff=0]Ay, perdón si las incomodo.\""
+    },
+    {
+      "linea": 626,
+      "columna": "text",
+      "id": "37015",
+      "original": "\"No, this is very interesting,\" I answer quietly.[lr]",
+      "traduccion": "\"No, es muy interesante\", respondo en voz baja.[lr]"
+    },
+    {
+      "linea": 627,
+      "columna": "text",
+      "id": "37016",
+      "original": "Ms. Fujimura's warm, lonely smile suddenly shifts, as if she just remembered something, and she sidles up to us.",
+      "traduccion": "La sonrisa cálida y solitaria de la profesora Fujimura cambia de golpe, como si acabara de recordar algo, y ella se nos acerca de lado."
+    },
+    {
+      "linea": 628,
+      "columna": "text",
+      "id": "37017",
+      "original": "\"Y'know, things were really tough when Miss Tohsaka and Shirou started dating. [cacheimage storage=由紀香制服01c(中)][wvl][chgfg time=300 storage=由紀香制服01c(中) textoff=0]I had a front-row seat to the whole mess!\"",
+      "traduccion": "\"¿Saben? La cosa fue realmente difícil cuando la señorita Tohsaka y Shirou empezaron a salir. [cacheimage storage=由紀香制服01c(中)][wvl][chgfg time=300 storage=由紀香制服01c(中) textoff=0]¡Yo vi todo ese lío desde primera fila!\""
+    },
+    {
+      "linea": 629,
+      "columna": "text",
+      "id": "37018",
+      "original": "\"Huh? What do you mean by tough...?\"",
+      "traduccion": "\"¿Eh? ¿Difícil en qué sentido...?\""
+    },
+    {
+      "linea": 630,
+      "columna": "text",
+      "id": "37019",
+      "original": "\"Mufufufu, despite appearances, Miss Tohsaka went after Shirou really aggressively. Out of nowhere. [cacheimage storage=蒔寺制服01g(中)][wvl][chgfg time=300 storage=蒔寺制服01g(中) textoff=0]She just showed up and announced she was moving in! That threw us for a loop!\"",
+      "traduccion": "\"Je, je, je. Aunque no lo parezca, la señorita Tohsaka fue por Shirou con todo. De la nada. [cacheimage storage=蒔寺制服01g(中)][wvl][chgfg time=300 storage=蒔寺制服01g(中) textoff=0]¡Apareció un día y anunció que se mudaba a su casa! ¡Nos dejó desconcertados!\""
+    },
+    {
+      "linea": 631,
+      "columna": "text",
+      "id": "37020",
+      "original": "\"Are we talking about the same Tohsaka? [cacheimage storage=蒔寺制服04b(中)][wvl][chgfg time=300 storage=蒔寺制服04b(中) textoff=0]...That doesn't sound like her. Maybe Emiya's got some dirt on her.\"",
+      "traduccion": "\"¿Hablamos de la misma Tohsaka? [cacheimage storage=蒔寺制服04b(中)][wvl][chgfg time=300 storage=蒔寺制服04b(中) textoff=0]...No parece propio de ella. Tal vez Emiya sepa algo que pueda usar en su contra.\""
+    },
+    {
+      "linea": 632,
+      "columna": "text",
+      "id": "37021",
+      "original": "I think I can hear Makidera gnashing her teeth.",
+      "traduccion": "Creo oír a Makidera rechinar los dientes."
+    },
+    {
+      "linea": 633,
+      "columna": "text",
+      "id": "37022",
+      "original": "...I'm very interested in hearing how Emiya and Lady Tohsaka grew closer. They never seemed to have much to do with each other before they started going out.[lr]",
+      "traduccion": "...Me interesa muchísimo saber cómo se acercaron Emiya y Lady Tohsaka. Antes de empezar a salir, nunca parecían tener mucho que ver.[lr]"
+    },
+    {
+      "linea": 634,
+      "columna": "text",
+      "id": "37023",
+      "original": "Yukika blushes as the conversation becomes more candid.[lr]",
+      "traduccion": "Yukika se sonroja a medida que la conversación se hace más franca.[lr]"
+    },
+    {
+      "linea": 635,
+      "columna": "text",
+      "id": "37024",
+      "original": "I'm not sure whether I want to talk about Lady Mitsuzuri or Lady Tohsaka anymore.",
+      "traduccion": "Ya no sé si quiero hablar de Lady Mitsuzuri o de Lady Tohsaka."
+    },
+    {
+      "linea": 636,
+      "columna": "text",
+      "id": "37025",
+      "original": "\"And what did Emiya do? He's still a boy. Did he creep into her room at night?\"",
+      "traduccion": "\"¿Y qué hizo Emiya? Al fin y al cabo es un chico. ¿Se metió a escondidas en su habitación por la noche?\""
+    },
+    {
+      "linea": 637,
+      "columna": "text",
+      "id": "37026",
+      "original": "\"No, but they apparently did go out on dates at night.\"",
+      "traduccion": "\"No, pero por lo visto sí salían juntos de noche.\""
+    }
+  ]
+}

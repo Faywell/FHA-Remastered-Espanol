@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "a84b856725a65bb98223a492a114087048a1147d9f1cf2b5712c2f41b1155cd0",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3b6oitjb5tfvgjoj2s64r8uueh.epk",
+  "entradas": [
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "13826",
+      "original": "\"Yes, if it was this treadmill...\"",
+      "traduccion": "\"Sí, con esta caminadora...\""
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "13827",
+      "original": "\"Mrgh, this is an exercise bike, this is a Bodyblade, and an exercise ball...[lr]",
+      "traduccion": "\"Mmm, esto es una bicicleta fija, esto un Bodyblade y un balón de ejercicio...[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "13828",
+      "original": "Oh, there is even a power tower, then I shall[line len=2]\"[lr]",
+      "traduccion": "Ah, hasta hay una torre de dominadas. Entonces voy a[line len=2]\"[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "13829",
+      "original": "\"Saber, what are you doing?\"",
+      "traduccion": "\"Saber, ¿qué estás haciendo?\""
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "13830",
+      "original": "\"Saber, what are you doing?\"[lr]",
+      "traduccion": "\"Saber, ¿qué estás haciendo?\"[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "13831",
+      "original": "I call to her.[lr]",
+      "traduccion": "La llamo.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "13832",
+      "original": "...Well. I seem to be interrupting her while she's having fun playing around.",
+      "traduccion": "...Bueno. Parece que interrumpo justo cuando se estaba divirtiendo."
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "13833",
+      "original": "\"...Shirou, this is[line len=2]\"[lr]",
+      "traduccion": "\"...Shirou, esto es[line len=2]\"[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "13835",
+      "original": "\"This is the catalyst that Rin left behind.[lr]",
+      "traduccion": "\"Este es el catalizador que dejó Rin.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "13836",
+      "original": "I was investigating each item one by one to make sure they're not affecting the world negatively after soaking in magical energy and transforming.[lr]",
+      "traduccion": "Estaba investigando los objetos uno por uno para asegurarme de que no perjudicaran al mundo tras absorber energía mágica y transformarse.[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "13837",
+      "original": "At mages' workshops, there are times when items gain their own will with magical energy and attack intruders[line len=3]\"[lr]",
+      "traduccion": "En los talleres de los magos a veces los objetos cobran voluntad propia con la energía mágica y atacan a los intrusos[line len=3]\"[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "13839",
+      "original": "I imagine the bizarre scenario of me being attacked by a power tower.[lr]",
+      "traduccion": "Me imagino la escena absurda de una torre de dominadas atacándome.[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "13840",
+      "original": "...I don't have the confidence that I would be able to come back alive.",
+      "traduccion": "...No tengo la menor seguridad de salir vivo de esa."
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "13841",
+      "original": "\"...Well, Saber. That's Tohsaka's training equipment. It's not being used as a catalyst or as magecraft materials.\"[lr]",
+      "traduccion": "\"...Bueno, Saber. Eso es el equipo de entrenamiento de Tohsaka. No lo usa como catalizador ni como material para su hechicería.\"[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "13842",
+      "original": "\"...Is that true?\"",
+      "traduccion": "\"...¿Es cierto?\""
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "13843",
+      "original": "\"She must be using this as a storage room, since she doesn't do any large-scale rituals anymore.\"[lr]",
+      "traduccion": "\"Debe de usar esto como almacén, ya que no hace rituales a gran escala.\"[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "13844",
+      "original": "\"...Oh.\"[lr]",
+      "traduccion": "\"...Ah.\"[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "13845",
+      "original": "\"Huh?\"",
+      "traduccion": "\"¿Eh?\""
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "13846",
+      "original": "\"Then I will continue cleaning here. I just have to put this training equipment into one place, correct?\"[lr]",
+      "traduccion": "\"Entonces seguiré limpiando aquí. Solo tengo que juntar el equipo de entrenamiento en un lugar, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "13847",
+      "original": "\"Yeah. No need to go overboard with the basement.[lr]",
+      "traduccion": "\"Sí. No hace falta esmerarse de más con el sótano.[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "13848",
+      "original": "I was gonna ask you to clean outside too, but should I help?\"[lr]",
+      "traduccion": "También iba a pedirte que limpiaras afuera. ¿Quieres que te ayude?\"[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "13849",
+      "original": "\"No, I am fine by myself.[lr]",
+      "traduccion": "\"No, puedo sola.[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "13850",
+      "original": "Please take care of the inside of the house, Shirou.\"",
+      "traduccion": "Encárgate del interior, por favor, Shirou.\""
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "13851",
+      "original": "She bows towards me, and I nod.[lr]",
+      "traduccion": "Hace una reverencia y yo asiento.[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "13852",
+      "original": "All right, next is[line len=3]Tohsaka's room maybe?",
+      "traduccion": "Bien, lo siguiente será[line len=3]¿el dormitorio de Tohsaka?"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "13853",
+      "original": "\"...Sakura?\"[lr]",
+      "traduccion": "\"...¿Sakura?\"[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "13854",
+      "original": "Sakura is reading something in Tohsaka's room.[lr]",
+      "traduccion": "Sakura está leyendo algo en el cuarto de Tohsaka.[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "13855",
+      "original": "She must've noticed that I came, as she hides whatever she was reading.[clfg textoff=0 time=300 pos=all]",
+      "traduccion": "Debe de haber notado que llegué, porque esconde lo que estaba leyendo.[clfg textoff=0 time=300 pos=all]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "13856",
+      "original": "\"What were you reading, Sakura?\"[lr]",
+      "traduccion": "\"¿Qué leías, Sakura?\"[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "13857",
+      "original": "\"I-I wasn't looking for Nee-san's diary or anything.[lr]",
+      "traduccion": "\"N-No estaba buscando el diario de Nee-san ni nada parecido.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "13858",
+      "original": "As I was fixing the bed sheets, some letter in English came out, so I couldn't help but get curious and skim it.\"[lr]",
+      "traduccion": "Mientras acomodaba las sábanas apareció una carta en inglés. Me dio curiosidad y no pude evitar leerla por encima.\"[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "13859",
+      "original": "\"That can't be helped. Tohsaka was careless for not storing her letters. But an English letter, you said?\"",
+      "traduccion": "\"Es comprensible. Tohsaka fue descuidada al dejar sus cartas ahí. ¿Dices que estaba en inglés?\""
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "13860",
+      "original": "\"Yes, it's this...\"[lr]",
+      "traduccion": "\"Sí, es esta...\"[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "13861",
+      "original": "What Sakura showed me was an envelope that had the airmail border.",
+      "traduccion": "Sakura me muestra un sobre con el borde típico del correo aéreo."
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "13862",
+      "original": "\"Oh, it's from overseas. Who was it from?\"[lr]",
+      "traduccion": "\"Ah, viene de otro país. ¿De quién era?\"[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "13863",
+      "original": "\"Um... From...\"[lr]",
+      "traduccion": "\"Eh... De...\"[lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "13864",
+      "original": "\"Oof, isn't that...\"[lr]",
+      "traduccion": "\"Uf, ¿no es de...?\"[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "13865",
+      "original": "...The airmail was a letter from the Mage's Association.[lr]",
+      "traduccion": "...La carta venía de la Mage's Association.[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "13866",
+      "original": "Tohsaka is a mage who is an administrator of these lands, so it's not odd that she's directly receiving directions or orders.",
+      "traduccion": "Tohsaka es la maga que administra estas tierras, así que no es raro que reciba instrucciones u órdenes directas."
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "13867",
+      "original": "\"Nee-san has it hard too.[lr]",
+      "traduccion": "\"Nee-san tampoco la tiene fácil.[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "13868",
+      "original": "See, she has this many letters and books spread out.\"[lr]",
+      "traduccion": "Mira cuántas cartas y libros tiene esparcidos.\"[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "13869",
+      "original": "\"...She's gonna eventually lose some.\"[lr]",
+      "traduccion": "\"...Al final se le va a perder algo.\"[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "13870",
+      "original": "There's a pile of opened envelopes and writing paper stacked up.",
+      "traduccion": "Hay una pila de sobres abiertos y hojas de papel de carta."
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "13871",
+      "original": "\"Kiritsugu didn't get anything... I guess that's obvious since he was freelance.\"[lr]",
+      "traduccion": "\"A Kiritsugu nunca le llegaba nada... Tiene sentido, porque trabajaba por su cuenta.\"[lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "13872",
+      "original": "\"They didn't come to my place either, Nee-san really is impressive...\"",
+      "traduccion": "\"A mi casa tampoco llegaban. Nee-san de verdad es impresionante...\""
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "13873",
+      "original": "Sakura puts the letter back in the envelope and slides it back inside the bed like it was before.[lr]",
+      "traduccion": "Sakura vuelve a meter la carta en el sobre y lo desliza entre las sábanas, tal como estaba.[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "13874",
+      "original": "She's being considerate, but if that's the case, I feel like she should just leave it on the desk.",
+      "traduccion": "Lo hace por consideración, pero en ese caso me parece que sería mejor dejarlo en el escritorio."
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "13875",
+      "original": "\"Oh, I need to write a letter to Nee-san... [cacheimage storage=桜私服06a(中)][wvl][chgfg textoff=0 storage=桜私服06a(中) time=300]I promised her.\"[lr]",
+      "traduccion": "\"Ah, tengo que escribirle a Nee-san... [cacheimage storage=桜私服06a(中)][wvl][chgfg textoff=0 storage=桜私服06a(中) time=300]Se lo prometí.\"[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "13876",
+      "original": "\"Like updating her on the current situation?\"",
+      "traduccion": "\"¿Para ponerla al día?\""
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "13877",
+      "original": "\"Yes, she told me to let her know if anything happens.[lr]",
+      "traduccion": "\"Sí, me pidió que le avisara si pasaba algo.[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "13878",
+      "original": "I'll write it, so do you have any message for Nee-san, Senpai?\"[lr]",
+      "traduccion": "Yo escribiré la carta. ¿Tienes algún mensaje para Nee-san, Senpai?\"[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "13879",
+      "original": "\"Oof... That's really putting me on the spot.[lr]",
+      "traduccion": "\"Uf... Eso sí me pone en un aprieto.[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "13880",
+      "original": "Can I give you a message later, Sakura?\"",
+      "traduccion": "¿Puedo darte el mensaje más tarde, Sakura?\""
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "13881",
+      "original": "\"Yes, got it.[lr]",
+      "traduccion": "\"Sí, entendido.[lr]"
+    }
+  ]
+}

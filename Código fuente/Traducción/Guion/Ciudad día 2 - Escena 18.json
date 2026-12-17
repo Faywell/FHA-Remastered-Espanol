@@ -1,0 +1,287 @@
+{
+  "sha256_origen": "5c5ffdb115ce152d24af4aefeb8a863a1310c0e27cb4c31aba0d8da986da25ec",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2bbu6uitm7dmoldo4vuvh66721.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "14489",
+      "original": "As I try stopping by the Matou house on a whim, I make eye contact with Sakura who is looking around in front of the entrance.[lr]",
+      "traduccion": "Me da por pasar por la casa Matou y cruzo la mirada con Sakura, que está en la entrada mirando a todos lados.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "14490",
+      "original": "\"Oh, Senpai. Did you have any business at our house?\"[lr]",
+      "traduccion": "\"Ah, Senpai. ¿Tenías algo que hacer en casa?\"[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "14491",
+      "original": "\"No, I just happened to pass by. What were you doing? Did you lose your house key or something?\"",
+      "traduccion": "\"No, solo pasaba por aquí. ¿Qué hacías? ¿Perdiste la llave o algo así?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "14492",
+      "original": "\"I-I'm fine, even I wouldn't lose it that often.[lr]",
+      "traduccion": "\"E-Estoy bien. Ni yo la pierdo tan a menudo.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "14493",
+      "original": "Besides, even if I lose it, I can open the door on my own so this is no big deal.\"[wvs][clfg textoff=0 pos=all rule=シャッター左から time=400]",
+      "traduccion": "Además, aunque la pierda, puedo abrir la puerta por mi cuenta. No es para tanto.\"[wvs][clfg textoff=0 pos=all rule=シャッター左から time=400]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "14494",
+      "original": "Oh, the Matou house set up a self-locking door.[lr]",
+      "traduccion": "Ah, los Matou le pusieron a la puerta una cerradura que se activa sola.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "14495",
+      "original": "It must be a thing called a magecraft lock, which is the same as the one at Tohsaka's.[lr]",
+      "traduccion": "Debe de ser una cerradura de hechicería como la de casa de Tohsaka.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "14496",
+      "original": "It's been getting dangerous out again, so that is fantastic but...",
+      "traduccion": "Últimamente ha vuelto a ser peligroso andar por ahí, así que eso está muy bien, pero..."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "14497",
+      "original": "\"Hey. What is Shinji going to do about that?\"[lr]",
+      "traduccion": "\"Oye, ¿y cómo va a arreglárselas Shinji?\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "14498",
+      "original": "\"Shinji has his own keys. For the door, the living room, the bathroom, and his own room.\"[lr]",
+      "traduccion": "\"Shinji tiene sus propias llaves. Una para la entrada, otra para la sala, otra para el baño y otra para su cuarto.\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "14500",
+      "original": "To sum it up, if Shinji loses his keys, then he'll end up in the streets.",
+      "traduccion": "En resumen, si Shinji pierde las llaves, se queda en la calle."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "14501",
+      "original": "It seems like there are locks on all the doors in the mansion. What a strict way to run a household.[lr]",
+      "traduccion": "Parece que todas las puertas de la mansión tienen cerradura. Qué manera tan estricta de llevar una casa.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "14502",
+      "original": "Also, I probably wouldn't be able to go inside either.[lr]",
+      "traduccion": "Además, seguramente yo tampoco podría entrar.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "14503",
+      "original": "When I go hang out at the Matou house, I need to make sure I don't get separated from Sakura.",
+      "traduccion": "Cuando vaya de visita a casa de los Matou, tendré que procurar no separarme de Sakura."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "14504",
+      "original": "\"...Oh, so that's why Shinji's keyholder has looked like a jailer's recently. So, what are you doing at the door if you didn't lose your key and don't even need one?\"",
+      "traduccion": "\"...Ah, con razón el llavero de Shinji parece el de un carcelero últimamente. Entonces, ¿qué haces en la puerta si no perdiste la llave y ni siquiera la necesitas?\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "14505",
+      "original": "\"Umm... My grandfather told me to wait at the door since we'll have a visitor.[lr]",
+      "traduccion": "\"Eh... Mi abuelo me dijo que esperara en la entrada porque vamos a recibir una visita.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "14506",
+      "original": "Apparently it's a visitor coming from afar, and although he wants to send them back, he has to welcome them due to his position.\"",
+      "traduccion": "Al parecer viene de lejos y, aunque él preferiría mandarla de vuelta, por su posición tiene que recibirla.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "14507",
+      "original": "\"...Sounds complicated. Is it Grandpa Zouken's visitor?\"[lr]",
+      "traduccion": "\"...Suena complicado. ¿Es una visita para el abuelo Zouken?\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "14508",
+      "original": "\"Apparently it's a visitor who would originally come to Nee-san's place. But since Nee-san is gone, they said they'll come greet my grandfather as a substitute.\"",
+      "traduccion": "\"En principio iba a visitar a Nee-san. Pero, como Nee-san está fuera, dijo que vendría a saludar a mi abuelo en su lugar.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "14509",
+      "original": "I see. So it must be someone from the Mage's Association or the Church making their rounds.",
+      "traduccion": "Ya veo. Debe de ser alguien de la Mage's Association o de la Iglesia que está haciendo su ronda."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "14510",
+      "original": "\"Sorry for interrupting you. I'll go home before they pick a fight with me.\"[lr]",
+      "traduccion": "\"Perdón por interrumpirte. Mejor me voy a casa antes de que me busquen pelea.\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "14511",
+      "original": "\"That will be helpful. Nee-san often says that you can't be seen by the people from the Mage's Association or the Church. She says that you're a protected animal or something.\"[lr]",
+      "traduccion": "\"Me harías un favor. Nee-san suele decir que la gente de la Mage's Association o de la Iglesia no debe verte. Dice que eres un animal protegido o algo así.\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "14512",
+      "original": "I want to denounce her next time, asking her who's the one who is abusing that protected animal.",
+      "traduccion": "La próxima vez quiero reclamarle y preguntarle quién es la que maltrata a ese animal protegido."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "14513",
+      "original": "\"All right, I'm gonna head home first then. Call me if you'll get home late. I'll come pick you up.\"[lr]",
+      "traduccion": "\"Bien, entonces me adelanto a casa. Llámame si vas a volver tarde. Vendré a buscarte.\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "14514",
+      "original": "\"Okay, I will be sure to call you.\"[lr]",
+      "traduccion": "\"De acuerdo. No me olvidaré de llamarte.\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "14515",
+      "original": "I wave and leave the Matou house.[lr]",
+      "traduccion": "Me despido con la mano y me alejo de la casa Matou.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "14516",
+      "original": "...It's just my curious spirit, but maybe I'll ask just a bit more about them.",
+      "traduccion": "...Es pura curiosidad, pero quizá pueda preguntarle algo más sobre esa visita."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "14517",
+      "original": "\"Hey, Sakura. What kind of person is that visitor?\"[lr]",
+      "traduccion": "\"Oye, Sakura. ¿Quién viene de visita?\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "14518",
+      "original": "\"Ummm, I heard that they are the new overseer that was dispatched.[lr]",
+      "traduccion": "\"Eh... Según oí, es la persona que enviaron para ser el nuevo supervisor.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "14519",
+      "original": "My grandfather said that once they receive the official letter of appointment, they might move here as the acting prelate.\"[lr]",
+      "traduccion": "Mi abuelo dijo que, cuando reciba el nombramiento oficial, quizá se instale aquí como prelado en funciones.\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "14520",
+      "original": "So that means old Dielo would go back to his home country.[lr]",
+      "traduccion": "Eso significa que el viejo Dielo volverá a su país.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "14521",
+      "original": "Well, it's weird to think that someone who is a bishop as their main occupation would take up a new post at a church in a regional city, so that must be why a priest, who's better suited for a regional city, is coming.",
+      "traduccion": "Bueno, sería raro que un obispo de oficio pasara a trabajar en una iglesia de provincia. Seguramente por eso envían a un sacerdote, que encaja mejor en una ciudad provincial."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "14522",
+      "original": "\"Sakura, aren't you sad that the old man is going away? He's been treating you well.\"[lr]",
+      "traduccion": "\"Sakura, ¿no te da pena que se marche el viejo? Siempre te ha tratado muy bien.\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "14523",
+      "original": "\"Yes. But, I did know that he was only there for the time being until the successor was decided on.\"[lr]",
+      "traduccion": "\"Sí. Pero ya sabía que solo venía de forma provisional, hasta que eligieran a su sucesor.\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "14524",
+      "original": "I see. Old Dielo was someone who originally came for the post-survey of the Holy Grail War. He must not stay for long without any special reason.",
+      "traduccion": "Ya veo. El viejo Dielo había venido originalmente para investigar lo que pasó después de la Holy Grail War. No debe de tener ningún motivo especial para quedarse más tiempo."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "14525",
+      "original": "My intellectual curiosity is satisfied.[lr]",
+      "traduccion": "Mi curiosidad queda satisfecha.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "14526",
+      "original": "So, I actually leave the Matou house this time.[lr]",
+      "traduccion": "Así que esta vez sí me voy de la casa Matou.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "14527",
+      "original": "[line len=3]After that...[lr]",
+      "traduccion": "[line len=3]Más tarde...[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "14528",
+      "original": "The visitor never came after all, and Sakura was waiting in vain for half a day.",
+      "traduccion": "Al final, la visita nunca llegó y Sakura se pasó medio día esperando en vano."
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "914517",
+      "original": "\"Hey, Sakura. What kind of person is that visitor?\"[r]",
+      "traduccion": "\"Oye, Sakura. ¿Quién viene de visita?\"[r]"
+    }
+  ]
+}

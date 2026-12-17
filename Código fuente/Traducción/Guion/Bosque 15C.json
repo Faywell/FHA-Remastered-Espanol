@@ -1,0 +1,413 @@
+{
+  "sha256_origen": "46d39cb8f06f79021801a6561f6a5b73f5a81db4e717976daf7f22666a26bc7d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3nti3r3srrg1ufsmtps4lc01ag.epk",
+  "entradas": [
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "19016",
+      "original": "I check myself in a nearby mirror.[lr]",
+      "traduccion": "Me miro en un espejo cercano.[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "19017",
+      "original": "It's bizarre seeing myself wearing a black tuxedo. I've never even worn a suit before, and this is even more formal than that.",
+      "traduccion": "Es raro verme con un esmoquin negro. Nunca me había puesto siquiera un traje, y esto es todavía más formal."
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "19019",
+      "original": "On top of that, there's Sakura's dress.[lr]",
+      "traduccion": "Por si fuera poco, está el vestido de Sakura.[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "19020",
+      "original": "They didn't even let me take a peek at it.[lr]",
+      "traduccion": "Ni siquiera me dejaron echarle un vistazo.[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "19021",
+      "original": "Illya stopped me on the way to Sakura's room, telling me to look forward to seeing her.",
+      "traduccion": "Illya me detuvo de camino a la habitación de Sakura y me dijo que esperara a verla."
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "19022",
+      "original": "So, I'm waiting in the lobby until Sakura finishes changing and getting ready...[lr]",
+      "traduccion": "Así que espero en el vestíbulo a que Sakura termine de cambiarse y arreglarse...[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "19023",
+      "original": "It's finally time.",
+      "traduccion": "Por fin llegó el momento."
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "19024",
+      "original": "\"...Ehehe, you look good, Shirou.\"[lr]",
+      "traduccion": "\"...Je, je, te ves bien, Shirou.\"[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "19025",
+      "original": "\"[shock vmax=20 time=300 count=-3]Wha... Oh, Illya.[lr]",
+      "traduccion": "\"[shock vmax=20 time=300 count=-3]Qué... Ah, Illya.[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "19026",
+      "original": "Are you wearing a dress, Illya?\"[lr]",
+      "traduccion": "¿Tú también te pusiste un vestido, Illya?\"[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "19027",
+      "original": "\"I haven't quite made my debut yet, so this is semi-formal.[lr]",
+      "traduccion": "\"Todavía no he debutado en sociedad, así que esto es semiformal.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "19028",
+      "original": "Well, you don't look that bad yourself.\"",
+      "traduccion": "Bueno, a ti tampoco te queda nada mal.\""
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "19029",
+      "original": "I don't know how to answer.[lr]",
+      "traduccion": "No sé cómo responder.[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "19030",
+      "original": "My tuxedo is like a costume, so it's hard for me to judge, no matter what I'm told.",
+      "traduccion": "El esmoquin me parece un disfraz. Digan lo que digan, me cuesta juzgarlo."
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "19031",
+      "original": "\"I don't really know. It's my first time wearing something like this.\"[lr]",
+      "traduccion": "\"No sé. Es la primera vez que uso algo así.\"[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "19032",
+      "original": "\"Really? It wouldn't look right on you normally, but this is an interesting side of you.[lr]",
+      "traduccion": "\"¿De verdad? Normalmente se vería fuera de lugar, pero es interesante verte así.[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "19033",
+      "original": "All that's left is...yes, it's about time for the princess to make her appearance.\"",
+      "traduccion": "Solo falta... Sí, ya es hora de que aparezca la princesa.\""
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "19034",
+      "original": "\"Princess\"... Is she talking about Sakura?[lr]",
+      "traduccion": "«Princesa»... ¿Se refiere a Sakura?[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "19035",
+      "original": "I look toward the grand staircase. She was getting ready upstairs, so she must be coming down from there.",
+      "traduccion": "Miro hacia la gran escalera. Se estaba arreglando arriba, así que debe de bajar por ahí."
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "19038",
+      "original": "I hold my breath and wait, but she's not coming out.[lr]",
+      "traduccion": "Contengo el aliento y espero, pero ella no aparece.[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "19039",
+      "original": "Maybe she got lost on the way... I don't think so.[lr]",
+      "traduccion": "Quizá se perdió por el camino... No lo creo.[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "19040",
+      "original": "Illya calls out, as if she got tired of waiting.",
+      "traduccion": "Illya levanta la voz, como si se hubiera cansado de esperar."
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "19041",
+      "original": "\"Sakura? What's wrong?\"[lr]",
+      "traduccion": "\"¿Sakura? ¿Qué pasa?\"[lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "19042",
+      "original": "\"U-um, Senpai is there, right?\"[lr]",
+      "traduccion": "\"E-eh, Senpai está ahí, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "19043",
+      "original": "Only her voice reaches us.[lr]",
+      "traduccion": "Solo nos llega su voz.[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "19044",
+      "original": "I'm relieved that she's actually here, but I wonder why she's not showing herself.",
+      "traduccion": "Me alivia saber que está aquí de verdad, pero me pregunto por qué no se deja ver."
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "19045",
+      "original": "\"He's here. In a tuxedo.\"[lr]",
+      "traduccion": "\"Aquí está. De esmoquin.\"[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "19046",
+      "original": "\"Oh... R-really?[lr]",
+      "traduccion": "\"Ah... ¿D-de verdad?[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "19047",
+      "original": "B-but, I...don't look good in something like this, um, so[line len=2]\"[lr]",
+      "traduccion": "P-pero yo... no me veo bien con algo así, eh, entonces[line len=2]\"[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "19048",
+      "original": "\"Huh... Could it be that you're embarrassed after coming all the way here?\"",
+      "traduccion": "\"Ah... ¿Te dio vergüenza después de haber venido hasta aquí?\""
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "19049",
+      "original": "...Oh, so Sakura's also embarrassed.[lr]",
+      "traduccion": "...Ah, así que Sakura también está avergonzada.[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "19050",
+      "original": "Wearing a dress and being invited to a dinner party out of the blue... I'm sure Sakura is even more troubled than I am.",
+      "traduccion": "Ponerse un vestido de gala y recibir de la nada una invitación a cenar... Seguro que Sakura está todavía más nerviosa que yo."
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "19051",
+      "original": "\"Hmm, [cacheimage storage=イリヤ01c(中)][wvl][chgfg time=300 storage=イリヤ01c(中) textoff=0]even though you were full of enthusiasm asking if Senpai would like it until just now?\"[lr]",
+      "traduccion": "\"Mmm, [cacheimage storage=イリヤ01c(中)][wvl][chgfg time=300 storage=イリヤ01c(中) textoff=0]¿y eso que hasta hace un momento estabas emocionadísima preguntando si a Senpai le gustaría?\"[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "19052",
+      "original": "\"I-Illya! B-But Senpai is...\"",
+      "traduccion": "\"¡I-Illya! P-pero Senpai está...\""
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "19053",
+      "original": "\"Well, I'm also in an outfit that doesn't suit me, so it's fine. Besides, you wouldn't look bad in anything.\"[cacheimage storage=イリヤ05a(中)][wvs][chgfg time=300 storage=イリヤ05a(中) textoff=0][lr]",
+      "traduccion": "\"Bueno, yo también llevo un atuendo que no va conmigo, así que no importa. Además, no hay nada que te quede mal.\"[cacheimage storage=イリヤ05a(中)][wvs][chgfg time=300 storage=イリヤ05a(中) textoff=0][lr]"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "19054",
+      "original": "Also, it can't be any worse than me in a tuxedo.",
+      "traduccion": "Tampoco puede ser peor que verme a mí de esmoquin."
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "19055",
+      "original": "\"...Senpai, um, will you promise not to laugh?\"[lr]",
+      "traduccion": "\"...Senpai, eh, ¿prometes que no te vas a reír?\"[lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "19056",
+      "original": "\"You too, don't laugh when you see me.\"[lr]",
+      "traduccion": "\"Tú tampoco te rías al verme.\"[lr]"
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "19057",
+      "original": "\"Ugh, you two sure are irritating... Don't worry, Sakura. It's a special evening dress. I'll make sure to punish him if he laughs.\"",
+      "traduccion": "\"Uf, ustedes dos sí que son irritantes... Tranquila, Sakura. Es un vestido de noche especial. Si se ríe, me encargo de castigarlo.\""
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "19058",
+      "original": "Illya whispers that the opposite is also true.[lr]",
+      "traduccion": "Illya me susurra que lo mismo va en el otro sentido.[lr]"
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "19059",
+      "original": "...It can't be helped if I get laughed at, so I quietly ask her to go easy on Sakura.[chgfg time=300 storage=イリヤ11d(近) textoff=0]",
+      "traduccion": "...Si se ríen de mí, qué se le va a hacer. Así que le pido en voz baja que sea indulgente con Sakura.[chgfg time=300 storage=イリヤ11d(近) textoff=0]"
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "19060",
+      "original": "\"...Yes. Then, Senpai...\"[wm canskip=0][lr]",
+      "traduccion": "\"...Sí. Entonces, Senpai...\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "19061",
+      "original": "I hear the sound of a rustling dress.[lr]",
+      "traduccion": "Oigo el susurro de la tela de un vestido.[lr]"
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "19062",
+      "original": "Sakura appears above the hall.",
+      "traduccion": "Sakura aparece en lo alto del vestíbulo."
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "19064",
+      "original": "She looks like a lady from high society, straight out of a movie.[lr]",
+      "traduccion": "Parece una dama de la alta sociedad, salida de una película.[lr]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "19065",
+      "original": "An open shoulder dress,[lr]",
+      "traduccion": "Un vestido de hombros descubiertos,[lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "19066",
+      "original": "pearls and hair accessories that accentuate her fair skin,[lr]",
+      "traduccion": "perlas y adornos para el cabello que realzan su piel clara,[lr]"
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "19067",
+      "original": "and lipstick...[lr]",
+      "traduccion": "y lápiz labial...[lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "19068",
+      "original": "More than anything, seeing Sakura in a dress for the first time is a vibrant sight that I can't forget.",
+      "traduccion": "Pero, por encima de todo, la imagen de Sakura en vestido de gala por primera vez se me graba con una intensidad que no voy a olvidar."
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "19070",
+      "original": "We just stare at each other, unsure of what to say.[lr]",
+      "traduccion": "Solo nos miramos, sin saber qué decir.[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "19071",
+      "original": "Sakura is still standing up there.",
+      "traduccion": "Sakura sigue ahí arriba."
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "19072",
+      "original": "\"Come on, Shirou. [wvl][shock vmax=10 time=500 count=-3]Escort Sakura. Are you trying to make a fool out of her?\"[lr]",
+      "traduccion": "\"Vamos, Shirou. [wvl][shock vmax=10 time=500 count=-3]Acompaña a Sakura. ¿Quieres dejarla en ridículo?\"[lr]"
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "19073",
+      "original": "An elbow nudges me in the back.",
+      "traduccion": "Recibo un empujoncito en la espalda con el codo."
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "19074",
+      "original": "\"Oh[line len=2]yeah, I'll do that.\"[lr]",
+      "traduccion": "\"Ah[line len=2]sí, ahora voy.\"[lr]"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "19075",
+      "original": "Prompted, I move forward.[lr]",
+      "traduccion": "Con el empujón, doy un paso al frente.[lr]"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "19076",
+      "original": "I adjust my breathing and go up the stairs.[lr]",
+      "traduccion": "Respiro hondo y subo la escalera.[lr]"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "19077",
+      "original": "I don't know what I should say to Sakura.[wdash canskip=0]",
+      "traduccion": "No sé qué debería decirle a Sakura.[wdash canskip=0]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "19078",
+      "original": "\"Yeah, uh... It looks good on you, Sakura.\"[lr]",
+      "traduccion": "\"Sí, eh... Te queda bien, Sakura.\"[lr]"
+    }
+  ]
+}

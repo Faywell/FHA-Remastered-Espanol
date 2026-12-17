@@ -1,0 +1,301 @@
+{
+  "sha256_origen": "ff69caf4176fd8f0e8e7e3e716adc7196fc1b3bccae92b0c7060db0103e5e14e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4mgt77cvrdbp96qlhama9o0mn0.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42842",
+      "original": "\"Hm? Did I take a wrong turn?[lr]",
+      "traduccion": "\"¿Mmm? ¿Me habré equivocado de camino?[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42843",
+      "original": "I seem to have wandered into the old Edelfelt den...\"",
+      "traduccion": "Parece que acabé en la antigua guarida de las Edelfelt...\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42844",
+      "original": "\"Is this the mansion of those famous twin mages?[lr]",
+      "traduccion": "\"¿Es la mansión de esas famosas magas gemelas?[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42845",
+      "original": "I sense something ominous... As if your granddaughter spent some time here.\"",
+      "traduccion": "Presiento algo siniestro... Como si su nieta hubiera pasado un tiempo aquí.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42846",
+      "original": "\"Hm. She was here. I can feel it in my bones.\"",
+      "traduccion": "\"Mmm. Estuvo aquí. Lo siento en los huesos.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42847",
+      "original": "\"Oh, well. This was an error. Let us go to the dragon cave, Assassin.\"",
+      "traduccion": "\"En fin. Fue un error. Vamos a la cueva del dragón, Assassin.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42848",
+      "original": "\"Once we deal with that nuisance of a knight, that is.\"[nolr]",
+      "traduccion": "\"Claro que antes tendremos que ocuparnos de esa caballera entrometida.\"[nolr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42849",
+      "original": "\"So you've noticed me.[lr]",
+      "traduccion": "\"Así que me has visto.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42850",
+      "original": "You haven't lost your edge despite your age, Zolgen Makiri.\"",
+      "traduccion": "Sigues tan perspicaz como siempre, pese a tu edad, Zolgen Makiri.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42851",
+      "original": "\"Now that's a name I've not heard in many years.[lr]",
+      "traduccion": "\"Hace años que no oía ese nombre.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42852",
+      "original": "That must make you one of the Red Branch...\"",
+      "traduccion": "Entonces tú debes de ser de los Red Branch...\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42854",
+      "original": "\"W-what?[lr]",
+      "traduccion": "\"¿Q-qué?[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42855",
+      "original": "Why are you staring at my face?\"",
+      "traduccion": "¿Por qué me miras tanto la cara?\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42856",
+      "original": "\"Hmm. You seem familiar... Where have I seen you... It was recent, I think...\"",
+      "traduccion": "\"Mmm. Tu cara me suena... ¿Dónde te habré visto...? Creo que fue hace poco...\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42857",
+      "original": "\"You there,[hfwww layer=1] young man. Give me a hint.\"",
+      "traduccion": "\"Oye, tú,[hfwww layer=1] muchacho. Dame una pista.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42858",
+      "original": "\"Man, what a drag... I'm gonna melt.\"",
+      "traduccion": "\"Uf, qué fastidio... Me voy a derretir.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42859",
+      "original": "\"Oh, you talkin' to me, grandpa?[lr]",
+      "traduccion": "\"Ah, ¿me hablas a mí, abuelo?[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42860",
+      "original": "Hm, isn't he...[lr]",
+      "traduccion": "Mmm, ¿no será...[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42861",
+      "original": "One of the regulars at the maid cafe near the station?\"[seloop storage=se254.wav]",
+      "traduccion": "uno de los clientes habituales del maid café cerca de la estación?\"[seloop storage=se254.wav]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42862",
+      "original": "\"Yes, that's it! I remember, Assassin! [hfwww layer=1]That lady knight is the clumsy maid I mentioned before!\"",
+      "traduccion": "\"¡Sí, eso es! ¡Ya me acuerdo, Assassin! [hfwww layer=1]¡Esa caballera es la sirvienta torpe de la que te hablé!\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42863",
+      "original": "\"What!? Ah, ahhh![lr]",
+      "traduccion": "\"¿¡Qué!? ¡Ah, aaaah![lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "42864",
+      "original": "Now that you mention it, you're from that one time...!\"",
+      "traduccion": "Ahora que lo mencionas, eres el de aquella vez...!\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "42865",
+      "original": "\"Oh? So you're saying she put on a maid outfit that didn't match her womanly character at all...\"",
+      "traduccion": "\"¿Ah, sí? ¿Entonces se puso un atuendo de sirvienta que no iba para nada con su carácter de mujer madura...?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "42866",
+      "original": "\"Like a hostess at a club who instantly transforms an innocent, floral space into an erotic cosplay pub for old men.\"[nolr]",
+      "traduccion": "\"Como una anfitriona de club que de golpe convierte un espacio inocente y florido en un bar de cosplay erótico para viejos.\"[nolr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "42868",
+      "original": "[hfu][br backlog=0](t[hfl](t[hfu]re[hfl]re[hfu]mb[hfl]mb[hfu]le[hfl]le[hfu]s[hfl]s [hfu] [hfl]vi[hfu]vi[hfl]ol[hfu]ol[hfl]en[hfu]en[hfl]tl[hfu]tl[hfl]y[hfu]y[hfl][hfu])[hfl])[nolr]",
+      "traduccion": "[hfu][br backlog=0](t[hfl](t[hfu]ie[hfl]ie[hfu]m[hfl]m[hfu]bl[hfl]bl[hfu]a[hfl]a [hfu] [hfl]vi[hfu]vi[hfl]ol[hfu]ol[hfl]en[hfu]en[hfl]ta[hfu]ta[hfl]mente[hfu]mente[hfl][hfu])[hfl])[nolr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "42869",
+      "original": "\"Ah, now that was a sight to behold![lr]",
+      "traduccion": "\"¡Ah, sí que fue digno de verse![lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "42870",
+      "original": "You stood out, surrounded by all those lovely young things!\"",
+      "traduccion": "¡Resaltabas entre todas esas jovencitas encantadoras!\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "42871",
+      "original": "\"Like Tokyo Tower, or Tsutenkaku![lr]",
+      "traduccion": "\"¡Como la Torre de Tokio o la Tsutenkaku![lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "42872",
+      "original": "Y'know, red all over!\"",
+      "traduccion": "¡Ya sabes, roja de arriba abajo!\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "42873",
+      "original": "\"So...[lr]",
+      "traduccion": "\"Entonces...[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "42874",
+      "original": "You were fired, if I'm not mistaken?\"",
+      "traduccion": "Te despidieron, si mal no recuerdo, ¿no?\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "42875",
+      "original": "\"Yeah. She came home crying after two days. Still, though, that's actually a pretty good run for my Master.\"",
+      "traduccion": "\"Sí. Volvió a casa llorando a los dos días. Aunque debo decir que, para mi Master, duró bastante.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "42876",
+      "original": "\"Don't bite your tongue, Avenger!\"",
+      "traduccion": "\"¡Que no te muerdas la lengua, Avenger!\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "42877",
+      "original": "\"Five tons[line len=2]hurgh!?\"[rf][p][hfmsg2layer src=0 dest=2][nolr]",
+      "traduccion": "\"Cinco toneladas[line len=2] ¿¡urgh!?\"[rf][p][hfmsg2layer src=0 dest=2][nolr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "42878",
+      "original": "\"(That Master has it rough...)\"",
+      "traduccion": "\"(Qué difícil lo tiene esa Master...)\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "42879",
+      "original": "\"What's so funny!?\"",
+      "traduccion": "\"¿¡Qué tiene tanta gracia!?\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "42880",
+      "original": "\"I-I'm not laughing.\"",
+      "traduccion": "\"N-no me estoy riendo.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "42881",
+      "original": "\"Owwww... [wait canskip=0 time=400][hffacechg chara=アヴェンジャー face=喜 layer=0 time=300]Oh yeah, Master. That's just what his face looks like. [hfwww layer=0]You shouldn't make fun of people's looks.\"",
+      "traduccion": "\"Ayyy... [wait canskip=0 time=400][hffacechg chara=アヴェンジャー face=喜 layer=0 time=300]Ah, sí, Master. Su cara siempre es así. [hfwww layer=0]No deberías burlarte del aspecto de la gente.\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "42883",
+      "original": "(I think we can be friends!)\"",
+      "traduccion": "(¡Creo que podemos ser amigos!)\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "42884",
+      "original": "\"Th-they insulted us first! Let's go, Avenger!\"",
+      "traduccion": "\"¡E-ellos nos insultaron primero! ¡Vamos, Avenger!\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "42885",
+      "original": "\"I'm going to beat the memory out of every single customer who saw me at that maid cafe!\"",
+      "traduccion": "\"¡A cada cliente que me vio en ese maid café le voy a borrar el recuerdo a golpes!\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "42886",
+      "original": "\"...Damn. She's attacking people for another crazy reason.\"",
+      "traduccion": "\"...Vaya. Otra vez atacando a la gente por alguna locura.\""
+    }
+  ]
+}

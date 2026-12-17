@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "bf35143a1e3a2385819f14017c2d071fc45049b21873f04563e1f7841885ba40",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/63nnqhr9l8mp6m9jk0rli737p4.epk",
+  "entradas": [
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "31316",
+      "original": "Compared to sparring with Saber, this is child's play.",
+      "traduccion": "Comparado con entrenar con Saber, esto es un juego de niños."
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "31317",
+      "original": "It has little chance of hitting me, [se storage=se095.wav]but the beast keeps attacking obsessively.[lr]",
+      "traduccion": "Casi no tiene posibilidades de acertarme, [se storage=se095.wav]pero la bestia sigue atacando con obsesión.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "31318",
+      "original": "With each attack, [se storage=se614.wav]the swings become fiercer, and it seems like there's no end to them.[se storage=se620.wav][wm canskip=0][wm canskip=0][se storage=se094.wav][lr]",
+      "traduccion": "Con cada ataque, [se storage=se614.wav]los zarpazos son más feroces y no parece que vayan a acabar.[se storage=se620.wav][wm canskip=0][wm canskip=0][se storage=se094.wav][lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "31319",
+      "original": "                                 \"oNLY yOU, onlY YOU, oNlY yoU...!\"[rf][lr]",
+      "traduccion": "                                 \"¡SoLO TÚ, sOlO tÚ, SoLo tÚ...!\"[rf][lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "31320",
+      "original": "It spits its words, [se storage=se612.wav]voice darkening by the moment.[wsplinemove canskip=0][wm canskip=0][wm canskip=0][shock vmax=25 time=300 count=-3][se storage=se092.wav]",
+      "traduccion": "Escupe las palabras, [se storage=se612.wav]con una voz cada vez más siniestra.[wsplinemove canskip=0][wm canskip=0][wm canskip=0][shock vmax=25 time=300 count=-3][se storage=se092.wav]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "31321",
+      "original": "\"Hah... Crap, I[line len=2]\"[lr]",
+      "traduccion": "\"Ja... Rayos, yo[line len=2]\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "31322",
+      "original": "I counterattack on reflex, even though I could've kept evading it no problem. I sidestep the beast's claws and kick its exposed belly with full force.[lr]",
+      "traduccion": "Contraataco por reflejo, aunque podría haber seguido esquivándola sin problemas. Me aparto de sus garras y le pateo el vientre descubierto con todas mis fuerzas.[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "31323",
+      "original": "...It isn't much of a threat after all.[lr]",
+      "traduccion": "...Después de todo, no es una gran amenaza.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "31324",
+      "original": "The unknown beast writhes on all fours, unable to get up.",
+      "traduccion": "La bestia desconocida se retuerce a cuatro patas, incapaz de levantarse."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "31325",
+      "original": "                                                   \"...Gr...ant...\"[rf]",
+      "traduccion": "                                                   \"...Con...cede...\"[rf]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "31326",
+      "original": "\"Hey, if you understand me, then answer. Are you the one who did this to the town?\"[lr]",
+      "traduccion": "\"Oye, si me entiendes, contesta. ¿Tú le hiciste esto a la ciudad?\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "31327",
+      "original": "That can't be possible.[lr]",
+      "traduccion": "No es posible.[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "31328",
+      "original": "Most people would be helpless to defend themselves against this thing, yes.[lr]",
+      "traduccion": "Es cierto que la mayoría de la gente no podría defenderse de esta cosa.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "31329",
+      "original": "But there's only so much it can do.[lr]",
+      "traduccion": "Pero tiene sus límites.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "31330",
+      "original": "It wouldn't be possible for this thing to depopulate the entire town in the span of an hour.",
+      "traduccion": "No podría vaciar toda la ciudad en una sola hora."
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "31331",
+      "original": "                                                   [noise opacity=80]\"...Grr...ant...\"[rf]",
+      "traduccion": "                                                   [noise opacity=80]\"...Conn...cede...\"[rf]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "31332",
+      "original": "\"...You still don't get it. That's not what I'm asking you. I want to know[line len=2]\"[lr]",
+      "traduccion": "\"...Todavía no lo entiendes. Eso no es lo que te pregunto. Quiero saber[line len=2]\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "31333",
+      "original": "Just as I'm about to say \"who you are\"...[lr]",
+      "traduccion": "Justo cuando voy a decir «quién eres»...[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "31334",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "\"...¿Eh?\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "31335",
+      "original": "I realize that it's smothering everything around me.",
+      "traduccion": "Me doy cuenta de que ha cubierto todo a mi alrededor."
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "31337",
+      "original": "Myriad malign voices moan in unison.[se storage=se625.wav][lr]",
+      "traduccion": "Incontables voces malignas gimen al unísono.[se storage=se625.wav][lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "31338",
+      "original": "A swarm of beasts has overrun the park.[se storage=se629.wav][lr]",
+      "traduccion": "Un enjambre de bestias ha invadido el parque.[se storage=se629.wav][lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "31339",
+      "original": "...Damn it. If there's this many of them, [se storage=se624.wav]it would take them twenty minutes to clean out the entire town, never mind an hour.[wdash canskip=0]",
+      "traduccion": "...Maldición. Si son tantas, [se storage=se624.wav]les bastarían veinte minutos para vaciar la ciudad. No necesitarían una hora.[wdash canskip=0]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "31341",
+      "original": "...The snarling tsunami rushes in at me.[lr]",
+      "traduccion": "...Una marea de gruñidos se precipita hacia mí.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "31342",
+      "original": "It evokes an image of a corpse overrun by ants, or a dead man dropped onto the Buddhist hell of a mountain of needles.[lr]",
+      "traduccion": "Me viene a la mente un cadáver cubierto de hormigas, o un difunto arrojado al infierno budista de la montaña de agujas.[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "31343",
+      "original": "\"...Rrgh.\"[lr]",
+      "traduccion": "\"...Grr.\"[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "31344",
+      "original": "Those claws will tear me to ribbons.[lr]",
+      "traduccion": "Esas garras me harán tiras.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "31345",
+      "original": "They'll skewer every inch of my body, from my skull to my eyeballs.[lr]",
+      "traduccion": "Me atravesarán cada centímetro del cuerpo, desde el cráneo hasta los ojos.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "31346",
+      "original": "I press my hands together in prayer.[se storage=se623.wav][lr]",
+      "traduccion": "Junto las manos en oración.[se storage=se623.wav][lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "31347",
+      "original": "There's nothing [se storage=se625.wav]left I can do now.[se storage=se624.wav]",
+      "traduccion": "Ya no me queda [se storage=se625.wav]nada por hacer.[se storage=se624.wav]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "31350",
+      "original": "                                                   \"...our...wish!\"[rf][se storage=se620.wav][se storage=se623.wav]",
+      "traduccion": "                                                   \"¡...Nuestro... deseo!\"[rf][se storage=se620.wav][se storage=se623.wav]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "31351",
+      "original": "Ugh, shut up. If you're gonna kill me, just do it already.[se storage=se628.wav][lr]",
+      "traduccion": "Uf, cállense. Si me van a matar, háganlo de una vez.[se storage=se628.wav][lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "31352",
+      "original": "You just keep flailing around[se storage=se629.wav] like an idiot! [se storage=se624.wav]If you've got something to say, say it![se storage=se624.wav]",
+      "traduccion": "¡No hacen más que agitarse[se storage=se629.wav] como idiotas! [se storage=se624.wav]¡Si tienen algo que decir, díganlo![se storage=se624.wav]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "31353",
+      "original": "\"Can't you understand them?[lr]",
+      "traduccion": "\"¿No los entiendes?[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "31354",
+      "original": "They're telling you to grant their wishes.\"",
+      "traduccion": "Te piden que les concedas sus deseos.\""
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "31355",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "31356",
+      "original": "                                                          I reflexively look up at[lr]",
+      "traduccion": "                                                          Alzo la vista por reflejo[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "31357",
+      "original": "                                                          the sound of a beautiful silver voice.[lr]",
+      "traduccion": "                                                          al oír una hermosa voz plateada.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "31358",
+      "original": "              In the midst of a savage sea that threatens to bury the world,[lr]",
+      "traduccion": "              En medio de un mar salvaje que amenaza con sepultar el mundo,[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "31359",
+      "original": "                                         stands a primordial figure.",
+      "traduccion": "                                         se alza una figura primigenia."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "31360",
+      "original": "\"You...\"[lr]",
+      "traduccion": "\"Tú...\"[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "31361",
+      "original": "I know her. I know this woman.[lr]",
+      "traduccion": "La conozco. Conozco a esta mujer.[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "31362",
+      "original": "But that isn't for another hour from now.[lr]",
+      "traduccion": "Pero eso no será hasta dentro de una hora.[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "31363",
+      "original": "I feel vexed. It doesn't line up.[lr]",
+      "traduccion": "Me irrita. No encaja.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "31364",
+      "original": "Everything's shut off, even though everything's in place. ",
+      "traduccion": "Todo está apagado, aunque cada cosa ocupa su lugar. "
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "31365",
+      "original": "\"But you failed.[lr]",
+      "traduccion": "\"Pero fallaste.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "31366",
+      "original": "It seems it's still too early for you to be here.\"[lr]",
+      "traduccion": "Parece que todavía es demasiado pronto para que estés aquí.\"[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "31367",
+      "original": "The horde of beasts closes in.[lr]",
+      "traduccion": "La horda de bestias se cierra a mi alrededor.[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "31368",
+      "original": "Inescapable death approaches.[lr]",
+      "traduccion": "Se acerca una muerte inevitable.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "31369",
+      "original": "Though, even if I did run, it wouldn't change my fate.",
+      "traduccion": "Aunque saliera corriendo, mi destino no cambiaría."
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "31370",
+      "original": "\"Begone, sinner.[lr]",
+      "traduccion": "\"Vete, pecador.[lr]"
+    }
+  ]
+}

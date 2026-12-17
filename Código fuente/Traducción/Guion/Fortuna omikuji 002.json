@@ -1,0 +1,28 @@
+{
+  "sha256_origen": "ba630f47edfc8caa10c99046d3d6e921f57bc7677e9e4e7748aa3fb137cf323f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/26nd93u56b2jaesf8mhcn9a73g.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41349",
+      "original": "\"You have wonderful fortune.[br]Please hold your head high and start your day with confidence.\"",
+      "traduccion": "\"Te espera una suerte magnífica.[br]Mantén la cabeza en alto y comienza el día con confianza.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41350",
+      "original": "\"And if you can, please share that happiness with someone close to you. You will become even more prosperous.\"",
+      "traduccion": "\"Y si puedes, comparte esa alegría con alguien cercano. Te irá aún mejor.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41351",
+      "original": "\"Well then, have a good day.\"",
+      "traduccion": "\"Bien, que tengas un buen día.\""
+    }
+  ]
+}

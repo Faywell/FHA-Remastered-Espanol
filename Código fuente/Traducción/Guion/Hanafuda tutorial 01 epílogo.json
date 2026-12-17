@@ -1,0 +1,210 @@
+{
+  "sha256_origen": "0143e6f1a148f5f3ce7e1e62bc1d7590b57b5cb8db6584d0daea5aef0bf9d73e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7l9neaesbal4641cse0t7r1svn.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44512",
+      "original": "\"...Have you gotten a feel for the game yet?\"[stoptrans]",
+      "traduccion": "\"...¿Ya le tomaste el ritmo al juego?\"[stoptrans]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44513",
+      "original": "\"Allow me to leave you a few last words of advice, then...\"",
+      "traduccion": "\"Entonces permíteme darte unos últimos consejos...\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44514",
+      "original": "\"Shoot.\"",
+      "traduccion": "\"Adelante.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "44515",
+      "original": "\"This may seem obvious, but remembering which cards build [hfkw]scoring hands[hfekw] is the quickest path to victory. You'll need that knowledge to plan your moves.\"",
+      "traduccion": "\"Quizá sea evidente, pero recordar qué cartas forman [hfkw]combinaciones válidas[hfekw] es el camino más rápido a la victoria. Te hará falta para planear tus jugadas.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "44516",
+      "original": "\"'Learn the [hfkw]hands[hfekw] and [hfkw]cards[hfekw],' got it.\"",
+      "traduccion": "\"Entendido: aprenderse las [hfkw]combinaciones[hfekw] y las [hfkw]cartas[hfekw].\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "44517",
+      "original": "\"Next, you should prioritize acquiring cards which build [hfkw]scoring hands[hfekw].\"",
+      "traduccion": "\"Después, da prioridad a conseguir cartas que formen [hfkw]combinaciones válidas[hfekw].\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "44518",
+      "original": "\"'Focus on getting cards that build good [hfkw]hands[hfekw],' got it.\"",
+      "traduccion": "\"Entendido: buscar cartas que formen buenas [hfkw]combinaciones[hfekw].\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "44519",
+      "original": "\"As you become accustomed to the game, you should come to realize what [hfkw]hands[hfekw] your opponent is trying to build when they acquire cards.\"",
+      "traduccion": "\"Cuando te acostumbres al juego, vas a reconocer qué [hfkw]combinaciones[hfekw] busca tu rival por las cartas que recoge.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "44520",
+      "original": "\"Preventing your opponent from doing so can be an effective tactic.\"",
+      "traduccion": "\"Impedir que las complete puede ser una táctica eficaz.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "44521",
+      "original": "\"Oh.\"",
+      "traduccion": "\"Ah.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "44522",
+      "original": "\"Simply put, the game is about seizing cards which can be used to build [hfkw]hands[hfekw] before your opponent does.\"",
+      "traduccion": "\"En pocas palabras, el juego consiste en conseguir antes que tu rival las cartas que sirven para formar [hfkw]combinaciones[hfekw].\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "44523",
+      "original": "\"'Stop your opponent from building [hfkw]hands[hfekw].'[wait time=600 canskip=true] That's so...[lr][hffacechg2 chara=リズ face=怒 layer=1 time=200][say storage=HTUT3_RIZ_0060 _name=リズ] [hfsweat layer=1]sneaky.\"",
+      "traduccion": "\"«Evita que tu rival forme [hfkw]combinaciones[hfekw]».[wait time=600 canskip=true] Eso es tan...[lr][hffacechg2 chara=リズ face=怒 layer=1 time=200][say storage=HTUT3_RIZ_0060 _name=リズ] [hfsweat layer=1]rastrero.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "44524",
+      "original": "\"At least call it 'strategic!'[lr]",
+      "traduccion": "\"¡Al menos di que es estratégico![lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "44525",
+      "original": "Indeed, it sounds like a strategy...\"",
+      "traduccion": "En efecto, suena a una estrategia...\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "44526",
+      "original": "\"Rather than relying on luck, consider the cards on the field before your turn begins, and decide what [hfkw]hands[hfekw] you're going to aim for.\"",
+      "traduccion": "\"En vez de confiar en la suerte, observa las cartas de la mesa antes de que empiece tu turno y decide qué [hfkw]combinaciones[hfekw] quieres intentar.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "44527",
+      "original": "\"It never hurts to take a flexible approach, of course, but I assure you that the thrill of completing a [hfkw]hand[hfekw] you wanted is nothing short of exhilarating.\"",
+      "traduccion": "\"Claro que nunca está de más adaptarse, pero te aseguro que completar la [hfkw]combinación[hfekw] que buscabas es muy emocionante.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "44528",
+      "original": "\"Um... [wait time=600 canskip=true][l][hffacechg chara=リズ face=喜 layer=1 time=200][hfsigh layer=1]'Have a direction for what [hfkw][say storage=HTUT3_RIZ_0090 _name=リズ]hands[hfekw] you want to build.'\"",
+      "traduccion": "\"Eh... [wait time=600 canskip=true][l][hffacechg chara=リズ face=喜 layer=1 time=200][hfsigh layer=1]«Decide qué [hfkw][say storage=HTUT3_RIZ_0090 _name=リズ]combinaciones[hfekw] quieres formar».\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "44529",
+      "original": "\"Also, there are broader strategies to consider aside from completing a single [hfkw]hand[hfekw]. You could win by frequently acquiring small amounts of points, or conversely try to outscore your opponent.\"",
+      "traduccion": "\"También hay estrategias que van más allá de completar una sola [hfkw]combinación[hfekw]. Puedes ganar sumando pequeñas cantidades de puntos a menudo o tratar de asestar un golpe de muchos puntos.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "44530",
+      "original": "\"The opponent will use [hfkw]Noble Phantasms[hfekw] as well, which could thwart your efforts to build a specific [hfkw]hand[hfekw].\"",
+      "traduccion": "\"El rival también usará [hfkw]Noble Phantasms[hfekw] y podría impedirte formar cierta [hfkw]combinación[hfekw].\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "44531",
+      "original": "\"In that case, find the best tactic to adapt to the situation and exploit your opponent's weaknesses.\"",
+      "traduccion": "\"Si pasa eso, busca la mejor manera de adaptarte y aprovecha los puntos débiles de tu rival.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "44532",
+      "original": "\"...'It's no use trying to struggle, Illya, so don't bother.'\"",
+      "traduccion": "\"...«Da igual cuánto te esfuerces, Illya. Ni lo intentes».\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "44533",
+      "original": "\"Leysritt!?[wait time=600 canskip=true] [lr][hfstamp pos=lower][say storage=HTUT3_SER_0160 _name=セラ]I know you're looking out for her interests, but our mistress won't go down that easily!\"",
+      "traduccion": "\"¿¡Leysritt!?[wait time=600 canskip=true] [lr][hfstamp pos=lower][say storage=HTUT3_SER_0160 _name=セラ]Sé que te preocupas por ella, ¡pero nuestra señora no caerá tan fácilmente!\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "44534",
+      "original": "\"Right.\"",
+      "traduccion": "\"Cierto.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "44535",
+      "original": "\"What else...[wait time=600] [lr][say storage=HTUT3_SER_0190 _name=セラ] 'Commit to your tactics,' I suppose.\"",
+      "traduccion": "\"¿Algo más...?[wait time=600] [lr][say storage=HTUT3_SER_0190 _name=セラ] Supongo que «mantén el rumbo de tu estrategia».\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "44536",
+      "original": "\"I see.\"",
+      "traduccion": "\"Ya veo.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "44537",
+      "original": "\"Yes.[br]Well, I know this has been long-winded,[br]so thank you for your patience thus far.\"",
+      "traduccion": "\"Sí.[br]Bueno, sé que me extendí mucho,[br]así que gracias por tu paciencia.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "44538",
+      "original": "\"Good job.\"",
+      "traduccion": "\"Bien hecho.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "44539",
+      "original": "\"That concludes the tutorial.[wait time=600 canskip=true] [lr][hffacechg chara=セラ face=喜 layer=1 time=200][hfsigh pos=lower][say storage=HTUT3_SER_0230 _name=セラ]May the goddess of victory smile on you.\"",
+      "traduccion": "\"Aquí termina el tutorial.[wait time=600 canskip=true] [lr][hffacechg chara=セラ face=喜 layer=1 time=200][hfsigh pos=lower][say storage=HTUT3_SER_0230 _name=セラ]Que la diosa de la victoria te sonría.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "44540",
+      "original": "\"Good luck out there.\"",
+      "traduccion": "\"Buena suerte.\""
+    }
+  ]
+}

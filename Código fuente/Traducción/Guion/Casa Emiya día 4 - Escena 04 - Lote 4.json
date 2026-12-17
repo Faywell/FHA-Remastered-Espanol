@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "2355fadbecc912e29597d01fab725a8ce8c717cd0edb01d819c412aeedffbbcb",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1mk7dvoi5qr1rbfh8lji9vnfqp.epk",
+  "entradas": [
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "5059",
+      "original": "Argh, falling on the floor like that hurts...\"",
+      "traduccion": "Argh, caer así al suelo duele...\""
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "5060",
+      "original": "\"It happened before I united the kingdom.\"",
+      "traduccion": "\"Ocurrió antes de que unificara el reino.\""
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "5061",
+      "original": "\"A number of lords started wars in opposition to my coronation.[lr]",
+      "traduccion": "\"Varios señores declararon la guerra para oponerse a mi coronación.[lr]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "5062",
+      "original": "After I received the advice of my old mentor, and the blessing of the Lady of the Lake, I took to the battlefield with my gallant, loyal knights for the sake of the kingdom and its people.\"",
+      "traduccion": "Tras recibir el consejo de mi viejo mentor y la bendición de la Dama del Lago, marché al campo de batalla con mis valientes y leales caballeros, por el bien del reino y su gente.\""
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "5063",
+      "original": "\"Eleven kings had allied against me...but they had all bent the knee to a foreign kingdom.[lr]",
+      "traduccion": "\"Once reyes se habían aliado contra mí... pero todos habían doblado la rodilla ante un reino extranjero.[lr]"
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "5064",
+      "original": "Its ruler's name was Rience. He and his younger brother Nero intended to conquer the north.\"",
+      "traduccion": "Su soberano se llamaba Rience. Él y su hermano menor, Nerón, pretendían conquistar el norte.\""
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "5065",
+      "original": "...Ah.[lr]",
+      "traduccion": "...Ah.[lr]"
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "5066",
+      "original": "I know this story.[lr]",
+      "traduccion": "Conozco esta historia.[lr]"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "5067",
+      "original": "It's the famous tale of King Rience's Robe, right?",
+      "traduccion": "Es la famosa historia del manto del rey Rience, ¿verdad?"
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "5068",
+      "original": "\"King Rience's messenger brought an insolent message to my court,",
+      "traduccion": "\"El emisario del rey Rience llevó a mi corte un mensaje insolente:"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "5069",
+      "original": "'The great King Rience decorates his cloak with the beards of eleven kings who have sworn their loyalty to him.[lr]",
+      "traduccion": "'El gran rey Rience adorna su capa con las barbas de los once reyes que le han jurado lealtad.[lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "5070",
+      "original": "He needs the beard of just one more king to complete his collection. He demands that King Arthur surrender his beard and pledge loyalty, lest we crush your kingdom underfoot.'\"[lr]",
+      "traduccion": "Necesita la barba de un solo rey más para completar su colección. Exige que el rey Arturo entregue su barba y jure lealtad, o aplastaremos su reino bajo nuestros pies'.\"[lr]"
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "5071",
+      "original": "...Yeah, that's the one.[lr]",
+      "traduccion": "...Sí, esa misma.[lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "5072",
+      "original": "I'm not sure how that would have worked out, though.[lr]",
+      "traduccion": "Aunque no sé cómo habría funcionado.[lr]"
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "5073",
+      "original": "After all, Saber doesn't have a beard.",
+      "traduccion": "Al fin y al cabo, Saber no tiene barba."
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "5074",
+      "original": "\"I told the messenger,[lr]",
+      "traduccion": "\"Le respondí al emisario:[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "5075",
+      "original": "'Unfortunately, I have no beard, nor are there any knees here who would bend for King Rience.[lr]",
+      "traduccion": "'Por desgracia, no tengo barba, ni hay aquí rodilla alguna dispuesta a doblarse ante el rey Rience.[lr]"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "5076",
+      "original": "In fact, before long, King Rience will either bend his knee to me, or I will have his beard along with his head.'\"",
+      "traduccion": "De hecho, dentro de poco el rey Rience doblará la rodilla ante mí, o me quedaré con su barba y con su cabeza'.\""
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "5077",
+      "original": "Yup, sounds like Saber, all right.[lr]",
+      "traduccion": "Sí, esa es Saber.[lr]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "5078",
+      "original": "I can only imagine Rience went back to his country after[line len=2][lr]",
+      "traduccion": "Me imagino que Rience volvió a su país después de[line len=2][lr]"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "5079",
+      "original": "\"King Rience flew into a fury when he heard my response.[lr]",
+      "traduccion": "\"El rey Rience montó en cólera al oír mi respuesta.[lr]"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "5080",
+      "original": "And when his messenger told him what I looked like, he said,",
+      "traduccion": "Y, cuando su emisario le describió mi aspecto, dijo:"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "5081",
+      "original": "'That arrogant Arthur.[lr]",
+      "traduccion": "'Ese arrogante de Arturo.[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "5082",
+      "original": "Then I'll cut off that cowlick on your head and add it to my collection!'\"[lr]",
+      "traduccion": "¡Entonces voy a cortarte ese mechón que se te levanta para añadirlo a mi colección!'.\"[lr]"
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "5083",
+      "original": "\"Pfft!\"[lr]",
+      "traduccion": "\"¡Pfff!\"[lr]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "5084",
+      "original": "Wait, that's not even a beard!",
+      "traduccion": "¡Un momento, eso ni siquiera es una barba!"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "5085",
+      "original": "\"Whoa whoa, hold on![lr]",
+      "traduccion": "\"¡Ey, ey, espera![lr]"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "5086",
+      "original": "Are we talking about the same cowlick!?\"",
+      "traduccion": "¡¿Hablamos del mismo mechón rebelde?!\""
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "5087",
+      "original": "\"Of course. What else do you think he wanted?[lr]",
+      "traduccion": "\"Por supuesto. ¿Qué otra cosa crees que quería?[lr]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "5088",
+      "original": "Shirou, please don't interrupt the story with silly questions. The good part starts here.\"[lr]",
+      "traduccion": "Shirou, por favor, no interrumpas la historia con preguntas tontas. Aquí empieza lo bueno.\"[lr]"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "5089",
+      "original": "\"Y-yeah. Sorry, that wasn't very sensible of me.\"",
+      "traduccion": "\"S-sí. Perdón, no fue muy sensato de mi parte.\""
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "5090",
+      "original": "\"As long as you understand.[lr]",
+      "traduccion": "\"Mientras lo entiendas.[lr]"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "5091",
+      "original": "The wars that followed were all about whether I could protect my cowlick or not.[lr]",
+      "traduccion": "Las guerras que siguieron giraron por entero en torno a si yo lograría proteger mi mechón rebelde.[lr]"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "5092",
+      "original": "Since then, my enemies always mocked my cowlick, threatening to cut it off, tie it in a knot, decorate their ribbons with it, or even plant flowers on it.[lr]",
+      "traduccion": "Desde entonces, mis enemigos siempre se burlaron de mi mechón. Amenazaban con cortarlo, hacerle un nudo, usarlo para adornar sus cintas e incluso plantar flores en él.[lr]"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "5093",
+      "original": "Therefore, the integrity of my cowlick was a matter of national pride.\"",
+      "traduccion": "Por lo tanto, mantener intacto mi mechón era una cuestión de orgullo nacional.\""
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "5094",
+      "original": "\"The fighting was fierce, but my dignity prevailed in the end.[lr]",
+      "traduccion": "\"La lucha fue feroz, pero al final prevaleció mi dignidad.[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "5095",
+      "original": "Hence, my cowlick became a symbol of the kingdom's pride. It was as valuable as my own head. Yes, even the queen was not permitted to touch it.\"",
+      "traduccion": "Así, mi mechón se convirtió en un símbolo del orgullo del reino. Era tan valioso como mi propia cabeza. Sí, ni siquiera a la reina se le permitía tocarlo.\""
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "5096",
+      "original": "\"Do you understand, Shirou?[lr]",
+      "traduccion": "\"¿Lo entiendes, Shirou?[lr]"
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "5097",
+      "original": "That is why I must ask that you not touch my cowlick.\"",
+      "traduccion": "Por eso debo pedirte que no toques mi mechón.\""
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "5098",
+      "original": "Saber huffs proudly.[lr]",
+      "traduccion": "Saber resopla con orgullo.[lr]"
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "5099",
+      "original": "That's, um...[lr]",
+      "traduccion": "Eso es, eh...[lr]"
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "5100",
+      "original": "Are we sure I'm not still unconscious after she threw me earlier?",
+      "traduccion": "¿Seguro que no sigo inconsciente desde que me lanzó por los aires?"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "5101",
+      "original": "\"...What's wrong, Shirou?\"[lr]",
+      "traduccion": "\"...¿Qué sucede, Shirou?\"[lr]"
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "5102",
+      "original": "\"...I have a question.[lr]",
+      "traduccion": "\"...Tengo una pregunta.[lr]"
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "5103",
+      "original": "You said that you won the war.[lr]",
+      "traduccion": "Dijiste que ganaste la guerra.[lr]"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "5104",
+      "original": "Did you shave King Rience's beard as payback?\"",
+      "traduccion": "¿Le afeitaste la barba al rey Rience para vengarte?\""
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "5105",
+      "original": "\"We took him prisoner and I wanted to cut his head off, but my mentor stopped me.[lr]",
+      "traduccion": "\"Lo tomamos prisionero y quería cortarle la cabeza, pero mi mentor me detuvo.[lr]"
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "5106",
+      "original": "He said that an eye for an eye and a beard for a beard would only lead to a cycle of revenge.[lr]",
+      "traduccion": "Dijo que ojo por ojo y barba por barba solo llevarían a un ciclo de venganzas.[lr]"
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "5107",
+      "original": "So, I followed his advice...\"",
+      "traduccion": "Así que seguí su consejo...\""
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "5108",
+      "original": "\"What advice?\"[lr]",
+      "traduccion": "\"¿Qué consejo?\"[lr]"
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "5109",
+      "original": "\"We used a magical hair growth drug to connect King Rience's sideburns and moustache to his brother's eyebrows, and left it at that.[lr]",
+      "traduccion": "\"Con un tónico mágico para hacer crecer el pelo, unimos las patillas y el bigote del rey Rience a las cejas de su hermano. Y lo dejamos ahí.[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "5110",
+      "original": "Every time he looked in the mirror, it would remind him that one should put his money where his mouth is, so to speak.\"",
+      "traduccion": "Cada vez que se mirara al espejo, recordaría que uno debe respaldar sus palabras con hechos, por así decirlo.\""
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "5111",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "5112",
+      "original": "A bloodless victory sounds great, but that's a very immature way to settle it.[lr]",
+      "traduccion": "Una victoria sin derramamiento de sangre suena muy bien, pero qué manera tan infantil de zanjar el asunto.[lr]"
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "5113",
+      "original": "Poor King Rience and his brother Nero were probably laughingstocks for the rest of their lives.",
+      "traduccion": "El pobre rey Rience y su hermano Nerón debieron de ser el hazmerreír de todos por el resto de sus vidas."
+    }
+  ]
+}

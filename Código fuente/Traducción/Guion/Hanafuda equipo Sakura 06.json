@@ -1,0 +1,224 @@
+{
+  "sha256_origen": "46bac1d06c290033b2145a46a3139ca05b0cf12fe2c0089b9e5e9e6700782dae",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1338fhroh3ngr3bkfmael0ps2s.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42746",
+      "original": "\"Huh. So you've made it this far, Sakura.\"",
+      "traduccion": "\"Vaya. Así que llegaste hasta aquí, Sakura.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42747",
+      "original": "\"Nee-san... I knew you'd make it here.\"",
+      "traduccion": "\"Nee-san... Sabía que llegarías.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42748",
+      "original": "\"Obviously. I didn't actually face anyone that strong on the way here... Did you fight them all?\"",
+      "traduccion": "\"Obvio. A mí no me tocó enfrentarme a nadie demasiado fuerte de camino... ¿Peleaste con todos?\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42750",
+      "original": "\"Wow. You've got rotten luck, as always.\"",
+      "traduccion": "\"Vaya. Tienes una suerte pésima, como siempre.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42751",
+      "original": "\"I'm going to the onsen, and I'm going to be happy.[wait canskip=0 time=300][hffacechg chara=桜 face=喜 layer=1 time=200] I won't let you stop me.\"",
+      "traduccion": "\"Voy a ir al onsen y voy a ser feliz.[wait canskip=0 time=300][hffacechg chara=桜 face=喜 layer=1 time=200] No dejaré que me lo impidas.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42752",
+      "original": "\"You heard her, Rin. But I think you still have the option of yielding to her.\"",
+      "traduccion": "\"Ya la oíste, Rin. Aunque creo que todavía puedes cederle el paso.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42753",
+      "original": "\"Huh?\"",
+      "traduccion": "\"¿Eh?\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42754",
+      "original": "\"Excuse me? [l][hfwww layer=0][say storage=HSAK6_RIN_0050 _name=凛]Just so you know, I never hold back in a battle of magecraft.\"",
+      "traduccion": "\"¿Perdón? [l][hfwww layer=0][say storage=HSAK6_RIN_0050 _name=凛]Para que lo sepas, jamás me contengo en un combate de magia.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42755",
+      "original": "\"...That's too bad. I thought this could have ended nicely, with a little sister feeling gratitude and admiration for her big sister.\"",
+      "traduccion": "\"...Qué lástima. Pensé que esto podía terminar bien, con una hermana menor agradecida que admira a su hermana mayor.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42757",
+      "original": "I never thought you'd show that kind of concern.\"",
+      "traduccion": "Jamás pensé que te preocuparías por algo así.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42758",
+      "original": "\"In the actual war, I never would have. But I'm just not feeling very motivated this time.[lr]",
+      "traduccion": "\"En la guerra de verdad, jamás lo habría hecho. Pero esta vez no tengo muchas ganas.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42759",
+      "original": "Her reason being what it is.\"",
+      "traduccion": "Sobre todo por lo que la trae aquí.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42760",
+      "original": "\"Eh...? Why do you want to go to the onsen?\"",
+      "traduccion": "\"¿Eh...? ¿Por qué quieres ir al onsen?\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42761",
+      "original": "\"Hey, Archer!\"",
+      "traduccion": "\"¡Oye, Archer!\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42762",
+      "original": "\"Feeling guilty, Rin? Your sister genuinely wants to be happy. She even defeated Shirou Emiya to come this far.\"",
+      "traduccion": "\"¿Te sientes culpable, Rin? Tu hermana de verdad quiere ser feliz. Hasta derrotó a Shirou Emiya para llegar aquí.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42763",
+      "original": "\"Imagine how it feels to be in my shoes, getting dragged along for the sake of your diet.\"",
+      "traduccion": "\"Ahora ponte en mi lugar. Me arrastras hasta aquí solo por tu dieta.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42764",
+      "original": "\"...Diet?\"",
+      "traduccion": "\"...¿Dieta?\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42765",
+      "original": "\"It's rather uncalled-for to put that ahead of Sakura, wouldn't you say? You're always talking about mental flab, but your phys[line len=2][l][se storage=se229.wav][se storage=se231.wav][hffacechg chara=アーチャー face=哀 layer=0 time=200][hfangry layer=0][say storage=HSAK6_ARC_0080 _name=アーチャー]hrrk!\"",
+      "traduccion": "\"Es bastante exagerado poner eso por encima de Sakura, ¿no? Siempre hablas de la grasa mental, pero la del cuer[line len=2][l][se storage=se229.wav][se storage=se231.wav][hffacechg chara=アーチャー face=哀 layer=0 time=200][hfangry layer=0][say storage=HSAK6_ARC_0080 _name=アーチャー] ¡urgh!\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42766",
+      "original": "\"...That was a nice right hook.\"",
+      "traduccion": "\"...Buen gancho de derecha.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42767",
+      "original": "\"...Uhehehehe. So [font italic=true]that's[font italic=false] why you're in my way?\"",
+      "traduccion": "\"...Ujejejeje. ¿Así que [font italic=true]por eso[font italic=false] te interpones en mi camino?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "42768",
+      "original": "\"That's right, Sakura. You wouldn't understand what it's like to have Shirou say,",
+      "traduccion": "\"Así es, Sakura. No sabes lo que se siente cuando Shirou te dice,"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "42769",
+      "original": "[large]'Huh, did you get fatter, Tohsaka?'[rf]",
+      "traduccion": "[large]«Oye, Tohsaka, ¿engordaste?»[rf]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "42770",
+      "original": "to your face!\"",
+      "traduccion": "¡en tu propia cara!\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "42771",
+      "original": "\"...I do recall hearing that at dinner the other night.\"",
+      "traduccion": "\"...Sí recuerdo que lo dijo en la cena la otra noche.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "42772",
+      "original": "\"FATTER!? You've got it good, Sakura. At least all your nutrients fill you out [font italic=true]proportionally![font italic=false]\"",
+      "traduccion": "\"¿¡ENGORDASTE!? Tú sí que tienes suerte, Sakura. ¡Al menos los nutrientes a ti se te reparten [font italic=true]en proporción[font italic=false]!\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "42773",
+      "original": "\"I-I don't think that has anything to do with this!\"",
+      "traduccion": "\"¡N-no creo que eso tenga nada que ver!\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "42774",
+      "original": "\"Hehehe. Fine. Now that you've found out, I'm not holding back.\"",
+      "traduccion": "\"Je, je, je. Bien. Ahora que ya lo sabes, no pienso contenerme.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "42775",
+      "original": "\"Your team spilled everything, though.\"",
+      "traduccion": "\"Aunque fue tu equipo el que lo contó todo.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "42776",
+      "original": "\"Archer, how long are you going to take a nap? [l][hfchance layer=0][say storage=HSAK6_RIN_0140 _name=凛]Come on, stand up and fight! I can boost you with a Command Spell, if you want.\"",
+      "traduccion": "\"Archer, ¿cuánto más vas a dormir la siesta? [l][hfchance layer=0][say storage=HSAK6_RIN_0140 _name=凛]¡Vamos, levántate y pelea! Si quieres, puedo ayudarte con un Command Spell.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "42777",
+      "original": "\"Sakura, Rin has lost her mind, but she's serious. We'd better respond in kind.\"",
+      "traduccion": "\"Sakura, Rin perdió la cabeza, pero va en serio. Será mejor que respondamos de la misma forma.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "42778",
+      "original": "\"It's okay, Rider... I won't lose when I put my heart into it!\"",
+      "traduccion": "\"No pasa nada, Rider... ¡Si me lo propongo, no voy a perder!\""
+    }
+  ]
+}

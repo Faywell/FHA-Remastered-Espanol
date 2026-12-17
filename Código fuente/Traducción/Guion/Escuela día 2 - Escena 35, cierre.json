@@ -1,0 +1,196 @@
+{
+  "sha256_origen": "ee9a5ba1c7f0b2c6c4c6cb698397f458bd326280f797a7e20a7ab095519bb52b",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3fj6cha9r138gredatnlcop9ba.epk",
+  "entradas": [
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "8523",
+      "original": "\"It's fine, it's better you attend to your own stuff.[lr]",
+      "traduccion": "\"No pasa nada. Es mejor que atiendas tus cosas.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "8524",
+      "original": "So, the condition of the heaters that I saw so far...\"",
+      "traduccion": "Bueno, sobre el estado de los calefactores que he visto...\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "8525",
+      "original": "[chgfg time=300 storage=美綴02c(中) textoff=0]As I'm reporting about the heaters that I checked on, Mitsuzuri is looking over here.",
+      "traduccion": "[chgfg time=300 storage=美綴02c(中) textoff=0]Mientras le informo sobre los calefactores que revisé, Mitsuzuri me mira."
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "8526",
+      "original": "\"What, Mitsuzuri?\"[lr]",
+      "traduccion": "\"¿Qué pasa, Mitsuzuri?\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "8527",
+      "original": "\"Well, you've been spacing out even more than usual lately, so I'm worried you might forget once we start preparing.\"[lr]",
+      "traduccion": "\"Bueno, últimamente andas más distraído de lo normal. Me preocupa que se te olvide en cuanto empecemos con los preparativos.\"[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "8528",
+      "original": "\"...Mrgh.\"",
+      "traduccion": "\"...Mmm.\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "8529",
+      "original": "[chgfg time=300 storage=美綴02a(中) textoff=0]I can't argue back, since I had forgotten about the cultural festival and about being an executive committee member.",
+      "traduccion": "[chgfg time=300 storage=美綴02a(中) textoff=0]No puedo replicar. Se me había olvidado el festival cultural y hasta que era parte del comité organizador."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "8530",
+      "original": "\"Hm, I see. Your worries are understandable. Emiya, keep me company on the way home. [cacheimage storage=一成01b腕(中)][wvl][chgfg time=300 storage=一成01b腕(中) textoff=0]I shall talk to you about what the cultural festival is then.\"[lr]",
+      "traduccion": "\"Mmm, entiendo. Es comprensible que te preocupe. Emiya, acompáñame en el camino a casa. [cacheimage storage=一成01b腕(中)][wvl][chgfg time=300 storage=一成01b腕(中) textoff=0]Entonces te explicaré de qué va el festival cultural.\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "8531",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "\"...¿Eh?\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "8532",
+      "original": "\"Yeah, that's good. Make sure he doesn't forget it for good.\"[lr]",
+      "traduccion": "\"Sí, bien. Asegúrate de que no vuelva a olvidarse del asunto.\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "8533",
+      "original": "\"Yes. Leave it to me.\"",
+      "traduccion": "\"Sí. Déjamelo a mí.\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "8534",
+      "original": "\"Um, in other words, are you telling me to go home with you today?\"[lr]",
+      "traduccion": "\"Eh, en otras palabras, ¿me estás diciendo que hoy vuelva a casa contigo?\"[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "8535",
+      "original": "\"Yeah, you don't have work or anything today, right?\"[lr]",
+      "traduccion": "\"Sí. Hoy no trabajas ni tienes nada que hacer, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "8536",
+      "original": "\"I don't. [cacheimage storage=一成01a(中)][wvl][chgfg time=300 storage=一成01a(中) textoff=0]I wouldn't have come here to help out if I did.\"",
+      "traduccion": "\"No. [cacheimage storage=一成01a(中)][wvl][chgfg time=300 storage=一成01a(中) textoff=0]Si tuviera algo, no habría venido a ayudar.\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "8537",
+      "original": "[rep fliplr=0 textoff=0 storages=美綴01b(中),一成02c(中) time=300 flipudr=0 poss=l,r indexes=2000,3000]Mitsuzuri nods, satisfied.[lr]",
+      "traduccion": "[rep fliplr=0 textoff=0 storages=美綴01b(中),一成02c(中) time=300 flipudr=0 poss=l,r indexes=2000,3000]Mitsuzuri asiente, satisfecha.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "8538",
+      "original": "Well, it shouldn't be like a lecture or anything, and I haven't gone home with Issei lately, so I don't mind...",
+      "traduccion": "Bueno, no creo que me vaya a dar un sermón ni nada parecido. Y, como últimamente no he vuelto a casa con Issei, no me molesta..."
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "8539",
+      "original": "\"...So, why do you seem so happy, Ryudou?\"",
+      "traduccion": "\"...Bueno, ¿y por qué pareces tan contento, Ryudou?\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "8540",
+      "original": "Yeah. I wondered that too.",
+      "traduccion": "Sí, yo también me preguntaba eso."
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "8541",
+      "original": "\"Mrgh, that's not true.[lr]",
+      "traduccion": "\"Mmm, no es cierto.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "8542",
+      "original": "Well, you're not wrong, but it's because I get to be helpful to Emiya, who I usually cause trouble for[line len=2]\"",
+      "traduccion": "Bueno, tampoco te equivocas, pero es porque por una vez puedo serle útil a Emiya. Normalmente soy yo quien le da trabajo[line len=2]\""
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "8543",
+      "original": "\"All right, all right. I got it.[lr]",
+      "traduccion": "\"Bien, bien, ya entendí.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "8544",
+      "original": "So Emiya, can you continue to repair the equipment? Apparently, there's a broken air conditioner that has been left like that in the sports storage. Ryudou and I will continue thinking of our project for the sports clubs.[lr]",
+      "traduccion": "Entonces, Emiya, ¿puedes seguir reparando los equipos? Al parecer hay un aire acondicionado averiado en el almacén de material deportivo y lo han dejado así. Ryudou y yo seguiremos pensando qué van a presentar los clubes deportivos.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "8545",
+      "original": "The kyudo club hasn't decided on a project idea yet...\"",
+      "traduccion": "El club de kyudo todavía no ha decidido qué hacer...\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "8546",
+      "original": "I get kicked out of the student council room.[lr]",
+      "traduccion": "Me echan de la sala del consejo estudiantil.[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "8547",
+      "original": "...Nothing I can do about it.[lr]",
+      "traduccion": "...No puedo hacer nada al respecto.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "8548",
+      "original": "It's past the point of no return, so I'll focus on repairing equipment until Issei is done with his work.",
+      "traduccion": "Ya no hay vuelta atrás, así que me concentraré en reparar los equipos hasta que Issei termine su trabajo."
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "908476",
+      "original": "When I open the door, there's Issei and Mitsuzuri inside.[r]",
+      "traduccion": "Cuando abro la puerta, veo a Issei y a Mitsuzuri dentro.[r]"
+    }
+  ]
+}

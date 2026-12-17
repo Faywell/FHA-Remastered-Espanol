@@ -1,0 +1,448 @@
+{
+  "sha256_origen": "53d9094c574df1c10852d3121c16c990010f471f471dd252fd747f0141ee7f08",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1jom642u2okpcii0nmhu4m3mpe.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "18285",
+      "original": "...That's right.[lr]",
+      "traduccion": "...Cierto.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "18286",
+      "original": "Leys mentioned that this castle has a central courtyard.[lr]",
+      "traduccion": "Leys mencionó que el castillo tiene un patio central.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "18287",
+      "original": "I'm afraid to go in without asking since Sella manages it, but it shouldn't be a problem if Illya's with me.",
+      "traduccion": "Como Sella lo administra, me da miedo entrar sin preguntar. Pero si Illya me acompaña, no debería haber problema."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "18288",
+      "original": "\"The courtyard? Sure, we have one, but there's really nothing to see there. [cacheimage storage=イリヤ11a(中)][wvl][chgfg textoff=0 time=300 storage=イリヤ11a(中)]If you want to play, I think the third floor that Rin trashed would be more interesting.\"[lr]",
+      "traduccion": "\"¿El patio? Claro que tenemos uno, pero en realidad no hay nada que ver. [cacheimage storage=イリヤ11a(中)][wvl][chgfg textoff=0 time=300 storage=イリヤ11a(中)]Si quieres jugar, creo que te resultará más interesante el tercer piso que destrozó Rin.\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "18289",
+      "original": "\"More like dangerous. No thanks. I just want to relax with you today, so let's go somewhere we can take a walk.\"",
+      "traduccion": "\"Más bien peligroso. Paso. Hoy solo quiero relajarme contigo, así que vamos a algún lugar donde podamos pasear.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "18290",
+      "original": "\"Really? [cacheimage storage=イリヤ11a(中)][wvl][chgfg textoff=0 time=300 storage=イリヤ11a(中)]...Hm, then I'll give you special permission to enter the garden. Are you going to be all right dressed like that? The courtyard is the coldest part of the castle, so you might want to put on a coat.\"",
+      "traduccion": "\"¿De verdad? [cacheimage storage=イリヤ11a(中)][wvl][chgfg textoff=0 time=300 storage=イリヤ11a(中)]...Mmm, entonces te daré permiso especial para entrar al jardín. ¿Estarás bien vestido así? El patio es la parte más fría del castillo. Quizá te convenga ponerte un abrigo.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "18291",
+      "original": "\"You're right. Can I borrow a scarf?\"[lr]",
+      "traduccion": "\"Tienes razón. ¿Me prestas una bufanda?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "18292",
+      "original": "\"Yeah! I'll get you one I've been saving just in case. Plus one of the coats, too.\"[wvs][clfg textoff=0 pos=all rule=シャッター左から time=400]",
+      "traduccion": "\"¡Sí! Te traeré una que guardé por si acaso. Y también uno de los abrigos.\"[wvs][clfg textoff=0 pos=all rule=シャッター左から time=400]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "18293",
+      "original": "\"I know I said it already, but the courtyard really isn't that impressive. The Einzberns live in wintry mountains, so we don't have a custom of growing flowers in the garden.\"",
+      "traduccion": "\"Ya te lo dije, pero el patio no es nada impresionante. Los Einzbern vivimos en montañas donde siempre es invierno, así que no tenemos la costumbre de cultivar flores en el jardín.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "18294",
+      "original": "Sella must have guessed Illya's thoughts and planted the flowerbed, then.[lr]",
+      "traduccion": "Entonces Sella debe de haber adivinado lo que quería Illya y plantado el cantero.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "18295",
+      "original": "She seems strict to Illya, but I bet she's soft on her at heart.",
+      "traduccion": "Parece estricta con Illya, pero seguro que en el fondo la consiente."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "18296",
+      "original": "\"I'm opening the door... Again, don't be disappointed, okay, Shirou?\"",
+      "traduccion": "\"Ya voy a abrir la puerta... Recuerda, no te decepciones, ¿sí, Shirou?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "18297",
+      "original": "The door opens.[lr]",
+      "traduccion": "Se abre la puerta.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "18298",
+      "original": "Cold air, colder than any autumn, stings my cheeks.[lr]",
+      "traduccion": "Un aire más frío que el de cualquier otoño me pica en las mejillas.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "18299",
+      "original": "The sky above the castle is shrouded in gray.[lr]",
+      "traduccion": "Un manto gris cubre el cielo sobre el castillo.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "18300",
+      "original": "The garden comes into view, lit by an eternally winter sunshine.",
+      "traduccion": "El jardín aparece ante nosotros, iluminado por el sol de un invierno eterno."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "18301",
+      "original": "My breath mists white.[lr]",
+      "traduccion": "Mi aliento se vuelve vaho blanco.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "18302",
+      "original": "This really is a world where it's always winter.[lr]",
+      "traduccion": "De verdad es un mundo donde siempre es invierno.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "18303",
+      "original": "The courtyard is dead silent.[lr]",
+      "traduccion": "En el patio reina un silencio absoluto.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "18304",
+      "original": "This must be the center of the concave-shaped castle compound.",
+      "traduccion": "Este debe de ser el centro del recinto cóncavo del castillo."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "18305",
+      "original": "\"I bet you're disappointed. Sella did her best, but this is all she could manage. It's too cold for any more flowers to grow.\"[lr]",
+      "traduccion": "\"Seguro que estás decepcionado. Sella hizo lo que pudo, pero esto es todo lo que consiguió. Hace demasiado frío para que crezcan más flores.\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "18306",
+      "original": "Illya sounds dispirited.[lr]",
+      "traduccion": "Illya suena desanimada.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "18307",
+      "original": "From an ordinary guy's point of view, though, I'm amazed. This garden would look right at home in a public park.",
+      "traduccion": "A mí, que soy un tipo corriente, me deja maravillado. Este jardín encajaría a la perfección en un parque público."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "18308",
+      "original": "\"I'm not disappointed at all. You're taking great care of the garden even though it's this big, and the flowers are so bright and colorful. Seeing flowers bloom in all this cold feels like such a luxury.\"",
+      "traduccion": "\"No estoy decepcionado en absoluto. Cuidan muy bien el jardín a pesar de lo grande que es, y las flores tienen colores muy vivos. Ver flores que se abren con tanto frío me parece un lujo.\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "18309",
+      "original": "\"Y-you think so? I think it lacks elegance. We have to decorate it more. [cacheimage storage=イリヤコート08h(遠)][wvl][chgfg textoff=0 time=200 storage=イリヤコート08h(遠)]Like turning the entire floor into a fountain, adding a canopy and covering it in green, and such... I think it needs something to astonish people who see it.\"",
+      "traduccion": "\"¿T-tú crees? A mí me parece que le falta elegancia. Tenemos que decorarlo más. [cacheimage storage=イリヤコート08h(遠)][wvl][chgfg textoff=0 time=200 storage=イリヤコート08h(遠)]Podríamos convertir el suelo entero en una fuente, ponerle una cubierta y llenarla de plantas... Creo que le falta algo que deje maravillado a quien lo vea.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "18310",
+      "original": "\"You do like to go all-out. I find gardens that are as natural as possible to be more relaxing. There's no greenhouse, either. Maybe that's more to Sella's taste?\"",
+      "traduccion": "\"De verdad te gusta ir a lo grande. A mí me relajan más los jardines lo más naturales posible. Tampoco hay invernadero. ¿Quizá vaya más con el gusto de Sella?\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "18311",
+      "original": "\"Y-yeah. She said we should keep it like this most of the time, and only decorate on special days.[lr]",
+      "traduccion": "\"S-sí. Dijo que lo dejáramos así normalmente y solo lo decoráramos en días especiales.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "18312",
+      "original": "Sella's nice to plants and animals, actually. She talks about how life is happiest when it's in its original element.\"",
+      "traduccion": "Sella en realidad es amable con las plantas y los animales. Habla de que la vida es más feliz en su entorno natural.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "18313",
+      "original": "\"...I see. That's pretty insightful. So none of the flowers here have been modified?\"",
+      "traduccion": "\"...Ya veo. Tiene mucho sentido. Entonces, ¿ninguna de las flores de aquí ha sido modificada?\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "18314",
+      "original": "\"I think so. It was more barren the last time I came here.[lr]",
+      "traduccion": "\"Eso creo. La última vez que vine estaba más pelado.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "18315",
+      "original": "Sella and Leys told me that they prepared the soil, replanted the flowers that were still blooming, and shored up the bare earth with stone slabs.\"",
+      "traduccion": "Sella y Leys me dijeron que prepararon la tierra, replantaron las flores que todavía estaban en flor y reforzaron el suelo descubierto con losas de piedra.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "18316",
+      "original": "She describes it as if it happened a long time ago.[lr]",
+      "traduccion": "Lo cuenta como si hubiera pasado hace mucho.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "18317",
+      "original": "But...if the plants were here before Illya came to Fuyuki, this garden might have been in full bloom ten years ago.",
+      "traduccion": "Pero... si las plantas estaban aquí antes de que Illya llegara a Fuyuki, quizá hace diez años todo el jardín estaba en flor."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "18318",
+      "original": "\"Oh. Maybe this place will be in full bloom someday.\"[lr]",
+      "traduccion": "\"Ah. Quizá algún día esto se llene de flores.\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "18319",
+      "original": "\"Yeah. If that happens, then I can forgive it not being elegant. Sella said that she wanted to take her time cultivating it. I'm looking forward to seeing what it looks like in two years.\"[lr]",
+      "traduccion": "\"Sí. Si eso pasa, puedo perdonarle que no sea elegante. Sella dijo que quería cultivarlo sin apuro. Tengo ganas de ver cómo estará dentro de dos años.\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "18320",
+      "original": "The garden might fill the whole courtyard.[lr]",
+      "traduccion": "El jardín podría cubrir todo el patio.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "18321",
+      "original": "Speaking for myself, that might make this the most extravagant spot in the whole castle.",
+      "traduccion": "Para mí, eso bien podría convertirlo en el rincón más lujoso de todo el castillo."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "18322",
+      "original": "We aimlessly stroll through the courtyard together.[lr]",
+      "traduccion": "Paseamos juntos por el patio sin rumbo fijo.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "18323",
+      "original": "Illya's running around, twice as excited as she was earlier.",
+      "traduccion": "Illya corre de un lado a otro, el doble de animada que antes."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "18324",
+      "original": "\"Look, Shirou! There's a little bird on that branch![lr]",
+      "traduccion": "\"¡Mira, Shirou! ¡Hay un pajarito en esa rama![lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "18325",
+      "original": "I hope it builds a nest!\"",
+      "traduccion": "¡Ojalá haga un nido!\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "18326",
+      "original": "\"Oh, there's something written on this pedestal.[cacheimage storage=イリヤコート06d(中),イリヤコート10c(中)][wvl][movefg textoff=0 opacity=0 left=235 top=122 time=300 accel=0 storage=イリヤコート06d(中)][movefg textoff=0 opacity=255 left=223 top=174 time=300 accel=0 storage=イリヤコート10c(中)] Let's see... 'This flowerbed was planted on this day. May they grow up bright and strong...' [cacheimage storage=イリヤコート10c(中)][wvl][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=0 left=223 top=174 time=300 accel=0 storage=イリヤコート10c(中)][move textoff=0 time=150 path=(174,187,155)(196,174,255)(220,188,255)(234,175,255) storage=イリヤコート04a頬(中) accel=0 spline=1]Wow, Sella actually made a commemorative plaque, like something out of a girls' comic book. That [font italic=true]so[font italic=false] doesn't fit her.\"",
+      "traduccion": "\"Ah, hay algo escrito en este pedestal.[cacheimage storage=イリヤコート06d(中),イリヤコート10c(中)][wvl][movefg textoff=0 opacity=0 left=235 top=122 time=300 accel=0 storage=イリヤコート06d(中)][movefg textoff=0 opacity=255 left=223 top=174 time=300 accel=0 storage=イリヤコート10c(中)] A ver... «En este día se plantó este cantero. Que sus flores crezcan radiantes y fuertes...» [cacheimage storage=イリヤコート10c(中)][wvl][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=0 left=223 top=174 time=300 accel=0 storage=イリヤコート10c(中)][move textoff=0 time=150 path=(174,187,155)(196,174,255)(220,188,255)(234,175,255) storage=イリヤコート04a頬(中) accel=0 spline=1]Vaya, Sella hasta hizo una placa conmemorativa, como sacada de un manga para chicas. Eso [font italic=true]sí que[font italic=false] no va con ella.\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "18327",
+      "original": "\"Ah, stop, stop! Shirou, don't walk over there! There's a pitfall trap there to catch burglars. It'll send you straight into the dungeons!\"",
+      "traduccion": "\"¡Ah, alto, alto! ¡Shirou, no camines por ahí! Hay una trampa de foso para ladrones. ¡Te va a mandar directo a las mazmorras!\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "18328",
+      "original": "Just watching her frolic lifts my spirits, too.[lr]",
+      "traduccion": "Solo verla corretear me levanta el ánimo.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "18329",
+      "original": "I'm in the mood to even take a walk in the forest.",
+      "traduccion": "Hasta me dan ganas de salir a caminar por el bosque."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "18330",
+      "original": "\"Shirou, Shirou![lr]",
+      "traduccion": "\"¡Shirou, Shirou![lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "18331",
+      "original": "Do you know what the bud on that branch is?\"[lr]",
+      "traduccion": "¿Sabes qué es el brote de esa rama?\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "18332",
+      "original": "\"Huh? Um...it's some kind of bud, right? Not a walnut, I'm pretty sure.\"[lr]",
+      "traduccion": "\"¿Eh? Eh... Será algún tipo de brote, ¿no? Estoy casi seguro de que no es una nuez.\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "18333",
+      "original": "\"Heh heh! Too bad, it is a walnut! It's called a sawagurumi[line len=2]a Japanese wingnut[line len=2]and it's actually related to walnuts even if it looks different!\"",
+      "traduccion": "\"¡Je, je! ¡Lástima, sí es una nuez! Se llama sawagurumi[line len=2]una pterocaria japonesa[line len=2]¡y pertenece a la familia de los nogales aunque se vea distinta!\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "18334",
+      "original": "\"Oh, really? You sure know a lot, Illya.\"[lr]",
+      "traduccion": "\"Ah, ¿en serio? Sí que sabes mucho, Illya.\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "18335",
+      "original": "\"Yeah, I know all about walnuts. Kiritsugu cheated a lot, so I picked up all his walnut facts.\"[lr]",
+      "traduccion": "\"Sí, sé todo sobre las nueces. Kiritsugu hacía mucha trampa, así que aprendí todos los datos que me contó sobre ellas.\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "18336",
+      "original": "\"Huh...? Kiri...tsugu?\"",
+      "traduccion": "\"¿Eh...? ¿Kiri... tsugu?\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "18337",
+      "original": "\"Yeah, that Kiritsugu.[lr]",
+      "traduccion": "\"Sí, ese Kiritsugu.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "18338",
+      "original": "...It must bother you that I suddenly brought him up. I did come here to kill you because you're his son.\"",
+      "traduccion": "...Seguro que te molesta que lo mencione de repente. Después de todo, vine a matarte porque eres su hijo.\""
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "18339",
+      "original": "Illya looks lost in thought.[lr]",
+      "traduccion": "Illya se pierde en sus pensamientos.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "18340",
+      "original": "...That was my mistake.[lr]",
+      "traduccion": "...Fue culpa mía.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "18341",
+      "original": "She was just making conversation, but I got self-conscious and made it awkward.",
+      "traduccion": "Ella solo estaba haciendo conversación, pero me puse nervioso y volví incómodo el momento."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "18342",
+      "original": "\"...Sorry I left you hanging. You already told me that it doesn't bother you anymore.\"[lr]",
+      "traduccion": "\"...Perdona por no saber qué decir. Ya me habías dicho que eso no te molesta.\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "18343",
+      "original": "\"Ahaha, you don't have to apologize. I was being insensitive. I think we both made it awkward.\"",
+      "traduccion": "\"Ja, ja, ja, no tienes que disculparte. Yo fui poco considerada. Creo que los dos hicimos incómodo el momento.\""
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "18344",
+      "original": "\"Besides, apologizing won't change anything now...[cacheimage storage=イリヤコート02b(中)][wvl][chgfg textoff=0 time=300 storage=イリヤコート02b(中)] It's too soon to relax, Big Brother. I still think about it.\"[lr]",
+      "traduccion": "\"Además, disculparte no va a cambiar nada ahora...[cacheimage storage=イリヤコート02b(中)][wvl][chgfg textoff=0 time=300 storage=イリヤコート02b(中)] Es demasiado pronto para relajarte, hermanito mayor. Todavía pienso en eso.\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "18345",
+      "original": "\"Gah.\"[lr]",
+      "traduccion": "\"Uf.\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "18346",
+      "original": "The little imp is back.[lr]",
+      "traduccion": "Volvió la pequeña diablilla.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "18347",
+      "original": "She is alive and well, but driven more by affection, not hatred. And it's my job as her big brother to accept it all.",
+      "traduccion": "Sigue vivita y coleando, pero la mueve más el cariño que el odio. Y me toca aceptarlo todo como su hermano mayor."
+    }
+  ]
+}

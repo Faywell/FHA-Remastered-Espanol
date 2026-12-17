@@ -1,0 +1,420 @@
+{
+  "sha256_origen": "6d125de3dc871ffb5fb7e1a06f207776b5c7c76f52aaaafcb7e458bd48b5429d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0t30elgo81ssm8dhe4d5ls5kro.epk",
+  "entradas": [
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "35965",
+      "original": "\"Miss Sakura.[lr]",
+      "traduccion": "\"Señorita Sakura.[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "35966",
+      "original": "I'll kick your arse if you mock me too much.\"",
+      "traduccion": "Si te burlas demasiado de mí, te voy a patear el trasero.\""
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "35967",
+      "original": "\"...Bazett may appear flashy, but she's actually quite plain.\"",
+      "traduccion": "\"...Bazett llama la atención a primera vista, pero en realidad es bastante sencilla.\""
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "35968",
+      "original": "\"Have you thought about being a librarian? It takes physical strength, good manners, and you can read books in your free time.\"",
+      "traduccion": "\"¿Has pensado trabajar en una biblioteca? Hace falta fuerza física y buenos modales, y puedes leer en tus ratos libres.\""
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "35970",
+      "original": "\"...You seem to know Miss Bazett very well, Emiya.\"",
+      "traduccion": "\"...Parece que conoces muy bien a la señorita Bazett, Emiya.\""
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "35971",
+      "original": "\"Eh? Uh, no, I just happened to think of it...why?\"",
+      "traduccion": "\"¿Eh? Eh, no, se me acaba de ocurrir... ¿por qué?\""
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "35972",
+      "original": "Well, details aside...[lr]",
+      "traduccion": "Bueno, aparte de eso...[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "35973",
+      "original": "Bazett's desire to find a job is an ordinary worry that anyone can relate to.",
+      "traduccion": "Bazett quiere encontrar trabajo. Es una preocupación normal que cualquiera puede entender."
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "35974",
+      "original": "\"Why are you looking for work, anyway?\"",
+      "traduccion": "\"A todo esto, ¿por qué buscas trabajo?\""
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "35975",
+      "original": "\"I bet you're flush with cash.[lr]",
+      "traduccion": "\"Apuesto a que te sobra el dinero.[lr]"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "35976",
+      "original": "From what I've heard, you seem like the type to deal in briefcases full of bills.\"",
+      "traduccion": "Por lo que he oído, pareces de las que manejan maletines llenos de billetes.\""
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "35977",
+      "original": "Lancer mentioned it.[lr]",
+      "traduccion": "Lancer me lo mencionó.[lr]"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "35978",
+      "original": "He said that Seal Designation enforcement pays crazy well because it's an important job.",
+      "traduccion": "Dijo que hacer cumplir una Seal Designation se paga muy bien porque es un trabajo importante."
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "35979",
+      "original": "\"...That's a separate matter.[lr]",
+      "traduccion": "\"...Eso es otro asunto.[lr]"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "35980",
+      "original": "I can't call myself a Master if I'm unemployed.\"",
+      "traduccion": "No puedo llamarme Master si estoy desempleada.\""
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "35981",
+      "original": "\"Huh? What do you mean?\"",
+      "traduccion": "\"¿Eh? ¿A qué te refieres?\""
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "35982",
+      "original": "\"I'm talking about the essence of being Master and Servant.[lr]",
+      "traduccion": "\"Hablo de lo que significa ser Master y Servant.[lr]"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "35983",
+      "original": "A Master employs a Servant. Thus, it's obviously my obligation to provide food, clothing, and shelter.\"",
+      "traduccion": "Un Master contrata a un Servant. Por lo tanto, es mi obligación proveerle comida, ropa y techo.\""
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "35984",
+      "original": "\"A Master has to nurture her Servant.[lr]",
+      "traduccion": "\"Una Master tiene que mantener a su Servant.[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "35985",
+      "original": "It simply wouldn't do for me to stay unemployed while making my Servant work to fund my travel expenses.\"",
+      "traduccion": "Sería inadmisible que yo siguiera desempleada y pusiera a mi Servant a trabajar para pagarme los viajes.\""
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "35986",
+      "original": "\"Ahh... I see. You're saying the Master has to provide, or the Servant has to work.[lr]",
+      "traduccion": "\"Ah... Entiendo. Si el Master no lo mantiene, el Servant tiene que trabajar.[lr]"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "35987",
+      "original": "So it's out of the question to make your Servant help with house chores?\"",
+      "traduccion": "Entonces, ¿también está descartado pedirle a tu Servant que ayude con las tareas de la casa?\""
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "35988",
+      "original": "\"Of course it is. A Master should manage her own lifestyle.\"",
+      "traduccion": "\"Por supuesto. Una Master debe hacerse cargo de su propia vida.\""
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "35989",
+      "original": "\"Asking your Servant to manage one's own lifestyle is an extreme measure that should only be taken in dire circumstances. Only a third-rate Master would make their Servant do chores, much less a job.\"",
+      "traduccion": "\"Pedirle a un Servant que se encargue de tu vida es una medida extrema, reservada para circunstancias desesperadas. Solo un Master de tercera le pediría que hiciera las tareas de la casa, y mucho menos que consiguiera trabajo.\""
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "35990",
+      "original": "\"Wonderful. I completely agree with this sentiment.[lr]",
+      "traduccion": "\"Maravilloso. Estoy completamente de acuerdo.[lr]"
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "35991",
+      "original": "We're of the same mind, mage. Now I know why you came to Shirou.\"",
+      "traduccion": "Estamos de acuerdo, maga. Ahora entiendo por qué viniste a buscar a Shirou.\""
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "35992",
+      "original": "\"...That's just your theory of being a Master.[lr]",
+      "traduccion": "\"...Esa es tu forma de entender qué es ser Master.[lr]"
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "35993",
+      "original": "I'm fine with that, but you aren't even a Master. You don't have a Servant.\"",
+      "traduccion": "Por mí, está bien, pero tú ni siquiera eres una Master. No tienes un Servant.\""
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "35994",
+      "original": "Everyone nods.",
+      "traduccion": "Todos asienten."
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "35995",
+      "original": "\"You misunderstand.[lr]",
+      "traduccion": "\"Te equivocas.[lr]"
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "35996",
+      "original": "My Servant is temporarily on loan, and the lendee has been uncooperative in returning him.\"",
+      "traduccion": "Mi Servant está prestado temporalmente, y la persona a quien se lo presté se resiste a devolverlo.\""
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "35997",
+      "original": "\"Oh, is that how it is?[lr]",
+      "traduccion": "\"Ah, ¿así que es eso?[lr]"
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "35998",
+      "original": "So you and Lancer are...\"",
+      "traduccion": "Entonces tú y Lancer...\""
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "35999",
+      "original": "\"Our pact is still intact.[lr]",
+      "traduccion": "\"Nuestro pacto sigue intacto.[lr]"
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "36000",
+      "original": "If only that rotten woman would let go of the Command Spells, then I'd go over right now and...\"",
+      "traduccion": "Si esa desgraciada soltara los Command Spells, iría ahora mismo y...\""
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "36001",
+      "original": "\"...I'm disappointed.[lr]",
+      "traduccion": "\"...Qué decepción.[lr]"
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "36002",
+      "original": "What a way to talk about the person to whom you owe your life, Bazett.[lr]",
+      "traduccion": "Vaya forma de hablar de la persona a la que le debes la vida, Bazett.[lr]"
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "36003",
+      "original": "Now I feel even less willing to give him back.\"",
+      "traduccion": "Ahora tengo todavía menos ganas de devolvértelo.\""
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "36005",
+      "original": "We all jump at the sudden voice.",
+      "traduccion": "Todos damos un brinco al oír esa voz salir de la nada."
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "36006",
+      "original": "\"Good day to you all.[lr]",
+      "traduccion": "\"Buenas tardes a todos.[lr]"
+    },
+    {
+      "linea": 224,
+      "columna": "text",
+      "id": "36007",
+      "original": "You seem to be having a lively discussion.\"",
+      "traduccion": "Parece que están en medio de una conversación animada.\""
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "36008",
+      "original": "The peace of the early afternoon is so fleeting.[lr]",
+      "traduccion": "Qué poco dura la paz a estas horas de la tarde.[lr]"
+    },
+    {
+      "linea": 226,
+      "columna": "text",
+      "id": "36009",
+      "original": "Yet another stranger appears to throw it into even deeper disarray.",
+      "traduccion": "Aparece otra desconocida y todo se desordena aún más."
+    },
+    {
+      "linea": 227,
+      "columna": "text",
+      "id": "36010",
+      "original": "\"Please, don't mind me and continue.[lr]",
+      "traduccion": "\"Por favor, sigan. No se preocupen por mí.[lr]"
+    },
+    {
+      "linea": 228,
+      "columna": "text",
+      "id": "36011",
+      "original": "I believe you mentioned taking Bazett to the job center.\"",
+      "traduccion": "Creo que hablaban de llevar a Bazett a la oficina de empleo.\""
+    },
+    {
+      "linea": 229,
+      "columna": "text",
+      "id": "36012",
+      "original": "\"...I was asking them about employment, but that doesn't mean I have no prospects.[lr]",
+      "traduccion": "\"...Les preguntaba por trabajo. Eso no quiere decir que no tenga opciones.[lr]"
+    },
+    {
+      "linea": 230,
+      "columna": "text",
+      "id": "36013",
+      "original": "Were you eavesdropping on us, Caren?\"",
+      "traduccion": "¿Estabas escuchándonos a escondidas, Caren?\""
+    },
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "36014",
+      "original": "\"...I'm appalled that you would make such a severe misunderstanding, when all I did was state the facts.\"",
+      "traduccion": "\"...Me asombra que hayas podido entender algo tan distinto, cuando me limité a exponer los hechos.\""
+    },
+    {
+      "linea": 232,
+      "columna": "text",
+      "id": "36015",
+      "original": "\"I was going to leave you alone until you got yourself killed, but I couldn't help but interrupt after you made such absurd statements.\"",
+      "traduccion": "\"Pensaba dejarte en paz hasta que te hicieras matar, pero dijiste unos disparates tan grandes que no pude evitar intervenir.\""
+    },
+    {
+      "linea": 233,
+      "columna": "text",
+      "id": "36016",
+      "original": "\"I must meditate on this more,\" adds Caren.[lr]",
+      "traduccion": "\"Tendré que reflexionar más sobre esto\", añade Caren.[lr]"
+    },
+    {
+      "linea": 234,
+      "columna": "text",
+      "id": "36017",
+      "original": "The once peaceful living room morphs into an increasingly bizarre space, tension crackling in the air.",
+      "traduccion": "La sala, hasta hace un momento tan tranquila, se convierte en un lugar cada vez más extraño. El aire chisporrotea de tensión."
+    },
+    {
+      "linea": 236,
+      "columna": "text",
+      "id": "36019",
+      "original": "\"...There she is.[lr]",
+      "traduccion": "\"...Ahí está.[lr]"
+    },
+    {
+      "linea": 237,
+      "columna": "text",
+      "id": "36020",
+      "original": "The person I least want to see in this whole town.\"",
+      "traduccion": "La persona a la que menos quería ver en toda la ciudad.\""
+    },
+    {
+      "linea": 238,
+      "columna": "text",
+      "id": "36021",
+      "original": "\"Oh, don't be like that, Nee-san... You're supposed to think it, not say it.\"",
+      "traduccion": "\"Ay, no seas así, Nee-san... Eso se piensa, no se dice.\""
+    },
+    {
+      "linea": 239,
+      "columna": "text",
+      "id": "36022",
+      "original": "The sisters whisper from behind while Bazett and Caren glare daggers at each other. They get along so well.",
+      "traduccion": "Las hermanas cuchichean a nuestras espaldas mientras Bazett y Caren se fulminan con la mirada. Qué bien se llevan."
+    },
+    {
+      "linea": 240,
+      "columna": "text",
+      "id": "36023",
+      "original": "\"...Do you two know Caren?\"",
+      "traduccion": "\"...¿Ustedes dos conocen a Caren?\""
+    },
+    {
+      "linea": 241,
+      "columna": "text",
+      "id": "36024",
+      "original": "\"Yes. She came to introduce herself when she took over as acting prelate.\"",
+      "traduccion": "\"Sí. Vino a presentarse cuando asumió como prelada interina.\""
+    },
+    {
+      "linea": 242,
+      "columna": "text",
+      "id": "36025",
+      "original": "\"Yeah. We've been seeing a lot of her ever since. A lot of messages for the Church have been piling up, too...\"",
+      "traduccion": "\"Sí. Desde entonces la vemos mucho. También se han ido acumulando mensajes para la Iglesia...\""
+    },
+    {
+      "linea": 243,
+      "columna": "text",
+      "id": "36026",
+      "original": "\"Going forward, I'll take your reports every Saturday.[lr]",
+      "traduccion": "\"De ahora en adelante, recibiré sus informes todos los sábados.[lr]"
+    }
+  ]
+}

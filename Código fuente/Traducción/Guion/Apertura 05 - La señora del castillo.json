@@ -1,0 +1,462 @@
+{
+  "sha256_origen": "eb49578739d7cceca1203893403ed4c9ee5988becf70037f27b443bad2c4f24e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2fhc4l5367q75imm779bfrsfv9.epk",
+  "entradas": [
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "23858",
+      "original": "Suddenly, I want to apologize to everything I've never known.[lr]",
+      "traduccion": "De pronto, quiero pedirle perdón a todo lo que nunca he conocido.[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "23859",
+      "original": "Even if it was the obvious choice. Even if he suggested it to me.[lr]",
+      "traduccion": "Aunque fuera la decisión evidente. Aunque él mismo me la sugiriera.[lr]"
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "23860",
+      "original": "Even if it's a feeling worse than hatred or treachery...",
+      "traduccion": "Aunque sea un sentimiento peor que el odio o la traición…"
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "23861",
+      "original": "The castle gate is open.[lr]",
+      "traduccion": "La verja del castillo está abierta.[lr]"
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "23862",
+      "original": "I hurry past it without stopping.[lr]",
+      "traduccion": "La cruzo a toda prisa, sin detenerme.[lr]"
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "23863",
+      "original": "The monster is far behind me, but I probably have less than five minutes.[lr]",
+      "traduccion": "El monstruo ha quedado lejos, pero seguramente dispongo de menos de cinco minutos.[lr]"
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "23864",
+      "original": "Before that, I need to find the Einzbern Master and make them submit.",
+      "traduccion": "Antes de que pasen, tengo que encontrar a la Master de los Einzbern y hacer que se rinda."
+    },
+    {
+      "linea": 224,
+      "columna": "text",
+      "id": "23865",
+      "original": "...I need to stay calm.[lr]",
+      "traduccion": "…Tengo que mantener la calma.[lr]"
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "23866",
+      "original": "My goal isn't to eliminate the other Master, but to have my questions answered.[lr]",
+      "traduccion": "Mi objetivo es conseguir respuestas, no eliminar a la otra Master.[lr]"
+    },
+    {
+      "linea": 226,
+      "columna": "text",
+      "id": "23867",
+      "original": "The Einzbern Master, the lynchpin of the Holy Grail War, knows more about Heroic Spirits than anyone else. I need their help to solve the mystery of these four days.",
+      "traduccion": "La Master de los Einzbern es la pieza clave de la Holy Grail War y sabe más de los Heroic Spirits que nadie. Necesito su ayuda para resolver el misterio de estos cuatro días."
+    },
+    {
+      "linea": 227,
+      "columna": "text",
+      "id": "23868",
+      "original": "I kick the front door open and rush inside.[lr]",
+      "traduccion": "Abro la puerta principal de una patada y entro corriendo.[lr]"
+    },
+    {
+      "linea": 228,
+      "columna": "text",
+      "id": "23869",
+      "original": "No point in stealth. They should be aware of me ever since I engaged the monster.[lr]",
+      "traduccion": "No vale la pena entrar con sigilo. Desde que me enfrenté al monstruo deben de saber que estoy aquí.[lr]"
+    },
+    {
+      "linea": 229,
+      "columna": "text",
+      "id": "23870",
+      "original": "\"...They're close. Forward, on the second floor!\"",
+      "traduccion": "«…Está cerca. ¡Adelante, en el segundo piso!»"
+    },
+    {
+      "linea": 230,
+      "columna": "text",
+      "id": "23871",
+      "original": "I run toward the stairs and put on a fresh pair of gloves.[lr]",
+      "traduccion": "Corro hacia las escaleras y me pongo otro par de guantes.[lr]"
+    },
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "23872",
+      "original": "This is the heart of the enemy camp. An attack could come at any moment[line len=2][lr]",
+      "traduccion": "Este es el corazón de la base enemiga. En cualquier momento podrían atacarme[line len=2][lr]"
+    },
+    {
+      "linea": 232,
+      "columna": "text",
+      "id": "23873",
+      "original": "\"Fuh...!\"[lr]",
+      "traduccion": "«¡Fuh…!»[lr]"
+    },
+    {
+      "linea": 233,
+      "columna": "text",
+      "id": "23874",
+      "original": "Attacks come from every direction!",
+      "traduccion": "¡Me atacan desde todas direcciones!"
+    },
+    {
+      "linea": 234,
+      "columna": "text",
+      "id": "23875",
+      "original": "An anachronistic polearm swings at me.[lr]",
+      "traduccion": "Un arma de asta, fuera de su época, se abate contra mí.[lr]"
+    },
+    {
+      "linea": 235,
+      "columna": "text",
+      "id": "23876",
+      "original": "It's a halberd.[fg textoff=0 left=270 opacity=0 index=1000 top=10 time=100 storage=リズハルバード01a(中)][lr]",
+      "traduccion": "Es una alabarda.[fg textoff=0 left=270 opacity=0 index=1000 top=10 time=100 storage=リズハルバード01a(中)][lr]"
+    },
+    {
+      "linea": 236,
+      "columna": "text",
+      "id": "23877",
+      "original": "Such weapons have gone out of fashion even with the Holy Church's knights. I evade, jumping backward.[wt canskip=0][wm canskip=0][current withback=false]",
+      "traduccion": "Incluso entre los caballeros de la Holy Church, esas armas han caído en desuso. La esquivo de un salto hacia atrás.[wt canskip=0][wm canskip=0][current withback=false]"
+    },
+    {
+      "linea": 237,
+      "columna": "text",
+      "id": "23878",
+      "original": "\"...Intruder. If you're here to bully Illya, then leave.\"[lr]",
+      "traduccion": "«…Intrusa. Si viniste a molestar a Illya, vete».[lr]"
+    },
+    {
+      "linea": 238,
+      "columna": "text",
+      "id": "23879",
+      "original": "Her voice is emotionless.[lr]",
+      "traduccion": "No hay emoción en su voz.[lr]"
+    },
+    {
+      "linea": 239,
+      "columna": "text",
+      "id": "23880",
+      "original": "She easily wields a weapon that has to be over forty kilograms[line len=2]no, her movements are clumsy, but it's like she doesn't feel the weight.[lr]",
+      "traduccion": "Maneja sin dificultad un arma que debe de pesar más de cuarenta kilos[line len=2]no, sus movimientos son torpes, pero es como si ni siquiera sintiera el peso.[lr]"
+    },
+    {
+      "linea": 240,
+      "columna": "text",
+      "id": "23881",
+      "original": "There's no doubt that this is an Einzbern homunculus designed for combat...!",
+      "traduccion": "¡No cabe duda! Es un homúnculo de los Einzbern diseñado para el combate…"
+    },
+    {
+      "linea": 241,
+      "columna": "text",
+      "id": "23882",
+      "original": "\"...You won't leave? Then too bad.\"[lr]",
+      "traduccion": "«…¿No te vas? Qué lástima».[lr]"
+    },
+    {
+      "linea": 242,
+      "columna": "text",
+      "id": "23883",
+      "original": "Sensing my hostility, the homunculus raises her halberd.[lr]",
+      "traduccion": "Al percibir mi hostilidad, el homúnculo alza su alabarda.[lr]"
+    },
+    {
+      "linea": 243,
+      "columna": "text",
+      "id": "23884",
+      "original": "There's no time to gauge her strength.[lr]",
+      "traduccion": "No hay tiempo de medir su fuerza.[lr]"
+    },
+    {
+      "linea": 244,
+      "columna": "text",
+      "id": "23885",
+      "original": "I charge in to finish this with a full-power strike from the get-go.[lr]",
+      "traduccion": "Me lanzo al ataque para acabar con esto de un golpe, con toda mi fuerza desde el principio.[lr]"
+    },
+    {
+      "linea": 245,
+      "columna": "text",
+      "id": "23886",
+      "original": "This is my second time fighting an Einzbern homunculus, so I know how dangerous they are. But I also know their limits...!",
+      "traduccion": "Es la segunda vez que peleo contra un homúnculo de los Einzbern. Sé lo peligrosos que son. ¡Pero también conozco sus límites…!"
+    },
+    {
+      "linea": 246,
+      "columna": "text",
+      "id": "23887",
+      "original": "\"Rrgh...!\"[lr]",
+      "traduccion": "«¡Rrgh…!»[lr]"
+    },
+    {
+      "linea": 247,
+      "columna": "text",
+      "id": "23888",
+      "original": "I step back and create some distance after several exchanges of attack and defense.[lr]",
+      "traduccion": "Tras varios intercambios de ataques y bloqueos, retrocedo para tomar distancia.[lr]"
+    },
+    {
+      "linea": 248,
+      "columna": "text",
+      "id": "23889",
+      "original": "Her movements are childish, relying on her inhuman strength.[lr]",
+      "traduccion": "Sus movimientos son infantiles. Depende de su fuerza inhumana.[lr]"
+    },
+    {
+      "linea": 249,
+      "columna": "text",
+      "id": "23890",
+      "original": "Still, it's like fighting a bladed gale.[lr]",
+      "traduccion": "Aun así, es como enfrentarse a un vendaval de cuchillas.[lr]"
+    },
+    {
+      "linea": 250,
+      "columna": "text",
+      "id": "23891",
+      "original": "She doesn't measure up to the monster I ran from, but this homunculus is lethal enough.[lr]",
+      "traduccion": "No se compara con el monstruo del que escapé, pero este homúnculo es lo bastante letal.[lr]"
+    },
+    {
+      "linea": 251,
+      "columna": "text",
+      "id": "23892",
+      "original": "Taking a single hit would be enough to crush my bones.",
+      "traduccion": "Con un solo golpe podría triturarme los huesos."
+    },
+    {
+      "linea": 252,
+      "columna": "text",
+      "id": "23893",
+      "original": "I threw seven punches while evading her halberd.[lr]",
+      "traduccion": "Le lancé siete puñetazos mientras esquivaba la alabarda.[lr]"
+    },
+    {
+      "linea": 253,
+      "columna": "text",
+      "id": "23894",
+      "original": "Each of them connected solidly enough to punch someone's organs out of their torso, but the homunculus didn't seem to react.[lr]",
+      "traduccion": "Cada uno acertó con fuerza suficiente para sacarle los órganos del torso a cualquiera, pero el homúnculo ni se inmutó.[lr]"
+    },
+    {
+      "linea": 254,
+      "columna": "text",
+      "id": "23895",
+      "original": "Either her maid uniform is a superbly-crafted Mystic Code, or she just doesn't feel pain.[lr]",
+      "traduccion": "O su uniforme de sirvienta es un Mystic Code magníficamente elaborado, o ella no siente dolor.[lr]"
+    },
+    {
+      "linea": 255,
+      "columna": "text",
+      "id": "23896",
+      "original": "Either way, I'll have to immobilize her by breaking her bones[line len=2]",
+      "traduccion": "Sea como sea, tendré que romperle los huesos para inmovilizarla[line len=2]"
+    },
+    {
+      "linea": 256,
+      "columna": "text",
+      "id": "23897",
+      "original": "\"...Ah.\"[lr]",
+      "traduccion": "«…Ah».[lr]"
+    },
+    {
+      "linea": 258,
+      "columna": "text",
+      "id": "23899",
+      "original": "The homunculus lowers her guard.[lr]",
+      "traduccion": "El homúnculo baja la guardia.[lr]"
+    },
+    {
+      "linea": 259,
+      "columna": "text",
+      "id": "23900",
+      "original": "The will to fight suddenly drains from her impassive vigor.",
+      "traduccion": "De pronto pierde la voluntad de pelear que animaba toda aquella energía impasible."
+    },
+    {
+      "linea": 260,
+      "columna": "text",
+      "id": "23901",
+      "original": "\"That's enough, Leys.[lr]",
+      "traduccion": "«Ya basta, Leys.[lr]"
+    },
+    {
+      "linea": 261,
+      "columna": "text",
+      "id": "23902",
+      "original": "She's my guest. I told you to be polite, remember?\"",
+      "traduccion": "Es mi invitada. Te dije que fueras amable, ¿recuerdas?»"
+    },
+    {
+      "linea": 262,
+      "columna": "text",
+      "id": "23903",
+      "original": "A girl with hair as white as snow stands at the top of the stairs.",
+      "traduccion": "En lo alto de la escalera está de pie una niña de cabello blanco como la nieve."
+    },
+    {
+      "linea": 263,
+      "columna": "text",
+      "id": "23904",
+      "original": "\"Good evening, unfamiliar guest.[lr]",
+      "traduccion": "«Buenas noches, invitada desconocida.[lr]"
+    },
+    {
+      "linea": 264,
+      "columna": "text",
+      "id": "23905",
+      "original": "I'm Illyasviel von Einzbern, the lord of this castle. What business have you here this night?\"[lr]",
+      "traduccion": "Soy Illyasviel von Einzbern, la señora de este castillo. ¿Qué te trae aquí esta noche?»[lr]"
+    },
+    {
+      "linea": 265,
+      "columna": "text",
+      "id": "23906",
+      "original": "The girl greets me with adorable decorum to match her lovely appearance.",
+      "traduccion": "La niña me saluda con un decoro encantador, acorde con su dulce apariencia."
+    },
+    {
+      "linea": 266,
+      "columna": "text",
+      "id": "23907",
+      "original": "\"...\"[lr]",
+      "traduccion": "«…»[lr]"
+    },
+    {
+      "linea": 267,
+      "columna": "text",
+      "id": "23908",
+      "original": "This girl is the Einzberns' Master...?[lr]",
+      "traduccion": "¿Esta niña es la Master de los Einzbern…?[lr]"
+    },
+    {
+      "linea": 268,
+      "columna": "text",
+      "id": "23909",
+      "original": "I can feel powerful magical energy from her. It's an outrageous amount, actually.[lr]",
+      "traduccion": "Puedo sentir la intensa energía mágica que emana de ella. La cantidad es descomunal.[lr]"
+    },
+    {
+      "linea": 269,
+      "columna": "text",
+      "id": "23910",
+      "original": "She must have been born to be a superhuman container of Magic Circuits.[lr]",
+      "traduccion": "Debió de nacer como un recipiente sobrehumano de Magic Circuits.[lr]"
+    },
+    {
+      "linea": 270,
+      "columna": "text",
+      "id": "23911",
+      "original": "There's no doubt about it.[lr]",
+      "traduccion": "No me cabe duda.[lr]"
+    },
+    {
+      "linea": 271,
+      "columna": "text",
+      "id": "23912",
+      "original": "This girl is another Einzbern homunculus.",
+      "traduccion": "Esta niña es otro homúnculo de los Einzbern."
+    },
+    {
+      "linea": 272,
+      "columna": "text",
+      "id": "23913",
+      "original": "\"Oh. No greeting, after I came all this way?[lr]",
+      "traduccion": "«¿Ah? ¿Ni un saludo, después de que viniera hasta aquí?[lr]"
+    },
+    {
+      "linea": 273,
+      "columna": "text",
+      "id": "23914",
+      "original": "It seems the mages that work for the Mage's Association aren't very polite. If you aren't here to talk, then please leave.\"",
+      "traduccion": "Parece que los magos que trabajan para la Asociación de Magos no son muy corteses. Si no viniste a hablar, por favor vete»."
+    },
+    {
+      "linea": 274,
+      "columna": "text",
+      "id": "23915",
+      "original": "She giggles.[lr]",
+      "traduccion": "Suelta una risita.[lr]"
+    },
+    {
+      "linea": 275,
+      "columna": "text",
+      "id": "23916",
+      "original": "She knows I'm a Master, but she isn't cautious of me at all.[lr]",
+      "traduccion": "Sabe que soy una Master, pero no actúa con la menor cautela ante mí.[lr]"
+    },
+    {
+      "linea": 276,
+      "columna": "text",
+      "id": "23917",
+      "original": "It's as if...[lr]",
+      "traduccion": "Es como si…[lr]"
+    },
+    {
+      "linea": 277,
+      "columna": "text",
+      "id": "23918",
+      "original": "...she doesn't see me as a threat.",
+      "traduccion": "…no me considerara una amenaza."
+    },
+    {
+      "linea": 278,
+      "columna": "text",
+      "id": "23919",
+      "original": "\"...Pardon me. I'm Bazett. The Mage's Association sent me. I'm also here as a Master.\"",
+      "traduccion": "«…Disculpa. Soy Bazett. Me envió la Asociación de Magos. También estoy aquí como Master»."
+    },
+    {
+      "linea": 279,
+      "columna": "text",
+      "id": "23920",
+      "original": "\"I know this. You met my Servant in the forest, right?[lr]",
+      "traduccion": "«Ya lo sé. Te encontraste con mi Servant en el bosque, ¿verdad?[lr]"
+    },
+    {
+      "linea": 280,
+      "columna": "text",
+      "id": "23921",
+      "original": "I was wondering if you'd show up here.[lr]",
+      "traduccion": "Me preguntaba si vendrías.[lr]"
+    },
+    {
+      "linea": 281,
+      "columna": "text",
+      "id": "23922",
+      "original": "The other Masters avoid this place, no matter what. I was happy when I saw that you came.\"",
+      "traduccion": "Los demás Masters evitan este lugar a toda costa. Me alegró ver que viniste»."
+    },
+    {
+      "linea": 282,
+      "columna": "text",
+      "id": "23923",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "«…¿Eh?»[lr]"
+    }
+  ]
+}

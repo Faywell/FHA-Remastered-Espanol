@@ -1,0 +1,224 @@
+{
+  "sha256_origen": "e39a8cd6a3267b9201263ea4027578eb3b9bc9a101e9e0622e4bcb2423cf4195",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/36ln3321rksrmtd6ohjqm1fpjb.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42202",
+      "original": "\"...The invitation said it should be somewhere around here... Don't tell me...\"",
+      "traduccion": "\"...Según la invitación, debía estar cerca de aquí... No me digan que...\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42203",
+      "original": "\"Heh heh heh! Well met, maid duo! I can see that old Jubstacheit's seal worked like a charm!\"",
+      "traduccion": "\"¡Je, je, je! ¡Qué gusto verlas, par de sirvientas! ¡El sello del viejo Jubstacheit funcionó de maravilla!\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42204",
+      "original": "\"Ahaha! I dunno what that means, but I'm laughing from my high horse too, hahaha!\"",
+      "traduccion": "\"¡Ja, ja, ja! No sé qué significa eso, ¡pero yo también me río desde las alturas, ja, ja, ja!\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42205",
+      "original": "\"A-are you...!?[br]",
+      "traduccion": "\"¿¡U-usted es...!?[br]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42206",
+      "original": "The...spitting image of Lady Illyasviel, but something is...off.\"",
+      "traduccion": "Es... igualita a la señorita Illyasviel, pero algo... no cuadra.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42207",
+      "original": "\"Huh? This is harder than a spot-the-difference quiz.[lr]",
+      "traduccion": "\"¿Eh? Esto es más difícil que encontrar las diferencias en un dibujo.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42208",
+      "original": "That Illya looks just like Illya.\"",
+      "traduccion": "Esa Illya se parece igualita a Illya.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42209",
+      "original": "\"It's the gym shorts. The gym shorts are way different.\"",
+      "traduccion": "\"Son los pantalones de gimnasia. Los pantalones de gimnasia son muy distintos.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42210",
+      "original": "\"Hey, shut up, Taiga!\"",
+      "traduccion": "\"¡Oye, cállate, Taiga!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42211",
+      "original": "\"Anyway, it's good you two came.[lr]",
+      "traduccion": "\"En fin, qué bueno que vinieron.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42212",
+      "original": "Did you like my invitation?\"",
+      "traduccion": "¿Les gustó mi invitación?\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42213",
+      "original": "\"Wha... [wait canskip=0 time=400][l][say storage=HMED6_SER_0040 _name=セラ]So you invited us here? What are you scheming!?[lr]",
+      "traduccion": "\"Qué... [wait canskip=0 time=400][l][say storage=HMED6_SER_0040 _name=セラ]¿Así que usted nos invitó? ¿¡Qué está tramando!?[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42214",
+      "original": "Was the onsen offer all a lie!?\"",
+      "traduccion": "¿¡Era mentira lo del onsen!?\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42215",
+      "original": "\"Scheming? I asked you here to serve me. I'm going to the onsen, and I can hardly get by on my own.\"",
+      "traduccion": "\"¿Tramando? Las llamé para que me atiendan. Voy a ir al onsen y apenas me las arreglo sola.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42216",
+      "original": "\"Huh?[lr]",
+      "traduccion": "\"¿Eh?[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42217",
+      "original": "What do you mean, 'on your own'?\"",
+      "traduccion": "¿Qué quiere decir con «sola»?\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42218",
+      "original": "\"Oh, you know. I'd just feel better if we had some help.[lr]",
+      "traduccion": "\"Ah, ya saben. Me quedaría más tranquila con un poco de ayuda.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42219",
+      "original": "Zella, Liv. Behave yourselves and follow me. We really are going to the onsen resort.\"",
+      "traduccion": "Zella, Liv. Pórtense bien y síganme. Sí vamos al balneario de aguas termales.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42220",
+      "original": "\"But the reservation's only for two! Kekeke, looks like only the survivors will get to go!\"",
+      "traduccion": "\"¡Pero solo hay reserva para dos! ¡Jejeje! ¡Parece que solo podrán ir quienes sobrevivan!\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42221",
+      "original": "\"W-wait, what!? What the heck, Taiga! You said you put all four of us on the reservation!\"",
+      "traduccion": "\"¿¡U-un momento, qué!? ¿¡Qué rayos, Taiga!? ¡Dijiste que habías reservado para las cuatro!\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42222",
+      "original": "\"Well, about that...\"",
+      "traduccion": "\"Bueno, sobre eso...\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42223",
+      "original": "\"I read the room and changed the reservation, like 'I bet Illya would accidentally say four when she actually meant two, the little devil.'\"",
+      "traduccion": "\"Me di cuenta y cambié la reserva. Pensé: «Seguro que Illya, la diablilla, dice cuatro por accidente cuando en realidad quería decir dos».\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "42224",
+      "original": "\"Just die![lr]",
+      "traduccion": "\"¡Muérete de una vez![lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "42225",
+      "original": "Please die and be reborn as someone who knows how to be considerate in a sane way!\"",
+      "traduccion": "¡Por favor, muérete y vuelve a nacer como alguien que sepa ser considerada sin perder la cabeza!\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "42226",
+      "original": "\"...A-anyway.[lr]",
+      "traduccion": "\"...E-en fin.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "42227",
+      "original": "It seems we have to defeat you to reach the onsen.\"",
+      "traduccion": "Parece que tendremos que derrotarlas para llegar al onsen.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "42228",
+      "original": "\"You would raise a hand against your mistress, Zella!?\"",
+      "traduccion": "\"¿¡Levantarías la mano contra tu señora, Zella!?\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "42229",
+      "original": "\"It would normally be unimaginable, but you do not appear to be our Illyasviel.\"",
+      "traduccion": "\"Normalmente sería impensable, pero usted no parece ser nuestra Illyasviel.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "42230",
+      "original": "\"Also, 'Zella,' really?\"",
+      "traduccion": "\"Y por cierto, ¿«Zella»? ¿En serio?\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "42231",
+      "original": "\"I like that Illya. But. Gotta spank her a little. For the onsen.\"",
+      "traduccion": "\"Me gusta esa Illya. Pero. Hay que darle unas nalgadas. Por el onsen.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "42232",
+      "original": "\"That's what makes you a model maid! Evil never prospers!\"",
+      "traduccion": "\"¡Eso te convierte en una sirvienta ejemplar! ¡El mal jamás triunfa!\""
+    }
+  ]
+}

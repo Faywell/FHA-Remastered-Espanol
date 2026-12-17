@@ -1,0 +1,245 @@
+{
+  "sha256_origen": "7bb62953ca76651b689ebae12a8e672eec192e0fd634253f042645f19dd6d363",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3bg0hknb690so9nl6uhi02755k.epk",
+  "entradas": [
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "11908",
+      "original": "Tohsaka tried to get me to clean the pool as if it's natural earlier.[lr]",
+      "traduccion": "Antes Tohsaka intentó que limpiara la piscina como si fuera lo más natural del mundo.[lr]"
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "11909",
+      "original": "Of course she's going to push some absurd demand on to me after I accept.[lr]",
+      "traduccion": "Seguro que me va a imponer alguna exigencia absurda en cuanto acepte.[lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "11910",
+      "original": "If that happens, my social status will fall and I'll be a prisoner of Alcatraz, doomed to my fate.[lr]",
+      "traduccion": "Si eso pasa, perderé mi posición social y acabaré prisionero en Alcatraz, condenado a mi suerte.[lr]"
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "11911",
+      "original": "A date with Tohsaka is such high value, I won't be able to pay it off for the rest of my life...",
+      "traduccion": "Una cita con Tohsaka vale tanto que no podría pagarla ni en toda una vida..."
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "11912",
+      "original": "\"I-[wvl][shock vmax=10 time=300 count=-3]I won't listen! T-There's no way I can believe such a good deal!\"",
+      "traduccion": "\"¡N-[wvl][shock vmax=10 time=300 count=-3]No voy a escuchar! ¡N-No hay forma de que me crea una oferta tan buena!\""
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "11913",
+      "original": "\"Heh. [cacheimage storage=凛私服06a(中)][wvl canskip=0 time=400][chgfg textoff=0 storage=凛私服06a(中) time=300]Yes, that's right. I have a bad personality.[lr]",
+      "traduccion": "\"Je. [cacheimage storage=凛私服06a(中)][wvl canskip=0 time=400][chgfg textoff=0 storage=凛私服06a(中) time=300]Sí, así es. Tengo un carácter horrible.[lr]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "11914",
+      "original": "...That's why as fair exchange, I'm going to make you completely obey me during the date. I'm going to boss you around the whole day at the pool. That's only natural, right?\" ",
+      "traduccion": "...Por eso, como intercambio justo, vas a obedecerme en todo durante la cita. Te daré órdenes todo el día en la piscina. Es lo más natural, ¿verdad?\" "
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "11915",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "11916",
+      "original": "[font italic=true]What?[font italic=false][lr]",
+      "traduccion": "[font italic=true]¿Qué?[font italic=false][lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "11917",
+      "original": "[font italic=true]That's all I need to do?[font italic=false]",
+      "traduccion": "[font italic=true]¿Eso es todo lo que tengo que hacer?[font italic=false]"
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "11918",
+      "original": "\"Oh. If that's the condition, then I have no problem with it.\"[lr]",
+      "traduccion": "\"Ah. Si esa es la condición, no tengo problema.\"[lr]"
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "11919",
+      "original": "\"Huh... [cacheimage storage=凛私服09e(中)][wvl][chgfg textoff=0 time=300 storage=凛私服09e(中)]H-Hey Shirou, you're fine with that?\"[lr]",
+      "traduccion": "\"¿Eh?... [cacheimage storage=凛私服09e(中)][wvl][chgfg textoff=0 time=300 storage=凛私服09e(中)]O-Oye, Shirou, ¿de verdad te parece bien?\"[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "11920",
+      "original": "\"Of course.[lr]",
+      "traduccion": "\"Claro.[lr]"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "11921",
+      "original": "I'm asking just in case, but are you fine with something like that?\"",
+      "traduccion": "Te lo pregunto por si acaso, pero ¿a ti te parece bien algo así?\""
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "11922",
+      "original": "\"Huh... [wvl canskip=0 time=400]That's nothing, but... [cacheimage storage=凛私服12d頬(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=凛私服12d頬(中)]If you're fine with that, I couldn't ask for anything better.\"[lr]",
+      "traduccion": "\"¿Eh?... [wvl canskip=0 time=400]Eso no es nada, pero... [cacheimage storage=凛私服12d頬(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=凛私服12d頬(中)]Si a ti te parece bien, no podría pedir nada mejor.\"[lr]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "11923",
+      "original": "\"Then it's decided. If I can spend the whole day with you with something like that, then I feel like it's a good deal.\"",
+      "traduccion": "\"Entonces está decidido. Si a cambio de eso puedo pasar todo el día contigo, me parece un buen trato.\""
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "11924",
+      "original": "First of all, obeying Tohsaka is an everyday thing.[lr]",
+      "traduccion": "Para empezar, obedezco a Tohsaka todos los días.[lr]"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "11925",
+      "original": "Nothing changes from just adding the word \"completely\" in front of it.",
+      "traduccion": "La palabra \"completamente\" no cambia nada."
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "11926",
+      "original": "\"...Okay. [wvl canskip=0 time=300]Then it's a promise. Forget everything other than me and have fun completely obeying me.\"[lr]",
+      "traduccion": "\"...Bien. [wvl canskip=0 time=300]Entonces es una promesa. Olvídate de todo lo que no sea yo y diviértete obedeciéndome en todo.\"[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "11927",
+      "original": "\"It's a crazy position to be in when I hear it again, but I get it. I'll be looking forward to it.\"",
+      "traduccion": "\"Ahora que te lo oigo otra vez, es una locura, pero entendido. Estaré esperando el día.\""
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "11928",
+      "original": "My mindset has already gone ahead to the day of the date.[lr]",
+      "traduccion": "En mi cabeza ya estoy en el día de la cita.[lr]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "11929",
+      "original": "I wonder what Tohsaka's new swimsuit is like.[lr]",
+      "traduccion": "¿Cómo será el traje de baño nuevo de Tohsaka?[lr]"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "11930",
+      "original": "Since I'm not interested in fashion, I have no idea what the current trend is so I can't even imagine.",
+      "traduccion": "Como no me interesa la moda, no tengo idea de qué se usa ahora. Ni siquiera puedo imaginármelo."
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "11931",
+      "original": "\"...So. [wvl canskip=0 time=400]By the way, can I bring Saber?\"[lr]",
+      "traduccion": "\"...Bueno. [wvl canskip=0 time=400]Por cierto, ¿puedo traer a Saber?\"[lr]"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "11932",
+      "original": "\"No. Absolute obedience, remember?\"[lr]",
+      "traduccion": "\"No. Obediencia absoluta, ¿recuerdas?\"[lr]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "11933",
+      "original": "Tohsaka's mindset has also gone ahead to the date day.[lr]",
+      "traduccion": "En la cabeza de Tohsaka también ha llegado el día de la cita.[lr]"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "11934",
+      "original": "She refuses it flatly.",
+      "traduccion": "Se niega en redondo."
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "11935",
+      "original": "\"...Heh. All right, brace yourself.[lr]",
+      "traduccion": "\"...Je. Bien, prepárate.[lr]"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "11936",
+      "original": "I'll wrap you around my finger so that you won't be able to say something silly like that.\"[lr]",
+      "traduccion": "Voy a tenerte comiendo de mi mano. Ya verás cómo se te quitan las ganas de decir esas tonterías.\"[lr]"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "11937",
+      "original": "Tohsaka sulks, crankily looking in the other direction.[lr]",
+      "traduccion": "Tohsaka hace pucheros y mira hacia otro lado, malhumorada.[lr]"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "11938",
+      "original": "Just like this, I made a promise to go to the pool with Tohsaka from unexpected good luck and bad luck.",
+      "traduccion": "Así, entre un golpe inesperado de buena suerte y otro de mala suerte, termino haciendo planes para ir a la piscina con Tohsaka."
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "11939",
+      "original": "...Even so.[lr]",
+      "traduccion": "...Y, aun así...[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "11940",
+      "original": "When Tohsaka invited me on a date in the past, she would let Saber come, and we would go out with the three of us. I wonder what kind of a change of heart she had...",
+      "traduccion": "Antes, cuando Tohsaka me invitaba a salir, dejaba que Saber viniera e íbamos los tres. Me pregunto por qué habrá cambiado de opinión..."
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "911818",
+      "original": "\"What are you thinking of, you beast!!!!!!\"[r]",
+      "traduccion": "\"¡¡¡¡¡¡¿En qué estás pensando, animal?!!!!!!\"[r]"
+    }
+  ]
+}

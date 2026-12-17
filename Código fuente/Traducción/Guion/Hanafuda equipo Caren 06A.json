@@ -1,0 +1,231 @@
+{
+  "sha256_origen": "f13d58c29c7c84cf5c75e9ddfc866ab653fde46539467722b829e52d559af109",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/748p1tmj8ehl3slidp7tcak138.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41795",
+      "original": "\"Thou hast finally arrived.[lr]",
+      "traduccion": "\"Por fin has llegado.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41796",
+      "original": "Bearer of the Holy Grail, wretched yet beautiful, devoted to thy wish...[playstop time=400 nowait=1]\"[nolr]",
+      "traduccion": "Portadora del Holy Grail, desdichada y hermosa, entregada a tu deseo...[playstop time=400 nowait=1]\"[nolr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "41801",
+      "original": "\"...This is taking a while. [wait canskip=0 time=300]I guess it's what they say about people who are too alike to get along. It was never going to be that easy... Wait, [wait canskip=0 time=400][hffacechg chara=ランサー face=怒 layer=0 time=200][hfstamp layer=0][se volume=80 storage=se564.wav]whoa!\"",
+      "traduccion": "\"...Esto va para largo. [wait canskip=0 time=300]Será como dicen, que los que se parecen demasiado no se soportan. Nunca iba a ser tan fácil... Espera, [wait canskip=0 time=400][hffacechg chara=ランサー face=怒 layer=0 time=200][hfstamp layer=0][se volume=80 storage=se564.wav]¡vaya!\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "41802",
+      "original": "\"There's a fine man here who's the spitting image, no, a little less good-looking than me but who clearly knows my pain!\"",
+      "traduccion": "\"¡Aquí hay un tipo apuesto que es igualito a mí! Bueno, un poquito menos guapo, pero por lo visto sabe lo que sufro.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "41803",
+      "original": "\"Would ya look at that. Wow, when did this turn into a heavenly otome game!?\"",
+      "traduccion": "\"Mira nada más. ¿¡En qué momento esto se convirtió en un juego otome caído del cielo!?\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "41805",
+      "original": "No, you're just a moron.\"",
+      "traduccion": "No, solo eres un imbécil.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "41806",
+      "original": "\"No, I'm not!\"",
+      "traduccion": "\"¡Claro que no!\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "41807",
+      "original": "\"I'm kidding.[lr]",
+      "traduccion": "\"Es broma.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "41808",
+      "original": "We're not monkeys staring into a mirror. We both know what's up.\"",
+      "traduccion": "No somos monos mirándose en un espejo. Los dos sabemos qué pasa.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "41809",
+      "original": "\"Wow, how unusual for two of the same Heroic Spirit to be summoned into the same era.\"",
+      "traduccion": "\"Vaya, qué raro que invoquen al mismo Espíritu Heroico dos veces en la misma época.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "41810",
+      "original": "\"It's certainly possible with the Servant system. So are we looking at a good Cú Chulainn and an evil one?\"",
+      "traduccion": "\"El sistema de Servants lo permite, desde luego. ¿Estamos ante un Cú Chulainn bueno y uno malvado?\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "41811",
+      "original": "\"Pretty much. Though I'm neutral, so it's not like I'd split into good and evil halves.\"",
+      "traduccion": "\"Más o menos. Aunque soy neutral, así que no hay una mitad buena y otra malvada.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "41812",
+      "original": "\"If there's subtle differences in how I manifest, it would come down to the difference between Masters.\"",
+      "traduccion": "\"Si hay diferencias sutiles entre nuestras manifestaciones, se deberán a que tenemos distintos Masters.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "41813",
+      "original": "\"Oh, piss off. Don't lump us together when you're obviously meant purely for comic relief.\"",
+      "traduccion": "\"Ay, vete al diablo. No me metas en el mismo saco cuando está claro que a ti solo te trajeron para hacer reír.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "41814",
+      "original": "\"You wot, mate!?[lr]",
+      "traduccion": "\"¿¡Qué dijiste!?[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "41815",
+      "original": "What's so funny about me!?\"",
+      "traduccion": "¿¡Y yo qué tengo de gracioso!?\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "41816",
+      "original": "\"Wha?\"",
+      "traduccion": "\"¿Eh?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "41817",
+      "original": "\"Uh, let's chalk it up to a question of nurture over nature.[lr]",
+      "traduccion": "\"Eh, digamos que es cosa de la crianza más que de la naturaleza.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "41818",
+      "original": "...You do have my sympathies.\"",
+      "traduccion": "...De verdad que te compadezco.\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "41819",
+      "original": "\"Lancer, I never thought that you could be such a straight man. He must be blessed with a particularly rare colleague and boss[line len=2]\"",
+      "traduccion": "\"Lancer, jamás imaginé que pudieras ser el serio del dúo. A tu otro yo le deben de haber tocado un compañero y una jefa de lo más raros[line len=2]\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "41820",
+      "original": "\"What are you doing? Wrap this up so we can take a[line len=2][wait canskip=0 time=400][hffacechg chara=ギルガメッシュ face=ポカーン layer=0 time=100]Wh-[wait canskip=0 time=600][hffacechg chara=ギルガメッシュ face=喜 layer=0 time=100][play storage=bgm143.ogg][hfquake time=1000 vmax=8 hmax=8 layer=0 wait=0][hfquake layer=message0 time=1000 wait=0 vmax=8 hmax=8]WHOA!\"",
+      "traduccion": "\"¿Qué haces? Acaba de una vez para que podamos[line len=2][wait canskip=0 time=400][hffacechg chara=ギルガメッシュ face=ポカーン layer=0 time=100] tomar un b-[wait canskip=0 time=600][hffacechg chara=ギルガメッシュ face=喜 layer=0 time=100][play storage=bgm143.ogg][hfquake time=1000 vmax=8 hmax=8 layer=0 wait=0][hfquake layer=message0 time=1000 wait=0 vmax=8 hmax=8]¡GUAU!\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "41821",
+      "original": "\"This mixer is so absolutely destined it's blinding me![lr]",
+      "traduccion": "\"¡El destino me ha puesto delante una cita a ciegas tan perfecta que me encandila![lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "41822",
+      "original": "Who is that stunningly lovely child, Lancer!?[lr]",
+      "traduccion": "¿¡Quién es ese niño tan adorable, Lancer!?[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "41823",
+      "original": "A god!?\"",
+      "traduccion": "¿¡Un dios!?\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "41825",
+      "original": "\"I should have expected that you'd go for anyone as long as they were childish and blond.[lr]",
+      "traduccion": "\"Debí imaginar que te llamaría la atención cualquiera que se viera infantil y rubio.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "41826",
+      "original": "But he's a boy, you know.\"",
+      "traduccion": "Pero es un niño, ¿sabes?\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "41827",
+      "original": "\"Nrgh. Don't mock me, fool![lr]",
+      "traduccion": "\"Urgh. ¡No te burles de mí, necio![lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "41828",
+      "original": "Anything cute is A-okay in my royal register. Know that [font italic=true]true[font italic=false] heroes don't discriminate based on gender!\"",
+      "traduccion": "En mi registro real entra todo lo adorable. ¡Que sepas que los héroes [font italic=true]de verdad[font italic=false] no discriminan por género!\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "41829",
+      "original": "\"Oh, my. To think that you were a narcissist on top of being self-righteous, elitist, self-centered, and an incorrigible monarchist...[wait canskip=0 time=400][hffacechg chara=カレン face=喜2 layer=1 time=200] (spellbound)\"",
+      "traduccion": "\"Vaya. Y encima de creerte con la razón absoluta, ser elitista, egocéntrico y monárquico incorregible, también eres narcisista...[wait canskip=0 time=400][hffacechg chara=カレン face=喜2 layer=1 time=200] (Embelesada).\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "41830",
+      "original": "\"Ahahahaha.[lr]",
+      "traduccion": "\"Ja, ja, ja, ja.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "41831",
+      "original": "Hey everyone, let's kill him first.\"",
+      "traduccion": "Oigan, matémoslo primero.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "41832",
+      "original": "\"Hm, another check failed.[lr]",
+      "traduccion": "\"Mmm, otra comprobación fallida.[lr]"
+    }
+  ]
+}

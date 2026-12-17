@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "adfbcc5948ff580f67bafffba1cc7b1c63689ab776bcc1f33e2185b6c04110ac",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/36v46kqf8if71k0vnng9fpciec.epk",
+  "entradas": [
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "17926",
+      "original": "...Now. There isn't anything we can do even if we're here, so let's go somewhere else.\"[lr]",
+      "traduccion": "...Bien. Aquí ya no tenemos nada que hacer, así que vayamos a otro sitio.\"[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "17927",
+      "original": "Tohsaka urges me to keep her company as if it's natural.[lr]",
+      "traduccion": "Tohsaka me invita a acompañarla como si fuera lo más natural.[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "17928",
+      "original": "That's fine, but at this rate, I'm worried about how she'll manage later.[lr]",
+      "traduccion": "Por mí está bien, pero, a este paso, me preocupa cómo va a arreglárselas más adelante.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "17929",
+      "original": "Her study of electronics didn't even last five minutes...",
+      "traduccion": "Su estudio de electrónica no duró ni cinco minutos..."
+    }
+  ]
+}

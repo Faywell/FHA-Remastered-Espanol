@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "beee1db06ff750c0997f232cf1ea8f7d70d2adb58489652d3c320de0effe35db",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/348c4h6l919cmvqtfv1bfmqjf1.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "6236",
+      "original": "\"...What are you doing, Emiya?\"[lr]",
+      "traduccion": "\"...¿Qué estás haciendo, Emiya?\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "6237",
+      "original": "\"Cleaning the floor, as you can see.\"[lr]",
+      "traduccion": "\"Limpiando el suelo, como ves.\"[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "6238",
+      "original": "I wring the rag, which releases a stream of dirty water into the bucket.",
+      "traduccion": "Exprimo el trapo y un chorro de agua sucia cae en el cubo."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "6239",
+      "original": "\"I know that, but... I don't quite understand why you're cleaning our temple.\"[lr]",
+      "traduccion": "\"Eso ya lo veo, pero... no entiendo por qué estás limpiando nuestro templo.\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "6240",
+      "original": "\"Oh, that.\"",
+      "traduccion": "\"Ah, eso.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "6241",
+      "original": "I was exercising earlier, going up and down the temple's stone steps to strengthen muscles I don't normally use.[lr]",
+      "traduccion": "Antes estaba haciendo ejercicio, subiendo y bajando los escalones de piedra del templo para fortalecer músculos que no uso normalmente.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "6242",
+      "original": "And Issei's older brother showed up.[lr]",
+      "traduccion": "Y apareció el hermano mayor de Issei.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "6243",
+      "original": "\"Hey there, Shirou. How goes it?\"[lr]",
+      "traduccion": "\"Hola, Shirou. ¿Cómo va todo?\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "6244",
+      "original": "Reikan agreed with my desire to keep my body strong, and asked me to help clean the temple.",
+      "traduccion": "Reikan estuvo de acuerdo con mi idea de mantenerme en forma y me pidió que ayudara a limpiar el templo."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "6245",
+      "original": "I was led through the mountain gate, giving Assassin a slight bow as I passed his usual guard post.",
+      "traduccion": "Me llevó por el portón de la montaña y, al pasar por el lugar donde Assassin suele hacer guardia, lo saludé con una leve inclinación."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "6246",
+      "original": "Just when I thought Reikan might have me sweep leaves in the yard, he led me further into the temple, and...",
+      "traduccion": "Justo cuando creí que Reikan me pediría que barriera las hojas del patio, me guio al interior del templo y..."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "6247",
+      "original": "\"And that's when he asked me to clean the temple floor.\"[lr]",
+      "traduccion": "\"Y entonces me pidió que limpiara el suelo del templo.\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "6248",
+      "original": "\"Why didn't you say no?\"[lr]",
+      "traduccion": "\"¿Y por qué no te negaste?\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "6249",
+      "original": "\"Because you guys always help me out, too. It's actually pretty fun, by the way.\"[lr]",
+      "traduccion": "\"Porque ustedes también me ayudan siempre. Y, por cierto, hasta me divierte un poco.\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "6250",
+      "original": "Issei sighs.[lr]",
+      "traduccion": "Issei suspira.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "6251",
+      "original": "Is he fed up with me? I'm not sure, actually.",
+      "traduccion": "¿Estará harto de mí? La verdad, no estoy seguro."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "6252",
+      "original": "\"I know this doesn't mean much from me, since I'm always asking you to run errands for the student council...\"[lr]",
+      "traduccion": "\"Ya sé que viniendo de mí esto no vale mucho, porque siempre te pido que hagas encargos para el consejo estudiantil...\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "6253",
+      "original": "It really was just a sigh.",
+      "traduccion": "De verdad que solo fue un suspiro."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "6254",
+      "original": "\"But if they ask, you'll even clean your friend's house?\"[lr]",
+      "traduccion": "\"Pero si te lo piden, ¿hasta limpias la casa de un amigo?\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "6255",
+      "original": "\"That depends. I cleaned Tohsaka's place before...\"[lr]",
+      "traduccion": "\"Depende. Ya limpié la casa de Tohsaka una vez...\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "6256",
+      "original": "When I mention that she gave me a spare key, Issei looks utterly despondent.[lr]",
+      "traduccion": "Cuando le digo que me dio una copia de la llave, Issei se ve completamente abatido.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "6257",
+      "original": "\"What's wrong?\"",
+      "traduccion": "\"¿Qué pasa?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "6258",
+      "original": "\"No, I'm just...more dizzy than upset, finding out that not only did Tohsaka push that kind of work onto you, she's actually asked you more than once...\"",
+      "traduccion": "\"Nada, es que me deja más mareado que molesto saber que Tohsaka no solo te cargó con ese trabajo, sino que encima te lo ha pedido más de una vez...\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "6259",
+      "original": "I'm Tohsaka's magecraft apprentice, though. Cleaning my mentor's house just comes with the territory.[lr]",
+      "traduccion": "Pero yo soy el aprendiz de hechicería de Tohsaka. Limpiar la casa de mi maestra es parte del trato.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "6260",
+      "original": "Cleaning up your own messes isn't just logical, it's important.",
+      "traduccion": "Limpiar lo que uno ensucia tiene todo el sentido y, además, es importante."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "6261",
+      "original": "\"Pardon me. Reikan asked me to bring Emiya some refreshments...but make sure to wash your hands before you partake.\"[lr]",
+      "traduccion": "\"Con permiso. Reikan me pidió que le trajera algo de merienda a Emiya... Asegúrate de lavarte las manos antes de comer.\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "6262",
+      "original": "Mr. Kuzuki appears holding a tray.[lr]",
+      "traduccion": "El profesor Kuzuki aparece con una bandeja.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "6263",
+      "original": "I see that there's tea and snacks on it.[lr]",
+      "traduccion": "Veo que lleva té y algo para picar.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "6264",
+      "original": "I do a double take and realize that the snacks are the fancy kind you buy for guests, a cut above what I serve at home.",
+      "traduccion": "Miro otra vez y me doy cuenta de que son bocaditos finos, de los que compras para las visitas. Son de mejor calidad que los que sirvo en mi casa."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "6265",
+      "original": "\"Souichirou, is Reikan back yet?\"[lr]",
+      "traduccion": "\"Souichirou, ¿ya volvió Reikan?\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "6266",
+      "original": "\"Not yet. He's with a worshipper right now. He said that you and Emiya should eat.\"",
+      "traduccion": "\"Todavía no. Está atendiendo a un devoto. Dijo que tú y Emiya debían comer.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "6267",
+      "original": "\"Thanks. I'll wash my hands, then. Should I come back here?\"[lr]",
+      "traduccion": "\"Gracias. Entonces me lavo las manos. ¿Vuelvo aquí?\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "6268",
+      "original": "\"You must feel uncomfortable eating in front of the Buddha.[lr]",
+      "traduccion": "\"Comer delante de Buda te debe de resultar incómodo.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "6269",
+      "original": "Then come to my room. Unfortunately, the visitors' lobby is occupied.\"",
+      "traduccion": "Ven a mi cuarto. Por desgracia, la sala de visitas está ocupada.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "6270",
+      "original": "A bizarre scene unfolds before me.[lr]",
+      "traduccion": "Ante mí se desarrolla una escena insólita.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "6271",
+      "original": "We sit around the tray in Mr. Kuzuki's room, sipping tea.[lr]",
+      "traduccion": "Nos sentamos alrededor de la bandeja en el cuarto del profesor Kuzuki y tomamos el té.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "6272",
+      "original": "Perhaps he personally served us tea because the temple put him in charge of entertaining visitors, but I just can't relax around him.",
+      "traduccion": "Puede que nos lo haya servido él mismo porque en el templo le toca atender a las visitas, pero cerca de él no consigo relajarme."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "6273",
+      "original": "...I scan the room. It's a plain Japanese-style room furnished with a collection of cabinets, and a ship-in-a-bottle that seems out of place.[lr]",
+      "traduccion": "...Miro alrededor. Es un cuarto sencillo de estilo japonés, con varios armarios y un barco dentro de una botella que parece fuera de lugar.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "6274",
+      "original": "The bottle is the big kind you'd find European spirits in, not the typical 1.8-liter Japanese variety.[lr]",
+      "traduccion": "La botella es de las grandes que se usan para licores europeos, no de las típicas japonesas de 1,8 litros.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "6275",
+      "original": "What's in all these drawers, anyway? [l]Until now I forgot, but Mr. Kuzuki must share this room with his newlywed wife, Caster.[lr]",
+      "traduccion": "Y bien, ¿qué habrá en todos esos cajones? [l]Hasta ahora no había caído en que el profesor Kuzuki debe de compartir este cuarto con Caster, con quien acaba de casarse.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "6276",
+      "original": "I can only assume that they contain...",
+      "traduccion": "Solo puedo suponer que contienen..."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "6277",
+      "original": "\"Emiya, your tea.\"[lr]",
+      "traduccion": "\"Emiya, tu té.\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "6278",
+      "original": "Mr. Kuzuki's voice snaps me back to reality.[lr]",
+      "traduccion": "La voz del profesor Kuzuki me devuelve a la realidad.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "6279",
+      "original": "I accept the warm teacup and savor its aroma.[lr]",
+      "traduccion": "Recibo la taza caliente y disfruto de su aroma.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "6280",
+      "original": "As I suspected, they do use some premium tea here after all.",
+      "traduccion": "Tal como sospechaba, aquí sí usan té de primera calidad."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "6281",
+      "original": "I taste the tea and snacks, not wanting to seem impolite.[lr]",
+      "traduccion": "Pruebo el té y los bocaditos para no parecer descortés.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "6282",
+      "original": "They really do taste different after a hard day's work. And the tea is delicious.[lr]",
+      "traduccion": "Después de un día de trabajo duro, de verdad saben distinto. Y el té está delicioso.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "6283",
+      "original": "I bet Saber would be happy if I took some home to share with her.",
+      "traduccion": "Seguro que Saber se alegraría si le llevara un poco a casa para compartirlo."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "6284",
+      "original": "\"You look happy. Do you like the refreshments?\"[lr]",
+      "traduccion": "\"Se te ve contento. ¿Te gusta la merienda?\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "6285",
+      "original": "\"Oh, is it showing on my face?\"[lr]",
+      "traduccion": "\"Ah, ¿se me nota en la cara?\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "6286",
+      "original": "Issei nods. Mr. Kuzuki keeps drinking his tea, impassive as always.",
+      "traduccion": "Issei asiente. El profesor Kuzuki sigue tomando el té, impasible como siempre."
+    }
+  ]
+}

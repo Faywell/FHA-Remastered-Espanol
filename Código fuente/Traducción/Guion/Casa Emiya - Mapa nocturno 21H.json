@@ -1,0 +1,518 @@
+{
+  "sha256_origen": "41c5f9220c6acec71cbefc4d808ced31c3955c2f51ca36228b5947b403297026",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/53162fvbon0ffb02noqp8d80mg.epk",
+  "entradas": [
+    {
+      "linea": 486,
+      "columna": "text",
+      "id": "28707",
+      "original": "I think I just shed a beer.\"[lr]",
+      "traduccion": "Creo que se me escapó una cerveza\".[lr]"
+    },
+    {
+      "linea": 487,
+      "columna": "text",
+      "id": "28708",
+      "original": "\"You mean 'tear,' Ms. Fujimura.\"",
+      "traduccion": "\"Querrá decir 'una lágrima', profesora Fujimura\"."
+    },
+    {
+      "linea": 488,
+      "columna": "text",
+      "id": "28709",
+      "original": "\"...And then, at the wedding, my brother would gallantly crash the wedding, take my hand, and ride off into the sunset to our 'graduation'! Tee-hee.\"[lr]",
+      "traduccion": "\"...¡Y luego, en la boda, mi hermano irrumpiría con toda gallardía, me tomaría de la mano y cabalgaríamos hacia el atardecer, rumbo a nuestra 'graduación'! Je, je\".[lr]"
+    },
+    {
+      "linea": 489,
+      "columna": "text",
+      "id": "28710",
+      "original": "\"That's just shameless escapism! [wvl][shock vmax=10 time=300 count=-3]Call the cops!\"",
+      "traduccion": "\"¡Eso es huir de la realidad sin el menor pudor! [wvl][shock vmax=10 time=300 count=-3]¡Llamen a la policía!\""
+    },
+    {
+      "linea": 490,
+      "columna": "text",
+      "id": "28711",
+      "original": "\"Oh, really? [cacheimage storage=イリヤ08h(中)][wvl][chgfg textoff=0 time=300 storage=イリヤ08h(中)]That's not allowed?\"[lr]",
+      "traduccion": "\"Ah, ¿sí? [cacheimage storage=イリヤ08h(中)][wvl][chgfg textoff=0 time=300 storage=イリヤ08h(中)]¿Eso no se puede hacer?\"[lr]"
+    },
+    {
+      "linea": 491,
+      "columna": "text",
+      "id": "28712",
+      "original": "\"...It wouldn't end well.\"",
+      "traduccion": "\"...No acabaría bien\"."
+    },
+    {
+      "linea": 492,
+      "columna": "text",
+      "id": "28713",
+      "original": "\"I understand. Family partings are painful, even when you know you can meet again someday.\"[lr]",
+      "traduccion": "\"Entiendo. Separarse de la familia es doloroso, aunque sepas que algún día volverán a verse\".[lr]"
+    },
+    {
+      "linea": 493,
+      "columna": "text",
+      "id": "28714",
+      "original": "\"It's more like breaking off relations in this case.\"[lr]",
+      "traduccion": "\"En este caso se parece más a romper toda relación\".[lr]"
+    },
+    {
+      "linea": 495,
+      "columna": "text",
+      "id": "28716",
+      "original": "\"Mrgh... [cacheimage storage=藤fd特殊02b(遠)][wvl][shock vmax=10 time=300 count=-3][chgfg time=200 storage=藤fd特殊02b(遠) last=藤08f(遠)]This is that famous jingle I've heard from Simon and Garfunkel![lr]",
+      "traduccion": "\"Uf... [cacheimage storage=藤fd特殊02b(遠)][wvl][shock vmax=10 time=300 count=-3][chgfg time=200 storage=藤fd特殊02b(遠) last=藤08f(遠)]¡Esa es la famosa melodía que conozco de Simon and Garfunkel![lr]"
+    },
+    {
+      "linea": 496,
+      "columna": "text",
+      "id": "28717",
+      "original": "[chgfg textoff=0 time=300 storage=藤02d腕c(遠) last=藤fd特殊02b(遠)]Ooogh, to be frank with you, I have traumatic memories of liberally translating this song when I was still a student teacher and turning it into a crazy joke...!\"",
+      "traduccion": "[chgfg textoff=0 time=300 storage=藤02d腕c(遠) last=藤fd特殊02b(遠)]Aaah, para serte franca, tengo recuerdos traumáticos de cuando hice una traducción libre de esa canción durante mis prácticas de docencia y la convertí en una broma disparatada...\"."
+    },
+    {
+      "linea": 497,
+      "columna": "text",
+      "id": "28718",
+      "original": "\"That's hilarious, ma'am. [lr]",
+      "traduccion": "\"Qué graciosa, profesora. [lr]"
+    },
+    {
+      "linea": 498,
+      "columna": "text",
+      "id": "28719",
+      "original": "Want to try going next, Illya?\"",
+      "traduccion": "¿Quieres seguir tú, Illya?\""
+    },
+    {
+      "linea": 499,
+      "columna": "text",
+      "id": "28720",
+      "original": "\"U-um, [cacheimage storage=イリヤ08g(中)][wvl][chgfg textoff=0 time=200 storage=イリヤ08g(中)]hold on.[lr]",
+      "traduccion": "\"E-eh, [cacheimage storage=イリヤ08g(中)][wvl][chgfg textoff=0 time=200 storage=イリヤ08g(中)]un momento.[lr]"
+    },
+    {
+      "linea": 500,
+      "columna": "text",
+      "id": "28721",
+      "original": "You can go first, Saber.\"[lr]",
+      "traduccion": "Puedes seguir tú, Saber\".[lr]"
+    },
+    {
+      "linea": 501,
+      "columna": "text",
+      "id": "28722",
+      "original": "\"Very well. Then...\"",
+      "traduccion": "\"Muy bien. Entonces...\""
+    },
+    {
+      "linea": 502,
+      "columna": "text",
+      "id": "28723",
+      "original": "\"If I was allowed to act as a little sister, then what I would have done is...\"",
+      "traduccion": "\"Si hubiera podido comportarme como hermana menor, lo que habría hecho sería...\""
+    },
+    {
+      "linea": 503,
+      "columna": "text",
+      "id": "28724",
+      "original": "\"Ask my brother to teach me to dance, I suppose.\"[lr]",
+      "traduccion": "\"Pedirle a mi hermano que me enseñara a bailar, supongo\".[lr]"
+    },
+    {
+      "linea": 504,
+      "columna": "text",
+      "id": "28725",
+      "original": "\"Dance?\"[lr]",
+      "traduccion": "\"¿A bailar?\"[lr]"
+    },
+    {
+      "linea": 505,
+      "columna": "text",
+      "id": "28726",
+      "original": "\"Like a classic [font italic=true]kotenbuyo[font italic=false]? Huh, sounds interesting.\"[lr]",
+      "traduccion": "\"¿Como en el [font italic=true]kotenbuyo[font italic=false] tradicional? Vaya, suena interesante\".[lr]"
+    },
+    {
+      "linea": 506,
+      "columna": "text",
+      "id": "28727",
+      "original": "\"Kotenbuyo?\"[lr]",
+      "traduccion": "\"¿Kotenbuyo?\"[lr]"
+    },
+    {
+      "linea": 507,
+      "columna": "text",
+      "id": "28728",
+      "original": "Dancing, of all things...[lr]",
+      "traduccion": "Justo bailar...[lr]"
+    },
+    {
+      "linea": 508,
+      "columna": "text",
+      "id": "28729",
+      "original": "Isn't that traumatic for the majority of young men?[lr]",
+      "traduccion": "¿No es algo traumático para la mayoría de los chicos?[lr]"
+    },
+    {
+      "linea": 509,
+      "columna": "text",
+      "id": "28730",
+      "original": "I just can't imagine anyone being Saber's escort at a ball.",
+      "traduccion": "No me imagino a nadie acompañando a Saber a un baile."
+    },
+    {
+      "linea": 510,
+      "columna": "text",
+      "id": "28731",
+      "original": "\"So you're talking about...[lr]",
+      "traduccion": "\"O sea que te refieres a...[lr]"
+    },
+    {
+      "linea": 511,
+      "columna": "text",
+      "id": "28732",
+      "original": "Wearing a satin dress and a white suit, and going to a fancy dance hall under a chandelier...\"[lr]",
+      "traduccion": "Llevar un vestido de satén y un traje blanco, e ir a un salón elegante bajo una araña de luces...\".[lr]"
+    },
+    {
+      "linea": 512,
+      "columna": "text",
+      "id": "28733",
+      "original": "\"You've got no imagination, Shirou. I'm embarrassed as your sister.\"",
+      "traduccion": "\"No tienes imaginación, Shirou. Como hermana tuya, me da vergüenza\"."
+    },
+    {
+      "linea": 513,
+      "columna": "text",
+      "id": "28734",
+      "original": "\"Sh-shut up. What's wrong with that? Guys have fantasies like this, too. Like...[lr]",
+      "traduccion": "\"C-cállate. ¿Qué tiene de malo? Los chicos también fantaseamos con esas cosas. Por ejemplo...[lr]"
+    },
+    {
+      "linea": 514,
+      "columna": "text",
+      "id": "28735",
+      "original": "May I have this dance, Your Highness?\"[lr]",
+      "traduccion": "¿Me concede este baile, Su Alteza?\"[lr]"
+    },
+    {
+      "linea": 515,
+      "columna": "text",
+      "id": "28736",
+      "original": "Saber takes my hand that I extended just as a joke.",
+      "traduccion": "Saber toma la mano que extendí solo en broma."
+    },
+    {
+      "linea": 516,
+      "columna": "text",
+      "id": "28737",
+      "original": "\"Yes. I'd be happy to.\"[lr]",
+      "traduccion": "\"Sí. Con mucho gusto\".[lr]"
+    },
+    {
+      "linea": 517,
+      "columna": "text",
+      "id": "28738",
+      "original": "She stands up and bows reverently.[lr]",
+      "traduccion": "Se pone de pie y hace una reverencia solemne.[lr]"
+    },
+    {
+      "linea": 518,
+      "columna": "text",
+      "id": "28739",
+      "original": "The others watch us with eagle eyes.[lr]",
+      "traduccion": "Las demás nos observan sin perder detalle.[lr]"
+    },
+    {
+      "linea": 519,
+      "columna": "text",
+      "id": "28740",
+      "original": "I feel the heat rise to my ears. The momentary illusion of being in a ballroom sends my heart into overdrive.[lr]",
+      "traduccion": "Siento que me arden las orejas. Por un instante me imagino en un salón de baile y se me acelera el corazón.[lr]"
+    },
+    {
+      "linea": 520,
+      "columna": "text",
+      "id": "28741",
+      "original": "I even start to imagine the swaying melodies of the orchestra.",
+      "traduccion": "Hasta empiezo a imaginar las melodías cadenciosas de la orquesta."
+    },
+    {
+      "linea": 521,
+      "columna": "text",
+      "id": "28742",
+      "original": "\"U-um, Saber?\"[lr]",
+      "traduccion": "\"¿E-eh, Saber?\"[lr]"
+    },
+    {
+      "linea": 522,
+      "columna": "text",
+      "id": "28743",
+      "original": "By the way, Saber's caught my arms in a fashion that looks exactly like a judo technique.[lr]",
+      "traduccion": "Por cierto, Saber me ha sujetado los brazos de una manera que se parece muchísimo a una técnica de judo.[lr]"
+    },
+    {
+      "linea": 523,
+      "columna": "text",
+      "id": "28744",
+      "original": "\"Hehe.\"[lr]",
+      "traduccion": "\"Je, je\".[lr]"
+    },
+    {
+      "linea": 524,
+      "columna": "text",
+      "id": "28745",
+      "original": "\"...Whoa!\"[lr]",
+      "traduccion": "\"...¡Uy!\"[lr]"
+    },
+    {
+      "linea": 525,
+      "columna": "text",
+      "id": "28746",
+      "original": "She swings me, and I tumble onto the floor.",
+      "traduccion": "Me hace girar y caigo al suelo."
+    },
+    {
+      "linea": 526,
+      "columna": "text",
+      "id": "28747",
+      "original": "\"I don't know how to dance like a girl, you know.\"[lr]",
+      "traduccion": "\"No sé bailar como una chica, ¿sabes?\"[lr]"
+    },
+    {
+      "linea": 527,
+      "columna": "text",
+      "id": "28748",
+      "original": "I stare up at her, my back on the ground.",
+      "traduccion": "La miro desde el suelo, tumbado boca arriba."
+    },
+    {
+      "linea": 528,
+      "columna": "text",
+      "id": "28749",
+      "original": "\"I just want to add...[lr]",
+      "traduccion": "\"Solo quiero añadir...[lr]"
+    },
+    {
+      "linea": 529,
+      "columna": "text",
+      "id": "28750",
+      "original": "My image of a dance involves sweet cocktails, or at least hors d'oeuvres.\"[lr]",
+      "traduccion": "Cuando pienso en un baile, me imagino cócteles dulces o al menos unos aperitivos\".[lr]"
+    },
+    {
+      "linea": 530,
+      "columna": "text",
+      "id": "28751",
+      "original": "\"In my case, there would be dark ale and thickly sliced meats.\"[lr]",
+      "traduccion": "\"En mi caso, habría cerveza negra y carne cortada en rebanadas gruesas\".[lr]"
+    },
+    {
+      "linea": 531,
+      "columna": "text",
+      "id": "28752",
+      "original": "\"In wooden flagons?\"[lr]",
+      "traduccion": "\"¿En jarras de madera?\"[lr]"
+    },
+    {
+      "linea": 532,
+      "columna": "text",
+      "id": "28753",
+      "original": "\"Don't be silly. We'd drink straight from the cask!\"",
+      "traduccion": "\"No digas tonterías. ¡Beberíamos directamente del barril!\""
+    },
+    {
+      "linea": 534,
+      "columna": "text",
+      "id": "28755",
+      "original": "Um, Saber... Are you sure you weren't a Viking king?",
+      "traduccion": "Eh, Saber... ¿Estás segura de que no fuiste un rey vikingo?"
+    },
+    {
+      "linea": 535,
+      "columna": "text",
+      "id": "28756",
+      "original": "\"Huh. That sounds nice, Saber. Like a festival.\"[lr]",
+      "traduccion": "\"Vaya. Suena bien, Saber. Como un festival\".[lr]"
+    },
+    {
+      "linea": 536,
+      "columna": "text",
+      "id": "28757",
+      "original": "\"That's exactly it. Boisterous merrymaking.[lr]",
+      "traduccion": "\"Exactamente. Una celebración ruidosa.[lr]"
+    },
+    {
+      "linea": 537,
+      "columna": "text",
+      "id": "28758",
+      "original": "What Shirou describes is a ball, a set of customs the upper classes refined and codified as an art form.\"",
+      "traduccion": "Lo que describe Shirou es un baile de salón, un conjunto de costumbres que las clases altas refinaron y convirtieron en un arte\"."
+    },
+    {
+      "linea": 538,
+      "columna": "text",
+      "id": "28759",
+      "original": "\"But in my land, dances were enjoyed by the common people.[lr]",
+      "traduccion": "\"Pero en mi tierra, quienes disfrutaban de los bailes eran las personas del pueblo.[lr]"
+    },
+    {
+      "linea": 539,
+      "columna": "text",
+      "id": "28760",
+      "original": "It was a vulgar form of amusement that those of high station hesitated to engage in.\"[lr]",
+      "traduccion": "Era una diversión vulgar en la que la gente de alto rango se lo pensaba dos veces antes de participar\".[lr]"
+    },
+    {
+      "linea": 540,
+      "columna": "text",
+      "id": "28761",
+      "original": "\"So you can't actually dance?\"[lr]",
+      "traduccion": "\"¿Entonces en realidad no sabes bailar?\"[lr]"
+    },
+    {
+      "linea": 541,
+      "columna": "text",
+      "id": "28762",
+      "original": "\"I'm modestly trained in some ritual sword dances, but they are ultimately rituals.\"",
+      "traduccion": "\"Tengo algo de práctica en ciertas danzas rituales con espada, pero al fin y al cabo son rituales\"."
+    },
+    {
+      "linea": 542,
+      "columna": "text",
+      "id": "28763",
+      "original": "\"I can certainly dance the wild, amusing dance of the commoners, but...\"[lr]",
+      "traduccion": "\"Desde luego que sé bailar las danzas animadas y alocadas de la gente del pueblo, pero...\".[lr]"
+    },
+    {
+      "linea": 543,
+      "columna": "text",
+      "id": "28764",
+      "original": "\"So it's like the bon dance we have at festivals here, right?[lr]",
+      "traduccion": "\"Así que es como el baile bon de nuestros festivales, ¿no?[lr]"
+    },
+    {
+      "linea": 544,
+      "columna": "text",
+      "id": "28765",
+      "original": "Simple moves that anyone can pick up.\"[lr]",
+      "traduccion": "Pasos sencillos que cualquiera puede aprender\".[lr]"
+    },
+    {
+      "linea": 545,
+      "columna": "text",
+      "id": "28766",
+      "original": "\"Bon dance?\"",
+      "traduccion": "\"¿El baile bon?\""
+    },
+    {
+      "linea": 546,
+      "columna": "text",
+      "id": "28767",
+      "original": "\"Ah, that dance performed at summer festivals.[lr]",
+      "traduccion": "\"Ah, ese baile que se hace en los festivales de verano.[lr]"
+    },
+    {
+      "linea": 547,
+      "columna": "text",
+      "id": "28768",
+      "original": "Yes. The tempo and intensity of the moves are different, but the harmonious nature of it is quite similar.\"",
+      "traduccion": "Sí. El ritmo y la intensidad de los pasos son distintos, pero la armonía es muy parecida\"."
+    },
+    {
+      "linea": 548,
+      "columna": "text",
+      "id": "28769",
+      "original": "\"I noticed some excellent dancers among the crowd, too. I was enchanted by those girls' impressive footwork.\"[lr]",
+      "traduccion": "\"También me fijé en que había excelentes bailarinas entre la multitud. Me maravilló el juego de pies de aquellas chicas\".[lr]"
+    },
+    {
+      "linea": 549,
+      "columna": "text",
+      "id": "28770",
+      "original": "\"I guess it's like the moves that make the crowd squeal in tennis.\"",
+      "traduccion": "\"Supongo que es como esas jugadas de tenis que hacen gritar al público\"."
+    },
+    {
+      "linea": 550,
+      "columna": "text",
+      "id": "28771",
+      "original": "\"I'm sure it is.[lr]",
+      "traduccion": "\"Seguro que sí.[lr]"
+    },
+    {
+      "linea": 551,
+      "columna": "text",
+      "id": "28772",
+      "original": "I think I would have greatly enjoyed learning to dance from my brother.\"",
+      "traduccion": "Creo que habría disfrutado mucho si mi hermano me hubiera enseñado a bailar\"."
+    },
+    {
+      "linea": 552,
+      "columna": "text",
+      "id": "28773",
+      "original": "\"When you bring up tennis, I start to get the idea, but it's hard to imagine the emotion of it.\"[lr]",
+      "traduccion": "\"Con lo del tenis empiezo a hacerme una idea, pero me cuesta imaginar lo que se siente\".[lr]"
+    },
+    {
+      "linea": 553,
+      "columna": "text",
+      "id": "28774",
+      "original": "\"I dunno, I think it was a very Saber thing to say.\"[lr]",
+      "traduccion": "\"No sé. A mí me pareció algo muy propio de Saber\".[lr]"
+    },
+    {
+      "linea": 554,
+      "columna": "text",
+      "id": "28775",
+      "original": "\"...Not like I can do either of them...\"[lr]",
+      "traduccion": "\"...Aunque yo no sé hacer ninguna de las dos cosas...\".[lr]"
+    },
+    {
+      "linea": 555,
+      "columna": "text",
+      "id": "28776",
+      "original": "Fuji-nee's arms are folded, and she's making a bombastic show of looking impressed.",
+      "traduccion": "Fuji-nee se cruza de brazos y hace todo un espectáculo de lo impresionada que está."
+    },
+    {
+      "linea": 556,
+      "columna": "text",
+      "id": "28777",
+      "original": "\"My opinion of England is on a roller-coaster ride today.[lr]",
+      "traduccion": "\"Mi opinión sobre Inglaterra lleva todo el día en una montaña rusa.[lr]"
+    },
+    {
+      "linea": 557,
+      "columna": "text",
+      "id": "28778",
+      "original": "Saber, was your hometown some undeveloped place on the frontier?[lr]",
+      "traduccion": "Saber, ¿tu tierra era algún lugar de la frontera sin civilizar?[lr]"
+    },
+    {
+      "linea": 558,
+      "columna": "text",
+      "id": "28779",
+      "original": "Or one of those Amish communities?\"",
+      "traduccion": "¿O una de esas comunidades amish?\""
+    },
+    {
+      "linea": 559,
+      "columna": "text",
+      "id": "28780",
+      "original": "\"Um...\"[lr]",
+      "traduccion": "\"Eh...\".[lr]"
+    },
+    {
+      "linea": 560,
+      "columna": "text",
+      "id": "28781",
+      "original": "Saber looks to Tohsaka for help.",
+      "traduccion": "Saber mira a Tohsaka en busca de ayuda."
+    }
+  ]
+}

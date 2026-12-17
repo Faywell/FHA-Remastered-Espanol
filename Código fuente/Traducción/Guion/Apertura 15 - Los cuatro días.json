@@ -1,0 +1,476 @@
+{
+  "sha256_origen": "f149d82a8f61925f8b62979bc8065a4ac1887bd65fa2bf752150057e838f648e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1fd3skee5d5kq6oqaqsi20bjh7.epk",
+  "entradas": [
+    {
+      "linea": 249,
+      "columna": "text",
+      "id": "25958",
+      "original": "This isn't only about the Mage's Association.[lr]",
+      "traduccion": "No es solo un asunto de la Asociación de Magos.[lr]"
+    },
+    {
+      "linea": 250,
+      "columna": "text",
+      "id": "25959",
+      "original": "The Holy Church is also involved in the war.[lr]",
+      "traduccion": "La Santa Iglesia también participa en la guerra.[lr]"
+    },
+    {
+      "linea": 251,
+      "columna": "text",
+      "id": "25960",
+      "original": "When collateral damage occurs, they swiftly suppress the news to allow the ritual to continue undisturbed.[lr]",
+      "traduccion": "Cuando hay daños colaterales, silencian enseguida la noticia para que el ritual siga su curso.[lr]"
+    },
+    {
+      "linea": 252,
+      "columna": "text",
+      "id": "25961",
+      "original": "But excessive damage would earn their hostility.[lr]",
+      "traduccion": "Pero una cantidad excesiva de daños se ganaría su hostilidad.[lr]"
+    },
+    {
+      "linea": 253,
+      "columna": "text",
+      "id": "25962",
+      "original": "During the previous war, meaning the Fourth Holy Grail War, there was a Master who indiscriminately attacked civilians. It's said that the priest serving as the Overseer declared that Master a foreign enemy and heavily penalized them.",
+      "traduccion": "Durante la guerra anterior, la Fourth Holy Grail War, un Master atacó indiscriminadamente a los civiles. Se dice que el sacerdote que ejercía de supervisor lo declaró enemigo externo y le impuso un castigo severo."
+    },
+    {
+      "linea": 254,
+      "columna": "text",
+      "id": "25963",
+      "original": "\"Huh... So we have to be picky about how we fight.[lr]",
+      "traduccion": "\"Vaya... Así que hay que elegir bien cómo peleamos.[lr]"
+    },
+    {
+      "linea": 255,
+      "columna": "text",
+      "id": "25964",
+      "original": "I don't have any ideas, but you're saying it's better not to kill in order to survive?\"[lr]",
+      "traduccion": "No se me ocurre nada, pero ¿dices que para sobrevivir conviene evitar matar?\"[lr]"
+    },
+    {
+      "linea": 256,
+      "columna": "text",
+      "id": "25965",
+      "original": "\"This isn't about survival. I'm a mage, too. I'll do whatever's necessary to win.[lr]",
+      "traduccion": "\"No se trata de sobrevivir. Yo también soy maga. Haré lo que haga falta para ganar.[lr]"
+    },
+    {
+      "linea": 257,
+      "columna": "text",
+      "id": "25966",
+      "original": "Still, we should abide by a minimum of professional standards.\"",
+      "traduccion": "Aun así, deberíamos respetar un mínimo de normas profesionales\"."
+    },
+    {
+      "linea": 258,
+      "columna": "text",
+      "id": "25967",
+      "original": "\"Huh... That's kinda...\"[lr]",
+      "traduccion": "\"Ah... Eso suena un poco...\"[lr]"
+    },
+    {
+      "linea": 259,
+      "columna": "text",
+      "id": "25968",
+      "original": "He sounds listless.[lr]",
+      "traduccion": "Suena desganado.[lr]"
+    },
+    {
+      "linea": 260,
+      "columna": "text",
+      "id": "25969",
+      "original": "The Servant heaves an apathetic sigh.",
+      "traduccion": "El Servant deja escapar un suspiro apático."
+    },
+    {
+      "linea": 261,
+      "columna": "text",
+      "id": "25970",
+      "original": "\"...Why don't you use a Command Spell?[lr]",
+      "traduccion": "\"...¿Por qué no usas un Command Spell?[lr]"
+    },
+    {
+      "linea": 262,
+      "columna": "text",
+      "id": "25971",
+      "original": "Order me not to disobey you, or something. I might kill you right away, if you don't.\"",
+      "traduccion": "Ordéname que no te desobedezca o algo así. Si no lo haces, podría matarte aquí mismo\"."
+    },
+    {
+      "linea": 263,
+      "columna": "text",
+      "id": "25972",
+      "original": "He growls.[lr]",
+      "traduccion": "Lo dice entre dientes.[lr]"
+    },
+    {
+      "linea": 264,
+      "columna": "text",
+      "id": "25973",
+      "original": "This Servant means it.[lr]",
+      "traduccion": "Este Servant habla en serio.[lr]"
+    },
+    {
+      "linea": 265,
+      "columna": "text",
+      "id": "25974",
+      "original": "He's not thinking about the aftermath.[lr]",
+      "traduccion": "No se está planteando lo que sucedería después.[lr]"
+    },
+    {
+      "linea": 266,
+      "columna": "text",
+      "id": "25975",
+      "original": "The rule about helping his Master out of self-preservation doesn't apply to him.[lr]",
+      "traduccion": "La regla de ayudar a su Master por instinto de conservación no se aplica a él.[lr]"
+    },
+    {
+      "linea": 267,
+      "columna": "text",
+      "id": "25976",
+      "original": "He's really after my head,",
+      "traduccion": "De verdad quiere mi cabeza"
+    },
+    {
+      "linea": 268,
+      "columna": "text",
+      "id": "25977",
+      "original": "and he's telling me to use a Command Spell to prevent that.[lr]",
+      "traduccion": "y me está diciendo que use un Command Spell para impedírselo.[lr]"
+    },
+    {
+      "linea": 269,
+      "columna": "text",
+      "id": "25978",
+      "original": "The Holy Grail grants each Master three Command Spells,[lr]",
+      "traduccion": "El Holy Grail concede tres Command Spells a cada Master.[lr]"
+    },
+    {
+      "linea": 270,
+      "columna": "text",
+      "id": "25979",
+      "original": "each of which can be used to issue unbreakable orders.[lr]",
+      "traduccion": "Cada uno permite dar una orden que no puede desobedecerse.[lr]"
+    },
+    {
+      "linea": 271,
+      "columna": "text",
+      "id": "25980",
+      "original": "They're a Master's trump card that can enforce any command, but there are only three of them.[lr]",
+      "traduccion": "Son el último recurso de un Master. Sirven para imponer cualquier orden, pero solo hay tres.[lr]"
+    },
+    {
+      "linea": 272,
+      "columna": "text",
+      "id": "25981",
+      "original": "I answer instantly.",
+      "traduccion": "Respondo al instante."
+    },
+    {
+      "linea": 273,
+      "columna": "text",
+      "id": "25982",
+      "original": "\"...I refuse. A pet dog doesn't order its master around, and I wouldn't be a master if I let my pet dog kill me.[lr]",
+      "traduccion": "\"...Me niego. Un perro doméstico no le da órdenes a su dueño. Y de poco me serviría ser su dueña si dejara que mi perro me matara.[lr]"
+    },
+    {
+      "linea": 274,
+      "columna": "text",
+      "id": "25983",
+      "original": "You are my Servant. I choose how you act and when you die.\"",
+      "traduccion": "Tú eres mi Servant. Yo decido cómo actúas y cuándo mueres\"."
+    },
+    {
+      "linea": 275,
+      "columna": "text",
+      "id": "25984",
+      "original": "I return his bloodlust in equal measure.[lr]",
+      "traduccion": "Le devuelvo su sed de sangre en la misma medida.[lr]"
+    },
+    {
+      "linea": 276,
+      "columna": "text",
+      "id": "25985",
+      "original": "At any rate, I won't last long if I waste Command Spells on petty squabbles.[lr]",
+      "traduccion": "De todos modos, no duraré mucho si malgasto los Command Spells en peleas insignificantes.[lr]"
+    },
+    {
+      "linea": 277,
+      "columna": "text",
+      "id": "25986",
+      "original": "I ball my right hand into a fist and inscribe a rune into the floor with my heel, ready to intercept his attack at any time.",
+      "traduccion": "Cierro el puño derecho y trazo una runa en el suelo con el talón, lista para detener su ataque en cualquier momento."
+    },
+    {
+      "linea": 278,
+      "columna": "text",
+      "id": "25987",
+      "original": "\"I see. Hmm, then I guess I'll change my tune.[lr]",
+      "traduccion": "\"Entiendo. Mmm, entonces cambiaré de actitud.[lr]"
+    },
+    {
+      "linea": 279,
+      "columna": "text",
+      "id": "25988",
+      "original": "Okay, I'm your Servant. I'll do what my owner says.\"[lr]",
+      "traduccion": "Está bien, soy tu Servant. Haré lo que diga mi dueña\".[lr]"
+    },
+    {
+      "linea": 281,
+      "columna": "text",
+      "id": "25990",
+      "original": "My Servant folds easily.[lr]",
+      "traduccion": "Mi Servant cede con facilidad.[lr]"
+    },
+    {
+      "linea": 282,
+      "columna": "text",
+      "id": "25991",
+      "original": "That was...a little anticlimactic.[lr]",
+      "traduccion": "Ha sido... un tanto decepcionante.[lr]"
+    },
+    {
+      "linea": 283,
+      "columna": "text",
+      "id": "25992",
+      "original": "I was ready for an all-out fight, thinking it might be a good chance to gauge my Servant's strength.",
+      "traduccion": "Me había preparado para una pelea en serio. Pensé que sería una buena ocasión para medir la fuerza de mi Servant."
+    },
+    {
+      "linea": 284,
+      "columna": "text",
+      "id": "25993",
+      "original": "\"Hm? What now, you still complaining?\"[lr]",
+      "traduccion": "\"¿Mmm? ¿Y ahora qué? ¿Todavía tienes algo de qué quejarte?\"[lr]"
+    },
+    {
+      "linea": 285,
+      "columna": "text",
+      "id": "25994",
+      "original": "\"N-no, I don't have a problem with this.[lr]",
+      "traduccion": "\"N-no, no tengo ningún problema con eso.[lr]"
+    },
+    {
+      "linea": 286,
+      "columna": "text",
+      "id": "25995",
+      "original": "...Do you really understand what I'm saying?\"[lr]",
+      "traduccion": "...¿De verdad entiendes lo que estoy diciendo?\"[lr]"
+    },
+    {
+      "linea": 287,
+      "columna": "text",
+      "id": "25996",
+      "original": "\"Yeah. Try not to get people killed, right?[lr]",
+      "traduccion": "\"Sí. Tenemos que procurar que no muera nadie, ¿verdad?[lr]"
+    },
+    {
+      "linea": 288,
+      "columna": "text",
+      "id": "25997",
+      "original": "I understand that's your overall approach. So? Anything else you want to say?\"[lr]",
+      "traduccion": "Entiendo que ese es tu enfoque general. ¿Y bien? ¿Algo más que quieras decir?\"[lr]"
+    },
+    {
+      "linea": 289,
+      "columna": "text",
+      "id": "25998",
+      "original": "...Plenty, in fact, but not as part of a discussion about strategy. I can just give him orders according to the situation later.",
+      "traduccion": "...De hecho, mucho. Pero eso no forma parte de una conversación sobre estrategia. Ya le daré órdenes según la situación."
+    },
+    {
+      "linea": 290,
+      "columna": "text",
+      "id": "25999",
+      "original": "\"All right. Then let's go. I'm getting sick of this room.\"[lr]",
+      "traduccion": "\"Muy bien. Entonces vamos. Ya me harté de esta habitación\".[lr]"
+    },
+    {
+      "linea": 291,
+      "columna": "text",
+      "id": "26000",
+      "original": "My Servant urges me to go into the city.[lr]",
+      "traduccion": "Mi Servant me apura para que vayamos a la ciudad.[lr]"
+    },
+    {
+      "linea": 292,
+      "columna": "text",
+      "id": "26001",
+      "original": "My body still feels unstable, but the city weighs on my mind.[lr]",
+      "traduccion": "Mi cuerpo todavía está inestable, pero no puedo dejar de pensar en la ciudad.[lr]"
+    },
+    {
+      "linea": 293,
+      "columna": "text",
+      "id": "26002",
+      "original": "I feel as if my body craves the freedom of exercise, after being asleep for so long.",
+      "traduccion": "Tras haber dormido tanto tiempo, siento que el cuerpo me pide moverse libremente."
+    },
+    {
+      "linea": 294,
+      "columna": "text",
+      "id": "26003",
+      "original": "\"...All right. I'll make fine adjustments to our approach as the situation changes.\"[lr]",
+      "traduccion": "\"...De acuerdo. Iré ajustando el plan a medida que cambie la situación\".[lr]"
+    },
+    {
+      "linea": 295,
+      "columna": "text",
+      "id": "26004",
+      "original": "I gather myself.[lr]",
+      "traduccion": "Me recompongo.[lr]"
+    },
+    {
+      "linea": 296,
+      "columna": "text",
+      "id": "26005",
+      "original": "I'll leave my pack here for now.[lr]",
+      "traduccion": "Por ahora dejaré mi equipo aquí.[lr]"
+    },
+    {
+      "linea": 297,
+      "columna": "text",
+      "id": "26006",
+      "original": "I only have a few uses of the blade, and I can't wield it properly in my current condition.[lr]",
+      "traduccion": "Solo puedo usar la hoja unas cuantas veces y, en este estado, no puedo manejarla bien.[lr]"
+    },
+    {
+      "linea": 298,
+      "columna": "text",
+      "id": "26007",
+      "original": "Once we identify the other Masters, I'll consider who to use it against.",
+      "traduccion": "Cuando identifiquemos a los otros Masters, decidiré contra quién usarla."
+    },
+    {
+      "linea": 299,
+      "columna": "text",
+      "id": "26008",
+      "original": "\"Still, though, you want to avoid killing people? Hehehe. That could be a blast.\"[lr]",
+      "traduccion": "\"Pero, en serio, ¿quieres evitar que muera gente? Je, je, je. Va a ser divertido\".[lr]"
+    },
+    {
+      "linea": 300,
+      "columna": "text",
+      "id": "26009",
+      "original": "The Servant repeats himself cheerfully.",
+      "traduccion": "El Servant vuelve al tema, de buen humor."
+    },
+    {
+      "linea": 301,
+      "columna": "text",
+      "id": "26010",
+      "original": "\"...I don't like your tone.[lr]",
+      "traduccion": "\"...No me gusta tu tono.[lr]"
+    },
+    {
+      "linea": 302,
+      "columna": "text",
+      "id": "26011",
+      "original": "If you have any opinions about our approach, you should voice them now.\"[lr]",
+      "traduccion": "Si tienes algo que decir sobre cómo vamos a proceder, dilo ahora\".[lr]"
+    },
+    {
+      "linea": 303,
+      "columna": "text",
+      "id": "26012",
+      "original": "\"I told you, I get it. You're scary, so I don't wanna throw down with you yet.[wdash canskip=0][lr]",
+      "traduccion": "\"Ya te dije que lo entiendo. Das miedo, así que por ahora no tengo ganas de pelear contigo.[wdash canskip=0][lr]"
+    },
+    {
+      "linea": 304,
+      "columna": "text",
+      "id": "26013",
+      "original": "Still, you're asking the impossible, Master.[lr]",
+      "traduccion": "Aun así, estás pidiendo lo imposible, Master.[lr]"
+    },
+    {
+      "linea": 305,
+      "columna": "text",
+      "id": "26014",
+      "original": "It doesn't have anything to do with collateral damage.[lr]",
+      "traduccion": "Esto no tiene nada que ver con los daños colaterales.[lr]"
+    },
+    {
+      "linea": 306,
+      "columna": "text",
+      "id": "26015",
+      "original": "No matter how hard you try, you won't last more than four days in this city.\"",
+      "traduccion": "Por mucho que te esfuerces, en esta ciudad no vas a durar más de cuatro días\"."
+    },
+    {
+      "linea": 307,
+      "columna": "text",
+      "id": "26016",
+      "original": "...? Four...days?",
+      "traduccion": "¿...? ¿Cuatro... días?"
+    },
+    {
+      "linea": 308,
+      "columna": "text",
+      "id": "26017",
+      "original": "\"What...did you say?\"[lr]",
+      "traduccion": "\"¿Qué... acabas de decir?\"[lr]"
+    },
+    {
+      "linea": 309,
+      "columna": "text",
+      "id": "26018",
+      "original": "\"You'll know once you step outside. We're long past that point. The city population is in freefall thanks to the [font italic=true]mysterious bunch[font italic=false] appearing day after day.\"",
+      "traduccion": "\"Lo sabrás en cuanto salgas. Ya es demasiado tarde para eso. La población de la ciudad cae en picada por culpa de [font italic=true]ese grupo misterioso[font italic=false] que aparece día tras día\"."
+    },
+    {
+      "linea": 310,
+      "columna": "text",
+      "id": "26019",
+      "original": "\"What mysterious bunch?[lr]",
+      "traduccion": "\"¿Qué grupo misterioso?[lr]"
+    },
+    {
+      "linea": 311,
+      "columna": "text",
+      "id": "26020",
+      "original": "You're lying. Trying to mislead me with absurd claims because of my memory[line len=2]\"[lr]",
+      "traduccion": "Estás mintiendo. Tratas de desorientarme con afirmaciones absurdas porque mi memoria[line len=2]\"[lr]"
+    },
+    {
+      "linea": 312,
+      "columna": "text",
+      "id": "26021",
+      "original": "\"You'll know once you step outside. Seeing is believing.\"[lr]",
+      "traduccion": "\"Lo sabrás en cuanto salgas. Ver para creer\".[lr]"
+    },
+    {
+      "linea": 313,
+      "columna": "text",
+      "id": "26022",
+      "original": "The Servant stifles a cackle.[lr]",
+      "traduccion": "El Servant se aguanta una carcajada.[lr]"
+    },
+    {
+      "linea": 314,
+      "columna": "text",
+      "id": "26023",
+      "original": "When I hesitate, the dark shadow takes my hand and starts walking.",
+      "traduccion": "Como me quedo indecisa, la sombra oscura me toma de la mano y echa a andar."
+    },
+    {
+      "linea": 315,
+      "columna": "text",
+      "id": "26024",
+      "original": "\"Come on, let's continue the Holy Grail War, Bazett Fraga McRemitz.[lr]",
+      "traduccion": "\"Vamos, sigamos con la Holy Grail War, Bazett Fraga McRemitz.[lr]"
+    },
+    {
+      "linea": 316,
+      "columna": "text",
+      "id": "26025",
+      "original": "...All so we can find your wish this time.\"[wvs][wt canskip=0][current withback=false][wait canskip=0 time=500][se storage=se409.wav][se storage=se322.wav]",
+      "traduccion": "...Todo para que esta vez podamos encontrar tu deseo\".[wvs][wt canskip=0][current withback=false][wait canskip=0 time=500][se storage=se409.wav][se storage=se322.wav]"
+    }
+  ]
+}

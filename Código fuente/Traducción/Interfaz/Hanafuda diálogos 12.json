@@ -1,0 +1,476 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5547,
+      "columna": "string",
+      "id": "325062",
+      "original": "よし！",
+      "traduccion": "¡Bien!"
+    },
+    {
+      "linea": 5548,
+      "columna": "string",
+      "id": "325063",
+      "original": "好調です",
+      "traduccion": "Vamos bien."
+    },
+    {
+      "linea": 5549,
+      "columna": "string",
+      "id": "325064",
+      "original": "くっ！",
+      "traduccion": "¡Tsk!"
+    },
+    {
+      "linea": 5550,
+      "columna": "string",
+      "id": "325065",
+      "original": "勝負はこれからです",
+      "traduccion": "El combate apenas comienza."
+    },
+    {
+      "linea": 5551,
+      "columna": "string",
+      "id": "325066",
+      "original": "長引きますね",
+      "traduccion": "Se está alargando."
+    },
+    {
+      "linea": 5552,
+      "columna": "string",
+      "id": "325067",
+      "original": "不甲斐ない……",
+      "traduccion": "Qué incompetencia..."
+    },
+    {
+      "linea": 5553,
+      "columna": "string",
+      "id": "325068",
+      "original": "この相手、手強い……",
+      "traduccion": "Este rival es fuerte..."
+    },
+    {
+      "linea": 5554,
+      "columna": "string",
+      "id": "325069",
+      "original": "まさか……！？",
+      "traduccion": "¡¿No puede ser...?!"
+    },
+    {
+      "linea": 5555,
+      "columna": "string",
+      "id": "325070",
+      "original": "追い風だ！",
+      "traduccion": "¡El viento sopla a favor!"
+    },
+    {
+      "linea": 5556,
+      "columna": "string",
+      "id": "325071",
+      "original": "天は我らに味方しています",
+      "traduccion": "El cielo está de nuestro lado."
+    },
+    {
+      "linea": 5557,
+      "columna": "string",
+      "id": "325072",
+      "original": "ここは譲れませんね",
+      "traduccion": "Aquí no podemos ceder."
+    },
+    {
+      "linea": 5558,
+      "columna": "string",
+      "id": "325073",
+      "original": "貰っておきます",
+      "traduccion": "Me la llevaré."
+    },
+    {
+      "linea": 5559,
+      "columna": "string",
+      "id": "325074",
+      "original": "まだまだ、この程度！",
+      "traduccion": "¡Esto no es nada todavía!"
+    },
+    {
+      "linea": 5560,
+      "columna": "string",
+      "id": "325075",
+      "original": "敵を侮っていたようですね",
+      "traduccion": "Parece que subestimé al enemigo."
+    },
+    {
+      "linea": 5561,
+      "columna": "string",
+      "id": "325076",
+      "original": "おのれ、面妖な！",
+      "traduccion": "¡Maldito! ¡Qué extraña jugada!"
+    },
+    {
+      "linea": 5562,
+      "columna": "string",
+      "id": "325077",
+      "original": "そうくるとは……",
+      "traduccion": "No esperaba que hicieras eso..."
+    },
+    {
+      "linea": 5563,
+      "columna": "string",
+      "id": "325078",
+      "original": "ええ、わかっています！",
+      "traduccion": "¡Sí, lo sé!"
+    },
+    {
+      "linea": 5564,
+      "columna": "string",
+      "id": "325079",
+      "original": "しまった……",
+      "traduccion": "Qué error..."
+    },
+    {
+      "linea": 5565,
+      "columna": "string",
+      "id": "325080",
+      "original": "くっ、不覚！",
+      "traduccion": "¡Tsk, bajé la guardia!"
+    },
+    {
+      "linea": 5566,
+      "columna": "string",
+      "id": "325081",
+      "original": "なおも譲れぬというのなら、立ち上がってくるがいい",
+      "traduccion": "Si aún te niegas a ceder, levántate y ven a luchar."
+    },
+    {
+      "linea": 5567,
+      "columna": "string",
+      "id": "325082",
+      "original": "はい。これが、聖杯戦争……なのですか？",
+      "traduccion": "Sí. ¿Esto es... la Holy Grail War?"
+    },
+    {
+      "linea": 5568,
+      "columna": "string",
+      "id": "325083",
+      "original": "ここは私が食い止めます。貴女はその隙に離脱を！",
+      "traduccion": "¡Yo los detendré! ¡Aprovecha para retirarte!"
+    },
+    {
+      "linea": 5569,
+      "columna": "string",
+      "id": "325084",
+      "original": "騎士道を愚弄するか？　外道！",
+      "traduccion": "¡¿Te burlas de la caballería?! ¡Miserable!"
+    },
+    {
+      "linea": 5570,
+      "columna": "string",
+      "id": "325085",
+      "original": "卑怯な！",
+      "traduccion": "¡Cobarde!"
+    },
+    {
+      "linea": 5571,
+      "columna": "string",
+      "id": "325086",
+      "original": "いいだろう、受けて立つ！",
+      "traduccion": "¡Muy bien, acepto el desafío!"
+    },
+    {
+      "linea": 5572,
+      "columna": "string",
+      "id": "325087",
+      "original": "アイリスフィール、退がって！",
+      "traduccion": "¡Retrocede, Irisviel!"
+    },
+    {
+      "linea": 5573,
+      "columna": "string",
+      "id": "325088",
+      "original": "この程度で倒せる相手ではない",
+      "traduccion": "A este rival no lo venceremos con tan poco."
+    },
+    {
+      "linea": 5574,
+      "columna": "string",
+      "id": "325089",
+      "original": "いいだろう、燃え尽きるまで駆ってやる！",
+      "traduccion": "¡Muy bien! ¡Cabalgaré hasta consumir todas mis fuerzas!"
+    },
+    {
+      "linea": 5575,
+      "columna": "string",
+      "id": "325090",
+      "original": "どうした？　手詰まりか？",
+      "traduccion": "¿Qué sucede? ¿Te quedaste sin jugadas?"
+    },
+    {
+      "linea": 5576,
+      "columna": "string",
+      "id": "325091",
+      "original": "これ以上長引くと、また切嗣に介入される……ッ",
+      "traduccion": "Si esto se alarga más, Kiritsugu va a intervenir otra vez..."
+    },
+    {
+      "linea": 5577,
+      "columna": "string",
+      "id": "325092",
+      "original": "乾坤一擲、肉を切らせて骨を断つ！",
+      "traduccion": "¡Me lo juego todo! ¡Dejaré que me corten la carne para alcanzar el hueso!"
+    },
+    {
+      "linea": 5578,
+      "columna": "string",
+      "id": "325093",
+      "original": "くっ……",
+      "traduccion": "Tsk..."
+    },
+    {
+      "linea": 5579,
+      "columna": "string",
+      "id": "325094",
+      "original": "お任せを。カリヤ、今のうちに休憩を",
+      "traduccion": "Déjamelo a mí. Kariya, aprovecha para descansar."
+    },
+    {
+      "linea": 5580,
+      "columna": "string",
+      "id": "325095",
+      "original": "ＯＫです！　悲鳴が聞きたいのですねサクラ！",
+      "traduccion": "¡Entendido! ¡Quieres oír gritos, Sakura!"
+    },
+    {
+      "linea": 5581,
+      "columna": "string",
+      "id": "325096",
+      "original": "まずは一撃、ですね",
+      "traduccion": "Empecemos con un golpe."
+    },
+    {
+      "linea": 5582,
+      "columna": "string",
+      "id": "325097",
+      "original": "さて、ここからどう動くか",
+      "traduccion": "Veamos cómo avanzamos ahora."
+    },
+    {
+      "linea": 5583,
+      "columna": "string",
+      "id": "325098",
+      "original": "カリヤ、三枚札ですよ",
+      "traduccion": "Kariya, son tres cartas."
+    },
+    {
+      "linea": 5584,
+      "columna": "string",
+      "id": "325099",
+      "original": "一網打尽ですね",
+      "traduccion": "Los atrapamos a todos de una vez."
+    },
+    {
+      "linea": 5585,
+      "columna": "string",
+      "id": "325100",
+      "original": "返す刀で、というヤツですね",
+      "traduccion": "Esto es lo que llaman devolver el golpe."
+    },
+    {
+      "linea": 5586,
+      "columna": "string",
+      "id": "325101",
+      "original": "無駄のない動き……惚れ惚れしますね",
+      "traduccion": "Ni un movimiento de más... Da gusto verlo."
+    },
+    {
+      "linea": 5587,
+      "columna": "string",
+      "id": "325102",
+      "original": "追い風ですよ、二人とも",
+      "traduccion": "Tenemos viento a favor, los dos."
+    },
+    {
+      "linea": 5588,
+      "columna": "string",
+      "id": "325103",
+      "original": "外れですね。次に期待です",
+      "traduccion": "Fallamos. Esperemos a la próxima."
+    },
+    {
+      "linea": 5589,
+      "columna": "string",
+      "id": "325104",
+      "original": "現実を見ましょう、カリヤ",
+      "traduccion": "Aceptemos la realidad, Kariya."
+    },
+    {
+      "linea": 5590,
+      "columna": "string",
+      "id": "325105",
+      "original": "イヤな空気ですね……",
+      "traduccion": "Hay un ambiente desagradable..."
+    },
+    {
+      "linea": 5591,
+      "columna": "string",
+      "id": "325106",
+      "original": "まさに泥仕合ですね",
+      "traduccion": "Esto sí que es una pelea de lodo."
+    },
+    {
+      "linea": 5592,
+      "columna": "string",
+      "id": "325107",
+      "original": "引き際を誤りましたか……",
+      "traduccion": "Tal vez debimos retirarnos antes..."
+    },
+    {
+      "linea": 5593,
+      "columna": "string",
+      "id": "325108",
+      "original": "カリヤが欲をかくから……",
+      "traduccion": "Todo porque Kariya quiso demasiado..."
+    },
+    {
+      "linea": 5594,
+      "columna": "string",
+      "id": "325109",
+      "original": "これぞ無窮の武練……",
+      "traduccion": "Esto es Eternal Arms Mastery..."
+    },
+    {
+      "linea": 5595,
+      "columna": "string",
+      "id": "325110",
+      "original": "せーのっ、",
+      "traduccion": "A la una, a las dos y..."
+    },
+    {
+      "linea": 5596,
+      "columna": "string",
+      "id": "325111",
+      "original": "グレイト・インセクト・カリヤ！",
+      "traduccion": "¡Gran Kariya insecto!"
+    },
+    {
+      "linea": 5597,
+      "columna": "string",
+      "id": "325112",
+      "original": "これは渡せませんね",
+      "traduccion": "Esta no te la puedo dar."
+    },
+    {
+      "linea": 5598,
+      "columna": "string",
+      "id": "325113",
+      "original": "では、いただきましょう",
+      "traduccion": "Entonces, me la quedo."
+    },
+    {
+      "linea": 5599,
+      "columna": "string",
+      "id": "325114",
+      "original": "あ、お気になさらず。トキオミ病の初期症状です。",
+      "traduccion": "Ah, no te preocupes. Son los primeros síntomas de la enfermedad de Tokiomi."
+    },
+    {
+      "linea": 5600,
+      "columna": "string",
+      "id": "325115",
+      "original": "私が武器を奪われるとは……",
+      "traduccion": "No puedo creer que me hayan arrebatado un arma..."
+    },
+    {
+      "linea": 5601,
+      "columna": "string",
+      "id": "325116",
+      "original": "隙を見せてしまいました……",
+      "traduccion": "Dejé una abertura..."
+    },
+    {
+      "linea": 5602,
+      "columna": "string",
+      "id": "325117",
+      "original": "その札、私が使わせてもらおう",
+      "traduccion": "Usaré esa carta."
+    },
+    {
+      "linea": 5603,
+      "columna": "string",
+      "id": "325118",
+      "original": "いい札だな、少し借りるぞ",
+      "traduccion": "Buena carta. La tomaré prestada un momento."
+    },
+    {
+      "linea": 5604,
+      "columna": "string",
+      "id": "325119",
+      "original": "酒宴はまたの機会ですか……",
+      "traduccion": "El banquete de sake quedará para otra ocasión..."
+    },
+    {
+      "linea": 5605,
+      "columna": "string",
+      "id": "325120",
+      "original": "ふむ、我慢が足りませんね",
+      "traduccion": "Mmm, te falta paciencia."
+    },
+    {
+      "linea": 5606,
+      "columna": "string",
+      "id": "325121",
+      "original": "カリヤ、栄養剤です！",
+      "traduccion": "¡Kariya, un suplemento nutritivo!"
+    },
+    {
+      "linea": 5607,
+      "columna": "string",
+      "id": "325122",
+      "original": "まだチャンスはあります。起死回生といきましょう",
+      "traduccion": "Aún tenemos una oportunidad. Remontemos."
+    },
+    {
+      "linea": 5608,
+      "columna": "string",
+      "id": "325123",
+      "original": "追い詰めますよ、カリヤ",
+      "traduccion": "Vamos a arrinconarlos, Kariya."
+    },
+    {
+      "linea": 5609,
+      "columna": "string",
+      "id": "325124",
+      "original": "騎士は徒手にして死せず。武芸の極意、お見せしよう",
+      "traduccion": "Knight of Owner. Te mostraré el arte supremo de las armas."
+    },
+    {
+      "linea": 5610,
+      "columna": "string",
+      "id": "325125",
+      "original": "そういえば、今日は特売日でしたね……",
+      "traduccion": "A propósito, hoy era el día de las ofertas..."
+    },
+    {
+      "linea": 5611,
+      "columna": "string",
+      "id": "325126",
+      "original": "王はこちらにきて贅沢になられましたね……",
+      "traduccion": "Desde que llegó aquí, el rey se ha dado muchos lujos..."
+    },
+    {
+      "linea": 5612,
+      "columna": "string",
+      "id": "325127",
+      "original": "下手の考え……いや、失礼。どうぞ長考を",
+      "traduccion": "Un jugador mediocre que piensa... Perdón. Tómate todo el tiempo que quieras."
+    },
+    {
+      "linea": 5613,
+      "columna": "string",
+      "id": "325128",
+      "original": "あわわ、しっかりカリヤ！　現実を見るのです！",
+      "traduccion": "¡Ay, Kariya, reacciona! ¡Acepta la realidad!"
+    }
+  ]
+}

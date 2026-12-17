@@ -1,0 +1,315 @@
+{
+  "sha256_origen": "a0ec6366e3552ead6eded8d0990a248b661cbac49dca6246f0a099263f54402b",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/76dmmv6l41aq3c6abvfupc7a9s.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "18009",
+      "original": "After a long trek, I finally arrive at the forest outside of town.[lr]",
+      "traduccion": "Tras una larga caminata, por fin llego al bosque a las afueras de la ciudad.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "18010",
+      "original": "It should take me about two more hours from here to reach the Einzbern Castle. I'm starting to become familiar with that place.[lr]",
+      "traduccion": "Desde aquí me esperan unas dos horas más hasta el castillo de los Einzbern. Cada vez conozco mejor ese lugar.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "18011",
+      "original": "Something...tremendous is blocking the entrance to the forest.",
+      "traduccion": "Algo... descomunal bloquea la entrada al bosque."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "18012",
+      "original": "\"...Hello? Can I ask what you're doing here?\"[lr]",
+      "traduccion": "\"...¿Hola? ¿Puedo preguntarte qué haces aquí?\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "18014",
+      "original": "He doesn't answer.[lr]",
+      "traduccion": "No responde.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "18015",
+      "original": "I can't even tell if that's a yes or a no.",
+      "traduccion": "Ni siquiera sé si eso es un sí o un no."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "18016",
+      "original": "\"...Are you standing guard? [wm canskip=0][wdash canskip=0][cacheimage storage=バーサーカー01a(近)][wvl canskip=0 time=400][dash textoff=0 hidefg=0 mx=740 opacity=255 layer=base irot=-0.0 cx=21 imag=1.3 time=1500 cy=300 mag=1.3 my=0 storage=oアインツ森入り口-(朝靄) rot=-0.0 accel=0][movefg opacity=255 textoff=0 left=-227 top=0 time=1500 accel=0 storage=バーサーカー01a(近)]...Do you mind if I go into the forest? I need to see Illya.\"[lr]",
+      "traduccion": "\"...¿Estás haciendo guardia? [wm canskip=0][wdash canskip=0][cacheimage storage=バーサーカー01a(近)][wvl canskip=0 time=400][dash textoff=0 hidefg=0 mx=740 opacity=255 layer=base irot=-0.0 cx=21 imag=1.3 time=1500 cy=300 mag=1.3 my=0 storage=oアインツ森入り口-(朝靄) rot=-0.0 accel=0][movefg opacity=255 textoff=0 left=-227 top=0 time=1500 accel=0 storage=バーサーカー01a(近)]...¿Te importa si entro al bosque? Necesito ver a Illya.\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "18018",
+      "original": "He doesn't answer.[lr]",
+      "traduccion": "No responde.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "18019",
+      "original": "He doesn't even grunt or shake his head.",
+      "traduccion": "Ni siquiera gruñe o mueve la cabeza."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "18022",
+      "original": "...If he isn't saying anything, that means I can go ahead, right?[lr]",
+      "traduccion": "...Si no dice nada, puedo pasar, ¿verdad?[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "18023",
+      "original": "We've seen each other before, so Berserker probably knows who I am.",
+      "traduccion": "Ya nos hemos visto, así que Berserker debe de saber quién soy."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "18024",
+      "original": "\"Okay. Just passing through, then...\"[lr]",
+      "traduccion": "\"Bien. Entonces, solo voy a pasar...\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "18025",
+      "original": "I raise a hand and walk past him...",
+      "traduccion": "Levanto una mano y paso por su lado..."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "18027",
+      "original": "\"Eeeeeeek!?\"[lr]",
+      "traduccion": "\"¡¿Iiiiiiiii?!\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "18028",
+      "original": "The monster roars,[lr]",
+      "traduccion": "El monstruo ruge,[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "18029",
+      "original": "the sheer force of his voice declaring that he'll hurl me back into Miyama if I take another step.",
+      "traduccion": "y la fuerza de su voz deja claro que, si doy un paso más, me arrojará de vuelta hasta Miyama."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "18030",
+      "original": "\"I-i-i-i-is that a problem, sir? Are you telling me to leave for today!?\"[lr]",
+      "traduccion": "\"¿H-h-h-h-hay algún problema, señor? ¡¿Me está diciendo que por hoy me regrese?!\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "18032",
+      "original": "The greater B-B-B-Berserker starts to rage even more.[lr]",
+      "traduccion": "El gran B-B-B-Berserker se enfurece aún más.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "18033",
+      "original": "I have no idea what he's trying to say! Someone please interpret!",
+      "traduccion": "¡No tengo idea de qué intenta decir! ¡Que alguien traduzca!"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "18034",
+      "original": "\"Not the most perceptive guest, are you?[lr]",
+      "traduccion": "\"No eres un invitado muy perspicaz, ¿verdad?[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "18035",
+      "original": "You showed up on a lady's doorstep without an appointment. Did you expect a warm welcome[line len=2]oh.[lr]",
+      "traduccion": "Te presentaste en la puerta de una dama sin anunciarte. ¿Esperabas una cálida bienvenida[line len=2]? Ah.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "18036",
+      "original": "Is that you, Shirou?\"",
+      "traduccion": "¿Eres tú, Shirou?\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "18037",
+      "original": "\"Illya...?\"[lr]",
+      "traduccion": "\"¿Illya...?\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "18038",
+      "original": "\"Yeah! Hi, Big Brother! I don't see you here very often!\"[lr]",
+      "traduccion": "\"¡Sí! ¡Hola, hermanito mayor! ¡No sueles venir mucho por aquí!\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "18039",
+      "original": "Illya waves cheerfully at me.[lr]",
+      "traduccion": "Illya me saluda con la mano, muy alegre.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "18040",
+      "original": "But she doesn't step out of the forest, for some reason.",
+      "traduccion": "Pero, por alguna razón, se queda dentro del bosque."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "18041",
+      "original": "\"Heeey, Illya![lr]",
+      "traduccion": "\"¡Oyeee, Illya![lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "18042",
+      "original": "I want to go hang out at the castle! Can you tell Berserker to let me through!?\"",
+      "traduccion": "¡Quiero ir a pasar el rato al castillo! ¡¿Puedes decirle a Berserker que me deje pasar?!\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "18043",
+      "original": "\"Oh. So you came to look at the castle, not me.[lr]",
+      "traduccion": "\"Ah. Conque viniste a ver el castillo, no a mí.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "18044",
+      "original": "Then no. [cacheimage storage=イリヤコート01c(遠)][wvl][chgfg textoff=0 time=300 storage=イリヤコート01c(遠)]My house is undergoing renovations to add a second building and we aren't taking any visitors at this time. You don't know how a girl feels, so please go back to your town.\"",
+      "traduccion": "Entonces no. [cacheimage storage=イリヤコート01c(遠)][wvl][chgfg textoff=0 time=300 storage=イリヤコート01c(遠)]Estamos haciendo obras para añadir una segunda construcción a mi casa y por ahora no recibimos visitas. No entiendes lo que siente una chica, así que vuelve a tu ciudad, por favor.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "18045",
+      "original": "\"Bye,\" waves Illya.[lr]",
+      "traduccion": "\"Adiós\", se despide Illya con la mano.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "18046",
+      "original": "Even if I tried to stop her, an impassable wall of muscle blocks my path.[wm canskip=0]",
+      "traduccion": "Aunque intentara detenerla, una muralla infranqueable de músculos me corta el paso.[wm canskip=0]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "18047",
+      "original": "\"Now hold on.[lr]",
+      "traduccion": "\"Espera un momento.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "18048",
+      "original": "I think wanting to go to the castle is the same as wanting to see you.\"[lr]",
+      "traduccion": "Para mí, querer ir al castillo es lo mismo que querer verte.\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "18049",
+      "original": "I stick to the facts.[lr]",
+      "traduccion": "Me limito a decir la verdad.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "18050",
+      "original": "Even I know how to consider a girl's feelings.",
+      "traduccion": "Hasta yo sé tener en cuenta los sentimientos de una chica."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "18051",
+      "original": "\"...That's pretty smooth for you, but no.[lr]",
+      "traduccion": "\"...Muy hábil de tu parte, pero no.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "18052",
+      "original": "There's nothing to do at my castle. There's nothing you'd enjoy there, and there aren't any clues to the Holy Grail War, either.[lr]",
+      "traduccion": "En mi castillo no hay nada que hacer. Nada que te guste ni pistas sobre la Holy Grail War.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "18053",
+      "original": "If you're trying to dig anything up on me, it would be more productive to just walk around town.\"",
+      "traduccion": "Si quieres averiguar algo sobre mí, te rendirá más dar una vuelta por la ciudad.\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "18054",
+      "original": "\"That's not true. I think your castle's an interesting place.\"[lr]",
+      "traduccion": "\"Eso no es cierto. Me parece que tu castillo es un lugar interesante.\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "18055",
+      "original": "It's incredible inside, I can always see Illya there, and Sella and Leys are there, too.[lr]",
+      "traduccion": "Por dentro es increíble. Siempre puedo ver a Illya allí y también están Sella y Leys.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "18056",
+      "original": "There might even be clues about the Holy Grail War there, if I look.[lr]",
+      "traduccion": "Hasta podría encontrar pistas sobre la Holy Grail War si busco bien.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "18057",
+      "original": "Illya's a Master, too.[lr]",
+      "traduccion": "Illya también es una Master.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "18058",
+      "original": "Even if there's nothing in her castle, Illya could be in some trouble.",
+      "traduccion": "Aunque en el castillo no haya nada, quizá Illya esté en problemas."
+    }
+  ]
+}

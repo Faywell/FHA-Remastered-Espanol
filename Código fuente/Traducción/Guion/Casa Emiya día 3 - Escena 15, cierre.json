@@ -1,0 +1,56 @@
+{
+  "sha256_origen": "820cce53f757575a62ea4cd8ccee12f9a50eea236db36a8550c2d7a3a90400b4",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7oj7e43vjesa13o8rhc69c2gk6.epk",
+  "entradas": [
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "4137",
+      "original": "...Oh, maybe I should've invited you with a love letter.\"",
+      "traduccion": "...Ah, quizá debí invitarte con una carta de amor.\""
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "4138",
+      "original": "\"...[wait canskip=false time=300][chgfg time=300 storage=桜私服10d頬(中) textoff=0][say storage=emi0315_sak_0230 name=桜]But I'm happier to hear it from you in person!\"[lr]",
+      "traduccion": "\"...[wait canskip=false time=300][chgfg time=300 storage=桜私服10d頬(中) textoff=0][say storage=emi0315_sak_0230 name=桜]¡Pero me alegra más oírtelo decir en persona!\"[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "4139",
+      "original": "\"Yeah, ok.\"[lr]",
+      "traduccion": "\"Sí, de acuerdo.\"[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "4140",
+      "original": "[chgfg time=300 storage=桜私服03d頬(中) textoff=0]Plans made... The thought of Sakura's swimsuit sends a rush of excitement and nervousness through me.",
+      "traduccion": "[chgfg time=300 storage=桜私服03d頬(中) textoff=0]Ya está decidido... Pensar en Sakura en traje de baño me llena de emoción y nervios a la vez."
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "4141",
+      "original": "\"Senpai...should we keep cleaning your room?\"[lr]",
+      "traduccion": "\"Senpai... ¿seguimos limpiando tu cuarto?\"[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "4142",
+      "original": "\"Oh, right.\"",
+      "traduccion": "\"Ah, cierto.\""
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "904066",
+      "original": "\"If that isn't a threat, then what is!?\"",
+      "traduccion": "\"¡Si eso no es una amenaza, entonces qué es!\""
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "ccbde2d0231938d643242ef3716cb9b218b71b3966ae66aacf6bca237b15ef27",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3v5gu0qr19si5h67oi00jvfh2n.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "7920",
+      "original": "I arrive at the mountain gate of Ryudou Temple.[lr]",
+      "traduccion": "Llego a la entrada del templo Ryudou.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "7921",
+      "original": "After climbing the long stone stairs...[seloop storage=se513.wav volume=70][lr]",
+      "traduccion": "Después de subir la larga escalera de piedra...[seloop storage=se513.wav volume=70][lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "7922",
+      "original": "\"...G-good morning.\"",
+      "traduccion": "\"...B-buenos días.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "7923",
+      "original": "I come across someone sweeping the base of the gate.[lr]",
+      "traduccion": "Me encuentro a alguien barriendo al pie de la entrada.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "7924",
+      "original": "I'd understand if it was one of the monks, but it's Caster.[lr]",
+      "traduccion": "Lo entendería si fuera uno de los monjes, pero es Caster.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "7925",
+      "original": "[clfg textoff=0 pos=all time=300]Her hood is off... How sketchy. What is she up to, sweeping in broad daylight?",
+      "traduccion": "[clfg textoff=0 pos=all time=300]Lleva la capucha baja... Qué sospechoso. ¿Qué trama barriendo a plena luz del día?"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "7926",
+      "original": "\"Hello there, boy. What business do you have here today?\"[lr]",
+      "traduccion": "\"Hola, muchacho. ¿Qué te trae por aquí hoy?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "7927",
+      "original": "\"...You actually do chores.\" [lr]",
+      "traduccion": "\"...Así que sí haces las tareas del hogar.\" [lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "7928",
+      "original": "[chgfg time=300 storage=キャスターローブ無し01c怒り(中) textoff=0]I couldn't contain my surprise.[lr]",
+      "traduccion": "[chgfg time=300 storage=キャスターローブ無し01c怒り(中) textoff=0]No pude contener la sorpresa.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "7929",
+      "original": "...But maybe it isn't that surprising. She lives here, after all.",
+      "traduccion": "...Aunque tal vez no sea tan raro. Al fin y al cabo, vive aquí."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "7930",
+      "original": "\"Yes. I thought I'd tidy up the grounds a bit. Do you have a problem with that?\"[lr]",
+      "traduccion": "\"Sí. Pensé en limpiar un poco el lugar. ¿Tienes algún problema con eso?\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "7931",
+      "original": "\"Uh, are you sure you should be doing it in that outfit?\"[lr]",
+      "traduccion": "\"Eh, ¿seguro que quieres hacerlo con ese atuendo?\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "7932",
+      "original": "You could wear something else, like your casual clothes.[lr]",
+      "traduccion": "Podrías ponerte otra cosa, como tu ropa de diario.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "7933",
+      "original": "That would look normal enough. Right now she's giving off the vibes of a temple family member doing chores.",
+      "traduccion": "Así no llamaría la atención. Ya bastante parece alguien de la familia del templo haciendo sus tareas."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "7934",
+      "original": "\"What's wrong with this?\"[lr]",
+      "traduccion": "\"¿Qué tiene de malo esto?\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "7935",
+      "original": "\"Um, well...couldn't you make the gatekeeper do it?\"[lr]",
+      "traduccion": "\"Eh, bueno... ¿no podrías hacer que lo hiciera el guardián?\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "7936",
+      "original": "[chgfg time=300 storage=キャスターローブ無し03b(中) textoff=0]Assassin is supposed to be here too, isn't he?",
+      "traduccion": "[chgfg time=300 storage=キャスターローブ無し03b(中) textoff=0]Se supone que Assassin también está aquí, ¿no?"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "7937",
+      "original": "\"...Haah.\"[lr]",
+      "traduccion": "\"...Aaah.\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "7938",
+      "original": "Caster heaves an exaggerated sigh.",
+      "traduccion": "Caster suelta un suspiro exagerado."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "7939",
+      "original": "\"I wouldn't be going to all this trouble if he were that diligent.\"[lr]",
+      "traduccion": "\"Si fuera tan aplicado, no tendría que tomarme tantas molestias.\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "7940",
+      "original": "\"He looks like he has a lot of free time.\"[lr]",
+      "traduccion": "\"Parece que le sobra el tiempo.\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "7941",
+      "original": "\"He does. And I've told him countless times to clean the place up.\"",
+      "traduccion": "\"Y así es. Le he dicho incontables veces que limpie el lugar.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "7942",
+      "original": "\"That freeloader is all talk.[lr]",
+      "traduccion": "\"Ese aprovechado es pura charla.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "7943",
+      "original": "'Unfortunately, I am a spiritual being and lack the power to maintain a physical body. You'd like me to clean? Certainly, I won't object if you order me to, but would that not run counter to your creed? Between the magical energy it takes to materialize me, and the trifling expense of sweeping the floor yourself, I'm sure it goes without saying which is more costly.'[lr]",
+      "traduccion": "'Por desgracia, soy un ser espiritual y carezco de poder para mantener un cuerpo físico. ¿Quieres que limpie? Claro, no me opondré si me lo ordenas, pero ¿no iría eso contra tus principios? Entre la energía mágica necesaria para materializarme y la mínima molestia de que barras tú misma, sobra decir qué sería más costoso'.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "7944",
+      "original": "The utter nerve! Don't you agree, boy!?\"",
+      "traduccion": "¡Qué descaro! ¡¿No estás de acuerdo, muchacho?!\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "7945",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "7946",
+      "original": "Sounds like she's having problems with the help.[lr]",
+      "traduccion": "Parece que tiene problemas con el servicio.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "7947",
+      "original": "Assassin's excuse was ironclad, too.[lr]",
+      "traduccion": "Y la excusa de Assassin no tenía por dónde atacarse.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "7948",
+      "original": "Despite appearances, Caster is a genuine old-fashioned mage who makes Tohsaka look like a dilettante.[lr]",
+      "traduccion": "Pese a las apariencias, Caster es una maga de la vieja escuela. A su lado, Tohsaka parece una aficionada.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "7949",
+      "original": "She's economical and won't spend any more magical energy than necessary to advance her strategic plans, especially not on something as wasteful as materializing a whole Servant just to sweep the floor.",
+      "traduccion": "Es ahorrativa y no gasta más energía mágica de la necesaria para sus planes, mucho menos para algo tan derrochador como materializar a un Servant entero solo para que barra el suelo."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "7950",
+      "original": "\"...Haah. Perhaps I should have summoned a boy spirit with a more thoughtful, sincere personality.[lr]",
+      "traduccion": "\"...Aaah. Tal vez debí invocar el espíritu de un muchacho más considerado y sincero.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "7951",
+      "original": "Like you...\"[lr]",
+      "traduccion": "Como tú...\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "7952",
+      "original": "Caster eyes me up and down.[lr]",
+      "traduccion": "Caster me mira de arriba abajo.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "7953",
+      "original": "...Wow. That instantly gave me chills.",
+      "traduccion": "...Caray. Me dio un escalofrío de inmediato."
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "7954",
+      "original": "\"That is, a familiar like you who's good at cooking and cleaning.\"[lr]",
+      "traduccion": "\"Es decir, un familiar como tú, que sepa cocinar y limpiar.\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "7955",
+      "original": "\"...Thanks, I guess.\"[lr]",
+      "traduccion": "\"...Gracias, supongo.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "7956",
+      "original": "I'm not sure if she's complimenting me or teasing me for being completely useless as a mage. I have a feeling it's both.[lr]",
+      "traduccion": "No sé si me halaga o se burla de que no sirva de nada como mago. Sospecho que hace las dos cosas.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "7957",
+      "original": "[chgfg time=300 storage=キャスターローブ無し01d(中) textoff=0]Suddenly, she shoots an annoyed glance up at the gate.",
+      "traduccion": "[chgfg time=300 storage=キャスターローブ無し01d(中) textoff=0]De pronto, lanza una mirada irritada hacia lo alto de la entrada."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "7958",
+      "original": "\"You hear that, Assassin?\"[lr]",
+      "traduccion": "\"¿Oíste eso, Assassin?\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "7959",
+      "original": "\"...Hm.\"[lr]",
+      "traduccion": "\"...Mmm.\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "7960",
+      "original": "Assassin replies without revealing himself.",
+      "traduccion": "Assassin responde sin dejarse ver."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "7961",
+      "original": "\"We're talking about you. All you do is sleep all day. Even this boy is more useful than you are.\"[lr]",
+      "traduccion": "\"Hablamos de ti. Te pasas el día durmiendo. Hasta este muchacho es más útil que tú.\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "7962",
+      "original": "\"Indeed. As a matter of fact, swords are of little use during peacetime. Those with the strength to plow the fields were the salt of the earth. It's true enough that the boy would be more helpful than me.\"[lr]",
+      "traduccion": "\"En efecto. Para decir verdad, las espadas sirven de poco en tiempos de paz. Quienes tenían la fuerza para arar la tierra eran la gente que valía la pena. Es cierto que el muchacho sería de más ayuda que yo.\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "7963",
+      "original": "[chgfg time=300 storage=キャスターローブ無し03a(中) textoff=0]Kojirou's lazy voice stands off against Caster's prickly temper. Are these two really master and servant? I'm not sure anymore.",
+      "traduccion": "[chgfg time=300 storage=キャスターローブ無し03a(中) textoff=0]La voz perezosa de Kojirou contrasta con el mal humor de Caster. ¿De verdad son ama y sirviente? Ya no estoy tan seguro."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "7964",
+      "original": "\"But if you insist, why not use a Command Spell to make me do it?\"[lr]",
+      "traduccion": "\"Pero, si insistes, ¿por qué no usas un Command Spell para obligarme?\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "7965",
+      "original": "\"Rrgh...\"[lr]",
+      "traduccion": "\"Grr...\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "7966",
+      "original": "\"Haha, what a fine expression. I haven't seen that one in a while. Lately, you've gone so soft with your happy life that I was starting to get bored.\"[lr]",
+      "traduccion": "\"Ja, ja, qué buena cara. Hacía tiempo que no te la veía. Últimamente te has ablandado tanto con tu vida feliz que empezaba a aburrirme.\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "7967",
+      "original": "[chgfg time=300 storage=キャスターローブ無し03b頬(中) textoff=0]Kojirou...is making fun of her.[lr]",
+      "traduccion": "[chgfg time=300 storage=キャスターローブ無し03b頬(中) textoff=0]Kojirou... se está burlando de ella.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "7968",
+      "original": "I always knew he had a fairly sarcastic attitude, but I didn't expect him to push her buttons this much.",
+      "traduccion": "Siempre supe que era bastante sarcástico, pero no creí que llegara al extremo de sacarla de quicio."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "7969",
+      "original": "\"Hmph. I don't care. Just do your job as gatekeeper. If you can't even carry out your basic duties, I'll demote you to janitor next.\"[lr]",
+      "traduccion": "\"Hum. Me da igual. Limítate a hacer tu trabajo de guardián. Si no puedes cumplir ni con lo básico, te bajaré a conserje.\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "7970",
+      "original": "\"Hahaha. Very well, I shall devote myself to the task.\"[lr]",
+      "traduccion": "\"Ja, ja, ja. Muy bien, me dedicaré por entero a la tarea.\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "7971",
+      "original": "Kojirou's remarks stop.[lr]",
+      "traduccion": "Kojirou deja de hablar.[lr]"
+    }
+  ]
+}

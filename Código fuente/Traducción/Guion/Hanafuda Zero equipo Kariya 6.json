@@ -1,0 +1,273 @@
+{
+  "sha256_origen": "01b1727a8a265b82c9a7e03c0b6f3b6b3c65863015a97f3fd36232bd962268ac",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2mdehlrvufr9ov5elq8h27ht64.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45624",
+      "original": "\"Haah, haah... We made it... So this is the Holy Grail Onsen that grants wishes!\"",
+      "traduccion": "\"Uf, uf... Llegamos... ¡Así que este es el Onsen del Holy Grail que concede deseos!\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45625",
+      "original": "\"We've done it, Kariya. Somehow, we escaped the extreme trouble we encountered along the way.\"",
+      "traduccion": "\"Lo logramos, Kariya. De alguna manera salimos de todos los problemas que nos encontramos por el camino.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "45626",
+      "original": "\"By the way, I've never bathed in an onsen.[wvl][hfpop layer=1] I'm aware of the custom, but the Lady of the Lake said that 'onsen are absurd' and forbade me from visiting them.\"",
+      "traduccion": "\"Por cierto, jamás me he bañado en un onsen.[wvl][hfpop layer=1] Conozco la costumbre, pero la Dama del Lago dijo que «los onsen son absurdos» y me prohibió visitarlos.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "45627",
+      "original": "\"...Wait. Someone's coming.\"",
+      "traduccion": "\"...Espera. Viene alguien.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "45628",
+      "original": "\"Good morning. Are you ready to lose? Of course, I am.\"",
+      "traduccion": "\"Buenos días. ¿Estás preparado para perder? Yo, por supuesto, sí.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "45629",
+      "original": "\"Master, that way of speaking is problematic. It makes it sound as if you're the 'fool.'\"",
+      "traduccion": "\"Master, esa forma de hablar puede malinterpretarse. Parece que usted fuera el «tonto».\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "45630",
+      "original": "\"What's wrong with that, Kirei? I like the way Tokiomi's acting. His stiff formality shines all the better in this inopportune setting.\"",
+      "traduccion": "\"¿Y qué tiene de malo, Kirei? Me gusta cómo se porta Tokiomi. Sus modales tan rígidos lucen todavía más en un lugar tan inoportuno.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "45631",
+      "original": "\"Call it the Tohsaka blood... They might actually have more of a talent for comic relief than magecraft, you know. They should keep cultivating that skill.\"",
+      "traduccion": "\"Será la sangre de los Tohsaka... Quizá tengan más talento para la comedia que para la magia. Deberían seguir cultivándolo.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "45632",
+      "original": "\"Your words honor me, King of Heroes. I shall endeavor to pass this talent down to my daughters.[wvl canskip=false time=50] Especially Rin.\"",
+      "traduccion": "\"Sus palabras me honran, Rey de los Héroes. Procuraré transmitirles este talento a mis hijas.[wvl canskip=false time=50] Sobre todo a Rin.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "45633",
+      "original": "\"Tokiomi...! I knew I'd face you last. Good. I'll kill two birds with one stone!\"",
+      "traduccion": "\"¡Tokiomi...! Sabía que tú serías mi último rival. Bien. ¡Mataré dos pájaros de un tiro!\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "45634",
+      "original": "\"I'll defeat you, rest in the onsen, visit a beauty salon,[wvl][hfwww layer=2] buy a suit at Blue Mountain, and go see Aoi!\"",
+      "traduccion": "\"¡Te venceré, descansaré en el onsen, iré a un salón de belleza,[wvl][hfwww layer=2] compraré un traje en Blue Mountain e iré a ver a Aoi!\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "45635",
+      "original": "\"My plan is perfect! I bet even you could never have made such a perfect schedule when you were the class president in high school!\"",
+      "traduccion": "\"¡Mi plan es perfecto! ¡Ni tú pudiste haber organizado un horario tan perfecto cuando eras representante de clase en la preparatoria!\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "45636",
+      "original": "\"...Heh. What a silly man. If it were me, I would have said that I'll buy some sweets to take back to Aoi.\"",
+      "traduccion": "\"...Je. Qué hombre tan necio. En tu lugar, habría dicho que compraría unos dulces para llevarle a Aoi.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "45637",
+      "original": "\"As always, you are only thinking of yourself.\"",
+      "traduccion": "\"Como siempre, solo piensas en ti mismo.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "45638",
+      "original": "\"Gah! [wm canskip=0][wvl canskip=false time=100][hffgchg2 chara=雁夜 face=焦り2 pos=left time=300 twno=2][hfwww layer=0]Th-that's not true! I've been thinking about that, too! I just need the funds to...\"",
+      "traduccion": "\"¡Argh! [wm canskip=0][wvl canskip=false time=100][hffgchg2 chara=雁夜 face=焦り2 pos=left time=300 twno=2][hfwww layer=0]¡E-eso no es verdad! ¡También lo había pensado! Solo necesito el dinero para...\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "45639",
+      "original": "\"High income is a man's worth, as well as his duty. You should restart your education from there.\"",
+      "traduccion": "\"Un buen sueldo determina lo que vale un hombre y es también su responsabilidad. Deberías volver a educarte desde ahí.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "45640",
+      "original": "\"Guagh![wm canskip=0][wvl canskip=false time=100][hffgchg2 chara=雁夜 face=怒2 pos=left time=300 twno=2][hfburstblood layer=0 ox=-120 oy=0][hfangry layer=0] D-Dammit, he always makes me look like a fool... Enough! Get him, Berserker!\"",
+      "traduccion": "\"¡Guaaj![wm canskip=0][wvl canskip=false time=100][hffgchg2 chara=雁夜 face=怒2 pos=left time=300 twno=2][hfburstblood layer=0 ox=-120 oy=0][hfangry layer=0] M-maldición, siempre me deja en ridículo... ¡Basta! ¡Atrápalo, Berserker!\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "45641",
+      "original": "\"We'll combine our wits and pull out his beard...[wvl canskip=false time=200][playstop time=3000][hffgchg2 chara=雁夜 face=焦り pos=left time=300 twno=1][hfsweat layer=0 ox=-120 oy=0] Berserker?\"",
+      "traduccion": "\"¡Juntaremos nuestras fuerzas y le arrancaremos la barba...![wvl canskip=false time=200][playstop time=3000][hffgchg2 chara=雁夜 face=焦り pos=left time=300 twno=1][hfsweat layer=0 ox=-120 oy=0] ¿Berserker?\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "45642",
+      "original": "\"Damn... Damn you... Damn you... DAMN YOU!\"",
+      "traduccion": "\"Maldito... Maldito seas... Maldito seas... ¡MALDITO SEAS!\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "45643",
+      "original": "\"Oh? I was wondering who this gloomy man is. If it isn't the mad dog.\"",
+      "traduccion": "\"¿Ah, sí? Me preguntaba quién era ese hombre tan sombrío. Pero si es el perro rabioso.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "45644",
+      "original": "\"What is this dour suit for?[wvl][hfwww layer=1] You are a rabid dog with a collar, worse than a guard dog. You are no King of Knights. Why not go back to your bow-wow mode?\"",
+      "traduccion": "\"¿A qué viene ese traje tan lúgubre?[wvl][hfwww layer=1] Eres un perro rabioso con collar, peor que un perro guardián. No eres el Rey de los Caballeros. ¿Por qué no vuelves a hacer guau, guau?\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "45645",
+      "original": "\"WOOOOOORGH! I won't forgive you, King of Heroes![wvl][hfwww layer=0] I'll beat your insolent face in with my (lead pipe) sword!\"",
+      "traduccion": "\"¡UOOOOORGH! ¡No te perdonaré, Rey de los Héroes![wvl][hfwww layer=0] ¡Con mi espada (de tubo de plomo) te destrozaré esa cara de insolente!\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "45646",
+      "original": "\"What?[wvl canskip=false time=100] Whoa, wait. What are you foaming at the mouth for? Aren't we on the same side? How about an aerial battle, or an underwater battle? It could be fun.\"",
+      "traduccion": "\"¿Qué?[wvl canskip=false time=100] Un momento. ¿Por qué echas espuma por la boca? ¿No estamos del mismo lado? ¿Qué tal una batalla aérea o submarina? Podría ser divertido.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "45647",
+      "original": "\"Oh, I know. We share a common fetish: stalking Saber. If we work together, perhaps we might unearth some new proclivities.\"",
+      "traduccion": "\"Ah, ya sé. Tenemos una obsesión en común: acosar a Saber. Si unimos fuerzas, quizá descubramos otros gustos.\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "45648",
+      "original": "\"You're beyond help![wvl canskip=false time=200][hffgchg2 chara=ランスロット face=笑顔2 pos=left time=300 textclear=0][hfsigh layer=0] I like peeping on my king. I can't help it. Anyone would do the same.\"",
+      "traduccion": "\"¡No tienes remedio![wvl canskip=false time=200][hffgchg2 chara=ランスロット face=笑顔2 pos=left time=300 textclear=0][hfsigh layer=0] Me gusta espiar a mi rey. No puedo evitarlo. Cualquiera haría lo mismo.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "45650",
+      "original": "\"But I will never tolerate what you said last time![wvl][hfwww layer=0] What do you mean, you'll 'pluck her flowers' yourself? How dare you speak in such an indecent way to my pure and innocent king!?\"",
+      "traduccion": "\"¡Pero jamás toleraré lo que dijiste la última vez![wvl][hfwww layer=0] ¿Qué quieres decir con que tú mismo le «arrancarás las flores»? ¿¡Cómo te atreves a hablar de forma tan indecente de mi rey, pura e inocente!?\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "45651",
+      "original": "\"What if you turn my king into a bad girl!? You must die here, venomous snake!\"",
+      "traduccion": "\"¿¡Y si conviertes a mi rey en una chica mala!? ¡Aquí mismo morirás, serpiente venenosa!\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "45652",
+      "original": "\"Uh, wait. Just a second. You aren't here to humiliate Saber?\"",
+      "traduccion": "\"Eh, espera. Un segundo. ¿No viniste a humillar a Saber?\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "45653",
+      "original": "\"Of course not! Who would dare lay a hand on the king!?[wvl][hfwww layer=0] The king belongs to everyone! She is meant to stand alone among the group, as we all watch over her warmly!\"",
+      "traduccion": "\"¡Por supuesto que no! ¿¡Quién se atrevería a ponerle una mano encima al rey!?[wvl][hfwww layer=0] ¡El rey es de todos! ¡Debe mantenerse apartada en medio del grupo, mientras todos la observamos con afecto!\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "45654",
+      "original": "\"Saber... I never actually thought I'd feel sorry for you...\"",
+      "traduccion": "\"Saber... Nunca creí que llegaría a sentir lástima por ti...\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "45655",
+      "original": "\"Um, okay? [wvl canskip=false time=300][stoptrans][hffgchg2 chara=雁夜 face=怒 pos=left twno=1 time=300][hfwww layer=0]Anyway, now's our chance, Berserker! Stand back, Sakura. This is going to be a real fight!\"",
+      "traduccion": "\"Eh, ¿de acuerdo? [wvl canskip=false time=300][stoptrans][hffgchg2 chara=雁夜 face=怒 pos=left twno=1 time=300][hfwww layer=0]En fin, ¡es nuestra oportunidad, Berserker! Apártate, Sakura. ¡Esta vez vamos a pelear de verdad!\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "45656",
+      "original": "\"Sakura!? You brought your bloodline's invaluable successor to the battlefield!?\"",
+      "traduccion": "\"¿¡Sakura!? ¿¡Trajiste al campo de batalla a la valiosa sucesora de tu linaje!?\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "45657",
+      "original": "\"You don't have the right to criticize me, not after you abandoned Sakura![wvl][hfwww layer=0] And she's the strongest fighter we have!\"",
+      "traduccion": "\"¡No tienes derecho a criticarme después de abandonar a Sakura![wvl][hfwww layer=0] ¡Y, además, es nuestra combatiente más fuerte!\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "45658",
+      "original": "\"I see... I've changed my opinion, too. I'm taking Sakura back. I'll use my connections to send her to my distant relatives, the Edelfelts.\"",
+      "traduccion": "\"Ya veo... Yo también he cambiado de opinión. Recuperaré a Sakura. Usaré mis contactos para mandarla con unos parientes lejanos, los Edelfelt.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "45660",
+      "original": "\"Sakura...[wvl canskip=false time=300][hffgchg2 chara=雁夜 face=喜2 pos=left twno=1 time=300][hfsigh layer=0] Don't worry, I won't let that happen. I'm going to beat Tokiomi and give you your life back.\"",
+      "traduccion": "\"Sakura...[wvl canskip=false time=300][hffgchg2 chara=雁夜 face=喜2 pos=left twno=1 time=300][hfsigh layer=0] Tranquila, no lo permitiré. Venceré a Tokiomi y te devolveré tu vida.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "45661",
+      "original": "\"...You say you're doing this for Sakura. Then let me ask you one last question. Why are you seeking the Holy Grail Onsen? What wish will you save Sakura with?\"",
+      "traduccion": "\"...Dices que lo haces por Sakura. Entonces, déjame hacerte una última pregunta. ¿Por qué buscas el Onsen del Holy Grail? ¿Qué deseo pedirás para salvar a Sakura?\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "45662",
+      "original": "\"It's obvious[line len=2]I'll wish for Sakura's chest to be as big as Aoi's... No, she'll grow up to have an even better figure!\"",
+      "traduccion": "\"Es obvio:[line len=2] pediré que Sakura tenga el busto tan grande como el de Aoi... No, ¡que cuando crezca tenga una figura aún mejor!\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "45663",
+      "original": "\"...Mm!? You can do that!?\"",
+      "traduccion": "\"...¿¡Mmm!? ¿¡Se puede hacer eso!?\""
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "sha256_origen": "9932a3bbcdd2731fa581c3de06fa1d1ebe986c83ef95ca8e2a6c0215b044f38c",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0ohde4nho07m3t2q82a3blotqj.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "3109",
+      "original": "\"Heyyy Saber... Huh, is she out?\"[lr]",
+      "traduccion": "\"Oyeee, Saber... ¿Eh? ¿Salió?\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "3110",
+      "original": "That's weird... I followed Saber here from the living room, so she can't possibly be gone.",
+      "traduccion": "Qué raro... Vine detrás de Saber desde la sala, así que no puede haberse ido."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "3111",
+      "original": "\"Hm...?\"[lr]",
+      "traduccion": "\"¿Mmm...?\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "3112",
+      "original": "I listen with my hand at my chin, head cocked to one side. I think I just heard a voice from inside...",
+      "traduccion": "Escucho con la mano en la barbilla y la cabeza ladeada. Creo que acabo de oír una voz adentro..."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "3113",
+      "original": "\"...Hehehe.\"[rf][lr]",
+      "traduccion": "\"...Je, je, je.\"[rf][lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "3114",
+      "original": "I hear a quiet laugh through the sliding door.[lr]",
+      "traduccion": "Oigo una risita al otro lado de la puerta corrediza.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "3115",
+      "original": "\"Oh, you are here. I'm opening the door, Saber. Say something if you don't want me to.\"",
+      "traduccion": "\"Ah, sí estás ahí. Voy a abrir, Saber. Dime si prefieres que no.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "3116",
+      "original": "I open the door, and sure enough, she's there.[lr]",
+      "traduccion": "Abro la puerta y, efectivamente, ahí está.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "3117",
+      "original": "She's stretching, holding a toy she bought earlier. Her face looks more gentle than usual.[lr]",
+      "traduccion": "Estira los brazos con un juguete que compró hace poco entre las manos. Su expresión es más dulce de lo habitual.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "3118",
+      "original": "Saber's laughing at the stuffed animal. She must not have noticed my entrance yet.",
+      "traduccion": "Saber se ríe con el peluche. Todavía no se ha dado cuenta de que entré."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "3119",
+      "original": "\"Saber.\"",
+      "traduccion": "\"Saber.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "3121",
+      "original": "She really must not have noticed me. [movefg textoff=0 both=1 opacity=255 left=300 top=445 time=10 accel=0 storage=ぬいぐるみ(後)][chgfg time=100 pos=rc storage=セイバー私服09b(遠) textoff=0]When I say her name one more time, [movefg textoff=0 both=1 opacity=255 left=415 top=475 time=10 accel=0 storage=ぬいぐるみ(後)][chgfg time=100 pos=r storage=セイバー私服01e頬(遠) textoff=0]Saber looks extremely shocked [movefg both=1 textoff=0 opacity=255 left=530 top=465 time=10 accel=0 storage=ぬいぐるみ(後)][chgfg time=100 storage=セイバー私服04c頬(遠) textoff=0 left=600 top=140]and flies into a panic.",
+      "traduccion": "De verdad no debió de notar mi presencia. [movefg textoff=0 both=1 opacity=255 left=300 top=445 time=10 accel=0 storage=ぬいぐるみ(後)][chgfg time=100 pos=rc storage=セイバー私服09b(遠) textoff=0]Cuando vuelvo a decir su nombre, [movefg textoff=0 both=1 opacity=255 left=415 top=475 time=10 accel=0 storage=ぬいぐるみ(後)][chgfg time=100 pos=r storage=セイバー私服01e頬(遠) textoff=0]Saber se lleva un susto tremendo [movefg both=1 textoff=0 opacity=255 left=530 top=465 time=10 accel=0 storage=ぬいぐるみ(後)][chgfg time=100 storage=セイバー私服04c頬(遠) textoff=0 left=600 top=140]y entra en pánico."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "3122",
+      "original": "She looks wildly around, [se storage=se216.wav]crams the stuffed animal under her bed covers, exhales, and then turns to look at me.[lr]",
+      "traduccion": "Mira a todos lados, [se storage=se216.wav]esconde el peluche bajo las mantas, suelta el aire y luego se vuelve hacia mí.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "3123",
+      "original": "Now she's back to the usual Saber.",
+      "traduccion": "Ahora vuelve a ser la Saber de siempre."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "3124",
+      "original": "\"...Yes? Do you need something, Shirou?\"[lr]",
+      "traduccion": "\"...¿Sí? ¿Necesitas algo, Shirou?\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "3125",
+      "original": "\"Yeah, um... Actually, what were you doing?\"[lr]",
+      "traduccion": "\"Sí, eh... En realidad, ¿qué hacías?\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "3126",
+      "original": "\"Nothing in particular.\"",
+      "traduccion": "\"Nada en particular.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "3127",
+      "original": "She answers instantly.[lr]",
+      "traduccion": "Responde al instante.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "3128",
+      "original": "She obviously wasn't doing nothing, and she literally hid the toy right in front of me.[lr]",
+      "traduccion": "Es obvio que estaba haciendo algo. Acaba de esconder el juguete delante de mí.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "3129",
+      "original": "\"But[line len=2]\"",
+      "traduccion": "\"Pero[line len=2]\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "3130",
+      "original": "\"[font italic=true]What do you want, Shirou?[font italic=false] [cacheimage storage=セイバー私服02b(中)][wvl canskip=false time=200][chgfg time=200 storage=セイバー私服02b(中) textoff=0]Are you saying you just saw something?\"[lr]",
+      "traduccion": "\"[font italic=true]¿Qué quieres, Shirou?[font italic=false] [cacheimage storage=セイバー私服02b(中)][wvl canskip=false time=200][chgfg time=200 storage=セイバー私服02b(中) textoff=0]¿Estás diciendo que acabas de ver algo?\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "3131",
+      "original": "Saber's eyes have lost their calm and are saying, \"you didn't see anything strange at all, did you?\"",
+      "traduccion": "Los ojos de Saber han perdido la calma y parecen decir: \"No viste nada raro, ¿verdad?\"."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "3133",
+      "original": "Well.[lr]",
+      "traduccion": "Bueno.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "3134",
+      "original": "That just makes me want to tease her now, just a little bit.",
+      "traduccion": "Ahora me dan ganas de tomarle un poco el pelo."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "3135",
+      "original": "\"Oh, I didn't see anything. Certainly not you grinning while hugging a stuffed animal, [cacheimage storage=セイバー私服12g(中)][wvl][chgfg time=200 storage=セイバー私服12g(中) textoff=0]not the way you were moving it, and not the way you were talking to it like a toddler.\"[lr]",
+      "traduccion": "\"Oh, no vi nada. Ni que sonreías abrazada a un peluche, [cacheimage storage=セイバー私服12g(中)][wvl][chgfg time=200 storage=セイバー私服12g(中) textoff=0]ni cómo lo movías, ni cómo le hablabas como si fuera un niño pequeño.\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "3136",
+      "original": "\"Wha...\"",
+      "traduccion": "\"Qué...\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "3137",
+      "original": "\"Hey, it's all right. I won't tell everyone else that you're sleeping with a stuffed animal.\"[lr]",
+      "traduccion": "\"Oye, no pasa nada. No le diré a nadie que duermes con un peluche.\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "3138",
+      "original": "Of course, I haven't actually seen that for myself, but I seem to have been right on the mark.[lr]",
+      "traduccion": "En realidad, no la he visto hacerlo, pero parece que di en el clavo.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "3139",
+      "original": "Maybe I went too far. I'll give her a break.",
+      "traduccion": "Tal vez me pasé. Mejor la dejo tranquila."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "3140",
+      "original": "\"Uh, not that I think it's weird for someone to talk to a doll or stuffed animal. It shows they're a kind person. Sometimes it pays to understand how a child thinks.[lr]",
+      "traduccion": "\"Eh, tampoco me parece raro hablar con muñecos o peluches. Es señal de que tienes buen corazón. A veces ayuda entender cómo piensa un niño.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "3141",
+      "original": "Some adults collect dolls or even treat them like humans. It's a pretty bougie hobby, if you ask me[seloop time=1000 storage=se264.wav]... Uh, um...\"[lr]",
+      "traduccion": "Hay adultos que coleccionan muñecos o hasta los tratan como personas. Diría que es un pasatiempo bastante distinguido[seloop time=1000 storage=se264.wav]... Eh, esto...\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "3142",
+      "original": "There's a wind blowing in the room, for some reason.",
+      "traduccion": "Por alguna razón, se ha levantado viento dentro de la habitación."
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "3143",
+      "original": "\"Is that so, Shirou?\"[lr]",
+      "traduccion": "\"¿Ah, sí, Shirou?\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "3144",
+      "original": "Saber smiles thinly.[lr]",
+      "traduccion": "Saber esboza una sonrisa tensa.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "3145",
+      "original": "The wind seems to be coming from her.[lr]",
+      "traduccion": "El viento parece salir de ella.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "3146",
+      "original": "\"S-Saber...?\"",
+      "traduccion": "\"¿S-Saber...?\""
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "sha256_origen": "b7f456220ceba5f081c92406cac2ed72e55980ec865efe9a4e7ff34b1fd45a71",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/565gmufloh8uooli1empehhrql.epk",
+  "entradas": [
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "13556",
+      "original": "\"Do girls shoot goals like that?\"[lr]",
+      "traduccion": "\"¿Las chicas marcan goles así?\"[lr]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "13557",
+      "original": "\"Mrgh. Then, I shall kick seriously.\"[lr]",
+      "traduccion": "\"Mmm. Entonces tiraré en serio.\"[lr]"
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "13558",
+      "original": "\"Guh, you weren't serious before?\"",
+      "traduccion": "\"Uf, ¿antes no ibas en serio?\""
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "13559",
+      "original": "\"I was about to bump into others, so I was going easy on you all.\"[lr]",
+      "traduccion": "\"Estuve a punto de chocar con los demás, así que no quise emplearme a fondo.\"[lr]"
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "13561",
+      "original": "The children look dubious.",
+      "traduccion": "Los niños ponen cara de no creérselo."
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "13562",
+      "original": "They're starting to whisper face-to-face, leaving Saber out of the circle.[lr]",
+      "traduccion": "Empiezan a cuchichear en corro y dejan fuera a Saber.[lr]"
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "13563",
+      "original": "That especially energetic boy is loudly saying things like,[wvs] [say storage=cty0209_ger_0160 name=ゲロス]\"Are you serious!?\" [wvs][say storage=cty0209_ger_0170 name=ゲロス]\"I won't do it!\" or [wvs][say storage=cty0209_ger_0180 name=ゲロス]\"Fine! Yeah, I'm the one that's always wrong!\" What a fun guy.[lr]",
+      "traduccion": "El chico más enérgico dice en voz bien alta cosas como[wvs] [say storage=cty0209_ger_0160 name=ゲロス]\"¡¿Hablas en serio?!\" [wvs][say storage=cty0209_ger_0170 name=ゲロス]\"¡No lo voy a hacer!\" o [wvs][say storage=cty0209_ger_0180 name=ゲロス]\"¡Está bien! ¡Sí, yo siempre soy el que se equivoca!\". Qué chico tan divertido.[lr]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "13564",
+      "original": "The circle unravels, and they face Saber again.",
+      "traduccion": "El corro se deshace y se vuelven hacia Saber."
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "13565",
+      "original": "\"Okay then, Miss. Let's fight from the beginning again! How about that!?\"[lr]",
+      "traduccion": "\"¡Muy bien, señorita! ¡Vamos a empezar el partido desde cero! ¡¿Qué tal?!\"[lr]"
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "13566",
+      "original": "\"It is a match. Very well. I shall accept the challenge. [wvl][move textoff=0 time=120 path=(211,35,255)(211,64,255)(211,35,255)(211,64,255)(211,35,255)(211,64,255) storage=寸劇_セイバー02a(通常_中央) accel=0]I cannot be satisfied with only one mistake after another. More than anything, I cannot enjoy my dinner like this.[wm canskip=0][lr]",
+      "traduccion": "\"Será una revancha. Muy bien, acepto el desafío. [wvl][move textoff=0 time=120 path=(211,35,255)(211,64,255)(211,35,255)(211,64,255)(211,35,255)(211,64,255) storage=寸劇_セイバー02a(通常_中央) accel=0]No puedo quedar satisfecha si solo cometo un error tras otro. Y, sobre todo, así no voy a disfrutar de la cena.[wm canskip=0][lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "13567",
+      "original": "I also felt as though you all had not been going all out yet.\"",
+      "traduccion": "También tenía la impresión de que todavía no estaban dando todo de sí.\""
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "13568",
+      "original": "There it is.[lr]",
+      "traduccion": "Ya está.[lr]"
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "13569",
+      "original": "Saber's specialty[line len=3]and also her biggest weakness: her competitive nature!",
+      "traduccion": "La especialidad de Saber[line len=3]y también su mayor debilidad: ¡lo competitiva que es!"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "13570",
+      "original": "The kids are really pale now.[lr]",
+      "traduccion": "Ahora sí que los niños están pálidos.[lr]"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "13571",
+      "original": "They had been dealing with quite the opponent despite her being a beginner.[lr]",
+      "traduccion": "Aunque era una principiante, se las habían visto con una rival formidable.[lr]"
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "13572",
+      "original": "As expected of the monstrous King of Beasts. Even if her opponents are immature little kids, she doesn't go easy on them at all.",
+      "traduccion": "Como cabía esperar de la monstruosa King of Beasts. Aunque sus rivales sean unos niños, no les da tregua."
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "13573",
+      "original": "And so, the rock paper scissors that will determine the boys' life or death starts.[lr]",
+      "traduccion": "Y así empieza el piedra, papel o tijera que decidirá la vida o la muerte de los chicos.[lr]"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "13574",
+      "original": "Screams echo across the field, and friends and foes are decided. As both armies distance themselves, Saber looks wonderingly.",
+      "traduccion": "Los gritos resuenan por toda la cancha y quedan decididos los dos bandos. Los ejércitos se separan y Saber los mira extrañada."
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "13575",
+      "original": "\"The number of people are different from before. There are five people over there. Are there only four people on my team including myself?\"[lr]",
+      "traduccion": "\"No somos tantos como antes. Allí hay cinco. ¿En mi equipo solo somos cuatro, contándome a mí?\"[lr]"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "13576",
+      "original": "\"It's a handicap.\"[lr]",
+      "traduccion": "\"Es para compensar.\"[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "13577",
+      "original": "\"You're worth two people, Miss. That's why it's five versus five.\"[lr]",
+      "traduccion": "\"Tú vales por dos, señorita. Así son cinco contra cinco.\"[lr]"
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "13578",
+      "original": "\"No it's not. It's the same whether you're here or not, Vomit.\"[lr]",
+      "traduccion": "\"No era por eso. Con Vómito o sin él da igual.\"[lr]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "13579",
+      "original": "\"...Shut up.\"",
+      "traduccion": "\"...Cállate.\""
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "13580",
+      "original": "Before they start the game, the children choose who will go buy drinks and express their desires. Saber's conversation continues next to them.",
+      "traduccion": "Antes del partido, los niños deciden a quién le toca ir por las bebidas y empiezan a pedir. Al lado, Saber sigue conversando."
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "13581",
+      "original": "\"Even so, I am a beginner...[lr]",
+      "traduccion": "\"Aun así, soy principiante...[lr]"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "13582",
+      "original": "But Vomit, I am glad that you are on my te[line len=3]\"[lr]",
+      "traduccion": "Pero, Vómito, me alegra que estés en mi equi[line len=3]\"[lr]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "13583",
+      "original": "\"Don't call me Vomit!\"[lr]",
+      "traduccion": "\"¡No me digas Vómito!\"[lr]"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "13584",
+      "original": "His voice echoes an exceptional amount, and the children go silent for a moment.[lr]",
+      "traduccion": "Su voz retumba por encima de todo y los niños se callan un instante.[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "13585",
+      "original": "But, the different drinks that are mentioned drowns out the silence.",
+      "traduccion": "Pero enseguida rompen el silencio con más pedidos."
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "13586",
+      "original": "\"Gola.\"[wvs canskip=0 time=400][say storage=cty0209_bya_0090 name=少年Ａ]\"I want a pudding shake!\"[wvs canskip=0 time=400][say storage=cty0209_byb_0050 name=少年Ｂ]\"Me too.\"[br][wvs canskip=0 time=600][say storage=cty0209_ger_0220 name=ゲロス]\"Are you serious!?\"[br][wvs canskip=0 time=400][say storage=cty0209_meg_0080 name=メガネ]\"Bean sprouts candy.\"[wvs][say storage=cty0209_byc_0000 name=少年Ｃ]\"A hot Doctol Pepper.\"[br][wvs canskip=0 time=400][say storage=cty0209_byd_0000 name=少年Ｄ]\"Chili Pepper noodles.\"[wvs][say storage=cty0209_bye_0000 name=少年Ｅ]\"Taheebo tea.\"[say storage=cty0209_byf_0000 name=少年Ｆ]\"Root beer.\"[br][wvs canskip=0 time=600][move textoff=0 time=120 path=(268,266,255)(274,293,0)(269,265,255)(275,295,0)(268,266,255)(273,298,0)(267,271,255) storage=120_寸劇歓声01 accel=0][say storage=cty0209_ger_0230 name=ゲロス]\"Fine! I'll go look for them! You better drink them!\"[wvs canskip=0 time=400][br][say storage=cty0209_sav_0420 name=セイバー]\"I would like some tea please. In a bottle if possible.\"[br][wvs][say storage=cty0209_ger_0240 name=ゲロス]\"I can't hold everything! Someone else come with me!\"",
+      "traduccion": "\"Gola.\"[wvs canskip=0 time=400][say storage=cty0209_bya_0090 name=少年Ａ]\"¡Quiero un batido de pudín!\"[wvs canskip=0 time=400][say storage=cty0209_byb_0050 name=少年Ｂ]\"Yo también.\"[br][wvs canskip=0 time=600][say storage=cty0209_ger_0220 name=ゲロス]\"¡¿En serio?!\"[br][wvs canskip=0 time=400][say storage=cty0209_meg_0080 name=メガネ]\"Dulces de brotes de frijol.\"[wvs][say storage=cty0209_byc_0000 name=少年Ｃ]\"Un Doctol Pepper caliente.\"[br][wvs canskip=0 time=400][say storage=cty0209_byd_0000 name=少年Ｄ]\"Fideos Chili Pepper.\"[wvs][say storage=cty0209_bye_0000 name=少年Ｅ]\"Té de Taheebo.\"[say storage=cty0209_byf_0000 name=少年Ｆ]\"Cerveza de raíz.\"[br][wvs canskip=0 time=600][move textoff=0 time=120 path=(268,266,255)(274,293,0)(269,265,255)(275,295,0)(268,266,255)(273,298,0)(267,271,255) storage=120_寸劇歓声01 accel=0][say storage=cty0209_ger_0230 name=ゲロス]\"¡Está bien! ¡Iré a buscarlas! ¡Más les vale tomárselas!\"[wvs canskip=0 time=400][br][say storage=cty0209_sav_0420 name=セイバー]\"Para mí, té, por favor. En botella, si se puede.\"[br][wvs][say storage=cty0209_ger_0240 name=ゲロス]\"¡No puedo cargar con todo! ¡Que venga alguien conmigo!\""
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "13587",
+      "original": "The boys who hold the drinks in their hands stretch their legs on the grass and take a short break.[lr]",
+      "traduccion": "Con las bebidas en la mano, los chicos estiran las piernas sobre el césped y se toman un descanso.[lr]"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "13588",
+      "original": "Saber sits straight next to the boys who sit cross-legged.[lr]",
+      "traduccion": "Saber se sienta con la espalda recta al lado de los chicos, que tienen las piernas cruzadas.[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "13589",
+      "original": "[line len=3]She seems to be looking around.[lr]",
+      "traduccion": "[line len=3]Parece mirar a su alrededor.[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "13590",
+      "original": "Unlike usual, it looks like she noticed that she's not wearing a skirt. [rep fliplr=0 tops=57,119,52,114 storages=寸劇_セイバー04a(通常_中央),寸劇_絆創膏少年04a(通常_左),寸劇_茶髪少年01a(通常_中央),寸劇_眼鏡少年01a(通常_右) time=300 flipud=0 lefts=114,-18,268,433 bg=fd16ex_サッカー寸劇c2 indexes=1000,2000,3000,4000]She looks around carefully and nervously tries sitting cross-legged.",
+      "traduccion": "Parece que se ha dado cuenta de que, por una vez, no lleva falda. [rep fliplr=0 tops=57,119,52,114 storages=寸劇_セイバー04a(通常_中央),寸劇_絆創膏少年04a(通常_左),寸劇_茶髪少年01a(通常_中央),寸劇_眼鏡少年01a(通常_右) time=300 flipud=0 lefts=114,-18,268,433 bg=fd16ex_サッカー寸劇c2 indexes=1000,2000,3000,4000]Mira a todos lados con cuidado y prueba, nerviosa, a sentarse con las piernas cruzadas."
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "13591",
+      "original": "...I wonder what's up with that satisfied expression.[lr]",
+      "traduccion": "...¿A qué viene esa cara de satisfacción?[lr]"
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "13592",
+      "original": "I pull my head into the shadow of the tree and feel a slight sense of loss.[lr]",
+      "traduccion": "Me escondo un poco más en la sombra del árbol y siento que me he perdido algo.[lr]"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "13593",
+      "original": "[line len=3]Just kidding, I was desperately trying to hold back my laughter.",
+      "traduccion": "[line len=3]Es broma. Me estaba esforzando por no reírme."
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "13594",
+      "original": "Saber talks to the boy energetically.[lr]",
+      "traduccion": "Saber le habla al chico con entusiasmo.[lr]"
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "13595",
+      "original": "\"It seems like that was not a good nickname from earlier. I apologize for calling you that so familiarly.[lr]",
+      "traduccion": "\"Parece que el apodo de antes no era precisamente amable. Te pido disculpas por llamarte así con tanta confianza.[lr]"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "13596",
+      "original": "...However, are you okay as things stand?\"[lr]",
+      "traduccion": "...Pero ¿estás bien tal como están las cosas?\"[lr]"
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "13597",
+      "original": "\"I'm not mad or anything. Sorry for raising my voice.\"",
+      "traduccion": "\"No estoy enojado ni nada de eso. Perdón por gritar.\""
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "13598",
+      "original": "Another boy lays flat on his stomach on the grass.[lr]",
+      "traduccion": "Otro chico se acuesta boca abajo en el césped.[lr]"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "13599",
+      "original": "\"This guy is good at being a goalie since he's not afraid of the ball.\"[lr]",
+      "traduccion": "\"Se le da bien ser portero porque no le tiene miedo al balón.\"[lr]"
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "13600",
+      "original": "\"That is wonderful.\"[lr]",
+      "traduccion": "\"Eso es maravilloso.\"[lr]"
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "13601",
+      "original": "\"I want to shoot goals! As a forward!\"[lr]",
+      "traduccion": "\"¡Yo quiero marcar goles! ¡Jugar de delantero!\"[lr]"
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "13602",
+      "original": "\"You haven't gotten a single point though.\"[lr]",
+      "traduccion": "\"Pero no has marcado ni uno.\"[lr]"
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "13603",
+      "original": "\"...Hrrk...\"",
+      "traduccion": "\"...Ghj...\""
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "13604",
+      "original": "\"So, when was it exactly? You took a shot straight to your stomach from this close. And then you yakked.\"[lr]",
+      "traduccion": "\"A ver, ¿cuándo fue? Te dieron un pelotazo directo al estómago desde así de cerca. Y entonces devolviste todo.\"[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "13605",
+      "original": "\"I see. So that is why you were called Vo[line len=2]that.\"[lr]",
+      "traduccion": "\"Entiendo. Así que por eso te llamaban Vó[line len=2]así.\"[lr]"
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "13606",
+      "original": "\"Yeah. That's it.\"[lr]",
+      "traduccion": "\"Sí, por eso.\"[lr]"
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "sha256_origen": "e47adc6bc529592ff2427c6b7ce40982547281dc7517206766590b52b1d8d3fb",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/17au5g7okoor9bhlu9asbaelie.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44727",
+      "original": "\"Hello, everyone. If this is our first time meeting, the pleasure is all mine. I'm Ayaka Sajyou.\"",
+      "traduccion": "\"Hola a todos. Si no nos conocemos, el gusto es mío. Soy Ayaka Sajyou.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44728",
+      "original": "\"To make a long story short, I'm a Master in the Holy Grail War.\"",
+      "traduccion": "\"En pocas palabras, soy una Master de la Holy Grail War.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44729",
+      "original": "\"My Master rank is seventh, the lowest. I'm weak[line len=2]the weakest, actually. To be frank, I'd like to drop out right now, but circumstances won't allow it.\"",
+      "traduccion": "\"Ocupo el séptimo puesto entre los Masters, el más bajo. Soy débil;[line len=2] la más débil, de hecho. La verdad, me retiraría ahora mismo, pero las circunstancias no me lo permiten.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "44730",
+      "original": "\"I also don't have any next of kin. My father died in the last Holy Grail War, and my big sister who was a Master last time...is another long story.\"",
+      "traduccion": "\"Tampoco me queda familia cercana. Mi padre murió en la última Holy Grail War y mi hermana mayor, que entonces era Master... Bueno, esa es otra historia.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "44731",
+      "original": "\"Ayaka.[wvl canskip=false time=150] You haven't checked your mail this morning, have you? I'll go bring it in for you. Let's have tea after you eat, as well.\"",
+      "traduccion": "\"Ayaka.[wvl canskip=false time=150] Todavía no revisaste el correo esta mañana, ¿verdad? Voy a traértelo. Tomemos té cuando acabes de comer.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "44732",
+      "original": "\"He's Saber, the very first Servant I summoned and made a pact with.\"",
+      "traduccion": "\"Es Saber, el primer Servant que invoqué y con el que hice un pacto.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "44733",
+      "original": "\"He's the perfect Prince Charming every girl dreams of, and he makes me feel awkward because he's just too perfect.\"",
+      "traduccion": "\"Es el príncipe azul perfecto con el que sueña cualquier chica, y me incomoda precisamente porque es demasiado perfecto.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "44734",
+      "original": "\"He's also a little airheaded.\"",
+      "traduccion": "\"También es un poco despistado.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "44735",
+      "original": "\"Sup, morning. Ooh, there's extra ham in the fridge. Add some thin-cut bread and eggs...and you've got yourself a breakfast.\"",
+      "traduccion": "\"Qué tal, buenos días. Oooh, hay jamón de sobra en el refrigerador. Agrégale pan cortado fino y unos huevos... y ya tienes desayuno.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "44736",
+      "original": "\"That's Lancer. We used to be enemies, but now he stays over at my house. He's a barbarian who raids my refrigerator.\"",
+      "traduccion": "\"Ese es Lancer. Antes éramos enemigos, pero ahora se queda en mi casa. Es un bárbaro que saquea mi refrigerador.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "44737",
+      "original": "\"He's almost a squatter, but since he's helped me out of several sticky situations, I at least owe him that much. Life's all about give and take, right?\"",
+      "traduccion": "\"Es casi un ocupante más, pero como me ha sacado de varios aprietos, al menos le debo eso. La vida es dar y recibir, ¿verdad?\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "44738",
+      "original": "\"...And, well, if you look past his rough edges, he's the most understanding of the bunch.\"",
+      "traduccion": "\"...Y, bueno, si haces a un lado sus asperezas, es el más comprensivo de todos.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "44739",
+      "original": "\"Why so glum in the morning, lass? Are you nitpicking yourself again? Try not to be too hard on yourself, all right?\"",
+      "traduccion": "\"¿Por qué tan apagada de mañana, muchacha? ¿Otra vez buscándote defectos? Intenta no ser tan dura contigo misma, ¿sí?\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "44740",
+      "original": "\"The last person I want to hear that from is our fridge bandit. Leave me alone. [wvl canskip=false time=200][hffgchg2 chara=綾香 face=楽2 pos=right time=400 twno=1]...Are you off today, Lancer?\"",
+      "traduccion": "\"La última persona de la que quiero oír eso es el bandido de nuestro refrigerador. Déjame en paz. [wvl canskip=false time=200][hffgchg2 chara=綾香 face=楽2 pos=right time=400 twno=1]...¿Tienes el día libre, Lancer?\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "44741",
+      "original": "\"Yeah, I'm free all day. I thought I'd either do some gardening at your house, or play with the dogs.\"",
+      "traduccion": "\"Sí, tengo todo el día libre. Pensaba cuidar el jardín de tu casa o jugar con los perros.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "44742",
+      "original": "\"I'm sorry to say that gardening is my job. We don't need you to do that. Why don't you go back to your own house, Lancer?\"",
+      "traduccion": "\"Lamento decirte que el jardín es asunto mío. No necesitamos que lo hagas. ¿Por qué no vuelves a tu propia casa, Lancer?\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "44743",
+      "original": "\"I've always been a freelancer. The lass asked me to be her bodyguard, and I intend to do my job.\"",
+      "traduccion": "\"Siempre he trabajado por mi cuenta. La muchacha me pidió que fuera su guardaespaldas y pienso cumplir con mi trabajo.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "44744",
+      "original": "\"There's still a few scoundrels out there. [wvl][hfwww layer=0]Like a certain wolf who dresses up like a prince.\"",
+      "traduccion": "\"Todavía quedan unos cuantos sinvergüenzas sueltos. [wvl][hfwww layer=0]Como cierto lobo que se viste de príncipe.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "44745",
+      "original": "\"Well, look at a feral dog calling someone a wolf. I'm not sure if I should feel honored or insulted. [wvl canskip=false time=200][hffgchg2 chara=セイバーprt face=笑顔 pos=right time=300 twno=1][hfsigh layer=1]What do you think, Ayaka?\"",
+      "traduccion": "\"Mira nada más, un perro salvaje llamando lobo a otro. No sé si sentirme honrado u ofendido. [wvl canskip=false time=200][hffgchg2 chara=セイバーprt face=笑顔 pos=right time=300 twno=1][hfsigh layer=1]¿Qué piensas tú, Ayaka?\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "44746",
+      "original": "\"I don't care. [wvl canskip=false time=200][hffgchg2 chara=綾香 face=楽4 pos=left time=400 twno=1]Anyway, what are the envelopes for? I see two of them.\"",
+      "traduccion": "\"Me da igual. [wvl canskip=false time=200][hffgchg2 chara=綾香 face=楽4 pos=left time=400 twno=1]En fin, ¿para qué son esos sobres? Veo dos.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "44747",
+      "original": "\"They seem to have arrived this morning. Here you go.\"",
+      "traduccion": "\"Parece que llegaron esta mañana. Aquí tienes.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "44748",
+      "original": "\"Um...\"",
+      "traduccion": "\"Eh...\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "44749",
+      "original": "\"'Have you heard of the onsen that grants any wish? Visit the greatest and oldest hot spot in Fuyuki...'\"",
+      "traduccion": "\"«¿Has oído hablar del onsen que concede cualquier deseo? Visita las aguas termales más grandes y antiguas de Fuyuki...»\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "44750",
+      "original": "\"'But only the first visiting group's wish will come true. Be prepared should you visit us,' [wvl canskip=false time=300][hffgchg2 chara=綾香 face=照れ2 pos=left time=400 twno=1]it says. What is this, a prank?\"",
+      "traduccion": "\"«Pero solo se cumplirá el deseo del primer grupo que nos visite. Si viene, que venga preparado», [wvl canskip=false time=300][hffgchg2 chara=綾香 face=照れ2 pos=left time=400 twno=1]dice. ¿Qué es esto, una broma?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "44751",
+      "original": "\"...Wow. An invitation to another Holy Grail War? Do you hold these things all over the place?\"",
+      "traduccion": "\"...Vaya. ¿Una invitación a otra Holy Grail War? ¿Acaso hacen estas cosas en todas partes?\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "44752",
+      "original": "\"I'd assume it operates under different rules. Here's the other envelope, Ayaka.\"",
+      "traduccion": "\"Supongo que se rige por otras reglas. Aquí está el otro sobre, Ayaka.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "44753",
+      "original": "\"This one's a note, and...a single Shinkansen ticket?\"",
+      "traduccion": "\"En este hay una nota y... ¿un solo boleto de Shinkansen?\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "44754",
+      "original": "\"Um, 'I'll be waiting for you at Fuyuki's Holy Grail Onsen[heart]'[wvl][hffg chara=綾香 face=哀 pos=left time=400 twno=1][hfsweat layer=0 ox=0 oy=0] ...They're totally making fun of us.\"",
+      "traduccion": "\"Eh... «Te esperaré en el Onsen del Holy Grail de Fuyuki[heart]».[wvl][hffg chara=綾香 face=哀 pos=left time=400 twno=1][hfsweat layer=0 ox=0 oy=0] ...Se están burlando de nosotros en nuestra cara.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "44755",
+      "original": "\"So the Fuyuki Holy Grail is a hot spring bath. Ours was a cauldron straight out of hell. They sound kind of similar.\"",
+      "traduccion": "\"Así que el Holy Grail de Fuyuki es un baño termal. El nuestro era un caldero salido del infierno. Suenan algo parecidos.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "44756",
+      "original": "\"An onsen, eh? That doesn't sound too bad. It's the lass's decision, though.\"",
+      "traduccion": "\"Un onsen, ¿eh? No suena nada mal. Aunque es decisión de la muchacha.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "44757",
+      "original": "\"What are you gonna do? They must be cautious if they went to the trouble of sending a letter. Are you going to join at the last minute?\"",
+      "traduccion": "\"¿Qué vas a hacer? Deben ser precavidos si se tomaron la molestia de mandar una carta. ¿Vas a sumarte a última hora?\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "44758",
+      "original": "\"That doesn't exactly fit into my life plans, but...\"",
+      "traduccion": "\"No encaja precisamente en mis planes de vida, pero...\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "44759",
+      "original": "(The invitation comes off as snide and irritating, somehow. But if it really grants wishes...)",
+      "traduccion": "(La invitación suena algo burlona e irritante. Pero si de verdad concede deseos...)"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "44760",
+      "original": "\"I've heard everything!\"",
+      "traduccion": "\"¡Lo he oído todo!\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "44761",
+      "original": "\"Archer!? How did you get in here!?\"",
+      "traduccion": "\"¿¡Archer!? ¿¡Cómo entraste!?\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "44762",
+      "original": "\"Through the window, of course! Don't sweat the details, Ayaka. It would spoil your lovely, flamingo-like profile.\"",
+      "traduccion": "\"¡Por la ventana, por supuesto! No te preocupes por los detalles, Ayaka. Arruinarías tu hermoso perfil de flamenco.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "44763",
+      "original": "\"...Is that your idea of a compliment, mate?\"",
+      "traduccion": "\"...¿Esa es tu idea de un cumplido, amigo?\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "44764",
+      "original": "\"...What are you doing here, Archer? As you can see, we're in the middle of breakfast. If you're here to request a duel, then knock on the front door in an hour.\"",
+      "traduccion": "\"...¿Qué haces aquí, Archer? Como ves, estamos desayunando. Si viniste a retarme a duelo, llama a la puerta principal dentro de una hora.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "44765",
+      "original": "\"Ha, fool! And you call yourselves peerless Heroic Spirits?\"",
+      "traduccion": "\"¡Ja, necio! ¿Y se hacen llamar Espíritus Heroicos sin igual?\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "44766",
+      "original": "\"I go wherever the battlefield is. I answer all challenges, crush my enemies, and plunder their riches...\"",
+      "traduccion": "\"Yo voy adonde esté la batalla. Acepto cualquier desafío, aplasto a mis enemigos y saqueo sus riquezas...\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "44767",
+      "original": "\"I don't know where or what this war is about, but it's only right for Heroic Spirits to fight for the Grail. [wvl][hfwww layer=1]How can I call myself a primeval Heroic Spirit[line len=2]no, a Holy Grail War Senpai if I don't take part!?\"",
+      "traduccion": "\"No sé de qué va esta guerra ni dónde se libra, pero los Espíritus Heroicos deben luchar por el Grial. [wvl][hfwww layer=1]¿Cómo llamarme Espíritu Heroico primordial[line len=2] o, mejor dicho, Holy Grail War Senpai, si no participo?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "44769",
+      "original": "\"...Hmph. You're as impulsive as ever. If you just want to fight, then go do it on your own. I won't let you put Ayaka at risk.\"",
+      "traduccion": "\"...Hum. Sigues tan impulsivo como siempre. Si solo quieres pelear, ve por tu cuenta. No permitiré que pongas en peligro a Ayaka.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "44771",
+      "original": "\"You're so overprotective. Girls these days aren't as frail as you think, Saber.\"",
+      "traduccion": "\"Eres demasiado protector. Las chicas de hoy no son tan frágiles como crees, Saber.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "44772",
+      "original": "\"Then what, are you here to invade a girl's home?\"",
+      "traduccion": "\"¿Y entonces qué? ¿Viniste a irrumpir en la casa de una chica?\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "44773",
+      "original": "\"I...I've never even considered doing anything so savage.\"",
+      "traduccion": "\"Yo... jamás se me ocurriría hacer algo tan salvaje.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "44774",
+      "original": "\"Okay, let's go, Saber. We're going to this Holy Grail Onsen. Get ready to leave.\"",
+      "traduccion": "\"Bien, vamos, Saber. Iremos a ese Onsen del Holy Grail. Prepárate para salir.\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "44775",
+      "original": "\"Ayaka!? [wvl canskip=false time=200][wm canskip=0][hffgchg2 chara=セイバーprt face=困惑 pos=left time=400 twno=1]...Haah. I suppose you've already made up your mind. Oh well. I'll accompany you, even if I think this is ill-advised.\"",
+      "traduccion": "\"¿¡Ayaka!? [wvl canskip=false time=200][wm canskip=0][hffgchg2 chara=セイバーprt face=困惑 pos=left time=400 twno=1]...Uf. Supongo que ya lo decidiste. En fin. Te acompañaré, aunque me parezca poco prudente.\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "44776",
+      "original": "\"Need a good spear, lass? I'll lend you mine.\"",
+      "traduccion": "\"¿Necesitas una buena lanza, muchacha? Te presto la mía.\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "44777",
+      "original": "\"Of course you're coming too, Lancer. Archer, too. All four of us are going to conquer Fuyuki.\"",
+      "traduccion": "\"Por supuesto que tú también vienes, Lancer. Tú también, Archer. Los cuatro vamos a conquistar Fuyuki.\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "44778",
+      "original": "\"Now that's what I like to hear. My princess knows when it's time to strike!\"",
+      "traduccion": "\"Eso es lo que me gusta oír. ¡Mi princesa sabe cuándo atacar!\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "44779",
+      "original": "\"We're leaving in 20 minutes. I'm going to go and gather bird feathers from the garden, so wait for me.\"",
+      "traduccion": "\"Salimos en veinte minutos. Voy a buscar plumas de ave en el jardín, así que espérenme.\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "44780",
+      "original": "\"Now you've gone and done it, Archer. You're always a terrible influence on Ayaka.\"",
+      "traduccion": "\"Ahora sí la hiciste, Archer. Siempre eres una pésima influencia para Ayaka.\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "44781",
+      "original": "\"Ayaka can be the judge of that. Your opinion doesn't count. [wvl canskip=false time=150][hffgchg2 chara=アーチャーprt face=喜 pos=center time=400 twno=1]More importantly...I have an idea. Hear me out.\"",
+      "traduccion": "\"Que lo decida Ayaka. Tu opinión no cuenta. [wvl canskip=false time=150][hffgchg2 chara=アーチャーprt face=喜 pos=center time=400 twno=1]Lo importante es que... tengo una idea. Escúchenme.\""
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "44782",
+      "original": "\"Hm?\"",
+      "traduccion": "\"¿Mmm?\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "44783",
+      "original": "\"Hm?\"",
+      "traduccion": "\"¿Mmm?\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "44784",
+      "original": "\"Onsen are the greatest leisure this country has. I hear they're getaways for lovers and married couples.\"",
+      "traduccion": "\"Los onsen son el mejor pasatiempo de este país. Dicen que son el lugar ideal para una escapada de enamorados o matrimonios.\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "44785",
+      "original": "\"So, how about this? The man with the greatest exploits on this expedition gets to stay in Ayaka's room.\"",
+      "traduccion": "\"Se me ocurre algo. El que haga más méritos en esta expedición podrá quedarse en la habitación de Ayaka.\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "44786",
+      "original": "\"Surely she won't object to a reward for fighting well. After the mind and body are softened by a hot bath, the atmosphere is ripe for romance.\"",
+      "traduccion": "\"Seguro que no se opone a premiar a quien pelee bien. Con el cuerpo y la mente relajados después de un baño caliente, el ambiente se presta para el romance.\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "44788",
+      "original": "\"Damn, mate. What's going on in that head of yours? Do you get dumped by women a lot?\"",
+      "traduccion": "\"Caray, amigo. ¿Qué te pasa por la cabeza? ¿Las mujeres te dejan a menudo?\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "44789",
+      "original": "\"It can't be avoided. Debauchery is a king's duty. I have an obligation to delight in fruit and flesh.\"",
+      "traduccion": "\"Es inevitable. El libertinaje es deber de un rey. Tengo la obligación de deleitarme con la fruta y la carne.\""
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "44790",
+      "original": "\"But my true affection is for a singular flower. I'm sick of base meat and sour drink.\"",
+      "traduccion": "\"Pero reservo mi verdadero afecto para una sola flor. Estoy harto de la carne vulgar y de las bebidas agrias.\""
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "44791",
+      "original": "\"What say you, Saber, Lancer? Will you make a knightly oath?\"",
+      "traduccion": "\"¿Qué dicen, Saber, Lancer? ¿Harán un juramento de caballeros?\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "44792",
+      "original": "\"I think we should keep this a secret from the lass.\"",
+      "traduccion": "\"Creo que deberíamos ocultárselo a la muchacha.\""
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "44793",
+      "original": "\"Very well, I accept. The most accomplished of us will share a room with Ayaka, yes?\"",
+      "traduccion": "\"Muy bien, acepto. El que más méritos haga compartirá cuarto con Ayaka, ¿sí?\""
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "44794",
+      "original": "\"You're up for this!?\"",
+      "traduccion": "\"¿¡Estás de acuerdo!?\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "44795",
+      "original": "\"Archer's proposal makes sense. Until today, I never imagined that I would think of this man as my friend.\"",
+      "traduccion": "\"La propuesta de Archer tiene sentido. Hasta hoy, jamás imaginé que consideraría a este hombre un amigo.\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "44796",
+      "original": "\"...Damn. Well, no use worrying now. [wvl canskip=false time=150][hffgchg2 chara=ランサーprt face=笑顔 pos=right time=300 twno=2][hfsigh layer=1]Count me in, too. I don't like having my food eaten right in front of me.\"",
+      "traduccion": "\"...Maldición. Bueno, ya no sirve de nada preocuparse. [wvl canskip=false time=150][hffgchg2 chara=ランサーprt face=笑顔 pos=right time=300 twno=2][hfsigh layer=1]Cuenten conmigo también. No me gusta que se coman mi plato delante de mí.\""
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "44797",
+      "original": "\"Hahaha, well said, hound! Then let us compete to be Ayaka's bedmate, fair and square!\"'",
+      "traduccion": "\"¡Ja, ja, ja, bien dicho, sabueso! ¡Entonces compitamos limpiamente por compartir la cama de Ayaka!\"'"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "44798",
+      "original": "\"Thanks for waiting. [wvl canskip=false time=150][hffgchg2 chara=綾香 face=楽2 pos=right time=400 twno=1]Huh? What are you three doing? Since when have you been so buddy-buddy?\"",
+      "traduccion": "\"Gracias por esperar. [wvl canskip=false time=150][hffgchg2 chara=綾香 face=楽2 pos=right time=400 twno=1]¿Eh? ¿Qué hacen los tres? ¿Desde cuándo se llevan tan bien?\""
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "44799",
+      "original": "\"O-oh, we were just having a quick meeting. Don't worry about it. I'll tell you once the war is over.\"",
+      "traduccion": "\"A-ah, solo teníamos una reunión rápida. No te preocupes. Te lo contaré cuando termine la guerra.\""
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "44800",
+      "original": "\"Okay... [wvl canskip=false time=300][hffgchg2 chara=綾香 face=喜2 pos=right time=400 twno=1][hfwww layer=1]Then let's go. I don't know anything about Fuyuki's Holy Grail War, but we'll show them how veterans do it!\"",
+      "traduccion": "\"Está bien... [wvl canskip=false time=300][hffgchg2 chara=綾香 face=喜2 pos=right time=400 twno=1][hfwww layer=1]Entonces vamos. No sé nada de la Holy Grail War de Fuyuki, ¡pero les mostraremos cómo lo hacen los veteranos!\""
+    }
+  ]
+}

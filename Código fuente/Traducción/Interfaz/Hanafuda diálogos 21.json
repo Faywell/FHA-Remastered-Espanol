@@ -1,0 +1,476 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 6137,
+      "columna": "string",
+      "id": "325692",
+      "original": "その先を断つ―――！",
+      "traduccion": "¡Cortaré tu futuro...!"
+    },
+    {
+      "linea": 6138,
+      "columna": "string",
+      "id": "325693",
+      "original": "めった刺しだよ、めった刺し！",
+      "traduccion": "¡Apuñala, apuñala sin parar!"
+    },
+    {
+      "linea": 6139,
+      "columna": "string",
+      "id": "325694",
+      "original": "行くぜ―――約束の刻限だ",
+      "traduccion": "Ahí voy. Llegó la hora acordada."
+    },
+    {
+      "linea": 6140,
+      "columna": "string",
+      "id": "325695",
+      "original": "うちの淑女、気が短いですよ？",
+      "traduccion": "Nuestra dama no tiene mucha paciencia, ¿sabes?"
+    },
+    {
+      "linea": 6141,
+      "columna": "string",
+      "id": "325696",
+      "original": "……………………",
+      "traduccion": "..."
+    },
+    {
+      "linea": 6142,
+      "columna": "string",
+      "id": "325697",
+      "original": "もしもーし寝オチですかー",
+      "traduccion": "Holaaa, ¿te quedaste dormido?"
+    },
+    {
+      "linea": 6143,
+      "columna": "string",
+      "id": "325698",
+      "original": "……待ち時間は落ち着きませんね……",
+      "traduccion": "...Me inquieta tener que esperar..."
+    },
+    {
+      "linea": 6144,
+      "columna": "string",
+      "id": "325699",
+      "original": "（意味無し）",
+      "traduccion": "(Sin sentido)."
+    },
+    {
+      "linea": 6145,
+      "columna": "string",
+      "id": "325700",
+      "original": "ナイス奥さん！",
+      "traduccion": "¡Bien hecho, señora!"
+    },
+    {
+      "linea": 6146,
+      "columna": "string",
+      "id": "325701",
+      "original": "いただきます",
+      "traduccion": "Me la llevo."
+    },
+    {
+      "linea": 6147,
+      "columna": "string",
+      "id": "325702",
+      "original": "このフダさえ押さえておけば……",
+      "traduccion": "Con tal de asegurar esta carta..."
+    },
+    {
+      "linea": 6148,
+      "columna": "string",
+      "id": "325703",
+      "original": "んー、あんま要らねえけどな",
+      "traduccion": "Mmm, tampoco la necesito tanto."
+    },
+    {
+      "linea": 6149,
+      "columna": "string",
+      "id": "325704",
+      "original": "派手なフダはガラじゃないんだが……",
+      "traduccion": "Las cartas vistosas no son lo mío..."
+    },
+    {
+      "linea": 6150,
+      "columna": "string",
+      "id": "325705",
+      "original": "イチかバチかだ、行くぞ……！",
+      "traduccion": "¡Todo o nada, allá vamos...!"
+    },
+    {
+      "linea": 6151,
+      "columna": "string",
+      "id": "325706",
+      "original": "ちょ、なに言ってんのこの人間博打！？",
+      "traduccion": "¡¿Eh, qué estás diciendo, apuesta con patas?!"
+    },
+    {
+      "linea": 6152,
+      "columna": "string",
+      "id": "325707",
+      "original": "人の芸風を……！",
+      "traduccion": "Imitar así el estilo de otro... ¡Tsk!"
+    },
+    {
+      "linea": 6153,
+      "columna": "string",
+      "id": "325708",
+      "original": "ズタズタだぜ、ズタズタ！",
+      "traduccion": "¡Hecho pedazos, pedacitos!"
+    },
+    {
+      "linea": 6154,
+      "columna": "string",
+      "id": "325709",
+      "original": "ああ―――たまんねえなあ、この痛み！",
+      "traduccion": "Ah... ¡Este dolor es irresistible!"
+    },
+    {
+      "linea": 6155,
+      "columna": "string",
+      "id": "325710",
+      "original": "あれ、あっちも鉄腕バゼットさん？",
+      "traduccion": "Eh, ¿ustedes también tienen una Bazett de brazo de hierro?"
+    },
+    {
+      "linea": 6156,
+      "columna": "string",
+      "id": "325711",
+      "original": "―――ふん",
+      "traduccion": "...Hum."
+    },
+    {
+      "linea": 6157,
+      "columna": "string",
+      "id": "325712",
+      "original": "よっ、エースキラー！",
+      "traduccion": "¡Eso, Ace Killer!"
+    },
+    {
+      "linea": 6158,
+      "columna": "string",
+      "id": "325713",
+      "original": "だ、誰が怪獣ですか、誰が！",
+      "traduccion": "¡¿A-a quién llamas monstruo gigante, eh?!"
+    },
+    {
+      "linea": 6159,
+      "columna": "string",
+      "id": "325714",
+      "original": "……だから、こういう、ところが……",
+      "traduccion": "...Conque este es el tipo de lugar..."
+    },
+    {
+      "linea": 6160,
+      "columna": "string",
+      "id": "325715",
+      "original": "マスター、弾幕薄いよ、なにやってんの！",
+      "traduccion": "¡Master, esa lluvia de proyectiles es demasiado floja! ¡¿Qué haces?!"
+    },
+    {
+      "linea": 6161,
+      "columna": "string",
+      "id": "325716",
+      "original": "私に宝具を遣うとは……！",
+      "traduccion": "¡¿Te atreves a usar un Noble Phantasm contra mí...?!"
+    },
+    {
+      "linea": 6162,
+      "columna": "string",
+      "id": "325717",
+      "original": "こんなものを隠し持っていただと！",
+      "traduccion": "¡¿Tenías algo así escondido?!"
+    },
+    {
+      "linea": 6163,
+      "columna": "string",
+      "id": "325718",
+      "original": "悪ふざけはそこまでだ！",
+      "traduccion": "¡Se acabaron las tonterías!"
+    },
+    {
+      "linea": 6164,
+      "columna": "string",
+      "id": "325719",
+      "original": "バカだろ、オマエ。",
+      "traduccion": "Eres idiota, ¿verdad?"
+    },
+    {
+      "linea": 6165,
+      "columna": "string",
+      "id": "325720",
+      "original": "ふむ、少し揉んでくれようか",
+      "traduccion": "Mmm, ¿me das un pequeño masaje?"
+    },
+    {
+      "linea": 6166,
+      "columna": "string",
+      "id": "325721",
+      "original": "……腰が痛むのぅ……",
+      "traduccion": "...Me duele la espalda baja..."
+    },
+    {
+      "linea": 6167,
+      "columna": "string",
+      "id": "325722",
+      "original": "仕事だ、始めよう",
+      "traduccion": "Tenemos trabajo. Empecemos."
+    },
+    {
+      "linea": 6168,
+      "columna": "string",
+      "id": "325723",
+      "original": "む？　朝食はまだじゃったかの",
+      "traduccion": "¿Mmm? ¿Todavía no he desayunado?"
+    },
+    {
+      "linea": 6169,
+      "columna": "string",
+      "id": "325724",
+      "original": "つい一秒前に召し上がりましたよ",
+      "traduccion": "Acaba de desayunar hace un segundo."
+    },
+    {
+      "linea": 6170,
+      "columna": "string",
+      "id": "325725",
+      "original": "ワシが出向くまでもなかったか",
+      "traduccion": "Parece que ni siquiera hacía falta que apareciera."
+    },
+    {
+      "linea": 6171,
+      "columna": "string",
+      "id": "325726",
+      "original": "ふむ、こんなところかの",
+      "traduccion": "Mmm, con eso basta."
+    },
+    {
+      "linea": 6172,
+      "columna": "string",
+      "id": "325727",
+      "original": "これで一役",
+      "traduccion": "Esto completa una combinación."
+    },
+    {
+      "linea": 6173,
+      "columna": "string",
+      "id": "325728",
+      "original": "……楽しいなあ……",
+      "traduccion": "...Qué divertido..."
+    },
+    {
+      "linea": 6174,
+      "columna": "string",
+      "id": "325729",
+      "original": "こういうの嫌いじゃなワシ！",
+      "traduccion": "¡Estas cosas sí que me gustan!"
+    },
+    {
+      "linea": 6175,
+      "columna": "string",
+      "id": "325730",
+      "original": "はいはい、片付けておきますよ",
+      "traduccion": "Sí, sí, ya lo recojo."
+    },
+    {
+      "linea": 6176,
+      "columna": "string",
+      "id": "325731",
+      "original": "呵々々……！",
+      "traduccion": "Je, je, je..."
+    },
+    {
+      "linea": 6177,
+      "columna": "string",
+      "id": "325732",
+      "original": "ジャスト☆ナゥじゃーー！",
+      "traduccion": "¡Just☆Now!"
+    },
+    {
+      "linea": 6178,
+      "columna": "string",
+      "id": "325733",
+      "original": "ほっ、これは中々",
+      "traduccion": "Oh, esto sí que está bien."
+    },
+    {
+      "linea": 6179,
+      "columna": "string",
+      "id": "325734",
+      "original": "とーれーまーしーたー！",
+      "traduccion": "¡Ya la tengo!"
+    },
+    {
+      "linea": 6180,
+      "columna": "string",
+      "id": "325735",
+      "original": "なんじゃ、ついとらんのう",
+      "traduccion": "Pero qué cosas, no hay suerte."
+    },
+    {
+      "linea": 6181,
+      "columna": "string",
+      "id": "325736",
+      "original": "カスばっかりじゃ",
+      "traduccion": "Puros Kasu."
+    },
+    {
+      "linea": 6182,
+      "columna": "string",
+      "id": "325737",
+      "original": "……………………",
+      "traduccion": "..."
+    },
+    {
+      "linea": 6183,
+      "columna": "string",
+      "id": "325738",
+      "original": "とーれーなーいーでーすーねー！",
+      "traduccion": "¡No-se-pue-den-to-mar!"
+    },
+    {
+      "linea": 6184,
+      "columna": "string",
+      "id": "325739",
+      "original": "うむ。オケラじゃな",
+      "traduccion": "Mmm, nos quedamos sin nada."
+    },
+    {
+      "linea": 6185,
+      "columna": "string",
+      "id": "325740",
+      "original": "……（あ、虫つながり！）",
+      "traduccion": "...(¡Ah, otro insecto!)"
+    },
+    {
+      "linea": 6186,
+      "columna": "string",
+      "id": "325741",
+      "original": "たわけめ、生ぬるいわ！",
+      "traduccion": "¡Insensato, qué ataque tan flojo!"
+    },
+    {
+      "linea": 6187,
+      "columna": "string",
+      "id": "325742",
+      "original": "仕方あるまい……",
+      "traduccion": "No podemos hacer nada..."
+    },
+    {
+      "linea": 6188,
+      "columna": "string",
+      "id": "325743",
+      "original": "勝負時をあやまったなアサシン！",
+      "traduccion": "¡Elegiste mal el momento, Assassin!"
+    },
+    {
+      "linea": 6189,
+      "columna": "string",
+      "id": "325744",
+      "original": "面目ない",
+      "traduccion": "Qué vergüenza."
+    },
+    {
+      "linea": 6190,
+      "columna": "string",
+      "id": "325745",
+      "original": "む、噛み合わなんだか……",
+      "traduccion": "Mmm, ¿nuestras jugadas no encajaron...?"
+    },
+    {
+      "linea": 6191,
+      "columna": "string",
+      "id": "325746",
+      "original": "なにやっとんのよアサシン！？",
+      "traduccion": "¡¿Qué estás haciendo, Assassin?!"
+    },
+    {
+      "linea": 6192,
+      "columna": "string",
+      "id": "325747",
+      "original": "すみません、寝てました",
+      "traduccion": "Perdón, me quedé dormido."
+    },
+    {
+      "linea": 6193,
+      "columna": "string",
+      "id": "325748",
+      "original": "呵々々……！",
+      "traduccion": "Je, je, je..."
+    },
+    {
+      "linea": 6194,
+      "columna": "string",
+      "id": "325749",
+      "original": "命はもらった―――！",
+      "traduccion": "¡Me quedo con tu vida...!"
+    },
+    {
+      "linea": 6195,
+      "columna": "string",
+      "id": "325750",
+      "original": "ほ、珍しいこともあるものよ",
+      "traduccion": "Vaya, a veces ocurren cosas raras."
+    },
+    {
+      "linea": 6196,
+      "columna": "string",
+      "id": "325751",
+      "original": "夕食はオスシにしましょう",
+      "traduccion": "Cenemos sushi."
+    },
+    {
+      "linea": 6197,
+      "columna": "string",
+      "id": "325752",
+      "original": "まだまだ序の口よ",
+      "traduccion": "Esto apenas comienza."
+    },
+    {
+      "linea": 6198,
+      "columna": "string",
+      "id": "325753",
+      "original": "んー、これ幾らじゃったかのぅー",
+      "traduccion": "Mmm, ¿cuánto costaba esto...?"
+    },
+    {
+      "linea": 6199,
+      "columna": "string",
+      "id": "325754",
+      "original": "いい流れですな魔術師殿",
+      "traduccion": "Vamos bien, mago-dono."
+    },
+    {
+      "linea": 6200,
+      "columna": "string",
+      "id": "325755",
+      "original": "これは押さえておかなければ",
+      "traduccion": "Hay que asegurarse de tomar esta."
+    },
+    {
+      "linea": 6201,
+      "columna": "string",
+      "id": "325756",
+      "original": "青二才が……！",
+      "traduccion": "Mocoso imberbe... ¡Tsk!"
+    },
+    {
+      "linea": 6202,
+      "columna": "string",
+      "id": "325757",
+      "original": "え、それ持ってくのぅー！？",
+      "traduccion": "¡¿Eh, te vas a llevar esa?!"
+    },
+    {
+      "linea": 6203,
+      "columna": "string",
+      "id": "325758",
+      "original": "…………欲しかったのに",
+      "traduccion": "...Y yo que la quería."
+    }
+  ]
+}

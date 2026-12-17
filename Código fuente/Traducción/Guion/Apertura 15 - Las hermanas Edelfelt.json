@@ -1,0 +1,378 @@
+{
+  "sha256_origen": "f149d82a8f61925f8b62979bc8065a4ac1887bd65fa2bf752150057e838f648e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1fd3skee5d5kq6oqaqsi20bjh7.epk",
+  "entradas": [
+    {
+      "linea": 674,
+      "columna": "text",
+      "id": "26383",
+      "original": "\"I'm going to gauge the enemy's strength. You take the Servant.\"[wm canskip=0][lr]",
+      "traduccion": "\"Voy a medir las fuerzas del enemigo. Encárgate del Servant\".[wm canskip=0][lr]"
+    },
+    {
+      "linea": 675,
+      "columna": "text",
+      "id": "26384",
+      "original": "\"Sure thing.\"[lr]",
+      "traduccion": "\"Claro\".[lr]"
+    },
+    {
+      "linea": 676,
+      "columna": "text",
+      "id": "26385",
+      "original": "He runs at the girl's Servant without bothering to wait and watch.[wm canskip=0]",
+      "traduccion": "Sale corriendo hacia el Servant de la chica sin molestarse en esperar ni observar.[wm canskip=0]"
+    },
+    {
+      "linea": 677,
+      "columna": "text",
+      "id": "26386",
+      "original": "Two shadows clash.[lr]",
+      "traduccion": "Las dos sombras chocan.[lr]"
+    },
+    {
+      "linea": 678,
+      "columna": "text",
+      "id": "26387",
+      "original": "I slip by them, rushing the defenseless Master.",
+      "traduccion": "Me deslizo entre ellas y me abalanzo sobre la Master indefensa."
+    },
+    {
+      "linea": 679,
+      "columna": "text",
+      "id": "26388",
+      "original": "\"Ha! You really are a country bumpkin without a name to give! [cacheimage storage=14風圧][wvl][se storage=se120.wav][movefg textoff=0 opacity=170 left=0 top=0 time=1000 accel=0 storage=14風圧]Very well, consider yourself honored for falling into the hands of an Edelfelt!\"[wdash canskip=0][lr]",
+      "traduccion": "\"¡Ja! ¡De verdad eres una pueblerina sin nombre que ofrecer! [cacheimage storage=14風圧][wvl][se storage=se120.wav][movefg textoff=0 opacity=170 left=0 top=0 time=1000 accel=0 storage=14風圧]Muy bien, considérate honrada de caer en manos de una Edelfelt\".[wdash canskip=0][lr]"
+    },
+    {
+      "linea": 680,
+      "columna": "text",
+      "id": "26389",
+      "original": "The Gandr Shot she fires feels as if it came from a gun.[lr]",
+      "traduccion": "El Gandr Shot que dispara parece salido de un arma de fuego.[lr]"
+    },
+    {
+      "linea": 681,
+      "columna": "text",
+      "id": "26390",
+      "original": "It's a single-action spell that doesn't let me close in.[lr]",
+      "traduccion": "Es un hechizo de una sola acción que me impide acercarme.[lr]"
+    },
+    {
+      "linea": 682,
+      "columna": "text",
+      "id": "26391",
+      "original": "The girl is literally a magical cannon. It's not a metaphor.",
+      "traduccion": "La chica es literalmente un cañón mágico."
+    },
+    {
+      "linea": 683,
+      "columna": "text",
+      "id": "26392",
+      "original": "   Edelfelt.[lr]",
+      "traduccion": "   Edelfelt.[lr]"
+    },
+    {
+      "linea": 684,
+      "columna": "text",
+      "id": "26393",
+      "original": "The famous Finnish family, the Jewel-Weighing Scales, who are known for producing Gandr users. Those Edelfelts...![lr]",
+      "traduccion": "La famosa familia finlandesa, la Jewel-Weighing Scales, conocida por sus usuarios del Gandr. ¡Esos Edelfelt...![lr]"
+    },
+    {
+      "linea": 685,
+      "columna": "text",
+      "id": "26394",
+      "original": "I've heard that the young head of the current generation is the pride of her clan. After seeing her skills, I can believe it!",
+      "traduccion": "Oí decir que la joven cabeza de la familia en esta generación es el orgullo del clan. Después de verla en acción, lo creo."
+    },
+    {
+      "linea": 686,
+      "columna": "text",
+      "id": "26395",
+      "original": "I can't defend against the curses striking my thighs.[lr]",
+      "traduccion": "No puedo defenderme de las maldiciones que me alcanzan los muslos.[lr]"
+    },
+    {
+      "linea": 687,
+      "columna": "text",
+      "id": "26396",
+      "original": "Without stopping, I use my left fist to parry the shots aimed at my upper body.[lr]",
+      "traduccion": "Sin detenerme, desvío con el puño izquierdo los disparos que van hacia la parte superior de mi cuerpo.[lr]"
+    },
+    {
+      "linea": 688,
+      "columna": "text",
+      "id": "26397",
+      "original": "\"Y-you're blocking my Gandr bare-handed!?\"[lr]",
+      "traduccion": "\"¡¿E-estás bloqueando mi Gandr con las manos desnudas?!\"[lr]"
+    },
+    {
+      "linea": 689,
+      "columna": "text",
+      "id": "26398",
+      "original": "I step in.[lr]",
+      "traduccion": "Entro en su guardia.[lr]"
+    },
+    {
+      "linea": 690,
+      "columna": "text",
+      "id": "26399",
+      "original": "My right fist, lowered to my chest level, shoots into the girl's flank for a liver shot.",
+      "traduccion": "Desde la altura de mi pecho, lanzo el puño derecho hacia su costado, directo al hígado."
+    },
+    {
+      "linea": 691,
+      "columna": "text",
+      "id": "26400",
+      "original": "\"Guh...!?\"[lr]",
+      "traduccion": "\"¡¿Agh...?!\"[lr]"
+    },
+    {
+      "linea": 692,
+      "columna": "text",
+      "id": "26401",
+      "original": "I'm sent flying.[lr]",
+      "traduccion": "Salgo disparada.[lr]"
+    },
+    {
+      "linea": 693,
+      "columna": "text",
+      "id": "26402",
+      "original": "Something appeared behind her and threw me back as soon as it blocked my body blow.",
+      "traduccion": "Algo apareció detrás de ella y me lanzó hacia atrás en cuanto bloqueó mi golpe."
+    },
+    {
+      "linea": 695,
+      "columna": "text",
+      "id": "26404",
+      "original": "A swordsman stands between us.[lr]",
+      "traduccion": "Un espadachín se interpone entre las dos.[lr]"
+    },
+    {
+      "linea": 696,
+      "columna": "text",
+      "id": "26405",
+      "original": "   A Servant.[lr]",
+      "traduccion": "   Un Servant.[lr]"
+    },
+    {
+      "linea": 697,
+      "columna": "text",
+      "id": "26406",
+      "original": "That's a Servant, without a doubt.[lr]",
+      "traduccion": "Es un Servant. No cabe duda.[lr]"
+    },
+    {
+      "linea": 698,
+      "columna": "text",
+      "id": "26407",
+      "original": "\"What? Then who's the other girl...\"[lr]",
+      "traduccion": "\"¿Qué? Entonces, ¿quién es la otra chica...?\"[lr]"
+    },
+    {
+      "linea": 699,
+      "columna": "text",
+      "id": "26408",
+      "original": "As soon as I turn to look, the match is decided.[stopmove][stopdash][wt canskip=0][current withback=false]",
+      "traduccion": "En cuanto me vuelvo a mirar, se decide el combate.[stopmove][stopdash][wt canskip=0][current withback=false]"
+    },
+    {
+      "linea": 700,
+      "columna": "text",
+      "id": "26409",
+      "original": "\"Please, Saber...!\"[lr]",
+      "traduccion": "\"¡Por favor, Saber...!\"[lr]"
+    },
+    {
+      "linea": 701,
+      "columna": "text",
+      "id": "26410",
+      "original": "Another girl shouts.[lr]",
+      "traduccion": "Grita otra chica.[lr]"
+    },
+    {
+      "linea": 702,
+      "columna": "text",
+      "id": "26411",
+      "original": "At the second girl's command, Saber defeats my Servant.[lr]",
+      "traduccion": "A la orden de la segunda chica, Saber derrota a mi Servant.[lr]"
+    },
+    {
+      "linea": 703,
+      "columna": "text",
+      "id": "26412",
+      "original": "...He's shockingly weak.[lr]",
+      "traduccion": "...Es sorprendentemente débil.[lr]"
+    },
+    {
+      "linea": 704,
+      "columna": "text",
+      "id": "26413",
+      "original": "In a flash of light, without even managing to get his daggers up, my Servant's head goes flying, and he vanishes.[wm canskip=0][wm canskip=0]",
+      "traduccion": "En un destello de luz, sin que mi Servant siquiera alcance a alzar las dagas, su cabeza sale volando y él se desvanece.[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 705,
+      "columna": "text",
+      "id": "26414",
+      "original": "\"Well, that was disappointing. Way to spoil the fun.[lr]",
+      "traduccion": "\"Bueno, qué decepción. Nos arruinaste la diversión.[lr]"
+    },
+    {
+      "linea": 706,
+      "columna": "text",
+      "id": "26415",
+      "original": "Clean this up, Saber. Let's go home and enjoy a hot cup of coffee.\"[lr]",
+      "traduccion": "Encárgate de esto, Saber. Volvamos a casa a tomar un café caliente\".[lr]"
+    },
+    {
+      "linea": 707,
+      "columna": "text",
+      "id": "26416",
+      "original": "The Saber Servant nods wordlessly.[wt canskip=0][current withback=false]",
+      "traduccion": "El Servant de clase Saber asiente sin decir una palabra.[wt canskip=0][current withback=false]"
+    },
+    {
+      "linea": 709,
+      "columna": "text",
+      "id": "26418",
+      "original": "Unable to fend off the bladed assault, I go down.[lr]",
+      "traduccion": "No puedo repeler los ataques de la espada y caigo.[lr]"
+    },
+    {
+      "linea": 710,
+      "columna": "text",
+      "id": "26419",
+      "original": "This is the Servant known as Saber.[lr]",
+      "traduccion": "Este es el Servant conocido como Saber.[lr]"
+    },
+    {
+      "linea": 711,
+      "columna": "text",
+      "id": "26420",
+      "original": "But what happened?[wm canskip=0][lr]",
+      "traduccion": "Pero ¿qué pasó?[wm canskip=0][lr]"
+    },
+    {
+      "linea": 712,
+      "columna": "text",
+      "id": "26421",
+      "original": "Each of the girls commanded a different Saber.",
+      "traduccion": "Cada chica daba órdenes a un Saber distinto."
+    },
+    {
+      "linea": 713,
+      "columna": "text",
+      "id": "26422",
+      "original": "\"You didn't do your homework.[lr]",
+      "traduccion": "\"No hiciste tu tarea.[lr]"
+    },
+    {
+      "linea": 714,
+      "columna": "text",
+      "id": "26423",
+      "original": "Haven't you ever heard that the Edelfelts are always led by sisters?\"[lr]",
+      "traduccion": "¿Nunca oíste que siempre hay dos hermanas al frente de los Edelfelt?\"[lr]"
+    },
+    {
+      "linea": 715,
+      "columna": "text",
+      "id": "26424",
+      "original": "Sisters[line len=2]so that's their bloodline's magical attribute.[lr]",
+      "traduccion": "Hermanas[line len=2]así que ese es el atributo mágico de su linaje.[lr]"
+    },
+    {
+      "linea": 716,
+      "columna": "text",
+      "id": "26425",
+      "original": "Mage society normally abhors the presence of two heirs, but the Scales are famous for this.[lr]",
+      "traduccion": "La sociedad de los magos suele rechazar que haya dos herederos, pero la familia de la Balanza es famosa por eso.[lr]"
+    },
+    {
+      "linea": 717,
+      "columna": "text",
+      "id": "26426",
+      "original": "Meaning...that both of them count as a single Master. Each sister summoned and commands a different aspect of the same Heroic Spirit...![wt canskip=0]",
+      "traduccion": "Eso significa... que las dos cuentan como un solo Master. ¡Cada hermana invocó y dirige un aspecto distinto del mismo Heroic Spirit...![wt canskip=0]"
+    },
+    {
+      "linea": 718,
+      "columna": "text",
+      "id": "26427",
+      "original": "\"One down. Know the glory of falling by our hands, as well as the shame of being the first to fall.[lr]",
+      "traduccion": "\"Una menos. Conoce la gloria de caer a nuestras manos y la vergüenza de ser la primera en caer.[lr]"
+    },
+    {
+      "linea": 719,
+      "columna": "text",
+      "id": "26428",
+      "original": "That leaves five more Masters.\"[wt canskip=0][lr]",
+      "traduccion": "Quedan cinco Masters\".[wt canskip=0][lr]"
+    },
+    {
+      "linea": 720,
+      "columna": "text",
+      "id": "26429",
+      "original": "The girl's voice resonates with the moon.[lr]",
+      "traduccion": "La voz de la chica resuena bajo la luna.[lr]"
+    },
+    {
+      "linea": 721,
+      "columna": "text",
+      "id": "26430",
+      "original": "Saber doesn't spare any emotion for me,[lr]",
+      "traduccion": "Saber no me dedica emoción alguna[lr]"
+    },
+    {
+      "linea": 722,
+      "columna": "text",
+      "id": "26431",
+      "original": "and silently plunges a sword into my chest.[wdash canskip=0][wdash canskip=0][current withback=false]",
+      "traduccion": "y me hunde la espada en el pecho sin decir palabra.[wdash canskip=0][wdash canskip=0][current withback=false]"
+    },
+    {
+      "linea": 723,
+      "columna": "text",
+      "id": "26432",
+      "original": "                             I black out.[lr]",
+      "traduccion": "                             Pierdo el conocimiento.[lr]"
+    },
+    {
+      "linea": 724,
+      "columna": "text",
+      "id": "26433",
+      "original": "                             The moon spins like a bleached skull.",
+      "traduccion": "                             La luna gira como un cráneo blanqueado."
+    },
+    {
+      "linea": 725,
+      "columna": "text",
+      "id": "26434",
+      "original": "                        Thus unfolds my Holy Grail War. [font color=0x9E0326]Once again...[rf][lr]",
+      "traduccion": "                        Así transcurre mi Holy Grail War. [font color=0x9E0326]Una vez más...[rf][lr]"
+    },
+    {
+      "linea": 726,
+      "columna": "text",
+      "id": "26435",
+      "original": "                        the curtain falls,[lr]",
+      "traduccion": "                        cae el telón,[lr]"
+    },
+    {
+      "linea": 727,
+      "columna": "text",
+      "id": "26436",
+      "original": "                        with no end to the story, and no conclusion in sight.[nolr][p]",
+      "traduccion": "                        sin que la historia llegue a su fin ni se vislumbre un desenlace.[nolr][p]"
+    },
+    {
+      "linea": 728,
+      "columna": "text",
+      "id": "926369",
+      "original": "\"A pleasure to meet you, rustic backwater mage.\"[r]",
+      "traduccion": "\"Es un placer conocerte, maga de pueblo\".[r]"
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "sha256_origen": "50f52d7304aa86c9291d5cd89fe01ed8a95135385af6b64dd8948b10bc77eeb9",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3ltttnfqcp5ur2k2b23smmcaql.epk",
+  "entradas": [
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "24807",
+      "original": "\"You want something more realistic? What do you think a ghost story is supposed to be?[lr]",
+      "traduccion": "\"¿Quieres algo más realista? ¿Cómo crees que debe ser una historia de fantasmas?[lr]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "24808",
+      "original": "Tall tales are Tohsaka's specialty. She'll tell you some good ones if you're patient.\"",
+      "traduccion": "Las historias disparatadas son la especialidad de Tohsaka. Si tienes paciencia, te contará alguna buena\"."
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "24809",
+      "original": "\"That won't happen. I don't know any stories that Miss Makidera would like.\"",
+      "traduccion": "\"Eso no va a pasar. No conozco ninguna historia que le pueda gustar a la señorita Makidera\"."
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "24810",
+      "original": "Rin Tohsaka answers elegantly.[lr]",
+      "traduccion": "Rin Tohsaka responde con elegancia.[lr]"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "24811",
+      "original": "She tends to act this way during group outings such as these.[chgfg opacity=0 textoff=0 time=100 storage=美綴私服01a(中)]",
+      "traduccion": "Suele actuar así en las salidas en grupo como esta.[chgfg opacity=0 textoff=0 time=100 storage=美綴私服01a(中)]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "24812",
+      "original": "\"Well, excuse me. What about you, Matou? One of the first years said that Captain Matou is really scary despite her looks.\"",
+      "traduccion": "\"Ay, disculpa. ¿Y tú, Matou? Alguien de primero me dijo que la capitana Matou da mucho miedo, aunque no lo parezca\"."
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "24813",
+      "original": "\"M-me!? [cacheimage storage=桜私服03e(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=桜私服03e(中)]I d-don't really like scary stories, though I don't mind hearing them...[lr]",
+      "traduccion": "\"¡¿Y-yo?! [cacheimage storage=桜私服03e(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=桜私服03e(中)]N-no me gustan mucho las historias de miedo, aunque no me molesta escucharlas...[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "24814",
+      "original": "By the way, who told you that?\"[lr]",
+      "traduccion": "Por cierto, ¿quién te lo dijo?\"[lr]"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "24815",
+      "original": "\"...Haah. You don't even realize that's the scary part of you, Sakura...\"",
+      "traduccion": "\"...Ay. Ni siquiera te das cuenta de que eso es lo que da miedo de ti, Sakura...\""
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "24816",
+      "original": "Rin murmurs.[lr]",
+      "traduccion": "Rin murmura.[lr]"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "24817",
+      "original": "Nobody else here knows that Rin Tohsaka and Sakura Matou are siblings.",
+      "traduccion": "Nadie más de los presentes sabe que Rin Tohsaka y Sakura Matou son hermanas."
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "24818",
+      "original": "\"It's fine to take a break, but we've only just started.[lr]",
+      "traduccion": "\"Podemos tomar un descanso, pero acabamos de empezar.[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "24819",
+      "original": "Will we keep going or not? I'm of a mind to call off this entire meeting if Makidera doesn't settle down.\"",
+      "traduccion": "¿Vamos a seguir? Si Makidera no se calma, me dan ganas de cancelar toda la reunión\"."
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "24820",
+      "original": "\"Yeah, wouldn't want to bother the sleeping monks. We'll continue if Makidera promises to stop shouting.\"[lr]",
+      "traduccion": "\"Sí, mejor no molestar a los monjes que duermen. Seguiremos si Makidera promete dejar de gritar\".[lr]"
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "24821",
+      "original": "\"I'm not [font italic=true]loud[font italic=false]. I was just expressing my disapproval at Mitsuzuri's lame story.\"[cacheimage storage=凛私服05b(中)][wvs][fg textoff=0 opacity=0 left=-324 index=4000 top=45 time=100 storage=凛私服05b(中)]",
+      "traduccion": "\"Yo no [font italic=true]grito[font italic=false]. Solo estaba expresando mi desaprobación por la pésima historia de Mitsuzuri\".[cacheimage storage=凛私服05b(中)][wvs][fg textoff=0 opacity=0 left=-324 index=4000 top=45 time=100 storage=凛私服05b(中)]"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "24822",
+      "original": "\"The problem is her criticism that comes afterward. Asking Miss Makidera to be patient is like telling her not to breathe. You might as well give up.[lr]",
+      "traduccion": "\"El problema son sus críticas cuando termina la historia. Pedirle paciencia a la señorita Makidera es como pedirle que deje de respirar. Mejor dense por vencidos.[lr]"
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "24823",
+      "original": "What do you think, Miss Makidera? Could you hold your breath?\"",
+      "traduccion": "¿Qué opina, señorita Makidera? ¿Podría aguantar la respiración?\""
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "24824",
+      "original": "\"I could. My next best sport after running is swimming.\"[lr]",
+      "traduccion": "\"Claro que sí. Después de correr, nadar es lo que mejor se me da\".[lr]"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "24825",
+      "original": "\"So you have it. Let's continue. Miss Saegusa is next, I think.\"",
+      "traduccion": "\"Ahí lo tienen. Sigamos. Si no me equivoco, ahora le toca a la señorita Saegusa\"."
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "24826",
+      "original": "\"R-right! Ah... But I've never told a scary story, um...\"[lr]",
+      "traduccion": "\"¡S-sí! Ah... Es que nunca he contado una historia de miedo, eh...\"[lr]"
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "24827",
+      "original": "\"It's okay, you don't have to try and scare us.[lr]",
+      "traduccion": "\"No pasa nada. No tienes que esforzarte por asustarnos.[lr]"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "24828",
+      "original": "Ayako was just being mean-spirited by dramatizing a true story. Miss Makidera got scared because she knows the actual story of Semina Apartments.\"",
+      "traduccion": "Ayako solo quiso ser cruel exagerando una historia real. La señorita Makidera se asustó porque conoce lo que pasó de verdad en el edificio Semina\"."
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "24829",
+      "original": "\"R-really?\"[lr]",
+      "traduccion": "\"¿D-de verdad?\"[lr]"
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "24830",
+      "original": "\"Mm-hm. The family suicide actually happened. About a month later, the person next door went missing, and they're still looking for them.\"",
+      "traduccion": "\"Ajá. Lo de las muertes de esa familia sí pasó. Alrededor de un mes después desapareció quien vivía al lado, y todavía lo buscan\"."
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "24831",
+      "original": "\"Stooop! Stop it right nooooww! [cacheimage storage=蒔寺私服01f(近)][wvl][chgfg textoff=0 time=200 storage=蒔寺私服01f(近)]I'm sure Mr. A had his reasons for going on a journey of self-discovery! Some special reason! [cacheimage storage=蒔寺私服04b(近)][wvl][chgfg textoff=0 time=200 storage=蒔寺私服04b(近)]One day, he'll come back all grown up![lr]",
+      "traduccion": "\"¡Baaasta! ¡Ya cállense! [cacheimage storage=蒔寺私服01f(近)][wvl][chgfg textoff=0 time=200 storage=蒔寺私服01f(近)]¡Seguro que el señor A tenía sus motivos para irse de viaje a encontrarse a sí mismo! ¡Algún motivo especial! [cacheimage storage=蒔寺私服04b(近)][wvl][chgfg textoff=0 time=200 storage=蒔寺私服04b(近)]¡Ya verán que un día vuelve hecho todo un adulto![lr]"
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "24832",
+      "original": "You've got some nerve making up a weird reason for that cool guy to disappear, Ayako Mitsuzuri!\"",
+      "traduccion": "¡Hay que tener descaro para inventar una explicación tan rara para la desaparición de un tipo tan genial, Ayako Mitsuzuri!\""
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "24833",
+      "original": "\"Huh... D-did Mr. A really go missing?\"[lr]",
+      "traduccion": "\"Ah... ¿D-de verdad desapareció el señor A?\"[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "24834",
+      "original": "\"Yes, according to another building resident. Right, O Lady Mitsuzuri?\"",
+      "traduccion": "\"Sí, según otro vecino del edificio. ¿Verdad, ilustre dama Mitsuzuri?\""
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "24835",
+      "original": "\"That's what they said.[lr]",
+      "traduccion": "\"Eso dijeron.[lr]"
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "24836",
+      "original": "It's still spooky enough, even without dramatizing it.[lr]",
+      "traduccion": "Ya da bastante miedo sin adornos.[lr]"
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "24837",
+      "original": "Makidera's such a scaredy-cat. You should attack with a similar approach, Miss Saegusa. Do you know any ghost stories you've heard from someone else?\"",
+      "traduccion": "Makidera es una miedosa. Señorita Saegusa, debería probar el mismo ataque. ¿Conoce alguna historia de fantasmas que le hayan contado?\""
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "24838",
+      "original": "\"Oh, I do know a few. Um, have you all heard of the window ghost?[cacheimage storage=蒔寺私服01g(中)][wvl][movefg textoff=0 opacity=255 left=-53 top=30 time=600 accel=-2 storage=蒔寺私服01g(中)] It's a rumor that started going around during our second term...\"",
+      "traduccion": "\"Ah, sí, conozco algunas. Eh, ¿han oído hablar del fantasma de la ventana?[cacheimage storage=蒔寺私服01g(中)][wvl][movefg textoff=0 opacity=255 left=-53 top=30 time=600 accel=-2 storage=蒔寺私服01g(中)] Es un rumor que empezó a circular durante el segundo trimestre...\""
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "24839",
+      "original": "\"What's that? News to me.\"[lr]",
+      "traduccion": "\"¿Y eso qué es? Nunca lo había oído\".[lr]"
+    },
+    {
+      "linea": 224,
+      "columna": "text",
+      "id": "24840",
+      "original": "\"The shadow at the haunted mansion, right? I heard the kyudo club first-years talking about it.\"",
+      "traduccion": "\"La sombra de la mansión embrujada, ¿verdad? Oí hablar de eso a los de primero del club de kyudo\"."
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "24841",
+      "original": "\"Yes, that haunted mansion.[lr]",
+      "traduccion": "\"Sí, esa mansión embrujada.[lr]"
+    },
+    {
+      "linea": 226,
+      "columna": "text",
+      "id": "24842",
+      "original": "According to the rumor, there's this vacant mansion somewhere in Fuyuki, and if you go near it at night, you can see a silhouette staring at you from a second floor window.\"[lr]",
+      "traduccion": "Según el rumor, en algún lugar de Fuyuki hay una mansión deshabitada. Si te acercas de noche, ves una silueta que te observa desde una ventana del segundo piso\".[lr]"
+    },
+    {
+      "linea": 227,
+      "columna": "text",
+      "id": "24843",
+      "original": "\"Huh? What kinda silhouette, Yukicchi? And what part of Fuyuki is this mansion at?\"",
+      "traduccion": "\"¿Eh? ¿Qué clase de silueta, Yukicchi? ¿Y en qué parte de Fuyuki está esa mansión?\""
+    },
+    {
+      "linea": 228,
+      "columna": "text",
+      "id": "24844",
+      "original": "\"I don't know... But it must be a place people don't approach often.[lr]",
+      "traduccion": "\"No sé... Pero debe de ser un sitio al que casi nadie se acerca.[lr]"
+    },
+    {
+      "linea": 229,
+      "columna": "text",
+      "id": "24845",
+      "original": "Apparently someone's actually seen it before, after they got lost and stumbled across the house. There's trees all around it, there aren't any people nearby, and the ghost on the second floor is a woman.\"",
+      "traduccion": "Al parecer, alguien sí la vio después de perderse y toparse con la casa. Está rodeada de árboles, no hay nadie cerca y el fantasma del segundo piso es una mujer\"."
+    },
+    {
+      "linea": 230,
+      "columna": "text",
+      "id": "24846",
+      "original": "\"A woman all alone in an abandoned mansion? Sounds like Tohsaka's house.[lr]",
+      "traduccion": "\"¿Una mujer sola en una mansión abandonada? Suena a la casa de Tohsaka.[lr]"
+    },
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "24847",
+      "original": "Tohsaka, they're talking about your place like a haunted house!\"[lr]",
+      "traduccion": "¡Tohsaka, hablan de tu casa como si estuviera embrujada!\"[lr]"
+    },
+    {
+      "linea": 232,
+      "columna": "text",
+      "id": "24848",
+      "original": "\"Uh... I-I guess? I'm sorry, Miss Tohsaka. Is this about your house?\"",
+      "traduccion": "\"Eh... ¿S-será? Perdone, señorita Tohsaka. ¿Estaba hablando de su casa?\""
+    },
+    {
+      "linea": 233,
+      "columna": "text",
+      "id": "24849",
+      "original": "\"Don't apologize, Miss Saegusa. This isn't the first time I've heard such rumors about my neighborhood.\"",
+      "traduccion": "\"No se disculpe, señorita Saegusa. Ya he oído rumores así sobre mi vecindario\"."
+    },
+    {
+      "linea": 234,
+      "columna": "text",
+      "id": "24850",
+      "original": "It's not exactly slander.[lr]",
+      "traduccion": "No es del todo falso.[lr]"
+    },
+    {
+      "linea": 235,
+      "columna": "text",
+      "id": "24851",
+      "original": "The Tohsaka estate is, in fact, a type of haunted house.",
+      "traduccion": "La propiedad de los Tohsaka es, en cierto modo, una casa embrujada."
+    },
+    {
+      "linea": 236,
+      "columna": "text",
+      "id": "24852",
+      "original": "\"Th-then I'll talk about Shinto instead![lr]",
+      "traduccion": "\"¡E-entonces hablaré de Shinto![lr]"
+    },
+    {
+      "linea": 237,
+      "columna": "text",
+      "id": "24853",
+      "original": "Umm, lately at night, you can see what looks like a big string in the sky above Shinto...\"",
+      "traduccion": "Eh, últimamente, de noche, se ve algo parecido a un hilo enorme en el cielo sobre Shinto...\""
+    },
+    {
+      "linea": 238,
+      "columna": "text",
+      "id": "24854",
+      "original": "Yukika Saegusa looks around timidly.[lr]",
+      "traduccion": "Yukika Saegusa mira tímidamente a su alrededor.[lr]"
+    },
+    {
+      "linea": 239,
+      "columna": "text",
+      "id": "24855",
+      "original": "......From the looks of it, she's checking for eyewitnesses.",
+      "traduccion": "......Por lo visto, busca testigos."
+    },
+    {
+      "linea": 240,
+      "columna": "text",
+      "id": "24856",
+      "original": "\"...I heard it was like a string. Has anyone seen it?\"[lr]",
+      "traduccion": "\"...Me dijeron que parecía un hilo. ¿Alguien lo ha visto?\"[lr]"
+    },
+    {
+      "linea": 241,
+      "columna": "text",
+      "id": "24857",
+      "original": "\"I've heard the rumor, but unfortunately, I've yet to encounter such a sight.\"",
+      "traduccion": "\"Me llegó el rumor, pero, por desgracia, todavía no he visto nada así\"."
+    },
+    {
+      "linea": 242,
+      "columna": "text",
+      "id": "24858",
+      "original": "\"In the sky at night? [cacheimage storage=凛私服09a(中)][wvl][chgfg textoff=0 time=300 storage=凛私服09a(中)]...Um, you don't mean they saw someone standing on top of the Center Building, right?\"",
+      "traduccion": "\"¿En el cielo de noche? [cacheimage storage=凛私服09a(中)][wvl][chgfg textoff=0 time=300 storage=凛私服09a(中)]...Eh, no te refieres a que vieron a alguien en el techo del Edificio Central, ¿verdad?\""
+    },
+    {
+      "linea": 243,
+      "columna": "text",
+      "id": "24859",
+      "original": "\"Ah-ha, how specific. I've heard that rumor of a red silhouette on top of the Center Building a lot, but you're talking about something else, right, Miss Saegusa?\"[cacheimage storage=凛私服12b(中)][wvs][chgfg textoff=0 time=300 storage=凛私服12b(中)]",
+      "traduccion": "\"Ajá, qué específica. Ya he oído muchas veces el rumor de una silueta roja en el techo del Edificio Central, pero usted habla de otra cosa, ¿verdad, señorita Saegusa?\"[cacheimage storage=凛私服12b(中)][wvs][chgfg textoff=0 time=300 storage=凛私服12b(中)]"
+    },
+    {
+      "linea": 244,
+      "columna": "text",
+      "id": "24860",
+      "original": "...Ayako Mitsuzuri gives them an inscrutable gaze.[lr]",
+      "traduccion": "...Ayako Mitsuzuri les dirige una mirada inescrutable.[lr]"
+    },
+    {
+      "linea": 245,
+      "columna": "text",
+      "id": "24861",
+      "original": "Rin Tohsaka smiles uncomfortably. She often prefers wearing red clothes.[lr]",
+      "traduccion": "Rin Tohsaka sonríe incómoda. Suele vestir de rojo.[lr]"
+    },
+    {
+      "linea": 246,
+      "columna": "text",
+      "id": "24862",
+      "original": "It's already been half a year since the Fifth Holy Grail War ended.[lr]",
+      "traduccion": "Ya pasó medio año desde el final de la Fifth Holy Grail War.[lr]"
+    },
+    {
+      "linea": 247,
+      "columna": "text",
+      "id": "24863",
+      "original": "Is she still going out on patrol at night?",
+      "traduccion": "¿Todavía sale a patrullar de noche?"
+    },
+    {
+      "linea": 248,
+      "columna": "text",
+      "id": "24864",
+      "original": "\"Have you seen it?\"[lr]",
+      "traduccion": "\"¿Lo has visto?\"[lr]"
+    }
+  ]
+}

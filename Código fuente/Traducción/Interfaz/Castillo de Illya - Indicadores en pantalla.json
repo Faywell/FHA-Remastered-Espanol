@@ -1,0 +1,245 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1877,
+      "columna": "string",
+      "id": "210041",
+      "original": "Stage Select",
+      "traduccion": "Seleccionar nivel"
+    },
+    {
+      "linea": 1878,
+      "columna": "string",
+      "id": "210042",
+      "original": "Time Rankings",
+      "traduccion": "Clasificación por tiempo"
+    },
+    {
+      "linea": 1879,
+      "columna": "string",
+      "id": "210043",
+      "original": "Collection Mode",
+      "traduccion": "Modo colección"
+    },
+    {
+      "linea": 1880,
+      "columna": "string",
+      "id": "210044",
+      "original": "Miss",
+      "traduccion": "Fallo"
+    },
+    {
+      "linea": 1881,
+      "columna": "string",
+      "id": "210045",
+      "original": "MENU",
+      "traduccion": "MENÚ"
+    },
+    {
+      "linea": 1882,
+      "columna": "string",
+      "id": "210046",
+      "original": "MENU",
+      "traduccion": "MENÚ"
+    },
+    {
+      "linea": 1883,
+      "columna": "string",
+      "id": "210047",
+      "original": "BACK",
+      "traduccion": "ATRÁS"
+    },
+    {
+      "linea": 1884,
+      "columna": "string",
+      "id": "210048",
+      "original": "BACK",
+      "traduccion": "ATRÁS"
+    },
+    {
+      "linea": 1885,
+      "columna": "string",
+      "id": "210049",
+      "original": "NEXT",
+      "traduccion": "SIGUIENTE"
+    },
+    {
+      "linea": 1886,
+      "columna": "string",
+      "id": "210050",
+      "original": "NEXT",
+      "traduccion": "SIGUIENTE"
+    },
+    {
+      "linea": 1887,
+      "columna": "string",
+      "id": "210051",
+      "original": "NO DATA",
+      "traduccion": "SIN DATOS"
+    },
+    {
+      "linea": 1888,
+      "columna": "string",
+      "id": "220001",
+      "original": "menu~",
+      "traduccion": "menú~"
+    },
+    {
+      "linea": 1889,
+      "columna": "string",
+      "id": "220002",
+      "original": "menu~",
+      "traduccion": "menú~"
+    },
+    {
+      "linea": 1890,
+      "columna": "string",
+      "id": "220003",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1891,
+      "columna": "string",
+      "id": "220004",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1892,
+      "columna": "string",
+      "id": "220005",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1893,
+      "columna": "string",
+      "id": "220006",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1894,
+      "columna": "string",
+      "id": "220007",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1895,
+      "columna": "string",
+      "id": "220008",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1896,
+      "columna": "string",
+      "id": "220009",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1897,
+      "columna": "string",
+      "id": "220010",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1898,
+      "columna": "string",
+      "id": "220011",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1899,
+      "columna": "string",
+      "id": "220012",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1900,
+      "columna": "string",
+      "id": "220013",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1901,
+      "columna": "string",
+      "id": "220014",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1902,
+      "columna": "string",
+      "id": "220015",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1903,
+      "columna": "string",
+      "id": "220016",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1904,
+      "columna": "string",
+      "id": "220017",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1905,
+      "columna": "string",
+      "id": "220018",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1906,
+      "columna": "string",
+      "id": "220019",
+      "original": "GAME OVER",
+      "traduccion": "FIN DE JUEGO"
+    },
+    {
+      "linea": 1907,
+      "columna": "string",
+      "id": "220020",
+      "original": "SCORE",
+      "traduccion": "PUNTUACIÓN"
+    },
+    {
+      "linea": 1908,
+      "columna": "string",
+      "id": "220021",
+      "original": "TIME",
+      "traduccion": "TIEMPO"
+    },
+    {
+      "linea": 1920,
+      "columna": "string",
+      "id": "220033",
+      "original": ".",
+      "traduccion": "LÍMITE DE TIEMPO"
+    },
+    {
+      "linea": 1921,
+      "columna": "string",
+      "id": "220034",
+      "original": "TIME LIMIT",
+      "traduccion": "TIEMPO"
+    }
+  ]
+}

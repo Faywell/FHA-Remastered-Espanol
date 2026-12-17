@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 3722,
+      "columna": "string",
+      "id": "321580",
+      "original": "...Mrgh.",
+      "traduccion": "...Mmm."
+    },
+    {
+      "linea": 3723,
+      "columna": "string",
+      "id": "321581",
+      "original": "...Well done.",
+      "traduccion": "...Bien hecho."
+    },
+    {
+      "linea": 3724,
+      "columna": "string",
+      "id": "321582",
+      "original": "...Let's begin.",
+      "traduccion": "...Empecemos."
+    },
+    {
+      "linea": 3725,
+      "columna": "string",
+      "id": "321583",
+      "original": "...Let's go, Caster.",
+      "traduccion": "...Vamos, Caster."
+    },
+    {
+      "linea": 3726,
+      "columna": "string",
+      "id": "321584",
+      "original": "I can win right here.",
+      "traduccion": "Puedo ganar ahora mismo."
+    },
+    {
+      "linea": 3727,
+      "columna": "string",
+      "id": "321585",
+      "original": "Are we done?",
+      "traduccion": "¿Terminamos?"
+    },
+    {
+      "linea": 3728,
+      "columna": "string",
+      "id": "321586",
+      "original": "Hm. Let's resume.",
+      "traduccion": "Mmm. Continuemos."
+    },
+    {
+      "linea": 3729,
+      "columna": "string",
+      "id": "321587",
+      "original": "...Yes.",
+      "traduccion": "...Sí."
+    },
+    {
+      "linea": 3730,
+      "columna": "string",
+      "id": "321588",
+      "original": "It's going well.",
+      "traduccion": "Esto va bien."
+    },
+    {
+      "linea": 3731,
+      "columna": "string",
+      "id": "321589",
+      "original": "...Felling two birds with one stone, I see.",
+      "traduccion": "...Matas dos pájaros de un tiro, ya veo."
+    },
+    {
+      "linea": 3732,
+      "columna": "string",
+      "id": "321590",
+      "original": "I don't need anything excessive.",
+      "traduccion": "No necesito nada excesivo."
+    },
+    {
+      "linea": 3734,
+      "columna": "string",
+      "id": "321592",
+      "original": "This isn't what I need.",
+      "traduccion": "Esto no es lo que necesito."
+    },
+    {
+      "linea": 3735,
+      "columna": "string",
+      "id": "321593",
+      "original": "Unarmed?",
+      "traduccion": "¿Sin armas?"
+    },
+    {
+      "linea": 3736,
+      "columna": "string",
+      "id": "321594",
+      "original": "...Sorry, Caster. It was my fault.",
+      "traduccion": "...Perdón, Caster. Fue culpa mía."
+    },
+    {
+      "linea": 3737,
+      "columna": "string",
+      "id": "321595",
+      "original": "Hm, I failed.",
+      "traduccion": "Mmm. Fallé."
+    },
+    {
+      "linea": 3738,
+      "columna": "string",
+      "id": "321596",
+      "original": "Is the problem my draws...or me?",
+      "traduccion": "¿El problema son las cartas que saco... o soy yo?"
+    },
+    {
+      "linea": 3739,
+      "columna": "string",
+      "id": "321597",
+      "original": "I still can't win with this...",
+      "traduccion": "Con esto todavía no puedo ganar..."
+    },
+    {
+      "linea": 3741,
+      "columna": "string",
+      "id": "321599",
+      "original": "Indeed.",
+      "traduccion": "En efecto."
+    },
+    {
+      "linea": 3742,
+      "columna": "string",
+      "id": "321600",
+      "original": "I just need to assemble them, yes?",
+      "traduccion": "Solo tengo que juntarlas, ¿verdad?"
+    },
+    {
+      "linea": 3743,
+      "columna": "string",
+      "id": "321601",
+      "original": "Oh, so it's come to this.",
+      "traduccion": "Ah, así que llegamos a esto."
+    },
+    {
+      "linea": 3744,
+      "columna": "string",
+      "id": "321602",
+      "original": "I see.",
+      "traduccion": "Ya veo."
+    },
+    {
+      "linea": 3745,
+      "columna": "string",
+      "id": "321603",
+      "original": "Hmm.",
+      "traduccion": "Mmm."
+    },
+    {
+      "linea": 3746,
+      "columna": "string",
+      "id": "321604",
+      "original": "Hm.",
+      "traduccion": "Hm."
+    },
+    {
+      "linea": 3747,
+      "columna": "string",
+      "id": "321605",
+      "original": "...I see this as a declaration of war.",
+      "traduccion": "...Tomo esto como una declaración de guerra."
+    },
+    {
+      "linea": 3748,
+      "columna": "string",
+      "id": "321606",
+      "original": "You found my weak spot, I see.",
+      "traduccion": "Ya veo. Encontraste mi punto débil."
+    },
+    {
+      "linea": 3749,
+      "columna": "string",
+      "id": "321607",
+      "original": "Hmm...",
+      "traduccion": "Mmm..."
+    },
+    {
+      "linea": 3750,
+      "columna": "string",
+      "id": "321608",
+      "original": "Rain...",
+      "traduccion": "Lluvia..."
+    },
+    {
+      "linea": 3751,
+      "columna": "string",
+      "id": "321609",
+      "original": "Will we keep going? Very well.",
+      "traduccion": "¿Continuaremos? Muy bien."
+    },
+    {
+      "linea": 3752,
+      "columna": "string",
+      "id": "321610",
+      "original": "It appears this isn't going in my favor.",
+      "traduccion": "Parece que esto no va a mi favor."
+    },
+    {
+      "linea": 3753,
+      "columna": "string",
+      "id": "321611",
+      "original": "You seem earnest.",
+      "traduccion": "Pareces decidido."
+    },
+    {
+      "linea": 3754,
+      "columna": "string",
+      "id": "321612",
+      "original": "Can you keep going?",
+      "traduccion": "¿Puedes continuar?"
+    },
+    {
+      "linea": 3755,
+      "columna": "string",
+      "id": "321613",
+      "original": "Don't lose your chance.",
+      "traduccion": "No pierdas tu oportunidad."
+    },
+    {
+      "linea": 3757,
+      "columna": "string",
+      "id": "321615",
+      "original": "Take your time to think.",
+      "traduccion": "Tómate tu tiempo para pensar."
+    },
+    {
+      "linea": 3758,
+      "columna": "string",
+      "id": "321616",
+      "original": "Hmm, that's how it is.",
+      "traduccion": "Mmm, así son las cosas."
+    },
+    {
+      "linea": 3759,
+      "columna": "string",
+      "id": "321617",
+      "original": "All right, that's a win!",
+      "traduccion": "¡Bien, eso es una victoria!"
+    },
+    {
+      "linea": 3760,
+      "columna": "string",
+      "id": "321618",
+      "original": "Woohoo! I'm on a roll!",
+      "traduccion": "¡Yuuhú! ¡Estoy en racha!"
+    },
+    {
+      "linea": 3761,
+      "columna": "string",
+      "id": "321619",
+      "original": "No biggie!",
+      "traduccion": "¡Fue pan comido!"
+    },
+    {
+      "linea": 3762,
+      "columna": "string",
+      "id": "321620",
+      "original": "Take it easy on me!",
+      "traduccion": "¡Tenme un poco de paciencia!"
+    },
+    {
+      "linea": 3763,
+      "columna": "string",
+      "id": "321621",
+      "original": "I-I don't wanna die!",
+      "traduccion": "¡N-no quiero morir!"
+    },
+    {
+      "linea": 3764,
+      "columna": "string",
+      "id": "321622",
+      "original": "Kane, Yukicchi, let's do this!",
+      "traduccion": "¡Kane, Yukicchi, hagámoslo!"
+    },
+    {
+      "linea": 3765,
+      "columna": "string",
+      "id": "321623",
+      "original": "...Do all three of us need to be here?",
+      "traduccion": "...¿Tenemos que estar las tres aquí?"
+    },
+    {
+      "linea": 3766,
+      "columna": "string",
+      "id": "321624",
+      "original": "Can't help you there.",
+      "traduccion": "En eso no puedo ayudarte."
+    },
+    {
+      "linea": 3767,
+      "columna": "string",
+      "id": "321625",
+      "original": "Time to roll out! Igloos! Snowmen!",
+      "traduccion": "¡Hora de salir! ¡Iglús! ¡Muñecos de nieve!"
+    },
+    {
+      "linea": 3768,
+      "columna": "string",
+      "id": "321626",
+      "original": "I hear it ringing... The commencement bell in Hell!",
+      "traduccion": "Ya la oigo sonar... ¡La campana que da inicio al infierno!"
+    },
+    {
+      "linea": 3769,
+      "columna": "string",
+      "id": "321627",
+      "original": "Whew, something just came down!",
+      "traduccion": "¡Uf, acaba de caer algo!"
+    },
+    {
+      "linea": 3770,
+      "columna": "string",
+      "id": "321628",
+      "original": "I'm gonna die! R.I.P. me!",
+      "traduccion": "¡Voy a morir! ¡Que en paz descanse!"
+    },
+    {
+      "linea": 3771,
+      "columna": "string",
+      "id": "321629",
+      "original": "Aw, c'mon! It was looking so pretty!",
+      "traduccion": "¡Vamos! ¡Si se veía tan bonito!"
+    },
+    {
+      "linea": 3772,
+      "columna": "string",
+      "id": "321630",
+      "original": "Hehehe. Didja see that? Huh?",
+      "traduccion": "Je, je, je. ¿Lo viste? ¿Eh?"
+    },
+    {
+      "linea": 3773,
+      "columna": "string",
+      "id": "321631",
+      "original": "Definitely strong!",
+      "traduccion": "¡Sin duda es fuerte!"
+    },
+    {
+      "linea": 3774,
+      "columna": "string",
+      "id": "321632",
+      "original": "All mine, senorita!",
+      "traduccion": "¡Todo mío, señorita!"
+    },
+    {
+      "linea": 3775,
+      "columna": "string",
+      "id": "321633",
+      "original": "Mmm, a personal virtue?",
+      "traduccion": "Mmm, ¿una virtud personal?"
+    }
+  ]
+}

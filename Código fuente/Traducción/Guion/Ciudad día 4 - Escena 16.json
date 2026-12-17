@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "519f3d7d061dc4459111f1541241d23fc03a736fba89c24e26ee1e56cc00bfa6",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6qsqunnke4pj339cq93kurfgmu.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "17372",
+      "original": "I arrive at the shopping district.[lr]",
+      "traduccion": "Llego al distrito comercial.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "17373",
+      "original": "It's still early for preparing for lunch, but as I'm looking around to see if there's any sales...[lr]",
+      "traduccion": "Aún es temprano para preparar el almuerzo, pero, mientras busco ofertas...[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "17374",
+      "original": "I coincidentally find Sakura.[lr]",
+      "traduccion": "me encuentro de casualidad con Sakura.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "17375",
+      "original": "Good timing. I'll ask her about today's menu...",
+      "traduccion": "Justo a tiempo. Le preguntaré por el menú de hoy..."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "17376",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "\"...¿Eh?\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "17377",
+      "original": "I stop and see who she's with.[lr]",
+      "traduccion": "Me detengo al ver con quién está.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "17378",
+      "original": "There's no doubt.[lr]",
+      "traduccion": "No hay duda.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "17379",
+      "original": "...It's Caster and Sakura.[lr]",
+      "traduccion": "...Son Caster y Sakura.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "17380",
+      "original": "I've been seeing Caster around lately, but it's rare that she's with someone.",
+      "traduccion": "Últimamente me cruzo con Caster a menudo, pero es raro verla acompañada."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "17381",
+      "original": "\"Oh, Senpai!\"[lr]",
+      "traduccion": "\"¡Ah, Senpai!\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "17382",
+      "original": "Sakura looks back and calls to me happily.[lr]",
+      "traduccion": "Sakura se vuelve y me llama con alegría.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "17383",
+      "original": "\"Well, if it isn't Emiya? Good day.\"",
+      "traduccion": "\"Vaya, ¿pero si es Emiya? Buen día.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "17384",
+      "original": "...She didn't call me \"boy.\"[lr]",
+      "traduccion": "...No me llamó \"muchacho\".[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "17385",
+      "original": "I'm amazed even just by that, but on top of that, she's smiling alongside Sakura.[lr]",
+      "traduccion": "Con eso ya me deja atónito. Y encima está sonriendo al lado de Sakura.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "17386",
+      "original": "Is it a cataclysm, or is it a strange chance of fortune?",
+      "traduccion": "¿Se acerca el fin del mundo o es un golpe de suerte muy raro?"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "17387",
+      "original": "\"Hello. Sakura, you know Caster?\"[lr]",
+      "traduccion": "\"Hola. Sakura, ¿conoces a Caster?\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "17388",
+      "original": "\"Oh, you also know Mrs. Caster, Senpai?[lr]",
+      "traduccion": "\"Ah, ¿tú también conoces a la señora Caster, Senpai?[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "17389",
+      "original": "[chgfg textoff=0 storage=桜私服03e(中) time=300]Oh, if she's at Ryudou-senpai's house, then of course you would.\"",
+      "traduccion": "[chgfg textoff=0 storage=桜私服03e(中) time=300]Claro, si vive en casa de Ryudou-senpai, cómo no la vas a conocer.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "17390",
+      "original": "\"We don't need to introduce anyone to each other then.[lr]",
+      "traduccion": "\"Entonces no hace falta que nadie nos presente.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "17391",
+      "original": "Hello, Emiya. I'm friends with Miss Matou.\"[lr]",
+      "traduccion": "Hola, Emiya. La señorita Matou y yo somos amigas.\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "17392",
+      "original": "\"Senpai is also taking care of me at his home.\"[lr]",
+      "traduccion": "\"Senpai también me acoge en su casa.\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "17393",
+      "original": "\"Yes. Since we are in similar situations, [cacheimage storage=キャスター私服01c(中)][wvl][chgfg textoff=0 time=300 storage=キャスター私服01c(中)]we couldn't help but get lost in conversation.\"",
+      "traduccion": "\"Sí. Como estamos en situaciones parecidas, [cacheimage storage=キャスター私服01c(中)][wvl][chgfg textoff=0 time=300 storage=キャスター私服01c(中)]nos pusimos a conversar y se nos fue el tiempo.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "17394",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "17395",
+      "original": "I gulp down the objection that almost came out of my throat.[lr]",
+      "traduccion": "Me trago la objeción que casi se me escapa.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "17396",
+      "original": "Caster is not the Caster I know.[lr]",
+      "traduccion": "Esta Caster no es la que conozco.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "17397",
+      "original": "No matter how one looks at it, she looks like a perfect and beautiful wife from a good upbringing.[lr]",
+      "traduccion": "Se mire por donde se mire, parece una esposa hermosa y perfecta, de excelente educación.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "17398",
+      "original": "Well, it's hard for me to accept this situation either way.",
+      "traduccion": "Bueno, en cualquier caso, me cuesta asimilar la situación."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "17399",
+      "original": "\"...Umm, hello?[lr]",
+      "traduccion": "\"...Eh, ¿hola?[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "17400",
+      "original": "Excuse me for asking, but how did you two meet?\"[lr]",
+      "traduccion": "Perdonen que pregunte, ¿cómo se conocieron?\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "17401",
+      "original": "The incredible shock makes me talk like a news reporter.[lr]",
+      "traduccion": "Del susto, termino hablando como un reportero.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "17402",
+      "original": "\"Right, you see...!\"",
+      "traduccion": "\"Ah, sí. Verás...!\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "17403",
+      "original": "\"You're cute, young lady.[lr]",
+      "traduccion": "\"Eres linda, señorita.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "17404",
+      "original": "What, do you call it a maid nowadays? Domestic girls are nice.[lr]",
+      "traduccion": "¿Cómo les dicen hoy en día, doncellas? Las chicas hogareñas me encantan.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "17405",
+      "original": "Hey, why don't you hang out with me once you're done shopping? In fact, why don't we go around together and I carry your stuff?\"",
+      "traduccion": "Oye, ¿por qué no sales conmigo cuando termines de comprar? De hecho, ¿por qué no damos una vuelta y te llevo las bolsas?\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "17406",
+      "original": "\"Uh, u-um, well, this and that is...\"[lr]",
+      "traduccion": "\"Eh, b-bueno, es que...\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "17407",
+      "original": "\"Don't be so scared, I'm not rude enough to chew you out. Enjoying the present as much as possible is my policy. I won't make you bored, and I'll make your time so sweet that you'll never be left wanting...\"",
+      "traduccion": "\"No te asustes. No soy tan grosero como para comerte viva. Mi regla es disfrutar el momento todo lo posible. No dejaré que te aburras. La pasarás tan bien que no te faltará de nada...\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "17408",
+      "original": "\"Stop right there, you mongrel![rf][lr]",
+      "traduccion": "\"¡Alto ahí, mestizo![rf][lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "17409",
+      "original": "This is everyone's Mount Miyama shopping district. I won't let you act self-centered and do as you please like Jason; even if the church allows it, I won't allow it!\"",
+      "traduccion": "Este distrito comercial del monte Miyama es de todos. ¡No dejaré que pienses solo en ti y hagas lo que te dé la gana como Jason! Aunque la Iglesia te lo permita, ¡yo no!\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "17410",
+      "original": "\"Guh...it's the witch of the mountains.[lr]",
+      "traduccion": "\"Guh... La bruja de la montaña.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "17411",
+      "original": "Shoo, the one I have business with is the [font italic=true]young[font italic=false] lady.[lr]",
+      "traduccion": "Largo. Con quien tengo que hablar es con la [font italic=true]joven[font italic=false] señorita.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "17412",
+      "original": "Get it? I have nothing to give to an old lady, so get your saury and flounder and get outta here!\"[lr]",
+      "traduccion": "¿Entendiste? ¡No tengo nada para una vieja! ¡Toma tu saurio y tu platija y lárgate!\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "17413",
+      "original": "\"Old...lady?\"",
+      "traduccion": "\"¿Vie...ja?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "17414",
+      "original": "\"Heheheheh. I couldn't hear you well, Lancer. Can you say it again?[lr]",
+      "traduccion": "\"Je, je, je. No te oí bien, Lancer. ¿Puedes repetirlo?[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "17415",
+      "original": "If you do, I'll turn you into a hot dog running around covered in fire without mercy!\"",
+      "traduccion": "¡Como lo hagas, te convertiré sin piedad en un perro caliente que corre envuelto en llamas!\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "17416",
+      "original": "\"You have no restraint at all, you fool! You should also know your place!\"[lr]",
+      "traduccion": "\"¡No tienes ningún autocontrol, necia! ¡Tú también deberías saber cuál es tu lugar!\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "17417",
+      "original": "\"Come to think of it. [l][say storage=cty0416_cas_0061 name=キャスター]I'm a customer, and you're the store clerk of the fish shop, right? Customer service is enduring complaints from customers with a smile.\"",
+      "traduccion": "\"Ahora que lo pienso. [l][say storage=cty0416_cas_0061 name=キャスター]Yo soy la clienta y tú atiendes en la pescadería, ¿cierto? Atender al público consiste en aguantar las quejas de los clientes con una sonrisa.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "17418",
+      "original": "\"Khh, you've gotten used to shopping, you vixen...ugh, today's not my day! [l][say storage=cty0416_ran_0041 name=ランサー]So long, I can't afford to get fired anymore!\"[lr]",
+      "traduccion": "\"Grr, ya te acostumbraste a ir de compras, bruja... ¡Uf, hoy no es mi día! [l][say storage=cty0416_ran_0041 name=ランサー]¡Hasta luego, no puedo permitirme que me despidan otra vez!\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "17419",
+      "original": "\"Heheheh, how foolish of you, Lancer.[lr]",
+      "traduccion": "\"Je, je, je. Qué necio eres, Lancer.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "17420",
+      "original": "You should realize that us housewives are the strongest in this shopping district...!\"",
+      "traduccion": "A ver si entiendes que, en este distrito comercial, ¡las amas de casa somos las más fuertes...!\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "17421",
+      "original": "\"...Now.[lr]",
+      "traduccion": "\"...Bien.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "17422",
+      "original": "Sorry for causing a commotion. Was I overstepping there, young lady?\"[lr]",
+      "traduccion": "Perdona por el escándalo. ¿Me entrometí, señorita?\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "17423",
+      "original": "\"N-No, thank you![lr]",
+      "traduccion": "\"¡N-no, muchas gracias![lr]"
+    }
+  ]
+}

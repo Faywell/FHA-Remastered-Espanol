@@ -1,0 +1,63 @@
+{
+  "sha256_origen": "a77a392a0e7a175b265c216ba66869a2ca07349ffd651c65d83bda11cb7a8bad",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3t683gffe394p4e319o390p58h.epk",
+  "entradas": [
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "2460",
+      "original": "\"Argh, dang it! It's not like that! I didn't do anything to Rider that I want to do with you, Sakura!\"[lr]",
+      "traduccion": "\"¡Agh, rayos! ¡No es eso! ¡No le hice a Rider nada que quisiera hacer contigo, Sakura!\"[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "2461",
+      "original": "\"Then what do you want to do with me... [cacheimage storage=桜私服08k(中)][wvl][chgfg time=300 storage=桜私服08k(中) textoff=0]I can't believe you, Senpai...\"",
+      "traduccion": "\"Entonces, ¿qué quieres hacer conmigo...? [cacheimage storage=桜私服08k(中)][wvl][chgfg time=300 storage=桜私服08k(中) textoff=0]No lo puedo creer, Senpai...\""
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "2462",
+      "original": "\"It's not like that! No! I mean, maybe!?[lr]",
+      "traduccion": "\"¡No es eso! ¡No! Quiero decir, ¡¿quizá?![lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "2463",
+      "original": "It was nothing, really! Rider wanted to take No.1!\"[lr]",
+      "traduccion": "¡No pasó nada, en serio! ¡Rider quería llevarse la número uno!\"[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "2464",
+      "original": "\"Yes...I see how it is. You already have a number two...\"[lr]",
+      "traduccion": "\"Sí... Ya veo cómo es. Ya tienes una número dos...\"[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "2465",
+      "original": "[chgfg time=300 storage=桜私服02d涙(中) textoff=0]That's a bizarre misunderstanding...[lr]",
+      "traduccion": "[chgfg time=300 storage=桜私服02d涙(中) textoff=0]Menudo malentendido...[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "2466",
+      "original": "Argh, Rider... She'd better explain this to Sakura later.",
+      "traduccion": "Agh, Rider... Más le vale explicárselo a Sakura después."
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "902344",
+      "original": "It's unusual to see Rider acting this suspiciously.[r]",
+      "traduccion": "Es raro que Rider actúe de una forma tan sospechosa.[r]"
+    }
+  ]
+}

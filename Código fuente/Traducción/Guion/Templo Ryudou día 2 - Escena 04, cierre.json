@@ -1,0 +1,119 @@
+{
+  "sha256_origen": "c72cd5613d4c2b89b5db6b809894eab77c87f60b502d15703ac2246b276f3505",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2uqrnpq5kjjs5hucjtsvnk8nka.epk",
+  "entradas": [
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "6384",
+      "original": "It's super-effective, coming from Leys, who isn't very expressive.",
+      "traduccion": "Viniendo de Leys, que no es muy expresiva, me llega mucho más."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "6385",
+      "original": "\"I'm going back to the castle. You should come over to play sometime, Shirou.\"[lr]",
+      "traduccion": "\"Voy a volver al castillo. Ven a jugar algún día, Shirou.\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "6386",
+      "original": "Leys turns back the way we[line len=2]No, she steps into the forest.[lr]",
+      "traduccion": "Leys da media vuelta por donde[line len=2]No, se interna en el bosque.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "6387",
+      "original": "...I didn't want to think about it, but it seems like she really walked all the way here from the castle.",
+      "traduccion": "...No quería pensarlo, pero parece que de verdad vino caminando desde el castillo."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "6388",
+      "original": "\"Okay. See ya later, Leys.\"[lr]",
+      "traduccion": "\"Bueno. Hasta luego, Leys.\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "6389",
+      "original": "\"Yeah... Be careful, Shirou.[lr]",
+      "traduccion": "\"Sí... Ten cuidado, Shirou.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "6390",
+      "original": "Misfortune will befall you if you keep that with you.\"[lr]",
+      "traduccion": "Si te quedas con eso, te caerá una desgracia.\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "6391",
+      "original": "\"Wha[line len=2]you gave me a cursed item!?\"[lr]",
+      "traduccion": "\"Qué[line len=2]¡¿me diste un objeto maldito?!\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "6392",
+      "original": "\"Fu... [wvl][move textoff=0 time=140 path=(371,124,255)(371,107,255)(371,126,255)(371,107,255)(383,126,255)(388,110,255)(398,126,255)(411,112,255)(427,125,255)(434,112,255)(449,125,255)(459,113,255)(475,125,255)(485,113,200)(501,122,155)(511,113,100)(524,120,0) storage=リズ02a(遠) accel=0]Fu fu fu fu.\"[lr]",
+      "traduccion": "\"Ju... [wvl][move textoff=0 time=140 path=(371,124,255)(371,107,255)(371,126,255)(371,107,255)(383,126,255)(388,110,255)(398,126,255)(411,112,255)(427,125,255)(434,112,255)(449,125,255)(459,113,255)(475,125,255)(485,113,200)(501,122,155)(511,113,100)(524,120,0) storage=リズ02a(遠) accel=0]Ju, ju, ju, ju.\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "6393",
+      "original": "Leys fades into the forest, leaving me with a chuckle that's anything but pleasant.",
+      "traduccion": "Leys se pierde en el bosque y me deja con una risita de lo más inquietante."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "6394",
+      "original": "\"...What the heck do I do with this?\"[lr]",
+      "traduccion": "\"...¿Y qué demonios hago con esto?\"[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "6395",
+      "original": "I look at the mysterious card.[lr]",
+      "traduccion": "Miro la carta misteriosa.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "6396",
+      "original": "It could come in handy...maybe.[lr]",
+      "traduccion": "Podría servirme... quizá.[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "6397",
+      "original": "I can imagine the disaster that might befall me if I toss it here and she comes back.[lr]",
+      "traduccion": "Me imagino el desastre que me espera si la tiro aquí y ella vuelve.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "6398",
+      "original": "I'll just stick it in my back pocket for now. Out of sight, out of mind.",
+      "traduccion": "Por ahora me la guardo en el bolsillo de atrás. Ojos que no ven, corazón que no siente."
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "906343",
+      "original": "\"...Ah. Good morning, Shirou.\"[r]",
+      "traduccion": "\"...Ah. Buenos días, Shirou.\"[r]"
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "sha256_origen": "cec63945741c3d24bdccb0ff1fba15f29f80806e7302fb83ef5109e590074db9",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2dov5us8sk21tifihtjtcsadij.epk",
+  "entradas": [
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "19670",
+      "original": "...She doesn't say good night.[lr]",
+      "traduccion": "...No me da las buenas noches.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "19671",
+      "original": "This room does feel too desolate to be a bedroom.[lr]",
+      "traduccion": "La habitación sí parece demasiado desolada para ser un dormitorio.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "19672",
+      "original": "But that won't bother me once I'm asleep.",
+      "traduccion": "Pero eso no me va a molestar una vez dormido."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "19673",
+      "original": "\".........Hm?\"[lr]",
+      "traduccion": "\".........¿Mmm?\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "19674",
+      "original": "I hear the door's hinges creaking.[lr]",
+      "traduccion": "Oigo crujir las bisagras de la puerta.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "19675",
+      "original": "Just as I'm nearly asleep, I realize that someone else is in the room.",
+      "traduccion": "Justo cuando estoy por dormirme, me doy cuenta de que hay alguien más en el cuarto."
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "19676",
+      "original": "\"Big Brother...are you still awake?\"[lr]",
+      "traduccion": "\"Hermanito mayor... ¿Sigues despierto?\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "19678",
+      "original": "Did she come here all by herself this late at night?",
+      "traduccion": "¿Vino hasta aquí sola a estas horas de la noche?"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "19679",
+      "original": "\"Yeah, I'm awake. Are you here because of what happened earlier...?\"[lr]",
+      "traduccion": "\"Sí, estoy despierto. ¿Viniste por lo de antes...?\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "19680",
+      "original": "\"Yeah. Sella won't be around now.[lr]",
+      "traduccion": "\"Sí. Sella no va a venir ahora.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "19681",
+      "original": "I know you meant well for me, but I really don't want to let you sleep in a place like this.\"",
+      "traduccion": "Sé que lo hiciste por mí, pero de verdad no quiero que duermas en un lugar así.\""
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "19683",
+      "original": "So that's why she came here alone after lights are out in the castle.[lr]",
+      "traduccion": "Por eso vino sola después de que se apagaran las luces del castillo.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "19684",
+      "original": "It'd be rude of me to turn down her kindness.",
+      "traduccion": "Sería descortés rechazar su amabilidad."
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "19685",
+      "original": "\"Yeah... I feel like an idiot. I should've taken up your offer right away.[lr]",
+      "traduccion": "\"Sí... Me siento como un idiota. Debí haber aceptado tu oferta desde el principio.[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "19686",
+      "original": "[chgfg textoff=0 time=300 storage=イリヤ08d(中)]So, where should I go now?\"[lr]",
+      "traduccion": "[chgfg textoff=0 time=300 storage=イリヤ08d(中)]Entonces, ¿adónde voy ahora?\"[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "19687",
+      "original": "\"You don't have to move far. Let's sleep together in my room.\"[lr]",
+      "traduccion": "\"No tienes que ir lejos. Durmamos juntos en mi cuarto.\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "19688",
+      "original": "Oh, Illya's room. That doesn't sound so[line len=2]",
+      "traduccion": "Ah, su cuarto. No suena tan[line len=2]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "19689",
+      "original": "Wait, [quake vmax=20 hmax=0 time=800]what!?[lr]",
+      "traduccion": "Espera, ¡¿[quake vmax=20 hmax=0 time=800]qué?![lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "19690",
+      "original": "Sleeping together in her room!?[lr]",
+      "traduccion": "¡¿Dormir juntos en su cuarto?![lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "19691",
+      "original": "No way. Illya's like a little sister to me. No, wait. There isn't anything weird about that. But no, she's still a lady even if she's small, so being in the same bed would be problematic. In fact, it would be nothing but a problem[line len=2]",
+      "traduccion": "No puede ser. Illya es como una hermanita para mí. No, espera. No hay nada raro en eso. Pero, por pequeña que sea, es una dama. Dormir en la misma cama podría ser un problema. De hecho, solo podría traer problemas[line len=2]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "19693",
+      "original": "\"What's the matter, Shirou? You look restless.\"[lr]",
+      "traduccion": "\"¿Qué te pasa, Shirou? Te ves inquieto.\"[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "19694",
+      "original": "Nothing's wrong, and yet a feeling that something's [font italic=true]very[font italic=false] wrong with this is plaguing me.[lr]",
+      "traduccion": "No pasa nada, pero no me puedo quitar de encima la sensación de que aquí pasa algo [font italic=true]muy[font italic=false] raro.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "19695",
+      "original": "I can't answer yes or no.",
+      "traduccion": "No logro responder ni que sí ni que no."
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "19696",
+      "original": "\"Mrgh... Are you that against sleeping in my room? Because I held you captive there before?\"[lr]",
+      "traduccion": "\"Mmm... ¿Tanto te molesta dormir en mi cuarto? ¿Porque antes te tuve prisionero ahí?\"[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "19697",
+      "original": "\"No, that doesn't have anything to do with it...\"[lr]",
+      "traduccion": "\"No, eso no tiene nada que ver...\"[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "19698",
+      "original": "\"Hmph. If you won't come to my room, then I'll just have to sleep here.\"",
+      "traduccion": "\"Hum. Si no quieres venir a mi cuarto, tendré que dormir aquí.\""
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "19699",
+      "original": "Illya throws herself onto the cheap mattress.[lr]",
+      "traduccion": "Illya se deja caer sobre el colchón barato.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "19700",
+      "original": "...My mind's made up. I can't let Illya sleep in a place like this.",
+      "traduccion": "...Ya lo decidí. No puedo dejar que Illya duerma en un sitio así."
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "19701",
+      "original": "\"...All right. Can I take you up on your offer, then?\"[lr]",
+      "traduccion": "\"...De acuerdo. ¿Puedo aceptar tu oferta entonces?\"[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "19702",
+      "original": "\"Of course![lr]",
+      "traduccion": "\"¡Claro![lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "19703",
+      "original": "Yay, we'll be together all night, Shirou!\"[lr]",
+      "traduccion": "¡Bien, vamos a estar juntos toda la noche, Shirou!\"[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "19704",
+      "original": "Illya's ecstatic.[lr]",
+      "traduccion": "Illya está encantada.[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "19705",
+      "original": "Surely this can't be the wrong choice, if it makes her this happy...right?",
+      "traduccion": "Si la pone tan contenta, seguro no puede ser una mala decisión... ¿verdad?"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "19706",
+      "original": "Her bedroom is incomparably luxurious compared to my solitary confinement cell[line len=2]I mean, my improvised guestroom.[lr]",
+      "traduccion": "Su cuarto es de un lujo incomparable con mi celda de aislamiento[line len=2]digo, mi habitación improvisada para invitados.[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "19707",
+      "original": "It should be more comfortable to sleep here with Illya than in that room by myself...or so I thought.",
+      "traduccion": "Debería ser más cómodo dormir aquí con Illya que solo en el otro cuarto... o eso creía."
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "19708",
+      "original": "\"Turn that way, Shirou.\"[lr]",
+      "traduccion": "\"Mira hacia allá, Shirou.\"[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "19709",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "19710",
+      "original": "\"I can't sleep in these clothes, can I?[lr]",
+      "traduccion": "\"No puedo dormir con esta ropa, ¿verdad?[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "19711",
+      "original": "I need to change, so...\"[lr]",
+      "traduccion": "Tengo que cambiarme, así que...\"[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "19712",
+      "original": "Ahh, right. Not like me.",
+      "traduccion": "Ah, cierto. No es como yo."
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "19713",
+      "original": "\"...Hmm?\"[lr]",
+      "traduccion": "\"...¿Mmm?\"[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "19714",
+      "original": "\"What's up, Illya?\"[lr]",
+      "traduccion": "\"¿Qué pasa, Illya?\"[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "19715",
+      "original": "\"Do you want to see me change? I don't mind letting you look.\"[lr]",
+      "traduccion": "\"¿Quieres verme cambiarme? No me importa que mires.\"[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "19716",
+      "original": "Don't say anything stupid.[lr]",
+      "traduccion": "No digas ninguna tontería.[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "19717",
+      "original": "It might not matter at Illya's age, but men and women should observe some modicum of modesty.",
+      "traduccion": "Quizá para Illya no tenga importancia a su edad, pero entre hombres y mujeres hay que guardar un mínimo de pudor."
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "19718",
+      "original": "\"Yeah yeah. You are no fun to tease about these things. Face that way then.\"[lr]",
+      "traduccion": "\"Sí, sí. No tiene gracia tratar de avergonzarte con esas cosas. Mira hacia allá, entonces.\"[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "19719",
+      "original": "I do as I'm told.[lr]",
+      "traduccion": "Hago lo que me dice.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "19720",
+      "original": "...I'll admit I feel slightly let down.",
+      "traduccion": "...Admito que me decepciona un poco."
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "19721",
+      "original": "Silence falls on the room.[lr]",
+      "traduccion": "La habitación queda en silencio.[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "19722",
+      "original": "I hear the rustling of fabric.[lr]",
+      "traduccion": "Oigo el roce de la tela.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "19723",
+      "original": "I can feel Illya slipping into bed behind me.[lr]",
+      "traduccion": "Siento que Illya se mete en la cama detrás de mí.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "19724",
+      "original": "\"It's okay now.\"",
+      "traduccion": "\"Ya puedes mirar.\""
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "19726",
+      "original": "I'm next to Illya in bed.[lr]",
+      "traduccion": "Estoy en la cama al lado de Illya.[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "19727",
+      "original": "There's plenty of room for the both of us.",
+      "traduccion": "Hay espacio de sobra para los dos."
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "19728",
+      "original": "\"...Hey. Can I get closer?\"[lr]",
+      "traduccion": "\"...Oye. ¿Me puedo acercar?\"[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "19729",
+      "original": "\"Sure. It's actually so big that a breeze will get inside unless we're closer together. I wouldn't be able to face Sella and Leys if I let you catch a cold.\"[lr]",
+      "traduccion": "\"Claro. La cama es tan grande que, si no nos acercamos, se va a colar aire frío. No sabría cómo mirar a Sella y a Leys a la cara si hago que te resfríes.\"[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "19730",
+      "original": "\"R-right... Okay. Don't mind if I do.\"[lr]",
+      "traduccion": "\"B-bien... De acuerdo. Con permiso.\"[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "19731",
+      "original": "She snuggles up against me.",
+      "traduccion": "Se acurruca a mi lado."
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "19732",
+      "original": "\"...Ehehe.\"[lr]",
+      "traduccion": "\"...Je, je, je.\"[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "19733",
+      "original": "Her voice sounds more happy than shy.[lr]",
+      "traduccion": "En su voz se oye más alegría que timidez.[lr]"
+    }
+  ]
+}

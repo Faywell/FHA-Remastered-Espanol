@@ -1,0 +1,224 @@
+{
+  "sha256_origen": "d3034ace9e9d4f101f06915ea24b3a3c1f424e0ca9cde74915b48d53deefa497",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1e17j574nsudc2nqtjb54056s6.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "16251",
+      "original": "\"Oh, Shinji.\"[lr]",
+      "traduccion": "\"Ah, Shinji.\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "16252",
+      "original": "Shinji is standing alone at the unpopulated port before 10 AM.[lr]",
+      "traduccion": "Antes de las diez de la mañana, Shinji está solo en el puerto desierto.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "16253",
+      "original": "\"You fishing? ...I guess not.\"[lr]",
+      "traduccion": "\"¿Estás pescando? ...Supongo que no.\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "16254",
+      "original": "Shinji is gazing blankly at the sea empty-handed.",
+      "traduccion": "Shinji mira el mar con aire ausente, con las manos vacías."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "16255",
+      "original": "\"Hey, Shinji.\"[lr]",
+      "traduccion": "\"Oye, Shinji.\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "16256",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "16257",
+      "original": "\"What are you doing? Are you waiting for someone?\"[lr]",
+      "traduccion": "\"¿Qué haces? ¿Estás esperando a alguien?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "16258",
+      "original": "\"...Shut up, leave me alone.[lr]",
+      "traduccion": "\"...Cállate, déjame en paz.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "16259",
+      "original": "I'm just a disliked person. I have no screen time no matter where I go, I'm treated like a weirdo, and when I come to fish for a change of pace, I get approached by a weirdo!\"",
+      "traduccion": "A nadie le caigo bien. Vaya donde vaya, no salgo en pantalla, me tratan como a un bicho raro y, cuando vengo a pescar para distraerme, ¡se me acerca un bicho raro!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "16260",
+      "original": "\"Hey Emiya, compared to Sakura who has a lot of screen time, I've only appeared three times.[lr]",
+      "traduccion": "\"Oye, Emiya, Sakura tiene un montón de tiempo en pantalla y yo solo he salido tres veces.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "16261",
+      "original": "Wow, isn't it weird that I can count the number of times on one hand? First of all, there isn't a single little sister who's better than her big brother!\"[wvs][clfg textoff=0 pos=all rule=シャッター左から time=400]",
+      "traduccion": "Vaya, ¿no te parece raro que pueda contarlas con los dedos de una mano? Para empezar, ¡no hay una sola hermana menor que sea mejor que su hermano mayor!\"[wvs][clfg textoff=0 pos=all rule=シャッター左から time=400]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "16262",
+      "original": "Shinji moves to the side of the port.[lr]",
+      "traduccion": "Shinji se aparta hacia un costado del puerto.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "16263",
+      "original": "...He must seriously be freaking out for him to be crouching like a roly-poly.[lr]",
+      "traduccion": "...Debe de estar muy alterado si hasta se hace bolita como una cochinilla.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "16264",
+      "original": "If he had a cardboard box, he probably would put it over his head.[lr]",
+      "traduccion": "Si tuviera una caja de cartón, seguramente se la pondría en la cabeza.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "16265",
+      "original": "I can't help but cry at how negative he's being.",
+      "traduccion": "Su pesimismo me da ganas de llorar."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "16266",
+      "original": "\"Wha[line len=2]Don't be ridiculous. Don't lose, Shinji. Stand up, Shinji![lr]",
+      "traduccion": "\"Qué[line len=2]No digas tonterías. No te rindas, Shinji. ¡Ponte en pie, Shinji![lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "16267",
+      "original": "I thought it was your strength to not notice your unfair treatment at all and not try to read the room one bit...!\"[lr]",
+      "traduccion": "¡Creía que tu fuerte era no darte cuenta del trato injusto que recibes y no molestarte en captar ni un poco el ambiente...!\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "16268",
+      "original": "I cheer him on impulse too.",
+      "traduccion": "También me sale animarlo por impulso."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "16269",
+      "original": "\"...No thanks, I'm tired. I have a spiteful personality to start with, since I got the correct Matou genes.[lr]",
+      "traduccion": "\"...Paso. Estoy cansado. Tengo un carácter rencoroso de entrada, porque me tocaron los genes correctos de los Matou.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "16270",
+      "original": "So my grandfather, my old man, and my old man's little brother suited being distressed on the side like this.\" ",
+      "traduccion": "Así que a mi abuelo, a mi viejo y al hermano menor de mi viejo también se les daba bien apartarse a lamentarse así.\" "
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "16271",
+      "original": "Shinji shuts himself off even more.[lr]",
+      "traduccion": "Shinji se encierra aún más en sí mismo.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "16272",
+      "original": "Well, I think Shinji is a great guy after all for retreating to a place with such a great view.",
+      "traduccion": "Bueno, la verdad es que Shinji tiene buen gusto para escoger un lugar con semejantes vistas para retirarse."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "16273",
+      "original": "\"...It's fine, so can you just go away?[lr]",
+      "traduccion": "\"...Estoy bien. ¿Puedes largarte?[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "16274",
+      "original": "I'm waiting for my soulmate.[lr]",
+      "traduccion": "Estoy esperando a mi alma gemela.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "16275",
+      "original": "This is my last chance to become the main character.[lr]",
+      "traduccion": "Es mi última oportunidad de convertirme en protagonista.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "16276",
+      "original": "I don't have any business with you since you came empty-handed.\"[lr]",
+      "traduccion": "No tengo nada que hablar contigo si viniste con las manos vacías.\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "16277",
+      "original": "He shoos me away.",
+      "traduccion": "Me espanta con un gesto."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "16278",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "16279",
+      "original": "Hmm. I feel like there's nothing that I can do right now.[lr]",
+      "traduccion": "Mmm. Parece que por ahora no puedo hacer nada.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "16280",
+      "original": "I should come again later if I feel like it.",
+      "traduccion": "Volveré más tarde si me dan ganas."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "916254",
+      "original": "Shinji is gazing blankly at the sea empty-handed.[r]",
+      "traduccion": "Shinji mira el mar con aire ausente, con las manos vacías.[r]"
+    }
+  ]
+}

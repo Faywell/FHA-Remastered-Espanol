@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "28d61fdc034be8c9315c38cb2d0e78c6b42b5d5b3d734c529de5e10cd7d8af29",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/74kbr6fa4otl7affv2fvo0sc1h.epk",
+  "entradas": [
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "2948",
+      "original": "\"W-w-why wouldn't I be!? What are your maids doing in my house!?\"[lr]",
+      "traduccion": "\"¡¿C-C-Cómo no voy a sorprenderme?! ¡¿Qué hacen tus sirvientas en mi casa?!\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "2949",
+      "original": "\"Well, it's improper for a lady to go out without her attendants, is it not?\"[lr]",
+      "traduccion": "\"Bueno, no es propio de una dama salir sin su séquito, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "2950",
+      "original": "Illya chuckles lightly.[lr]",
+      "traduccion": "Illya se ríe por lo bajo.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "2951",
+      "original": "...It's bad manners not to have her entourage with her? What year is it?",
+      "traduccion": "...¿Está mal visto que salga sin su séquito? ¿En qué año estamos?"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "2952",
+      "original": "\"...Hold on. I thought you [font italic=true]didn't[font italic=false] like having your maids with you.\"[lr]",
+      "traduccion": "\"...Un momento. Creía que [font italic=true]no[font italic=false] te gustaba que te acompañaran tus sirvientas.\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "2953",
+      "original": "\"Not when I'm out having fun.[lr]",
+      "traduccion": "\"Cuando salgo a divertirme, no.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "2954",
+      "original": "But don't you agree they're convenient at times like this?\"[lr]",
+      "traduccion": "Pero ¿no te parece que son prácticas en momentos como este?\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "2955",
+      "original": "\"Haaah...[cacheimage storage=イリヤ05a(中)][wvl][dash textoff=0 hidefg=0 mx=367 opacity=200 layer=base irot=-0.0 cx=400 imag=1 time=1200 cy=300 mag=1.4 my=-1 storage=i衛宮邸居間(fd) rot=-0.0 accel=-2][movefg textoff=0 opacity=255 time=1200 pos=l accel=-2 storage=イリヤ05a(中)] Still, but this is...\"",
+      "traduccion": "\"Aaah...[cacheimage storage=イリヤ05a(中)][wvl][dash textoff=0 hidefg=0 mx=367 opacity=200 layer=base irot=-0.0 cx=400 imag=1 time=1200 cy=300 mag=1.4 my=-1 storage=i衛宮邸居間(fd) rot=-0.0 accel=-2][movefg textoff=0 opacity=255 time=1200 pos=l accel=-2 storage=イリヤ05a(中)] Aun así, esto es...\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "2956",
+      "original": "I peer in to the kitchen...and see that they really are attending to various chores.[lr]",
+      "traduccion": "Me asomo a la cocina... y compruebo que de verdad están ocupadas haciendo varias tareas.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "2957",
+      "original": "I get a little dizzy, feeling like I'm staring into another dimension. Those maid uniforms look too high-class for my house, making them look like [font italic=true]they're[font italic=false] the masters.[sestop time=1000 nowait=true]",
+      "traduccion": "Me mareo un poco, como si estuviera asomándome a otra dimensión. Esos uniformes son demasiado elegantes para mi casa. Parecen ser [font italic=true]ellas[font italic=false] las dueñas.[sestop time=1000 nowait=true]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "2958",
+      "original": "\"What? Hmm, Shirou, don't tell me...\"[lr]",
+      "traduccion": "\"¿Qué? Mmm, Shirou, no me digas...\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "2960",
+      "original": "\"Are you upset because the kitchen is your territory and someone else is in it?\"[lr]",
+      "traduccion": "\"¿Te molesta que haya alguien más en la cocina porque la consideras tu territorio?\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "2961",
+      "original": "\"Huh...?\"",
+      "traduccion": "\"¿Eh...?\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "2962",
+      "original": "...It [font italic=true]is[font italic=false] making me uncomfortable, now that she mentions it.[lr]",
+      "traduccion": "...Ahora que lo dice, [font italic=true]sí[font italic=false] me incomoda.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "2963",
+      "original": "Everyone uses the kitchen, so it's not as if I mean to hog it to myself, but...",
+      "traduccion": "Todos usan la cocina. Tampoco quiero acapararla, pero..."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "2964",
+      "original": "\"Aha. Sella and Leys are strangers to you, so you're afraid of them infringing on your territory.[lr]",
+      "traduccion": "\"Ajá. Como apenas conoces a Sella y a Leys, te inquieta que invadan tu territorio.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "2965",
+      "original": "You probably don't mind Sakura and the others because they're like family to you.\"[lr]",
+      "traduccion": "Seguro que no te molesta que Sakura y los demás la usen porque son como de la familia.\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "2966",
+      "original": "\"...Makes sense. You might be right about that. I don't think I'd mind you being in there, though.\"[lr]",
+      "traduccion": "\"...Tiene sentido. Puede que tengas razón. Aunque no creo que me molestara si estuvieras tú ahí.\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "2967",
+      "original": "If Illya was in the kitchen...she wouldn't be tall enough to use the counter.[lr]",
+      "traduccion": "Si Illya estuviera en la cocina... no alcanzaría la encimera.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "2968",
+      "original": "While I picture that image, a white figure emerges from the kitchen.",
+      "traduccion": "Mientras me imagino la escena, una figura de blanco sale de la cocina."
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "2969",
+      "original": "\"Tea is ready, Mistress.\"[wvs][sestop time=300 nowait=true][lr]",
+      "traduccion": "\"El té está listo, señorita.\"[wvs][sestop time=300 nowait=true][lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "2970",
+      "original": "\"Here you go, Illya. [cacheimage storage=リズ01a(中)][wvl][chgfg time=300 storage=リズ01a(中) textoff=0]Careful. It's hot.\"[lr]",
+      "traduccion": "\"Aquí tienes, Illya. [cacheimage storage=リズ01a(中)][wvl][chgfg time=300 storage=リズ01a(中) textoff=0]Cuidado. Quema.\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "2971",
+      "original": "The maid who speaks awkwardly, Leysritt, sets a cup in front of Illya.[lr]",
+      "traduccion": "Leysritt, la sirvienta que habla con cierta torpeza, pone una taza delante de Illya.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "2972",
+      "original": "But...there are no expensive cups and saucers like this in this house.",
+      "traduccion": "Pero... en esta casa no hay tazas ni platos tan caros como esos."
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "2973",
+      "original": "Meanwhile...[lr]",
+      "traduccion": "Mientras tanto...[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "2974",
+      "original": "\"...Master Emiya.\"[lr]",
+      "traduccion": "\"...Señor Emiya.\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "2975",
+      "original": "\"Y-[wvl][shock vmax=20 time=200 count=-2]yeah...?\"[lr]",
+      "traduccion": "\"¿S-[wvl][shock vmax=20 time=200 count=-2]Sí...?\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "2976",
+      "original": "The governess-like Sella, perhaps my greatest foe in the Einzbern Castle, approaches me.",
+      "traduccion": "Sella, que parece una institutriz y quizá sea mi mayor enemiga en el castillo de los Einzbern, se acerca."
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "2977",
+      "original": "\"Master Emiya, this is the highest grade of early autumnal Darjeeling tea, sourced from our house's friendship with the Thurbo Estate.\"[lr]",
+      "traduccion": "\"Señor Emiya, este es té Darjeeling de principios de otoño, de la más alta calidad. Lo conseguimos gracias a la amistad de nuestra casa con la finca Thurbo.\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "2978",
+      "original": "\"Early...autum-what?\"[lr]",
+      "traduccion": "\"¿De principios de... oto-qué?\"[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "2979",
+      "original": "Argh... I'm not sure how well I'd react to Japanese tea, but she must be attacking me because she knows I'm not familiar with black teas...!",
+      "traduccion": "Uf... Si fuera té japonés, no sé cómo reaccionaría, pero me está atacando porque sabe que no entiendo de té negro..."
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "2980",
+      "original": "\"This is a special varietal that is normally served only to our patriarch, friends of the house, or guests with whom we have a long association.[lr]",
+      "traduccion": "\"Es una variedad especial que normalmente solo se sirve a nuestro patriarca, a los amigos de la casa y a los invitados con quienes tenemos una relación de muchos años.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "2981",
+      "original": "Therefore, Master Shirou Emiya...\"[lr]",
+      "traduccion": "Por lo tanto, señor Shirou Emiya...\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "2982",
+      "original": "\"Wh-[wvl][shock vmax=20 time=200 count=-2]what? It's just some expensive tea, right?\"",
+      "traduccion": "\"¿Q-[wvl][shock vmax=20 time=200 count=-2]Qué? Solo es un té caro, ¿verdad?\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "2983",
+      "original": "\"What a basic statement. It is not a question of its [font italic=true]price[font italic=false].[lr]",
+      "traduccion": "\"Qué comentario tan elemental. No se trata de su [font italic=true]precio[font italic=false].[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "2984",
+      "original": "I should not need to say this, but this tea is a sign of my mistress's favor.[lr]",
+      "traduccion": "No debería tener que decirlo, pero este té es una muestra del aprecio que le tiene mi señora.[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "2985",
+      "original": "Do you understand, Master Shirou Emiya?[lr]",
+      "traduccion": "¿Lo comprende, señor Shirou Emiya?[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "2986",
+      "original": "You must taste my mistress's feelings with care, and never betray her faith in you.\"[lr]",
+      "traduccion": "Saboree con cuidado los sentimientos de mi señora y jamás traicione la confianza que deposita en usted.\"[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "2988",
+      "original": "She says it with a vigor that clearly isn't asking for my consent.[lr]",
+      "traduccion": "Lo dice con una firmeza que deja claro que no me está pidiendo permiso.[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "2989",
+      "original": "I can't believe I'm getting a lecture before I even get my tea.",
+      "traduccion": "No puedo creer que me estén sermoneando antes siquiera de tomar el té."
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "2990",
+      "original": "Illya's grinning.[lr]",
+      "traduccion": "Illya sonríe de oreja a oreja.[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "2991",
+      "original": "Is it that funny to watch me get lectured? ...I guess it must be.",
+      "traduccion": "¿Tanta gracia le hace que me sermoneen? ...Supongo que sí."
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "2992",
+      "original": "\"Haaah... Thank you for the tea.\"[lr]",
+      "traduccion": "\"Aaah... Gracias por el té.\"[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "2993",
+      "original": "I'm being made to feel ashamed for having tea in my own house.[lr]",
+      "traduccion": "Me hacen sentir avergonzado por tomar té en mi propia casa.[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "2994",
+      "original": "...Even I can tell how excellent this tea is.[lr]",
+      "traduccion": "...Hasta yo me doy cuenta de lo excelente que es este té.[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "2995",
+      "original": "It has an incredibly refined aroma, and tastes sweet and smooth without needing to add anything to it.",
+      "traduccion": "Tiene un aroma sorprendentemente refinado. Es dulce y suave sin necesidad de añadirle nada."
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "2996",
+      "original": "\"...Oh yeah, Shirou?[lr]",
+      "traduccion": "\"...Ah, por cierto, Shirou.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "2997",
+      "original": "I brought this today because I wanted to, but don't worry about it, okay? It's not like I'm asking you to have tea on hand that's this fancy.\"[lr]",
+      "traduccion": "Lo traje hoy porque me apetecía. No te preocupes, ¿sí? No estoy pidiéndote que tengas un té así de elegante en casa.\"[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "2998",
+      "original": "\"...I appreciate you saying that. And sorry for always serving you cheap tea.\"",
+      "traduccion": "\"...Te agradezco que lo digas. Y perdón por servirte siempre té barato.\""
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "2999",
+      "original": "I feel ashamed of serving Illya cheap genmaicha [chgfg time=300 storage=リズ01a(中) textoff=0]when she normally gets to drink stuff like this at home.[lr]",
+      "traduccion": "Me da vergüenza servirle a Illya genmaicha barato [chgfg time=300 storage=リズ01a(中) textoff=0]cuando en su casa suele tomar cosas como esta.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "3000",
+      "original": "On top of that...[chgfg time=100 storage=リズ01b(中) textoff=0][chgfg time=300 storage=リズ01a(中) textoff=0][wait canskip=0 time=300]being flanked by Sella and Leys is incredibly unsettling.",
+      "traduccion": "Encima...[chgfg time=100 storage=リズ01b(中) textoff=0][chgfg time=300 storage=リズ01a(中) textoff=0][wait canskip=0 time=300]tener a Sella y Leys una a cada lado me pone de los nervios."
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "3001",
+      "original": "\"Shirou, I bet you want dessert, don't you?\"[lr]",
+      "traduccion": "\"Shirou, seguro que quieres postre, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "3002",
+      "original": "\"Uh...sure... Did you bring that, too?\"[lr]",
+      "traduccion": "\"Eh... claro... ¿También lo trajiste?\"[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "3003",
+      "original": "\"Of course. Sella, Leys.\"",
+      "traduccion": "\"Por supuesto. Sella, Leys.\""
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "3004",
+      "original": "The maids break into motion again.[lr]",
+      "traduccion": "Las sirvientas vuelven a ponerse en marcha.[lr]"
+    }
+  ]
+}

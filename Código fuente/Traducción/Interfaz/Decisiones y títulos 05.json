@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "7791100839f17ffbda974c53a2201f188d19a7df0f604a722b2346fce5b6a2e1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/statictext.epk",
+  "entradas": [
+    {
+      "linea": 421,
+      "columna": "text",
+      "id": "465",
+      "original": "時間経過",
+      "traduccion": "Pasa el tiempo"
+    },
+    {
+      "linea": 422,
+      "columna": "text",
+      "id": "466",
+      "original": "時間経過",
+      "traduccion": "Pasa el tiempo"
+    },
+    {
+      "linea": 423,
+      "columna": "text",
+      "id": "469",
+      "original": "就寝。",
+      "traduccion": "Acostarse."
+    },
+    {
+      "linea": 424,
+      "columna": "text",
+      "id": "470",
+      "original": "Sleeping Night",
+      "traduccion": "Noche de sueño"
+    },
+    {
+      "linea": 425,
+      "columna": "text",
+      "id": "471",
+      "original": "The Final Night",
+      "traduccion": "La última noche"
+    },
+    {
+      "linea": 426,
+      "columna": "text",
+      "id": "472",
+      "original": "時間経過",
+      "traduccion": "Pasa el tiempo"
+    },
+    {
+      "linea": 427,
+      "columna": "text",
+      "id": "473",
+      "original": "Spider Ladder",
+      "traduccion": "Escalera de araña"
+    },
+    {
+      "linea": 428,
+      "columna": "text",
+      "id": "474",
+      "original": "Spiral Ladder",
+      "traduccion": "Escalera de caracol"
+    },
+    {
+      "linea": 429,
+      "columna": "text",
+      "id": "475",
+      "original": "Broad Bridge",
+      "traduccion": "Puente ancho"
+    },
+    {
+      "linea": 430,
+      "columna": "text",
+      "id": "476",
+      "original": "Inverted Moon of Heaven",
+      "traduccion": "Luna invertida del cielo"
+    },
+    {
+      "linea": 431,
+      "columna": "text",
+      "id": "477",
+      "original": "Epilogue",
+      "traduccion": "Epílogo"
+    },
+    {
+      "linea": 432,
+      "columna": "text",
+      "id": "478",
+      "original": "時間経過",
+      "traduccion": "Pasa el tiempo"
+    },
+    {
+      "linea": 433,
+      "columna": "text",
+      "id": "483",
+      "original": "Key of the Beginning",
+      "traduccion": "La llave del comienzo"
+    },
+    {
+      "linea": 434,
+      "columna": "text",
+      "id": "486",
+      "original": "時間経過",
+      "traduccion": "Pasa el tiempo"
+    },
+    {
+      "linea": 435,
+      "columna": "text",
+      "id": "487",
+      "original": "時間経過",
+      "traduccion": "Pasa el tiempo"
+    },
+    {
+      "linea": 436,
+      "columna": "text",
+      "id": "488",
+      "original": "（夜マップ開始。フラグ管理）",
+      "traduccion": "(Inicio del mapa nocturno. Control de indicadores)."
+    },
+    {
+      "linea": 437,
+      "columna": "text",
+      "id": "489",
+      "original": "Business Window",
+      "traduccion": "Ventana de negocios"
+    },
+    {
+      "linea": 438,
+      "columna": "text",
+      "id": "490",
+      "original": "（フラグ。何日か）",
+      "traduccion": "(Indicador. Depende del día)."
+    },
+    {
+      "linea": 439,
+      "columna": "text",
+      "id": "491",
+      "original": "staffroll",
+      "traduccion": "Créditos"
+    },
+    {
+      "linea": 440,
+      "columna": "text",
+      "id": "492",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 441,
+      "columna": "text",
+      "id": "496",
+      "original": "時間経過",
+      "traduccion": "Pasa el tiempo"
+    },
+    {
+      "linea": 442,
+      "columna": "text",
+      "id": "497",
+      "original": "時間経過",
+      "traduccion": "Pasa el tiempo"
+    },
+    {
+      "linea": 443,
+      "columna": "text",
+      "id": "498",
+      "original": "時間経過",
+      "traduccion": "Pasa el tiempo"
+    },
+    {
+      "linea": 444,
+      "columna": "text",
+      "id": "499",
+      "original": "時間経過",
+      "traduccion": "Pasa el tiempo"
+    },
+    {
+      "linea": 445,
+      "columna": "text",
+      "id": "500",
+      "original": "裏マップ入り口",
+      "traduccion": "Entrada al mapa alterno"
+    },
+    {
+      "linea": 451,
+      "columna": "text",
+      "id": "506",
+      "original": "Love Detective Himuro (Act 1)",
+      "traduccion": "Himuro, detective del amor (acto 1)"
+    },
+    {
+      "linea": 454,
+      "columna": "text",
+      "id": "509",
+      "original": "Sequel",
+      "traduccion": "Epílogo"
+    },
+    {
+      "linea": 455,
+      "columna": "text",
+      "id": "510",
+      "original": "Love Detective Himuro (Act 2)",
+      "traduccion": "Himuro, detective del amor (acto 2)"
+    },
+    {
+      "linea": 456,
+      "columna": "text",
+      "id": "511",
+      "original": "Love Detective Himuro (Act 3)",
+      "traduccion": "Himuro, detective del amor (acto 3)"
+    },
+    {
+      "linea": 457,
+      "columna": "text",
+      "id": "513",
+      "original": "アインツベルンの森へ",
+      "traduccion": "Hacia el bosque de los Einzbern"
+    },
+    {
+      "linea": 458,
+      "columna": "text",
+      "id": "514",
+      "original": "Therefore, Keep Out",
+      "traduccion": "Por eso, no pases"
+    },
+    {
+      "linea": 459,
+      "columna": "text",
+      "id": "515",
+      "original": "Incoming Storm",
+      "traduccion": "Se acerca la tormenta"
+    },
+    {
+      "linea": 460,
+      "columna": "text",
+      "id": "516",
+      "original": "Quiz Fiend",
+      "traduccion": "El demonio del cuestionario"
+    },
+    {
+      "linea": 461,
+      "columna": "text",
+      "id": "346",
+      "original": "Ghost Gossip",
+      "traduccion": "Chismes de fantasmas"
+    },
+    {
+      "linea": 462,
+      "columna": "text",
+      "id": "521",
+      "original": "Memory",
+      "traduccion": "Recuerdo"
+    },
+    {
+      "linea": 464,
+      "columna": "text",
+      "id": "523",
+      "original": "Castle Sunset",
+      "traduccion": "Atardecer en el castillo"
+    },
+    {
+      "linea": 465,
+      "columna": "text",
+      "id": "528",
+      "original": "Give Up",
+      "traduccion": "Rendirse"
+    },
+    {
+      "linea": 466,
+      "columna": "text",
+      "id": "531",
+      "original": "Ghost Gossip Glamorous",
+      "traduccion": "Chismes de fantasmas con glamour"
+    },
+    {
+      "linea": 467,
+      "columna": "text",
+      "id": "532",
+      "original": "クイズ鬼の逆襲",
+      "traduccion": "El contraataque del demonio del cuestionario"
+    },
+    {
+      "linea": 468,
+      "columna": "text",
+      "id": "533",
+      "original": "Star Dress",
+      "traduccion": "Vestido de estrellas"
+    },
+    {
+      "linea": 469,
+      "columna": "text",
+      "id": "534",
+      "original": "クイズ鬼に任せる",
+      "traduccion": "Dejar que se encargue el demonio del cuestionario"
+    },
+    {
+      "linea": 470,
+      "columna": "text",
+      "id": "535",
+      "original": "Before the Finale",
+      "traduccion": "Antes del final"
+    },
+    {
+      "linea": 471,
+      "columna": "text",
+      "id": "536",
+      "original": "Sleeping Night / Winter",
+      "traduccion": "Noche de sueño / Invierno"
+    },
+    {
+      "linea": 472,
+      "columna": "text",
+      "id": "539",
+      "original": "Cup of Heaven",
+      "traduccion": "Copa del Cielo"
+    },
+    {
+      "linea": 473,
+      "columna": "text",
+      "id": "540",
+      "original": "Still Unfulfilled",
+      "traduccion": "Aún sin cumplir"
+    },
+    {
+      "linea": 474,
+      "columna": "text",
+      "id": "541",
+      "original": "初級編",
+      "traduccion": "Episodio para principiantes"
+    },
+    {
+      "linea": 475,
+      "columna": "text",
+      "id": "542",
+      "original": "中級編",
+      "traduccion": "Episodio intermedio"
+    },
+    {
+      "linea": 476,
+      "columna": "text",
+      "id": "543",
+      "original": "Sleeping Night / Illya",
+      "traduccion": "Noche de sueño / Illya"
+    },
+    {
+      "linea": 477,
+      "columna": "text",
+      "id": "544",
+      "original": "LONG WAY TO GO",
+      "traduccion": "QUEDA MUCHO CAMINO"
+    },
+    {
+      "linea": 478,
+      "columna": "text",
+      "id": "545",
+      "original": "More Jungle Juice",
+      "traduccion": "Más jugo de la selva"
+    },
+    {
+      "linea": 479,
+      "columna": "text",
+      "id": "546",
+      "original": "Let Ghosts Wail",
+      "traduccion": "Que los fantasmas se lamenten"
+    },
+    {
+      "linea": 480,
+      "columna": "text",
+      "id": "547",
+      "original": "Jungle Bus = There",
+      "traduccion": "Autobús de la selva = allá"
+    },
+    {
+      "linea": 481,
+      "columna": "text",
+      "id": "548",
+      "original": "Back to Town",
+      "traduccion": "Vuelta a la ciudad"
+    },
+    {
+      "linea": 482,
+      "columna": "text",
+      "id": "549",
+      "original": "風雲イリヤ城",
+      "traduccion": "Tempest! Illya's Castle"
+    },
+    {
+      "linea": 483,
+      "columna": "text",
+      "id": "550",
+      "original": "到着",
+      "traduccion": "Llegada"
+    }
+  ]
+}

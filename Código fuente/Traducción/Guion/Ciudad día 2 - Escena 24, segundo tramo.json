@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "12957adb3a3a990e15f491e5ed7598c55d04dc5bf2ae03b5a2f0dc21be1d6b93",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0e48k71fsdomgcpo2k9299ump3.epk",
+  "entradas": [
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "14764",
+      "original": "\"No way, [wvl][move textoff=0 opacity=255 base=凛私服16e(近)b cx=294 layer=0 py=375 px=596 affine=(502,184,106.219,1,255,294,267) time=300 cy=267 mag=1 deg=28.926 accel=0]AH[line len=3]!\"[wvs][se storage=se529.wav][lr]",
+      "traduccion": "\"No puede ser, [wvl][move textoff=0 opacity=255 base=凛私服16e(近)b cx=294 layer=0 py=375 px=596 affine=(502,184,106.219,1,255,294,267) time=300 cy=267 mag=1 deg=28.926 accel=0]¡AAH[line len=3]!\"[wvs][se storage=se529.wav][lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "14765",
+      "original": "No, it's not![lr]",
+      "traduccion": "¡No, no funciona![lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "14766",
+      "original": "Inside the box [se storage=se045.wav]as it rolls, [se storage=se151.wav]it transforms into an unbearable ride...![se storage=se138.wav]",
+      "traduccion": "Dentro del cofre, [se storage=se045.wav]mientras rueda, [se storage=se151.wav]¡esto se convierte en una atracción insoportable...![se storage=se138.wav]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "14767",
+      "original": "\"You touched me! [wvl][se storage=se073.wav]With your hand just now!\"[wvs][se storage=se528.wav][lr]",
+      "traduccion": "\"¡Me tocaste! [wvl][se storage=se073.wav]¡Ahora mismo, con la mano!\"[wvs][se storage=se528.wav][lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "14768",
+      "original": "\"It was an irresistible force!\"[lr]",
+      "traduccion": "\"¡Fue por la fuerza del giro!\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "14769",
+      "original": "\"Hey, [wvl][se storage=se057.wav]where are you putting your head!?\"[wvs][se storage=se530.wav][lr]",
+      "traduccion": "\"¡Oye! [wvl][se storage=se057.wav]¡¿Dónde pones la cabeza?!\"[wvs][se storage=se530.wav][lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "14770",
+      "original": "\"I said it was an [wvl][se storage=se422.wav]irresistible force!\"",
+      "traduccion": "\"¡Te digo que fue por [wvl][se storage=se422.wav]la fuerza del giro!\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "14771",
+      "original": "\"Hey! [wvl][se storage=se529.wav]Don't punch me!\"[lr]",
+      "traduccion": "\"¡Oye! [wvl][se storage=se529.wav]¡No me pegues!\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "14772",
+      "original": "\"You're striking it lucky, [wvl][se storage=se110.wav]so let me punch you at least once!\"[wvs][se storage=se115.wav][lr]",
+      "traduccion": "\"Como estás teniendo tanta suerte, [wvl][se storage=se110.wav]¡déjame pegarte por lo menos una vez!\"[wvs][se storage=se115.wav][lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "14773",
+      "original": "\"Guh, it's already the third one, [wvl][se storage=se150.wav]this is just abuse!\"",
+      "traduccion": "\"Uf, ¡ya van tres! [wvl][se storage=se150.wav]¡Esto ya es abuso!\""
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "14774",
+      "original": "\"Ow...\"[lr]",
+      "traduccion": "\"Ay...\"[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "14775",
+      "original": "\"H-Hey, are you okay?\"[lr]",
+      "traduccion": "\"O-Oye, ¿estás bien?\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "14776",
+      "original": "\"I'm okay, I just cut the tip of my finger.\"[lr]",
+      "traduccion": "\"Estoy bien. Solo me corté la punta de un dedo.\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "14777",
+      "original": "[line len=3]I feel the sharp edges of broken glass.",
+      "traduccion": "[line len=3]Noto los bordes afilados de un vidrio roto."
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "14778",
+      "original": "\"Hm... They broke.[lr]",
+      "traduccion": "\"Mmm... Se rompieron.[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "14779",
+      "original": "I have to remake it, ugh, an unexpected expense...\"[lr]",
+      "traduccion": "Tengo que hacerlos de nuevo. Uf, un gasto inesperado...\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "14780",
+      "original": "Tohsaka's glasses... They're still on the floor.[lr]",
+      "traduccion": "Los anteojos de Tohsaka... Todavía están en el suelo.[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "14781",
+      "original": "But, thanks to us moving this much,[lr]",
+      "traduccion": "Y, después de todo lo que nos movimos,[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "14782",
+      "original": "[line len=3]the lid is still closed.",
+      "traduccion": "[line len=3]la tapa sigue cerrada."
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "14783",
+      "original": "\"It... didn't work?\"[lr]",
+      "traduccion": "\"¿No... funcionó?\"[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "14784",
+      "original": "\"No way...[lr]",
+      "traduccion": "\"No puede ser...[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "14785",
+      "original": "W-Wahhh...\"[lr]",
+      "traduccion": "A-Aaaah...\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "14786",
+      "original": "Tohsaka must be in shock that we weren't able to escape, as she lets out a groan.[lr]",
+      "traduccion": "Tohsaka suelta un gemido. Debe de estar consternada porque no conseguimos escapar.[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "14787",
+      "original": "Have we tried everything we can?",
+      "traduccion": "¿Ya probamos todo lo que podíamos?"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "14788",
+      "original": "\"But well... If the treasure box is turned over weirdly, then it should be easier to notice for whoever comes by.[lr]",
+      "traduccion": "\"Bueno... Si el cofre está volcado de una manera rara, a quien pase por aquí le será más fácil fijarse.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "14789",
+      "original": "All we can do is wait for someone to come[line len=3]\"[lr]",
+      "traduccion": "Lo único que podemos hacer es esperar a que venga alguien[line len=3]\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "14790",
+      "original": "\"No, [cacheimage storage=凛私服14d(近)][wvl][se volume=70 storage=se082.wav][shock vmax=30 time=500 count=-4][chgfg pos=c textoff=0 time=300 storage=凛私服14d(近)]we don't have time to leave it up to fate like that! We can only wait for thirty more minutes!\"[lr]",
+      "traduccion": "\"No, [cacheimage storage=凛私服14d(近)][wvl][se volume=70 storage=se082.wav][shock vmax=30 time=500 count=-4][chgfg pos=c textoff=0 time=300 storage=凛私服14d(近)]¡no tenemos tiempo para dejarlo al azar! ¡Solo podemos esperar media hora más!\"[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "14791",
+      "original": "Tohsaka glares at me with bloodshot eyes.",
+      "traduccion": "Tohsaka me fulmina con los ojos inyectados en sangre."
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "14792",
+      "original": "...That seems like an awfully clear time limit.[lr]",
+      "traduccion": "...Es un plazo curiosamente preciso.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "14793",
+      "original": "Thirty more minutes... Is that because October 11th will end...? No, it can't be.",
+      "traduccion": "Media hora más... ¿Será porque va a terminar el 11 de octubre...? No, no puede ser."
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "14794",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "\"...¿Eh?\"[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "14795",
+      "original": "I feel my way through.[lr]",
+      "traduccion": "Busco a tientas.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "14796",
+      "original": "I can tell right away that it's a unique shape.[lr]",
+      "traduccion": "Por la forma la reconozco enseguida.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "14797",
+      "original": "A wand with wings.[lr]",
+      "traduccion": "Una varita con alas.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "14798",
+      "original": "The one that Tohsaka was particular about[line len=3]",
+      "traduccion": "Esa que Tohsaka tanto se empeñaba en cuidar[line len=3]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "14799",
+      "original": "[font italic=true]...Huh?[font italic=false][lr]",
+      "traduccion": "[font italic=true]...¿Eh?[font italic=false][lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "14800",
+      "original": "Something's lit up, but that is...[lr]",
+      "traduccion": "Hay algo brillando, pero eso es...[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "14801",
+      "original": "There's no doubt. It's [font italic=true]that[font italic=false] stick.[lr]",
+      "traduccion": "No hay duda. Es [font italic=true]esa[font italic=false] varita.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "14802",
+      "original": "...When I think back, we ended up in this situation because of that wand.",
+      "traduccion": "...Ahora que lo pienso, acabamos así por culpa de esa varita."
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "14804",
+      "original": "...But, I wonder why it's lit up.[lr]",
+      "traduccion": "...Pero ¿por qué estará brillando?[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "14805",
+      "original": "...Is it because we're in a dark box?[lr]",
+      "traduccion": "...¿Será porque estamos en un cofre oscuro?[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "14806",
+      "original": "The ordinary red light is more ominous than ever... Better yet, it's starting to look promising...",
+      "traduccion": "Esa simple luz roja resulta más siniestra que nunca... O, mejor dicho, empieza a parecerme prometedora..."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "14807",
+      "original": "\"Guh! No, pull your hand back, Shirou!\"[lr]",
+      "traduccion": "\"¡Ghh! ¡No, aparta la mano, Shirou!\"[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "14808",
+      "original": "\"Hrrk!?\"[lr]",
+      "traduccion": "\"¡¿Ghj?!\"[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "14809",
+      "original": "I come to my senses from Tohsaka's reprimand![lr]",
+      "traduccion": "¡El regaño de Tohsaka me hace volver en mí![lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "14810",
+      "original": "I was about to pick up that wand.",
+      "traduccion": "Estaba a punto de recoger la varita."
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "14811",
+      "original": "\"...That was close... Give me a break. We're already running out of time. Don't add onto the trouble any further.\"[lr]",
+      "traduccion": "\"...Por poco... Dame un respiro. Ya casi no nos queda tiempo. No nos metas en más problemas.\"[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "14812",
+      "original": "Tohsaka drops her shoulders.[lr]",
+      "traduccion": "Tohsaka baja los hombros.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "14813",
+      "original": "On the contrary, the mysterious wand seems to disappointingly dim its shine.",
+      "traduccion": "En cambio, el brillo de la misteriosa varita se atenúa, como si se hubiera decepcionado."
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "14815",
+      "original": "How suspicious.[lr]",
+      "traduccion": "Qué sospechoso.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "14816",
+      "original": "I thought it was just some toy all this time, but now it's exceptionally suspicious.[lr]",
+      "traduccion": "Todo este tiempo creí que era un juguete, pero ahora sí que parece sospechosa.[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "14817",
+      "original": "...It also seems to be releasing a lot of magical energy.",
+      "traduccion": "...Y también parece emitir una gran cantidad de energía mágica."
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "14818",
+      "original": "\"...Tohsaka. What is that wand?[lr]",
+      "traduccion": "\"...Tohsaka. ¿Qué es esa varita?[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "14819",
+      "original": "Is it some kind of cursed item?\"[lr]",
+      "traduccion": "¿Es una especie de objeto maldito?\"[lr]"
+    }
+  ]
+}

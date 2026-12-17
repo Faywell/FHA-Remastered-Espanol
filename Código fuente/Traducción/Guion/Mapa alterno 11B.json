@@ -1,0 +1,441 @@
+{
+  "sha256_origen": "6fab44e50dd3cb14965fb9fbaa074392f5bd9310266576ab930767e0e0f24dd3",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4srpcang4drd31p2frat56b4kl.epk",
+  "entradas": [
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "36447",
+      "original": "\"Hmm...hm... Ryudou, huh... He doesn't get along with Tohsaka, either.\"",
+      "traduccion": "\"Mmm... Mmm... Ryudou, ¿eh? Tampoco se lleva bien con Tohsaka.\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "36448",
+      "original": "\"She's more like his nemesis. The discord between Lady Tohsaka and President Ryudou is well known.\"",
+      "traduccion": "\"Más bien ella es su némesis. Todo el mundo conoce la rivalidad entre Lady Tohsaka y el presidente Ryudou.\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "36449",
+      "original": "\"...I see. Nice.\"",
+      "traduccion": "\"...Ahora entiendo. Excelente.\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "36450",
+      "original": "What is she thinking about?[lr]",
+      "traduccion": "¿Qué estará pensando?[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "36451",
+      "original": "Her disgruntled expression vanishes, replaced by a delighted grin.",
+      "traduccion": "Su expresión de fastidio se esfuma y da paso a una sonrisa encantada."
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "36452",
+      "original": "\"All right. Let's get Ryudou and Mitsuzuri together.\"",
+      "traduccion": "\"Bien. Juntemos a Ryudou y a Mitsuzuri.\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "36453",
+      "original": "\"...I'm not sure what you're getting at, Makino-G. We're not trying to be matchmakers. We were just discussing the viability of their relationship.\"",
+      "traduccion": "\"...No sé adónde quieres llegar, Makino-G. No pretendemos hacer de casamenteras. Solo hablábamos de si su relación era posible.\""
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "36454",
+      "original": "\"It's fiiiine, Himuro. That isn't the important thing here. Hm... Mufufufu. So that's how it is, Mitsuzuri. If we get her with Ryudou, then I won't have to deal with that attitude anymore... Heeheehee.\"",
+      "traduccion": "\"No pasa naaada, Himuro. Eso es lo de menos. Mmm... Je, je, je. Conque esas tenemos, Mitsuzuri. Si conseguimos que salga con Ryudou, ya no tendré que aguantar esa actitud... Je, je, je.\""
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "36455",
+      "original": "Makidera is in bizarrely good cheer.[lr]",
+      "traduccion": "Makidera está de un humor extrañamente bueno.[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "36456",
+      "original": "It's enough to make me wave my hand in front of her face to check if she's still with us.",
+      "traduccion": "Tanto que paso la mano frente a su cara para comprobar si aún está con nosotras."
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "36457",
+      "original": "\"What do we do, Kane? Maki's acting weird...\"",
+      "traduccion": "\"¿Qué hacemos, Kane? Maki se está portando raro...\""
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "36458",
+      "original": "\"It's all right, Yukika. She's still Makino-G at the end of the day.\"",
+      "traduccion": "\"Está bien, Yukika. A fin de cuentas, sigue siendo Makino-G.\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "36459",
+      "original": "\"[se storage=se197.wav]Gong gong gong![wvl][se storage=se197.wav] You sure know your stuff, Kane! [cacheimage storage=蒔寺制服02c(近)][wvl canskip=false time=400][chgfg time=300 storage=蒔寺制服02c(近) textoff=0]No wonder you're our Zhuge Liang!\"",
+      "traduccion": "\"[se storage=se197.wav]¡Gong, gong, gong![wvl][se storage=se197.wav] ¡Tú sí que sabes, Kane! [cacheimage storage=蒔寺制服02c(近)][wvl canskip=false time=400][chgfg time=300 storage=蒔寺制服02c(近) textoff=0]¡Con razón eres nuestra Zhuge Liang!\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "36460",
+      "original": "...Apparently, she's ringing an imaginary gong.[lr]",
+      "traduccion": "...Al parecer, está haciendo sonar un gong imaginario.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "36461",
+      "original": "I really would like to know whether she's praising me or just getting carried away with her own delusions.",
+      "traduccion": "De verdad me gustaría saber si me está elogiando o si solo se dejó llevar por sus delirios."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "36462",
+      "original": "I press my fingers against my temples to stave off the headache.[lr]",
+      "traduccion": "Me presiono las sienes con los dedos para ahuyentar el dolor de cabeza.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "36463",
+      "original": "I feel like we're losing sight of our initial objective...",
+      "traduccion": "Siento que estamos perdiendo de vista nuestro objetivo inicial..."
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "36464",
+      "original": "\"If Kane is Zhuge Liang, then who does that make me?\"",
+      "traduccion": "\"Si Kane es Zhuge Liang, ¿quién soy yo?\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "36465",
+      "original": "\"Hm, it's hard to compare you to a general, Yukicchi. [cacheimage storage=蒔寺制服02d(近)][wvl canskip=false time=400][chgfg time=300 storage=蒔寺制服02d(近) textoff=0]Maybe Lu Su... [cacheimage storage=蒔寺制服03a(近)][wvl canskip=false time=800][chgfg time=300 storage=蒔寺制服03a(近) textoff=0]Never mind that. We need to find a witness as usual, right?\"",
+      "traduccion": "\"Mmm, cuesta compararte con un general, Yukicchi. [cacheimage storage=蒔寺制服02d(近)][wvl canskip=false time=400][chgfg time=300 storage=蒔寺制服02d(近) textoff=0]Tal vez Lu Su... [cacheimage storage=蒔寺制服03a(近)][wvl canskip=false time=800][chgfg time=300 storage=蒔寺制服03a(近) textoff=0]En fin, tenemos que buscar a un testigo, como siempre, ¿no?\""
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "36466",
+      "original": "Beaten to the punch, I simply nod.[lr]",
+      "traduccion": "Como se me adelantó, me limito a asentir.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "36467",
+      "original": "Makidera being Makidera, it seems that she wants to prove that the temple boy is dating Lady Mitsuzuri. I wonder where her newfound enthusiasm is coming from.",
+      "traduccion": "Siendo Makidera como es, parece que ahora quiere demostrar que el chico del templo sale con Lady Mitsuzuri. Me pregunto de dónde salió tanto entusiasmo."
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "36468",
+      "original": "\"Who should we ask first? I believe Ryudou has a brother.\"",
+      "traduccion": "\"¿A quién deberíamos preguntar primero? Creo que Ryudou tiene un hermano.\""
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "36469",
+      "original": "\"Yeah, I've seen him at Ryudou Temple. He's a monk.\"",
+      "traduccion": "\"Sí, lo he visto en el templo Ryudou. Es monje.\""
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "36470",
+      "original": "...It's too unreasonable to ask a sworn monk about the love life of his layperson little brother. Even more unreasonable than asking Mitsuzuri's little brother.",
+      "traduccion": "...Es demasiado pedirle a un monje ordenado que hable de la vida amorosa de su hermano menor, que es laico. Todavía más descabellado que preguntarle al hermanito de Mitsuzuri."
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "36471",
+      "original": "\"The kid's practically made of doom and gloom, right down to his blood vessels.\"",
+      "traduccion": "\"Ese chico está hecho de pura tristeza y pesimismo, hasta en los vasos sanguíneos.\""
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "36472",
+      "original": "\"Down to the cellular or genetic level, perhaps... [cacheimage storage=氷室制服02d(近)][wvl canskip=false time=400][chgfg time=300 storage=氷室制服02d(近) textoff=0]Well then, what should we do? At this point Ryudou's lack of social skills is a curse.\"",
+      "traduccion": "\"Hasta en las células o en los genes, quizá... [cacheimage storage=氷室制服02d(近)][wvl canskip=false time=400][chgfg time=300 storage=氷室制服02d(近) textoff=0]Bien, ¿y ahora qué hacemos? A estas alturas, la falta de habilidades sociales de Ryudou es una maldición.\""
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "36473",
+      "original": "I frown.[lr]",
+      "traduccion": "Frunzo el ceño.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "36474",
+      "original": "It's well-known that Issei Ryudou keeps a tight social circle.[lr]",
+      "traduccion": "Es bien sabido que el círculo social de Issei Ryudou es muy reducido.[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "36475",
+      "original": "People say that he's shy, despite his prominent position.[lr]",
+      "traduccion": "Dicen que es tímido, pese al puesto que ocupa.[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "36476",
+      "original": "I think they say similar things about me too, but let's shelve that topic for now.",
+      "traduccion": "Creo que de mí dicen cosas parecidas, pero dejemos el asunto para otro momento."
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "36477",
+      "original": "\"I know, right? You could count the number of friends he has with your fingers... [cacheimage storage=蒔寺制服01g(近)][wvl canskip=false time=800][chgfg time=200 storage=蒔寺制服01g(近) textoff=0]Ugh.\"",
+      "traduccion": "\"¿Verdad? Los amigos que tiene se cuentan con los dedos... [cacheimage storage=蒔寺制服01g(近)][wvl canskip=false time=800][chgfg time=200 storage=蒔寺制服01g(近) textoff=0]Uf.\""
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "36478",
+      "original": "\"It has to be him.\"",
+      "traduccion": "\"Tiene que ser él.\""
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "36479",
+      "original": "...He's hardly an ideal option, though.",
+      "traduccion": "...Aunque está lejos de ser una opción ideal."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "36480",
+      "original": "\"Who are we talking about, Kane?\"",
+      "traduccion": "\"¿De quién hablamos, Kane?\""
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "36481",
+      "original": "\"...Shirou Emiya. That's a problem. He's the object of Lady Tohsaka's affection.\"",
+      "traduccion": "\"...Shirou Emiya. Y eso es un problema. Es el objeto del afecto de Lady Tohsaka.\""
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "36482",
+      "original": "\"Ahh... Right...\"",
+      "traduccion": "\"Ah... Cierto...\""
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "36483",
+      "original": "The only person who would know both Ayako Mitsuzuri and Issei Ryudou well is that odd boy, Shirou Emiya.[lr]",
+      "traduccion": "La única persona que conoce bien tanto a Ayako Mitsuzuri como a Issei Ryudou es ese chico tan raro, Shirou Emiya.[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "36484",
+      "original": "It's true he's a former kyudo club member, and one of Ryudou's few friends.",
+      "traduccion": "Es verdad que perteneció al club de kyudo y que es uno de los pocos amigos de Ryudou."
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "36485",
+      "original": "Be that as it may, he's also Lady Tohsaka's sweetheart. Would it be wise for us to approach him?",
+      "traduccion": "Aun así, también es el novio de Lady Tohsaka. ¿Nos conviene acercarnos a él?"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "36486",
+      "original": "Makidera makes an expression like she just took a sip of mud thinking it was coffee.",
+      "traduccion": "Makidera pone cara de haber dado un trago de lodo creyendo que era café."
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "36487",
+      "original": "\"U-ugh. Emiya. Does he have some grudge against me? Always getting in my way...\"",
+      "traduccion": "\"U-uf. Emiya. ¿Me tendrá algún rencor? Siempre se mete en mi camino...\""
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "36488",
+      "original": "\"I don't think those are his intentions at all. Oh well. Keep those thoughts to yourself, Maki. Don't put the cart before the horse.\"",
+      "traduccion": "\"No creo que esa sea su intención. En fin. Guárdate esas ideas, Maki. No te adelantes a los hechos.\""
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "36489",
+      "original": "\"Emiya...right... Oh, but if he's going out with Miss Tohsaka, he might know a lot about Miss Mitsuzuri.\"",
+      "traduccion": "\"Emiya... Cierto... Ah, pero si sale con la señorita Tohsaka, quizá sepa mucho sobre la señorita Mitsuzuri.\""
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "36490",
+      "original": "\"Exactly. Just accept it, Makino-G.\"",
+      "traduccion": "\"Exacto. Acéptalo, Makino-G.\""
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "36491",
+      "original": "\"Uuugh... Urrrgh...\"",
+      "traduccion": "\"Uuuf... Grrr...\""
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "36492",
+      "original": "\"Excuse me. Is Emiya in?\"",
+      "traduccion": "\"Disculpen. ¿Se encuentra Emiya?\""
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "36493",
+      "original": "\"Hm. If it isn't Madam Himuro. We're delighted to be graced by your presence. What business have you with our Emiya?\"",
+      "traduccion": "\"Mmm, si es la señora Himuro. Nos complace que nos honre con su presencia. ¿Qué asuntos la traen hasta nuestro Emiya?\""
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "36494",
+      "original": "\"I'm here to cross-examine him.\"",
+      "traduccion": "\"Vengo a interrogarlo.\""
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "36495",
+      "original": "...This anachronistic way of talking must be Gotou.",
+      "traduccion": "...Por esa manera tan anticuada de hablar, debe de ser Gotou."
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "36496",
+      "original": "\"Oh? What an unusual choice of words. Is he under arrest?\"",
+      "traduccion": "\"¿Ah, sí? Qué elección de palabras tan inusual. ¿Está bajo arresto?\""
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "36497",
+      "original": "\"Why, Shirou Emiya carries himself within the group like a humble ronin who wouldn't hurt a fly. But as I suspected, he's no ordinary man, is he?\"",
+      "traduccion": "\"Vaya, Shirou Emiya se conduce en nuestro grupo como un humilde ronin que no mataría una mosca. Pero, como sospechaba, no es un hombre cualquiera, ¿verdad?\""
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "36498",
+      "original": "\"Ahh, if spinning a chair with a single move means he isn't normal, then that's the moment I knew he wasn't normal. [cacheimage storage=氷室制服02e(中)][wvl canskip=false time=600][chgfg time=300 storage=氷室制服02e(中) textoff=0]I take it, Madam Himuro, you're currently working as a spy, investigating an arson or thievery case.\"",
+      "traduccion": "\"Ah, si hacer girar una silla de un solo movimiento significa que no es normal, en ese momento me quedó claro. [cacheimage storage=氷室制服02e(中)][wvl canskip=false time=600][chgfg time=300 storage=氷室制服02e(中) textoff=0]Entiendo, señora Himuro, que ahora trabaja de espía y está investigando un incendio provocado o un robo.\""
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "36499",
+      "original": "\"It's nothing so impressive. I have nothing to hide, and my conscience is clean.\"",
+      "traduccion": "\"No es nada tan impresionante. No tengo nada que ocultar y mi conciencia está limpia.\""
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "36500",
+      "original": "\"Tch. I see.[lr]",
+      "traduccion": "\"Tsk. Ya veo.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "36501",
+      "original": "Well, to be straight with you, Emiya's on the roof.\"",
+      "traduccion": "Bien, para hablarle con franqueza, Emiya está en la azotea.\""
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "36502",
+      "original": "\"Mm. You have my thanks. [cacheimage storage=氷室制服01a(中)][wvl canskip=false time=800][i2i storage=i学園廊下][fg time=300 pos=rc index=2000 storage=氷室制服01a(中)]You heard him. Let's go to the roof.\"",
+      "traduccion": "\"Mmm. Le estoy agradecida. [cacheimage storage=氷室制服01a(中)][wvl canskip=false time=800][i2i storage=i学園廊下][fg time=300 pos=rc index=2000 storage=氷室制服01a(中)]Ya lo oyeron. Vamos a la azotea.\""
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "36503",
+      "original": "My friends stand behind me, dumbfounded.[lr]",
+      "traduccion": "Mis amigas se quedan detrás de mí, desconcertadas.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "36504",
+      "original": "...That was a rather eccentric conversation, but I don't think it was [font italic=true]that[font italic=false] surprising.",
+      "traduccion": "...Fue una conversación bastante excéntrica, pero no creo que haya sido [font italic=true]tan[font italic=false] sorprendente."
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "36505",
+      "original": "\"What's wrong, Maki? Lunch will be over if you keep spacing out like that.\"",
+      "traduccion": "\"¿Qué pasa, Maki? Se acabará el descanso si sigues tan distraída.\""
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "36506",
+      "original": "\"...What the heck were you guys talking about?\"",
+      "traduccion": "\"...¿De qué demonios estaban hablando?\""
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "36507",
+      "original": "\"Wow, Kane. You're like a medieval policeman.\"",
+      "traduccion": "\"Vaya, Kane. Pareces una policía medieval.\""
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "36508",
+      "original": "...Yukika ended up complimenting me. I think she should be praising Gotou's performance, instead.",
+      "traduccion": "...Al final, Yukika me hizo un cumplido. Creo que debería elogiar la actuación de Gotou."
+    }
+  ]
+}

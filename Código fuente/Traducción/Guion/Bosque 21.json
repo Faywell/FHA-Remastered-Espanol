@@ -1,0 +1,189 @@
+{
+  "sha256_origen": "730d705750001e8b77a24560cded93f3835f1bd5282e445685c9711e94a0f01f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/78es6vnupgh78akjqcvtr91mhi.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "19484",
+      "original": "\"Huh? Hello, Shirou. What's going on today?[lr]",
+      "traduccion": "\"¿Eh? Hola, Shirou. ¿Qué pasa hoy?[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "19485",
+      "original": "You didn't tell me that you would be coming to play.\"[lr]",
+      "traduccion": "No me avisaste que vendrías a jugar.\"[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "19486",
+      "original": "Illya appears in the salon. I didn't need to call for her.[lr]",
+      "traduccion": "Illya aparece en el salón sin que haya tenido que llamarla.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "19487",
+      "original": "Her timing is so perfect, it's like she read my mind.",
+      "traduccion": "Llegó en un momento tan preciso que parece que me leyó la mente."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "19488",
+      "original": "\"Yeah. I don't have an appointment, but I do want to talk.[lr]",
+      "traduccion": "\"Sí. No tengo una cita, pero quería hablar contigo.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "19489",
+      "original": "Illya, I'd like you to tell me something. No secrets...\"[lr]",
+      "traduccion": "Illya, me gustaría que me contaras algo. Sin secretos...\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "19490",
+      "original": "I cut straight to the point.[lr]",
+      "traduccion": "Voy directo al grano.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "19491",
+      "original": "My doubts disappeared as soon as I made this choice.[lr]",
+      "traduccion": "Mis dudas desaparecieron apenas tomé esta decisión.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "19492",
+      "original": "I resolve myself and face Illya.",
+      "traduccion": "Me armo de valor y miro a Illya de frente."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "19493",
+      "original": "\"You'd like me to tell you something...?\"[lr]",
+      "traduccion": "\"¿Quieres que te cuente algo...?\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "19494",
+      "original": "\"Uh... [wvl canskip=0 time=300]Well... [wvl canskip=0 time=500]Um...\"[lr]",
+      "traduccion": "\"Eh... [wvl canskip=0 time=300]Bueno... [wvl canskip=0 time=500]Mmm...\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "19495",
+      "original": "I completely forgot what I meant to ask her.[lr]",
+      "traduccion": "Olvidé por completo qué quería preguntarle.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "19496",
+      "original": "No, I never even had anything concrete in mind.",
+      "traduccion": "No, en realidad nunca tuve nada concreto en mente."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "19497",
+      "original": "\"That's weird... I'm pretty sure I had something serious to ask you about...\"[lr]",
+      "traduccion": "\"Qué raro... Casi estoy seguro de que tenía algo serio que preguntarte...\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "19498",
+      "original": "\"You were thinking about it, but you forgot.[lr]",
+      "traduccion": "\"Estabas pensando en ello, pero se te olvidó.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "19499",
+      "original": "It's okay. You'll think of it eventually.[lr]",
+      "traduccion": "No pasa nada. Ya te acordarás.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "19500",
+      "original": "There are days when you sometimes remember things you forgot.\"",
+      "traduccion": "Hay días en que recuerdas lo que habías olvidado.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "19501",
+      "original": "\"I...guess. Sorry. I'll remember next time.\"[lr]",
+      "traduccion": "\"Supongo... que sí. Perdón. Me acordaré la próxima vez.\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "19502",
+      "original": "Illya's smile buoys my spirits and scatters my inexplicable anxiety.",
+      "traduccion": "La sonrisa de Illya me levanta el ánimo y disipa mi ansiedad inexplicable."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "19503",
+      "original": "\"Hey, Shirou.[lr]",
+      "traduccion": "\"Oye, Shirou.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "19504",
+      "original": "You don't look like you have any other plans.[lr]",
+      "traduccion": "No parece que tengas otros planes.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "19505",
+      "original": "Let's have tea. Wait, I'll ask Sella to get it ready right away.\"",
+      "traduccion": "Tomemos el té. Espera, le pediré a Sella que lo prepare de inmediato.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "19506",
+      "original": "\"Well, I could join you for tea and conversation...\"[lr]",
+      "traduccion": "\"Bueno, puedo acompañarte a tomar el té y conversar...\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "19507",
+      "original": "I sit down in a chair, feeling somehow unsatisfied.[lr]",
+      "traduccion": "Me siento en una silla con una vaga sensación de insatisfacción.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "19508",
+      "original": "It's still early, but I do get to enjoy a swanky parlor.[lr]",
+      "traduccion": "Todavía es temprano, pero al menos puedo disfrutar de un salón elegante.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "19509",
+      "original": "Why not enjoy a cup of afternoon tea?",
+      "traduccion": "¿Por qué no disfrutar de una taza de té por la tarde?"
+    }
+  ]
+}

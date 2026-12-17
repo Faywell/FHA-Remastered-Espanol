@@ -1,0 +1,273 @@
+{
+  "sha256_origen": "53f3472e39ae7b24ae010fb2b02e694471470ccde23f56617c9c77879fa9fbe4",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/582hu5cfpkf47eut4aa7skr0es.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "43836",
+      "original": "\"Got 'em all in one! Caster and Assassin are defeated!\"[nolr][p]",
+      "traduccion": "\"¡Los atrapamos a todos de una vez! ¡Caster y Assassin han caído!\"[nolr][p]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "43837",
+      "original": "\"We lost... All three of us...\"",
+      "traduccion": "\"Perdimos... Los tres...\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "43838",
+      "original": "\"I'm so sorry, Master... Forgive me for this failure, even if it was mostly Assassin's fault...\"",
+      "traduccion": "\"Lo siento muchísimo, Master... Perdona mi fracaso, aunque la culpa haya sido principalmente de Assassin...\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "43839",
+      "original": "\"My fault?\"",
+      "traduccion": "\"¿Mi culpa?\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "43840",
+      "original": "\"No, I deserve the blame... I've done nothing but train a useless technique. I never knew such a game existed.\"",
+      "traduccion": "\"No, la culpa es mía... No he hecho más que practicar una técnica inútil. Ni siquiera sabía que existía un juego así.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "43841",
+      "original": "\"Huh? Souichirou, was this your first time playing hanafuda?\"",
+      "traduccion": "\"¿Eh? Souichirou, ¿era tu primera partida de Hanafuda?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "43842",
+      "original": "\"Yes. I'm sorry, Caster. I'm responsible for this failure.\"",
+      "traduccion": "\"Sí. Lo siento, Caster. Soy responsable de este fracaso.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "43843",
+      "original": "\"N-no, I'm not very familiar with the game either, so it's only natural that we lost.\"",
+      "traduccion": "\"N-no, yo tampoco conozco muy bien el juego. Era natural que perdiéramos.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "43844",
+      "original": "\"...Still, there's still no excuse for the freeloader, who claimed to be a veteran player.\"",
+      "traduccion": "\"...Aun así, no hay excusa para el aprovechado que dijo ser un veterano.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "43845",
+      "original": "\"That's harsh. It's said that hanafuda depends on one's innate luck. You and I are unluckier than the average person.\"",
+      "traduccion": "\"Qué dura. Se dice que en el Hanafuda todo depende de la suerte de cada uno. Tú y yo tenemos menos suerte que la mayoría.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "43846",
+      "original": "\"Time will overcome that absurdity.\"",
+      "traduccion": "\"Con el tiempo superaremos ese absurdo.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "43847",
+      "original": "\"I've also changed my mind. I will endeavor to master such games.\"",
+      "traduccion": "\"Yo también he cambiado de opinión. Me esforzaré por dominar estos juegos.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "43848",
+      "original": "\"Medea. For now, let us go buy a game to play ourselves.\"",
+      "traduccion": "\"Medea, por ahora vayamos a comprar un juego para jugar nosotros.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "43849",
+      "original": "\"Y-yes! [wait canskip=0 time=400][hffacechg chara=キャスター face=照 time=200]I would be happy to, Master...!\"",
+      "traduccion": "\"¡S-sí! [wait canskip=0 time=400][hffacechg chara=キャスター face=照 time=200]Me encantaría, Master... ¡De verdad!\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "43850",
+      "original": "\"I think that concludes this, Ms. Fujimura.[lr]",
+      "traduccion": "\"Creo que con eso terminamos, profesora Fujimura.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "43851",
+      "original": "This was a good lesson. Allow me to repay you for it one day.\"",
+      "traduccion": "Ha sido una buena lección. Permítame devolvérsela algún día.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "43852",
+      "original": "\"Huh? Um, what?\"",
+      "traduccion": "\"¿Eh? ¿Eh, qué?\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "43853",
+      "original": "\"Allow me to thank you as well.[lr]",
+      "traduccion": "\"Permítanme darles las gracias también.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "43854",
+      "original": "I'm sorry for insulting you two earlier.\"[wm canskip=0][nolr][p]",
+      "traduccion": "Lamento haberlas insultado antes.\"[wm canskip=0][nolr][p]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "43855",
+      "original": "\"Um. Y'know, this is leaving a bitter taste in my mouth...\"",
+      "traduccion": "\"Eh. ¿Saben? Esto me está dejando un sabor amargo en la boca...\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "43856",
+      "original": "\"Hahaha. You never know how things will turn out!\"",
+      "traduccion": "\"Ja, ja, ja. ¡Nunca se sabe cómo acabarán las cosas!\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "43857",
+      "original": "\"That vixen has found the silver lining in losing this match. How oddly the stars fall sometimes.\"",
+      "traduccion": "\"Esa arpía le ha encontrado el lado bueno a perder esta partida. Qué curiosa puede ser la suerte.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "43858",
+      "original": "\"Don't 'hahaha' me.[lr]",
+      "traduccion": "\"A mí no me vengas con «ja, ja, ja».[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "43859",
+      "original": "So you're saying you played us?\"",
+      "traduccion": "¿Entonces dices que nos usaste?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "43860",
+      "original": "\"Forgive me. I rarely have any opportunity for recreation. A bird flew within reach, so I got ahead of myself.\"",
+      "traduccion": "\"Perdónenme. Rara vez tengo oportunidad de divertirme. Vi un pájaro al alcance de la mano y me precipité.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "43861",
+      "original": "\"I must say, I rather enjoyed that, tiger girl and prepubescent buruma.\"",
+      "traduccion": "\"Debo decir que lo disfruté bastante, chica tigre y buruma prepúber.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "43862",
+      "original": "\"You don't have to force yourself to use Japanese there.\"",
+      "traduccion": "\"No hace falta que te fuerces a usar el japonés ahí.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "43863",
+      "original": "\"And now I shall take my leave, as well. You still have Berserker and Lancer left, yes?\"",
+      "traduccion": "\"Y ahora también me retiro. Todavía les quedan Berserker y Lancer, ¿no?\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "43864",
+      "original": "\"From what I've heard, Berserker is in the forest on the outskirts of town. You may as well take the opportunity to knock him down a peg.\"[nolr][p]",
+      "traduccion": "\"Por lo que he oído, Berserker está en el bosque de las afueras. Bien podrían aprovechar para bajarle los humos.\"[nolr][p]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "43865",
+      "original": "\"...Mrgh. I don't like how it happened, but we got another star.\"",
+      "traduccion": "\"...Mmm. No me gusta cómo pasó, pero conseguimos otra estrella.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "43866",
+      "original": "\"The forest is close by, so let's go beat Berserker, Illya.\"",
+      "traduccion": "\"El bosque queda cerca, así que vamos a derrotar a Berserker, Illya.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "43867",
+      "original": "\"Huh...? Oh, but Berserker seems strong, so shouldn't we save him for last?\"",
+      "traduccion": "\"¿Eh...? Ah, pero Berserker parece fuerte. ¿No deberíamos dejarlo para el final?\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "43868",
+      "original": "\"Speaking of which, I was thinking we could just let him fight Lancer.\"",
+      "traduccion": "\"A propósito, pensaba que podríamos dejar que se enfrentara a Lancer.\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "43869",
+      "original": "\"Why? Let's go get Berserker if he's close by. Or did you not want to fight him?\"",
+      "traduccion": "\"¿Por qué? Si Berserker está cerca, vamos por él. ¿O no quieres enfrentarlo?\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "43870",
+      "original": "\"Not exactly... Fine, we can go if you insist.[lr]",
+      "traduccion": "\"No es exactamente eso... Está bien, podemos ir si insistes.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "43871",
+      "original": "...[hfsigh layer=1](sigh)\"",
+      "traduccion": "...[hfsigh layer=1](Suspiro).\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "43872",
+      "original": "\"Sounds like a plan! Let's go grab those last two stars!\"",
+      "traduccion": "\"¡Ese es el plan! ¡Vamos por esas dos últimas estrellas!\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "43873",
+      "original": "\"Berserker, huh... I guess there's no running away from it.\"[nolr][p]",
+      "traduccion": "\"Berserker, ¿eh...? Supongo que no puedo escaparme.\"[nolr][p]"
+    }
+  ]
+}

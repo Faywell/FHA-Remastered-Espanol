@@ -1,0 +1,462 @@
+{
+  "sha256_origen": "2340da8dcb1c2dbbf5311562de9119bd727f8db04430ac08c019f0f39ecf3cad",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3ej5arjucrlbl69ok0gfafpr1j.epk",
+  "entradas": [
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "10777",
+      "original": "\"Oh?\"[lr]",
+      "traduccion": "\"¿Ah?\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "10778",
+      "original": "...Did she miss it?",
+      "traduccion": "...¿No lo habrá visto?"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "10779",
+      "original": "\"...You're surprisingly naïve when it comes to things like this.[lr]",
+      "traduccion": "\"...Me sorprende lo ingenua que eres para estas cosas.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "10780",
+      "original": "First of all, you've been here before, right? Why do you want to know the location of the faculty room[line len=2]\"",
+      "traduccion": "Para empezar, ya habías venido aquí, ¿verdad? ¿Para qué quieres saber dónde queda la sala de profesores[line len=2]\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "10781",
+      "original": "\"There are certain things that cannot be avoided. I don't keep track of every single little detail. Far too much work.\"[lr]",
+      "traduccion": "\"Hay cosas que no se pueden evitar. No voy registrando cada detalle. Sería demasiado trabajo\".[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "10783",
+      "original": "Caster quietly says something a little interesting.[lr]",
+      "traduccion": "Caster dice algo curioso en voz baja.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "10784",
+      "original": "I think I just saw a little into her true nature, here.",
+      "traduccion": "Creo que acabo de entrever un poco cómo es en realidad."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "10785",
+      "original": "\"What are you doing, Emiya?[lr]",
+      "traduccion": "\"¿Qué haces, Emiya?[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "10786",
+      "original": "The bell rang. Return to your classroom.\"[lr]",
+      "traduccion": "Ya sonó el timbre. Vuelve a tu salón\".[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "10787",
+      "original": "\"Lord Souichirou.\"[lr]",
+      "traduccion": "\"Señor Souichirou\".[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "10788",
+      "original": "Mr. Kuzuki silently sneaks up on us. Either class was about to begin for the first years, or he heard the commotion.",
+      "traduccion": "El señor Kuzuki se nos acerca sin hacer ruido. O los de primero están por empezar la clase, o ha oído el alboroto."
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "10789",
+      "original": "\"I have come to deliver your lunch, Lord Souichirou!\"[lr]",
+      "traduccion": "\"¡Vine a traerle el almuerzo, señor Souichirou!\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "10790",
+      "original": "\"I see. That is a relief.\"",
+      "traduccion": "\"Ya veo. Qué alivio\"."
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "10791",
+      "original": "\"It was hectic this morning... [l][say storage=sch0144_cas_0081 name=キャスター]I apologize for not noticing that you had forgotten.\"[lr]",
+      "traduccion": "\"Esta mañana fue un caos... [l][say storage=sch0144_cas_0081 name=キャスター]Perdón por no haber notado que se le había olvidado\".[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "10792",
+      "original": "\"No, the fault is mine.\"[lr]",
+      "traduccion": "\"No, fue culpa mía\".[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "10793",
+      "original": "Mr. Kuzuki accepts the lunch wrapped in a fancy handkerchief with both hands. The two stare at each other, sandwiching the lunch.",
+      "traduccion": "El señor Kuzuki recibe con las dos manos el almuerzo envuelto en un pañuelo elegante. Los dos se quedan frente a frente, con el almuerzo entre ellos."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "10794",
+      "original": "Caster's passionate gaze is directed towards Mr. Kuzuki. Mr. Kuzuki's gaze is directed towards his lunch. Caster, who looks down, nervously twiddles her thumbs before her.",
+      "traduccion": "Caster mira al señor Kuzuki con pasión. El señor Kuzuki mira su almuerzo. Caster baja la vista y se pone a juguetear con los pulgares, nerviosa."
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "10795",
+      "original": "\"I thought it may be a bother, but what had been prepared will go to waste... I also didn't want you to have to go buy food by yourself and be embarrassed...\"[lr]",
+      "traduccion": "\"Pensé que quizá lo molestaría, pero lo que preparé se habría echado a perder... Tampoco quería que tuviera que salir solo a comprar comida y pasar vergüenza...\"[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "10796",
+      "original": "\"I see.\"[lr]",
+      "traduccion": "\"Comprendo\".[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "10797",
+      "original": "I saw him happily eating bread stuffed with fried noodles the other day though.[lr]",
+      "traduccion": "Aunque el otro día lo vi comerse muy contento un pan relleno de fideos fritos.[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "10798",
+      "original": "My guess is that the lunch made by his beloved is not the same thing to the both of them.",
+      "traduccion": "Supongo que un almuerzo preparado por alguien a quien quieres no significa lo mismo para ella que para él."
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "10799",
+      "original": "\"Today's side dish is grilled lotus root slices.\"[lr]",
+      "traduccion": "\"La guarnición de hoy es raíz de loto a la parrilla, cortada en rodajas\".[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "10800",
+      "original": "\"...Hm.\"[lr]",
+      "traduccion": "\"...Mmm\".[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "10801",
+      "original": "Oh, the side dish that was on sale at Toyoetsu.",
+      "traduccion": "Ah, la guarnición que estaba en oferta en Toyoetsu."
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "10802",
+      "original": "\"And cherry tomatoes pickled in honey lemon vinegar, too.\"[lr]",
+      "traduccion": "\"Y también tomates cherry encurtidos en vinagre con miel y limón\".[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "10803",
+      "original": "\"...Mm.\"[lr]",
+      "traduccion": "\"...Mmm\".[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "10804",
+      "original": "Yeah, that too.",
+      "traduccion": "Sí, eso también."
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "10805",
+      "original": "\"When I accidentally bought too much before, you still cleaned your plate, so I thought you liked it in particular...\"[lr]",
+      "traduccion": "\"La otra vez compré demasiado sin querer y aun así se acabó todo. Pensé que le gustaba especialmente...\"[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "10806",
+      "original": "\"Yes.\"[lr]",
+      "traduccion": "\"Sí\".[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "10807",
+      "original": "So do you or don't you like it? I can't tell anymore.",
+      "traduccion": "Pero ¿le gusta o no? Ya no sé."
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "10808",
+      "original": "Though I am surprised that this witch of a wife was able to get all that stuff.[lr]",
+      "traduccion": "Aunque me sorprende que esta esposa bruja consiguiera todo eso.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "10809",
+      "original": "The side dish section in Toyoetsu is always a primary target for housewives. It's always sold out first thing in the afternoon. Was she lining up early or something?",
+      "traduccion": "La sección de guarniciones de Toyoetsu es uno de los objetivos principales de las amas de casa. Todo se agota al empezar la tarde. ¿Habrá hecho fila desde temprano?"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "10810",
+      "original": "\"By the way, Lord Souichirou. Do you have some time to talk now?\"[lr]",
+      "traduccion": "\"Por cierto, señor Souichirou. ¿Tiene un momento para hablar?\"[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "10811",
+      "original": "Mr. Kuzuki nods.[lr]",
+      "traduccion": "El señor Kuzuki asiente.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "10812",
+      "original": "I see, so he didn't have class, he just happened to pass by.[lr]",
+      "traduccion": "Entiendo. Entonces no tenía clase, solo pasaba por aquí.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "10813",
+      "original": "\"Um, actually...\"",
+      "traduccion": "\"Eh, en realidad...\""
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "10814",
+      "original": "Caster's glare pierces me before I even realize it.[lr]",
+      "traduccion": "Caster me atraviesa con la mirada antes de que me dé cuenta.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "10815",
+      "original": "\"...What, boy? If you're done with your business, move on.\"[lr]",
+      "traduccion": "\"...¿Qué pasa, muchacho? Si ya acabaste lo que venías a hacer, sigue tu camino\".[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "10816",
+      "original": "\"Well, I have class.\"",
+      "traduccion": "\"Bueno, tengo clase\"."
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "10817",
+      "original": "\"Then be off with you. No need to stand around mooing about it like a cow.\"[lr]",
+      "traduccion": "\"Pues vete. No hace falta que te quedes ahí mugiendo como una vaca\".[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "10818",
+      "original": "\"Fine.\"[lr]",
+      "traduccion": "\"Bien\".[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "10819",
+      "original": "Yeah, fair. I'm the one who stopped her.",
+      "traduccion": "Sí, tiene razón. Yo fui quien la detuvo."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "10820",
+      "original": "\"Go on, shoo.\"[lr]",
+      "traduccion": "\"Vamos, fuera\".[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "10821",
+      "original": "Caster aside, I should go back before Mr. Kuzuki glares at me.",
+      "traduccion": "Dejando a Caster aparte, debería volver antes de que el señor Kuzuki me fulmine con la mirada."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "10822",
+      "original": "\"Lord Souichirou...[lr]",
+      "traduccion": "\"Señor Souichirou...[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "10823",
+      "original": "Since I am visiting your workplace like this, I figured I should greet your colleagues... [l][say storage=sch0144_cas_0182 name=キャスター]Um, where is the faculty room...\"[lr]",
+      "traduccion": "Ya que he venido a su lugar de trabajo, pensé que debería saludar a sus colegas... [l][say storage=sch0144_cas_0182 name=キャスター]Eh, ¿dónde queda la sala de profesores...?\"[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "10824",
+      "original": "\"I will show you around.\"[lr]",
+      "traduccion": "\"Yo se la mostraré\".[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "10825",
+      "original": "Mr. Kuzuki turns back.",
+      "traduccion": "El señor Kuzuki se vuelve."
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "10826",
+      "original": "...Oh. [l][say storage=sch0144_cas_0191 name=キャスター]B-but, silly me so distracted with lunch that I didn't bring a single refreshment[line len=2][lr]",
+      "traduccion": "...Ah. [l][say storage=sch0144_cas_0191 name=キャスター]P-pero qué tonta. Me distraje tanto con el almuerzo que ni siquiera traje algo para ofrecer[line len=2][lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "10827",
+      "original": "L-let me do so next time!\"[lr]",
+      "traduccion": "¡D-déjeme hacerlo la próxima vez!\"[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "10828",
+      "original": "\"It is not a problem. There is no need to worry about it.\"[lr]",
+      "traduccion": "\"No hay problema. No tiene de qué preocuparse\".[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "10829",
+      "original": "\"O-okay. [l][say storage=sch0144_cas_0201 name=キャスター]T-then, if you insist.\"",
+      "traduccion": "\"D-de acuerdo. [l][say storage=sch0144_cas_0201 name=キャスター]E-entonces, si insiste\"."
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "10830",
+      "original": "Caster follows behind Mr. Kuzuki like a lovestruck girl, blushing all the while.[lr]",
+      "traduccion": "Caster sigue al señor Kuzuki como una muchacha enamorada, sonrojada todo el tiempo.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "10831",
+      "original": "She fixes her hair as she follows as well. I'm struck by how badly she wants to make a good impression for the sake of her husband.[lr]",
+      "traduccion": "También se arregla el cabello mientras va detrás de él. Me sorprende cuánto le importa causar una buena impresión por su esposo.[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "10832",
+      "original": "To think that Caster is finally making her faculty room debut... Mm, how moving.",
+      "traduccion": "Quién diría que Caster por fin debutaría en la sala de profesores... Mmm, qué conmovedor."
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "10833",
+      "original": "\"It's enough of a treat having a topic like a beautiful wife reveal.\"[lr]",
+      "traduccion": "\"Con la aparición de una esposa guapa ya tenemos tema para rato\".[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "10834",
+      "original": "\"Right. It'll be the talk of the town for the week ahead... I mean...\"[wvs][shock vmax=20 time=300 count=-4][lr]",
+      "traduccion": "\"Sí. Será la comidilla de toda la semana... Quiero decir...\"[wvs][shock vmax=20 time=300 count=-4][lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "10835",
+      "original": "I try to turn around, but my head is fixed firmly in place.[lr]",
+      "traduccion": "Intento darme la vuelta, pero tengo la cabeza firmemente inmovilizada.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "10836",
+      "original": "Tiger claws dig into my skull without mercy.",
+      "traduccion": "Unas garras de tigre se me clavan en el cráneo sin piedad."
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "10837",
+      "original": "\"You know, young man...[lr]",
+      "traduccion": "\"Sabes, jovencito...[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "10838",
+      "original": "As a teacher, I cannot abide by you skipping class. Your life and future are far, far more important than some rumor about a woman.\"[lr]",
+      "traduccion": "Como profesora, no puedo permitir que faltes a clase. Tu vida y tu futuro son muchísimo más importantes que un rumor sobre una mujer\".[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "10839",
+      "original": "Goosebumps rise across my body as her menacing words make their attack.",
+      "traduccion": "Se me pone la piel de gallina al oír esas palabras amenazantes."
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "10840",
+      "original": "\"No...[wvl canskip=0 time=400][shock vmax=20 time=300 count=-4]this is... [wvl canskip=0 time=400][shock vmax=20 time=300 count=-4]Only, ah... [wvl canskip=0 time=400][shock vmax=20 time=300 count=-4]Your grip... [wvl canskip=0 time=400][shock vmax=20 time=300 count=-4]M-my skull cracked... [wvl canskip=0 time=400][shock vmax=20 time=300 count=-4]Someone help... [wvl canskip=0 time=400][shock vmax=20 time=300 count=-4]P-police...[shock vmax=20 time=300 count=-4]\"[lr]",
+      "traduccion": "\"No...[wvl canskip=0 time=400][shock vmax=20 time=300 count=-4] esto es... [wvl canskip=0 time=400][shock vmax=20 time=300 count=-4] Solo, eh... [wvl canskip=0 time=400][shock vmax=20 time=300 count=-4] Me está apretando... [wvl canskip=0 time=400][shock vmax=20 time=300 count=-4] M-mi cráneo crujió... [wvl canskip=0 time=400][shock vmax=20 time=300 count=-4] Que alguien me ayude... [wvl canskip=0 time=400][shock vmax=20 time=300 count=-4] P-policía...[shock vmax=20 time=300 count=-4]\"[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "10841",
+      "original": "\"Hm? Hmm? Your head hurts?\"",
+      "traduccion": "\"¿Mmm? ¿Mmm? ¿Te duele la cabeza?\""
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "10842",
+      "original": "\"I-I have a question, general manager!\"[lr]",
+      "traduccion": "\"¡T-tengo una pregunta, directora!\"[lr]"
+    }
+  ]
+}

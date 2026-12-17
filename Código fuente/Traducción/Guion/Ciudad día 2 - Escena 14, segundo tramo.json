@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "a84b856725a65bb98223a492a114087048a1147d9f1cf2b5712c2f41b1155cd0",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3b6oitjb5tfvgjoj2s64r8uueh.epk",
+  "entradas": [
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "13771",
+      "original": "The moment I ate, I prepared myself for death when not water torture but syrup torture started.\"[lr]",
+      "traduccion": "En cuanto comí algo, me preparé para morir. En vez de torturarme con agua, me torturaron con jarabe.\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "13772",
+      "original": "\"...You brought that on yourself.\"",
+      "traduccion": "\"...Tú te lo buscaste.\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "13773",
+      "original": "\"...Shirou.\"[lr]",
+      "traduccion": "\"...Shirou.\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "13774",
+      "original": "Rider brings her lips to my ear and whispers.[lr]",
+      "traduccion": "Rider acerca los labios a mi oído y susurra.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "13775",
+      "original": "\"What, Rider?\"[lr]",
+      "traduccion": "\"¿Qué pasa, Rider?\"[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "13776",
+      "original": "\"If Saber loiters around the mansion, then she may break the furniture.\"[lr]",
+      "traduccion": "\"Si Saber se pone a dar vueltas por la mansión, puede que rompa los muebles.\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "13777",
+      "original": "\"Yeah, the one that paid for wandering about inside the workshop might've been the court mage.\"",
+      "traduccion": "\"Sí. Quizá quien pagó por dejarla deambular por el taller fue el mago de la corte.\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "13778",
+      "original": "\"...Oh, hey Saber, hold on.\"[lr]",
+      "traduccion": "\"...Ah, oye, Saber. Un momento.\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "13779",
+      "original": "\"What is it?\"[lr]",
+      "traduccion": "\"¿Qué ocurre?\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "13780",
+      "original": "\"About how we divide up the chores, I want to ask you to clean the basement.[lr]",
+      "traduccion": "\"Para repartirnos las tareas, quiero pedirte que limpies el sótano.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "13781",
+      "original": "Rider and I will clean the first floor.\"[lr]",
+      "traduccion": "Rider y yo limpiaremos la planta baja.\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "13782",
+      "original": "\"Understood. I shall obey your orders.\"",
+      "traduccion": "\"Entendido. Obedeceré tus órdenes.\""
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "13783",
+      "original": "...All right. There would be nothing to break in a place that's made of stone like that.[lr]",
+      "traduccion": "...Bien. En un lugar así, todo de piedra, no habrá nada que romper.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "13784",
+      "original": "Rider and I discreetly sigh in relief.",
+      "traduccion": "Rider y yo suspiramos de alivio con discreción."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "13785",
+      "original": "\"We should probably move this over to here.\"[lr]",
+      "traduccion": "\"Seguramente convenga mover esto aquí.\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "13786",
+      "original": "\"Got it, then can you take it over[line len=3]there?\"[lr]",
+      "traduccion": "\"Entendido. Entonces, ¿puedes llevarlo[line len=3]allí?\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "13787",
+      "original": "She picks up a sofa that seats three people easily like a big prop for a play.",
+      "traduccion": "Levanta con toda facilidad un sofá de tres plazas, como si fuera un accesorio grande de utilería."
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "13788",
+      "original": "\"It helps to have you help out, Rider.\"[lr]",
+      "traduccion": "\"Contigo ayudando, esto es mucho más fácil, Rider.\"[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "13789",
+      "original": "\"...I am a big woman that has a lot of strength after all.\"[lr]",
+      "traduccion": "\"...Después de todo, soy una mujer alta y muy fuerte.\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "13790",
+      "original": "\"Yeah, I appreciate that.[lr]",
+      "traduccion": "\"Sí, y te lo agradezco.[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "13791",
+      "original": "All right, [wvl][se storage=se676.wav]I think I'll do the floor.\"[lr]",
+      "traduccion": "Bien. [wvl][se storage=se676.wav]Creo que yo me encargo del piso.\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "13792",
+      "original": "\"Should I be cleaning the furniture with a cloth?\"",
+      "traduccion": "\"¿Debería limpiar los muebles con un paño?\""
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "13793",
+      "original": "\"...I'm not sure. They all look like antiques, so let's ask Sakura about how we should handle the furnishings.\"[lr]",
+      "traduccion": "\"...No estoy seguro. Parecen antigüedades. Mejor preguntémosle a Sakura cómo tratarlos.\"[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "13794",
+      "original": "\"Understood... [wvl][se storage=se677.wav]Also Shirou, what have you been scattering?\"[lr]",
+      "traduccion": "\"Entendido... [wvl][se storage=se677.wav]Y dime, Shirou, ¿qué estás esparciendo?\"[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "13795",
+      "original": "\"Used tea leaves.\"[lr]",
+      "traduccion": "\"Hojas de té usadas.\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "13796",
+      "original": "\"Tea leaves?\"",
+      "traduccion": "\"¿Hojas de té?\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "13797",
+      "original": "\"Yeah, hair that falls onto the carpet is [wvl][se storage=se677.wav]hard to remove, right?\"[lr]",
+      "traduccion": "\"Sí. Los cabellos que caen en la alfombra son [wvl][se storage=se677.wav]difíciles de quitar, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "13798",
+      "original": "\"Yes.\"[lr]",
+      "traduccion": "\"Sí.\"[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "13799",
+      "original": "\"You scatter the dried tea leaves like this and suck those up with a vacuum.[wvs][sestop storage=se675.wav time=3000 nowait=1][lr]",
+      "traduccion": "\"Esparces así las hojas de té secas y luego las recoges con la aspiradora.[wvs][sestop storage=se675.wav time=3000 nowait=1][lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "13800",
+      "original": "And... See? The hair will come off with the tea leaves, right?\"[lr]",
+      "traduccion": "Y... ¿Ves? Los cabellos se van con las hojas de té, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "13801",
+      "original": "\"I see, that is some life wisdom.\"[wvs][sestop storage=se675.wav time=4000 nowait=1]",
+      "traduccion": "\"Entiendo. Qué buen truco para la casa.\"[wvs][sestop storage=se675.wav time=4000 nowait=1]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "13802",
+      "original": "Just like that, the cleaning moves along smoothly and peacefully in the living room.[lr]",
+      "traduccion": "Así, la limpieza de la sala avanza sin problemas y en paz.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "13803",
+      "original": "I can be at ease leaving the kitchen to Sakura.[lr]",
+      "traduccion": "Puedo quedarme tranquilo si dejo la cocina en manos de Sakura.[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "13804",
+      "original": "...So... All that's left is Saber who went to the basement, but...",
+      "traduccion": "...Bien... Solo queda Saber, que bajó al sótano, pero..."
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "13805",
+      "original": "\"...This is...[lr]",
+      "traduccion": "\"...Esto es...[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "13806",
+      "original": "...Yes, I have heard from Rin before. [wvs][sestop time=400 nowait=1][lr]",
+      "traduccion": "...Sí, Rin me habló de esto antes. [wvs][sestop time=400 nowait=1][lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "13807",
+      "original": "That she tried to summon me here before the Holy Grail War started[line len=3]\"",
+      "traduccion": "Intentó invocarme aquí antes de que empezara la Holy Grail War[line len=3]\""
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "13808",
+      "original": "\"However, Archer is the one that was summoned.[lr]",
+      "traduccion": "\"Sin embargo, quien apareció fue Archer.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "13809",
+      "original": "...I wonder what Rin used as a catalyst?\"",
+      "traduccion": "...¿Qué habrá usado Rin como catalizador?\""
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "13811",
+      "original": "\"A dumbbell? A punching bag? An expander?[lr]",
+      "traduccion": "\"¿Una mancuerna? ¿Un saco de boxeo? ¿Un tensor?[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "13812",
+      "original": "...This is...[delay speed=250]the summoning catalyst[delay speed=user]?\"",
+      "traduccion": "...¿Es esto...[delay speed=250]el catalizador de invocación[delay speed=user]?\""
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "13813",
+      "original": "\"...Mrgh. I wonder what kind of intention Rin had trying to summon a Servant...[lr]",
+      "traduccion": "\"...Mmm. ¿Con qué intención habrá intentado Rin invocar a un Servant...?[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "13814",
+      "original": "There's an open, family size protein bag in a place like this... Is this creatine? Amino acids?[lr]",
+      "traduccion": "Hay una bolsa abierta de proteína de tamaño familiar en un lugar como este... ¿Esto es creatina? ¿Aminoácidos?[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "13815",
+      "original": "Then, the Saber that Rin imagined was[line len=3]\"",
+      "traduccion": "Entonces el Saber que Rin se imaginaba era[line len=3]\""
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "13817",
+      "original": "\"...How unfortunate, Rin.[lr]",
+      "traduccion": "\"...Qué lástima, Rin.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "13818",
+      "original": "It seems like we were just not meant to be.[lr]",
+      "traduccion": "Parece que no estábamos destinadas a encontrarnos.[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "13819",
+      "original": "As a result of using this as a catalyst, it makes sense that the muscular Archer was summoned.\"",
+      "traduccion": "Si usaste esto como catalizador, tiene sentido que apareciera ese Archer musculoso.\""
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "13820",
+      "original": "\"However, could it be...that she thought that I love to exercise?[lr]",
+      "traduccion": "\"Pero ¿será posible que pensara que me encanta hacer ejercicio?[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "13821",
+      "original": "That she thought Sabers lift barbells like this every day...\"",
+      "traduccion": "¿Que los Saber levantan pesas así todos los días?\""
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "13823",
+      "original": "\"...Phew.[lr]",
+      "traduccion": "\"...Uf.[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "13824",
+      "original": "Swords are not something that you swing with strength.[lr]",
+      "traduccion": "La espada no debe blandirse a pura fuerza.[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "13825",
+      "original": "Power is within one's Noble Phantasm, so using unnecessary strength would instead be a hindrance.\"",
+      "traduccion": "El poder reside en el Noble Phantasm de cada uno. Usar fuerza de más solo estorba.\""
+    }
+  ]
+}

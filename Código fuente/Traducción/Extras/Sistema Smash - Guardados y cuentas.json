@@ -1,0 +1,938 @@
+{
+  "sha256_origen": "461a3d80ed43623e9c888364d49346f3d196babc45cfd539fc1e9e87f893bf33",
+  "contenedor": "smashboot.dat",
+  "ruta_interna": ".smash/locale/us/epk/smashsysteminternalstring.epk",
+  "entradas": [
+    {
+      "linea": 240,
+      "columna": "jp",
+      "id": "1000000035",
+      "original": "Game Center account linked.",
+      "traduccion": "Se vinculó la cuenta de Game Center."
+    },
+    {
+      "linea": 241,
+      "columna": "jp",
+      "id": "1000000036",
+      "original": "Google Play Games account linked.",
+      "traduccion": "Se vinculó la cuenta de Google Play Games."
+    },
+    {
+      "linea": 242,
+      "columna": "jp",
+      "id": "1000000037",
+      "original": "fuzz ID linked.",
+      "traduccion": "Se vinculó el ID de fuzz."
+    },
+    {
+      "linea": 243,
+      "columna": "jp",
+      "id": "1000000038",
+      "original": "Play data transferred.",
+      "traduccion": "Se transfirieron los datos de juego."
+    },
+    {
+      "linea": 244,
+      "columna": "jp",
+      "id": "1000000039",
+      "original": "Processing. Please wait.",
+      "traduccion": "Procesando. Espera un momento."
+    },
+    {
+      "linea": 245,
+      "columna": "jp",
+      "id": "1000000040",
+      "original": "Another set of play data is already linked to this service account.",
+      "traduccion": "Esta cuenta ya está vinculada a otros datos de juego."
+    },
+    {
+      "linea": 246,
+      "columna": "jp",
+      "id": "1000000041",
+      "original": "This game is compatible with Game Center. Do you want to automatically sign in when the application starts? ",
+      "traduccion": "Este juego es compatible con Game Center. ¿Quieres iniciar sesión automáticamente al abrir la aplicación? "
+    },
+    {
+      "linea": 247,
+      "columna": "jp",
+      "id": "1000000042",
+      "original": "This game is compatible with Google Play Games. Do you want to automatically sign in when the application starts? ",
+      "traduccion": "Este juego es compatible con Google Play Games. ¿Quieres iniciar sesión automáticamente al abrir la aplicación? "
+    },
+    {
+      "linea": 248,
+      "columna": "jp",
+      "id": "1000000043",
+      "original": "Skip this scene?",
+      "traduccion": "¿Omitir esta escena?"
+    },
+    {
+      "linea": 249,
+      "columna": "jp",
+      "id": "1000000044",
+      "original": "Quit the application?",
+      "traduccion": "¿Quieres cerrar la aplicación?"
+    },
+    {
+      "linea": 250,
+      "columna": "jp",
+      "id": "1000000045",
+      "original": "Transfer Play Data From Another Device",
+      "traduccion": "Transferir datos de juego desde otro dispositivo"
+    },
+    {
+      "linea": 251,
+      "columna": "jp",
+      "id": "1000000046",
+      "original": "Start New Game",
+      "traduccion": "Iniciar partida nueva"
+    },
+    {
+      "linea": 252,
+      "columna": "jp",
+      "id": "1000000047",
+      "original": "Linking Play Data",
+      "traduccion": "Vinculando datos de juego"
+    },
+    {
+      "linea": 253,
+      "columna": "jp",
+      "id": "1000000048",
+      "original": "Extracting data for Android.",
+      "traduccion": "Extrayendo datos para Android."
+    },
+    {
+      "linea": 254,
+      "columna": "jp",
+      "id": "1000000049",
+      "original": "Minimum system requirements not met.  Game will boot in lightweight mode. Customer support is not provided for lightweight mode.",
+      "traduccion": "No se cumplen los requisitos mínimos del sistema.  El juego se iniciará en modo ligero. No hay asistencia técnica para ese modo."
+    },
+    {
+      "linea": 255,
+      "columna": "jp",
+      "id": "1000000050",
+      "original": "Log in with Z-aN account",
+      "traduccion": "Iniciar sesión con una cuenta de Z-aN"
+    },
+    {
+      "linea": 256,
+      "columna": "jp",
+      "id": "1000000051",
+      "original": "Login",
+      "traduccion": "Iniciar sesión"
+    },
+    {
+      "linea": 257,
+      "columna": "jp",
+      "id": "1000000052",
+      "original": "Did you forget your password?",
+      "traduccion": "¿Olvidaste tu contraseña?"
+    },
+    {
+      "linea": 258,
+      "columna": "jp",
+      "id": "1000000053",
+      "original": "No account?",
+      "traduccion": "¿No tienes cuenta?"
+    },
+    {
+      "linea": 259,
+      "columna": "jp",
+      "id": "1000000054",
+      "original": "Sign Up Here",
+      "traduccion": "Regístrate aquí"
+    },
+    {
+      "linea": 260,
+      "columna": "jp",
+      "id": "1000000055",
+      "original": "Z-aN ID has not been entered.",
+      "traduccion": "No ingresaste el ID de Z-aN."
+    },
+    {
+      "linea": 261,
+      "columna": "jp",
+      "id": "1000000056",
+      "original": "Password has not been entered.",
+      "traduccion": "No ingresaste la contraseña."
+    },
+    {
+      "linea": 262,
+      "columna": "jp",
+      "id": "1000000057",
+      "original": "Processing login.",
+      "traduccion": "Iniciando sesión."
+    },
+    {
+      "linea": 263,
+      "columna": "jp",
+      "id": "1000000058",
+      "original": "Now linking the application to your Z-aN ID.",
+      "traduccion": "Vinculando la aplicación a tu ID de Z-aN."
+    },
+    {
+      "linea": 264,
+      "columna": "jp",
+      "id": "1000000059",
+      "original": "Use the directional pad to move the cursor and then press a button to assign it.",
+      "traduccion": "Usa la cruceta para mover el cursor y presiona el botón que quieras asignar."
+    },
+    {
+      "linea": 265,
+      "columna": "jp",
+      "id": "1000000060",
+      "original": "Upload the Save Data of this app to iCloud. \t<font color=\"#ec6c8c\">If any Save Data exists on iCloud it will be overwritten. Are you sure? </font>",
+      "traduccion": "Sube los datos guardados de esta aplicación a iCloud. \t<font color=\"#ec6c8c\">Se sobrescribirán los datos guardados que ya estén en iCloud. ¿Quieres continuar? </font>"
+    },
+    {
+      "linea": 266,
+      "columna": "jp",
+      "id": "1000000061",
+      "original": "Download Save Data from iCloud",
+      "traduccion": "Descargar datos guardados de iCloud"
+    },
+    {
+      "linea": 267,
+      "columna": "jp",
+      "id": "1000000062",
+      "original": "Upload Save Data to iCloud",
+      "traduccion": "Subir datos guardados a iCloud"
+    },
+    {
+      "linea": 268,
+      "columna": "jp",
+      "id": "1000000063",
+      "original": "Copy the Save Data of this app to Download Folder.\t<font color=\"#ec6c8c\">If any Save Data exists on Download Folder it will be overwritten.\tAre you sure? </font>\t",
+      "traduccion": "Copia los datos guardados de esta aplicación a la carpeta Descargas.\t<font color=\"#ec6c8c\">Se sobrescribirán los datos guardados que ya estén en esa carpeta.\t¿Quieres continuar? </font>\t"
+    },
+    {
+      "linea": 269,
+      "columna": "jp",
+      "id": "1000000064",
+      "original": "Copy Save Data from Download Folder",
+      "traduccion": "Copiar datos guardados desde la carpeta Descargas"
+    },
+    {
+      "linea": 270,
+      "columna": "jp",
+      "id": "1000000065",
+      "original": "Copy Save Data to Download Folder",
+      "traduccion": "Copiar datos guardados a la carpeta Descargas"
+    },
+    {
+      "linea": 271,
+      "columna": "jp",
+      "id": "1000000066",
+      "original": "Upload the Save Data of this app to Google Drive application data folder. \t<font color=\"#ec6c8c\">If any Save Data exists on Google Drive application data folder it will be overwritten. Are you sure? </font>",
+      "traduccion": "Sube los datos guardados de esta aplicación a la carpeta de datos de la aplicación en Google Drive. \t<font color=\"#ec6c8c\">Se sobrescribirán los datos guardados que ya estén en la carpeta de datos de la aplicación en Google Drive. ¿Quieres continuar? </font>"
+    },
+    {
+      "linea": 272,
+      "columna": "jp",
+      "id": "1000000067",
+      "original": "Download Save Data from GoogleDrive",
+      "traduccion": "Descargar datos guardados de la carpeta de datos de la aplicación en Google Drive"
+    },
+    {
+      "linea": 273,
+      "columna": "jp",
+      "id": "1000000068",
+      "original": "Upload Save Data to GoogleDrive",
+      "traduccion": "Subir datos guardados a la carpeta de datos de la aplicación en Google Drive"
+    },
+    {
+      "linea": 274,
+      "columna": "jp",
+      "id": "1000000069",
+      "original": "Upload the Save Data of this app to the Steam Cloud. \t<font color=\"#ec6c8c\">If any Save Data exists on the Steam Cloud it will be overwritten. Are you sure? </font>",
+      "traduccion": "Sube los datos guardados de esta aplicación a Steam Cloud. \t<font color=\"#ec6c8c\">Se sobrescribirán los datos guardados que ya estén en Steam Cloud. ¿Quieres continuar? </font>"
+    },
+    {
+      "linea": 275,
+      "columna": "jp",
+      "id": "1000000070",
+      "original": "Download Save Data from Steam Cloud",
+      "traduccion": "Descargar datos guardados de Steam Cloud"
+    },
+    {
+      "linea": 276,
+      "columna": "jp",
+      "id": "1000000071",
+      "original": "Upload Save Data to Steam Cloud",
+      "traduccion": "Subir datos guardados a Steam Cloud"
+    },
+    {
+      "linea": 277,
+      "columna": "jp",
+      "id": "1000000072",
+      "original": "Upload the Save Data of this app to the Z-aN Server. \t<font color=\"#ec6c8c\">If any Save Data exists on the Z-aN Server it will be overwritten. Are you sure? </font>",
+      "traduccion": "Sube los datos guardados de esta aplicación al servidor de Z-aN. \t<font color=\"#ec6c8c\">Se sobrescribirán los datos guardados que ya estén en el servidor de Z-aN. ¿Quieres continuar? </font>"
+    },
+    {
+      "linea": 278,
+      "columna": "jp",
+      "id": "1000000073",
+      "original": "Download Save Data from Z-aN",
+      "traduccion": "Descargar datos guardados del servidor de Z-aN"
+    },
+    {
+      "linea": 279,
+      "columna": "jp",
+      "id": "1000000074",
+      "original": "Upload Save Data to Z-aN",
+      "traduccion": "Subir datos guardados al servidor de Z-aN"
+    },
+    {
+      "linea": 280,
+      "columna": "jp",
+      "id": "1000000075",
+      "original": "Save Data was uploaded to iCloud.",
+      "traduccion": "Se subieron los datos guardados a iCloud."
+    },
+    {
+      "linea": 281,
+      "columna": "jp",
+      "id": "1000000076",
+      "original": "Save Data is copied to the Download Folder.",
+      "traduccion": "Se copiaron los datos guardados a la carpeta Descargas."
+    },
+    {
+      "linea": 282,
+      "columna": "jp",
+      "id": "1000000077",
+      "original": "Save Data was uploaded to Google Drive application data folder.",
+      "traduccion": "Se subieron los datos guardados a la carpeta de datos de la aplicación en Google Drive."
+    },
+    {
+      "linea": 283,
+      "columna": "jp",
+      "id": "1000000078",
+      "original": "Save Data was uploaded to Steam Cloud.",
+      "traduccion": "Se subieron los datos guardados a Steam Cloud."
+    },
+    {
+      "linea": 284,
+      "columna": "jp",
+      "id": "1000000079",
+      "original": "Uploaded the Save Data to the Z-aN server.",
+      "traduccion": "Se subieron los datos guardados al servidor de Z-aN."
+    },
+    {
+      "linea": 285,
+      "columna": "jp",
+      "id": "1000000080",
+      "original": "Download this app's Save Data for this app from iCloud. \t<font color=\"#ec6c8c\">Your current Save Data will be lost.  Are you sure? </font>",
+      "traduccion": "Descarga los datos guardados de esta aplicación de iCloud. \t<font color=\"#ec6c8c\">Se perderán tus datos guardados actuales.  ¿Quieres continuar? </font>"
+    },
+    {
+      "linea": 286,
+      "columna": "jp",
+      "id": "1000000081",
+      "original": "Copy this app's Save Data for this app from Download Folder.\t<font color=\"#ec6c8c\">Your current Save Data will be lost.\tAre you sure? </font>\t",
+      "traduccion": "Copia los datos guardados desde la carpeta Descargas.\t<font color=\"#ec6c8c\">Se perderán tus datos guardados actuales.\t¿Quieres continuar? </font>\t"
+    },
+    {
+      "linea": 287,
+      "columna": "jp",
+      "id": "1000000082",
+      "original": "Download this app's Save Data for this app from Google Drive application data folder. \t<font color=\"#ec6c8c\">Your current Save Data will be lost.  Are you sure? </font>",
+      "traduccion": "Descarga los datos guardados de esta aplicación de la carpeta de datos de la aplicación en Google Drive. \t<font color=\"#ec6c8c\">Se perderán tus datos guardados actuales.  ¿Quieres continuar? </font>"
+    },
+    {
+      "linea": 288,
+      "columna": "jp",
+      "id": "1000000083",
+      "original": "Download this app's Save Data for this app from the Steam Cloud. \t<font color=\"#ec6c8c\">Your current Save Data will be lost.  Are you sure? </font>",
+      "traduccion": "Descarga los datos guardados de esta aplicación de Steam Cloud. \t<font color=\"#ec6c8c\">Se perderán tus datos guardados actuales.  ¿Quieres continuar? </font>"
+    },
+    {
+      "linea": 289,
+      "columna": "jp",
+      "id": "1000000084",
+      "original": "Download this app's Save Data for this app from the Z-aN Server. \t<font color=\"#ec6c8c\">Your current Save Data will be lost.  Are you sure? </font>",
+      "traduccion": "Descarga los datos guardados de esta aplicación del servidor de Z-aN. \t<font color=\"#ec6c8c\">Se perderán tus datos guardados actuales.  ¿Quieres continuar? </font>"
+    },
+    {
+      "linea": 290,
+      "columna": "jp",
+      "id": "1000000085",
+      "original": "Save Data downloaded from iCloud.",
+      "traduccion": "Se descargaron los datos guardados de iCloud."
+    },
+    {
+      "linea": 291,
+      "columna": "jp",
+      "id": "1000000086",
+      "original": "Save Data is copied from the Download Folder.",
+      "traduccion": "Se copiaron los datos guardados desde la carpeta Descargas."
+    },
+    {
+      "linea": 292,
+      "columna": "jp",
+      "id": "1000000087",
+      "original": "Save Data downloaded from Google Drive application data folder.",
+      "traduccion": "Se descargaron los datos guardados de la carpeta de datos de la aplicación en Google Drive."
+    },
+    {
+      "linea": 293,
+      "columna": "jp",
+      "id": "1000000088",
+      "original": "Save Data downloaded from the Steam Cloud.",
+      "traduccion": "Se descargaron los datos guardados de Steam Cloud."
+    },
+    {
+      "linea": 294,
+      "columna": "jp",
+      "id": "1000000089",
+      "original": "Downloaded Save Data from Z-aN server.",
+      "traduccion": "Se descargaron los datos guardados del servidor de Z-aN."
+    },
+    {
+      "linea": 295,
+      "columna": "jp",
+      "id": "1000000090",
+      "original": "Downloading Save Data from iCloud. Do not turn off the device or force quit the application until it is completed.",
+      "traduccion": "Descargando datos guardados de iCloud. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso."
+    },
+    {
+      "linea": 296,
+      "columna": "jp",
+      "id": "1000000091",
+      "original": "Copying Save Data from Download Folder.\tDo not turn off the device or force quit the application until it is completed.\t",
+      "traduccion": "Copiando datos guardados desde la carpeta Descargas.\tNo apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso.\t"
+    },
+    {
+      "linea": 297,
+      "columna": "jp",
+      "id": "1000000092",
+      "original": "Downloading Save Data from Google Drive application data folder. Do not turn off the device or force quit the application until it is completed. ",
+      "traduccion": "Descargando datos guardados de la carpeta de datos de la aplicación en Google Drive. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso. "
+    },
+    {
+      "linea": 298,
+      "columna": "jp",
+      "id": "1000000093",
+      "original": "Downloading Save Data from Steam Cloud. Do not turn off the device or force quit the application until it is completed. ",
+      "traduccion": "Descargando datos guardados de Steam Cloud. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso. "
+    },
+    {
+      "linea": 299,
+      "columna": "jp",
+      "id": "1000000094",
+      "original": "Downloading Save Data from Z-aN Server. Do not turn off the device or force quit the application until it is completed. ",
+      "traduccion": "Descargando datos guardados del servidor de Z-aN. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso. "
+    },
+    {
+      "linea": 300,
+      "columna": "jp",
+      "id": "1000000095",
+      "original": "Upload Save Data to iCloud. Do not turn off the device or force quit the application until it is completed.",
+      "traduccion": "Subiendo datos guardados a iCloud. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso."
+    },
+    {
+      "linea": 301,
+      "columna": "jp",
+      "id": "1000000096",
+      "original": "Copying Save Data to Download Folder.\tDo not turn off the device or force quit the application until it is completed.\t",
+      "traduccion": "Copiando datos guardados a la carpeta Descargas.\tNo apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso.\t"
+    },
+    {
+      "linea": 302,
+      "columna": "jp",
+      "id": "1000000097",
+      "original": "Upload Save Data to Google Drive application data folder. Do not turn off the device or force quit the application until it is completed.",
+      "traduccion": "Subiendo datos guardados a la carpeta de datos de la aplicación en Google Drive. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso."
+    },
+    {
+      "linea": 303,
+      "columna": "jp",
+      "id": "1000000098",
+      "original": "Upload Save Data to Steam Cloud. Do not turn off the device or force quit the application until it is completed.",
+      "traduccion": "Subiendo datos guardados a Steam Cloud. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso."
+    },
+    {
+      "linea": 304,
+      "columna": "jp",
+      "id": "1000000099",
+      "original": "Upload Save Data to Z-aN Server. Do not turn off the device or force quit the application until it is completed.",
+      "traduccion": "Subiendo datos guardados al servidor de Z-aN. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso."
+    },
+    {
+      "linea": 305,
+      "columna": "jp",
+      "id": "1000000100",
+      "original": "Initialize the Save Data of apps that exist in iCloud. \t<font color=\"#ec6c8c\"> Are you sure you want to do this? </font>.",
+      "traduccion": "Reiniciar los datos guardados en iCloud. \t<font color=\"#ec6c8c\"> ¿Quieres continuar? </font>."
+    },
+    {
+      "linea": 306,
+      "columna": "jp",
+      "id": "1000000101",
+      "original": "Initialize the Save Data of apps that exist in Download Folder.\t<font color=\"#ec6c8c\"> Are you sure you want to do this? </font>.\t",
+      "traduccion": "Reiniciar los datos guardados de la carpeta Descargas.\t<font color=\"#ec6c8c\"> ¿Quieres continuar? </font>.\t"
+    },
+    {
+      "linea": 307,
+      "columna": "jp",
+      "id": "1000000102",
+      "original": "Initialize the Save Data of apps that exist in Google Drive application data folder. \t<font color=\"#ec6c8c\"> Are you sure you want to do this? </font>.",
+      "traduccion": "Reiniciar los datos guardados en la carpeta de datos de la aplicación en Google Drive. \t<font color=\"#ec6c8c\"> ¿Quieres continuar? </font>."
+    },
+    {
+      "linea": 308,
+      "columna": "jp",
+      "id": "1000000103",
+      "original": "Initialize the Save Data of apps that exist in Steam Cloud. \t<font color=\"#ec6c8c\"> Are you sure you want to do this? </font>.",
+      "traduccion": "Reiniciar los datos guardados en Steam Cloud. \t<font color=\"#ec6c8c\"> ¿Quieres continuar? </font>."
+    },
+    {
+      "linea": 309,
+      "columna": "jp",
+      "id": "1000000104",
+      "original": "Initialize the Save Data of apps that exist in Z-aN Server. \t<font color=\"#ec6c8c\"> Are you sure you want to do this? </font>.",
+      "traduccion": "Reiniciar los datos guardados en el servidor de Z-aN. \t<font color=\"#ec6c8c\"> ¿Quieres continuar? </font>."
+    },
+    {
+      "linea": 310,
+      "columna": "jp",
+      "id": "1000000105",
+      "original": "The Save Data of this app that exists in iCloud has been Initialized.",
+      "traduccion": "Se reiniciaron los datos guardados de esta aplicación en iCloud."
+    },
+    {
+      "linea": 311,
+      "columna": "jp",
+      "id": "1000000106",
+      "original": "The Save Data of this app that exists in Download Folder has been Initialized.",
+      "traduccion": "Se reiniciaron los datos guardados de esta aplicación en la carpeta Descargas."
+    },
+    {
+      "linea": 312,
+      "columna": "jp",
+      "id": "1000000107",
+      "original": "The Save Data of this app that exists in Google Drive application data folder  has been initialized.",
+      "traduccion": "Se reiniciaron los datos guardados de esta aplicación en la carpeta de datos de la aplicación en Google Drive."
+    },
+    {
+      "linea": 313,
+      "columna": "jp",
+      "id": "1000000108",
+      "original": "The Save Data of this app that exists in Steam Cloud has been Initialized.",
+      "traduccion": "Se reiniciaron los datos guardados de esta aplicación en Steam Cloud."
+    },
+    {
+      "linea": 314,
+      "columna": "jp",
+      "id": "1000000109",
+      "original": "The Save Data of this app that exists in Z-aN Server  has been Initialized.",
+      "traduccion": "Se reiniciaron los datos guardados de esta aplicación en el servidor de Z-aN."
+    },
+    {
+      "linea": 315,
+      "columna": "jp",
+      "id": "1000000110",
+      "original": "Initialize the Save Data of this app that exists on iCloud. Do not turn off the device or force quit the application until the process is completed.",
+      "traduccion": "Reiniciando los datos guardados en iCloud. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso."
+    },
+    {
+      "linea": 316,
+      "columna": "jp",
+      "id": "1000000111",
+      "original": "Initialize the Save Data of this app that exists on Download Folder.\tDo not turn off the device or force quit the application until the process is completed.\t",
+      "traduccion": "Reiniciando los datos guardados en la carpeta Descargas.\tNo apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso.\t"
+    },
+    {
+      "linea": 317,
+      "columna": "jp",
+      "id": "1000000112",
+      "original": "Initialize the Save Data of this app that exists on Google Drive application data folder. Do not turn off the device or force quit the application until the process is completed.",
+      "traduccion": "Reiniciando los datos guardados en la carpeta de datos de la aplicación en Google Drive. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso."
+    },
+    {
+      "linea": 318,
+      "columna": "jp",
+      "id": "1000000113",
+      "original": "Initialize the Save Data of this app that exists on Steam Cloud. Do not turn off the device or force quit the application until the process is completed.",
+      "traduccion": "Reiniciando los datos guardados en Steam Cloud. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso."
+    },
+    {
+      "linea": 319,
+      "columna": "jp",
+      "id": "1000000114",
+      "original": "Initialize the Save Data of this app that exists on Z-aN Server. Do not turn off the device or force quit the application until the process is completed.",
+      "traduccion": "Reiniciando los datos guardados en el servidor de Z-aN. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso."
+    },
+    {
+      "linea": 320,
+      "columna": "jp",
+      "id": "1000000115",
+      "original": "Another set of play data is already linked to the Z-aN account. \t<font color=\"#ec6c8c\">Play Data currently in use is overwritten on this device. Are you sure?</font>",
+      "traduccion": "La cuenta de Z-aN ya está vinculada a otros datos de juego. \t<font color=\"#ec6c8c\">Se sobrescribirán los datos de juego que usas en este dispositivo. ¿Quieres continuar?</font>"
+    },
+    {
+      "linea": 321,
+      "columna": "jp",
+      "id": "1000000116",
+      "original": "The Z-aN server may currently be under maintenance. Do you want to cancel the login process and continue to launch the application?\t <font color=\"#ec6c8c\">You will not be able to login to Z-aN until you start the application again. </font>",
+      "traduccion": "Es posible que el servidor de Z-aN esté en mantenimiento. ¿Quieres cancelar el inicio de sesión y abrir la aplicación de todos modos?\t <font color=\"#ec6c8c\">No podrás iniciar sesión en Z-aN hasta que vuelvas a abrir la aplicación. </font>"
+    },
+    {
+      "linea": 322,
+      "columna": "jp",
+      "id": "1000000117",
+      "original": "Unable to log in to Z-aN. You need to restart the application.",
+      "traduccion": "No se pudo iniciar sesión en Z-aN. Debes reiniciar la aplicación."
+    },
+    {
+      "linea": 323,
+      "columna": "jp",
+      "id": "1000000118",
+      "original": "Save Data has been updated.\tRestart the application.",
+      "traduccion": "Se actualizaron los datos guardados.\tReinicia la aplicación."
+    },
+    {
+      "linea": 324,
+      "columna": "jp",
+      "id": "1000000119",
+      "original": "Delete your account",
+      "traduccion": "Eliminar tu cuenta"
+    },
+    {
+      "linea": 325,
+      "columna": "jp",
+      "id": "1000000120",
+      "original": "Log in with fuzz ID",
+      "traduccion": "Iniciar sesión con el ID de fuzz"
+    },
+    {
+      "linea": 326,
+      "columna": "jp",
+      "id": "1000000121",
+      "original": "Login",
+      "traduccion": "Iniciar sesión"
+    },
+    {
+      "linea": 327,
+      "columna": "jp",
+      "id": "1000000122",
+      "original": "Did you forget your password?",
+      "traduccion": "¿Olvidaste tu contraseña?"
+    },
+    {
+      "linea": 328,
+      "columna": "jp",
+      "id": "1000000123",
+      "original": "No account?",
+      "traduccion": "¿No tienes cuenta?"
+    },
+    {
+      "linea": 329,
+      "columna": "jp",
+      "id": "1000000124",
+      "original": "Create a new fuzz ID",
+      "traduccion": "Crear un nuevo ID de fuzz"
+    },
+    {
+      "linea": 330,
+      "columna": "jp",
+      "id": "1000000125",
+      "original": "fuzz ID has not been entered.",
+      "traduccion": "No ingresaste el ID de fuzz."
+    },
+    {
+      "linea": 331,
+      "columna": "jp",
+      "id": "1000000126",
+      "original": "Password has not been entered.",
+      "traduccion": "No ingresaste la contraseña."
+    },
+    {
+      "linea": 332,
+      "columna": "jp",
+      "id": "1000000127",
+      "original": "Processing login.",
+      "traduccion": "Iniciando sesión."
+    },
+    {
+      "linea": 333,
+      "columna": "jp",
+      "id": "1000000128",
+      "original": "Now linking the application to your fuzz ID.",
+      "traduccion": "Vinculando la aplicación a tu ID de fuzz."
+    },
+    {
+      "linea": 334,
+      "columna": "jp",
+      "id": "1000000129",
+      "original": "Delete fuzz ID",
+      "traduccion": "Eliminar el ID de fuzz"
+    },
+    {
+      "linea": 335,
+      "columna": "jp",
+      "id": "1000000130",
+      "original": "Enter Product Key",
+      "traduccion": "Ingresar clave de producto"
+    },
+    {
+      "linea": 336,
+      "columna": "jp",
+      "id": "1000000131",
+      "original": "Next",
+      "traduccion": "Siguiente"
+    },
+    {
+      "linea": 337,
+      "columna": "jp",
+      "id": "1000000132",
+      "original": "Did you forget your password?",
+      "traduccion": "¿Olvidaste tu contraseña?"
+    },
+    {
+      "linea": 338,
+      "columna": "jp",
+      "id": "1000000133",
+      "original": "No account?",
+      "traduccion": "¿No tienes cuenta?"
+    },
+    {
+      "linea": 339,
+      "columna": "jp",
+      "id": "1000000134",
+      "original": "Sign Up Here",
+      "traduccion": "Regístrate aquí"
+    },
+    {
+      "linea": 340,
+      "columna": "jp",
+      "id": "1000000135",
+      "original": "Email address is not entered.",
+      "traduccion": "No ingresaste el correo electrónico."
+    },
+    {
+      "linea": 341,
+      "columna": "jp",
+      "id": "1000000136",
+      "original": "Password has not been entered.",
+      "traduccion": "No ingresaste la contraseña."
+    },
+    {
+      "linea": 342,
+      "columna": "jp",
+      "id": "1000000137",
+      "original": "Processing login.",
+      "traduccion": "Iniciando sesión."
+    },
+    {
+      "linea": 343,
+      "columna": "jp",
+      "id": "1000000138",
+      "original": "Now linking the application to your Project MIKHAIL ID.",
+      "traduccion": "Vinculando la aplicación a tu ID de Project MIKHAIL."
+    },
+    {
+      "linea": 344,
+      "columna": "jp",
+      "id": "1000000139",
+      "original": "Upload the Save Data of this app to the Project MIKHAIL Server. \t<font color=\"#ec6c8c\">If any Save Data exists on the Project MIKHAIL Server it will be overwritten. Are you sure? </font>",
+      "traduccion": "Sube los datos guardados de esta aplicación al servidor de Project MIKHAIL. \t<font color=\"#ec6c8c\">Se sobrescribirán los datos guardados que ya estén en el servidor. ¿Quieres continuar? </font>"
+    },
+    {
+      "linea": 345,
+      "columna": "jp",
+      "id": "1000000140",
+      "original": "Download save data from Project Mikhail server",
+      "traduccion": "Descargar datos guardados del servidor de Project Mikhail"
+    },
+    {
+      "linea": 346,
+      "columna": "jp",
+      "id": "1000000141",
+      "original": "Upload save data to Project Mikhail server",
+      "traduccion": "Subir datos guardados al servidor de Project Mikhail"
+    },
+    {
+      "linea": 347,
+      "columna": "jp",
+      "id": "1000000142",
+      "original": "Save data has been uploaded to Project Mikhail server.",
+      "traduccion": "Se subieron los datos guardados al servidor de Project Mikhail."
+    },
+    {
+      "linea": 348,
+      "columna": "jp",
+      "id": "1000000143",
+      "original": "Download this app's Save Data for this app from the Project MIKHAIL Server. \t<font color=\"#ec6c8c\">Your current Save Data will be lost.  Are you sure? </font>",
+      "traduccion": "Descarga los datos guardados de esta aplicación del servidor de Project MIKHAIL. \t<font color=\"#ec6c8c\">Se perderán tus datos guardados actuales.  ¿Quieres continuar? </font>"
+    },
+    {
+      "linea": 349,
+      "columna": "jp",
+      "id": "1000000144",
+      "original": "Downloaded Save Data from Project MIKHAIL server.",
+      "traduccion": "Se descargaron los datos guardados del servidor de Project MIKHAIL."
+    },
+    {
+      "linea": 350,
+      "columna": "jp",
+      "id": "1000000145",
+      "original": "Downloading Save Data from Project MIKHAIL Server. Do not turn off the device or force quit the application until it is completed. ",
+      "traduccion": "Descargando datos guardados del servidor de Project MIKHAIL. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso. "
+    },
+    {
+      "linea": 351,
+      "columna": "jp",
+      "id": "1000000146",
+      "original": "Upload Save Data to Project MIKHAIL Server. Do not turn off the device or force quit the application until it is completed.",
+      "traduccion": "Subiendo datos guardados al servidor de Project MIKHAIL. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso."
+    },
+    {
+      "linea": 352,
+      "columna": "jp",
+      "id": "1000000147",
+      "original": "Initialize the Save Data of apps that exist in Project MIKHAIL Server. \t<font color=\"#ec6c8c\"> Are you sure you want to do this? </font>.",
+      "traduccion": "Reiniciar los datos guardados en el servidor de Project MIKHAIL. \t<font color=\"#ec6c8c\"> ¿Quieres continuar? </font>."
+    },
+    {
+      "linea": 353,
+      "columna": "jp",
+      "id": "1000000148",
+      "original": "The Save Data of this app that exists in Project MIKHAIL Server  has been Initialized.",
+      "traduccion": "Se reiniciaron los datos guardados de esta aplicación en el servidor de Project MIKHAIL."
+    },
+    {
+      "linea": 354,
+      "columna": "jp",
+      "id": "1000000149",
+      "original": "Initialize the Save Data of this app that exists on Project MIKHAIL Server. Do not turn off the device or force quit the application until the process is completed.",
+      "traduccion": "Reiniciando los datos guardados en el servidor de Project MIKHAIL. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso."
+    },
+    {
+      "linea": 355,
+      "columna": "jp",
+      "id": "1000000150",
+      "original": "Another set of play data is already linked to the Project MIKHAIL ID. \t<font color=\"#ec6c8c\">Play Data currently in use is overwritten on this device. Are you sure?</font>",
+      "traduccion": "El ID de Project MIKHAIL ya está vinculado a otros datos de juego. \t<font color=\"#ec6c8c\">Se sobrescribirán los datos de juego que usas en este dispositivo. ¿Quieres continuar?</font>"
+    },
+    {
+      "linea": 356,
+      "columna": "jp",
+      "id": "1000000151",
+      "original": "The Project MIKHAIL server may currently be under maintenance. Do you want to cancel the login process and continue to launch the application?\t <font color=\"#ec6c8c\">You will not be able to login to Project MIKHAIL server until you start the application again. </font>",
+      "traduccion": "Es posible que el servidor de Project MIKHAIL esté en mantenimiento. ¿Quieres cancelar el inicio de sesión y abrir la aplicación de todos modos?\t <font color=\"#ec6c8c\">No podrás iniciar sesión en el servidor de Project MIKHAIL hasta que vuelvas a abrir la aplicación. </font>"
+    },
+    {
+      "linea": 357,
+      "columna": "jp",
+      "id": "1000000152",
+      "original": "Unable to log in to Project MIKHAIL. You need to restart the application.",
+      "traduccion": "No se pudo iniciar sesión en Project MIKHAIL. Debes reiniciar la aplicación."
+    },
+    {
+      "linea": 358,
+      "columna": "jp",
+      "id": "1000000153",
+      "original": "Delete your account",
+      "traduccion": "Eliminar tu cuenta"
+    },
+    {
+      "linea": 359,
+      "columna": "jp",
+      "id": "1000000154",
+      "original": "Play data transferred.",
+      "traduccion": "Se transfirieron los datos de juego."
+    },
+    {
+      "linea": 360,
+      "columna": "jp",
+      "id": "1000000155",
+      "original": "Download Save Data from the Play Data Transfer System",
+      "traduccion": "Descargar datos guardados del sistema de transferencia de datos"
+    },
+    {
+      "linea": 361,
+      "columna": "jp",
+      "id": "1000000156",
+      "original": "Upload Save Data to Play Data Transfer System",
+      "traduccion": "Subir datos guardados al sistema de transferencia de datos"
+    },
+    {
+      "linea": 362,
+      "columna": "jp",
+      "id": "1000000157",
+      "original": "Upload Save Data to Play Data Transfer System.\tAre you sure? ",
+      "traduccion": "Subir datos guardados al sistema de transferencia de datos.\t¿Quieres continuar? "
+    },
+    {
+      "linea": 363,
+      "columna": "jp",
+      "id": "1000000158",
+      "original": "Save Data was uploaded to Play Data Transfer System.\tThe password required to download is \t\"%password%\".\t<font color=\"#ec6c8c\">This password is valid for %limitday% days. </font>",
+      "traduccion": "Se subieron los datos guardados al sistema de transferencia de datos.\tLa contraseña necesaria para descargarlos es \t\"%password%\".\t<font color=\"#ec6c8c\">Esta contraseña es válida durante %limitday% días. </font>"
+    },
+    {
+      "linea": 364,
+      "columna": "jp",
+      "id": "1000000159",
+      "original": "Uploading and loading Save Data to Play Data Transfer System.\tDo not turn off the device or force quit the application until it is completed.",
+      "traduccion": "Transfiriendo datos guardados con el sistema de transferencia de datos.\tNo apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso."
+    },
+    {
+      "linea": 365,
+      "columna": "jp",
+      "id": "1000000160",
+      "original": "Download this app's Save Data of this app from Play Data Transfer System. \t<font color=\"#ec6c8c\">Your current Save Data will be lost.  Are you sure? </font>",
+      "traduccion": "Descarga los datos guardados de esta aplicación del sistema de transferencia de datos. \t<font color=\"#ec6c8c\">Se perderán tus datos guardados actuales.  ¿Quieres continuar? </font>"
+    },
+    {
+      "linea": 366,
+      "columna": "jp",
+      "id": "1000000161",
+      "original": "Save Data downloaded from Play Data Transfer System.",
+      "traduccion": "Se descargaron los datos guardados del sistema de transferencia de datos."
+    },
+    {
+      "linea": 367,
+      "columna": "jp",
+      "id": "1000000162",
+      "original": "Enter the code needed to download Saved Data from Play Data Transfer System.",
+      "traduccion": "Ingresa el código necesario para descargar los datos guardados del sistema de transferencia de datos."
+    },
+    {
+      "linea": 368,
+      "columna": "jp",
+      "id": "1000000163",
+      "original": "Downloading Save Data from Play Data Transfer System. Do not turn off the device or force quit the application until it is completed. ",
+      "traduccion": "Descargando datos guardados del sistema de transferencia de datos. No apagues el dispositivo ni fuerces el cierre de la aplicación hasta que termine el proceso. "
+    },
+    {
+      "linea": 369,
+      "columna": "jp",
+      "id": "1000000164",
+      "original": "Generating Survey Data.\tPlease wait a moment.",
+      "traduccion": "Generando los datos de la encuesta.\tEspera un momento."
+    },
+    {
+      "linea": 370,
+      "columna": "jp",
+      "id": "1000000165",
+      "original": "Upload Survey Data.\tAre you sure?",
+      "traduccion": "Se subirán los datos de la encuesta.\t¿Quieres continuar?"
+    },
+    {
+      "linea": 371,
+      "columna": "jp",
+      "id": "1000000166",
+      "original": "Uploading Survey Data.",
+      "traduccion": "Subiendo los datos de la encuesta."
+    },
+    {
+      "linea": 372,
+      "columna": "jp",
+      "id": "1000000167",
+      "original": "Survey Data was uploaded.\tCode: %code%",
+      "traduccion": "Se subieron los datos de la encuesta.\tCódigo: %code%"
+    }
+  ]
+}

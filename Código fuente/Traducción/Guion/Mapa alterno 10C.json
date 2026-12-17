@@ -1,0 +1,420 @@
+{
+  "sha256_origen": "6d125de3dc871ffb5fb7e1a06f207776b5c7c76f52aaaafcb7e458bd48b5429d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0t30elgo81ssm8dhe4d5ls5kro.epk",
+  "entradas": [
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "35904",
+      "original": "\"Miss Bazett?\"",
+      "traduccion": "\"¿Señorita Bazett?\""
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "35905",
+      "original": "\"That. [wvl canskip=0 time=400]Something's been putting me off for a while, and it's the way you talk to me, Shirou.\"",
+      "traduccion": "\"Eso. [wvl canskip=0 time=400]Llevo un rato incómoda por la manera en que me hablas, Shirou.\""
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "35906",
+      "original": "\"Please, stop mocking me.[lr]",
+      "traduccion": "\"Por favor, deja de burlarte de mí.[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "35907",
+      "original": "Where did your usual tactlessness go? Feel free to drop the 'Miss' and call me Bazett like you always do.\"",
+      "traduccion": "¿Dónde quedó tu falta de tacto de siempre? Puedes dejar lo de «señorita» y llamarme Bazett, como haces siempre.\""
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "35908",
+      "original": "\"Say what!?\"",
+      "traduccion": "\"¡¿Cómo dices?!\""
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "35909",
+      "original": "Breaking news![lr]",
+      "traduccion": "¡Noticia de última hora![lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "35910",
+      "original": "Apparently, I'm close enough with Madam Bazett to use her name without any formalities!",
+      "traduccion": "¡Se ve que tengo tanta confianza con doña Bazett que puedo llamarla por su nombre sin formalidades!"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "35911",
+      "original": "\"E[wvl canskip=0 time=120]e[wvl canskip=0 time=120]mi[wvl canskip=0 time=120]i[wvl canskip=0 time=120]ya[wvl canskip=0 time=120]a[wvl canskip=0 time=120]a[wvl canskip=0 time=120]a[wvl canskip=0 time=120]a[wvl canskip=0 time=120]? [wvl canskip=0 time=120]I thought you said you didn't know Bazett?\"",
+      "traduccion": "\"¿E[wvl canskip=0 time=120]e[wvl canskip=0 time=120]mi[wvl canskip=0 time=120]i[wvl canskip=0 time=120]ya[wvl canskip=0 time=120]a[wvl canskip=0 time=120]a[wvl canskip=0 time=120]a[wvl canskip=0 time=120]a[wvl canskip=0 time=120]? [wvl canskip=0 time=120]¿No dijiste que no conocías a Bazett?\""
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "35912",
+      "original": "\"Hehehe. [large]'Like you always do.' [rf]You two sound rather intimate, Senpai.\"",
+      "traduccion": "\"Je, je, je. [large]«Como haces siempre». [rf]Parece que hay mucha confianza entre ustedes, Senpai.\""
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "35913",
+      "original": "\"Hm?\"",
+      "traduccion": "\"¿Mmm?\""
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "35914",
+      "original": "\"Hold on, I don't like where this is going![lr]",
+      "traduccion": "\"¡Un momento, no me gusta cómo va esto![lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "35915",
+      "original": "Bazett... [font italic=true]Miss[font italic=false] Bazett and I really are strangers! And you, stop riling them up!\"",
+      "traduccion": "¡Bazett... la [font italic=true]señorita[font italic=false] Bazett y yo apenas nos conocemos! ¡Y tú, deja de provocarlas!\""
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "35916",
+      "original": "\"Oh... I-I see.\"",
+      "traduccion": "\"Ah... Y-ya veo.\""
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "35917",
+      "original": "\"Ahem. I seem to have made a misunderstanding. Please forget I said that.[lr]",
+      "traduccion": "\"Ejem. Parece que hubo un malentendido. Olvida lo que dije, por favor.[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "35918",
+      "original": "As an apology, I give you permission to call me 'Bazett' going forward.\"",
+      "traduccion": "Como disculpa, te doy permiso para llamarme «Bazett» de ahora en adelante.\""
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "35919",
+      "original": "This is getting worse by the minute.[lr]",
+      "traduccion": "Esto empeora por minuto.[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "35920",
+      "original": "Little sister trust gauge: -100.[lr]",
+      "traduccion": "Medidor de confianza de la hermana menor: −100.[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "35921",
+      "original": "Big sister temper gauge: +100, I think.",
+      "traduccion": "Medidor de enojo de la hermana mayor: +100, creo."
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "35923",
+      "original": "...Anyway, I'll deal with the problem in front of me, first.[lr]",
+      "traduccion": "...En fin, primero resolveré el problema que tengo enfrente.[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "35924",
+      "original": "It's easier if I can just call her Bazett.",
+      "traduccion": "Es más fácil si puedo llamarla Bazett."
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "35925",
+      "original": "\"Okay, let's start over.[lr]",
+      "traduccion": "\"Bien, empecemos de nuevo.[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "35926",
+      "original": "B-Bazett...how can I help you?\"",
+      "traduccion": "B-Bazett... ¿en qué puedo ayudarte?\""
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "35927",
+      "original": "\"I have two topics I wanted to consult you on.[lr]",
+      "traduccion": "\"Quería consultarte sobre dos asuntos.[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "35928",
+      "original": "I've intruded on you today because you're the best person to ask.\"",
+      "traduccion": "Me he presentado hoy sin aviso porque eres la persona indicada.\""
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "35929",
+      "original": "\"Huh. A consultation...?\"",
+      "traduccion": "\"Ah. ¿Una consulta...?\""
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "35930",
+      "original": "\"Someone from the M-Mage's Association wants to talk to Senpai?\"",
+      "traduccion": "\"¿Alguien de la M-Mage's Association quiere hablar con Senpai?\""
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "35931",
+      "original": "\"I'm no longer part of the Mage's Association.[lr]",
+      "traduccion": "\"Ya no formo parte de la Mage's Association.[lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "35932",
+      "original": "This is a personal matter for me... [cacheimage storage=バゼットイヤリング01g(中)][wvl canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング01g(中)]No, it's something I'd need to get through on my own as an individual.\"",
+      "traduccion": "Esto es un asunto personal... [cacheimage storage=バゼットイヤリング01g(中)][wvl canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング01g(中)]Bueno, es algo que debo superar por mi cuenta.\""
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "35933",
+      "original": "\"Huh? That sounds like a big deal... Okay, I don't know if I can help, but I'll hear you out.\"",
+      "traduccion": "\"¿Eh? Parece algo serio... Bien, no sé si podré ayudarte, pero te escucho.\""
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "35934",
+      "original": "\"...Thank you.[lr]",
+      "traduccion": "\"...Gracias.[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "35935",
+      "original": "Then, my first topic is...\"",
+      "traduccion": "Entonces, mi primer asunto es...\""
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "35936",
+      "original": "The Emiya household collectively gulps.[lr]",
+      "traduccion": "Todos en la casa Emiya tragan saliva.[lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "35937",
+      "original": "Bazett timidly adjusts her necktie.",
+      "traduccion": "Bazett se acomoda la corbata con timidez."
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "35938",
+      "original": "\"To tell you the truth, I'm unemployed.\"",
+      "traduccion": "\"A decir verdad, estoy desempleada.\""
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "35939",
+      "original": "\"...What?\"",
+      "traduccion": "\"...¿Qué?\""
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "35940",
+      "original": "\"Was I unclear?[lr]",
+      "traduccion": "\"¿No fui clara?[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "35941",
+      "original": "I don't have a job. [wvl canskip=0 time=400]I have no income. [wvl canskip=0 time=400]Even though I'm willing and able to work!\"",
+      "traduccion": "No tengo trabajo. [wvl canskip=0 time=400]No tengo ingresos. [wvl canskip=0 time=400]¡Y eso que puedo trabajar y tengo ganas de hacerlo!\""
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "35943",
+      "original": "...I've always seen the Mage's Association with somewhat rose-colored glasses...but this sure is depressing.",
+      "traduccion": "...Siempre he visto a la Mage's Association con cierto optimismo... pero esto sí que es deprimente."
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "35944",
+      "original": "\"Um... So you want us to introduce you to an employer?\"",
+      "traduccion": "\"Eh... ¿Quieres que te presentemos a alguien que pueda contratarte?\""
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "35945",
+      "original": "\"To be brief,[lr]",
+      "traduccion": "\"En pocas palabras,[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "35946",
+      "original": "I'd like some appropriate advice.\"",
+      "traduccion": "quisiera un buen consejo.\""
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "35947",
+      "original": "\"What do you mean? Why don't you just do whatever odd job you can find, like Emiya already does?\"",
+      "traduccion": "\"¿Cómo? ¿Por qué no haces algún trabajo ocasional, como Emiya?\""
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "35948",
+      "original": "\"I'd already be doing that if I could.\"",
+      "traduccion": "\"Ya lo estaría haciendo si pudiera.\""
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "35949",
+      "original": "\"But... [cacheimage storage=バゼットイヤリング03c(中)][wvl canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング03c(中)]I, um...[cacheimage storage=バゼットイヤリング04g(中)][wvl canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング04g(中)]I have no idea [cacheimage storage=white,セイバー私服12g(遠),桜私服05f(遠),凛私服03f(遠),バゼットイヤリング06c(近),i衛宮邸居間(fd)][wvl canskip=0 time=200][se storage=se023.wav][fadein time=50 storage=white][shock vmax=30 time=400 count=4][rep fliplr=0 tops=133,132,144,6 storages=セイバー私服12g(遠),桜私服05f(遠),凛私服03f(遠),バゼットイヤリング06c(近) time=200 flipud=0 lefts=612,487,-11,181 bg=i衛宮邸居間(fd) indexes=1000,2000,3000,4000]what occupational field I'm suited to!\"[wm canskip=0]",
+      "traduccion": "\"Pero... [cacheimage storage=バゼットイヤリング03c(中)][wvl canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング03c(中)]Yo, eh...[cacheimage storage=バゼットイヤリング04g(中)][wvl canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング04g(中)]¡No tengo idea de [cacheimage storage=white,セイバー私服12g(遠),桜私服05f(遠),凛私服03f(遠),バゼットイヤリング06c(近),i衛宮邸居間(fd)][wvl canskip=0 time=200][se storage=se023.wav][fadein time=50 storage=white][shock vmax=30 time=400 count=4][rep fliplr=0 tops=133,132,144,6 storages=セイバー私服12g(遠),桜私服05f(遠),凛私服03f(遠),バゼットイヤリング06c(近) time=200 flipud=0 lefts=612,487,-11,181 bg=i衛宮邸居間(fd) indexes=1000,2000,3000,4000]qué tipo de trabajo se me daría bien!\"[wm canskip=0]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "35950",
+      "original": "\"...Right, I guess that is pretty awkward.\"",
+      "traduccion": "\"...Claro, eso sí complica las cosas.\""
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "35951",
+      "original": "...Suddenly, she feels a lot more relatable.[lr]",
+      "traduccion": "...De pronto es mucho más fácil ponerme en su lugar.[lr]"
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "35952",
+      "original": "Even Sakura, who looked terrified a moment ago, is now looking at Bazett like she would a close friend.",
+      "traduccion": "Hasta Sakura, que hace un momento estaba aterrada, mira ahora a Bazett como si fuera una amiga cercana."
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "35953",
+      "original": "\"Um... Wouldn't you normally work as a bodyguard or something?[lr]",
+      "traduccion": "\"Eh... ¿No podrías trabajar de guardaespaldas o algo así?[lr]"
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "35954",
+      "original": "I can introduce you to the Fujimura Group, if you want.\"",
+      "traduccion": "Puedo presentarte a los del Grupo Fujimura, si quieres.\""
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "35955",
+      "original": "\"No, thank you.[lr]",
+      "traduccion": "\"No, gracias.[lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "35956",
+      "original": "I did some research into them over the past few days. That organization dislikes conflict. They're cowards.\"",
+      "traduccion": "Estuve investigándolos estos últimos días. Esa organización evita el conflicto. Son unos cobardes.\""
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "35957",
+      "original": "\"A workplace where I can't utilize my skills is the least appealing option for me.\"",
+      "traduccion": "\"Lo último que me interesa es un trabajo en el que no pueda aprovechar mis habilidades.\""
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "35958",
+      "original": "\"...What about teaching at Shirou's school?[lr]",
+      "traduccion": "\"...¿Y si dieras clases en la escuela de Shirou?[lr]"
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "35959",
+      "original": "I'm sure you could teach them any form of exercise.\"",
+      "traduccion": "Seguro que podrías enseñarles cualquier tipo de ejercicio.\""
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "35960",
+      "original": "\"...I considered that, but I'm not good at teaching people... I end up demonstrating instead of explaining.\"",
+      "traduccion": "\"...Lo consideré, pero no se me da bien enseñar... Termino haciendo la demostración en vez de explicarlo.\""
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "35961",
+      "original": "\"Yeah. There's no place for violent teachers these days.\"",
+      "traduccion": "\"Sí. Hoy en día no hay lugar para profesores violentos.\""
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "35962",
+      "original": "Although that's why we could use your fists right about now.",
+      "traduccion": "Aunque justo por eso nos vendrían bien tus puños ahora mismo."
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "35963",
+      "original": "\"Oh, then what about becoming a professional boxer!?[lr]",
+      "traduccion": "\"Ah, ¡¿y si te haces boxeadora profesional?![lr]"
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "35964",
+      "original": "I bet Miss Bazett could aim for the world stage. [cacheimage storage=桜私服06c(遠)][wvl canskip=0 time=200][chgfg time=300 storage=桜私服06c(遠)]As for gender... Since you're cross-dressing, you'll manage to fool them somehow.\"",
+      "traduccion": "Seguro que la señorita Bazett podría competir a nivel mundial. [cacheimage storage=桜私服06c(遠)][wvl canskip=0 time=200][chgfg time=300 storage=桜私服06c(遠)]En cuanto a la categoría... Como vistes de hombre, seguro encuentras la forma de engañarlos.\""
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "sha256_origen": "ead8eda0b75913c31c93f96f88d31fd011d05d5d7472af4d4272671e71269ed7",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0r3k760n5qfi6fssj8p55ftvk7.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "6087",
+      "original": "I head around to the hills behind Ryudou Temple.[lr]",
+      "traduccion": "Rodeo el templo Ryudou y voy hacia las colinas que tiene detrás.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "6088",
+      "original": "The splendid main building is nestled in a dense forest.[lr]",
+      "traduccion": "El imponente edificio principal está en medio de un bosque espeso.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "6089",
+      "original": "I'm rather fond of these hills, so I occasionally take walks this way.[lr]",
+      "traduccion": "Me gustan bastante estas colinas, así que de vez en cuando salgo a caminar por aquí.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "6090",
+      "original": "\"Huh...?\"[lr]",
+      "traduccion": "\"¿Eh...?\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "6091",
+      "original": "\"Gah.\"[play storage=bgm106.ogg][lr]",
+      "traduccion": "\"Ah.\"[play storage=bgm106.ogg][lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "6092",
+      "original": "I run into Fuji-nee.",
+      "traduccion": "Me encuentro con Fuji-nee."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "6093",
+      "original": "\"Out for a hike, Shirou?\"[lr]",
+      "traduccion": "\"¿De paseo, Shirou?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "6094",
+      "original": "\"I came to hang out with Issei...\"[lr]",
+      "traduccion": "\"Vine a ver a Issei...\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "6095",
+      "original": "I expected to find Issei in the main hall, but when I didn't, I started looking around and still haven't found him even out here. Would that work as an excuse?",
+      "traduccion": "Esperaba encontrar a Issei en el salón principal, pero como no estaba, me puse a buscar y ni siquiera aquí lo he encontrado. ¿Servirá de excusa?"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "6096",
+      "original": "\"Huh, okay. But I wouldn't think the temple is so strict that they'd send him into the forest.\"[lr]",
+      "traduccion": "\"Ah, ya. Pero no creo que sean tan estrictos en el templo como para mandarlo al bosque.\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "6097",
+      "original": "\"I wouldn't really be surprised if his parents or Mr. Kuzuki told him to.\"[lr]",
+      "traduccion": "\"No me sorprendería que se lo hubieran pedido sus padres o el profesor Kuzuki.\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "6098",
+      "original": "[chgfg time=300 storage=藤01b(中) textoff=0]There's Caster and Reikan, too.[lr]",
+      "traduccion": "[chgfg time=300 storage=藤01b(中) textoff=0]También están Caster y Reikan.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "6099",
+      "original": "Now that I think about it, Ryudou Temple's got a motley household that rivals my own.",
+      "traduccion": "Ahora que lo pienso, en el templo Ryudou vive un grupo tan variado como el de mi casa."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "6100",
+      "original": "\"What about you, Fuji[line len=2]Ah.\"[wvs][playstop time=1000 nowait=true][lr]",
+      "traduccion": "\"¿Y tú, Fuji[line len=2]Ah.\"[wvs][playstop time=1000 nowait=true][lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "6101",
+      "original": "[chgfg time=300 storage=藤01a(中) textoff=0]I hesitate before finishing my question.[lr]",
+      "traduccion": "[chgfg time=300 storage=藤01a(中) textoff=0]Titubeo antes de terminar la pregunta.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "6102",
+      "original": "The bucket and ladle she's carrying more or less tells me what she's doing out here.",
+      "traduccion": "El cubo y el cucharón que lleva me dan una idea de lo que vino a hacer."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "6103",
+      "original": "\"I went to visit Kiritsugu.\"[lr]",
+      "traduccion": "\"Fui a visitar a Kiritsugu.\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "6104",
+      "original": "\"Right.\"[lr]",
+      "traduccion": "\"Claro.\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "6105",
+      "original": "Kiritsugu is buried in the cemetery behind the temple.[lr]",
+      "traduccion": "Kiritsugu está enterrado en el cementerio detrás del templo.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "6106",
+      "original": "[chgfg time=300 storage=藤09a腕b(中) textoff=0]The Fujimura patriarch and Issei's father really pulled out the stops for the funeral, and decided to bury him up here.[lr]",
+      "traduccion": "[chgfg time=300 storage=藤09a腕b(中) textoff=0]El patriarca de los Fujimura y el padre de Issei se desvivieron por organizar el funeral y decidieron enterrarlo aquí arriba.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "6107",
+      "original": "I barely ever[line len=2]no, I never visit.",
+      "traduccion": "Casi nunca[line len=2]no, nunca voy a visitarlo."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "6108",
+      "original": "\"I'll tend to his grave, Shirou. You don't have to worry about it.\"[lr]",
+      "traduccion": "\"Yo cuidaré de su tumba, Shirou. No tienes que preocuparte.\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "6109",
+      "original": "Fuji-nee smiles and forgives me, like she always does.",
+      "traduccion": "Fuji-nee sonríe y me perdona, como siempre."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "6110",
+      "original": "\"It might not mean much to you yet... [cacheimage storage=藤01a(中)][wvl canskip=0 time=300][chgfg time=300 storage=藤01a(中) textoff=0]But it might make Kiritsugu happy if you came to say hi once in a while.\"[lr]",
+      "traduccion": "\"Quizá todavía no signifique mucho para ti... [cacheimage storage=藤01a(中)][wvl canskip=0 time=300][chgfg time=300 storage=藤01a(中) textoff=0]Pero tal vez a Kiritsugu le haría ilusión que pasaras a saludarlo de vez en cuando.\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "6112",
+      "original": "\"Knowing him, though, he'd probably tell us not to bother him with our troubles in the afterlife.[lr]",
+      "traduccion": "\"Aunque, conociéndolo, seguramente nos diría que no lo molestemos con nuestros problemas en el más allá.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "6113",
+      "original": "[chgfg time=300 storage=藤08d(中) textoff=0]That's just the kind of guy he was.\"",
+      "traduccion": "[chgfg time=300 storage=藤08d(中) textoff=0]Así era él.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "6115",
+      "original": "\"Have you told Saber and Illya that he's buried here, by the way?\"[lr]",
+      "traduccion": "\"Por cierto, ¿les has dicho a Saber y a Illya que está enterrado aquí?\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "6116",
+      "original": "\"I haven't, no.\"",
+      "traduccion": "\"No, no les he dicho.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "6117",
+      "original": "\"Oh, okay... Well, it would probably be better coming from you, not me.\"[lr]",
+      "traduccion": "\"Ah, entiendo... Bueno, probablemente sea mejor que se lo digas tú.\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "6118",
+      "original": "They have an even stronger connection to Kiritsugu than I do.[lr]",
+      "traduccion": "Su vínculo con Kiritsugu es incluso más fuerte que el mío.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "6119",
+      "original": "[chgfg time=300 storage=藤01b(中) textoff=0]Still, though...I doubt Illya and Saber would visit his grave.",
+      "traduccion": "[chgfg time=300 storage=藤01b(中) textoff=0]Aun así... dudo que Illya y Saber visiten su tumba."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "6120",
+      "original": "\"Sorry, did I make you uncomfortable?\"[lr]",
+      "traduccion": "\"Perdón, ¿te incomodé?\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "6121",
+      "original": "\"Nah, I'm fine.\"[lr]",
+      "traduccion": "\"No, estoy bien.\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "6122",
+      "original": "\"'Kay. I'm going to put these back. What about you?\"[lr]",
+      "traduccion": "\"Bueno. Voy a guardar estas cosas. ¿Y tú?\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "6123",
+      "original": "If I keep walking the way I'm going, I'll arrive at the cemetery Fuji-nee just came from.[lr]",
+      "traduccion": "Si sigo por donde iba, llegaré al cementerio del que acaba de venir Fuji-nee.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "6124",
+      "original": "But I still don't have anything to tell my old man.[lr]",
+      "traduccion": "Pero todavía no tengo nada que decirle a mi viejo.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "6125",
+      "original": "I should go back to the temple with her, then.",
+      "traduccion": "Será mejor que vuelva al templo con ella."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "6126",
+      "original": "\"I'll go with you. I can take this.\"[lr]",
+      "traduccion": "\"Voy contigo. Puedo llevar esto.\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "6127",
+      "original": "\"Oh... [cacheimage storage=藤01c(中)][wvl canskip=0 time=400][chgfg time=300 storage=藤01c(中) textoff=0]Okay, let's go.\"[lr]",
+      "traduccion": "\"Ah... [cacheimage storage=藤01c(中)][wvl canskip=0 time=400][chgfg time=300 storage=藤01c(中) textoff=0]Bueno, vamos.\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "6128",
+      "original": "I take the bucket from Fuji-nee and start walking.[lr]",
+      "traduccion": "Tomo el cubo de Fuji-nee y me pongo en marcha.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "6129",
+      "original": "...I look back at the forest one last time.[lr]",
+      "traduccion": "...Miro hacia el bosque por última vez.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "6130",
+      "original": "I can't see his grave from here.[lr]",
+      "traduccion": "Desde aquí no veo su tumba.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "6131",
+      "original": "\"Hey. See you later, Pops.\"",
+      "traduccion": "\"Oye. Hasta luego, papá.\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "906105",
+      "original": "Kiritsugu is buried in the cemetery behind the temple.[r]",
+      "traduccion": "Kiritsugu está enterrado en el cementerio detrás del templo.[r]"
+    }
+  ]
+}

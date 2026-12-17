@@ -1,0 +1,28 @@
+{
+  "sha256_origen": "46a72de86cab736649e551a0a2d0a772b94dfc451617484f174bd06b307da333",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/705o4gfd22h853sesebarpoksc.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41376",
+      "original": "\"I-[wvl canskip=0 time=400][shock vmax=30 time=400 count=4]it's okay. I don't have any reason to think so, but it's totally okay![br]Keep your spirits up!\"",
+      "traduccion": "\"N-[wvl canskip=0 time=400][shock vmax=30 time=400 count=4]no pasa nada. No tengo motivos para pensarlo, ¡pero de verdad que no pasa nada![br]¡No te desanimes!\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41377",
+      "original": "[delay speed=35]\"...Oh, [wait canskip=0 time=600]man. [wait canskip=0 time=800][delay speed=user]Sorry, you might be screwed.[br]Your incredibly unlucky aura is hitting me so hard that I'm starting to feel dizzy. Don't you feel dizzy too?\"",
+      "traduccion": "[delay speed=35]\"...Ay, [wait canskip=0 time=600]no. [wait canskip=0 time=800][delay speed=user]Lo siento, puede que estés en problemas.[br]Tu aura de pésima suerte me pega tan fuerte que ya me estoy mareando. ¿Tú no te mareas?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41378",
+      "original": "\"Should I throw a light punch[line len=3][br]to cheer you up?[wvl canskip=0 time=400][move spread=1 mx=468 magnify=1 time=130 my=38 path=(480,23,255,1.106)(468,38,255,1) storage=120_寸劇歓声02 accel=0 textoff=0][wm canskip=0] Maybe not?[wvl canskip=0 time=400][move spread=1 mx=468 magnify=1 time=130 my=38 path=(480,23,255,1.106)(468,38,255,1) storage=120_寸劇歓声02 accel=0 textoff=0][wm canskip=0][br]Double?[wvl canskip=0 time=400][move spread=1 mx=468 magnify=1 time=130 my=38 path=(480,23,255,1.106)(468,38,255,1) storage=120_寸劇歓声02 accel=0 textoff=0][wm canskip=0] Triple?\"",
+      "traduccion": "\"¿Te doy un golpecito[line len=3][br]para animarte?[wvl canskip=0 time=400][move spread=1 mx=468 magnify=1 time=130 my=38 path=(480,23,255,1.106)(468,38,255,1) storage=120_寸劇歓声02 accel=0 textoff=0][wm canskip=0] ¿Mejor no?[wvl canskip=0 time=400][move spread=1 mx=468 magnify=1 time=130 my=38 path=(480,23,255,1.106)(468,38,255,1) storage=120_寸劇歓声02 accel=0 textoff=0][wm canskip=0][br]¿Dos?[wvl canskip=0 time=400][move spread=1 mx=468 magnify=1 time=130 my=38 path=(480,23,255,1.106)(468,38,255,1) storage=120_寸劇歓声02 accel=0 textoff=0][wm canskip=0] ¿Tres?\""
+    }
+  ]
+}

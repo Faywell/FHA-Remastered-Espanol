@@ -1,0 +1,378 @@
+{
+  "sha256_origen": "4848295b04e98fbd158a1c7a13e52ca1e75722e9c07455d7bcd6794ec42b3c65",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/055392cfa2l3ntpmgkjvogk1ml.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "26527",
+      "original": "I'll do the prep for tomorrow's breakfast and finish the dishes I've put off.[lr]",
+      "traduccion": "Voy a adelantar el desayuno de mañana y a lavar lo que dejé pendiente.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "26528",
+      "original": "I quickly finish the prep and scrub a greasy frying pan. Meanwhile, everyone's relaxing in the living room after dinner and playing cards.",
+      "traduccion": "Termino pronto de prepararlo y restriego una sartén grasienta. Mientras tanto, las demás descansan después de cenar y juegan a las cartas en la sala."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "26529",
+      "original": "I think an hour has passed with them at it.[lr]",
+      "traduccion": "Me parece que ya llevan una hora jugando.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "26530",
+      "original": "At first, it was a peaceful time spent teaching Saber and Rider the rules...but now, from a distance, it doesn't seem to be the case anymore.",
+      "traduccion": "Al principio, pasaron un rato tranquilo enseñándoles las reglas a Saber y a Rider... pero desde aquí parece que la cosa ya cambió."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "26531",
+      "original": "Rider [chgfg time=300 storage=藤08d(中) textoff=0]reaches for the card to her right.[lr]",
+      "traduccion": "Rider [chgfg time=300 storage=藤08d(中) textoff=0]acerca la mano a la carta de la derecha.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "26532",
+      "original": "Rider [chgfg time=300 storage=藤08e(中) textoff=0]reaches for the card to her left.[lr]",
+      "traduccion": "Rider [chgfg time=300 storage=藤08e(中) textoff=0]acerca la mano a la carta de la izquierda.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "26533",
+      "original": "Rider casually takes the left card.",
+      "traduccion": "Rider toma la carta de la izquierda con toda tranquilidad."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "26534",
+      "original": "\"Wha, you saw through me in no time at all!?[lr]",
+      "traduccion": "\"¿¡Qué!? ¿¡Me leíste la cara enseguida!?[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "26535",
+      "original": "How? Why? Whyyy!?\"[lr]",
+      "traduccion": "¿Cómo? ¿Por qué? ¡¿Por quééé?!\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "26536",
+      "original": "It doesn't bear explaining.[lr]",
+      "traduccion": "Ni siquiera hace falta explicarlo.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "26537",
+      "original": "After some twists and turns, they ended up playing old maid. But games that require a poker face aren't for Fuji-nee. Definitely not.",
+      "traduccion": "Después de unas cuantas vueltas, terminaron jugando a la vieja. Pero los juegos que exigen cara de póquer no son para Fuji-nee. En absoluto."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "26538",
+      "original": "\"You're too good at this, Rider.[lr]",
+      "traduccion": "\"Eres demasiado buena en esto, Rider.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "26539",
+      "original": "You've got to be reading my mind. Or you've got someone helping you![cacheimage storage=藤fd特殊02e(中)][wvl][chgfg textoff=0 time=300 storage=藤fd特殊02e(中) last=藤02c腕c(中)] For example, that house-husband there! Who washes a frying pan for thirty minutes!?\"",
+      "traduccion": "¡Seguro que me lees la mente! ¡O alguien te está ayudando![cacheimage storage=藤fd特殊02e(中)][wvl][chgfg textoff=0 time=300 storage=藤fd特殊02e(中) last=藤02c腕c(中)] ¡Por ejemplo, ese amo de casa de ahí! ¿¡Quién se pasa media hora lavando una sartén!?\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "26540",
+      "original": "Fuji-nee points at the kitchen.[lr]",
+      "traduccion": "Fuji-nee señala la cocina.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "26541",
+      "original": "Rider's back is towards me, though.[lr]",
+      "traduccion": "Pero Rider me da la espalda.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "26542",
+      "original": "If any cheating could happen, it would be me reading Rider's hand and telling Fuji-nee.",
+      "traduccion": "Si alguien pudiera hacer trampa, sería yo mirando la mano de Rider y avisándole a Fuji-nee."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "26543",
+      "original": "\"Yeah, yeah. Stop being lame and enjoy the game. Then lose all your matches and run home crying to the Fujimura Group.\"[lr]",
+      "traduccion": "\"Sí, sí. Deja las tonterías y disfruta del juego. Luego pierde todas las partidas y vuelve llorando a casa del Grupo Fujimura\".[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "26544",
+      "original": "The pan makes squeaky sounds as I scrub it.",
+      "traduccion": "La sartén chirría mientras la restriego."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "26545",
+      "original": "\"Ngh, nnnnrgh![lr]",
+      "traduccion": "\"¡Grr, grrrr![lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "26546",
+      "original": "How dare you talk to me like that, little one. Hmph! I won't lose. I'll keep going until I win![lr]",
+      "traduccion": "¿Cómo te atreves a hablarme así, mocoso? ¡Bah! No voy a perder. ¡Seguiré hasta ganar![lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "26547",
+      "original": "It's just a game of chance. My win-loss record will even out if we play close to a hundred rounds!\"",
+      "traduccion": "¡Es un juego de azar! ¡Cuando lleguemos a unas cien rondas, mis victorias y derrotas se emparejarán!\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "26548",
+      "original": "I hear her howling.[lr]",
+      "traduccion": "La oigo aullar.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "26549",
+      "original": "What kind of game does she think this is, where she needs to play a hundred matches to figure out who's better at it?[lr]",
+      "traduccion": "¿Qué clase de juego cree que es, que necesita cien partidas para descubrir quién juega mejor?[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "26550",
+      "original": "It's a game that depends on both luck and skill, so individual skill won't be clear after one or even ten matches.[lr]",
+      "traduccion": "Aquí influyen la suerte y la habilidad, así que una partida, o incluso diez, no revelan quién tiene más destreza.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "26551",
+      "original": "Some say that skill isn't determined by a single match, but over a long span of time.",
+      "traduccion": "Algunos dicen que la habilidad se mide a lo largo de muchas partidas."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "26552",
+      "original": "Fuji-nee is doomed if she's going with that.[lr]",
+      "traduccion": "Si Fuji-nee se aferra a eso, está perdida.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "26553",
+      "original": "A hundred matches won't average out into a draw. It'll show exactly how strong each player is.[lr]",
+      "traduccion": "Cien partidas no van a acabar en empate. Van a dejar bien claro lo hábil que es cada jugadora.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "26554",
+      "original": "Come to think of it, a meijin-ranked shogi master once said that three games would be enough to gauge the opponent, I think.[lr]",
+      "traduccion": "Ahora que lo pienso, creo que un maestro de shogi con rango de meijin dijo una vez que bastaban tres partidas para medir al rival.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "26555",
+      "original": "Anyway...",
+      "traduccion": "En fin..."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "26556",
+      "original": "Fuji-nee's face is too easy to read as always, [chgfg time=300 storage=桜私服08d(中),藤08e(中) textoff=0]and Sakura looks apologetic next to her as she takes another card.[lr]",
+      "traduccion": "Como siempre, a Fuji-nee se le nota todo en la cara, [chgfg time=300 storage=桜私服08d(中),藤08e(中) textoff=0]y Sakura, sentada a su lado, pone cara de disculpa mientras toma otra carta.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "26557",
+      "original": "It goes without saying that Fuji-nee finishes last.",
+      "traduccion": "Huelga decir que Fuji-nee queda última."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "26558",
+      "original": "\"Oooough, this doesn't make sense! Are you a psychic, Sakura!? [cacheimage storage=桜私服07d(中),藤fd特殊02b(中)][wvl][chgfg time=300 storage=桜私服07d(中),藤fd特殊02b(中) last=,藤02c腕b(中) textoff=0][shock vmax=20 time=300 count=-3]You're so mean! How long have you been hiding that!?\"[lr]",
+      "traduccion": "\"¡Aaay, esto no tiene sentido! ¿¡Tienes poderes psíquicos, Sakura!? [cacheimage storage=桜私服07d(中),藤fd特殊02b(中)][wvl][chgfg time=300 storage=桜私服07d(中),藤fd特殊02b(中) last=,藤02c腕b(中) textoff=0][shock vmax=20 time=300 count=-3]¡Qué mala eres! ¿¡Desde cuándo lo ocultas!?\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "26559",
+      "original": "Rich coming from someone who'd abuse that to cosmic proportions if she had such powers. ",
+      "traduccion": "Lo dice precisamente quien abusaría de esos poderes a escala cósmica si los tuviera. "
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "26560",
+      "original": "\"Ahaha. Um, Ms. Fujimura? Why don't we play a different game?\"[lr]",
+      "traduccion": "\"Ja, ja. Eh, ¿profesora Fujimura? ¿Por qué no jugamos a otra cosa?\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "26561",
+      "original": "\"...Like what?\"[lr]",
+      "traduccion": "\"...¿A qué?\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "26562",
+      "original": "\"Um...\"",
+      "traduccion": "\"A ver...\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "26563",
+      "original": "She must be thinking of a game that doesn't require you to hide your emotions.[lr]",
+      "traduccion": "Seguro que intenta pensar en un juego en el que no haya que disimular las emociones.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "26564",
+      "original": "That immediately rules out I-doubt-it and president, then.[lr]",
+      "traduccion": "Entonces, el Mentiroso y el Presidente quedan descartados de inmediato.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "26565",
+      "original": "Concentration and wilderness would cause chaos by their very nature, and the complicated rules would be hard to explain to the other two.",
+      "traduccion": "Memoria y wilderness acabarían en el caos por su propia naturaleza, y sería difícil explicarles unas reglas tan complicadas a las otras dos."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "26566",
+      "original": "\"How about blackjack?\"[lr]",
+      "traduccion": "\"¿Qué tal blackjack?\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "26567",
+      "original": "\"Oh. Nice, let's go with that.\"",
+      "traduccion": "\"Ah, buena idea. Juguemos a eso\"."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "26568",
+      "original": "\"How do the rules work?\"",
+      "traduccion": "\"¿Cuáles son las reglas?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "26569",
+      "original": "Sakura plays with Fuji-nee to explain the rules.[lr]",
+      "traduccion": "Sakura juega con Fuji-nee para explicar las reglas.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "26570",
+      "original": "There aren't many hands to memorize like poker, and it's a brisk, combative game that can count up players' points quickly.[lr]",
+      "traduccion": "No hay que memorizar tantas manos como en el póquer. Es un juego rápido y competitivo en el que se pueden contar los puntos enseguida.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "26571",
+      "original": "You won't necessarily lose even if people can read what's on your face...",
+      "traduccion": "Que te lean la cara no significa que vayas a perder..."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "26572",
+      "original": "\"Aaaah! Bust after bust! I-is this the infamous sunk-cost fallacy I've heard about!?\"[lr]",
+      "traduccion": "\"¡Aaah! ¡Me paso una vez tras otra! ¿¡E-es esta la famosa falacia del costo hundido!?\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "26573",
+      "original": "Still, blackjack isn't for people who don't know when to hit the brakes.",
+      "traduccion": "De todos modos, el blackjack no es para quienes no saben frenarse."
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "26574",
+      "original": "Now...[lr]",
+      "traduccion": "Veamos...[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "26575",
+      "original": "Blackjack starts everyone on equal ground, but it's even more competitive than old maid.",
+      "traduccion": "En el blackjack todo el mundo parte en igualdad de condiciones, pero es un juego aún más competitivo que la vieja."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "26576",
+      "original": "\"Ace of spades... Sorry, I hit blackjack.\"[lr]",
+      "traduccion": "\"As de picas... Lo siento, saqué blackjack\".[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "26577",
+      "original": "Right.[lr]",
+      "traduccion": "Claro.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "26578",
+      "original": "Fuji-nee has a lot of face cards, and Rider is innately clever. They both hold out for a while, but it ends in Saber's overwhelming victory.",
+      "traduccion": "Fuji-nee tiene muchas figuras y Rider es astuta por naturaleza. Las dos aguantan un rato, pero al final Saber gana por paliza."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "26579",
+      "original": "She's terrifyingly good at drawing cards, and all but certain to win if her count is higher than her opponents'. Her sense for victory feels supernatural.[lr]",
+      "traduccion": "Da miedo lo bien que roba cartas. Si tiene más puntos que las demás, es casi seguro que ganará. Su instinto para ganar parece sobrenatural.[lr]"
+    }
+  ]
+}

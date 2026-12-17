@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "c1aaccfbf3fd090805cea5bcc835a68dc619336237a76824ba3e74e6183b2e4c",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2p3kqd7jp84hli8gboc9unme2n.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "18519",
+      "original": "I don't really have anything to do, but I'll stay awake a while longer.[lr]",
+      "traduccion": "En realidad no tengo nada que hacer, pero voy a quedarme despierto un rato más.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "18520",
+      "original": "After that...hospitality, I can't exactly fall asleep.[lr]",
+      "traduccion": "Después de semejante... hospitalidad, no consigo dormirme.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "18521",
+      "original": "It's past 10:00 PM.[lr]",
+      "traduccion": "Ya pasaron las diez de la noche.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "18522",
+      "original": "I'm left getting into a defiant staring contest with a stain on the wall that looks not unlike a corpse.",
+      "traduccion": "Me quedo mirando fijamente una mancha en la pared que se parece bastante a un cadáver, como si la desafiara a apartar la vista."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "18523",
+      "original": "It's been an hour since I lay down on the mattress.[lr]",
+      "traduccion": "Hace una hora que me acosté en el colchón.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "18524",
+      "original": "My indignation at this outrageous treatment has been quashed, and all that's left for me to do is to go to sleep as I'm told, but...[lr]",
+      "traduccion": "La indignación por este trato infame ya se me pasó. Solo me queda obedecer y dormir, pero...[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "18525",
+      "original": "\"...It's cold. It hurts. I can't sleep.\"[lr]",
+      "traduccion": "\"...Hace frío. Me duele. No puedo dormir.\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "18526",
+      "original": "I'm physically unable to fall asleep, not mentally.[lr]",
+      "traduccion": "Lo que me impide dormir es el cuerpo. La mente no tiene la culpa.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "18527",
+      "original": "This must be Sella's plan to break my spirit, since I sleep regularly in the shed. A fearsome foe indeed. Hehehehehe.",
+      "traduccion": "Debe de ser el plan de Sella para quebrarme el ánimo, ya que suelo dormir en el cobertizo. Sin duda, es una adversaria temible. Je, je, je, je."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "18528",
+      "original": "\"It's freezing though, not gonna lie... She could've at least left me a blanket.\"[lr]",
+      "traduccion": "\"Eso sí, hace un frío de muerte... Al menos podría haberme dejado una manta.\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "18529",
+      "original": "...No way around it.[lr]",
+      "traduccion": "...No hay más remedio.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "18530",
+      "original": "I hate to do this, but it's a matter of life and death.[lr]",
+      "traduccion": "No quiero hacerlo, pero es cuestión de vida o muerte.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "18531",
+      "original": "I'll sneak out and find something I can use as a blanket.",
+      "traduccion": "Voy a escabullirme y buscar algo que me sirva de manta."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "18533",
+      "original": "I hear heavy footsteps echoing in the chilly halls.[lr]",
+      "traduccion": "Oigo pasos pesados que resuenan por los pasillos helados.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "18535",
+      "original": "Each step shaves away my already frayed nerves.[lr]",
+      "traduccion": "Cada paso me desgasta un poco más los nervios ya destrozados.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "18536",
+      "original": "I didn't think the castle at night would be a big deal, but I'm getting pretty nervous out here on my own.",
+      "traduccion": "Pensé que no sería para tanto andar por el castillo de noche, pero aquí solo me estoy poniendo bastante nervioso."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "18537",
+      "original": "\"Guh!?[lr]",
+      "traduccion": "\"¡¿Ah?![lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "18538",
+      "original": "...Oh, that was just the wind.[wvl][se storage=se271.wav] I'm on the fourth floor, so the wind's bound to be stronger up here, haha...\"[lr]",
+      "traduccion": "...Ah, solo era el viento.[wvl][se storage=se271.wav] Estoy en el cuarto piso. Es normal que aquí sople más fuerte, ja, ja...\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "18539",
+      "original": "...This is bad. [wm canskip=0][movefg textoff=0 rule=右上から左下へ vague=200 opacity=0 left=0 top=0 time=800 accel=0 storage=white]My fear is increasing by the second.[lr]",
+      "traduccion": "...Esto va mal. [wm canskip=0][movefg textoff=0 rule=右上から左下へ vague=200 opacity=0 left=0 top=0 time=800 accel=0 storage=white]Cada segundo me da más miedo.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "18540",
+      "original": "At this rate, I'm liable to run back to the storage room before I even reach the third floor, [se storage=se654.wav]much less the first-floor lobby.[lr]",
+      "traduccion": "A este ritmo, me volveré corriendo al depósito antes de alcanzar siquiera el tercer piso, [se storage=se654.wav]mucho menos el vestíbulo de la planta baja.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "18541",
+      "original": "It's all so...",
+      "traduccion": "Todo esto es tan..."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "18542",
+      "original": "\"...Damn that Sella. She's got it out for me. Even turned out all the lights in the halls.\"[lr]",
+      "traduccion": "\"...Maldita Sella. La tiene tomada conmigo. Hasta apagó todas las luces de los pasillos.\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "18543",
+      "original": "That's right.[lr]",
+      "traduccion": "Eso es.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "18544",
+      "original": "The supposedly nightless Einzbern Castle is completely unlit tonight, of all nights.[lr]",
+      "traduccion": "Justo esta noche, el castillo de los Einzbern, donde supuestamente nunca anochece, está a oscuras.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "18545",
+      "original": "They aren't suddenly trying to cut their electricity bill. This is pure bullying.",
+      "traduccion": "No es que de pronto quieran ahorrar luz. Lo hace solo para fastidiarme."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "18546",
+      "original": "\"...Damn it, I won't let this break me. [wvl][se volume=40 storage=se654.wav]How am I supposed to learn magecraft if I can't handle walking around a castle at night?\"[lr]",
+      "traduccion": "\"...Maldición, no me voy a dejar vencer por esto. [wvl][se volume=40 storage=se654.wav]¿Cómo voy a aprender hechicería si no aguanto ni dar una vuelta por un castillo de noche?\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "18547",
+      "original": "I walk down the hall, flinching at the sound of my own footsteps.[lr]",
+      "traduccion": "Avanzo por el pasillo y me sobresalto al oír mis propios pasos.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "18548",
+      "original": "...Just a little longer to the stairs.[lr]",
+      "traduccion": "...Falta poco para llegar a las escaleras.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "18549",
+      "original": "This'll work out as long as I can reach the ground floor.[lr]",
+      "traduccion": "Si llego a la planta baja, todo saldrá bien.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "18550",
+      "original": "Most of the doors are locked, but the salon should still be open.[lr]",
+      "traduccion": "Casi todas las puertas están cerradas, pero el salón debería seguir abierto.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "18551",
+      "original": "I'm sure I can find something there that'll serve as a blanket.",
+      "traduccion": "Seguro que allí encuentro algo que sirva de manta."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "18552",
+      "original": "\"Oh, nice. I see lights!\"[lr]",
+      "traduccion": "\"Qué bien. ¡Veo luces!\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "18553",
+      "original": "Even Sella didn't completely douse the lights in the lobby.",
+      "traduccion": "Ni siquiera Sella apagó todas las luces del vestíbulo."
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "18554",
+      "original": "\"Good, good. It's so damn big that it still gives me the creeps, but this is better than the hallway.\"[lr]",
+      "traduccion": "\"Bien, bien. Es tan condenadamente grande que igual me da escalofríos, pero está mejor que el pasillo.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "18555",
+      "original": "I quietly descend the central staircase.[lr]",
+      "traduccion": "Bajo en silencio por la escalera central.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "18556",
+      "original": "The salon should be that way. The lobby's well-lit, so some of that light should reach the salon, too.",
+      "traduccion": "El salón debería estar por allí. El vestíbulo está bien iluminado, así que parte de esa luz debería llegar hasta el salón."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "18558",
+      "original": "I was too naïve.[lr]",
+      "traduccion": "Fui demasiado ingenuo.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "18559",
+      "original": "And this is way weirder than it needs to be.[lr]",
+      "traduccion": "Y esto es mucho más extraño de lo necesario.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "18560",
+      "original": "Ghostly aristocrats wouldn't look out of place dancing here among the Rococo-style furnishings.",
+      "traduccion": "No desentonarían aquí unos aristócratas fantasmales bailando entre los muebles de estilo rococó."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "18561",
+      "original": "\"...Whatever. Just gotta find something that'll work as a blanket...\"[lr]",
+      "traduccion": "\"...Como sea. Solo tengo que encontrar algo que sirva de manta...\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "18562",
+      "original": "I move stealthily inside.[lr]",
+      "traduccion": "Entro sigilosamente.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "18563",
+      "original": "The fluffy carpet muffles my footsteps, but the complete silence is creeping me out.[lr]",
+      "traduccion": "La alfombra mullida amortigua mis pasos, pero el silencio absoluto me pone la piel de gallina.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "18564",
+      "original": "If things are this quiet, [se volume=35 storage=se190.wav]I feel like I won't notice if someone sneaks up behind me[line len=2]",
+      "traduccion": "Con tanto silencio, [se volume=35 storage=se190.wav]siento que no me daría cuenta si alguien se acercara sigilosamente por detrás[line len=2]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "18565",
+      "original": "...Hold on.[lr]",
+      "traduccion": "...Un momento.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "18566",
+      "original": "Did I just hear something?",
+      "traduccion": "¿Acabo de oír algo?"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "18567",
+      "original": "...I did.[lr]",
+      "traduccion": "...Sí.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "18568",
+      "original": "Something white is moving behind that glass chest of drawers in the corner of the room.[lr]",
+      "traduccion": "Algo blanco se mueve detrás de la cómoda de vidrio que está en el rincón.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "18570",
+      "original": "I've heard rumors of sinister things appearing in the castle lately.[lr]",
+      "traduccion": "He oído rumores de que últimamente aparecen cosas siniestras en el castillo.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "18571",
+      "original": "Ghosts roaming the forest.[lr]",
+      "traduccion": "Fantasmas que rondan el bosque.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "18572",
+      "original": "The monster Illya saw underground.[lr]",
+      "traduccion": "El monstruo que Illya vio bajo tierra.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "18573",
+      "original": "And something lurking in the darkened parlor...",
+      "traduccion": "Y algo que acecha en el salón a oscuras..."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "18574",
+      "original": "I crouch and slowly move deeper into the room.[lr]",
+      "traduccion": "Me agacho y avanzo poco a poco hacia el interior de la habitación.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "18575",
+      "original": "Using the table as a shield, I position myself so that I can run if anything happens...",
+      "traduccion": "Uso la mesa como escudo y me coloco de modo que pueda correr si pasa algo..."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "18576",
+      "original": "                                              \"Wh-who's there!?\"[lr]",
+      "traduccion": "                                              \"¡¿Q-quién anda ahí?!\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "18577",
+      "original": "                                              \"Y-you first!\"",
+      "traduccion": "                                              \"¡D-dilo tú primero!\""
+    }
+  ]
+}

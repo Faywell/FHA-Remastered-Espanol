@@ -1,0 +1,203 @@
+{
+  "sha256_origen": "42ac1670b243903c5f71cab38697c2729358cc696c565075aa8638ff1e711368",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/586ldftof5k5h6cautus69g81s.epk",
+  "entradas": [
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "43804",
+      "original": "\"Huh? [l][hfchance layer=1][say storage=HSTR5_TIG_0230 _name=藤ねえ]No way! Caster, you're 2X years old!? You're older than Mr. Kuzuki!?\"[nolr]",
+      "traduccion": "\"¿Eh? [l][hfchance layer=1][say storage=HSTR5_TIG_0230 _name=藤ねえ]¡No puede ser! ¡¿Caster, tienes veintitantos años?! ¡¿Eres mayor que el profesor Kuzuki?!\"[nolr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "43806",
+      "original": "\"[large]Sasaki[rf], [large]stop [rf]talking about my [large]age[rf]!!!\"",
+      "traduccion": "\"¡[large]Sasaki[rf], [large]deja [rf]de hablar de mi [large]edad[rf]!\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "43807",
+      "original": "\"Hahaha. My apologies. It was a slip of the tongue.\"[nolr]",
+      "traduccion": "\"Ja, ja, ja. Mis disculpas. Se me escapó.\"[nolr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "43808",
+      "original": "\"Still, don't let that dampen your spirits, Caster. [nolr]Souichirou isn't concerned about your age. What's wrong with being thought of as a wife of ripe age?\"[p]",
+      "traduccion": "\"Aun así, no te desanimes, Caster. [nolr]A Souichirou no le preocupa tu edad. ¿Qué tiene de malo que te vean como una esposa madura?\"[p]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "43809",
+      "original": "\"Well said, Sasaki![lr]",
+      "traduccion": "\"¡Bien dicho, Sasaki![lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "43810",
+      "original": "[hfwww layer=1]That's right. Age difference doesn't matter, Caster!\"",
+      "traduccion": "[hfwww layer=1]Así es. ¡La diferencia de edad no importa, Caster!\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "43811",
+      "original": "\"Mr. Kuzuki is surrounded by young girls every day, so you've got nothing to worry about! Show them how an older woman fights!\"",
+      "traduccion": "\"¡El profesor Kuzuki está rodeado de jovencitas todos los días, así que no tienes nada de qué preocuparte! ¡Demuéstrales cómo pelea una mujer mayor!\""
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "43812",
+      "original": "\"I guess you can't be a heroine at age 2X, though!\"",
+      "traduccion": "\"Aunque supongo que a los veintitantos ya no puedes ser heroína.\""
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "43813",
+      "original": "\"Indeed. Just use your vaunted magecraft to de-age yourself. I'm sure a witch like you has some cosmetic tricks to her name.\"",
+      "traduccion": "\"Así es. Usa esa hechicería de la que tanto presumes para rejuvenecer. Seguro que una bruja como tú tiene algún truco cosmético.\""
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "43814",
+      "original": "\"Heh. [hfquake layer=message0 wait=0 hmax=0 vmax=3]Hehehehehe.\"",
+      "traduccion": "\"Je. [hfquake layer=message0 wait=0 hmax=0 vmax=3]Je, je, je, je, je.\""
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "43815",
+      "original": "\"I've decided that I'm going to fight in this Holy Grail War.\"",
+      "traduccion": "\"He decidido participar en esta Holy Grail War.\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "43816",
+      "original": "\"Huh? [l][hfwww layer=1][say storage=HSTR5_TIG_0310 _name=藤ねえ]Um, what's up with this weird tension? It was all heartwarming, and now I'm just getting static.\"",
+      "traduccion": "\"¿Eh? [l][hfwww layer=1][say storage=HSTR5_TIG_0310 _name=藤ねえ]Eh, ¿qué es esta tensión tan rara? Hasta hace un momento todo era muy tierno, y ahora parece que el aire cruje.\""
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "43817",
+      "original": "\"I don't particularly have a wish, but I suddenly want the Holy Grail.\"",
+      "traduccion": "\"No tengo ningún deseo en particular, pero de pronto quiero el Holy Grail.\""
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "43818",
+      "original": "\"I also have an urge to blast you all back to the Einzbern Forest.\"",
+      "traduccion": "\"También tengo ganas de mandarlos a todos de vuelta al bosque de los Einzbern de un estallido.\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "43819",
+      "original": "\"Souichirou, please go rest in the main temple. I won't cause any trouble for you.\"",
+      "traduccion": "\"Souichirou, ve a descansar al templo principal, por favor. No te causaré problemas.\""
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "43820",
+      "original": "\"...No, if I'm going to rest, then it should be with you. I know what my role is in the Holy Grail War.\"",
+      "traduccion": "\"...No. Si voy a descansar, debe ser contigo. Sé cuál es mi papel en la Holy Grail War.\""
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "43821",
+      "original": "\"Let's do this, Caster. I have to at least repay you for the tea and snacks.\"",
+      "traduccion": "\"Hagámoslo, Caster. Al menos tengo que agradecerte el té y la merienda.\""
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "43823",
+      "original": "\"Heh, hehe, [wm][l][hfwww layer=0][say storage=HSTR5_CAS_0280 _name=キャスター]hehehehehehehehe![lr]",
+      "traduccion": "\"Je, je, je, [wm][l][hfwww layer=0][say storage=HSTR5_CAS_0280 _name=キャスター]¡je, je, je, je, je, je, je![lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "43824",
+      "original": "Are you ready for this, you dunce duo!? Assassin, take care of them!\"",
+      "traduccion": "¡¿Están listas, par de tontas?! ¡Assassin, encárgate de ellas!\""
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "43825",
+      "original": "\"There it is. Sorry, tiger girl. I held back earlier, but I'm going to give it an earnest effort this time.\"",
+      "traduccion": "\"Ahí está. Perdona, chica tigre. Antes me contuve. Esta vez voy a esforzarme en serio.\""
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "43826",
+      "original": "\"Now that Caster's back, there are more battles in store after this.\"",
+      "traduccion": "\"Ahora que Caster está de vuelta, después de esto habrá más batallas.\""
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "43827",
+      "original": "\"...I see, you used us.[lr]",
+      "traduccion": "\"...Ya veo, nos usaste.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "43828",
+      "original": "It's three on two... What should we do, Taiga? We're at a disadvantage. We could fall back and re[line len=2]\"",
+      "traduccion": "Son tres contra dos... ¿Qué hacemos, Taiga? Estamos en desventaja. Podríamos retirarnos y re[line len=2]\""
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "43829",
+      "original": "\"No need for that, Illya. I won't lose no matter how many we're fighting, and I won't let them hurt you, either.\"",
+      "traduccion": "\"No hace falta, Illya. Me da igual contra cuántos peleemos. No voy a perder ni voy a dejar que te hagan daño.\""
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "43830",
+      "original": "\"Just trust the Servant you chose, Master.\"",
+      "traduccion": "\"Confía en la Servant que elegiste, Master.\""
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "43831",
+      "original": "\"Taiga... [l][hfchance layer=1][say storage=HSTR5_BIR_0130 _name=ブルマイリヤ]Oh no, that actually made me tear up a little.\"",
+      "traduccion": "\"Taiga... [l][hfchance layer=1][say storage=HSTR5_BIR_0130 _name=ブルマイリヤ]Ay, no, de verdad se me aguaron un poco los ojos.\""
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "43833",
+      "original": "\"Well, it sounds like the perfect handicap for me! Let's do this, Caster! I'll show you how much difference X years can make...!\"",
+      "traduccion": "\"¡Bueno, parece la desventaja perfecta para mí! ¡Vamos, Caster! ¡Te voy a mostrar la diferencia que pueden hacer esos años de más...!\""
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "43835",
+      "original": "What does my age have to do with it!?\"[nolr][p]",
+      "traduccion": "¡¿Qué tiene que ver mi edad con esto?!\"[nolr][p]"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "sha256_origen": "4c9ef50eab7d0bece23ed4f2130da9a7f80ae32662861775018006b8671e0510",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/43m1nd73960b55i6cv8esj1l37.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45297",
+      "original": "\"Waaah! Now we've gone and done it! We can't go home anymore!\"",
+      "traduccion": "\"¡Buaaa! ¡Ahora sí la hicimos! ¡Ya no podemos volver a casa!\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45298",
+      "original": "\"Calm down, Illya. I think they really are different people.\"",
+      "traduccion": "\"Cálmate, Illya. Creo que de verdad son otras personas.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "45299",
+      "original": "\"I feel like she's Mama, but not Mama. I wonder if we've been sucked into some weird dimension again.\"",
+      "traduccion": "\"Siento que es mamá, pero al mismo tiempo no lo es. Me pregunto si otra vez acabamos en una dimensión rara.\""
+    }
+  ]
+}

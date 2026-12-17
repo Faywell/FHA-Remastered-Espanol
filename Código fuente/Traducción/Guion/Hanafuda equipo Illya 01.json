@@ -1,0 +1,98 @@
+{
+  "sha256_origen": "ea16b5f71bba6bce4396072d37405bc6e43fe6fce5978e5c8d9b916ff0fbf8d6",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0dfbkl8qgblttaisfkas51jas0.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "18873",
+      "original": "\"Onsen?\"",
+      "traduccion": "\"¿Onsen?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "18874",
+      "original": "\"A local term for baths fed from natural hot springs, Mistress, over 25 degrees Celsius or containing particular minerals in the water.\"",
+      "traduccion": "\"Es el nombre local de los baños de aguas termales, señorita. Su agua supera los 25 grados Celsius o contiene ciertos minerales.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "18875",
+      "original": "\"Huh. Why are you bringing it up, though?\"",
+      "traduccion": "\"Ah. Pero ¿por qué lo mencionas?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "18876",
+      "original": "\"Sella, chilly. Onsen, warm up. Maybe.\"",
+      "traduccion": "\"Sella, frío. Onsen, calor. Tal vez.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "18877",
+      "original": "\"Never mind me. [wait canskip=0 time=600][hffacechg chara=セラ face=楽 layer=1 time=200][l][say storage=HIRI1_SER_0030 _name=セラ]This letter came for you.\"",
+      "traduccion": "\"No se preocupe por mí. [wait canskip=0 time=600][hffacechg chara=セラ face=楽 layer=1 time=200][l][say storage=HIRI1_SER_0030 _name=セラ]Llegó esta carta para usted.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "18878",
+      "original": "\"If you read it already, just tell me what it says. If it isn't interesting, go ahead and dispose of it.\"",
+      "traduccion": "\"Si ya la leíste, solo dime qué dice. Si no es interesante, tírala.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "18879",
+      "original": "\"Yes, Mistress. In summary, the first Master to arrive at the hot spring resort listed here will receive a ticket for a free stay.\"",
+      "traduccion": "\"Sí, señorita. En resumen, el primer Master que llegue al balneario de aguas termales que se indica aquí recibirá un pase para alojarse gratis.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "18880",
+      "original": "\"From whom?\"",
+      "traduccion": "\"¿De parte de quién?\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "18881",
+      "original": "\"Kirei Kotomine, the Holy Grail War Overseer.\"",
+      "traduccion": "\"De Kirei Kotomine, supervisor de la Holy Grail War.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "18882",
+      "original": "\"It is a chance to take respite, and it says that the King of Heroes just happened to win the ticket in a lottery...\"",
+      "traduccion": "\"Es una oportunidad para descansar. Dice que el Rey de los Héroes ganó el pase por casualidad en un sorteo...\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "18883",
+      "original": "\"Hmm... [hffacechg chara=イリヤ face=喜 layer=0 time=200][l][say storage=HIRI1_IRI_0060 _name=イリヤ]That could be interesting if the other Masters show up. I'll go kill some time there.\"",
+      "traduccion": "\"Mmm... [hffacechg chara=イリヤ face=喜 layer=0 time=200][l][say storage=HIRI1_IRI_0060 _name=イリヤ]Podría ser interesante si aparecen los otros Masters. Iré a pasar el rato.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "18884",
+      "original": "\"Have fun.\"",
+      "traduccion": "\"Diviértase.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "18885",
+      "original": "\"I will. Let's go, Berserker!\"",
+      "traduccion": "\"Eso haré. ¡Vamos, Berserker!\""
+    }
+  ]
+}

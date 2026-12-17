@@ -1,0 +1,511 @@
+{
+  "sha256_origen": "c63ad9b70a099fa39da6058f6b9f73fac9ef233d5eaf53201ac0552c129c0752",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7huj0fgrsa3fam4d0ol4ppdqqp.epk",
+  "entradas": [
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "44430",
+      "original": "[hfstopsweat][hffacechg2 chara=セラ face=楽 layer=1 time=200] In addition to the aforementioned months, cards are divided into four types.\"",
+      "traduccion": "[hfstopsweat][hffacechg2 chara=セラ face=楽 layer=1 time=200] Además de dividirse por meses, las cartas se dividen en cuatro tipos.\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "44431",
+      "original": "\"Umm, [hfkw]Ko[hfekw][fg left=118 index=1000 top=130 time=300 storage=コウ札 layer=6], [hfkw][l][say storage=HTUT2_RIZ_0300 _name=リズ]Tane[hfekw][fg left=264 index=1000 top=130 time=300 storage=タネ札 layer=7], [hfkw][l][say storage=HTUT2_RIZ_0310 _name=リズ]Tan[hfekw][fg left=412 index=1000 top=130 time=300 storage=タン札 layer=8], and [hfkw][l][say storage=HTUT2_RIZ_0320 _name=リズ]Kasu[hfekw][fg left=560 index=1000 top=130 time=300 storage=カス札 layer=9][l][say storage=HTUT2_RIZ_0330 _name=リズ]... That's four, right?[lr]",
+      "traduccion": "\"Mmm... [hfkw]Ko[hfekw][fg left=118 index=1000 top=130 time=300 storage=コウ札 layer=6], [hfkw][l][say storage=HTUT2_RIZ_0300 _name=リズ]Tane[hfekw][fg left=264 index=1000 top=130 time=300 storage=タネ札 layer=7], [hfkw][l][say storage=HTUT2_RIZ_0310 _name=リズ]Tan[hfekw][fg left=412 index=1000 top=130 time=300 storage=タン札 layer=8] y [hfkw][l][say storage=HTUT2_RIZ_0320 _name=リズ]Kasu[hfekw][fg left=560 index=1000 top=130 time=300 storage=カス札 layer=9][l][say storage=HTUT2_RIZ_0330 _name=リズ]... Son cuatro, ¿no?[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "44432",
+      "original": "Are cool cards stronger?\"",
+      "traduccion": "¿Las cartas más bonitas son más fuertes?\""
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "44433",
+      "original": "\"That isn't too far from the truth.[br]If you can memorize the 5 [hfkw]Ko cards[hfekw], it's easy to tell the rest apart.\"",
+      "traduccion": "\"No vas tan desencaminada.[br]Si memorizas las 5 [hfkw]cartas Ko[hfekw], el resto es fácil de distinguir.\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "44434",
+      "original": "\"January, March, August, November, and December each have a [hfkw]Ko card[hfekw]. Their illustrations are particularly vibrant.\"[stoptrans]",
+      "traduccion": "\"Enero, marzo, agosto, noviembre y diciembre tienen una [hfkw]carta Ko[hfekw] cada uno. Sus ilustraciones destacan por lo vistosas.\"[stoptrans]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "44435",
+      "original": "\"The [hfkw]Ko cards[hfekw] allow you to form quite high-scoring hands, from [hfkw]Sanko[hfekw] to [hfkw]Goko[hfekw].\"",
+      "traduccion": "\"Las [hfkw]cartas Ko[hfekw] permiten formar combinaciones de muchos puntos, desde [hfkw]Sanko[hfekw] hasta [hfkw]Goko[hfekw].\""
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "44436",
+      "original": "\"The [hfkw]Tane cards[hfekw] are mainly decorated with animals. You can remember them as the boldly colored non-[hfkw]Ko[hfekw] cards without the rectangular strips.\"[stoptrans]",
+      "traduccion": "\"Las [hfkw]cartas Tane[hfekw] suelen llevar dibujos de animales. Para recordarlas, piensa en las cartas llamativas que no son [hfkw]Ko[hfekw] y no tienen tiras rectangulares.\"[stoptrans]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "44437",
+      "original": "\"[hfkw]Tane cards[hfekw] can be used to form [hfkw]scoring hands[hfekw] such as [hfkw]Tane[hfekw] or [hfkw]Inoshikacho[hfekw].\"",
+      "traduccion": "\"Con las [hfkw]cartas Tane[hfekw] se pueden formar [hfkw]combinaciones válidas[hfekw] como [hfkw]Tane[hfekw] o [hfkw]Inoshikacho[hfekw].\""
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "44438",
+      "original": "\"[hfkw]Tan cards[hfekw] are illustrated with red and blue ribbons. You can use them to form hands such as [hfkw]Tan[hfekw], [hfkw]Akatan[hfekw], or [hfkw]Aotan[hfekw].\"[stoptrans]",
+      "traduccion": "\"Las [hfkw]cartas Tan[hfekw] llevan cintas rojas y azules. Sirven para formar combinaciones como [hfkw]Tan[hfekw], [hfkw]Akatan[hfekw] o [hfkw]Aotan[hfekw].\"[stoptrans]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "44439",
+      "original": "\"While there are 3 blue [hfkw]Tan cards[hfekw], be aware that there are 7 red [hfkw]Tan cards[hfekw]: 3 with text, and 4 without.\"",
+      "traduccion": "\"Hay 3 [hfkw]cartas Tan[hfekw] azules y, ojo, 7 [hfkw]cartas Tan[hfekw] rojas: 3 con texto y 4 sin él.\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "44440",
+      "original": "\"I wrote 'I hope Illya gets screen time' on this one.\"",
+      "traduccion": "\"En esta escribí «Espero que Illya salga en pantalla».\""
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "44441",
+      "original": "\"They aren't for writing your wishes on.[lr]",
+      "traduccion": "\"No son para escribir deseos.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "44442",
+      "original": "[hfstopsweat][hffacechg2 chara=セラ face=喜 layer=1 time=200][hfsigh pos=lower]...Though I'll concede that your concern for our mistress is exemplary.\"",
+      "traduccion": "[hfstopsweat][hffacechg2 chara=セラ face=喜 layer=1 time=200][hfsigh pos=lower]...Aunque reconozco que tu preocupación por nuestra señora es ejemplar.\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "44443",
+      "original": "\"The cards with simple illustrations, that aren't [hfkw]Ko[hfekw], [hfkw]Tane[hfekw], or [hfkw]Tan[hfekw], are the Kasu cards.\"[stoptrans]",
+      "traduccion": "\"Las cartas de ilustraciones sencillas que no son [hfkw]Ko[hfekw], [hfkw]Tane[hfekw] ni [hfkw]Tan[hfekw] se llaman Kasu.\"[stoptrans]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "44446",
+      "original": "\"Still, even [hfkw]Kasu cards[hfekw] can be used to create [hfkw]Kasu[hfekw] hands. Don't underestimate them; matches can be won or lost by a single point, after all.\"",
+      "traduccion": "\"Aun así, con las [hfkw]cartas Kasu[hfekw] puedes formar la combinación [hfkw]Kasu[hfekw]. No las subestimes. Un solo punto puede decidir una partida.\""
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "44447",
+      "original": "\"Yeah! They're so smart, but people call them junk, stupid, flat as the horizon...\"",
+      "traduccion": "\"¡Sí! Son muy listas y aun así les dicen basura, tontas, planas como el horizonte...\""
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "44448",
+      "original": "\"...Excuse me? For your information, horizons are slightly round.\"",
+      "traduccion": "\"...¿Perdón? Para tu información, el horizonte es un poco curvo.\""
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "44449",
+      "original": "\"That covers the types of cards. Next, I'll explain the [hfkw]scoring hands[hfekw].\"[stoptrans]",
+      "traduccion": "\"Hasta aquí los tipos de cartas. Ahora explicaré las [hfkw]combinaciones válidas[hfekw].\"[stoptrans]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "44450",
+      "original": "\"We still aren't done?\"",
+      "traduccion": "\"¿Todavía falta?\""
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "44451",
+      "original": "\"Of course not. Everything begins with fundamentals.\"",
+      "traduccion": "\"Claro que sí. Todo empieza por aprender lo básico.\""
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "44452",
+      "original": "\"That said, you'll pick up [hfkw]hands[hfekw] quickly as you play the game, so we'll keep this light.\"",
+      "traduccion": "\"Dicho eso, irás aprendiendo las [hfkw]combinaciones[hfekw] con rapidez a medida que juegues, así que seré breve.\""
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "44454",
+      "original": "\"There are 12 [hfkw]scoring hands[hfekw] in Koi-Koi. Essentially, assembling the same type of card will create a [hfkw]hand[hfekw].\"[stoptrans]",
+      "traduccion": "\"Hay 12 [hfkw]combinaciones válidas[hfekw] en Koi-Koi. En esencia, formas una [hfkw]combinación[hfekw] al reunir cartas del mismo tipo.\"[stoptrans]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "44455",
+      "original": "\"A series of [hfkw]Ko cards[hfekw] will create the [hfkw]Sanko[hfekw], [hfkw]Shiko[hfekw], or [hfkw]Goko[hfekw] depending on the number of cards.\"[stoptrans]",
+      "traduccion": "\"Con las [hfkw]cartas Ko[hfekw] puedes formar [hfkw]Sanko[hfekw], [hfkw]Shiko[hfekw] o [hfkw]Goko[hfekw], según cuántas reúnas.\"[stoptrans]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "44456",
+      "original": "\"As an exception, [hfkw]Ame[hfekw], the 'Rain' card, cannot be part of [hfkw]Sanko[hfekw], and [hfkw]Ameshiko[hfekw] will be scored as 7 points instead of 8.\"",
+      "traduccion": "\"Como excepción, [hfkw]Ame[hfekw], la carta de la lluvia, no puede usarse para formar [hfkw]Sanko[hfekw], y [hfkw]Ameshiko[hfekw] vale 7 puntos en lugar de 8.\""
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "44457",
+      "original": "\"Why?\"",
+      "traduccion": "\"¿Por qué?\""
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "44458",
+      "original": "\"Because that's the rule...[wait time=600 canskip=true][lr][say storage=HTUT2_SER_0760 _name=セラ]  I suppose I owe you more of an explanation than that.\"",
+      "traduccion": "\"Porque así lo dicta el reglamento...[wait time=600 canskip=true][lr][say storage=HTUT2_SER_0760 _name=セラ]  Supongo que te debo una explicación mejor.\""
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "44459",
+      "original": "\"If you'll allow me to draw upon my education...\"[stoptrans]",
+      "traduccion": "\"Si me permites recurrir a lo que estudié...\"[stoptrans]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "44460",
+      "original": "\"The figure depicted on [hfkw]Ame[hfekw][line len=2]which is to say, the November Ko card[line len=2]is based on Ono-no-Toufuu, a famous writer from the Heian period...\"[stoptrans]",
+      "traduccion": "\"La figura que aparece en [hfkw]Ame[hfekw], [line len=2]es decir, en la carta Ko de noviembre[line len=2], está inspirada en Ono-no-Toufuu, un célebre escritor del período Heian...\"[stoptrans]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "44461",
+      "original": "\"There is a story which describes how Toufuu overcame his writer's block when he saw a frog jumping on a willow tree, which also warned him about a threat to the imperial throne.\"",
+      "traduccion": "\"Cuenta una historia que Toufuu superó su bloqueo al ver saltar a una rana sobre un sauce. La escena también lo alertó de una amenaza contra el trono imperial.\""
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "44462",
+      "original": "\"Also, given that the other [hfkw]Ko cards[hfekw] are cherry blossoms and the moon, some say that [hfkw][hfsigh pos=lower][l][say storage=HTUT2_SER_0820 _name=セラ]Rain[hfekw] would spoil their beauty.\"",
+      "traduccion": "\"Además, como en las otras [hfkw]cartas Ko[hfekw] aparecen las flores de cerezo y la luna, hay quien dice que [hfkw][hfsigh pos=lower][l][say storage=HTUT2_SER_0820 _name=セラ]la lluvia[hfekw] arruinaría su belleza.\""
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "44463",
+      "original": "\"Huh. So I just need to remember that it's a special card.\"",
+      "traduccion": "\"Ah. Entonces solo tengo que recordar que es una carta especial.\""
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "44464",
+      "original": "\"Yes.\"[stoptrans]",
+      "traduccion": "\"Sí.\"[stoptrans]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "44465",
+      "original": "\"Now, these [hfkw]Ko[hfekw] and [hfkw]Tane[hfekw] cards can be combined into the [wvl][hfkw]Hanamizake[hfekw], which means 'Flower Gazing Sake,'[fg left=160 index=1000 top=134 time=500 storage=花見酒 layer=6 nowait=1] and [hfkw]Tsukimizake[hfekw], which means 'Moon Gazing Sake,'[fg left=458 index=1000 top=135 time=500 storage=月見酒 layer=7 nowait=1] hands.\"[stoptrans]",
+      "traduccion": "\"Ahora bien, hay cartas [hfkw]Ko[hfekw] y [hfkw]Tane[hfekw] que pueden combinarse para formar [wvl][hfkw]Hanamizake[hfekw], que significa «sake para contemplar las flores»,[fg left=160 index=1000 top=134 time=500 storage=花見酒 layer=6 nowait=1] y [hfkw]Tsukimizake[hfekw], que significa «sake para contemplar la luna»,[fg left=458 index=1000 top=135 time=500 storage=月見酒 layer=7 nowait=1].\"[stoptrans]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "44466",
+      "original": "\"While they are unique [hfkw]combinations[hfekw], they should be easy to remember by the meanings of their names. [hffacechg2 chara=セラ face=喜 layer=1 time=200][hfpop pos=lower][l][say storage=HTUT2_SER_0900 _name=セラ]Rather elegantly themed, if you will.\"",
+      "traduccion": "\"Son [hfkw]combinaciones[hfekw] especiales, pero el significado de los nombres ayuda a recordarlas. [hffacechg2 chara=セラ face=喜 layer=1 time=200][hfpop pos=lower][l][say storage=HTUT2_SER_0900 _name=セラ]Tienen su encanto, por así decirlo.\""
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "44467",
+      "original": "\"Next is [hfkw]Inoshikacho[hfekw]. This can be added to other [hfkw]Tane cards[hfekw] to achieve an even higher-scoring combination. [hffeelgood pos=lower][l][say storage=HTUT2_SER_0930 _name=セラ]It isn't easy to do so.\"[stoptrans]",
+      "traduccion": "\"La siguiente es [hfkw]Inoshikacho[hfekw]. Se puede completar con otras [hfkw]cartas Tane[hfekw] para conseguir aún más puntos. [hffeelgood pos=lower][l][say storage=HTUT2_SER_0930 _name=セラ]No es fácil.\"[stoptrans]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "44468",
+      "original": "\"Next, the [hfkw]Akatan[hfekw][fg left=109 index=1000 top=135 time=500 storage=赤短 layer=6 nowait=1] and [hfkw]Aotan[hfekw] [fg left=429 index=1000 top=135 time=500 storage=青短 layer=7 nowait=1]can also be combined with other [hfkw]Tan cards[hfekw] for a high score.\"",
+      "traduccion": "\"A [hfkw]Akatan[hfekw][fg left=109 index=1000 top=135 time=500 storage=赤短 layer=6 nowait=1] y [hfkw]Aotan[hfekw] [fg left=429 index=1000 top=135 time=500 storage=青短 layer=7 nowait=1]también puedes sumarles otras [hfkw]cartas Tan[hfekw] para conseguir más puntos.\""
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "44469",
+      "original": "\"Do you have to collect all of the [hfkw]Akatan[hfekw] with text on them?\"",
+      "traduccion": "\"¿Hay que reunir todas las cartas [hfkw]Akatan[hfekw] que tienen algo escrito?\""
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "44470",
+      "original": "\"That's right. The [hfkw]Aotan[hfekw] and [hfkw]Akatan[hfekw] grant a total of 10 points when both are completely assembled.\"",
+      "traduccion": "\"Exacto. [hfkw]Aotan[hfekw] y [hfkw]Akatan[hfekw] valen 10 puntos en total si completas las dos.\""
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "44471",
+      "original": "\"For example, imagine loyalty vouchers at Fleur the dessert shop. You keep collecting them, but they keep expiring, and you never reach the 10 tickets you need for a freebie. A bittersweet paradise.\"",
+      "traduccion": "\"Por ejemplo, imagina los cupones de la pastelería Fleur. Sigues juntándolos, pero se te vencen y nunca llegas a los diez necesarios para que te regalen algo. Un paraíso agridulce.\""
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "44472",
+      "original": "\"Enough of that.\"",
+      "traduccion": "\"Ya basta.\""
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "44473",
+      "original": "\"Where was I?[br][fg left=133 index=1000 top=79 time=500 storage=たね layer=6 nowait=1] Ah, yes. Collecting 5 [hfkw]Tane cards[hfekw] will create the [hfkw]Tane[hfekw] hand.\"[stoptrans]",
+      "traduccion": "\"¿Por dónde iba?[br][fg left=133 index=1000 top=79 time=500 storage=たね layer=6 nowait=1] Ah, sí. Con 5 [hfkw]cartas Tane[hfekw] se forma la combinación [hfkw]Tane[hfekw].\"[stoptrans]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "44474",
+      "original": "\"Furthermore, 5 [hfkw]Tan cards[hfekw] will create the [hfkw]Tan[hfekw] hand, even if you don't have a full set of [hfkw]Akatan[hfekw] or [hfkw]Aotan[hfekw].\"[stoptrans]",
+      "traduccion": "\"Y con 5 [hfkw]cartas Tan[hfekw] se forma la combinación [hfkw]Tan[hfekw], aunque no tengas un juego completo de [hfkw]Akatan[hfekw] o [hfkw]Aotan[hfekw].\"[stoptrans]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "44475",
+      "original": "\"You said that if you have extra [hfkw]Tane[hfekw] or [hfkw]Tan[hfekw], you get more points, right?\"[stoptrans]",
+      "traduccion": "\"Dijiste que las cartas [hfkw]Tane[hfekw] o [hfkw]Tan[hfekw] de más dan más puntos, ¿verdad?\"[stoptrans]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "44476",
+      "original": "\"Yes. 6 or 7 cards will grant 2 or 3 points, respectively.\"",
+      "traduccion": "\"Sí. Con 6 o 7 cartas consigues 2 o 3 puntos, respectivamente.\""
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "44477",
+      "original": "\"Finally, as I mentioned earlier, you can create a [hfkw]Kasu[hfekw] hand with 10 [hfkw]Kasu cards[hfekw].\"[stoptrans]",
+      "traduccion": "\"Por último, como dije antes, puedes formar la combinación [hfkw]Kasu[hfekw] con 10 [hfkw]cartas Kasu[hfekw].\"[stoptrans]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "44478",
+      "original": "\"10 cards will grant 1 point. It isn't much, but a point is a point.\"",
+      "traduccion": "\"Diez cartas dan un punto. No es gran cosa, pero un punto es un punto.\""
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "44481",
+      "original": "\"That concludes my overview of hanafuda fundamentals and the rules of Koi-Koi.\"[stoptrans]",
+      "traduccion": "\"Y así concluye mi explicación de los fundamentos de Hanafuda y las reglas de Koi-Koi.\"[stoptrans]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "44482",
+      "original": "\"Phew. I'm full.\"",
+      "traduccion": "\"Uf. Estoy llena.\""
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "44483",
+      "original": "\"Are you, now? Then you can consider this next topic dessert.\"",
+      "traduccion": "\"¿Ah, sí? Entonces puedes tomar lo que sigue como el postre.\""
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "44484",
+      "original": "\"O-oh.\"",
+      "traduccion": "\"A-ah.\""
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "44485",
+      "original": "\"Now I'll explain the main game, 'Tiger&Shorts Hanafuda Travel Journal.'\"[stoptrans]",
+      "traduccion": "\"Ahora te explicaré el juego principal, «Diario de viaje de Tiger&Shorts».\"[stoptrans]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "44486",
+      "original": "\"Select 'Rules' from the title screen to view the details of how to build scoring hands.\"[stoptrans]",
+      "traduccion": "\"Elige «Reglas» en la pantalla de título para ver cómo se forman las combinaciones válidas.\"[stoptrans]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "44487",
+      "original": "\"Give the game a try and learn as you play until you get the hang of it.\"",
+      "traduccion": "\"Prueba el juego y aprende sobre la marcha hasta que le tomes el ritmo.\""
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "44488",
+      "original": "\"Yes, ma'am.\"",
+      "traduccion": "\"Sí, señora.\""
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "44489",
+      "original": "\"You can also make detailed adjustments to your gameplay environment by selecting 'Options' from the title screen or 'Settings' from the left side of the screen during the game.\"[stoptrans]",
+      "traduccion": "\"También puedes ajustar cada detalle del juego desde «Opciones», en la pantalla de título, o «Ajustes», a la izquierda de la pantalla durante la partida.\"[stoptrans]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "44490",
+      "original": "\"Perfect for someone as neurotic as you.\"",
+      "traduccion": "\"Perfecto para alguien tan neurótica como tú.\""
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "44491",
+      "original": "\"You may also find the [hfkw]View Hands[hfekw] and [hfkw]View Cards[hfekw] menus helpful. Don't forget to make good use of them.\"[clfig][stoptrans]",
+      "traduccion": "\"También pueden servirte los menús [hfkw]Ver combinaciones[hfekw] y [hfkw]Ver cartas[hfekw]. No olvides aprovecharlos.\"[clfig][stoptrans]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "44492",
+      "original": "\"And with that...\"[stoptrans]",
+      "traduccion": "\"Y con eso...\"[stoptrans]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "44494",
+      "original": "\"We come to the most unique aspect of 'Tiger&Shorts Hanafuda Travel Journal': [hfkw]Noble Phantasms[hfekw]!\"",
+      "traduccion": "\"Llegamos a lo más distintivo del «Diario de viaje de Tiger&Shorts»: ¡los [hfkw]Noble Phantasms[hfekw]!\""
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "44495",
+      "original": "\"[hfkw]Noble Phantasms[hfekw]?\"",
+      "traduccion": "\"¿[hfkw]Noble Phantasms[hfekw]?\""
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "44496",
+      "original": "\"Each character in this game has a unique, ultimate move called a [hfkw]Noble Phantasm[hfekw]!\"[br]",
+      "traduccion": "\"¡Cada personaje tiene una técnica definitiva propia que se llama [hfkw]Noble Phantasm[hfekw]!\"[br]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "44498",
+      "original": "\"Characters have [hfkw]Magic Points (MP)[hfekw] that they can spend to turn the tide of the battle.\"",
+      "traduccion": "\"Los personajes tienen [hfkw]puntos de magia (MP)[hfekw] que pueden gastar para cambiar el rumbo de la partida.\""
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "44499",
+      "original": "\"How do you get more MP?[lr]",
+      "traduccion": "\"¿Cómo se consiguen más MP?[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "44500",
+      "original": "[hffacechg2 chara=リズ face=喜 layer=1 time=200][hfpop pos=lower] Sensuous lovey-dovey times?\"",
+      "traduccion": "[hffacechg2 chara=リズ face=喜 layer=1 time=200][hfpop pos=lower] ¿Con mimos y arrumacos?\""
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "44501",
+      "original": "\"No! Basically, by acquiring [hfkw]Ko cards[hfekw]. It isn't enough just to have cards in your hand. Make sure to play them on the [hfkw]field[hfekw] to acquire MP.\"[stoptrans]",
+      "traduccion": "\"¡No! En principio se consiguen al recoger [hfkw]cartas Ko[hfekw]. Tenerlas en la mano no basta. Asegúrate de jugarlas en la [hfkw]mesa[hfekw] para conseguir MP.\"[stoptrans]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "44502",
+      "original": "\"Furthermore, each character [hfkw]gains MP from certain cards[hfekw], but the specifics are secret.\"",
+      "traduccion": "\"Además, cada personaje [hfkw]consigue MP con ciertas cartas[hfekw], pero las combinaciones exactas son un secreto.\""
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "44503",
+      "original": "\"What!?\"",
+      "traduccion": "\"¿¡Qué!?\""
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "44504",
+      "original": "\"Hehehe. As for [hfkw]Noble Phantasms[hfekw], they oughtn't be so casually revealed.[stopmove][hfsigh pos=lower][l][say storage=HTUT2_SER_1200 _name=セラ] Do try and discover them all as you progress through the game.\"",
+      "traduccion": "\"Je, je, je. Los [hfkw]Noble Phantasms[hfekw] no se revelan así como así.[stopmove][hfsigh pos=lower][l][say storage=HTUT2_SER_1200 _name=セラ] Trata de descubrirlos todos conforme avances.\""
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "44505",
+      "original": "\"Aww...\"",
+      "traduccion": "\"Ayyy...\""
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "44506",
+      "original": "\"There is a great variety of [hfkw]Noble Phantasms[hfekw]. If you'd like to know more about them, read the [hfkw]NP Details[hfekw] panel in the 'Options' tab.\"",
+      "traduccion": "\"Hay una gran variedad de [hfkw]Noble Phantasms[hfekw]. Si quieres saber más, consulta el panel [hfkw]Detalles del Noble Phantasm[hfekw] en «Opciones».\""
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "44508",
+      "original": "\"...It doesn't sound easy to get more MP.[br]Is this game actually hard?\"",
+      "traduccion": "\"...No parece fácil conseguir más MP.[br]¿Es tan difícil el juego?\""
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "44509",
+      "original": "\"Practice makes perfect. Learn the best timing to play your cards and Noble Phantasms, and make an earthshattering impact.\"",
+      "traduccion": "\"La práctica hace al maestro. Aprende en qué momento jugar tus cartas y tus Noble Phantasms, y harás temblar la mesa.\""
+    }
+  ]
+}

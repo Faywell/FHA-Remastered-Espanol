@@ -1,0 +1,196 @@
+{
+  "sha256_origen": "4d42aff18f51d2a015db6c2e8c75bfed1e49f4ce671ffe49c5f44e8038f98c76",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3bgm5jmjv3im47l4ot8hvbfs68.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41319",
+      "original": "\"The great gods of the shrine,[br]if various disasters and bad or impure events were to happen,[br]we graciously ask you to remove and purify us.\" ",
+      "traduccion": "\"Grandes dioses del santuario,[br]si ocurrieran desastres o sucesos funestos e impuros,[br]les rogamos que los aparten y nos purifiquen.\" "
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41320",
+      "original": "\"Welcome to Tohsaka Shrine.[br]Here, I will teach you the proper worship etiquette of this shrine.\"",
+      "traduccion": "\"Bienvenido al santuario Tohsaka.[br]Aquí te enseñaré cómo se hacen las ofrendas y las oraciones en este santuario.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41321",
+      "original": "\"It is important to cleanse your body so you do not appear rude before the gods. Of course your worship etiquette and clapping your hands together in a prayer is also important. But, what's more important is...\"[skip_next_tag][br]",
+      "traduccion": "\"Es importante purificar el cuerpo para no faltarles al respeto a los dioses. Por supuesto, también es importante respetar el ritual y dar palmadas al rezar. Pero lo más importante es...\"[skip_next_tag][br]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41322",
+      "original": "\"Offering money![wvs canskip=0 time=400][say storage=kujifaq_rin_0030b name=凛] You need[wvs canskip=0 time=200][say storage=kujifaq_rin_0030c name=凛][delay speed=1] to[shock vmax=10 time=200 count=2][wait canskip=0 time=200] offer[shock vmax=10 time=200 count=2][wait canskip=0 time=200] money[shock vmax=10 time=200 count=2][wait canskip=0 time=200] no[shock vmax=10 time=200 count=2][wait canskip=0 time=200] matter what[delay speed=user][shock vmax=10 time=200 count=2][cacheimage storage=凛巫女服01f(近),071_white][wait canskip=0 time=100][chgfg time=100 storage=凛巫女服01f(近)][movefg opacity=255 left=-44 top=-54 time=100 accel=0 storage=071_white textoff=0][wm canskip=0][se storage=hfse013.wav][shock vmax=20 time=500 count=3][movefg opacity=0 left=-44 top=-54 time=200 accel=0 storage=071_white textoff=0 rule=koyama02r][wm canskip=0]!\"",
+      "traduccion": "\"¡Ofrecer dinero![wvs canskip=0 time=400][say storage=kujifaq_rin_0030b name=凛] Tienes[wvs canskip=0 time=200][say storage=kujifaq_rin_0030c name=凛][delay speed=1] que[shock vmax=10 time=200 count=2][wait canskip=0 time=200] ofrecer[shock vmax=10 time=200 count=2][wait canskip=0 time=200] dinero[shock vmax=10 time=200 count=2][wait canskip=0 time=200] sí[shock vmax=10 time=200 count=2][wait canskip=0 time=200] o sí[delay speed=user][shock vmax=10 time=200 count=2][cacheimage storage=凛巫女服01f(近),071_white][wait canskip=0 time=100][chgfg time=100 storage=凛巫女服01f(近)][movefg opacity=255 left=-44 top=-54 time=100 accel=0 storage=071_white textoff=0][wm canskip=0][se storage=hfse013.wav][shock vmax=20 time=500 count=3][movefg opacity=0 left=-44 top=-54 time=200 accel=0 storage=071_white textoff=0 rule=koyama02r][wm canskip=0]!\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41323",
+      "original": "[nr]\"The amount of money you possess will be displayed on the bottom left of the screen.[br]Using the money you have, you can buy omikuji, which are slips of paper with random fortunes, and ema, which are wooden plaques that wishes are written on.\"",
+      "traduccion": "[nr]\"La cantidad de dinero que tienes aparece en la esquina inferior izquierda de la pantalla.[br]Con ese dinero puedes comprar omikuji, unos papelitos con predicciones al azar, y ema, unas tablillas de madera donde se escriben los deseos.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "41324",
+      "original": "\"Omikuji is a hundred yen per pull. The fortune ranges from 'very lucky' to 'great misfortune.'\"[skip_next_tag][br]",
+      "traduccion": "\"Cada omikuji cuesta cien yenes. La fortuna va desde «mucha suerte» hasta «gran desgracia».\"[skip_next_tag][br]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "41325",
+      "original": "\"The topic of the draw includes career, love, studies, travel, lost items, etc.[br]",
+      "traduccion": "\"El sorteo abarca trabajo, amor, estudios, viajes, objetos perdidos y otras cosas.[br]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "41326",
+      "original": "If you're not satisfied with the results, you can redraw as many times as your budget allows!\"[skip_next_tag][br]",
+      "traduccion": "¡Si no te gusta lo que salió, puedes sacar otro tantas veces como te lo permita el bolsillo!\"[skip_next_tag][br]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "41327",
+      "original": "\"...Although it's debatable whether it would be worth doing so many times.\"",
+      "traduccion": "\"...Aunque habría que ver si merece la pena intentarlo tantas veces.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "41328",
+      "original": "\"The price of each ema varies.[br]It will show the price if you hover the cursor over the ema, so you should discuss with your wallet and choose.\"[skip_next_tag][br]",
+      "traduccion": "\"El precio de cada ema varía.[br]Si pasas el cursor por encima, verás cuánto cuesta. Consulta con tu cartera y elige.\"[skip_next_tag][br]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "41329",
+      "original": "\"The tachi-e, or standing art, along with model sheets and other images that are used in this fan disc, are drawn on the ema.\"",
+      "traduccion": "\"Las ema muestran los tachi-e, es decir, las ilustraciones de personajes de pie, además de hojas de diseño y otras imágenes de este fan disc.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "41330",
+      "original": "\"...It seems like there are some very rare and unique things as well.[lr]",
+      "traduccion": "\"...Por lo visto, también hay cosas muy raras y singulares.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "41331",
+      "original": "You should have an idea of what they might be. The short commentaries that play after every purchase are also a must-see.\"",
+      "traduccion": "Ya imaginarás a qué me refiero. Tampoco te pierdas los comentarios breves después de cada compra.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "41332",
+      "original": "\"The purchased ema images will be saved under the \"Another\" tab in the gallery, so you can rest assured that you can take your time looking at them.\"",
+      "traduccion": "\"Las imágenes de las ema que compres se guardarán en la pestaña «Otras» de la galería. Puedes verlas con toda calma.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "41333",
+      "original": "\"The purchased ema will have a 'paid' mark.[br][cacheimage storage=凛巫女服01b(近)][wvl][chgfg time=300 storage=凛巫女服01b(近)]If you select it again, you can rewatch the short commentary. Your money will not decrease at this time.\"",
+      "traduccion": "\"Las ema compradas llevarán la marca «Pagado».[br][cacheimage storage=凛巫女服01b(近)][wvl][chgfg time=300 storage=凛巫女服01b(近)]Si vuelves a elegir una, verás otra vez su comentario breve. No se te descontará dinero.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "41334",
+      "original": "\"There are only a few ema hung up when the game starts, but they will gradually increase as you travel to different places in Fuyuki City.[cacheimage storage=凛巫女服01c(近)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(近)] Hmm, sneaky.\"",
+      "traduccion": "\"Al principio solo hay unas pocas ema colgadas, pero irán apareciendo más a medida que visites lugares de Fuyuki.[cacheimage storage=凛巫女服01c(近)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(近)] Mmm, qué astucia.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "41335",
+      "original": "\"There are thirty-eight types of ema in total. Try collecting them if you feel up to it.[lr]",
+      "traduccion": "\"Hay treinta y ocho tipos de ema en total. Intenta coleccionarlas si te animas.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "41336",
+      "original": "[cacheimage storage=凛巫女服01f(近)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服01f(近)][shock vmax=20 time=300 count=2][se storage=se054.wav]I mean, please do. [wvl canskip=0 time=400][shock vmax=20 time=300 count=2][se storage=se054.wav]With all your might.[br][cacheimage storage=凛巫女服01f頬(近)][wvl][chgfg time=300 storage=凛巫女服01f頬(近)][shock vmax=30 time=600 count=6][se storage=se054.wav]As if to save[se storage=se054.wav] your family!\"",
+      "traduccion": "[cacheimage storage=凛巫女服01f(近)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服01f(近)][shock vmax=20 time=300 count=2][se storage=se054.wav]Es decir, hazlo, por favor. [wvl canskip=0 time=400][shock vmax=20 time=300 count=2][se storage=se054.wav]Con todas tus fuerzas.[br][cacheimage storage=凛巫女服01f頬(近)][wvl][chgfg time=300 storage=凛巫女服01f頬(近)][shock vmax=30 time=600 count=6][se storage=se054.wav]¡Como si así fueras a salvar[se storage=se054.wav] a tu familia!\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "41337",
+      "original": "\"So what happens once you're out of money?[br][cacheimage storage=凛巫女服01c(近)][wvl][chgfg time=300 storage=凛巫女服01c(近)] ...For those who thought that,[wvl][move textoff=0 opacity=255 storage=048_ピカ cx=79 py=181 px=533 affine=(533,181,-90,1.1,255,79,79)(533,181,-180,1,255,79,79) time=800 cy=79 mag=1 deg=+0.0 accel=-2][se storage=se452.wav][wm canskip=0] you're clever.\"",
+      "traduccion": "\"Y ¿qué pasa cuando se te acabe el dinero?[br][cacheimage storage=凛巫女服01c(近)][wvl][chgfg time=300 storage=凛巫女服01c(近)] ...Si se te ocurrió preguntar eso,[wvl][move textoff=0 opacity=255 storage=048_ピカ cx=79 py=181 px=533 affine=(533,181,-90,1.1,255,79,79)(533,181,-180,1,255,79,79) time=800 cy=79 mag=1 deg=+0.0 accel=-2][se storage=se452.wav][wm canskip=0] tienes buen ojo.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "41338",
+      "original": "\"You will start with 500 yen, but you can earn more during the game.[cacheimage storage=凛巫女服01m(近)][wvl][chgfg time=300 storage=凛巫女服01m(近)] As for how...[wvl][move textoff=0 time=190 path=(122,46,255)(151,23,255)(174,46,255)(151,23,255)(122,46,255)(151,23,255)(174,46,255)(151,23,255) storage=凛巫女服01m(近) accel=0 spline=1] That's a Tohsaka secret![br][wm canskip=0][cacheimage storage=凛巫女服01b(近)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服01b(近)][move textoff=0 time=150 path=(151,46,255)(151,23,255)(151,34,255)(151,23,255) storage=凛巫女服01b(近) accel=0]...Well, maybe that's going too far,[wvl][wm canskip=0] so here's a little bonus hint instead.\"",
+      "traduccion": "\"Empiezas con 500 yenes, pero puedes ganar más a lo largo del juego.[cacheimage storage=凛巫女服01m(近)][wvl][chgfg time=300 storage=凛巫女服01m(近)] En cuanto a cómo...[wvl][move textoff=0 time=190 path=(122,46,255)(151,23,255)(174,46,255)(151,23,255)(122,46,255)(151,23,255)(174,46,255)(151,23,255) storage=凛巫女服01m(近) accel=0 spline=1] ¡Es un secreto de los Tohsaka![br][wm canskip=0][cacheimage storage=凛巫女服01b(近)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服01b(近)][move textoff=0 time=150 path=(151,46,255)(151,23,255)(151,34,255)(151,23,255) storage=凛巫女服01b(近) accel=0]...Bueno, quizá sea exagerar,[wvl][wm canskip=0] así que te daré una pequeña pista.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "41339",
+      "original": "\"There are several ways to increase the amount of money in your possession.\"",
+      "traduccion": "\"Hay varias maneras de aumentar el dinero que tienes.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "41340",
+      "original": "\"First off, just get through the story.[br][cacheimage storage=凛巫女服01c(近)][wvl][chgfg time=300 storage=凛巫女服01c(近)]Episodes that are related to money might be your chance!\"",
+      "traduccion": "\"Para empezar, basta con avanzar en la historia.[br][cacheimage storage=凛巫女服01c(近)][wvl][chgfg time=300 storage=凛巫女服01c(近)]¡Los episodios relacionados con el dinero podrían ser tu oportunidad!\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "41341",
+      "original": "\"And you can try challenging yourself with completely new Servant games!\"",
+      "traduccion": "\"¡Y puedes ponerte a prueba en juegos de Servants completamente nuevos!\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "41342",
+      "original": "\"Also, you might earn money if you are blessed with good luck[cacheimage storage=凛巫女服01c(近)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(近)] too!\"",
+      "traduccion": "\"¡También puedes ganar dinero si te sonríe la suerte[cacheimage storage=凛巫女服01c(近)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(近)]!\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "41343",
+      "original": "\"In those cases, you won't get a notification saying that you've earned any money, I'm afraid.[br][cacheimage storage=凛巫女服01b(近)][wvl][chgfg time=300 storage=凛巫女服01b(近)]For those who are curious, go ahead and pay daily visits to the shrine to check for yourself!\"",
+      "traduccion": "\"En esos casos, me temo que no se te avisará cuando ganes dinero.[br][cacheimage storage=凛巫女服01b(近)][wvl][chgfg time=300 storage=凛巫女服01b(近)]Si tienes curiosidad, visita el santuario todos los días y compruébalo por tu cuenta.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "41344",
+      "original": "\"Now that's it for the explanation.[br]Thank you for listening. Enjoy your stay.\"",
+      "traduccion": "\"Y con eso termina la explicación.[br]Gracias por escuchar. Disfruta de tu visita.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "41345",
+      "original": "\"...I'm here too.\"[lr]",
+      "traduccion": "\"...Yo también estoy aquí.\"[lr]"
+    }
+  ]
+}

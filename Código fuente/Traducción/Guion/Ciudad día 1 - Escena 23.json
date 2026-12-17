@@ -1,0 +1,378 @@
+{
+  "sha256_origen": "d81de8c59e345d1036bc3a387e38368acba8e73145662e391f562de9a5d17e47",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0m1c694e6nuj7t92875ul9jj26.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "12979",
+      "original": "I go to the residential area with many mansions lined up.[lr]",
+      "traduccion": "Voy al barrio residencial donde se alinean tantas mansiones.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "12980",
+      "original": "I go up the hill, take a big detour around the familiar Tohsaka house, and go into the woods.[lr]",
+      "traduccion": "Subo la cuesta, doy un gran rodeo para evitar la conocida casa de los Tohsaka y me adentro en el bosque.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "12981",
+      "original": "The strong sunlight blinds me.[lr]",
+      "traduccion": "La luz intensa del sol me deslumbra.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "12982",
+      "original": "I was able to find my destination easier than expected.",
+      "traduccion": "Encuentro mi destino con más facilidad de la que esperaba."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "12984",
+      "original": "So this is where the nickname of \"Twin Mansions\" comes from.[lr]",
+      "traduccion": "Así que de aquí viene el apodo de \"Mansiones Gemelas\".[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "12985",
+      "original": "The two mansions look too much alike.[lr]",
+      "traduccion": "Las dos mansiones se parecen demasiado.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "12986",
+      "original": "Even though I was just at Miyama, it gives me the illusion that I teleported to Shinto in just one step.[lr]",
+      "traduccion": "Aunque hace un instante estaba en Miyama, tengo la impresión de haberme teletransportado a Shinto con un solo paso.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "12987",
+      "original": "But, if I look closely, it's different from the one in Shinto.[lr]",
+      "traduccion": "Pero, si miro con atención, es distinta de la de Shinto.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "12988",
+      "original": "...The view of an unfamiliar mansion in the night.[lr]",
+      "traduccion": "...La imagen nocturna de una mansión desconocida.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "12989",
+      "original": "What's in front of me is the mansion where the female mage and Servant are hiding without a doubt.",
+      "traduccion": "Sin duda, la mansión que tengo delante es el escondite de la maga y el Servant."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "12990",
+      "original": "\"...There isn't anyone here, [wvl canskip=0 time=400]huh?\"[wm canskip=0][lr]",
+      "traduccion": "\"...No hay nadie aquí, [wvl canskip=0 time=400]¿eh?\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "12991",
+      "original": "[font italic=true]Was I too late?[font italic=false][lr]",
+      "traduccion": "[font italic=true]¿Llegué demasiado tarde?[font italic=false][lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "12992",
+      "original": "The second floor is way too quiet.[lr]",
+      "traduccion": "El segundo piso está demasiado silencioso.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "12993",
+      "original": "Had I arrived at this mansion sooner, the female mage might've been sleeping on that sofa around this time.",
+      "traduccion": "De haber llegado antes, quizá a estas horas la maga habría estado durmiendo en ese sofá."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "12994",
+      "original": "\"No, that wouldn't be true. There's no sign that there were people using this room.\"[lr]",
+      "traduccion": "\"No, no puede ser. No hay señales de que nadie haya usado esta habitación.\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "12995",
+      "original": "I investigate the room.[lr]",
+      "traduccion": "Examino la habitación.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "12996",
+      "original": "There are three differences from the Shinto mansion.",
+      "traduccion": "Hay tres diferencias con respecto a la mansión de Shinto."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "12997",
+      "original": "The bloodstains from half a year ago on the floor,[lr]",
+      "traduccion": "Las manchas de sangre de hace medio año en el suelo,[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "12998",
+      "original": "the accessories that have fallen near the bloodstains,[lr]",
+      "traduccion": "los accesorios caídos cerca de las manchas[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "12999",
+      "original": "and the sixteen piece puzzle left on the table.",
+      "traduccion": "y el rompecabezas de dieciséis piezas que quedó sobre la mesa."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "13001",
+      "original": "The female mage named Bazett doesn't exist, but the bloodstains are definitely there.[lr]",
+      "traduccion": "La maga llamada Bazett no existe, pero las manchas de sangre sí están ahí.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "13002",
+      "original": "There are two things that I can think of this time.[lr]",
+      "traduccion": "Se me ocurren dos posibilidades.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "13003",
+      "original": "The first is that the female mage is a ghost who doesn't realize that she's dead or...",
+      "traduccion": "La primera es que la maga sea un fantasma que no sabe que ha muerto. O bien..."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "13004",
+      "original": "\"This isn't her base.\"[lr]",
+      "traduccion": "\"Este no es su refugio.\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "13005",
+      "original": "There's an actual coffin elsewhere.[lr]",
+      "traduccion": "El verdadero ataúd está en otra parte.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "13006",
+      "original": "This place is just where one falls into first.",
+      "traduccion": "Este es solo el lugar al que se cae al principio."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "13007",
+      "original": "Someone's wish.[lr]",
+      "traduccion": "El deseo de alguien.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "13008",
+      "original": "The way to reenact the Holy Grail War.[lr]",
+      "traduccion": "La forma de recrear la Holy Grail War.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "13009",
+      "original": "It's not enough to gather the ingredients.[lr]",
+      "traduccion": "No basta con reunir los ingredientes.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "13010",
+      "original": "The world won't start moving just because the parts are gathered.[lr]",
+      "traduccion": "El mundo no se pone en marcha solo porque todas las piezas estén reunidas.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "13011",
+      "original": "If it were just everyday life, stopping the world would've been enough.[lr]",
+      "traduccion": "Si solo se tratara de la vida cotidiana, habría bastado con detener el mundo.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "13012",
+      "original": "But if we want to reenact the Holy Grail War, the battle won't be reenacted unless the thing that becomes the center moves.",
+      "traduccion": "Pero si queremos recrear la Holy Grail War, la batalla no se repetirá a menos que aquello que ocupa el centro se ponga en movimiento."
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "13013",
+      "original": "[font color=0x999999]                                ...You need to find your own meaning.",
+      "traduccion": "[font color=0x999999]                                ...Tienes que encontrar tu propio sentido."
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "13014",
+      "original": "In order to do that, he who grants wishes took on the shell of the cause that moves the world.[lr]",
+      "traduccion": "Para ello, quien concede los deseos adoptó la forma de aquello que mueve el mundo.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "13015",
+      "original": "It might be good enough just to borrow that point of view.[lr]",
+      "traduccion": "Quizá baste con tomar prestado ese punto de vista.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "13016",
+      "original": "If he keeps everyday life going, the fake Holy Grail Wars will also keep on going.[lr]",
+      "traduccion": "Si mantiene en marcha la vida cotidiana, las falsas Holy Grail Wars también seguirán su curso.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "13017",
+      "original": "Day and night don't overlap, but that force alone is interlinked.",
+      "traduccion": "El día y la noche no coinciden, pero esa fuerza es el único vínculo entre ambos."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "13018",
+      "original": "Because there were these four days, Bazett Fraga McRemitz's Holy Grail War is able to continue.[lr]",
+      "traduccion": "Gracias a estos cuatro días, la Holy Grail War de Bazett Fraga McRemitz puede continuar.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "13019",
+      "original": "On the other hand, if at least the Holy Grail War of the night continues, the observation of these four days can continue forever.",
+      "traduccion": "A la inversa, mientras siga al menos la Holy Grail War de la noche, se podrán observar estos cuatro días para siempre."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "13020",
+      "original": "[font color=0x999999]                                    No, there's only one fake person.",
+      "traduccion": "[font color=0x999999]                                    No, solo hay una persona falsa."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "13021",
+      "original": "But, one mistake was made.[lr]",
+      "traduccion": "Pero se cometió un error.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "13022",
+      "original": "Just repeating everyday life.[lr]",
+      "traduccion": "Solo había que repetir la vida cotidiana.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "13023",
+      "original": "There's no need to start new things; a simple task to spend the reused four days.",
+      "traduccion": "No hacía falta comenzar nada nuevo. La tarea era simple: vivir esos cuatro días una y otra vez."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "13024",
+      "original": "He felt that it was fun by some chance and intervened with strong will.[wm canskip=0][wm canskip=0][lr]",
+      "traduccion": "Por casualidad descubrió que le divertía y decidió intervenir por voluntad propia.[wm canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "13025",
+      "original": "Even though it would never be destroyed if it was incomplete.[lr]",
+      "traduccion": "Aunque, si quedaba incompleto, nunca se vendría abajo.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "13026",
+      "original": "He was filling the holes himself, wanting to see new everyday life.[wm canskip=0]",
+      "traduccion": "Quería ver días distintos y se puso a llenar los huecos él mismo.[wm canskip=0]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "13027",
+      "original": "\"Well, I found out who the Master was here, so all I have left is to come up with a strategy.\"[lr]",
+      "traduccion": "\"Bien, ya averigüé quién era el Master de aquí. Solo me queda idear una estrategia.\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "13028",
+      "original": "Fortunately, there's a Servant who is more knowledgeable about the female mage than me.[lr]",
+      "traduccion": "Por suerte, hay un Servant que conoce a la maga mejor que yo.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "13029",
+      "original": "It's the job of the guard dog's lance to beat the war deity's sword.",
+      "traduccion": "A la lanza del perro guardián le corresponde vencer a la espada de la deidad de la guerra."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "13030",
+      "original": "I leave the mansion.[lr]",
+      "traduccion": "Salgo de la mansión.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "13031",
+      "original": "As a result of arriving at this hideout, I just pick up the accessories that were on the floor.[lr]",
+      "traduccion": "Mi visita a este escondite se reduce a recoger los accesorios que había en el suelo.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "13032",
+      "original": "As I leave, I look at the table one more time.",
+      "traduccion": "Antes de irme, miro la mesa una vez más."
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "13033",
+      "original": "The abandoned and fragmented picture.[lr]",
+      "traduccion": "La imagen abandonada y fragmentada.[lr]"
+    }
+  ]
+}

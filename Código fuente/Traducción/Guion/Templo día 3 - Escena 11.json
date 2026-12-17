@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "214b55688d38c63caea3450129fe950b18b8c62cbca4dc177820121a655d43f9",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1olu09ckd5hhh34230pthhigc5.epk",
+  "entradas": [
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "7363",
+      "original": "[dash mx=0 opacity=80 layer=base irot=-0.0 cx=411 imag=2 time=2000 cy=9 mag=2 my=100 storage=o山門階段(アップ)(秋)-(曇2) rot=-0.0 accel=-2 textoff=0]The long, long stairway to Ryudou Temple terminates at the mountain gate.[wdash canskip=0][lr]",
+      "traduccion": "[dash mx=0 opacity=80 layer=base irot=-0.0 cx=411 imag=2 time=2000 cy=9 mag=2 my=100 storage=o山門階段(アップ)(秋)-(曇2) rot=-0.0 accel=-2 textoff=0]La larguísima escalera del templo Ryudou termina en la puerta de la montaña.[wdash canskip=0][lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "7364",
+      "original": "[dash mx=0 opacity=55 layer=base irot=-0.0 cx=400 imag=1.203 time=1600 cy=42 mag=1 my=258 storage=o山門階段(遠景)(秋)-(曇2) rot=-0.0 accel=-2 textoff=0]Its gatekeeper[line len=2]Sasaki Kojirou, the swordsman assassin of a different time[line len=2]is nowhere to be seen.[wdash canskip=0][lr]",
+      "traduccion": "[dash mx=0 opacity=55 layer=base irot=-0.0 cx=400 imag=1.203 time=1600 cy=42 mag=1 my=258 storage=o山門階段(遠景)(秋)-(曇2) rot=-0.0 accel=-2 textoff=0]Su guardián[line len=2]Sasaki Kojirou, el espadachín asesino de otra época[line len=2]no aparece por ningún lado.[wdash canskip=0][lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "7365",
+      "original": "Instead... [wait canskip=0 time=600][chgfg time=200 storage=氷室私服02a(中) textoff=0]Cool eyes appreciate the gate. They belong to the person everyone calls the lady scholar.",
+      "traduccion": "En su lugar... [wait canskip=0 time=600][chgfg time=200 storage=氷室私服02a(中) textoff=0]Una mirada serena examina la puerta. Es la de la persona a quien todos llaman la erudita."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "7366",
+      "original": "\"...So he really isn't here at this time of day.\"[lr]",
+      "traduccion": "\"...Así que de verdad no está aquí a esta hora.\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "7368",
+      "original": "\"Are you talking about Issei, Himuro?\"[lr]",
+      "traduccion": "\"¿Hablas de Issei, Himuro?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "7369",
+      "original": "[chgfg time=300 storage=氷室私服01a(中) textoff=0]I can't imagine what business she would have with Issei, though. Himuro isn't on the student council.",
+      "traduccion": "[chgfg time=300 storage=氷室私服01a(中) textoff=0]Aunque no se me ocurre qué asunto podría tener con Issei. Himuro no está en el consejo estudiantil."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "7370",
+      "original": "\"Ah, Emiya. If I recall, you're close with the temple boy.\"[lr]",
+      "traduccion": "\"Ah, Emiya. Si no recuerdo mal, eres amigo del chico del templo.\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "7371",
+      "original": "\"More like I can't get rid of him... Did you have some business at the temple?\"[lr]",
+      "traduccion": "\"Más bien no consigo quitármelo de encima... ¿Tenías algún asunto en el templo?\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "7372",
+      "original": "[chgfg time=300 storage=氷室私服02d(中) textoff=0]I feel like she was looking at the gate itself.[lr]",
+      "traduccion": "[chgfg time=300 storage=氷室私服02d(中) textoff=0]Me da la impresión de que estaba mirando la puerta en sí.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "7373",
+      "original": "I wonder if she's going to suddenly discern that the pair of Aun guardian statues were carved by a famous Buddhist sculptor in the Kamakura-era...",
+      "traduccion": "Capaz que de pronto deduce que las dos estatuas guardianas Aun las talló un famoso escultor budista de la época Kamakura..."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "7374",
+      "original": "\"Yukika said she saw him.\"[lr]",
+      "traduccion": "\"Yukika dijo que lo había visto.\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "7375",
+      "original": "\"Saw who?\"[lr]",
+      "traduccion": "\"¿Visto a quién?\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "7376",
+      "original": "\"When she said he looked like a samurai...Makidera was terrified that he might be a ghost, but I have my suspicions.\"[lr]",
+      "traduccion": "\"Cuando dijo que parecía un samurái... Makidera se asustó pensando que podía ser un fantasma, pero yo tengo mis dudas.\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "7377",
+      "original": "[fadein noclear=1 time=400 rule=波 storage=a13 textoff=0]...She's talking about Kojirou.[lr]",
+      "traduccion": "[fadein noclear=1 time=400 rule=波 storage=a13 textoff=0]...Habla de Kojirou.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "7378",
+      "original": "[fadein noclear=1 time=400 rule=波 storage=o山門階段(アップ)(秋)-(曇2) textoff=0]Though I obviously can't tell her the truth, it isn't exactly wrong to call him a ghost.[lr]",
+      "traduccion": "[fadein noclear=1 time=400 rule=波 storage=o山門階段(アップ)(秋)-(曇2) textoff=0]Aunque no puedo decirle la verdad, tampoco es del todo incorrecto llamarlo fantasma.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "7379",
+      "original": "But how can Saegusa see him...?",
+      "traduccion": "Pero ¿cómo pudo verlo Saegusa...?"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "7380",
+      "original": "\"Still, a ghost at the temple? I doubt he inhabits the gate itself. If he did, it would demonstrate that the temple lacks virtue.\"[lr]",
+      "traduccion": "\"En fin, ¿un fantasma en el templo? Dudo que habite en la puerta. Si fuera así, sería señal de que a este templo le falta virtud.\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "7381",
+      "original": "\"Maybe this temple just doesn't specialize in driving malignant spirits away.\"[lr]",
+      "traduccion": "\"Tal vez este templo simplemente no se dedique a ahuyentar espíritus malignos.\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "7382",
+      "original": "\"Regardless of their sect, if a monk of sufficient virtue is present, then no vengeful or mischievous ghost would dare approach.\"[lr]",
+      "traduccion": "\"Sea cual sea la escuela, si hay un monje lo bastante virtuoso, ningún fantasma vengativo o travieso se atrevería a acercarse.\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "7383",
+      "original": "\"Maybe you can only see ghosts at night.\"",
+      "traduccion": "\"Tal vez los fantasmas solo se dejen ver de noche.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "7384",
+      "original": "\"Quite the opposite, I think. It's possible to mistake other things for ghosts in the darkness.[lr]",
+      "traduccion": "\"Yo diría que al revés. En la oscuridad se pueden confundir otras cosas con fantasmas.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "7385",
+      "original": "But in broad daylight, you would easily catch such a mistake... [cacheimage storage=氷室私服02a(中)][wvl][chgfg storage=氷室私服02a(中) time=300 textoff=0]And perhaps, discover that there's a far more mundane explanation.\"[lr]",
+      "traduccion": "Pero a plena luz del día sería fácil darse cuenta del error... [cacheimage storage=氷室私服02a(中)][wvl][chgfg storage=氷室私服02a(中) time=300 textoff=0]Y quizá descubrir una explicación mucho más corriente.\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "7386",
+      "original": "I nod. That makes sense. Very rational.[lr]",
+      "traduccion": "Asiento. Tiene sentido. Muy racional.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "7387",
+      "original": "[dash mx=-472 opacity=100 layer=base irot=-0.079 cx=669 imag=3 time=3000 cy=124 mag=3 my=-72 storage=o山門階段(アップ)(秋)-(曇2) rot=0.01 accel=-2]I hate to break it to you, Himuro, but he really does exist.[lr]",
+      "traduccion": "[dash mx=-472 opacity=100 layer=base irot=-0.079 cx=669 imag=3 time=3000 cy=124 mag=3 my=-72 storage=o山門階段(アップ)(秋)-(曇2) rot=0.01 accel=-2]Siento desilusionarte, Himuro, pero existe de verdad.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "7388",
+      "original": "Himuro scans the gate again.[wdash canskip=0]",
+      "traduccion": "Himuro vuelve a recorrer la puerta con la mirada.[wdash canskip=0]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "7389",
+      "original": "\"And yet, there's nothing to mistake for a ghost here. [cacheimage storage=氷室私服01a(中)][wvl][chgfg storage=氷室私服01a(中) time=300 textoff=0]What an enigma.\"[lr]",
+      "traduccion": "\"Y, aun así, no hay nada que pueda confundirse con un fantasma. [cacheimage storage=氷室私服01a(中)][wvl][chgfg storage=氷室私服01a(中) time=300 textoff=0]Qué enigma.\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "7390",
+      "original": "Clearly, [chgfg time=300 storage=氷室私服02d(中) textoff=0]Himuro's at a loss. She's pondering how to reconcile the eyewitness account with her observations.",
+      "traduccion": "Se nota que [chgfg time=300 storage=氷室私服02d(中) textoff=0]Himuro no sabe qué pensar. Intenta conciliar el testimonio de Yukika con lo que ve."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "7391",
+      "original": "\"Maybe he really exists. There could be a legend about a deserter or a fallen soldier here at the temple.\"[lr]",
+      "traduccion": "\"Tal vez exista de verdad. Podría haber una leyenda en el templo sobre un desertor o un soldado caído.\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "7392",
+      "original": "\"Are you the type to believe in such beings, Emiya?\"[lr]",
+      "traduccion": "\"¿Eres de los que creen en esas cosas, Emiya?\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "7393",
+      "original": "\"I can't exactly prove they [font italic=true]don't[font italic=false] exist at all.\"[lr]",
+      "traduccion": "\"Tampoco puedo demostrar que [font italic=true]no[font italic=false] existan.\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "7394",
+      "original": "I bet Illya or Tohsaka could come up with plenty of counterpoints.[lr]",
+      "traduccion": "Apuesto a que Illya o Tohsaka encontrarían muchos argumentos en contra.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "7395",
+      "original": "[chgfg time=300 storage=氷室私服01a(中) textoff=0]Himuro gives off an intellectual air that paints a sharp contrast between herself and those who consider themselves versed in magecraft, however.",
+      "traduccion": "[chgfg time=300 storage=氷室私服01a(中) textoff=0]Pero Himuro tiene un aire intelectual que contrasta mucho con el de quienes se consideran versados en hechicería."
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "7396",
+      "original": "\"So you don't believe he exists. Are you an atheist? A materialist?\"[lr]",
+      "traduccion": "\"Entonces no crees que exista. ¿Eres atea? ¿Materialista?\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "7397",
+      "original": "\"That's quite uncharitable of you. I simply want to find a reason for him to exist... [l][say storage=ryu0311_him_0091 name=氷室][chgfg storage=氷室私服02d(中) time=300 textoff=0]Regardless of whether the gods or Buddha desires it.\"",
+      "traduccion": "\"Qué poca consideración. Solo quiero encontrar un motivo para que exista... [l][say storage=ryu0311_him_0091 name=氷室][chgfg storage=氷室私服02d(中) time=300 textoff=0]Al margen de que los dioses o Buda así lo quieran.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "7398",
+      "original": "I consider her words.[lr]",
+      "traduccion": "Medito sobre sus palabras.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "7399",
+      "original": "I nod along, as if listening to a chemistry or physics teacher's lecture.[lr]",
+      "traduccion": "Asiento como si escuchara una clase de química o física.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "7400",
+      "original": "She probably doesn't get approached by guys much, considering how she talks.[lr]",
+      "traduccion": "Por cómo habla, seguramente no se le acercan muchos chicos.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "7401",
+      "original": "Though I'm pretty interested in what she has to say.",
+      "traduccion": "Aunque a mí me interesa bastante lo que dice."
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "7402",
+      "original": "\"Supposing he does exist, it might be possible to deduce his identity from local histories or temple records.\"[lr]",
+      "traduccion": "\"Suponiendo que exista, tal vez sea posible deducir quién es a partir de las historias locales o de los registros del templo.\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "7403",
+      "original": "\"You think a corresponding historical figure would be his identity?\"[lr]",
+      "traduccion": "\"¿Crees que su identidad coincidiría con la de algún personaje histórico?\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "7404",
+      "original": "\"It would make me feel slightly better, at least.\"[lr]",
+      "traduccion": "\"Al menos eso me dejaría un poco más tranquila.\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "7405",
+      "original": "I see. She's uncomfortable because she can't explain this phenomenon.",
+      "traduccion": "Ya veo. Le incomoda no poder explicar el fenómeno."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "7406",
+      "original": "\"In the end, I still don't have the answer to Yukika's curiosity. I'm ashamed to admit it.\"[lr]",
+      "traduccion": "\"Al final, sigo sin poder resolver la duda de Yukika. Me da vergüenza admitirlo.\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "7407",
+      "original": "If Saegusa saw a ghost... I doubt she'd just calmly accept it.[lr]",
+      "traduccion": "Si Saegusa viera un fantasma... dudo que lo aceptara con calma.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "7408",
+      "original": "I can see Makidera making a fuss about it, but what about Himuro?",
+      "traduccion": "Ya me imagino el alboroto que armaría Makidera, pero ¿qué haría Himuro?"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "7409",
+      "original": "\"What if you really find the ghost?\"[lr]",
+      "traduccion": "\"¿Y si de verdad encuentras al fantasma?\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "7410",
+      "original": "\"...I haven't thought that far ahead.\"[lr]",
+      "traduccion": "\"...No he pensado tan lejos.\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "7411",
+      "original": "...Is it unreasonable to ask her to imagine a situation where she encounters something she isn't sure exists?[lr]",
+      "traduccion": "...¿Es absurdo pedirle que imagine un encuentro con algo cuya existencia pone en duda?[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "7412",
+      "original": "[chgfg time=300 storage=氷室私服02b(中) textoff=0]Himuro seems to consider the question.",
+      "traduccion": "[chgfg time=300 storage=氷室私服02b(中) textoff=0]Himuro parece considerar la pregunta."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "7413",
+      "original": "\"I suppose there's no use dwelling on a question I can't answer.[lr]",
+      "traduccion": "\"Supongo que no tiene sentido darle vueltas a una pregunta que no puedo contestar.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "7414",
+      "original": "I'll just have to consult a specialist.\"[lr]",
+      "traduccion": "Tendré que consultar con un especialista.\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "7415",
+      "original": "\"Like Tohsaka?\"[lr]",
+      "traduccion": "\"¿Como Tohsaka?\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "7416",
+      "original": "\"What are you talking about? They're right here[line len=2]someone who we can ask about ghosts right under their noses.\"",
+      "traduccion": "\"¿De qué hablas? Aquí mismo tenemos a alguien[line len=2]a quien podemos preguntarle por fantasmas, delante de sus narices.\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "7417",
+      "original": "Oh, that's where she's going with this.[lr]",
+      "traduccion": "Ah, a eso iba.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "7418",
+      "original": "Didn't Issei say that there isn't anyone with actual dharmic power in the Ryudou clan? [l]On the other hand, I remember hearing there used to be people like that in the Tohsaka line.",
+      "traduccion": "¿Issei no dijo que nadie del clan Ryudou tiene verdadero poder dhármico? [l]Por otro lado, recuerdo haber oído que en el linaje de los Tohsaka sí hubo gente así."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "7419",
+      "original": "\"I'm going to take a look around the temple grounds. I'll ask the temple boy to catch the ghost if I see him.\"[lr]",
+      "traduccion": "\"Voy a echar un vistazo por el templo. Si veo al chico del templo, le pediré que atrape al fantasma.\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "7420",
+      "original": "\"I don't think Issei knows anything about ghosts.\"",
+      "traduccion": "\"No creo que Issei sepa nada de fantasmas.\""
+    }
+  ]
+}

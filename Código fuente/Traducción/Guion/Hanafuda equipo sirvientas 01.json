@@ -1,0 +1,147 @@
+{
+  "sha256_origen": "0247b14dc60dfbe07ad51813c91617d889ba1ba3f1c70bf9319717fbbc0655a9",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/798gosfhfufpje6s3m6bt1sv2u.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42156",
+      "original": "\"Now, preparations for dinner are complete, the castle has been cleaned, and our mistress is doing homework in her chambers.\"",
+      "traduccion": "\"Bien, la cena está preparada, el castillo está limpio y nuestra señora está haciendo la tarea en sus aposentos.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42157",
+      "original": "\"Hehe. It's all perfect.[lr]",
+      "traduccion": "\"Je, je. Todo está perfecto.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42158",
+      "original": "I think I'll be able to take it easy today. Perhaps I'll enjoy tending to the garden.\"",
+      "traduccion": "Creo que hoy podré tomarme las cosas con calma. Quizá me entretenga cuidando el jardín.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42159",
+      "original": "\"Sella, Sella. I just heard some amazing news.\"",
+      "traduccion": "\"Sella, Sella. Acabo de enterarme de algo increíble.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42160",
+      "original": "\"...[wvs][hfchance layer=1][say storage=HMED1_SER_0050 _name=セラ]Ahem.[lr]",
+      "traduccion": "\"...[wvs][hfchance layer=1][say storage=HMED1_SER_0050 _name=セラ]Ejem.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42161",
+      "original": "What is it, Leysritt? How many times do I have to tell you not to run in the castle?\"",
+      "traduccion": "¿Qué pasa, Leysritt? ¿Cuántas veces tengo que decirte que no corras por el castillo?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42162",
+      "original": "\"But we have to hurry.[lr]",
+      "traduccion": "\"Pero hay que darse prisa.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42163",
+      "original": "Look at this, Sella. Someone stuck it to the gate.\"",
+      "traduccion": "Mira esto, Sella. Alguien lo pegó en la entrada.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42164",
+      "original": "\"The gate...?[lr]",
+      "traduccion": "\"¿En la entrada...?[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42165",
+      "original": "Show me.\"",
+      "traduccion": "Enséñame.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42166",
+      "original": "\"'One night stay at an onsen resort. I know your secret. The Einzbern maids are invited for an exclusive complimentary stay, but the offer ends today...'\"",
+      "traduccion": "\"«Una noche de alojamiento en un complejo termal. Conozco su secreto. Las sirvientas de los Einzbern están invitadas a una estancia exclusiva sin cargo. La oferta vence hoy...»\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42167",
+      "original": "\"...An invitation, then?[lr]",
+      "traduccion": "\"...¿Una invitación, entonces?[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42168",
+      "original": "It's suspicious... But it does bear the Einzbern seal.\"",
+      "traduccion": "Es sospechosa... Pero tiene el sello de los Einzbern.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42169",
+      "original": "\"Yeah. I bet Grandpa Acht is giving us a day off.[lr]",
+      "traduccion": "\"Sí. Seguro que el abuelo Acht nos da un día libre.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42170",
+      "original": "Let's go, Sella. Onsen, onsen.\"",
+      "traduccion": "Vamos, Sella. Onsen, onsen.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42172",
+      "original": "Just to be sure, is the mistress studying in her room?\"",
+      "traduccion": "Solo para confirmar, ¿la señorita está estudiando en su cuarto?\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42173",
+      "original": "\"Yeah. Once she's done, she'll eat dinner and go to bed.\"",
+      "traduccion": "\"Sí. Cuando termine, cenará y se acostará.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42174",
+      "original": "\"...Very well.[lr]",
+      "traduccion": "\"...Muy bien.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42175",
+      "original": "We will allow the castle to take care of her for one day only.\"",
+      "traduccion": "Por un solo día, dejaremos que el castillo se ocupe de ella.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42176",
+      "original": "\"We mustn't squander our lord's graciousness.\"",
+      "traduccion": "\"No debemos desaprovechar la generosidad de nuestro señor.\""
+    }
+  ]
+}

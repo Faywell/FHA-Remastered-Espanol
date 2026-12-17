@@ -1,0 +1,287 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 2354,
+      "columna": "string",
+      "id": "291001",
+      "original": "First, jump onto this mushroom!\tWatch the timing and tap the mushroom!\t\tAfter you jump on, you can climb up by tapping repeatedly!\tIt consumes HP, but when you're about to get shaken off,\tor hit by a mean missile, don't hesitate to mash that button!",
+      "traduccion": "Primero, ¡salta sobre este hongo!\t¡Calcula el momento y toca el hongo!\t\tUna vez encima, ¡toca repetidamente para trepar!\tGastarás HP, pero si el hongo está a punto de tirarte\to va a darte un misil, ¡pulsa el botón sin parar!"
+    },
+    {
+      "linea": 2355,
+      "columna": "string",
+      "id": "291002",
+      "original": "That mushroom is no joke!\tJust hanging on to it depletes your HP,\tand you obviously can't use Noble Phantasms!\tWhen rest points appear, be sure to come down\tand recover your strength!\t\tTap a rest point to jump down!\tYou'll fall with the same momentum as the mushroom,\tso watch out!\t\tRecover your strength by tapping repeatedly!\tEat a quick meal and jump onto the mushroom again!\tIt's game over if you get left behind!",
+      "traduccion": "¡Ese hongo no es cosa de juego!\tSolo con agarrarte a él ya pierdes HP\t¡y obviamente no puedes usar Noble Phantasms!\tCuando aparezca un punto de descanso, baja\t¡y recupera fuerzas!\t\t¡Toca un punto de descanso para saltar!\tAl caer conservarás el impulso del hongo,\t¡así que ten cuidado!\t\t¡Toca repetidamente para recuperar fuerzas!\t¡Come algo rápido y vuelve a saltar al hongo!\t¡Si te quedas atrás, se acaba la partida!"
+    },
+    {
+      "linea": 2356,
+      "columna": "string",
+      "id": "291003",
+      "original": "Even when you've finished with the mushrooms, you haven't beaten the game yet!\tThere's rock climbing waiting for you at the end!\t\tClimb the slope by tapping repeatedly, but it takes HP!\tHP will gradually recover when you stand still, so carefully balance climbing and resting\tbefore your rivals beat you to the end!\t\tYou'll slip off the cliff if you run out of HP!\tStay calm, don't panic, and be bold!",
+      "traduccion": "¡Superar los hongos es solo el comienzo!\t¡Todavía tienes que escalar al final!\t\t¡Toca repetidamente para subir la pendiente! Eso consume HP.\tSi te quedas quieto, recuperarás HP poco a poco. Alterna entre subir y descansar\t¡antes de que tus rivales se te adelanten!\t\t¡Si te quedas sin HP, resbalarás y caerás del acantilado!\t¡Mantén la calma y actúa con decisión!"
+    },
+    {
+      "linea": 2357,
+      "columna": "string",
+      "id": "291004",
+      "original": "Timing is everything in this stage!\tYou'll just have to try over and over to build muscle memory!\tThat's it. I wish you all the best of luck!!!",
+      "traduccion": "¡El momento lo es todo en esta etapa!\t¡Tendrás que practicar una y otra vez hasta que te salga sin pensarlo!\tEso es todo. ¡¡¡Les deseo mucha suerte!!!"
+    },
+    {
+      "linea": 2358,
+      "columna": "string",
+      "id": "291005",
+      "original": "Tutorial: Kinoko de Pon",
+      "traduccion": "Tutorial: Kinoko de Pon"
+    },
+    {
+      "linea": 2359,
+      "columna": "string",
+      "id": "292002",
+      "original": "Your HP will decrease if you lose battles or get stuck in traps!\tYou'll have to retire if it reaches zero, so be careful!\t\tAt this rate, your rivals will pull ahead...!\tIn this situation, activate your Noble Phantasm and harass them!\tIt costs MP, so time it carefully!\t\tIt's important to stay in second place and not\tto be targeted by Noble Phantasms!\t\tThe Top Runner will get targeted by Noble Phantasms!\tDon't let your guard down even if the coast looks clear!",
+      "traduccion": "¡Perderás HP si pierdes combates o caes en trampas!\tSi llegan a cero, tendrás que retirarte. ¡Ten cuidado!\t\t¡A este paso tus rivales se te van a adelantar...!\t¡Activa tu Noble Phantasm para estorbarles!\tGasta MP, ¡así que elige bien el momento!\t\t¡Procura quedarte en segundo lugar para evitar\tque te apunten con Noble Phantasms!\t\t¡El líder será blanco de los Noble Phantasms!\t¡No bajes la guardia aunque parezca que no hay peligro!"
+    },
+    {
+      "linea": 2360,
+      "columna": "string",
+      "id": "292003",
+      "original": "But what if a Noble Phantasm is used on you?\tJust keep mashing nonstop to defend! The trick is to mash like you're having an argument! Just mash!\t\tIf you time your button pushes right, you can defend against any Noble Phantasm!\tHowever, some enemies or bosses have tricks that aren't treated as Noble Phantasms, even if they are.\tAnyway, just be aware there will be attacks you can't defend against!",
+      "traduccion": "¿Y si usan un Noble Phantasm contra ti?\t¡Pulsa sin parar para defenderte! ¡Como si estuvieras en plena discusión! ¡Pulsa rápido!\t\t¡Si pulsas en el momento justo, podrás defenderte de cualquier Noble Phantasm!\tPero algunos enemigos y jefes tienen trucos que no cuentan como Noble Phantasms, aunque lo sean.\t¡Ten presente que habrá ataques de los que no podrás defenderte!"
+    },
+    {
+      "linea": 2361,
+      "columna": "string",
+      "id": "292004",
+      "original": "For some reason, someone dropped food on the ground!\tFood has all kinds of beneficial effects, like making you run faster or recovering HP or MP!\tThere generally aren't any downsides to food, so you should pick up as much as you can before your rivals get to them!\t\tThis box is the Doki Doki Waku Waku Box!\tYou might find something good inside,\tbut there is a high chance that it's a trap!\t\tSometimes there's a rare item inside this treasure chest!\tWhen using certain characters, some rare items appear only\twhen you defeat a rival!\tDon't just stick to your favorite Masters or Servants and try all sorts of characters!\tIt's a long road to collecting everything, but if you catch 'em all, greater rewards might await...",
+      "traduccion": "¡Por algún motivo, a alguien se le cayó comida al suelo!\tLa comida tiene todo tipo de beneficios. Puede darte velocidad o recuperar tus HP o MP.\tPor lo general solo tiene ventajas. ¡Recoge toda la que puedas antes que tus rivales!\t\t¡Esta es la Doki Doki Waku Waku Box!\tPuede que encuentres algo bueno dentro,\t¡pero es muy probable que sea una trampa!\t\t¡A veces hay un objeto raro en este cofre!\tCon ciertos personajes, algunos objetos raros solo aparecen\tcuando derrotas a un rival.\t¡No te limites a tus Masters o Servants favoritos! ¡Prueba distintos personajes!\tTe llevará tiempo reunirlos todos, pero si lo consigues, quizá te esperen recompensas mayores..."
+    },
+    {
+      "linea": 2362,
+      "columna": "string",
+      "id": "292005",
+      "original": "That's it. All you need to do is run towards the goal!\tI wish you all the best of luck!!!",
+      "traduccion": "Eso es todo. ¡Solo tienes que correr hacia la meta!\t¡¡¡Les deseo mucha suerte!!!"
+    },
+    {
+      "linea": 2363,
+      "columna": "string",
+      "id": "292006",
+      "original": "Tutorial: Basic Controls",
+      "traduccion": "Tutorial: Controles básicos"
+    },
+    {
+      "linea": 2364,
+      "columna": "string",
+      "id": "292007",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 2365,
+      "columna": "string",
+      "id": "292008",
+      "original": "Previous Page",
+      "traduccion": "Página anterior"
+    },
+    {
+      "linea": 2366,
+      "columna": "string",
+      "id": "292009",
+      "original": "Next Page",
+      "traduccion": "Página siguiente"
+    },
+    {
+      "linea": 2367,
+      "columna": "string",
+      "id": "292010",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 2368,
+      "columna": "string",
+      "id": "292011",
+      "original": "Previous Page",
+      "traduccion": "Página anterior"
+    },
+    {
+      "linea": 2369,
+      "columna": "string",
+      "id": "292012",
+      "original": "Next Page",
+      "traduccion": "Página siguiente"
+    },
+    {
+      "linea": 2370,
+      "columna": "string",
+      "id": "292013",
+      "original": "Tap: Move\tY Button: Noble Phantasm\tThat's pretty much it. It's easy to control even for beginners!\t\tJust tap where you want to go!\tKeep moving towards the goal!\t\tTap!\t\tBattles may start when Servants come in contact with one another! Mash to beat them up!",
+      "traduccion": "Toque: moverse\tBotón Y: Noble Phantasm\tEso es casi todo. ¡Hasta un principiante puede jugar!\t\t¡Toca adonde quieras ir!\t¡Sigue hacia la meta!\t\t¡Toca!\t\t¡Si dos Servants se tocan, pueden entrar en combate! ¡Pulsa sin parar para vencerlos!"
+    },
+    {
+      "linea": 2371,
+      "columna": "string",
+      "id": "292014",
+      "original": "Tap: Move\tRight Click: Noble Phantasm\tThat's pretty much it. It's easy to control even for beginners!\t\tJust tap where you want to go!\tKeep moving towards the goal!\t\tTap!\t\tBattles may start when Servants come in contact with one another! Mash to beat them up!",
+      "traduccion": "Toque: moverse\tClic derecho: Noble Phantasm\tEso es casi todo. ¡Hasta un principiante puede jugar!\t\t¡Toca adonde quieras ir!\t¡Sigue hacia la meta!\t\t¡Toca!\t\t¡Si dos Servants se tocan, pueden entrar en combate! ¡Pulsa sin parar para vencerlos!"
+    },
+    {
+      "linea": 2372,
+      "columna": "string",
+      "id": "293001",
+      "original": "Dodge the artillery strikes and head for the goal!\tWatch out for the maids' superweapons and interference from your rivals!\t\tTo control, tap again to move!\tUse your exquisite skills to dodge the raining cannonballs!",
+      "traduccion": "¡Esquiva los disparos de artillería y ve hacia la meta!\t¡Cuidado con las armas de las sirvientas y las molestias de tus rivales!\t\tPara moverte, ¡vuelve a tocar!\t¡Demuestra tu gran destreza esquivando la lluvia de balas de cañón!"
+    },
+    {
+      "linea": 2373,
+      "columna": "string",
+      "id": "293002",
+      "original": "In this stage, you can use defeated rivals as shields!\tDefeat the handy opponents one after another and use them to your advantage!\tBut remember that you're giving your rivals a lift when you carry them, too!",
+      "traduccion": "¡En esta etapa puedes usar a los rivales derrotados como escudos!\t¡Derrota a los que tengas a mano y aprovéchalos!\t¡Pero recuerda que, si cargas a tus rivales, también los llevas más lejos!"
+    },
+    {
+      "linea": 2374,
+      "columna": "string",
+      "id": "293003",
+      "original": "A mysterious Goldy King of Heroes will attack you near the goal!\tIt's pretty tough since the maids are chasing you, too!\tIt's hard to ignore their intense attacks,\tand you can't defeat them with normal attacks!\t\tHe who fights and runs away, lives to fight another day!\tSlip past them while your rivals are getting beat up,\tor make good use of Invulnerability or Speed Up items!",
+      "traduccion": "¡Un misterioso King of Heroes dorado te atacará cerca de la meta!\t¡Y cuesta bastante porque las sirvientas también te persiguen!\tSus ataques son demasiado fuertes para ignorarlos\t¡y no puedes vencerlos con ataques normales!\t\t¡Quien pelea y huye, vive para luchar otro día!\tEscabúllete mientras golpean a tus rivales\to aprovecha los objetos de invulnerabilidad o aumento de velocidad."
+    },
+    {
+      "linea": 2375,
+      "columna": "string",
+      "id": "293004",
+      "original": "The strongest enemies in this stage are the maids!\tUse feints while you run so you don't get captured!\t\tThat's it. I wish you all the best of luck!!!",
+      "traduccion": "¡Las sirvientas son las enemigas más fuertes de esta etapa!\t¡Haz fintas al correr para que no te atrapen!\t\tEso es todo. ¡¡¡Les deseo mucha suerte!!!"
+    },
+    {
+      "linea": 2376,
+      "columna": "string",
+      "id": "293005",
+      "original": "Tutorial: Sella-Liz Strait",
+      "traduccion": "Tutorial: Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2377,
+      "columna": "string",
+      "id": "294001",
+      "original": "At last, we're in Illya's Castle!\tBeat Illya riding the BerSer-CAR!\t\tIn this stage, you need to set grudges aside and cooperate with your rivals!\tAim to get close when Illya stops moving and deal damage!\tAgain, the BerSer-CAR is the target for all Noble Phantasms!\tDon't hesitate to use them!",
+      "traduccion": "¡Por fin llegamos al Castillo de Illya!\t¡Derrota a Illya al volante del BerSer-CAR!\t\t¡En esta etapa tendrás que dejar atrás los rencores y cooperar con tus rivales!\t¡Acércate para hacer daño cuando Illya se detenga!\tEn esta ocasión, ¡todos los Noble Phantasms tienen al BerSer-CAR como blanco!\t¡No dudes en usarlos!"
+    },
+    {
+      "linea": 2378,
+      "columna": "string",
+      "id": "294002",
+      "original": "The BerSer-CAR's strength is unmatched!\tBut if you're elite enough to get this far, I have confidence you can win!\t\tI wish you all the best of luck!!!",
+      "traduccion": "¡La fuerza del BerSer-CAR no tiene igual!\tPero si tienes la habilidad para llegar hasta aquí, ¡confío en que puedes ganar!\t\t¡¡¡Les deseo mucha suerte!!!"
+    },
+    {
+      "linea": 2379,
+      "columna": "string",
+      "id": "294003",
+      "original": "Tutorial: Die Lorelei",
+      "traduccion": "Tutorial: Die Lorelei"
+    },
+    {
+      "linea": 2380,
+      "columna": "string",
+      "id": "295001",
+      "original": "Stepping stones that you can move to are marked with \"JUMP\"!\tTap on the stepping stone to jump onto it!\t\tServants will fight if they jump on the same stone!\tTap repeatedly to push them into the lake!\t\tGet across the stepping stones\tand head for the goal!\tThere are stones that sink or explode,\tso be careful!",
+      "traduccion": "¡Las piedras a las que puedes saltar llevan la indicación \"SALTAR\"!\t¡Toca la piedra para saltar sobre ella!\t\t¡Los Servants pelearán si saltan a la misma piedra!\t¡Toca repetidamente para empujarlos al lago!\t\tCruza saltando de piedra en piedra\t¡y llega a la meta!\tAlgunas piedras se hunden o explotan,\t¡así que ten cuidado!"
+    },
+    {
+      "linea": 2381,
+      "columna": "string",
+      "id": "295002",
+      "original": "You can use drowning Servants as a foothold!\tNo mercy! Use whatever you can!\t\tExploding stepping stones are considerately\tindicated by a danger mark!\tLook for a detour around them!\t\tWatch out for mysterious enemies hiding in the lake!\tThey might not be that dangerous as long as you keep an eye out for the tentacles!",
+      "traduccion": "¡Puedes pisar a los Servants que se hunden para impulsarte!\t¡Sin piedad! ¡Usa lo que tengas a mano!\t\tPor suerte, las piedras que explotan\tllevan una señal de peligro.\t¡Busca otro camino para rodearlas!\t\t¡Cuidado con los enemigos misteriosos que se esconden en el lago!\tQuizá no sean tan peligrosos si estás pendiente de los tentáculos."
+    },
+    {
+      "linea": 2382,
+      "columna": "string",
+      "id": "295003",
+      "original": "The trick to this stage is to keep moving without overthinking it!\tThat's it. I wish you all the best of luck!!!",
+      "traduccion": "¡El truco de esta etapa es no darle tantas vueltas y seguir avanzando!\tEso es todo. ¡¡¡Les deseo mucha suerte!!!"
+    },
+    {
+      "linea": 2383,
+      "columna": "string",
+      "id": "295004",
+      "original": "Tutorial: Ryudou Pond",
+      "traduccion": "Tutorial: Estanque Ryudou"
+    },
+    {
+      "linea": 2384,
+      "columna": "string",
+      "id": "300002",
+      "original": "Tiger&Shorts Mode",
+      "traduccion": "Modo Tiger&Shorts"
+    },
+    {
+      "linea": 2385,
+      "columna": "string",
+      "id": "300003",
+      "original": "Tutorial",
+      "traduccion": "Tutorial"
+    },
+    {
+      "linea": 2386,
+      "columna": "string",
+      "id": "300004",
+      "original": "Normal Mode",
+      "traduccion": "Modo normal"
+    },
+    {
+      "linea": 2387,
+      "columna": "string",
+      "id": "300005",
+      "original": "Free Battle",
+      "traduccion": "Combate libre"
+    },
+    {
+      "linea": 2388,
+      "columna": "string",
+      "id": "300006",
+      "original": "Rules",
+      "traduccion": "Reglas"
+    },
+    {
+      "linea": 2389,
+      "columna": "string",
+      "id": "300007",
+      "original": "End",
+      "traduccion": "Salir"
+    },
+    {
+      "linea": 2390,
+      "columna": "string",
+      "id": "300008",
+      "original": "Options",
+      "traduccion": "Opciones"
+    },
+    {
+      "linea": 2391,
+      "columna": "string",
+      "id": "301003",
+      "original": "Choosing a Dealer",
+      "traduccion": "Elección de quién reparte"
+    },
+    {
+      "linea": 2392,
+      "columna": "string",
+      "id": "301004",
+      "original": "Select a card.\tThe player with the earliest month is the dealer.",
+      "traduccion": "Elige una carta.\tReparte quien saque la carta del mes más temprano."
+    },
+    {
+      "linea": 2395,
+      "columna": "string",
+      "id": "301007",
+      "original": "Doubled during Koi-Koi",
+      "traduccion": "Se duplica durante el Koi-Koi"
+    }
+  ]
+}

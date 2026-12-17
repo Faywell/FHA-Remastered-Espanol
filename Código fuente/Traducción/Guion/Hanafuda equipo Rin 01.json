@@ -1,0 +1,105 @@
+{
+  "sha256_origen": "76521a87cb99f6401cc9ca6dc7ae4c331fe7595ed430e89b551152f3f3902b85",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7h818nu9873p10v5rg6vpehve7.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42457",
+      "original": "\"Got a sec, Archer?[lr]",
+      "traduccion": "\"¿Tienes un momento, Archer?[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42458",
+      "original": "I'm about to head out.\"",
+      "traduccion": "Estoy por salir.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42459",
+      "original": "\"I can spare a moment. What's the letter for?\"",
+      "traduccion": "\"Tengo un momento. ¿Para qué es esa carta?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42460",
+      "original": "\"Hehehe. The reason I'm going. [l][hffacechg chara=凛 face=喜 layer=0 time=200][hfpop layer=0][say storage=HRIN1_RIN_0040 _name=凛]My efforts are finally bearing fruit.\"",
+      "traduccion": "\"Je, je, je. Es el motivo por el que voy. [l][hffacechg chara=凛 face=喜 layer=0 time=200][hfpop layer=0][say storage=HRIN1_RIN_0040 _name=凛]Mis esfuerzos por fin están dando frutos.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42461",
+      "original": "\"...An onsen that raises Luck?[lr]",
+      "traduccion": "\"...¿Un onsen que aumenta la suerte?[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42462",
+      "original": "Even if it does exist, will it really work?\"",
+      "traduccion": "Aunque exista, ¿de verdad funcionará?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42463",
+      "original": "\"Totally. It's guaranteed by the Mage's Association.\"",
+      "traduccion": "\"Por supuesto. La Asociación de Magos lo garantiza.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42464",
+      "original": "\"The report does come from the Association... But what's the hurry?\"",
+      "traduccion": "\"El informe sí viene de la Asociación... Pero ¿qué prisa tienes?\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42465",
+      "original": "\"There's a recharge time. Once it raises the stat enough, it just turns back into a normal bath again until it's recharged.\"",
+      "traduccion": "\"Tarda en recargarse. Una vez que aumenta el atributo lo suficiente, vuelve a ser un baño normal hasta que se recarga.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42466",
+      "original": "\"...Hm. Well, I won't stop you.\"",
+      "traduccion": "\"...Mmm. Bueno, no te voy a detener.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42467",
+      "original": "\"I don't like the way you said that...\"",
+      "traduccion": "\"No me gusta cómo lo dijiste...\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42468",
+      "original": "\"Don't mind me. Shouldn't you hurry, then? Someone else might use it if you're late.\"",
+      "traduccion": "\"No me hagas caso. ¿No deberías darte prisa? Si te tardas, quizá se te adelante alguien.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42469",
+      "original": "\"This town is full of ears.\"",
+      "traduccion": "\"En esta ciudad las paredes tienen oídos.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42470",
+      "original": "\"Yeah. [l][hffacechg chara=凛 face=喜 layer=0 time=200][hfchance layer=0][say storage=HRIN1_RIN_0100 _name=凛]Let's hurry, Archer. You can handle security.\"",
+      "traduccion": "\"Sí. [l][hffacechg chara=凛 face=喜 layer=0 time=200][hfchance layer=0][say storage=HRIN1_RIN_0100 _name=凛]Apresurémonos, Archer. Tú puedes encargarte de la seguridad.\""
+    }
+  ]
+}

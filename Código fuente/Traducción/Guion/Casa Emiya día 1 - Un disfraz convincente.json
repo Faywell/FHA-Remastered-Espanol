@@ -1,0 +1,301 @@
+{
+  "sha256_origen": "d3fcf3a695a2441d4d3d3ff8d515fe1f06a58587d3b8afbcdfd38572983d21f5",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/36pfpl28n034nv1h9ip8rjhueq.epk",
+  "entradas": [
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "1869",
+      "original": "\"That's gotta be a lie.\"[lr]",
+      "traduccion": "\"Seguro que eso es mentira\".[lr]"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "1870",
+      "original": "\"Nn!?\"",
+      "traduccion": "\"¡¿Mmm?!\""
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "1871",
+      "original": "\"I mean, Saber, you've always worn that.\"[lr]",
+      "traduccion": "\"A ver, Saber, si siempre te pones eso\".[lr]"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "1872",
+      "original": "...What?",
+      "traduccion": "...¿Qué?"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "1873",
+      "original": "\"W-when did I wear this in front of you...?\"[lr]",
+      "traduccion": "\"¿C-cuándo me viste con esto puesto...?\"[lr]"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "1874",
+      "original": "\"When you watch historical dramas at lunch, or when you're playing video games.[lr]",
+      "traduccion": "\"Cuando ves series históricas al mediodía o cuando juegas videojuegos.[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "1875",
+      "original": "[chgfg storage=藤04a(中) time=300]It's like your competition clothes you put on when you get really into something.\"",
+      "traduccion": "[chgfg storage=藤04a(中) time=300]Es como tu uniforme de competición. Te lo pones cuando algo te entusiasma mucho\"."
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "1876",
+      "original": "So, um...[lr]",
+      "traduccion": "O sea, eh...[lr]"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "1877",
+      "original": "Saber's been getting carried away and transforming without even realizing it...",
+      "traduccion": "Saber se ha dejado llevar y se ha transformado sin darse cuenta..."
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "1878",
+      "original": "\"Yeah. And I think it looks good on you.[lr]",
+      "traduccion": "\"Sí. Y creo que te queda bien.[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "1879",
+      "original": "But girls need to look cute, too.[lr]",
+      "traduccion": "Pero una chica también tiene que verse linda.[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "1880",
+      "original": "[chgfg textoff=0 storage=藤10a(中) time=300]You went to the trouble of buying a swimsuit, after all.\"[lr]",
+      "traduccion": "[chgfg textoff=0 storage=藤10a(中) time=300]Al fin y al cabo, te tomaste la molestia de comprar un traje de baño\".[lr]"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "1881",
+      "original": "\"...Yes.\"",
+      "traduccion": "\"...Sí\"."
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "1882",
+      "original": "\"Make sure you keep her company when the time comes, Shirou.[lr]",
+      "traduccion": "\"Asegúrate de acompañarla cuando llegue el momento, Shirou.[lr]"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "1883",
+      "original": "Even Saber would be bothered if you're [font italic=true]too[font italic=false] much of a late bloomer.\"[lr]",
+      "traduccion": "Hasta Saber se molestaría si tardaras [font italic=true]demasiado[font italic=false] en madurar\".[lr]"
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "1884",
+      "original": "\"...Yes, ma'am.\"",
+      "traduccion": "\"...Sí, señora\"."
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "1885",
+      "original": "Saber and I get lectured together.[lr]",
+      "traduccion": "Saber y yo recibimos un sermón por igual.[lr]"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "1886",
+      "original": "Anyway, we escaped disaster and avoided a misunderstanding...by covering it up with an even stranger one.",
+      "traduccion": "En fin, esquivamos el desastre y evitamos un malentendido... tapándolo con otro todavía más raro."
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "1887",
+      "original": "\"Nowww, I beat Saber at something for once, and I'm in a good mood.[lr]",
+      "traduccion": "\"Bueeeno, por una vez le gané a Saber en algo y estoy de buen humor.[lr]"
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "1888",
+      "original": "[chgfg textoff=0 storage=藤06a(中) time=300]Ah, Shirou, I'm taking the tea and chocolates!\"[lr]",
+      "traduccion": "[chgfg textoff=0 storage=藤06a(中) time=300]¡Ah, Shirou, me llevo el té y los chocolates!\"[lr]"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "1889",
+      "original": "\"...Sure.\"",
+      "traduccion": "\"...Claro\"."
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "1890",
+      "original": "Fuji-nee cheerfully grabs a teacup.[lr]",
+      "traduccion": "Fuji-nee toma una taza de té, encantada.[lr]"
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "1891",
+      "original": "All we can do is watch as she makes off with all the chocolate truffles.",
+      "traduccion": "Solo podemos mirar mientras se lleva todas las trufas de chocolate."
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "1892",
+      "original": "\"Hmm, cosplay, huh... I wonder if it's also trending in this house...\"[lr]",
+      "traduccion": "\"Mmm, cosplay, ¿eh...? Me pregunto si también se está poniendo de moda en esta casa...\"[lr]"
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "1894",
+      "original": "\"Sometimes I see Sakura wearing black pajamas with red stripes, and Rider has that tight purple one-piece.[lr]",
+      "traduccion": "\"A veces veo a Sakura con un pijama negro de rayas rojas, y Rider tiene ese traje morado ajustado de una pieza.[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "1895",
+      "original": "[chgfg textoff=0 storage=藤08d(遠) time=300]Maybe I should come up with something too... What would look good... Maybe that masked character...\"",
+      "traduccion": "[chgfg textoff=0 storage=藤08d(遠) time=300]Quizá debería pensar en algo para mí... ¿Qué me quedaría bien...? Tal vez ese personaje enmascarado...\""
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "1896",
+      "original": "\"...Shirou.\"[lr]",
+      "traduccion": "\"...Shirou\".[lr]"
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "1897",
+      "original": "\"Ahh... It's like a tic, right? It can't be helped.\"[lr]",
+      "traduccion": "\"Ah... Es como un tic, ¿no? No se puede evitar\".[lr]"
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "1898",
+      "original": "\"Yes, I'll be careful from now on...\"",
+      "traduccion": "\"Sí, tendré cuidado de ahora en adelante...\""
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "1899",
+      "original": "\"Don't beat yourself up about it.[lr]",
+      "traduccion": "\"No te castigues por eso.[lr]"
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "1900",
+      "original": "Oh right, so about that swimsuit...\"[lr]",
+      "traduccion": "Ah, sí, sobre ese traje de baño...\"[lr]"
+    },
+    {
+      "linea": 224,
+      "columna": "text",
+      "id": "1901",
+      "original": "\"Yes.\"[lr]",
+      "traduccion": "\"Sí\".[lr]"
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "1902",
+      "original": "\"There's a more appropriate place to show me than here, right?[lr]",
+      "traduccion": "\"Debe de haber un sitio más apropiado para que me lo enseñes, ¿no?[lr]"
+    },
+    {
+      "linea": 226,
+      "columna": "text",
+      "id": "1903",
+      "original": "Want to go to the pool in Shinto next time?\"",
+      "traduccion": "¿Quieres que vayamos a la piscina de Shinto la próxima vez?\""
+    },
+    {
+      "linea": 228,
+      "columna": "text",
+      "id": "1905",
+      "original": "This isn't really like me.[lr]",
+      "traduccion": "Esto no es propio de mí.[lr]"
+    },
+    {
+      "linea": 229,
+      "columna": "text",
+      "id": "1906",
+      "original": "I blurt it out, and then scratch my cheek after the fact.",
+      "traduccion": "Lo suelto sin pensar y luego me rasco la mejilla."
+    },
+    {
+      "linea": 230,
+      "columna": "text",
+      "id": "1907",
+      "original": "\"Well, uh, I heard there was a new pool in Shinto, so...\"[lr]",
+      "traduccion": "\"Eh, bueno, oí que abrieron una piscina nueva en Shinto, así que...\"[lr]"
+    },
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "1908",
+      "original": "It's quiet for a moment.[lr]",
+      "traduccion": "Se hace un breve silencio.[lr]"
+    },
+    {
+      "linea": 232,
+      "columna": "text",
+      "id": "1909",
+      "original": "Saber inhales slightly.",
+      "traduccion": "Saber toma un poco de aire."
+    },
+    {
+      "linea": 233,
+      "columna": "text",
+      "id": "1910",
+      "original": "\"Yes. I'd be happy to accompany you.\"[lr]",
+      "traduccion": "\"Sí. Me encantaría acompañarte\".[lr]"
+    },
+    {
+      "linea": 234,
+      "columna": "text",
+      "id": "1911",
+      "original": "And just like that, she accepts my invitation.",
+      "traduccion": "Y así, sin más, acepta mi invitación."
+    },
+    {
+      "linea": 235,
+      "columna": "text",
+      "id": "901800",
+      "original": "\"What are you doing in the closet with a raincoat on?\"[r]",
+      "traduccion": "\"¿Qué haces en el armario con un impermeable puesto?\"[r]"
+    }
+  ]
+}

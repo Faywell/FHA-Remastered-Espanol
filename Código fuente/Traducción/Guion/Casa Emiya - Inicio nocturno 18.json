@@ -1,0 +1,63 @@
+{
+  "sha256_origen": "9a2c1ad1905b6ac3f583241eaf54151c5b80edd7e88778f0b8f4994a2d06da29",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1lmfcq3005ok4n9kr357b50v2k.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "31099",
+      "original": "\"Oh, right. The training camp starts tomorrow!\"[lr]",
+      "traduccion": "\"Ah, cierto. ¡Mañana empieza el campamento de entrenamiento!\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "31100",
+      "original": "I jump out of bed.[lr]",
+      "traduccion": "Salto de la cama.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "31101",
+      "original": "The plans were made on short notice, but since I was there for the whole conversation, I can't just skip out now.",
+      "traduccion": "Todo se organizó a última hora, pero como estuve presente durante toda la conversación, ahora no puedo faltar."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "31102",
+      "original": "\"I need to get ready, fast.[lr]",
+      "traduccion": "\"Tengo que prepararme rápido.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "31103",
+      "original": "Um, first, two days of clothes...\"[lr]",
+      "traduccion": "A ver, primero, ropa para dos días...\".[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "31104",
+      "original": "I hurriedly pack my bags.[lr]",
+      "traduccion": "Hago el equipaje a toda prisa.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "31105",
+      "original": "The night passes in a flash.[lr]",
+      "traduccion": "La noche pasa en un abrir y cerrar de ojos.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "31106",
+      "original": "Once the sun rises, something I've waited impatiently for will come.",
+      "traduccion": "Cuando salga el sol, por fin llegará algo que he esperado con impaciencia."
+    }
+  ]
+}

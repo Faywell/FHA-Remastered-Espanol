@@ -1,0 +1,483 @@
+{
+  "sha256_origen": "37418721d7541c293d59575d6be68325d2540453978837abd8fa62803fc45382",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2n9mnjcc2ivubn8att4mp8ed0u.epk",
+  "entradas": [
+    {
+      "linea": 292,
+      "columna": "text",
+      "id": "290",
+      "original": "So what, you want me to make it up to you by cleaning the whole place by myself tomorrow?\"",
+      "traduccion": "Entonces, ¿quieres que lo compense y limpie yo sola todo el lugar mañana?\""
+    },
+    {
+      "linea": 293,
+      "columna": "text",
+      "id": "291",
+      "original": "\"What's going on?\"[lr]",
+      "traduccion": "\"¿Qué pasa?\"[lr]"
+    },
+    {
+      "linea": 294,
+      "columna": "text",
+      "id": "292",
+      "original": "\"Ah...morning.\"[lr]",
+      "traduccion": "\"Ah... Buenos días\".[lr]"
+    },
+    {
+      "linea": 295,
+      "columna": "text",
+      "id": "293",
+      "original": "Tohsaka greets me and shrugs.[lr]",
+      "traduccion": "Tohsaka me saluda y se encoge de hombros.[lr]"
+    },
+    {
+      "linea": 296,
+      "columna": "text",
+      "id": "294",
+      "original": "She doesn't look like she overslept. I wonder how Makidera will deal with this.[lr]",
+      "traduccion": "No parece que se le hayan pegado las sábanas. Me pregunto cómo reaccionará Makidera a esto.[lr]"
+    },
+    {
+      "linea": 297,
+      "columna": "text",
+      "id": "295",
+      "original": "Makidera responds to my intervention in an unexpected way.",
+      "traduccion": "Makidera responde a mi intervención de una forma inesperada."
+    },
+    {
+      "linea": 298,
+      "columna": "text",
+      "id": "296",
+      "original": "\"Nah, I don't care enough to make you clean or anything.\"[lr]",
+      "traduccion": "\"No, tampoco me importa tanto como para ponerte a limpiar\".[lr]"
+    },
+    {
+      "linea": 299,
+      "columna": "text",
+      "id": "297",
+      "original": "\"Eh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 300,
+      "columna": "text",
+      "id": "298",
+      "original": "\"You sure sound like you care, Maki.\"[lr]",
+      "traduccion": "\"Pues sí que parece que te importa, Maki\".[lr]"
+    },
+    {
+      "linea": 301,
+      "columna": "text",
+      "id": "299",
+      "original": "\"Yes, ma'am.\"[lr]",
+      "traduccion": "\"Sí, señora\".[lr]"
+    },
+    {
+      "linea": 302,
+      "columna": "text",
+      "id": "300",
+      "original": "\"If you're not mad that I'm late, then what's the issue?\"[lr]",
+      "traduccion": "\"Si no estás enojada porque llegué tarde, ¿cuál es el problema?\"[lr]"
+    },
+    {
+      "linea": 303,
+      "columna": "text",
+      "id": "301",
+      "original": "Makidera, temporarily cowed by Saegusa, instantly explodes.[lr]",
+      "traduccion": "Makidera, que Saegusa había amansado por un momento, explota de inmediato.[lr]"
+    },
+    {
+      "linea": 304,
+      "columna": "text",
+      "id": "302",
+      "original": "\"Whoa whoa whoa! You still don't know?\"[lr]",
+      "traduccion": "\"¡Oye, oye, oye! ¿Todavía no lo sabes?\"[lr]"
+    },
+    {
+      "linea": 305,
+      "columna": "text",
+      "id": "303",
+      "original": "\"Keep it down, Makino-G.\"",
+      "traduccion": "\"Baja la voz, Makino-G\"."
+    },
+    {
+      "linea": 306,
+      "columna": "text",
+      "id": "304",
+      "original": "\"Rraaaagh! Who wouldn't be pissed off!?\"[lr]",
+      "traduccion": "\"¡Graaah! ¿¡Quién no se iba a enojar!?\"[lr]"
+    },
+    {
+      "linea": 307,
+      "columna": "text",
+      "id": "305",
+      "original": "Makidera gesticulates with her rolled-up copy of the fax, [fadein time=100 storage=white textoff=0][rep textoff=0 fliplr=0 tops=71,58,44,38 storages=由紀香私服01d(中),氷室私服01d(中),凛私服03f(中),蒔寺私服02b(中) time=200 flipud=0 lefts=-34,320,393,30 bg=o柳洞寺_裏(秋)-(昼) indexes=1000,2000,3000,4000][shock vmax=30 time=500 count=5]clapping it with her hand. That must be the script.[lr]",
+      "traduccion": "Makidera gesticula con su copia del fax hecha un rollo [fadein time=100 storage=white textoff=0][rep textoff=0 fliplr=0 tops=71,58,44,38 storages=由紀香私服01d(中),氷室私服01d(中),凛私服03f(中),蒔寺私服02b(中) time=200 flipud=0 lefts=-34,320,393,30 bg=o柳洞寺_裏(秋)-(昼) indexes=1000,2000,3000,4000][shock vmax=30 time=500 count=5]y se la golpea contra la palma. Debe de ser el guion.[lr]"
+    },
+    {
+      "linea": 308,
+      "columna": "text",
+      "id": "306",
+      "original": "\"Look at [font italic=true]this![font italic=false] [wvl][lquake vmax=5 hmax=5 storage=蒔寺私服パンチ02a(中)]What's the big idea, giving me the Monkey role!?[wvl canskip=0 time=800][stoplquake layer=all][wait canskip=0 time=400][se storage=se106.wav][shock vmax=30 time=500 count=5] HUH!?\"[lr]",
+      "traduccion": "\"¡Mira [font italic=true]esto![font italic=false] [wvl][lquake vmax=5 hmax=5 storage=蒔寺私服パンチ02a(中)]¿¡A qué viene eso de darme el papel del Mono!?[wvl canskip=0 time=800][stoplquake layer=all][wait canskip=0 time=400][se storage=se106.wav][shock vmax=30 time=500 count=5] ¿¡Eh!?\"[lr]"
+    },
+    {
+      "linea": 309,
+      "columna": "text",
+      "id": "307",
+      "original": "Monkey? ...Oh, she's mad about the casting.",
+      "traduccion": "¿Mono? ...Ah, está enojada por el reparto."
+    },
+    {
+      "linea": 310,
+      "columna": "text",
+      "id": "308",
+      "original": "\"Oh, that.[lr]",
+      "traduccion": "\"Ah, eso.[lr]"
+    },
+    {
+      "linea": 311,
+      "columna": "text",
+      "id": "309",
+      "original": "Well, Miss Makidera, you look confident in your monkey impressions.\"[lr]",
+      "traduccion": "Bueno, señorita Makidera, se te ve muy segura imitando a un mono\".[lr]"
+    },
+    {
+      "linea": 312,
+      "columna": "text",
+      "id": "310",
+      "original": "\"Yeeeek! What's [font italic=true]that[font italic=false] supposed to mean!?\"[lr]",
+      "traduccion": "\"¡Iiiih! ¿¡[font italic=true]Eso[font italic=false] qué quiere decir!?\"[lr]"
+    },
+    {
+      "linea": 313,
+      "columna": "text",
+      "id": "311",
+      "original": "\"Yup, Okay. You pass.\"[lr]",
+      "traduccion": "\"Sí, muy bien. Estás aprobada\".[lr]"
+    },
+    {
+      "linea": 314,
+      "columna": "text",
+      "id": "312",
+      "original": "\"Wha... [cacheimage storage=蒔寺私服04b(中)][wvl canskip=0 time=400][chgfg time=300 storage=蒔寺私服04b(中) textoff=0]I made it through the first round of auditions without even trying!?\"",
+      "traduccion": "\"Qué... [cacheimage storage=蒔寺私服04b(中)][wvl canskip=0 time=400][chgfg time=300 storage=蒔寺私服04b(中) textoff=0]¿¡Pasé la primera ronda de audiciones sin siquiera intentarlo!?\""
+    },
+    {
+      "linea": 315,
+      "columna": "text",
+      "id": "313",
+      "original": "\"Yeah, I have to admit that you'd be the best for the role. You've got my stamp of approval.\"[lr]",
+      "traduccion": "\"Sí, tengo que admitir que eres la mejor para el papel. Tienes toda mi aprobación\".[lr]"
+    },
+    {
+      "linea": 316,
+      "columna": "text",
+      "id": "314",
+      "original": "\"Ergh. Thanks.[lr]",
+      "traduccion": "\"Uf. Gracias.[lr]"
+    },
+    {
+      "linea": 317,
+      "columna": "text",
+      "id": "315",
+      "original": "...Wait, no. Who d'ya think you are, Tohsaka!?\"[lr]",
+      "traduccion": "...Espera, no. ¿¡Quién te crees que eres, Tohsaka!?\"[lr]"
+    },
+    {
+      "linea": 318,
+      "columna": "text",
+      "id": "316",
+      "original": "\"That's [cacheimage storage=凛私服04c眼鏡(近)][wvl canskip=0 time=400][clfg][fg left=223 index=1000 top=17 storage=凛私服04c眼鏡(近)][dash storage=o柳洞寺_裏(秋)-(昼) page=back textoff=0 mx=-179 opacity=255 layer=all irot=-0.0 cx=626 imag=1.3 time=30 cy=300 mag=1.3 my=0 rot=-0.0 accel=0][transex time=300 textoff=0][font italic=true]Director[font italic=false] Tohsaka to you.\"[lr]",
+      "traduccion": "\"Para ti, [cacheimage storage=凛私服04c眼鏡(近)][wvl canskip=0 time=400][clfg][fg left=223 index=1000 top=17 storage=凛私服04c眼鏡(近)][dash storage=o柳洞寺_裏(秋)-(昼) page=back textoff=0 mx=-179 opacity=255 layer=all irot=-0.0 cx=626 imag=1.3 time=30 cy=300 mag=1.3 my=0 rot=-0.0 accel=0][transex time=300 textoff=0][font italic=true]directora[font italic=false] Tohsaka\".[lr]"
+    },
+    {
+      "linea": 319,
+      "columna": "text",
+      "id": "317",
+      "original": "She smiles. She even put on glasses. Today, she's an absolute aristocrat.",
+      "traduccion": "Sonríe. Hasta se puso gafas. Hoy tiene todo el aire de una aristócrata."
+    },
+    {
+      "linea": 320,
+      "columna": "text",
+      "id": "318",
+      "original": "\"For real!? [wvl canskip=0 time=400]Oh no, we can't win, she's the strongest in the world![lr]",
+      "traduccion": "\"¿¡En serio!? [wvl canskip=0 time=400]¡Ay, no! ¡No podemos ganarle, es la más fuerte del mundo![lr]"
+    },
+    {
+      "linea": 321,
+      "columna": "text",
+      "id": "319",
+      "original": "All it takes is one director's touch to make a script unrecognizable, like turning Godzilla into Devilman!\"[lr]",
+      "traduccion": "¡Con un solo retoque de la directora, el guion queda irreconocible! ¡Es como convertir Godzilla en Devilman!\"[lr]"
+    },
+    {
+      "linea": 322,
+      "columna": "text",
+      "id": "320",
+      "original": "\"Actually, Makidera-senpai?[lr]",
+      "traduccion": "\"En realidad, ¿Makidera-senpai?[lr]"
+    },
+    {
+      "linea": 323,
+      "columna": "text",
+      "id": "321",
+      "original": "We haven't decided who the director will be yet. Though we did ask Tohsaka-senpai to handle the script.\"[lr]",
+      "traduccion": "Todavía no decidimos quién dirigirá. Aunque sí le pedimos a Tohsaka-senpai que se encargara del guion\".[lr]"
+    },
+    {
+      "linea": 324,
+      "columna": "text",
+      "id": "322",
+      "original": "\"Yeah. There might be other candidates for the job.\"",
+      "traduccion": "\"Sí. Podría haber otros candidatos\"."
+    },
+    {
+      "linea": 325,
+      "columna": "text",
+      "id": "323",
+      "original": "\"Really? [wvl canskip=0 time=300]I just assumed I'd be in charge.\"[lr]",
+      "traduccion": "\"¿De verdad? [wvl canskip=0 time=300]Di por hecho que me encargaría yo\".[lr]"
+    },
+    {
+      "linea": 326,
+      "columna": "text",
+      "id": "324",
+      "original": "Tohsaka doesn't miss a beat. Where does she get that confidence?[lr]",
+      "traduccion": "Tohsaka no titubea. ¿De dónde saca tanta seguridad?[lr]"
+    },
+    {
+      "linea": 327,
+      "columna": "text",
+      "id": "325",
+      "original": "\"Um, I'm the Dog. What about you, Kane?\"[lr]",
+      "traduccion": "\"Eh, yo soy el Perro. ¿Y tú, Kane?\"[lr]"
+    },
+    {
+      "linea": 328,
+      "columna": "text",
+      "id": "326",
+      "original": "\"The Pheasant.[lr]",
+      "traduccion": "\"El Faisán.[lr]"
+    },
+    {
+      "linea": 329,
+      "columna": "text",
+      "id": "327",
+      "original": "I have no objections to my casting.[lr]",
+      "traduccion": "No tengo objeciones a mi papel.[lr]"
+    },
+    {
+      "linea": 330,
+      "columna": "text",
+      "id": "328",
+      "original": "But I'm slightly concerned about some unclear plot developments.\"",
+      "traduccion": "Aunque me preocupan un poco algunos giros de la trama que no quedan claros\"."
+    },
+    {
+      "linea": 331,
+      "columna": "text",
+      "id": "329",
+      "original": "Still... Dog, Monkey, and Pheasant only leaves one possibility. Did Tohsaka send a script of [font italic=true]Momotarou[font italic=false] to everyone? Hmm... That feels a little unoriginal for her...",
+      "traduccion": "Aun así... El Perro, el Mono y el Faisán solo pueden significar una cosa. ¿Tohsaka le mandó a todo el mundo un guion de [font italic=true]Momotarou[font italic=false]? Mmm... Parece poco original para ser ella..."
+    },
+    {
+      "linea": 332,
+      "columna": "text",
+      "id": "330",
+      "original": "\"Never mind that. You can't keep arguing out here. If we're done cleaning, we should put away our tools and go back to the hall. You can pick this up there.\"",
+      "traduccion": "\"Olvídense de eso por ahora. No pueden seguir discutiendo aquí. Si acabamos de limpiar, guardemos las herramientas y volvamos a la sala. Allí pueden retomar la discusión\"."
+    },
+    {
+      "linea": 333,
+      "columna": "text",
+      "id": "331",
+      "original": "\"Oh, the other helpers already went on ahead.[lr]",
+      "traduccion": "\"Ah, los otros ayudantes ya se adelantaron.[lr]"
+    },
+    {
+      "linea": 334,
+      "columna": "text",
+      "id": "332",
+      "original": "Ryudou's dealing with them now.\"[lr]",
+      "traduccion": "Ryudou se está encargando de ellos\".[lr]"
+    },
+    {
+      "linea": 335,
+      "columna": "text",
+      "id": "333",
+      "original": "\"Huh? You brought Saber with you?\"[lr]",
+      "traduccion": "\"¿Eh? ¿Trajiste a Saber contigo?\"[lr]"
+    },
+    {
+      "linea": 336,
+      "columna": "text",
+      "id": "334",
+      "original": "My voice comes out happier than I expected.[lr]",
+      "traduccion": "Mi voz suena más contenta de lo que esperaba.[lr]"
+    },
+    {
+      "linea": 337,
+      "columna": "text",
+      "id": "335",
+      "original": "\"Yeah. That too.\"[lr]",
+      "traduccion": "\"Sí. A ella también\".[lr]"
+    },
+    {
+      "linea": 338,
+      "columna": "text",
+      "id": "336",
+      "original": "\"W-what?\"[lr]",
+      "traduccion": "\"¿Q-qué?\"[lr]"
+    },
+    {
+      "linea": 339,
+      "columna": "text",
+      "id": "337",
+      "original": "Tohsaka just snickered. It was a devilish laugh for and by a devil.",
+      "traduccion": "Tohsaka acaba de reírse por lo bajo. Una risa diabólica, de un demonio para otro."
+    },
+    {
+      "linea": 340,
+      "columna": "text",
+      "id": "338",
+      "original": "\"Things are getting interesting, that's all.\"[lr]",
+      "traduccion": "\"Nada, que esto se está poniendo interesante\".[lr]"
+    },
+    {
+      "linea": 341,
+      "columna": "text",
+      "id": "339",
+      "original": "Her wicked aura is growing so much I can almost taste it.[lr]",
+      "traduccion": "Su aura maligna crece tanto que casi puedo saborearla.[lr]"
+    },
+    {
+      "linea": 342,
+      "columna": "text",
+      "id": "340",
+      "original": "...Plural \"helpers\"? \"Things are getting interesting\"?",
+      "traduccion": "...¿«Ayudantes», en plural? ¿«Esto se está poniendo interesante»?"
+    },
+    {
+      "linea": 343,
+      "columna": "text",
+      "id": "341",
+      "original": "\"What the...\"[lr]",
+      "traduccion": "\"Pero qué...\".[lr]"
+    },
+    {
+      "linea": 344,
+      "columna": "text",
+      "id": "342",
+      "original": "I don't know what magic spell she used, but the hall is filled with familiar faces.",
+      "traduccion": "No sé qué hechizo habrá usado, pero en la sala hay un montón de caras conocidas."
+    },
+    {
+      "linea": 345,
+      "columna": "text",
+      "id": "343",
+      "original": "Sakura and I are gaping.[lr]",
+      "traduccion": "Sakura y yo nos quedamos boquiabiertos.[lr]"
+    },
+    {
+      "linea": 346,
+      "columna": "text",
+      "id": "344",
+      "original": "Lancer's with the track & field trio. I watch him jovially greet Mitsuzuri and the others. They seem to have met before.[lr]",
+      "traduccion": "Lancer está con el trío de atletismo. Lo veo saludar de buen humor a Mitsuzuri y a las demás. Parece que ya se conocían.[lr]"
+    },
+    {
+      "linea": 347,
+      "columna": "text",
+      "id": "345",
+      "original": "Not only that, hearing Makidera yell \"hey, it's the Red Guy!\" is throwing me for a loop.",
+      "traduccion": "Y, por si fuera poco, oír a Makidera gritar «¡Oigan, es el de rojo!» me deja descolocado."
+    },
+    {
+      "linea": 348,
+      "columna": "text",
+      "id": "346",
+      "original": "\"Oh. Are you all acquainted already?[lr]",
+      "traduccion": "\"Ah. ¿Ya se conocen todos?[lr]"
+    },
+    {
+      "linea": 349,
+      "columna": "text",
+      "id": "347",
+      "original": "What a surprise. Saves us the trouble of introductions, though.\"[lr]",
+      "traduccion": "Vaya sorpresa. Nos ahorra las presentaciones, en todo caso\".[lr]"
+    },
+    {
+      "linea": 350,
+      "columna": "text",
+      "id": "348",
+      "original": "We hand out copies of the script, and make some half-assed introductions and casting assignments.",
+      "traduccion": "Repartimos copias del guion, hacemos unas presentaciones a medias y nos asignamos los papeles."
+    },
+    {
+      "linea": 351,
+      "columna": "text",
+      "id": "349",
+      "original": "\"...Hrm. I'm not questioning their character, but doesn't having all these outside people defeat the purpose of a school play?\"[lr]",
+      "traduccion": "\"...Mmm. No pongo en duda cómo son, pero ¿no pierde el sentido una obra escolar si participa tanta gente de fuera?\"[lr]"
+    },
+    {
+      "linea": 352,
+      "columna": "text",
+      "id": "350",
+      "original": "\"Isn't this better, though? Without them, we'd each have to play multiple characters, and the main cast is still made up of Homurahara students.[lr]",
+      "traduccion": "\"¿No es mejor así? Sin ellos, cada uno tendría que interpretar a varios personajes. Y los protagonistas siguen siendo alumnos de Homurahara.[lr]"
+    },
+    {
+      "linea": 353,
+      "columna": "text",
+      "id": "351",
+      "original": "If Saber and the others can fill in the minor roles, that'll let us focus more passion on our acting.\"",
+      "traduccion": "Si Saber y los demás hacen los papeles menores, nosotros podremos poner más empeño en actuar\"."
+    },
+    {
+      "linea": 354,
+      "columna": "text",
+      "id": "352",
+      "original": "Mitsuzuri's always liked festivals, so she would be on board with Tohsaka's direction.[lr]",
+      "traduccion": "A Mitsuzuri siempre le gustaron los festivales, así que seguro que está de acuerdo con la dirección de Tohsaka.[lr]"
+    },
+    {
+      "linea": 355,
+      "columna": "text",
+      "id": "353",
+      "original": "\"Huh!? [cacheimage storage=蒔寺私服04c(近),蒔寺私服パンチ02c(近)][wvl canskip=0 time=400]O-okay,[wvl canskip=0 time=400] you're saying...[wvl canskip=0 time=400][chgfg time=300 storage=蒔寺私服04c(近)][wvl canskip=0 time=400][chgfg time=200 storage=蒔寺私服パンチ02c(近) last=蒔寺私服04c(近) textoff=0][shock vmax=20 time=800 count=10]you mean, you want [font italic=true]me[font italic=false] as a main character!?\"",
+      "traduccion": "\"¿¡Eh!? [cacheimage storage=蒔寺私服04c(近),蒔寺私服パンチ02c(近)][wvl canskip=0 time=400]B-bien,[wvl canskip=0 time=400] estás diciendo...[wvl canskip=0 time=400][chgfg time=300 storage=蒔寺私服04c(近)][wvl canskip=0 time=400][chgfg time=200 storage=蒔寺私服パンチ02c(近) last=蒔寺私服04c(近) textoff=0][shock vmax=20 time=800 count=10]¿¡que me quieres [font italic=true]a mí[font italic=false] como protagonista!?\""
+    },
+    {
+      "linea": 356,
+      "columna": "text",
+      "id": "354",
+      "original": "And Makidera, who [font italic=true]loves[font italic=false] festivals, is making a huge fuss about the casting now, of all times.[lr]",
+      "traduccion": "Y Makidera, a quien le [font italic=true]encantan[font italic=false] los festivales, justo ahora arma un alboroto por el reparto.[lr]"
+    },
+    {
+      "linea": 357,
+      "columna": "text",
+      "id": "355",
+      "original": "She's evolved from the Monkey to the lead character. Later, history will remember this as Makidera's Rebellion.",
+      "traduccion": "Ha evolucionado de Mono a protagonista. La historia recordará esto como la Rebelión de Makidera."
+    },
+    {
+      "linea": 358,
+      "columna": "text",
+      "id": "356",
+      "original": "   And so...[lr]",
+      "traduccion": "   Y así...[lr]"
+    },
+    {
+      "linea": 359,
+      "columna": "text",
+      "id": "357",
+      "original": "There was a jostling for play roles, and we all started memorizing the script and rehearsing for the cultural festival play.[lr]",
+      "traduccion": "Después de pelear un poco por los papeles, todos empezamos a memorizar el guion y a ensayar para la obra del festival cultural.[lr]"
+    }
+  ]
+}

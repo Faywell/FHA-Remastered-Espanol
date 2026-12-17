@@ -1,0 +1,567 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4781,
+      "columna": "string",
+      "id": "324295",
+      "original": "That feels great!",
+      "traduccion": "¡Qué bien se siente!"
+    },
+    {
+      "linea": 4782,
+      "columna": "string",
+      "id": "324296",
+      "original": "I'll keep taking more!",
+      "traduccion": "¡Voy a seguir llevándome más!"
+    },
+    {
+      "linea": 4783,
+      "columna": "string",
+      "id": "324297",
+      "original": "Oh? You're quite used to this, Casko.",
+      "traduccion": "¿Ah, sí? Se ve que tienes práctica, Casko."
+    },
+    {
+      "linea": 4784,
+      "columna": "string",
+      "id": "324298",
+      "original": "Why can't I take it!?",
+      "traduccion": "¿¡Por qué no me la puedo llevar!?"
+    },
+    {
+      "linea": 4785,
+      "columna": "string",
+      "id": "324299",
+      "original": "Argh! Next time!",
+      "traduccion": "¡Argh! ¡Para la próxima!"
+    },
+    {
+      "linea": 4786,
+      "columna": "string",
+      "id": "324300",
+      "original": "I am bored!",
+      "traduccion": "¡Me aburro!"
+    },
+    {
+      "linea": 4787,
+      "columna": "string",
+      "id": "324301",
+      "original": "We both took damage.",
+      "traduccion": "Los dos recibimos daño."
+    },
+    {
+      "linea": 4788,
+      "columna": "string",
+      "id": "324302",
+      "original": "Watch my next move!",
+      "traduccion": "¡Mira mi siguiente jugada!"
+    },
+    {
+      "linea": 4789,
+      "columna": "string",
+      "id": "324303",
+      "original": "That was a fine match.",
+      "traduccion": "Fue una buena partida."
+    },
+    {
+      "linea": 4790,
+      "columna": "string",
+      "id": "324304",
+      "original": "That's so sad, isn't it...?",
+      "traduccion": "Qué triste, ¿verdad...?"
+    },
+    {
+      "linea": 4791,
+      "columna": "string",
+      "id": "324305",
+      "original": "A magnificent play!",
+      "traduccion": "¡Una jugada magnífica!"
+    },
+    {
+      "linea": 4792,
+      "columna": "string",
+      "id": "324306",
+      "original": "I won't let that escape!",
+      "traduccion": "¡Esa no se me escapa!"
+    },
+    {
+      "linea": 4793,
+      "columna": "string",
+      "id": "324307",
+      "original": "This is a good card!",
+      "traduccion": "¡Esta es una buena carta!"
+    },
+    {
+      "linea": 4794,
+      "columna": "string",
+      "id": "324308",
+      "original": "Awawa! That's bad!",
+      "traduccion": "¡Ay, ay! ¡Eso está mal!"
+    },
+    {
+      "linea": 4795,
+      "columna": "string",
+      "id": "324309",
+      "original": "I was after that one...",
+      "traduccion": "Esa era la que quería..."
+    },
+    {
+      "linea": 4796,
+      "columna": "string",
+      "id": "324310",
+      "original": "Taking people's belongings...",
+      "traduccion": "Andar tomando lo que no es tuyo..."
+    },
+    {
+      "linea": 4797,
+      "columna": "string",
+      "id": "324311",
+      "original": "How insolent!",
+      "traduccion": "¡Qué insolencia!"
+    },
+    {
+      "linea": 4798,
+      "columna": "string",
+      "id": "324312",
+      "original": "Hmph! I'm not frustrated at all.",
+      "traduccion": "¡Hum! Para nada me frustra."
+    },
+    {
+      "linea": 4799,
+      "columna": "string",
+      "id": "324313",
+      "original": "I'll take it back later!",
+      "traduccion": "¡Ya la recuperaré después!"
+    },
+    {
+      "linea": 4800,
+      "columna": "string",
+      "id": "324314",
+      "original": "I was waiting for that!",
+      "traduccion": "¡Eso estaba esperando!"
+    },
+    {
+      "linea": 4801,
+      "columna": "string",
+      "id": "324315",
+      "original": "Press the advantage, Achao!",
+      "traduccion": "¡Aprovecha la ventaja, Achao!"
+    },
+    {
+      "linea": 4802,
+      "columna": "string",
+      "id": "324316",
+      "original": "That's the trump card I've been waiting for!",
+      "traduccion": "¡Esa es la carta de triunfo que estaba esperando!"
+    },
+    {
+      "linea": 4803,
+      "columna": "string",
+      "id": "324317",
+      "original": "Did my sake get carried away!?",
+      "traduccion": "¿¡Se me fue el sake!?"
+    },
+    {
+      "linea": 4804,
+      "columna": "string",
+      "id": "324318",
+      "original": "So you had it?",
+      "traduccion": "¿Así que la tenías tú?"
+    },
+    {
+      "linea": 4805,
+      "columna": "string",
+      "id": "324319",
+      "original": "I win!",
+      "traduccion": "¡Gané!"
+    },
+    {
+      "linea": 4806,
+      "columna": "string",
+      "id": "324320",
+      "original": "Good work, Archer!",
+      "traduccion": "¡Bien hecho, Archer!"
+    },
+    {
+      "linea": 4807,
+      "columna": "string",
+      "id": "324321",
+      "original": "That's just too much...",
+      "traduccion": "Eso ya es demasiado..."
+    },
+    {
+      "linea": 4808,
+      "columna": "string",
+      "id": "324322",
+      "original": "Shield me, Casko!",
+      "traduccion": "¡Protégeme, Casko!"
+    },
+    {
+      "linea": 4809,
+      "columna": "string",
+      "id": "324323",
+      "original": "I'm not playing for keeps yet!",
+      "traduccion": "¡Todavía no estoy jugando en serio!"
+    },
+    {
+      "linea": 4810,
+      "columna": "string",
+      "id": "324324",
+      "original": "Truly!?",
+      "traduccion": "¿¡De verdad!?"
+    },
+    {
+      "linea": 4811,
+      "columna": "string",
+      "id": "324325",
+      "original": "Come at me! I accept your challenge.",
+      "traduccion": "¡Ven por mí! Acepto tu desafío."
+    },
+    {
+      "linea": 4812,
+      "columna": "string",
+      "id": "324326",
+      "original": "Koi-Koi! I'm still eager to play!",
+      "traduccion": "¡Koi-Koi! ¡Todavía quiero seguir jugando!"
+    },
+    {
+      "linea": 4813,
+      "columna": "string",
+      "id": "324327",
+      "original": "Listen to the thunderous applause! I will show you the pinnacle of art!",
+      "traduccion": "¡Escucha ese aplauso atronador! ¡Te mostraré la cumbre del arte!"
+    },
+    {
+      "linea": 4814,
+      "columna": "string",
+      "id": "324328",
+      "original": "...I don't like being kept waiting.",
+      "traduccion": "...No me gusta que me hagan esperar."
+    },
+    {
+      "linea": 4815,
+      "columna": "string",
+      "id": "324329",
+      "original": "Hurry up. You're being rude!",
+      "traduccion": "Date prisa. ¡Qué falta de modales!"
+    },
+    {
+      "linea": 4816,
+      "columna": "string",
+      "id": "324330",
+      "original": "Are you perhaps asleep?",
+      "traduccion": "¿Acaso te dormiste?"
+    },
+    {
+      "linea": 4817,
+      "columna": "string",
+      "id": "324331",
+      "original": "This is so dull. Draw something for me, Casko.",
+      "traduccion": "Qué aburrimiento. Dibuja algo para mí, Casko."
+    },
+    {
+      "linea": 4818,
+      "columna": "string",
+      "id": "324332",
+      "original": "Umu! I love this splendor!",
+      "traduccion": "¡Umu! ¡Me encanta este esplendor!"
+    },
+    {
+      "linea": 4819,
+      "columna": "string",
+      "id": "324333",
+      "original": "I am having fun!",
+      "traduccion": "¡Me estoy divirtiendo!"
+    },
+    {
+      "linea": 4820,
+      "columna": "string",
+      "id": "324334",
+      "original": "Go ahead and entertain me, mongrel. I will reward you with death.",
+      "traduccion": "Anda, entreténme, mestizo. Te recompensaré con la muerte."
+    },
+    {
+      "linea": 4821,
+      "columna": "string",
+      "id": "324335",
+      "original": "Now, shall we play? Don't bore me, Tokiomi.",
+      "traduccion": "Bien, ¿jugamos? No me aburras, Tokiomi."
+    },
+    {
+      "linea": 4822,
+      "columna": "string",
+      "id": "324336",
+      "original": "What's wrong, Kirei? If you're bored, entertain yourself with their anguish.",
+      "traduccion": "¿Qué pasa, Kirei? Si te aburres, diviértete con su angustia."
+    },
+    {
+      "linea": 4823,
+      "columna": "string",
+      "id": "324337",
+      "original": "Stop concerning yourself with trifles, Tokiomi. Simply enjoy the moment.",
+      "traduccion": "Deja de preocuparte por nimiedades, Tokiomi. Disfruta el momento."
+    },
+    {
+      "linea": 4824,
+      "columna": "string",
+      "id": "324338",
+      "original": "Indeed.",
+      "traduccion": "En efecto."
+    },
+    {
+      "linea": 4825,
+      "columna": "string",
+      "id": "324339",
+      "original": "Very well.",
+      "traduccion": "Muy bien."
+    },
+    {
+      "linea": 4826,
+      "columna": "string",
+      "id": "324340",
+      "original": "This grates on my eyes. Tidy it up.",
+      "traduccion": "Me ofende la vista. Ponlo en orden."
+    },
+    {
+      "linea": 4827,
+      "columna": "string",
+      "id": "324341",
+      "original": "Mine.",
+      "traduccion": "Mía."
+    },
+    {
+      "linea": 4828,
+      "columna": "string",
+      "id": "324342",
+      "original": "Naturally.",
+      "traduccion": "Naturalmente."
+    },
+    {
+      "linea": 4829,
+      "columna": "string",
+      "id": "324343",
+      "original": "Yield it to me.",
+      "traduccion": "Entrégamela."
+    },
+    {
+      "linea": 4830,
+      "columna": "string",
+      "id": "324344",
+      "original": "Don't push your luck.",
+      "traduccion": "No tientes a la suerte."
+    },
+    {
+      "linea": 4831,
+      "columna": "string",
+      "id": "324345",
+      "original": "How unpleasant.",
+      "traduccion": "Qué desagradable."
+    },
+    {
+      "linea": 4832,
+      "columna": "string",
+      "id": "324346",
+      "original": "Hmph.",
+      "traduccion": "Hum."
+    },
+    {
+      "linea": 4833,
+      "columna": "string",
+      "id": "324347",
+      "original": "I'm bored.",
+      "traduccion": "Me aburro."
+    },
+    {
+      "linea": 4834,
+      "columna": "string",
+      "id": "324348",
+      "original": "Now, whose head shall I take...",
+      "traduccion": "Veamos... ¿De quién será la cabeza que me lleve?"
+    },
+    {
+      "linea": 4835,
+      "columna": "string",
+      "id": "324349",
+      "original": "Oh? You're still going?",
+      "traduccion": "¿Ah, sí? ¿Todavía sigues?"
+    },
+    {
+      "linea": 4836,
+      "columna": "string",
+      "id": "324350",
+      "original": "Hmph. How fascinating.",
+      "traduccion": "Hum. Qué fascinante."
+    },
+    {
+      "linea": 4837,
+      "columna": "string",
+      "id": "324351",
+      "original": "I never lament a victory.",
+      "traduccion": "Nunca lamento una victoria."
+    },
+    {
+      "linea": 4838,
+      "columna": "string",
+      "id": "324352",
+      "original": "It can be dull to win all the time.",
+      "traduccion": "Ganar siempre puede resultar aburrido."
+    },
+    {
+      "linea": 4839,
+      "columna": "string",
+      "id": "324353",
+      "original": "Good. Present it to me.",
+      "traduccion": "Bien. Ofrécemela."
+    },
+    {
+      "linea": 4840,
+      "columna": "string",
+      "id": "324354",
+      "original": "Pay your tribute.",
+      "traduccion": "Paga tu tributo."
+    },
+    {
+      "linea": 4841,
+      "columna": "string",
+      "id": "324355",
+      "original": "How impertinent!",
+      "traduccion": "¡Qué impertinencia!"
+    },
+    {
+      "linea": 4842,
+      "columna": "string",
+      "id": "324356",
+      "original": "Taunting me is tantamount to inviting death itself.",
+      "traduccion": "Burlarse de mí equivale a invitar a la muerte."
+    },
+    {
+      "linea": 4843,
+      "columna": "string",
+      "id": "324357",
+      "original": "You trash-eating dog...",
+      "traduccion": "Perro que se alimenta de basura..."
+    },
+    {
+      "linea": 4844,
+      "columna": "string",
+      "id": "324358",
+      "original": "Are you happy, mongrel?",
+      "traduccion": "¿Estás feliz, mestizo?"
+    },
+    {
+      "linea": 4845,
+      "columna": "string",
+      "id": "324359",
+      "original": "Who gave you permission to take that!? Insolent swine!",
+      "traduccion": "¿¡Quién te dio permiso para tomar eso!? ¡Cerdo insolente!"
+    },
+    {
+      "linea": 4846,
+      "columna": "string",
+      "id": "324360",
+      "original": "Splendid.",
+      "traduccion": "Espléndido."
+    },
+    {
+      "linea": 4847,
+      "columna": "string",
+      "id": "324361",
+      "original": "Hmph. I do not mourn its loss.",
+      "traduccion": "Hum. No lamento haberla perdido."
+    },
+    {
+      "linea": 4848,
+      "columna": "string",
+      "id": "324362",
+      "original": "I've made up my mind. I'll kill you myself.",
+      "traduccion": "Ya lo decidí. Te mataré yo mismo."
+    },
+    {
+      "linea": 4849,
+      "columna": "string",
+      "id": "324363",
+      "original": "Oh, I do enjoy that expression.",
+      "traduccion": "Ah, esa expresión sí que me gusta."
+    },
+    {
+      "linea": 4850,
+      "columna": "string",
+      "id": "324364",
+      "original": "Are you enjoying yourself, Kirei?",
+      "traduccion": "¿Te diviertes, Kirei?"
+    },
+    {
+      "linea": 4851,
+      "columna": "string",
+      "id": "324365",
+      "original": "What irritates me is your conceit,\trather than this drivel about winning or losing.\tWe will continue. I will brook no defiance.",
+      "traduccion": "Lo que me irrita es tu vanidad,\tpor encima de esas sandeces sobre ganar o perder.\tContinuaremos. No toleraré que me desafíes."
+    },
+    {
+      "linea": 4852,
+      "columna": "string",
+      "id": "324366",
+      "original": "So you are a bandit who would lay hands upon a king's treasure. Death is your only punishment.",
+      "traduccion": "Así que eres un bandido que osa ponerle la mano encima al tesoro de un rey. La muerte es tu único castigo."
+    },
+    {
+      "linea": 4853,
+      "columna": "string",
+      "id": "324367",
+      "original": "What's wrong? Are you trying to show me a jester's trick?",
+      "traduccion": "¿Qué pasa? ¿Pretendes mostrarme un truco de bufón?"
+    },
+    {
+      "linea": 4854,
+      "columna": "string",
+      "id": "324368",
+      "original": "A king must win in a fittingly royal manner.",
+      "traduccion": "Un rey debe ganar como corresponde a la realeza."
+    },
+    {
+      "linea": 4855,
+      "columna": "string",
+      "id": "324369",
+      "original": "It is only appropriate that a king is as high as the sky itself.",
+      "traduccion": "Es natural que un rey esté tan alto como el cielo mismo."
+    },
+    {
+      "linea": 4856,
+      "columna": "string",
+      "id": "324370",
+      "original": "You still don't understand? There's no escape for you, no matter how hard you struggle.",
+      "traduccion": "¿Todavía no entiendes? Por mucho que luches, no escaparás."
+    },
+    {
+      "linea": 4857,
+      "columna": "string",
+      "id": "324371",
+      "original": "What's wrong? Have you forgotten your duty to amuse me?",
+      "traduccion": "¿Qué sucede? ¿Olvidaste que tu deber es entretenerme?"
+    },
+    {
+      "linea": 4858,
+      "columna": "string",
+      "id": "324372",
+      "original": "Do not test my patience.",
+      "traduccion": "No pongas a prueba mi paciencia."
+    },
+    {
+      "linea": 4859,
+      "columna": "string",
+      "id": "324373",
+      "original": "Perhaps it's about time for me to punish your repeated offenses.",
+      "traduccion": "Quizá ya sea hora de castigarte por todas tus ofensas."
+    },
+    {
+      "linea": 4860,
+      "columna": "string",
+      "id": "324374",
+      "original": "All right, everyone! Here we go!",
+      "traduccion": "¡Bien, todos! ¡Allá vamos!"
+    }
+  ]
+}

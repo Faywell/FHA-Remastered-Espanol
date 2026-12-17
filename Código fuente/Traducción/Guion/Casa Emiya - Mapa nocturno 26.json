@@ -1,0 +1,63 @@
+{
+  "sha256_origen": "f90c4802a7e586a201d470be5b80878dc392cf290627142a6202324d4a32801c",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7gkgs5kqu1v4jq5dt4p7a38unt.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "29323",
+      "original": "I walk to the shed.[lr]",
+      "traduccion": "Voy al cobertizo.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "29324",
+      "original": "There isn't anything I need to fix urgently. I just feel like going there.",
+      "traduccion": "No tengo nada urgente que reparar. Solo me dieron ganas de venir."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "29325",
+      "original": "I sit cross-legged on the usual sheet and look aimlessly around the room.[lr]",
+      "traduccion": "Me siento con las piernas cruzadas sobre la lona de siempre y miro alrededor sin ningún propósito.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "29326",
+      "original": "\".........Okay.\"[lr]",
+      "traduccion": "\".........Bien\".[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "29327",
+      "original": "It's been long enough.[lr]",
+      "traduccion": "Ya pasó bastante tiempo.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "29328",
+      "original": "I can't really think of anything to do, so I'll go back to my room and sleep.",
+      "traduccion": "No se me ocurre nada que hacer, así que regresaré a mi cuarto a dormir."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "29329",
+      "original": "But...[lr]",
+      "traduccion": "Pero...[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "29330",
+      "original": "Why did I come to the shed at night?",
+      "traduccion": "¿Por qué vine al cobertizo en plena noche?"
+    }
+  ]
+}

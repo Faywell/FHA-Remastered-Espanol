@@ -1,0 +1,511 @@
+{
+  "sha256_origen": "82503cd56295022da16e2dfc45d3f3420c784af0e240c38c97f4280d021a8f4d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7tv4jcqdcngs3e99eoqkijtm9p.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "23406",
+      "original": "I awaken from the darkness.[lr]",
+      "traduccion": "Despierto de la oscuridad.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "23407",
+      "original": "The date is October 8th, as always. I'm back at the first day.[lr]",
+      "traduccion": "Hoy es 8 de octubre, como siempre. Estoy de vuelta en el primer día.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "23408",
+      "original": "\"Let's see, my Master...is still asleep.\"",
+      "traduccion": "«A ver, mi Master… sigue dormida»."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "23409",
+      "original": "She's as easy on the eyes as ever, an inviting sight to any man around her. Namely, me.[lr]",
+      "traduccion": "Es tan agradable de ver como siempre. Cualquier hombre que tuviera cerca se quedaría mirándola. Yo, por ejemplo.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "23410",
+      "original": "She looks like a young woman her age while she's asleep. Every time I see her, I want to mess her up.",
+      "traduccion": "Mientras duerme parece una joven de su edad. Cada vez que la veo así, me dan ganas de fastidiarla."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "23411",
+      "original": "She'll only put the armor on once she's awake.[lr]",
+      "traduccion": "No se pondrá la armadura hasta que despierte.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "23412",
+      "original": "Thinking about the ten-year rule I mentioned before, if you subtract ten while she's catching some z's, that would make her a sprightly thirteen-year-old.[lr]",
+      "traduccion": "Si aplico aquello de los diez años que mencioné antes y se los resto mientras duerme, quedaría como una jovencita vivaz de trece años.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "23413",
+      "original": "...[font italic=true]I[font italic=false] would be the weird one for not wanting to play a prank on her right now.[wt canskip=0][stopdash canskip=0][current withback=false][fg textoff=0 left=0 index=3000 top=0 time=100 storage=fd02]",
+      "traduccion": "…El raro sería [font italic=true]yo[font italic=false] si ahora no me dieran ganas de hacerle una broma.[wt canskip=0][stopdash canskip=0][current withback=false][fg textoff=0 left=0 index=3000 top=0 time=100 storage=fd02]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "23414",
+      "original": "\"But, well...\"[lr]",
+      "traduccion": "«Pero, bueno…»[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "23415",
+      "original": "Even I think that wouldn't be appropriate now.[lr]",
+      "traduccion": "Hasta a mí me parece que ahora no sería apropiado.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "23416",
+      "original": "Bazett did well this time.[lr]",
+      "traduccion": "Bazett lo hizo bien esta vez.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "23417",
+      "original": "We used my Noble Phantasm and her Mystic Code to our best advantage to beat Master after Master.[lr]",
+      "traduccion": "Aprovechamos al máximo mi Noble Phantasm y su Mystic Code para derrotar a un Master tras otro.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "23418",
+      "original": "Then, we capped it by taking out Saber, who'd only thrashed us so far despite out best efforts.",
+      "traduccion": "Y culminamos derrotando a Saber, que hasta entonces nos había dado una paliza cada vez, por más que nos esforzáramos."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "23419",
+      "original": "Verg Avesta.[lr]",
+      "traduccion": "Verg Avesta.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "23420",
+      "original": "I used it to deal a (nearly?) fatal wound and pin her down.[lr]",
+      "traduccion": "Lo usé para infligirle una herida ¿casi? mortal y dejarla inmovilizada.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "23421",
+      "original": "The trick was its curse of retaliation...[lr]",
+      "traduccion": "El truco estaba en su maldición de represalia…[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "23422",
+      "original": "A curse that inflicts its wielder's wounds on my attacker.[lr]",
+      "traduccion": "Una maldición que inflige las heridas de quien la usa a quien lo atacó.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "23423",
+      "original": "If I get cut across the shoulder, then my opponent will feel the same pain.[lr]",
+      "traduccion": "Si me hacen un corte en el hombro, mi oponente siente el mismo dolor.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "23424",
+      "original": "If I lose an arm, then they won't be able to feel their arm anymore.",
+      "traduccion": "Si pierdo un brazo, mi oponente deja de sentir el suyo."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "23425",
+      "original": "It's a passive Noble Phantasm, but its biggest strength is that it retaliates [font italic=true]unconditionally[font italic=false].[lr]",
+      "traduccion": "Es un Noble Phantasm pasivo, pero su mayor ventaja es que devuelve el daño [font italic=true]incondicionalmente[font italic=false].[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "23426",
+      "original": "Normally, this kind of counter-curse wouldn't work against a Heroic Spirit with strong defenses against magical energy.[lr]",
+      "traduccion": "Normalmente, una maldición de represalia como esta no funcionaría contra un Heroic Spirit con grandes defensas contra la energía mágica.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "23427",
+      "original": "With resistance as strong as Saber's, it could even backfire.",
+      "traduccion": "Con una resistencia tan fuerte como la de Saber, hasta podría volverse en mi contra."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "23428",
+      "original": "But Verg Avesta can ignore that resistance if the conditions are right.[lr]",
+      "traduccion": "Pero Verg Avesta puede ignorar esa resistencia si se dan las condiciones adecuadas.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "23429",
+      "original": "There are just two conditions: [lr]",
+      "traduccion": "Solo hay dos condiciones: [lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "23430",
+      "original": "it can only be used once against the same opponent,[lr]",
+      "traduccion": "solo puede usarse una vez contra el mismo oponente,[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "23431",
+      "original": "and the curse's caster can't be dead yet.",
+      "traduccion": "y quien lance la maldición aún debe estar con vida."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "23432",
+      "original": "When I explained my Noble Phantasm to Bazett...[lr]",
+      "traduccion": "Cuando le expliqué mi Noble Phantasm a Bazett…[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "23433",
+      "original": "\"You really are specialized at survival. Nobody can kill you, as long as you've got a Noble Phantasm like that.\"[lr]",
+      "traduccion": "«De verdad estás hecho para sobrevivir. Nadie podrá matarte mientras tengas un Noble Phantasm así».[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "23434",
+      "original": "...she got mad at me, for some reason.[lr]",
+      "traduccion": "…se enojó conmigo, por alguna razón.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "23435",
+      "original": "She probably can't tolerate people who play things absolutely safe.",
+      "traduccion": "Supongo que no soporta a quienes nunca se arriesgan."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "23436",
+      "original": "It isn't as convenient as it sounds, though.[lr]",
+      "traduccion": "Aunque no es tan práctico como parece.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "23437",
+      "original": "Verg Avesta doesn't activate automatically. I have to manually time the curse.[lr]",
+      "traduccion": "Verg Avesta no se activa automáticamente. Tengo que elegir el momento exacto para lanzar la maldición.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "23438",
+      "original": "And since it's a spell, someone needs to recite the incantation.[lr]",
+      "traduccion": "Y como es un hechizo, alguien tiene que recitar la fórmula.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "23439",
+      "original": "\"Ah... So, you...can't kill them instantly?\"[lr]",
+      "traduccion": "«Ah… Entonces, tú… ¿no puedes matar a nadie al instante?»[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "23440",
+      "original": "Spot on.[lr]",
+      "traduccion": "En el blanco.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "23441",
+      "original": "The reason is obvious: if the caster dies, then the curse can't be returned.",
+      "traduccion": "El motivo es obvio: si quien lanza el hechizo muere, no puede devolver la maldición."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "23442",
+      "original": "\"...I'm sorry. I jumped to conclusions again.[lr]",
+      "traduccion": "«…Lo siento. Volví a sacar conclusiones apresuradas.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "23443",
+      "original": "Your Noble Phantasm is indeed difficult to use.\"",
+      "traduccion": "En efecto, tu Noble Phantasm es difícil de usar»."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "23444",
+      "original": "Yeah. If I return a light injury, it won't deal much damage to my opponent.[lr]",
+      "traduccion": "Sí. Si devuelvo una herida leve, no le haré mucho daño a mi oponente.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "23445",
+      "original": "On the other hand, if I want to deal heavy damage, I could die as soon as I'm wounded.[lr]",
+      "traduccion": "Pero si quiero causar un daño grave, podría morir en cuanto me hirieran.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "23446",
+      "original": "The balancing act is tough enough, but the real point to keep in mind is that Verg Avesta can't kill my enemy.",
+      "traduccion": "Buscar ese equilibrio ya es bastante difícil, pero lo importante es que Verg Avesta no puede matar a mi enemigo."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "23447",
+      "original": "I can't even take them down with me.[lr]",
+      "traduccion": "Ni siquiera puedo llevármelo conmigo.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "23448",
+      "original": "It can return damage that isn't lethal, but if I die, then nothing happens to my killer.[lr]",
+      "traduccion": "Puede devolver heridas que no sean mortales, pero si muero, no le pasa nada a quien me mató.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "23449",
+      "original": "In order to make the strongest attack I can, I have to take a near-fatal wound, and somehow survive long enough to curse my enemy back. You'd better believe it's a pain in the ass.",
+      "traduccion": "Para atacar con toda la fuerza posible, tengo que recibir una herida casi mortal y sobrevivir de alguna manera el tiempo suficiente para devolverle la maldición al enemigo. Créeme, es un verdadero fastidio."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "23450",
+      "original": "But this time, it was enough.[lr]",
+      "traduccion": "Pero esta vez bastó.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "23451",
+      "original": "All because my Master has a secret weapon that's as destructive as a Noble Phantasm.[lr]",
+      "traduccion": "Todo porque mi Master tiene un arma secreta tan destructiva como un Noble Phantasm.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "23452",
+      "original": "It would probably be wrong to call it an artificial Noble Phantasm.[lr]",
+      "traduccion": "Probablemente sería incorrecto llamarla un Noble Phantasm artificial.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "23453",
+      "original": "It's one of the exceedingly few relics to have survived thousands of years until modern times.[lr]",
+      "traduccion": "Es una de las poquísimas reliquias que han sobrevivido miles de años hasta la época moderna.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "23454",
+      "original": "A Servant's Noble Phantasm is something they had when they were alive, but in the modern era, it's just a lost legend.[lr]",
+      "traduccion": "El Noble Phantasm de un Servant es algo que tuvo en vida, pero en la época moderna no es más que una leyenda perdida.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "23455",
+      "original": "But Bazett[line len=2]the Fraga bloodline, that is[line len=2]has faithfully preserved that blade until the present day.",
+      "traduccion": "Pero Bazett[line len=2]me refiero al linaje de los Fraga[line len=2]ha conservado fielmente esa hoja hasta nuestros días."
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "23456",
+      "original": "Fragarach's main ability is a pure bolt of light, but its ancillary effects are fascinating.[lr]",
+      "traduccion": "La capacidad principal de Fragarach es un rayo de luz pura, pero sus efectos secundarios son fascinantes.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "23457",
+      "original": "It doesn't activate simply by feeding it magical energy; it's an interception Mystic Code, specialized only at counterattacks, which awakens [font italic=true]if and only if[font italic=false] the opponent unleashes their trump card.[lr]",
+      "traduccion": "No se activa con solo imbuirlo de energía mágica. Es un Mystic Code de interceptación, especializado exclusivamente en el contraataque. Despierta [font italic=true]si y solo si[font italic=false] el oponente juega su mejor carta.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "23458",
+      "original": "Once activated, Fragarach will absolutely strike the opponent first.[wm canskip=0]",
+      "traduccion": "Una vez activado, Fragarach acertará al oponente antes que nada, sin excepción.[wm canskip=0]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "23459",
+      "original": "It's an attack that turns back time.[lr]",
+      "traduccion": "Es un ataque que hace retroceder el tiempo.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "23460",
+      "original": "The fact that we defeated Saber proves that it works.",
+      "traduccion": "Que hayamos derrotado a Saber demuestra que funciona."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "23461",
+      "original": "In a clash of Noble Phantasms, nobody can beat Bazett.[lr]",
+      "traduccion": "En un choque de Noble Phantasms, nadie puede vencer a Bazett.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "23462",
+      "original": "Fragarach can't be outmatched by speed or power. The only way to defeat it is by overturning its unique attribute.[lr]",
+      "traduccion": "No se puede superar a Fragarach con velocidad ni con fuerza. La única forma de derrotarlo es contrarrestar su atributo particular.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "23463",
+      "original": "As far as I know...only that guy has such an absurd Noble Phantasm.",
+      "traduccion": "Que yo sepa… solo ese tipo tiene un Noble Phantasm tan absurdo."
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "23464",
+      "original": "To repeat, in a clash of Noble Phantasms, Bazett can punch out gods.[lr]",
+      "traduccion": "Repito: en un choque de Noble Phantasms, Bazett puede tumbar a dioses de un puñetazo.[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "23465",
+      "original": "It makes our battle plan simple enough.[lr]",
+      "traduccion": "Eso simplifica bastante nuestro plan de combate.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "23466",
+      "original": "I set the stage by using my Noble Phantasm to its maximum extent. I drive the enemy Servant into a corner and bait them into using their Noble Phantasm.",
+      "traduccion": "Preparo el terreno aprovechando al máximo mi Noble Phantasm. Acorralo al Servant enemigo y lo incito a usar su Noble Phantasm."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "23467",
+      "original": "Then, Bazett takes the limelight.[lr]",
+      "traduccion": "Después, Bazett se lleva toda la atención.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "23468",
+      "original": "I don't care about Fragarach's activation timing, or the difficulty of engaging its formula.[lr]",
+      "traduccion": "No me importa el momento preciso en que se activa Fragarach, ni lo difícil que sea poner en marcha su fórmula.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "23469",
+      "original": "The pain and challenge of reproducing a mystical blade from the Age of Gods with a modern human body doesn't matter to me.[lr]",
+      "traduccion": "No me importan el dolor ni la dificultad de reproducir con un cuerpo humano moderno una hoja mística de la Age of Gods.[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "23470",
+      "original": "Bazett hasn't let me down even once.[lr]",
+      "traduccion": "Bazett no me ha fallado ni una sola vez.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "23471",
+      "original": "As her partner, I have to give her that.",
+      "traduccion": "Como su compañero, tengo que reconocérselo."
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "23472",
+      "original": "That's how she managed to win against even Saber.[lr]",
+      "traduccion": "Así fue como logró vencer hasta a Saber.[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "23473",
+      "original": "Only the Einzbern Master is left. Bazett's finally gotten the final ticket she's longed for.[lr]",
+      "traduccion": "Solo queda el Master de los Einzbern. Por fin, Bazett consiguió el último boleto que tanto anhelaba.[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "23474",
+      "original": "No, our luck must have been [font italic=true]astronomical[font italic=false] to get an outcome this good.[lr]",
+      "traduccion": "No, debimos de tener una suerte [font italic=true]astronómica[font italic=false] para que nos fuera tan bien.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "23475",
+      "original": "Our chances were one in four thousand, to be blunt.[lr]",
+      "traduccion": "Si vamos al grano, teníamos una posibilidad entre cuatro mil.[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "23476",
+      "original": "About the same odds as randomly picking the right star out of every single pinpoint of light you can see with the naked eye.",
+      "traduccion": "Más o menos las mismas probabilidades que de elegir al azar la estrella correcta entre todos los puntitos de luz que se ven a simple vista."
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "23477",
+      "original": "\"...We'll still have to start over from square one, though.\"[lr]",
+      "traduccion": "«…De todos modos, tendremos que empezar de cero otra vez».[lr]"
+    }
+  ]
+}

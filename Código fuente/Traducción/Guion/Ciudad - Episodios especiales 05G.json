@@ -1,0 +1,553 @@
+{
+  "sha256_origen": "8fd5470e030948e2cbc4770c5f693cb98f4456615a0ac12411db6db479cbe857",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/270pptv5rtedgd0123n96c64aa.epk",
+  "entradas": [
+    {
+      "linea": 441,
+      "columna": "text",
+      "id": "39205",
+      "original": "\"Thank you for waiting for a long time.[lr]",
+      "traduccion": "\"Muchas gracias por esperar tanto.[lr]"
+    },
+    {
+      "linea": 442,
+      "columna": "text",
+      "id": "39206",
+      "original": "We will open Zabuun and we'll have a ton of fun today!\"",
+      "traduccion": "¡Abriremos Zabuun y hoy nos vamos a divertir muchísimo!\""
+    },
+    {
+      "linea": 443,
+      "columna": "text",
+      "id": "39207",
+      "original": "A gun salute is fired to match the opening announcement.[lr]",
+      "traduccion": "Una salva acompaña el anuncio de apertura.[lr]"
+    },
+    {
+      "linea": 444,
+      "columna": "text",
+      "id": "39208",
+      "original": "The everlasting summer merrymaking that started on a whim has begun.",
+      "traduccion": "Así comienza la fiesta de un verano interminable, nacida de un capricho."
+    },
+    {
+      "linea": 445,
+      "columna": "text",
+      "id": "39209",
+      "original": "Time passes like sand.[lr]",
+      "traduccion": "El tiempo se escurre como la arena.[lr]"
+    },
+    {
+      "linea": 446,
+      "columna": "text",
+      "id": "39210",
+      "original": "There was a 100-meter relay that was carried out in two teams, a hellish game of beach volleyball, [l][smudge range=fore level=1][clfg][dash page=back mx=0 opacity=255 layer=base irot=-0.0 cx=400 imag=1.2 time=100 cy=300 mag=1.2 my=0 storage=o演劇06_海上01b-(曇2) rot=-0.0 accel=0][fg bluroff=1 left=-95 index=6000 top=159 storage=108_saberback][fg left=254 index=2000 top=61 storage=141_黄昏rinn][fg left=359 index=3000 top=-7 storage=141_黄昏sakura][fg bluroff=1 fliplr=1 left=387 index=4000 top=285 storage=ガーンa][move page=back opacity=255 storage=141_黄昏rinn cx=81 py=164 px=337 affine=(337,164,140,0.4,255,81,102) time=100 cy=102 mag=0.4 deg=140 accel=0][move page=back opacity=255 storage=141_黄昏sakura cx=68 py=92 px=447 affine=(447,92,20,0.4,255,68,99) time=100 cy=99 mag=0.4 deg=20 accel=0][move page=back opacity=255 storage=ガーンa cx=28 py=340 px=350 affine=(351,341,27,2.2,255,28,55) time=100 cy=55 mag=2.2 deg=27 accel=0][se volume=100 storage=se023.wav][transex time=600]a rubber boat survival game with the wave pool set to the max, and so on.[lr]",
+      "traduccion": "Hubo una carrera de relevos de cien metros entre dos equipos, un partido infernal de voleibol de playa, [l][smudge range=fore level=1][clfg][dash page=back mx=0 opacity=255 layer=base irot=-0.0 cx=400 imag=1.2 time=100 cy=300 mag=1.2 my=0 storage=o演劇06_海上01b-(曇2) rot=-0.0 accel=0][fg bluroff=1 left=-95 index=6000 top=159 storage=108_saberback][fg left=254 index=2000 top=61 storage=141_黄昏rinn][fg left=359 index=3000 top=-7 storage=141_黄昏sakura][fg bluroff=1 fliplr=1 left=387 index=4000 top=285 storage=ガーンa][move page=back opacity=255 storage=141_黄昏rinn cx=81 py=164 px=337 affine=(337,164,140,0.4,255,81,102) time=100 cy=102 mag=0.4 deg=140 accel=0][move page=back opacity=255 storage=141_黄昏sakura cx=68 py=92 px=447 affine=(447,92,20,0.4,255,68,99) time=100 cy=99 mag=0.4 deg=20 accel=0][move page=back opacity=255 storage=ガーンa cx=28 py=340 px=350 affine=(351,341,27,2.2,255,28,55) time=100 cy=55 mag=2.2 deg=27 accel=0][se volume=100 storage=se023.wav][transex time=600]un juego de supervivencia en una balsa inflable con la piscina de olas al máximo y muchas cosas más.[lr]"
+    },
+    {
+      "linea": 447,
+      "columna": "text",
+      "id": "39211",
+      "original": "We do all the games for large groups of people for the most part, and once we finish eating lunch, it's one in the afternoon.[lr]",
+      "traduccion": "Hacemos casi todos los juegos para grupos grandes y, cuando terminamos de almorzar, ya es la una de la tarde.[lr]"
+    },
+    {
+      "linea": 448,
+      "columna": "text",
+      "id": "39212",
+      "original": "I take a bit of a break on a nearby bench.",
+      "traduccion": "Me tomo un descanso en una banca cercana."
+    },
+    {
+      "linea": 449,
+      "columna": "text",
+      "id": "39213",
+      "original": "Illya and the others must be taking a small break too, as they are splashing around in the shallows of the wave pool.[lr]",
+      "traduccion": "Illya y las demás también deben de estar descansando, porque chapotean en la parte menos profunda de la piscina de olas.[lr]"
+    },
+    {
+      "linea": 450,
+      "columna": "text",
+      "id": "39214",
+      "original": "Saber, Sakura, and the others seem to be having fun too, but Illya in particular seems to be enjoying herself.",
+      "traduccion": "Saber, Sakura y las demás parecen divertirse, pero Illya, en especial, se lo está pasando de maravilla."
+    },
+    {
+      "linea": 451,
+      "columna": "text",
+      "id": "39215",
+      "original": "\"...But...\"[lr]",
+      "traduccion": "\"...Pero...\".[lr]"
+    },
+    {
+      "linea": 452,
+      "columna": "text",
+      "id": "39216",
+      "original": "What a magnificent sight.[lr]",
+      "traduccion": "Qué espectáculo tan magnífico.[lr]"
+    },
+    {
+      "linea": 453,
+      "columna": "text",
+      "id": "39217",
+      "original": "Did I get lost in some kind of outstanding paradise?",
+      "traduccion": "¿Me habré perdido en algún paraíso extraordinario?"
+    },
+    {
+      "linea": 454,
+      "columna": "text",
+      "id": "39218",
+      "original": "\"It really is quite something when I think about it.\"[lr]",
+      "traduccion": "\"Ahora que lo pienso, sí que es algo extraordinario\".[lr]"
+    },
+    {
+      "linea": 455,
+      "columna": "text",
+      "id": "39219",
+      "original": "\"Yeah, it is. This turn of events isn't something you see every day.\"[lr]",
+      "traduccion": "\"Sí, lo es. Esto no se ve todos los días\".[lr]"
+    },
+    {
+      "linea": 456,
+      "columna": "text",
+      "id": "39220",
+      "original": "\"Right? Even as someone who is called a quiet and unsociable person, I feel like something might happen to me.\"[lr]",
+      "traduccion": "\"¿Verdad? Aunque dicen que soy callado y poco sociable, siento que podría pasarme algo\".[lr]"
+    },
+    {
+      "linea": 457,
+      "columna": "text",
+      "id": "39221",
+      "original": "\"Hmm, I feel like any male whose reproductive instincts aren't stirred in this situation has a problem.\"[lr]",
+      "traduccion": "\"Mmm, diría que cualquier varón al que esta situación no le despierte el instinto reproductivo tiene un problema\".[lr]"
+    },
+    {
+      "linea": 458,
+      "columna": "text",
+      "id": "39222",
+      "original": "\"Well, even I can agree with that.\"",
+      "traduccion": "\"Bueno, hasta yo estoy de acuerdo con eso\"."
+    },
+    {
+      "linea": 459,
+      "columna": "text",
+      "id": "39223",
+      "original": "We laugh together.[lr]",
+      "traduccion": "Nos reímos juntos.[lr]"
+    },
+    {
+      "linea": 460,
+      "columna": "text",
+      "id": "39224",
+      "original": "\"...Wait, when did you get here!?\"[lr]",
+      "traduccion": "\"...Espera, ¿¡cuándo llegaste!?\"[lr]"
+    },
+    {
+      "linea": 461,
+      "columna": "text",
+      "id": "39225",
+      "original": "\"Oh? I thought you'd noticed earlier. Am I really so small as to be ignored?[lr]",
+      "traduccion": "\"¿Ah? Creí que ya me habías notado. ¿De verdad soy tan pequeño que paso inadvertido?[lr]"
+    },
+    {
+      "linea": 462,
+      "columna": "text",
+      "id": "39226",
+      "original": "Sorry about that. I'm a little late with my greeting.\"",
+      "traduccion": "Perdón. Me demoré un poco en saludarte\"."
+    },
+    {
+      "linea": 464,
+      "columna": "text",
+      "id": "39228",
+      "original": "...I can't deal with him.[lr]",
+      "traduccion": "...No sé cómo tratar con él.[lr]"
+    },
+    {
+      "linea": 465,
+      "columna": "text",
+      "id": "39229",
+      "original": "Because of his other form, I can't. In fact, the nicer he is, the more uneasy I feel. Even when he's really sweet like now.",
+      "traduccion": "Por culpa de su otra forma, no puedo. Es más, cuanto más amable se muestra, más me inquieta. Aunque sea tan simpático como ahora."
+    },
+    {
+      "linea": 466,
+      "columna": "text",
+      "id": "39230",
+      "original": "\"...So. Why are you here?[lr]",
+      "traduccion": "\"...Entonces, ¿qué haces aquí?[lr]"
+    },
+    {
+      "linea": 467,
+      "columna": "text",
+      "id": "39231",
+      "original": "We have this place reserved for today.\"[lr]",
+      "traduccion": "Hemos reservado el lugar por hoy\".[lr]"
+    },
+    {
+      "linea": 468,
+      "columna": "text",
+      "id": "39232",
+      "original": "\"I know. I'm the one who approved the reservation.\"[lr]",
+      "traduccion": "\"Lo sé. Yo autoricé la reserva\".[lr]"
+    },
+    {
+      "linea": 469,
+      "columna": "text",
+      "id": "39233",
+      "original": "\"Guh. Approved as in...\"[lr]",
+      "traduccion": "\"Uf. ¿Autorizaste, en el sentido de que...?\"[lr]"
+    },
+    {
+      "linea": 470,
+      "columna": "text",
+      "id": "39234",
+      "original": "\"I'm the owner of this facility.\"[lr]",
+      "traduccion": "\"Soy el dueño de estas instalaciones\".[lr]"
+    },
+    {
+      "linea": 471,
+      "columna": "text",
+      "id": "39235",
+      "original": "He answers right away.[lr]",
+      "traduccion": "Responde enseguida.[lr]"
+    },
+    {
+      "linea": 472,
+      "columna": "text",
+      "id": "39236",
+      "original": "All right. I'm not going to think that deeply about it.",
+      "traduccion": "Bien. No voy a darle más vueltas."
+    },
+    {
+      "linea": 473,
+      "columna": "text",
+      "id": "39237",
+      "original": "\"...No wonder the name is so strange... Well, anyway. Even if you're the owner, that doesn't mean you can mingle with us.\"",
+      "traduccion": "\"...Con razón el nombre es tan raro... Bueno, en fin. Que seas el dueño no significa que puedas mezclarte con nosotros\"."
+    },
+    {
+      "linea": 474,
+      "columna": "text",
+      "id": "39238",
+      "original": "\"That's that, and this is something else. Or would you rather have an encounter with the red and blue guys?[lr]",
+      "traduccion": "\"Una cosa es una cosa y otra es otra. ¿O preferirías encontrarte con los tipos de rojo y azul?[lr]"
+    },
+    {
+      "linea": 475,
+      "columna": "text",
+      "id": "39239",
+      "original": "They tried to break in. I chased them off.\"[lr]",
+      "traduccion": "Intentaron colarse. Los eché\".[lr]"
+    },
+    {
+      "linea": 476,
+      "columna": "text",
+      "id": "39240",
+      "original": "\"...Then, thanks. It seems I'm always in the wrong with you.\"",
+      "traduccion": "\"...Entonces, gracias. Parece que contigo siempre soy yo quien se equivoca\"."
+    },
+    {
+      "linea": 477,
+      "columna": "text",
+      "id": "39241",
+      "original": "I shake hands with him.[lr]",
+      "traduccion": "Le estrecho la mano.[lr]"
+    },
+    {
+      "linea": 478,
+      "columna": "text",
+      "id": "39242",
+      "original": "He grins back at me.[lr]",
+      "traduccion": "Me devuelve una sonrisa.[lr]"
+    },
+    {
+      "linea": 479,
+      "columna": "text",
+      "id": "39243",
+      "original": "At that moment, a true friendship between us had formed just for this one day.[lr]",
+      "traduccion": "En ese momento nació una amistad verdadera entre nosotros, aunque solo por un día.[lr]"
+    },
+    {
+      "linea": 480,
+      "columna": "text",
+      "id": "39244",
+      "original": "And serves you right, you muscle-headed Servant duo...!",
+      "traduccion": "¡Y bien merecido se lo tienen, par de Servants con músculos en lugar de cerebro...!"
+    },
+    {
+      "linea": 481,
+      "columna": "text",
+      "id": "39245",
+      "original": "\"And well, I appreciate that you chased the intruders away, but...what is your motive?\"[lr]",
+      "traduccion": "\"Y, bueno, te agradezco que hayas echado a los intrusos, pero... ¿por qué lo hiciste?\"[lr]"
+    },
+    {
+      "linea": 482,
+      "columna": "text",
+      "id": "39246",
+      "original": "\"I don't have any reason in particular. Maybe I'm just a little nosy when it comes to love. My personal favorite isn't here anyway.\"[lr]",
+      "traduccion": "\"No tengo ningún motivo en particular. Quizá solo me gusta meter la nariz cuando se trata de amor. De todos modos, mi favorita no está aquí\".[lr]"
+    },
+    {
+      "linea": 483,
+      "columna": "text",
+      "id": "39247",
+      "original": "\"Favorite...?\"[lr]",
+      "traduccion": "\"¿Tu favorita...?\"[lr]"
+    },
+    {
+      "linea": 484,
+      "columna": "text",
+      "id": "39248",
+      "original": "It wasn't...Saber?[lr]",
+      "traduccion": "¿No era... Saber?[lr]"
+    },
+    {
+      "linea": 485,
+      "columna": "text",
+      "id": "39249",
+      "original": "For some reason, his tastes are different when he's in this form.",
+      "traduccion": "Por algún motivo, sus gustos son otros cuando tiene esta forma."
+    },
+    {
+      "linea": 486,
+      "columna": "text",
+      "id": "39250",
+      "original": "\"Saber is not bad. I'm not interested in snakes or fake flowers.[lr]",
+      "traduccion": "\"Saber no está mal. Las serpientes y las flores falsas no me interesan.[lr]"
+    },
+    {
+      "linea": 487,
+      "columna": "text",
+      "id": "39251",
+      "original": "The women mages are... Well, if I have the time.\"[lr]",
+      "traduccion": "En cuanto a las magas... Bueno, si me sobra tiempo\".[lr]"
+    },
+    {
+      "linea": 489,
+      "columna": "text",
+      "id": "39253",
+      "original": "That was a subtly problematic statement.[lr]",
+      "traduccion": "Fue un comentario bastante problemático, aunque no lo pareciera.[lr]"
+    },
+    {
+      "linea": 490,
+      "columna": "text",
+      "id": "39254",
+      "original": "A man who is only interested in one person, and a boy who is interested in anyone if their interests match.[lr]",
+      "traduccion": "Un hombre al que solo le interesa una persona y un chico al que le interesa cualquiera si tienen algo en común.[lr]"
+    },
+    {
+      "linea": 491,
+      "columna": "text",
+      "id": "39255",
+      "original": "There's no doubt that both are dangerous.",
+      "traduccion": "No cabe duda de que ambos son peligrosos."
+    },
+    {
+      "linea": 492,
+      "columna": "text",
+      "id": "39256",
+      "original": "\"And what is your angle, then? If you have a favorite, you shouldn't be dilly-dallying here, right?\"[lr]",
+      "traduccion": "\"Entonces, ¿qué buscas tú? Si tienes a una favorita, no deberías perder el tiempo aquí, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 493,
+      "columna": "text",
+      "id": "39257",
+      "original": "\"Mrgh...\"[lr]",
+      "traduccion": "\"Mmm...\".[lr]"
+    },
+    {
+      "linea": 494,
+      "columna": "text",
+      "id": "39258",
+      "original": "He doesn't need to tell me that.[lr]",
+      "traduccion": "No hace falta que me lo diga.[lr]"
+    },
+    {
+      "linea": 495,
+      "columna": "text",
+      "id": "39259",
+      "original": "I remember now after all this time how today even happened in the first place.",
+      "traduccion": "Después de todo este tiempo me acuerdo de cómo empezó lo de hoy."
+    },
+    {
+      "linea": 496,
+      "columna": "text",
+      "id": "39260",
+      "original": "\"Oh yeah. I was putting it off.[lr]",
+      "traduccion": "\"Ah, cierto. Lo estaba dejando para después.[lr]"
+    },
+    {
+      "linea": 497,
+      "columna": "text",
+      "id": "39261",
+      "original": "...Could it be that you[line len=2]\"[lr]",
+      "traduccion": "...Será que tú[line len=2]\"[lr]"
+    },
+    {
+      "linea": 498,
+      "columna": "text",
+      "id": "39262",
+      "original": "Did he secretly come because he couldn't bear to watch what was going on?",
+      "traduccion": "¿Habrá venido a escondidas porque no soportaba seguir viendo lo que pasaba?"
+    },
+    {
+      "linea": 499,
+      "columna": "text",
+      "id": "39263",
+      "original": "\"No way. I'm overthinking.\"[lr]",
+      "traduccion": "\"No puede ser. Le estoy dando demasiadas vueltas\".[lr]"
+    },
+    {
+      "linea": 500,
+      "columna": "text",
+      "id": "39264",
+      "original": "\"Oh, are you going already?\"[lr]",
+      "traduccion": "\"Ah, ¿ya te vas?\"[lr]"
+    },
+    {
+      "linea": 501,
+      "columna": "text",
+      "id": "39265",
+      "original": "\"Yeah. I need to teach Illya how to swim.\"[lr]",
+      "traduccion": "\"Sí. Tengo que enseñarle a Illya a nadar\".[lr]"
+    },
+    {
+      "linea": 503,
+      "columna": "text",
+      "id": "39267",
+      "original": "He makes an innocent face.[lr]",
+      "traduccion": "Pone cara de inocente.[lr]"
+    },
+    {
+      "linea": 504,
+      "columna": "text",
+      "id": "39268",
+      "original": "It's as if he is murmuring that it was an unnecessary intervention.",
+      "traduccion": "Es como si murmurara que su intervención estuvo de más."
+    },
+    {
+      "linea": 505,
+      "columna": "text",
+      "id": "39269",
+      "original": "\"Okay. Well then, see you later.[lr]",
+      "traduccion": "\"Bien. Entonces, hasta luego.[lr]"
+    },
+    {
+      "linea": 506,
+      "columna": "text",
+      "id": "39270",
+      "original": "I will take my leave now. Please have fun with your little sister.\"[lr]",
+      "traduccion": "Ya me retiro. Diviértete con tu hermanita\".[lr]"
+    },
+    {
+      "linea": 507,
+      "columna": "text",
+      "id": "39271",
+      "original": "He pushes through the high grass, and Zabuun's owner leaves in a rather manly manner.",
+      "traduccion": "El dueño de Zabuun se abre paso entre la hierba alta y se marcha con bastante gallardía."
+    },
+    {
+      "linea": 508,
+      "columna": "text",
+      "id": "39272",
+      "original": "\"...All right...!\"[lr]",
+      "traduccion": "\"...¡Muy bien...!\"[lr]"
+    },
+    {
+      "linea": 509,
+      "columna": "text",
+      "id": "39273",
+      "original": "I get up from the bench, and slap my cheeks.[lr]",
+      "traduccion": "Me levanto de la banca y me doy unas palmadas en las mejillas.[lr]"
+    },
+    {
+      "linea": 510,
+      "columna": "text",
+      "id": "39274",
+      "original": "\"Hey, Illya!\"[lr]",
+      "traduccion": "\"¡Oye, Illya!\"[lr]"
+    },
+    {
+      "linea": 511,
+      "columna": "text",
+      "id": "39275",
+      "original": "I wave my arm and call out Illya's name.[lr]",
+      "traduccion": "Agito el brazo y la llamo por su nombre.[lr]"
+    },
+    {
+      "linea": 512,
+      "columna": "text",
+      "id": "39276",
+      "original": "It's a little late, but I'll go fulfill my promise.",
+      "traduccion": "Es un poco tarde, pero voy a cumplir mi promesa."
+    },
+    {
+      "linea": 513,
+      "columna": "text",
+      "id": "39277",
+      "original": "So...[lr]",
+      "traduccion": "Así que...[lr]"
+    },
+    {
+      "linea": 514,
+      "columna": "text",
+      "id": "39278",
+      "original": "I started the Illya swimming school, full of spirit, to teach Illya how to swim starting from the basics.",
+      "traduccion": "Con todo el entusiasmo, inauguré la escuela de natación de Illya para enseñarle a nadar desde lo más básico."
+    },
+    {
+      "linea": 515,
+      "columna": "text",
+      "id": "39279",
+      "original": "\"See, I'm totally fine, right?[lr]",
+      "traduccion": "\"¿Ves? Estoy perfectamente bien, ¿no?[lr]"
+    },
+    {
+      "linea": 516,
+      "columna": "text",
+      "id": "39280",
+      "original": "I can swim just fine!\"[lr]",
+      "traduccion": "¡Sé nadar sin problema!\"[lr]"
+    },
+    {
+      "linea": 517,
+      "columna": "text",
+      "id": "39281",
+      "original": "\"What the...!\"[lr]",
+      "traduccion": "\"¡Pero qué...!\"[lr]"
+    },
+    {
+      "linea": 518,
+      "columna": "text",
+      "id": "39282",
+      "original": "My objective has been cleared.[lr]",
+      "traduccion": "Mi objetivo ya está cumplido.[lr]"
+    },
+    {
+      "linea": 519,
+      "columna": "text",
+      "id": "39283",
+      "original": "Illya, who did not participate in the 100-meter relay in the morning, is demonstrating an impressive front crawl...!",
+      "traduccion": "Illya no participó en el relevo de cien metros por la mañana, ¡y ahora está demostrando un crol impresionante...!"
+    },
+    {
+      "linea": 520,
+      "columna": "text",
+      "id": "39284",
+      "original": "\"...Wow. You're better at swimming than me, Illya.\"[lr]",
+      "traduccion": "\"...Vaya. Nadas mejor que yo, Illya\".[lr]"
+    },
+    {
+      "linea": 521,
+      "columna": "text",
+      "id": "39285",
+      "original": "\"I rarely swim, but I'm good at swimming.[lr]",
+      "traduccion": "\"Casi nunca nado, pero se me da bien.[lr]"
+    }
+  ]
+}

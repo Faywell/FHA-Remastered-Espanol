@@ -1,0 +1,434 @@
+{
+  "sha256_origen": "7efc0522929f6d70eea04622cbd7e5500ffda91b060681eda74b29aeb0566810",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7gih4bshg078fqg1cckt8262f6.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "37312",
+      "original": "Events are getting tangled up again. I need to sort them out a little.[lr]",
+      "traduccion": "Las cosas se vuelven a enredar. Tengo que ordenarlas un poco.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "37313",
+      "original": "First is Makidera's obsession with Tohsaka.[lr]",
+      "traduccion": "Primero está la obsesión de Makidera con Tohsaka.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "37314",
+      "original": "[movefg opacity=255 left=-788 top=23 time=2000 accel=0 storage=凛制服05c(近) textoff=0][wait canskip=false time=1000][movefg opacity=255 left=-723 top=43 time=2000 accel=0 storage=蒔寺制服02a(近) textoff=0]This isn't particularly concerning. Regardless of what she actually thinks, Makidera's motive is simple.[wm canskip=0][wm canskip=0]",
+      "traduccion": "[movefg opacity=255 left=-788 top=23 time=2000 accel=0 storage=凛制服05c(近) textoff=0][wait canskip=false time=1000][movefg opacity=255 left=-723 top=43 time=2000 accel=0 storage=蒔寺制服02a(近) textoff=0]Eso no me preocupa demasiado. Piense lo que piense, el motivo de Makidera es sencillo.[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "37315",
+      "original": "Next is Lady Tohsaka and Emiya.[lr]",
+      "traduccion": "Luego están Lady Tohsaka y Emiya.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "37316",
+      "original": "[movefg opacity=255 left=887 top=9 time=2000 accel=0 storage=凛制服07a髪b(近) textoff=0][wait canskip=false time=400][movefg opacity=255 left=884 top=6 time=1800 accel=0 storage=士郎制服01e(近) textoff=0][wait canskip=false time=400][movefg opacity=255 left=887 top=10 time=1900 accel=0 storage=美綴02b(近) textoff=0][wait canskip=false time=300][movefg opacity=255 left=883 top=83 time=1950 accel=0 storage=セイバー私服05c(近) textoff=0]Her movements are unclear, but she's pulled both Mitsuzuri and Saber into the confusion.[lr]",
+      "traduccion": "[movefg opacity=255 left=887 top=9 time=2000 accel=0 storage=凛制服07a髪b(近) textoff=0][wait canskip=false time=400][movefg opacity=255 left=884 top=6 time=1800 accel=0 storage=士郎制服01e(近) textoff=0][wait canskip=false time=400][movefg opacity=255 left=887 top=10 time=1900 accel=0 storage=美綴02b(近) textoff=0][wait canskip=false time=300][movefg opacity=255 left=883 top=83 time=1950 accel=0 storage=セイバー私服05c(近) textoff=0]No tengo clara su estrategia, pero ya arrastró a Mitsuzuri y a Saber a la confusión.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "37317",
+      "original": "The way this resolves will depend on the intentions of those two.[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][lr]",
+      "traduccion": "La forma en que esto se resuelva dependerá de las intenciones de esas dos.[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "37318",
+      "original": "I'm just acting as a spectator, which in itself is amusing. But, ",
+      "traduccion": "Yo solo actúo como espectadora, lo cual ya es divertido de por sí. Pero... "
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "37319",
+      "original": "\"It's a secondary problem.\"",
+      "traduccion": "\"Es un problema secundario.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "37320",
+      "original": "Now, the question of Mitsuzuri's relationship status...is a difficult one. It's been a wild-goose chase so far.",
+      "traduccion": "Ahora, lo de si Mitsuzuri está en pareja... es difícil. Hasta ahora hemos andado dando palos de ciego."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "37321",
+      "original": "[movefg opacity=255 left=30 top=10 time=2100 accel=-2 storage=美綴02a(近) textoff=0]Should I presume that Lady Mitsuzuri doesn't have a significant other, then? Let's assume so for the time being. Then how would I explain her behavior back in April?[wm canskip=0]",
+      "traduccion": "[movefg opacity=255 left=30 top=10 time=2100 accel=-2 storage=美綴02a(近) textoff=0]¿Debería dar por hecho que Lady Mitsuzuri no tiene pareja? Supongamos que es así, por ahora. ¿Cómo explicaría entonces su comportamiento en abril?[wm canskip=0]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "37322",
+      "original": "I'm no armchair detective with the intellectual or mystical powers to solve all mysteries, unfortunately.[lr]",
+      "traduccion": "Por desgracia, no soy una detective de sillón con poderes intelectuales o místicos para resolver todos los misterios.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "37323",
+      "original": "[movefg opacity=255 time=1000 pos=rc accel=-2 storage=氷室制服02a(中) textoff=0][movefg opacity=0 time=1000 pos=lc accel=-2 storage=美綴02a(近) textoff=0]In any case, all the key players are in Shinto, so I should go that way too.[wm canskip=0][wm canskip=0]",
+      "traduccion": "[movefg opacity=255 time=1000 pos=rc accel=-2 storage=氷室制服02a(中) textoff=0][movefg opacity=0 time=1000 pos=lc accel=-2 storage=美綴02a(近) textoff=0]En fin, todas las personas involucradas están en Shinto, así que debería ir para allá.[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "37324",
+      "original": "I think she mentioned Saint-Brieuc.[lr]",
+      "traduccion": "Creo que mencionó Saint-Brieuc.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "37325",
+      "original": "That's the cafe Lady Tohsaka is heading towards[line len=2]",
+      "traduccion": "Es el café al que va Lady Tohsaka[line len=2]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "37328",
+      "original": "I sense someone next to me at the bus stop and look up[lr]",
+      "traduccion": "Noto a alguien a mi lado en la parada del autobús. Alzo la vista[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "37329",
+      "original": "to see a tall boy wearing a Homurahara uniform.",
+      "traduccion": "y veo a un chico alto con el uniforme de Homurahara."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "37330",
+      "original": "\"...Hello, Senpai.\"",
+      "traduccion": "\"...Hola, Senpai.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "37331",
+      "original": "\"Good day to you. If I recall, you're Lady Mitsuzuri's little brother Minori.\"",
+      "traduccion": "\"Buenas tardes. Si mal no recuerdo, eres Minori, el hermano menor de Lady Mitsuzuri.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "37332",
+      "original": "It's our first time meeting[line len=2]or have I seen him at the kyudo club? Anyway, it's our first time speaking. He's a first-year while I'm a third-year, and we're in different clubs and committees.",
+      "traduccion": "Es la primera vez que nos vemos[line len=2]¿o lo habré visto en el club de kyudo? En todo caso, es la primera vez que hablamos. Él está en primero y yo en tercero. Además, pertenecemos a clubes y comités distintos."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "37333",
+      "original": "\"Hi. Nice weather today.\"",
+      "traduccion": "\"Hola. Buen clima hoy.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "37334",
+      "original": "He gives me an empty greeting.[lr]",
+      "traduccion": "Me saluda por compromiso.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "37335",
+      "original": "Makidera said he was brusque, but that might not be true. He actually seems easier to get along with than Emiya.",
+      "traduccion": "Makidera dijo que era brusco, pero quizá se equivocó. De hecho, parece más fácil tratar con él que con Emiya."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "37336",
+      "original": "He comes from a martial arts family like his sister, so he must have spent time refining his manners. He has to live with such a strange sibling, after all.",
+      "traduccion": "Al igual que su hermana, viene de una familia de artistas marciales, así que debe de haber dedicado tiempo a pulir sus modales. Después de todo, tiene que vivir con una hermana tan peculiar."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "37337",
+      "original": "   I could ask him.[lr]",
+      "traduccion": "   Podría preguntarle.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "37338",
+      "original": "I'd initially dismissed her little brother as ignorant of the situation and decided not to ask him about her romantic partner, but if she's seeing someone outside of school, he might be the only other person who knows them.",
+      "traduccion": "Al principio descarté a su hermano porque supuse que no sabría nada y decidí no preguntarle por la pareja de ella. Pero, si está saliendo con alguien de fuera de la escuela, quizá él sea el único que lo sepa."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "37339",
+      "original": "\"...Minori, may I ask you something?\"",
+      "traduccion": "\"...Minori, ¿puedo preguntarte algo?\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "37340",
+      "original": "\"Eh?\"",
+      "traduccion": "\"¿Eh?\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "37341",
+      "original": "\"I'm Kane Himuro, a third-year. Feel free to just call me Himuro.\"",
+      "traduccion": "\"Soy Kane Himuro, de tercero. Puedes llamarme Himuro.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "37342",
+      "original": "\"I couldn't possibly do that. I can try to answer your question, though.\"",
+      "traduccion": "\"De ninguna manera me atrevería. Pero puedo intentar responder a tu pregunta.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "37343",
+      "original": "I notice he's polite to his seniors. I'll ask.",
+      "traduccion": "Noto que es cortés con los alumnos mayores. Le preguntaré."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "37344",
+      "original": "\"Is your sister Ayako dating anyone?\"",
+      "traduccion": "\"¿Tu hermana Ayako sale con alguien?\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "37345",
+      "original": "\"Huh? My sister?\"",
+      "traduccion": "\"¿Eh? ¿Mi hermana?\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "37346",
+      "original": "\"Male, female[line len=2]the details don't matter. I'd just like to hear anything you know.\"",
+      "traduccion": "\"Sea hombre o mujer[line len=2]los detalles no importan. Solo quiero saber si sabes algo.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "37347",
+      "original": "\"Male or female? What's that supposed to mean?\"",
+      "traduccion": "\"¿Hombre o mujer? ¿Qué se supone que significa eso?\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "37348",
+      "original": "Mitsuzuri's brother is speechless. Who wouldn't be after a sudden question like that? Maybe I should've made some small talk first.",
+      "traduccion": "El hermano de Mitsuzuri se queda sin palabras. ¿Quién no se quedaría así ante una pregunta tan repentina? Quizá debí empezar con un poco de conversación."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "37349",
+      "original": "\"I won't be upset at you if you don't know anything. I'd expect that, even.\"",
+      "traduccion": "\"No me voy a molestar si no sabes nada. De hecho, es lo más probable.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "37350",
+      "original": "\"Uh... Well...\"",
+      "traduccion": "\"Eh... Bueno...\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "37351",
+      "original": "He looks really troubled.[lr]",
+      "traduccion": "Se ve realmente preocupado.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "37352",
+      "original": "But I have a feeling that he isn't feeling bad for not knowing anything.",
+      "traduccion": "Pero me da la impresión de que no está incómodo por no saber nada."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "37353",
+      "original": "\"I know it must be quite rude for someone you just met to ask you that. I'm sorry.\"",
+      "traduccion": "\"Sé que es bastante descortés que alguien a quien acabas de conocer te pregunte eso. Disculpa.\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "37354",
+      "original": "\"Haah... My sister's boyfriend? That's...\"",
+      "traduccion": "\"Uf... ¿El novio de mi hermana? Eso...\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "37355",
+      "original": "He trails off. Does he know something?[chgfg time=300 storage=三法01b(中) textoff=0][lr]",
+      "traduccion": "Deja la frase en el aire. ¿Sabrá algo?[chgfg time=300 storage=三法01b(中) textoff=0][lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "37356",
+      "original": "I stare at him. [chgfg time=300 storage=三法01a(中) textoff=0]He's avoiding my gaze. How suspicious.",
+      "traduccion": "Lo miro fijamente. [chgfg time=300 storage=三法01a(中) textoff=0]Evita mi mirada. Qué sospechoso."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "37357",
+      "original": "\"Do you know something?\"",
+      "traduccion": "\"¿Sabes algo?\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "37358",
+      "original": "\"There's no way I can tell you that.\"",
+      "traduccion": "\"Es imposible que te cuente eso.\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "37359",
+      "original": "\"So you don't deny it?\"",
+      "traduccion": "\"¿Entonces no lo niegas?\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "37360",
+      "original": "\"Ugh... I-I don't want to embarrass her. [cacheimage storage=三法01a(中)][wvl][chgfg time=300 storage=三法01a(中) textoff=0]I've got problems of my own, you know.\"",
+      "traduccion": "\"Uf... N-no quiero avergonzarla. [cacheimage storage=三法01a(中)][wvl][chgfg time=300 storage=三法01a(中) textoff=0]Ya tengo mis propios problemas, ¿sabes?\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "37361",
+      "original": "He turns away sulkily, as if to declare the conversation over.[lr]",
+      "traduccion": "Aparta la cara con aire hosco, como si diera por terminada la conversación.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "37362",
+      "original": "...I thought I would upset him more, but he's too decent of a person to push me away. Almost as if to say he's an important witness.[lr]",
+      "traduccion": "...Creí que le molestaría más, pero es demasiado decente para apartarme. Casi parece decirme que es un testigo importante.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "37363",
+      "original": "He knows something. Of that I have no doubt.",
+      "traduccion": "Sabe algo. De eso no me cabe duda."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "37364",
+      "original": "Problems of his own... Does Mitsuzuri's brother have romantic insecurities?[lr]",
+      "traduccion": "Problemas propios... ¿El hermano de Mitsuzuri tendrá inseguridades amorosas?[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "37365",
+      "original": "Of course he does. I'm the evil one here for delving into people's private lives.[lr]",
+      "traduccion": "Por supuesto que sí. Aquí la malvada soy yo por hurgar en la vida privada de los demás.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "37366",
+      "original": "But sometimes, evil has reasons for being evil.",
+      "traduccion": "Pero a veces hasta la maldad tiene sus motivos."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "37367",
+      "original": "\"Himuro-senpai, are you going to Shinto too?\"",
+      "traduccion": "\"Himuro-senpai, ¿tú también vas a Shinto?\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "37368",
+      "original": "\"Yeah. I'm meeting some friends there. For some reason, I've ended up chasing after Lady Tohsaka and Emiya.\"",
+      "traduccion": "\"Sí. Voy a encontrarme con unas amigas. Por algún motivo, acabé siguiendo a Lady Tohsaka y a Emiya.\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "37369",
+      "original": "\"...That guy.\"",
+      "traduccion": "\"...Ese tipo.\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "37370",
+      "original": "...Oh? What a way to refer to an upperclassman.[lr]",
+      "traduccion": "...¿Ah? Vaya modo de referirse a un alumno mayor.[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "37371",
+      "original": "Are Emiya and Minori in some kind of dispute?[lr]",
+      "traduccion": "¿Tendrán Emiya y Minori alguna disputa?[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "37372",
+      "original": "I would have thought they only saw each other at the kyudo club. No, remember. Something else happened.",
+      "traduccion": "Hubiera pensado que solo se veían en el club de kyudo. No, espera. Pasó algo más."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "37373",
+      "original": "Mitsuzuri's brother knows important clues, but I shouldn't ignore the problem with Lady Tohsaka and Emiya either.[lr]",
+      "traduccion": "El hermano de Mitsuzuri tiene pistas importantes, pero tampoco debo perder de vista el problema con Lady Tohsaka y Emiya.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "37374",
+      "original": "He who chases two hares catches neither.[lr]",
+      "traduccion": "Quien persigue dos liebres no caza ninguna.[lr]"
+    }
+  ]
+}

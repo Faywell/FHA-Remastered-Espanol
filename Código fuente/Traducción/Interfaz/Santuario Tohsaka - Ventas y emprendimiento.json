@@ -1,0 +1,287 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1426,
+      "columna": "string",
+      "id": "150325",
+      "original": "Business: Dai-ginjo",
+      "traduccion": "Negocios: Dai-ginjo"
+    },
+    {
+      "linea": 1427,
+      "columna": "string",
+      "id": "150326",
+      "original": "Business: Flood of complaints",
+      "traduccion": "Negocios: Avalancha de quejas"
+    },
+    {
+      "linea": 1428,
+      "columna": "string",
+      "id": "150327",
+      "original": "Business practice: Unprofitable",
+      "traduccion": "Actividad comercial: Poco rentable"
+    },
+    {
+      "linea": 1429,
+      "columna": "string",
+      "id": "150328",
+      "original": "Business practice: Strong start, then bad",
+      "traduccion": "Actividad comercial: Buen comienzo y mal desenlace"
+    },
+    {
+      "linea": 1430,
+      "columna": "string",
+      "id": "150329",
+      "original": "Business practice: Rough start, then good",
+      "traduccion": "Actividad comercial: Mal comienzo y buen desenlace"
+    },
+    {
+      "linea": 1431,
+      "columna": "string",
+      "id": "150330",
+      "original": "Business practice: Unprofitable and unpopular",
+      "traduccion": "Actividad comercial: Impopular y poco rentable"
+    },
+    {
+      "linea": 1432,
+      "columna": "string",
+      "id": "150331",
+      "original": "Business practice: Popular and profitable",
+      "traduccion": "Actividad comercial: Popular y rentable"
+    },
+    {
+      "linea": 1433,
+      "columna": "string",
+      "id": "150332",
+      "original": "Business practice: Lucky if water is involved",
+      "traduccion": "Actividad comercial: Suerte en asuntos relacionados con el agua"
+    },
+    {
+      "linea": 1434,
+      "columna": "string",
+      "id": "150333",
+      "original": "Business practice: Lucky if earth is involved",
+      "traduccion": "Actividad comercial: Suerte en asuntos relacionados con la tierra"
+    },
+    {
+      "linea": 1435,
+      "columna": "string",
+      "id": "150334",
+      "original": "Sales: Haste makes waste",
+      "traduccion": "Ventas: La prisa sale cara"
+    },
+    {
+      "linea": 1436,
+      "columna": "string",
+      "id": "150335",
+      "original": "Sales: Moderately lucky",
+      "traduccion": "Ventas: Suerte moderada"
+    },
+    {
+      "linea": 1437,
+      "columna": "string",
+      "id": "150336",
+      "original": "Sales: Very lucky",
+      "traduccion": "Ventas: Mucha suerte"
+    },
+    {
+      "linea": 1438,
+      "columna": "string",
+      "id": "150337",
+      "original": "Sales: Unlucky",
+      "traduccion": "Ventas: Mala suerte"
+    },
+    {
+      "linea": 1439,
+      "columna": "string",
+      "id": "150338",
+      "original": "Sales: Wait",
+      "traduccion": "Ventas: Espera"
+    },
+    {
+      "linea": 1440,
+      "columna": "string",
+      "id": "150339",
+      "original": "Speculation: Hold",
+      "traduccion": "Especulación: Mantén tu posición"
+    },
+    {
+      "linea": 1441,
+      "columna": "string",
+      "id": "150340",
+      "original": "Speculation: Turning up 4 digits",
+      "traduccion": "Especulación: Ganancias de cuatro cifras"
+    },
+    {
+      "linea": 1442,
+      "columna": "string",
+      "id": "150341",
+      "original": "Speculation: Crash and burn",
+      "traduccion": "Especulación: Caída estrepitosa"
+    },
+    {
+      "linea": 1443,
+      "columna": "string",
+      "id": "150342",
+      "original": "Speculation: Volatile, with opportunity",
+      "traduccion": "Especulación: Inestabilidad con oportunidades"
+    },
+    {
+      "linea": 1444,
+      "columna": "string",
+      "id": "150343",
+      "original": "Entrepreneurship: Lucky if you're sensible",
+      "traduccion": "Emprendimiento: Tendrás suerte si actúas con sensatez"
+    },
+    {
+      "linea": 1445,
+      "columna": "string",
+      "id": "150344",
+      "original": "Entrepreneurship: Stay thrifty",
+      "traduccion": "Emprendimiento: Cuida tus gastos"
+    },
+    {
+      "linea": 1446,
+      "columna": "string",
+      "id": "150345",
+      "original": "Entrepreneurship: Stand firm",
+      "traduccion": "Emprendimiento: Mantente firme"
+    },
+    {
+      "linea": 1447,
+      "columna": "string",
+      "id": "150346",
+      "original": "Entrepreneurship: Don't be swayed by trends",
+      "traduccion": "Emprendimiento: No te dejes llevar por las modas"
+    },
+    {
+      "linea": 1448,
+      "columna": "string",
+      "id": "150347",
+      "original": "Entrepreneurship: Go boldly",
+      "traduccion": "Emprendimiento: Avanza con decisión"
+    },
+    {
+      "linea": 1449,
+      "columna": "string",
+      "id": "150348",
+      "original": "Entrepreneurship: Be daring but delicate",
+      "traduccion": "Emprendimiento: Sé audaz y actúa con tacto"
+    },
+    {
+      "linea": 1450,
+      "columna": "string",
+      "id": "150349",
+      "original": "Entrepreneurship: Act in good faith",
+      "traduccion": "Emprendimiento: Actúa de buena fe"
+    },
+    {
+      "linea": 1451,
+      "columna": "string",
+      "id": "150350",
+      "original": "Entrepreneurship: A little difficult",
+      "traduccion": "Emprendimiento: Algo difícil"
+    },
+    {
+      "linea": 1452,
+      "columna": "string",
+      "id": "150351",
+      "original": "Entrepreneurship: Focus on one thing at a time",
+      "traduccion": "Emprendimiento: Concéntrate en una cosa a la vez"
+    },
+    {
+      "linea": 1453,
+      "columna": "string",
+      "id": "150352",
+      "original": "Entrepreneurship: Succeed with the power of family",
+      "traduccion": "Emprendimiento: Tu familia te ayudará a triunfar"
+    },
+    {
+      "linea": 1454,
+      "columna": "string",
+      "id": "150353",
+      "original": "Entrepreneurship: Make the world a better place",
+      "traduccion": "Emprendimiento: Haz del mundo un lugar mejor"
+    },
+    {
+      "linea": 1455,
+      "columna": "string",
+      "id": "150354",
+      "original": "Entrepreneurship: Listen to advice",
+      "traduccion": "Emprendimiento: Escucha los consejos"
+    },
+    {
+      "linea": 1456,
+      "columna": "string",
+      "id": "150355",
+      "original": "Entrepreneurship: Don't chase profit",
+      "traduccion": "Emprendimiento: No persigas las ganancias"
+    },
+    {
+      "linea": 1457,
+      "columna": "string",
+      "id": "150356",
+      "original": "Entrepreneurship: Unprepared",
+      "traduccion": "Emprendimiento: Te falta preparación"
+    },
+    {
+      "linea": 1458,
+      "columna": "string",
+      "id": "150357",
+      "original": "Entrepreneurship: Consider your moves carefully",
+      "traduccion": "Emprendimiento: Piensa bien cada paso"
+    },
+    {
+      "linea": 1459,
+      "columna": "string",
+      "id": "150358",
+      "original": "Entrepreneurship: Be fully prepared",
+      "traduccion": "Emprendimiento: Prepárate a conciencia"
+    },
+    {
+      "linea": 1460,
+      "columna": "string",
+      "id": "150359",
+      "original": "Entrepreneurship: Unexpected failures",
+      "traduccion": "Emprendimiento: Fracasos inesperados"
+    },
+    {
+      "linea": 1461,
+      "columna": "string",
+      "id": "150360",
+      "original": "Entrepreneurship: Stand on your own two feet",
+      "traduccion": "Emprendimiento: Valte por ti mismo"
+    },
+    {
+      "linea": 1462,
+      "columna": "string",
+      "id": "150361",
+      "original": "Entrepreneurship: Be generous to your partners",
+      "traduccion": "Emprendimiento: Sé generoso con tus socios"
+    },
+    {
+      "linea": 1463,
+      "columna": "string",
+      "id": "150362",
+      "original": "Entrepreneurship: Be cautious of risk",
+      "traduccion": "Emprendimiento: Cuidado con los riesgos"
+    },
+    {
+      "linea": 1464,
+      "columna": "string",
+      "id": "150363",
+      "original": "Entrepreneurship: It's no good!",
+      "traduccion": "Emprendimiento: ¡No va bien!"
+    },
+    {
+      "linea": 1465,
+      "columna": "string",
+      "id": "150364",
+      "original": "Entrepreneurship: That's enough",
+      "traduccion": "Emprendimiento: Ya es suficiente"
+    }
+  ]
+}

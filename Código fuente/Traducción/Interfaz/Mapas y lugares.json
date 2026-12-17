@@ -1,0 +1,447 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 341,
+      "columna": "string",
+      "id": "80001",
+      "original": "GO",
+      "traduccion": "IR"
+    },
+    {
+      "linea": 342,
+      "columna": "string",
+      "id": "80002",
+      "original": "GO",
+      "traduccion": "IR"
+    },
+    {
+      "linea": 344,
+      "columna": "string",
+      "id": "80004",
+      "original": "IN",
+      "traduccion": "ENTRAR"
+    },
+    {
+      "linea": 345,
+      "columna": "string",
+      "id": "80005",
+      "original": "IN",
+      "traduccion": "ENTRAR"
+    },
+    {
+      "linea": 348,
+      "columna": "string",
+      "id": "80008",
+      "original": "To Afternoon",
+      "traduccion": "Pasar a la tarde"
+    },
+    {
+      "linea": 349,
+      "columna": "string",
+      "id": "80009",
+      "original": "To Next Day",
+      "traduccion": "Pasar al día siguiente"
+    },
+    {
+      "linea": 350,
+      "columna": "string",
+      "id": "80010",
+      "original": "Bridge",
+      "traduccion": "Puente"
+    },
+    {
+      "linea": 351,
+      "columna": "string",
+      "id": "80011",
+      "original": "Bridge",
+      "traduccion": "Puente"
+    },
+    {
+      "linea": 352,
+      "columna": "string",
+      "id": "80012",
+      "original": "To Night",
+      "traduccion": "Pasar a la noche"
+    },
+    {
+      "linea": 353,
+      "columna": "string",
+      "id": "80013",
+      "original": "October 8",
+      "traduccion": "8 de octubre"
+    },
+    {
+      "linea": 354,
+      "columna": "string",
+      "id": "80014",
+      "original": "October 9",
+      "traduccion": "9 de octubre"
+    },
+    {
+      "linea": 355,
+      "columna": "string",
+      "id": "80015",
+      "original": "October 10",
+      "traduccion": "10 de octubre"
+    },
+    {
+      "linea": 356,
+      "columna": "string",
+      "id": "80016",
+      "original": "October 11",
+      "traduccion": "11 de octubre"
+    },
+    {
+      "linea": 357,
+      "columna": "string",
+      "id": "80017",
+      "original": "Emiya Residence",
+      "traduccion": "Casa de los Emiya"
+    },
+    {
+      "linea": 358,
+      "columna": "string",
+      "id": "80018",
+      "original": "Train station",
+      "traduccion": "Estación de tren"
+    },
+    {
+      "linea": 359,
+      "columna": "string",
+      "id": "80019",
+      "original": "Tohsaka residence",
+      "traduccion": "Casa de los Tohsaka"
+    },
+    {
+      "linea": 360,
+      "columna": "string",
+      "id": "80020",
+      "original": "School",
+      "traduccion": "Escuela"
+    },
+    {
+      "linea": 361,
+      "columna": "string",
+      "id": "80021",
+      "original": "Matou residence",
+      "traduccion": "Casa de los Matou"
+    },
+    {
+      "linea": 362,
+      "columna": "string",
+      "id": "80022",
+      "original": "Church",
+      "traduccion": "Iglesia"
+    },
+    {
+      "linea": 363,
+      "columna": "string",
+      "id": "80023",
+      "original": "Intersection",
+      "traduccion": "Cruce"
+    },
+    {
+      "linea": 364,
+      "columna": "string",
+      "id": "80024",
+      "original": "Harbor",
+      "traduccion": "Puerto"
+    },
+    {
+      "linea": 365,
+      "columna": "string",
+      "id": "80025",
+      "original": "Outskirts",
+      "traduccion": "Afueras"
+    },
+    {
+      "linea": 366,
+      "columna": "string",
+      "id": "80026",
+      "original": "South neighborhood",
+      "traduccion": "Barrio sur"
+    },
+    {
+      "linea": 367,
+      "columna": "string",
+      "id": "80027",
+      "original": "North neighborhood",
+      "traduccion": "Barrio norte"
+    },
+    {
+      "linea": 368,
+      "columna": "string",
+      "id": "80028",
+      "original": "Shopping district",
+      "traduccion": "Zona comercial"
+    },
+    {
+      "linea": 369,
+      "columna": "string",
+      "id": "80029",
+      "original": "Park",
+      "traduccion": "Parque"
+    },
+    {
+      "linea": 370,
+      "columna": "string",
+      "id": "80030",
+      "original": "Ryudou Temple",
+      "traduccion": "Templo Ryudou"
+    },
+    {
+      "linea": 371,
+      "columna": "string",
+      "id": "80031",
+      "original": "Haunted Mansion",
+      "traduccion": "Mansión embrujada"
+    },
+    {
+      "linea": 372,
+      "columna": "string",
+      "id": "80032",
+      "original": "Haunted Mansion",
+      "traduccion": "Mansión embrujada"
+    },
+    {
+      "linea": 373,
+      "columna": "string",
+      "id": "80033",
+      "original": "Fuyuki City",
+      "traduccion": "Ciudad de Fuyuki"
+    },
+    {
+      "linea": 374,
+      "columna": "string",
+      "id": "80034",
+      "original": "Afternoon",
+      "traduccion": "Tarde"
+    },
+    {
+      "linea": 375,
+      "columna": "string",
+      "id": "80035",
+      "original": "Morning",
+      "traduccion": "Mañana"
+    },
+    {
+      "linea": 376,
+      "columna": "string",
+      "id": "80036",
+      "original": "Night",
+      "traduccion": "Noche"
+    },
+    {
+      "linea": 378,
+      "columna": "string",
+      "id": "80038",
+      "original": "NEW",
+      "traduccion": "NUEVO"
+    },
+    {
+      "linea": 379,
+      "columna": "string",
+      "id": "81001",
+      "original": "Go Into Town",
+      "traduccion": "Ir a la ciudad"
+    },
+    {
+      "linea": 380,
+      "columna": "string",
+      "id": "81002",
+      "original": "Saber's Room",
+      "traduccion": "Habitación de Saber"
+    },
+    {
+      "linea": 381,
+      "columna": "string",
+      "id": "81003",
+      "original": "Rider's Room",
+      "traduccion": "Habitación de Rider"
+    },
+    {
+      "linea": 382,
+      "columna": "string",
+      "id": "81004",
+      "original": "Living Room",
+      "traduccion": "Sala"
+    },
+    {
+      "linea": 383,
+      "columna": "string",
+      "id": "81005",
+      "original": "Empty room",
+      "traduccion": "Habitación vacía"
+    },
+    {
+      "linea": 384,
+      "columna": "string",
+      "id": "81006",
+      "original": "Front door",
+      "traduccion": "Puerta principal"
+    },
+    {
+      "linea": 385,
+      "columna": "string",
+      "id": "81007",
+      "original": "Sakura's Room",
+      "traduccion": "Habitación de Sakura"
+    },
+    {
+      "linea": 386,
+      "columna": "string",
+      "id": "81008",
+      "original": "My Room",
+      "traduccion": "Mi habitación"
+    },
+    {
+      "linea": 387,
+      "columna": "string",
+      "id": "81009",
+      "original": "Yard",
+      "traduccion": "Patio"
+    },
+    {
+      "linea": 388,
+      "columna": "string",
+      "id": "81010",
+      "original": "Shed",
+      "traduccion": "Cobertizo"
+    },
+    {
+      "linea": 389,
+      "columna": "string",
+      "id": "81011",
+      "original": "Rin's Room",
+      "traduccion": "Habitación de Rin"
+    },
+    {
+      "linea": 390,
+      "columna": "string",
+      "id": "81012",
+      "original": "Emiya Residence",
+      "traduccion": "Casa de los Emiya"
+    },
+    {
+      "linea": 391,
+      "columna": "string",
+      "id": "82001",
+      "original": "To After School",
+      "traduccion": "Pasar a después de clases"
+    },
+    {
+      "linea": 392,
+      "columna": "string",
+      "id": "82002",
+      "original": "Go to work",
+      "traduccion": "Ir al trabajo"
+    },
+    {
+      "linea": 393,
+      "columna": "string",
+      "id": "82003",
+      "original": "Rooftop",
+      "traduccion": "Azotea"
+    },
+    {
+      "linea": 394,
+      "columna": "string",
+      "id": "82004",
+      "original": "Archery range",
+      "traduccion": "Campo de arquería"
+    },
+    {
+      "linea": 395,
+      "columna": "string",
+      "id": "82005",
+      "original": "School yard",
+      "traduccion": "Patio de la escuela"
+    },
+    {
+      "linea": 396,
+      "columna": "string",
+      "id": "82006",
+      "original": "Third year classroom",
+      "traduccion": "Aula de tercer año"
+    },
+    {
+      "linea": 397,
+      "columna": "string",
+      "id": "82007",
+      "original": "Third year hallway",
+      "traduccion": "Pasillo de tercer año"
+    },
+    {
+      "linea": 398,
+      "columna": "string",
+      "id": "82008",
+      "original": "Student council room",
+      "traduccion": "Sala del consejo estudiantil"
+    },
+    {
+      "linea": 399,
+      "columna": "string",
+      "id": "82009",
+      "original": "Homurahara High",
+      "traduccion": "Escuela Homurahara"
+    },
+    {
+      "linea": 400,
+      "columna": "string",
+      "id": "82010",
+      "original": "After school",
+      "traduccion": "Después de clases"
+    },
+    {
+      "linea": 401,
+      "columna": "string",
+      "id": "83001",
+      "original": "Temple grounds",
+      "traduccion": "Recinto del templo"
+    },
+    {
+      "linea": 402,
+      "columna": "string",
+      "id": "83002",
+      "original": "Mountain gate",
+      "traduccion": "Puerta de la montaña"
+    },
+    {
+      "linea": 403,
+      "columna": "string",
+      "id": "83003",
+      "original": "Temple interior",
+      "traduccion": "Interior del templo"
+    },
+    {
+      "linea": 404,
+      "columna": "string",
+      "id": "83004",
+      "original": "Back forest",
+      "traduccion": "Bosque trasero"
+    },
+    {
+      "linea": 405,
+      "columna": "string",
+      "id": "83005",
+      "original": "Ryudou Temple",
+      "traduccion": "Templo Ryudou"
+    },
+    {
+      "linea": 406,
+      "columna": "string",
+      "id": "84001",
+      "original": "Salon",
+      "traduccion": "Salón"
+    },
+    {
+      "linea": 407,
+      "columna": "string",
+      "id": "84002",
+      "original": "Lobby",
+      "traduccion": "Vestíbulo"
+    }
+  ]
+}

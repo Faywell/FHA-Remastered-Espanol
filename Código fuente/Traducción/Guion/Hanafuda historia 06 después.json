@@ -1,0 +1,196 @@
+{
+  "sha256_origen": "fd9a61fd0f422e34c365f0f059ce59ca66445b0896f85fb12e10bbde63049e92",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/57v3a2juo6nfnev4cb2g0pkrtf.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "43965",
+      "original": "\"Awesome, we won! We won, Taiga!\"",
+      "traduccion": "\"¡Increíble, ganamos! ¡Ganamos, Taiga!\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "43966",
+      "original": "\"Urrrgh, that was tough! Talk about a walking fortress. Don't ask me to duke it out with that guy again.\"",
+      "traduccion": "\"¡Uuuf, eso fue duro! Eso sí que es una fortaleza con patas. No me pidas que vuelva a pelear con ese tipo.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "43967",
+      "original": "\"And that's that.[lr]",
+      "traduccion": "\"Y con eso basta.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "43968",
+      "original": "We won, so stop talking about real and fake Illyas.\"",
+      "traduccion": "Ganamos, así que dejen de hablar de Illyas verdaderas y falsas.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "43969",
+      "original": "\"We can just say you're both real, right?\"",
+      "traduccion": "\"Podemos decir que las dos son de verdad, ¿no?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "43970",
+      "original": "\"...Yeah. Go ahead and see how far you can go.\"",
+      "traduccion": "\"...Sí. Sigan adelante a ver hasta dónde llegan.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "43971",
+      "original": "\"At this rate, your Illya will disappear, but you might find another path forward.\"",
+      "traduccion": "\"A este paso, tu Illya desaparecerá. Pero puede que encuentren otro camino.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "43972",
+      "original": "\"Either way, you're strong enough to beat my Berserker.\"",
+      "traduccion": "\"Sea como sea, son lo bastante fuertes para vencer a mi Berserker.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "43973",
+      "original": "\"That's right. There's only one star left, and nobody's stronger than Berserker, so we'll win this and get our wish granted.\"",
+      "traduccion": "\"Exacto. Solo falta una estrella y no hay nadie más fuerte que Berserker. Así que ganaremos y nos concederán nuestro deseo.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "43974",
+      "original": "\"Don't get cocky. Your last opponent is...\"",
+      "traduccion": "\"No se confíen. Su último rival es...\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "43975",
+      "original": "\"...Well, whatever. I'm actually upset about losing, so I'm not going to help you anymore.\"",
+      "traduccion": "\"...Bah, da igual. La verdad me molesta haber perdido. No las voy a ayudar más.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "43976",
+      "original": "[nolr]\"Bye, lookalike. Good luck trying to do what this Illya couldn't.\"[p][hfmsg2layer src=0 dest=2]",
+      "traduccion": "[nolr]\"Adiós, doble. Suerte intentando hacer lo que esta Illya no pudo.\"[p][hfmsg2layer src=0 dest=2]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "43977",
+      "original": "\"She's gone... Is she sure, though? Berserker was pulling his punches, wasn't he?\"",
+      "traduccion": "\"Ya se fue... ¿Pero estará segura? Berserker se estaba conteniendo, ¿verdad?\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "43978",
+      "original": "\"Yeah. He didn't say anything, but he protected both Illyas.\"",
+      "traduccion": "\"Sí. No dijo nada, pero protegió a las dos Illyas.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "43979",
+      "original": "\"Mm. Though he was an enemy, he was admiringly manly.\"",
+      "traduccion": "\"Mmm. Pese a ser nuestro enemigo, fue admirablemente varonil.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "43980",
+      "original": "\"I guess it really isn't right unless Illya has Berserker with her.\"",
+      "traduccion": "\"Supongo que, sin Berserker a su lado, Illya no es la misma.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "43981",
+      "original": "\"Ugh. I know you didn't mean that in a bad way, so I'll let it slide. I have you, after all.\"",
+      "traduccion": "\"Uf. Sé que no lo dijiste con mala intención, así que lo dejaré pasar. Al fin y al cabo, te tengo a ti.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "43982",
+      "original": "\"And thus, the duel of the two Illyas concluded.\"",
+      "traduccion": "\"Y así concluyó el duelo entre las dos Illyas.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "43983",
+      "original": "\"One enemy remains.\"",
+      "traduccion": "\"Queda un enemigo.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "43984",
+      "original": "\"But the shadow of the Goldy we all know and love was lurking there...\"",
+      "traduccion": "\"Pero allí acechaba la sombra del Doradito que todos conocemos y queremos...\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "43985",
+      "original": "\"Next time, on the finale of Tiger&Shorts Hanafuda Journal...[lr]",
+      "traduccion": "\"La próxima vez, en el final del Diario de Hanafuda del Tigre y el Pantalón de Gimnasia...[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "43986",
+      "original": "'Kabukijo Kotomine Castle of Vice Appears! Run, Lancer! It Explodes in One Second!'\"",
+      "traduccion": "«¡Aparece el castillo del vicio de Kotomine en Kabukijo! ¡Corre, Lancer! ¡Explota en un segundo!»\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "43987",
+      "original": "\"Silver out...![lr]",
+      "traduccion": "\"¡Aquí se despide Silver...![lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "43988",
+      "original": "Also, I only have one second left to live.\"[wm canskip=0][wdash canskip=0][nolr][p]",
+      "traduccion": "Además, solo me queda un segundo de vida.\"[wm canskip=0][wdash canskip=0][nolr][p]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "43989",
+      "original": "\"But y'know...\"",
+      "traduccion": "\"Pero, ¿sabes...?\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "43990",
+      "original": "\"Our Illya never made any comebacks about her gym shorts...\"",
+      "traduccion": "\"Nuestra Illya nunca se defendió cuando se metían con su pantalón de gimnasia...\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "43991",
+      "original": "\"Maybe gym shorts are justified in her world...\"[nolr][p]",
+      "traduccion": "\"Tal vez en su mundo sí tenga sentido llevar pantalón de gimnasia...\"[nolr][p]"
+    }
+  ]
+}

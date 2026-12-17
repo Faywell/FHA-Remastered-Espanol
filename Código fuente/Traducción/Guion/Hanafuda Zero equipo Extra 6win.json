@@ -1,0 +1,28 @@
+{
+  "sha256_origen": "9ca036b33064da01ac8e04415ddde1a70fe56279b4c0c8fd4446a4434d7e40f2",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/26inr0ubj05il7fln4rqmfvm6d.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44697",
+      "original": "\"I win! Now, be a good girl and get in my cage, Manaka...[wvl canskip=false time=200][hffacechg2 chara=セイバーext face=驚き pos=winner time=400 textclear=0][hfangry layer=2] Hm? What the[line len=2]my body is being pulled back...!\"",
+      "traduccion": "\"¡Gané! Ahora, sé buena y entra en mi jaula, Manaka...[wvl canskip=false time=200][hffacechg2 chara=セイバーext face=驚き pos=winner time=400 textclear=0][hfangry layer=2] ¿Mmm? Qué demonios[line len=2] mi cuerpo está retrocediendo...!\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44698",
+      "original": "\"Ah, I see. There's nothing to keep us here since our summoner got knocked out. [wvl][hffacechg2 chara=キャスターext face=喜 pos=winner time=400 textclear=0][hfpop layer=2]Ciao, little Sakura![humming]\"",
+      "traduccion": "\"Ah, ya veo. Como quien nos invocó quedó inconsciente, no hay nada que nos retenga aquí. [wvl][hffacechg2 chara=キャスターext face=喜 pos=winner time=400 textclear=0][hfpop layer=2]¡Ciao, pequeña Sakura![humming]\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44699",
+      "original": "\"Thank god, we can finally go back to where we belong... [wvl canskip=false time=200][hffacechg2 chara=アーチャーext face=笑顔 pos=winner time=400 textclear=0][hfsigh layer=2]Evil never prospers, Saber. Just give up on her.\"",
+      "traduccion": "\"Gracias a Dios, ya podemos volver a donde pertenecemos... [wvl canskip=false time=200][hffacechg2 chara=アーチャーext face=笑顔 pos=winner time=400 textclear=0][hfsigh layer=2]El mal jamás prospera, Saber. Olvídate de ella.\""
+    }
+  ]
+}

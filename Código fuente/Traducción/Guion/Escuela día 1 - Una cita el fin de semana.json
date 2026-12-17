@@ -1,0 +1,112 @@
+{
+  "sha256_origen": "a88dbe8934e9f3b29c1a28ebe7faeae5a9730d860bb5e537bbebff44c757a40b",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0cilrvob0t66sfdodfbtintb3s.epk",
+  "entradas": [
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "11330",
+      "original": "\"Got it[line len=2][wvl canskip=0 time=1000]Oh, I don't have to tell Saber this, right?\"[lr]",
+      "traduccion": "\"Entendido[line len=2][wvl canskip=0 time=1000]Ah, no hace falta que se lo diga a Saber, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "11331",
+      "original": "\"...I don't mind if you bring her.\"",
+      "traduccion": "\"...No me importa si la traes\"."
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "11332",
+      "original": "She laughs at me. I feel like she's saying, \"Are you a chicken that can't even come to a date by yourself?\" in a roundabout way.[lr]",
+      "traduccion": "Se ríe de mí. Tengo la impresión de que me está diciendo, de forma indirecta, «¿Eres un gallina que ni siquiera puede ir solo a una cita?».[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "11333",
+      "original": "Of course that's not true, but I just asked out of courtesy if Tohsaka prefers Saber to come along.",
+      "traduccion": "Claro que no es eso. Solo pregunté por cortesía, por si Tohsaka prefería que Saber nos acompañara."
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "11334",
+      "original": "\"...Of course I'd prefer one-on-one, fair and square.\"[lr]",
+      "traduccion": "\"...Por supuesto que prefiero que sea uno contra uno, en igualdad de condiciones\".[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "11335",
+      "original": "\"I know, I'd prefer that too.\"[lr]",
+      "traduccion": "\"Ya sé. Yo también lo prefiero\".[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "11336",
+      "original": "I feel like this is more like a duel than a date... A date with Tohsaka is like a fight with real swords, [se storage=se020.wav]so I guess technically, I'm not wrong.",
+      "traduccion": "Me da la impresión de que esto se parece más a un duelo que a una cita... Una cita con Tohsaka es como pelear con espadas de verdad, [se storage=se020.wav]así que, técnicamente, tampoco voy desencaminado."
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "11337",
+      "original": "\"...Oh, the bell.\"[lr]",
+      "traduccion": "\"...Ah, el timbre\".[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "11338",
+      "original": "\"Yeah, we should get going... [cacheimage storage=凛制服08b(近)][wvl canskip=0 time=300][chgfg time=300 storage=凛制服08b(近) textoff=0]I wonder what I'll be told if someone was watching earlier.\" [lr]",
+      "traduccion": "\"Sí, deberíamos irnos... [cacheimage storage=凛制服08b(近)][wvl canskip=0 time=300][chgfg time=300 storage=凛制服08b(近) textoff=0]Me pregunto qué me dirán si alguien nos vio antes\". [lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "11339",
+      "original": "\"It can't be helped for you. But for me, I'll go through a harder time since I was the one carrying you.\"[lr]",
+      "traduccion": "\"En tu caso no hay mucho que hacer. Pero a mí me va a ir peor, porque fui yo quien te llevó en brazos\".[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "11340",
+      "original": "...Especially from Issei.[lr]",
+      "traduccion": "...Sobre todo con Issei.[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "11341",
+      "original": "[chgfg time=300 storage=凛制服03d(近) textoff=0]If I say it was an urgent rescue of one's life, he should understand.",
+      "traduccion": "[chgfg time=300 storage=凛制服03d(近) textoff=0]Si le explico que era un rescate de vida o muerte, debería entenderlo."
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "11342",
+      "original": "\"Yeah... Well, I'll make that up to you with our date too.[lr]",
+      "traduccion": "\"Sí... Bueno, también te compensaré por eso en la cita.[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "11343",
+      "original": "Look forward to it, Emiya.\"",
+      "traduccion": "Puedes ir haciéndote ilusiones, Emiya\"."
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "911240",
+      "original": "I can't leave her lying like this. I should hurry and carry her to the nurse's office.[r]",
+      "traduccion": "No puedo dejarla tendida así. Tengo que llevarla a la enfermería cuanto antes.[r]"
+    }
+  ]
+}

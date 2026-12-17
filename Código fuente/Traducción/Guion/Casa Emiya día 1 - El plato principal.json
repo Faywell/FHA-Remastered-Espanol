@@ -1,0 +1,259 @@
+{
+  "sha256_origen": "29815a5e903887377da775d3e31f84e97b2019fa46e9937516fe2a984709620f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0g7qt3eu439os3l9hrdnlbhrft.epk",
+  "entradas": [
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "2142",
+      "original": "So I have a task for you, Chef Matou.\"[lr]",
+      "traduccion": "Así que tengo una tarea para ti, chef Matou\".[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "2143",
+      "original": "I raise my voice to a professor-like timbre, and Sakura suddenly stands up straight.",
+      "traduccion": "Pongo voz de profesor y Sakura se pone firme de golpe."
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "2144",
+      "original": "\"At your service, Head Chef Emiya, sir!\"[lr]",
+      "traduccion": "\"¡A sus órdenes, chef Emiya!\"[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "2145",
+      "original": "\"Good response. Thanks.[lr]",
+      "traduccion": "\"Buena respuesta. Gracias.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "2146",
+      "original": "So, tonight's menu concept is 'we're going to be selfish.'\"[lr]",
+      "traduccion": "Bien, el tema del menú de esta noche es ‘salir de nuestra concha’\".[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "2147",
+      "original": "\"I see, sir! So that is the concept!\"[lr]",
+      "traduccion": "\"¡Entiendo, señor! ¡Ese es el tema!\"[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "2148",
+      "original": "Chef Matou stares at me eagerly.",
+      "traduccion": "La chef Matou me mira con entusiasmo."
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "2149",
+      "original": "\"And I've been thinking about letting you develop the main course.\"[lr]",
+      "traduccion": "\"Y estaba pensando en dejarte a cargo del plato principal\".[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "2150",
+      "original": "\"Yes, you've been thinking[line len=2]wait, whaaaat!?\"[lr]",
+      "traduccion": "\"Sí, estaba pensando[line len=2]¡espera, ¿quééé?!\"[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "2151",
+      "original": "Sakura's astonished to have such a big responsibility.",
+      "traduccion": "Sakura se queda sorprendida al recibir tanta responsabilidad."
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "2152",
+      "original": "\"W-well... [cacheimage storage=桜私服12a(中)][wvl canskip=false time=300][chgfg storage=桜私服12a(中) time=200 textoff=0]I'm sorry Senpai, but I don't have any ideas...\"[lr]",
+      "traduccion": "\"B-bueno... [cacheimage storage=桜私服12a(中)][wvl canskip=false time=300][chgfg storage=桜私服12a(中) time=200 textoff=0]Perdón, Senpai, pero no se me ocurre nada...\"[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "2153",
+      "original": "\"You've got enough to work with, actually. Here's a hint: [cacheimage storage=桜私服12b(中)][wvl][chgfg storage=桜私服12b(中) time=200 textoff=0][font italic=true]we're going to be selfish[font italic=false].\"[lr]",
+      "traduccion": "\"En realidad ya tienes con qué empezar. Te doy una pista: [cacheimage storage=桜私服12b(中)][wvl][chgfg storage=桜私服12b(中) time=200 textoff=0][font italic=true]salir de nuestra concha[font italic=false]\".[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "2154",
+      "original": "\"Huh... Hmm... [resetwait][fg opacity=0 index=1000 time=200 pos=c storage=桜私服07c(中) textoff=0][wait mode=until canskip=false time=600][chgfg time=200 storage=桜私服12d(中) textoff=0 last=桜私服12a(中)][cacheimage storage=桜私服12d(中)][wvl canskip=false time=400]Oh. [wvl canskip=false time=300][movefg opacity=0 time=300 pos=r accel=1 storage=桜私服12d(中) textoff=0][wait canskip=false time=200][movefg opacity=255 time=400 pos=r accel=-2 storage=桜私服07c(中) textoff=0]Do you mean...\"[wm canskip=0][wm canskip=0][se storage=se505.wav]",
+      "traduccion": "\"¿Eh...? Mmm... [resetwait][fg opacity=0 index=1000 time=200 pos=c storage=桜私服07c(中) textoff=0][wait mode=until canskip=false time=600][chgfg time=200 storage=桜私服12d(中) textoff=0 last=桜私服12a(中)][cacheimage storage=桜私服12d(中)][wvl canskip=false time=400]Ah. [wvl canskip=false time=300][movefg opacity=0 time=300 pos=r accel=1 storage=桜私服12d(中) textoff=0][wait canskip=false time=200][movefg opacity=255 time=400 pos=r accel=-2 storage=桜私服07c(中) textoff=0]¿Te refieres a...?\"[wm canskip=0][wm canskip=0][se storage=se505.wav]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "2155",
+      "original": "Sakura seems to have some idea.[lr]",
+      "traduccion": "Parece que a Sakura se le ocurre algo.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "2156",
+      "original": "She quickly pulls a pack of seafood out of the refrigerator. That's right, what I meant was...",
+      "traduccion": "Saca enseguida un paquete de mariscos del refrigerador. Eso es, me refería a..."
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "2157",
+      "original": "\"Oysters?\"[lr]",
+      "traduccion": "\"¿Ostras?\"[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "2158",
+      "original": "\"That's right, oysters... Call me selfish coming up with such 'low hanging fruit' jokes, but it is a shellfish, after all.\"[lr]",
+      "traduccion": "\"Exacto, ostras... Ya sé que era un chiste fácil, pero de alguna manera tenían que salir de su concha\".[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "2159",
+      "original": "\"I see, Senpai. That's ingenious.[lr]",
+      "traduccion": "\"Ya veo, Senpai. Qué ingenioso.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "2160",
+      "original": "I thought the pun was a little corny, but that's my mentor for you!\"[lr]",
+      "traduccion": "Pensé que el juego de palabras era un poco malo, ¡pero qué se puede esperar de mi maestro!\"[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "2161",
+      "original": "\"Argh.\"[lr]",
+      "traduccion": "\"Agh\".[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "2162",
+      "original": "My pupil has learned to zing me back.",
+      "traduccion": "Mi alumna ya aprendió a responderme con la misma moneda."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "2163",
+      "original": "\"Let's get back on topic.[lr]",
+      "traduccion": "\"Volvamos al tema.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "2164",
+      "original": "Did you buy these oysters in the fridge?\"[lr]",
+      "traduccion": "¿Tú compraste estas ostras?\"[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "2165",
+      "original": "\"Yes. I know live ones with their shells intact are better, but...\"[lr]",
+      "traduccion": "\"Sí. Ya sé que son mejores vivas y con la concha entera, pero...\"[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "2166",
+      "original": "\"Fresh enough to be eaten just with lemon, huh... I guess we can't afford to do that this time. So, how are you going to cook these? Fried?\"[lr]",
+      "traduccion": "\"Están tan frescas que podríamos comerlas solo con limón... Supongo que esta vez no nos lo podemos permitir. Entonces, ¿cómo vas a prepararlas? ¿Fritas?\"[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "2167",
+      "original": "\"Ah, I was thinking about using them in a gratin. Frying would work too, though.\"",
+      "traduccion": "\"Ah, pensaba hacerlas gratinadas. Aunque fritas también quedarían bien\"."
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "2168",
+      "original": "Good, now our dinner concept has proper variety.[lr]",
+      "traduccion": "Bien, ahora sí tenemos una cena variada.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "2169",
+      "original": "No one should complain now. I expect Fuji-nee to celebrate, in fact.",
+      "traduccion": "Ya nadie debería quejarse. De hecho, creo que Fuji-nee lo va a celebrar."
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "2170",
+      "original": "\"Let's split up the work, then. You do the salad and gratin, and I'll work on the fried foods.\"[lr]",
+      "traduccion": "\"Entonces repartamos el trabajo. Tú prepara la ensalada y el gratinado, y yo me encargo de las frituras\".[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "2171",
+      "original": "\"But you'll be doing most of the work, then.\"[lr]",
+      "traduccion": "\"Pero entonces harás casi todo el trabajo\".[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "2172",
+      "original": "\"You have to make a white sauce, so there's plenty of work to go around. [cacheimage storage=桜私服05d(中)][wvl][chgfg time=300 storage=桜私服05d(中) textoff=0]It's also easier if just one person controls the heat.\"",
+      "traduccion": "\"Tú tienes que hacer la salsa blanca, así que hay trabajo de sobra para los dos. [cacheimage storage=桜私服05d(中)][wvl][chgfg time=300 storage=桜私服05d(中) textoff=0]Además, es más fácil si solo una persona controla el fuego\"."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "2173",
+      "original": "[chgfg time=300 storage=桜私服01c(中) textoff=0]We efficiently divide up the tasks and get to work.[lr]",
+      "traduccion": "[chgfg time=300 storage=桜私服01c(中) textoff=0]Nos repartimos bien las tareas y nos ponemos a trabajar.[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "2174",
+      "original": "When there's multiple people in the kitchen, you have to think about who uses the oven in what order. Cooking with even two people isn't easy.",
+      "traduccion": "Cuando hay varias personas en la cocina, hay que pensar quién va a usar el horno y en qué orden. Hasta cocinar entre dos es complicado."
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "2175",
+      "original": "\"Let's get started, Senpai!\"[lr]",
+      "traduccion": "\"¡Empecemos, Senpai!\"[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "2176",
+      "original": "\"First to peel the persimmons... Oh, they have seeds, so make sure you cut them in the right direction.\"[lr]",
+      "traduccion": "\"Primero hay que pelar los caquis... Ah, tienen semillas. Asegúrate de cortarlos en la dirección correcta\".[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "2177",
+      "original": "\"Yes! I'll do my best!\"",
+      "traduccion": "\"¡Sí! ¡Haré lo mejor que pueda!\""
+    }
+  ]
+}

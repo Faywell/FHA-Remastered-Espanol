@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "a378191b350a0eb26e1d31d69ade0625cb167dacf74ca05982c3cd448a51e1eb",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0ebtofif818214qvjv82sfbs22.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41993",
+      "original": "\"The guide said it should be around here. We arrived more quickly than I expected.\"",
+      "traduccion": "\"La guía decía que debía de estar por aquí. Llegamos más rápido de lo que esperaba.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41994",
+      "original": "\"We're only halfway there, Master.[lr]",
+      "traduccion": "\"Solo vamos por la mitad del camino, Master.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41995",
+      "original": "I agree it's been a cakewalk, though. At this rate, we'll reach the final boss in no ti[line len=2]\"[nolr]",
+      "traduccion": "Aunque sí, ha sido pan comido. A este paso llegaremos al jefe final en un san[line len=2]\"[nolr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41996",
+      "original": "\"Well.\"",
+      "traduccion": "\"Bueno.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41997",
+      "original": "\"Oof.\"",
+      "traduccion": "\"Uf.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "41999",
+      "original": "\"Oh, if it isn't Bazett and Avenger.\"",
+      "traduccion": "\"Ah, pero si son Bazett y Avenger.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42000",
+      "original": "\"L-Lancer![lr]",
+      "traduccion": "\"¡L-Lancer![lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42001",
+      "original": "Caren wasn't out here by herself!?\"",
+      "traduccion": "¿¡Caren no vino sola!?\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42002",
+      "original": "\"Of course not.[lr]",
+      "traduccion": "\"Por supuesto que no.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42003",
+      "original": "If my Master's going out, I'm supposed to help her.\"",
+      "traduccion": "Si mi Master sale, me toca ayudarla.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42004",
+      "original": "\"I'm the one who's surprised, though.[lr]",
+      "traduccion": "\"Aunque el sorprendido soy yo.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42005",
+      "original": "You actually showed up. I thought you were going to ignore this whole commotion.\"",
+      "traduccion": "De verdad viniste. Pensé que ibas a pasar de todo este alboroto.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42006",
+      "original": "\"D-don't underestimate me. I'm...I'm more than confident enough to keep up with this game!\"",
+      "traduccion": "\"N-no me subestimes. ¡Tengo... tengo confianza de sobra para seguirles el ritmo!\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42007",
+      "original": "\"It's a good chance to loosen up.[lr]",
+      "traduccion": "\"Es una buena oportunidad para relajarse.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42008",
+      "original": "This looks like it could be fun, Master.\"[nolr]",
+      "traduccion": "Parece que podría ser divertido, Master.\"[nolr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42009",
+      "original": "\"Yeah, yeah, enough mushy stuff.[lr]",
+      "traduccion": "\"Sí, sí, basta de ternuras.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42010",
+      "original": "Your Master is that tomalley woman, hound. You're barking up the wrong tree.\"",
+      "traduccion": "Tu Master es la de las tripas de cangrejo, sabueso. Le estás ladrando al árbol equivocado.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42011",
+      "original": "\"Huh? Oh, right.[lr]",
+      "traduccion": "\"¿Eh? Ah, cierto.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42012",
+      "original": "Sorry, I got carried away. Don't worry about it, mad dog.\"",
+      "traduccion": "Perdón, me dejé llevar. No te preocupes, perro rabioso.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42013",
+      "original": "\"Tomalley...?[lr]",
+      "traduccion": "\"¿Tripas de cangrejo...?[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42014",
+      "original": "Tomalley...tomalley...tomalley...[lr]",
+      "traduccion": "Tripas de cangrejo... tripas de cangrejo... tripas de cangrejo...[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "42015",
+      "original": "Archer, what is 'tomalley'?\"",
+      "traduccion": "Archer, ¿qué significa eso?\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "42016",
+      "original": "\"Um, I think it's crab entrails.[lr]",
+      "traduccion": "\"Eh, creo que se refiere a las entrañas del cangrejo.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "42017",
+      "original": "After all, Caren...\"[nolr]",
+      "traduccion": "Después de todo, Caren...\"[nolr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "42018",
+      "original": "\"When your guts come flying out, it kinda looks like a crab.[lr]",
+      "traduccion": "\"Cuando se te salen las tripas, parecen un cangrejo.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "42019",
+      "original": "If you were to judge it based on the silhouette alone, you'd look like a boss from a shoot 'em up game.\"",
+      "traduccion": "Por la silueta, diría que pareces un jefe de un juego de disparos.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "42021",
+      "original": "\"Enough fraternizing, Lancer.\"",
+      "traduccion": "\"Basta de confraternizar, Lancer.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "42022",
+      "original": "\"Pleasant day to you, Bazett.[lr]",
+      "traduccion": "\"Buen día, Bazett.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "42023",
+      "original": "You seem to be looking for the onsen as well.\"",
+      "traduccion": "Veo que tú también buscas el onsen.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "42024",
+      "original": "\"Don't play innocent with me. You made those flyers.\"",
+      "traduccion": "\"No te hagas la inocente conmigo. Tú hiciste esos folletos.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "42025",
+      "original": "\"I thought you'd be waiting in ambush at the end, but you've decided to head us off now, instead.\"",
+      "traduccion": "\"Creí que nos tenderías una emboscada al final, pero veo que decidiste cortarnos el paso ahora.\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "42026",
+      "original": "\"Hm? [wait canskip=0 time=400]I haven't the faintest idea what you mean, but the Lord must have guided you to me.\"",
+      "traduccion": "\"¿Mmm? [wait canskip=0 time=400]No tengo la menor idea de qué hablas, pero el Señor debió de guiarte hasta mí.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "42027",
+      "original": "\"If you're itching for bloodshed, I'll give it to you.[lr]",
+      "traduccion": "\"Si estás sedienta de sangre, te daré lo que pides.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "42028",
+      "original": "...Yes, dogs do need to be disciplined.\"",
+      "traduccion": "...Sí, a los perros se los debe disciplinar.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "42029",
+      "original": "\"Umm, you're pointing that bloodlust the wrong way.[lr]",
+      "traduccion": "\"Eh, estás apuntando esas ganas de matar en la dirección equivocada.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "42030",
+      "original": "Point that glare at Bazett, not me.\"",
+      "traduccion": "Mira así a Bazett, no a mí.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "42031",
+      "original": "\"...Haah. There's nothing more tragic than a dog biting the hand that feeds it. The shock might tear my heart in two.\"",
+      "traduccion": "\"...Ay. No hay nada más trágico que un perro que muerde la mano que le da de comer. La impresión podría partirme el corazón.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "42032",
+      "original": "\"...I'm such a shameful woman. My heart is beating so fast, it's as if I'm a maiden in love.\"",
+      "traduccion": "\"...Soy una mujer de lo más indecorosa. Me late el corazón como a una doncella enamorada.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "42033",
+      "original": "\"I almost can't take it anymore. The thought of a dog being drawn and quartered in front of me is sending my heart aflutter.\"",
+      "traduccion": "\"Casi no puedo soportarlo. Solo pensar en que descuarticen a un perro delante de mí me acelera el corazón.\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "42034",
+      "original": "\"Yup. No escaping from that 'maidenly' necrophilia.\"",
+      "traduccion": "\"Sí. Es imposible escapar de esa necrofilia tan «de doncella».\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "42035",
+      "original": "\"...Fine.[lr]",
+      "traduccion": "\"...Está bien.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "42036",
+      "original": "Good luck, Bazett. I'll be hanging out in the back, ready to cheer you on in case you want to run.\"",
+      "traduccion": "Buena suerte, Bazett. Me quedaré atrás para darte ánimos por si quieres salir corriendo.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "42037",
+      "original": "\"Leave it to me. I'll protect you![lr]",
+      "traduccion": "\"Déjamelo a mí. ¡Yo te protegeré![lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "42038",
+      "original": "It's time to settle this, Caren!\"",
+      "traduccion": "¡Es hora de arreglar cuentas, Caren!\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "42039",
+      "original": "\"You're like a bull before the matador, Bazett.[lr]",
+      "traduccion": "\"Pareces un toro frente al torero, Bazett.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "42040",
+      "original": "Very well. This really isn't my style, but I'll face you myself.\"",
+      "traduccion": "Muy bien. No es mi estilo, pero me enfrentaré a ti en persona.\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "42041",
+      "original": "\"Huh? You aren't going to give us any orders, Master? I thought your shroud didn't work on women.\"",
+      "traduccion": "\"¿Eh? ¿No nos vas a dar órdenes, Master? Creí que tu sudario no funcionaba con mujeres.\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "42042",
+      "original": "\"That's just your prejudice, Archer. This is Bazett we're talking about. The Holy Shroud sees not one's physical sex, but the gender of the soul.\"",
+      "traduccion": "\"Eso es un prejuicio tuyo, Archer. Estamos hablando de Bazett. El Holy Shroud percibe el género del alma y pasa por alto el sexo del cuerpo.\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "42043",
+      "original": "\"So it might work,[lr]",
+      "traduccion": "\"Así que puede que funcione,[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "42044",
+      "original": "if you catch my meaning.\"",
+      "traduccion": "si entiendes a lo que me refiero.\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "42045",
+      "original": "\"He. Hehe. Hehehehehe![lr]",
+      "traduccion": "\"Je. Je, je. ¡Jejejejeje![lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "42046",
+      "original": "Don't stop me, Aŋra. [wm canskip=0][hfangry layer=0]It's legal to kill someone in the ring...!\"[nolr]",
+      "traduccion": "No me detengas, Aŋra. [wm canskip=0][hfangry layer=0]¡En el cuadrilátero es legal matar a alguien...!\"[nolr]"
+    }
+  ]
+}

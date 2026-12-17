@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "421c26f2e27daab949c4407ae41b3e7c4abc41cf830e1484cbd6b73c95354b98",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6ki04e3j14a1llprjatdc9sqm6.epk",
+  "entradas": [
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "4527",
+      "original": "I thought that I might have treated it too roughly, and I'd like to ask you to repair it.\"",
+      "traduccion": "Pensé que quizá la había tratado con demasiada brusquedad, y quería pedirte que la arreglaras.\""
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "4528",
+      "original": "\"Yeah, you said that earlier.[lr]",
+      "traduccion": "\"Sí, eso lo dijiste antes.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "4529",
+      "original": "Also, that's a cat tower, not a bicycle.[lr]",
+      "traduccion": "Además, eso es un rascador para gatos, no una bicicleta.[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "4530",
+      "original": "It's supposed to be an all-purpose jungle gym that cats can scratch or climb on. Fuji-nee picked it up somewhere and dumped it in the shed.\"[wm canskip=0]",
+      "traduccion": "Es como una estructura multiuso para que los gatos arañen y trepen. Fuji-nee la recogió en alguna parte y la dejó en el cobertizo.\"[wm canskip=0]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "4532",
+      "original": "The bicycle is on the floor.",
+      "traduccion": "La bicicleta está en el suelo."
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "4533",
+      "original": "\"YAAAAAAHHH!\"[rf][lr]",
+      "traduccion": "\"¡YAAAAAAH!\"[rf][lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "4534",
+      "original": "\"Wha!?\"[lr]",
+      "traduccion": "\"¡¿Qué?!\"[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "4535",
+      "original": "The white critter dives again, breaking the awkward silence.[lr]",
+      "traduccion": "La criaturita blanca vuelve a lanzarse y rompe el silencio incómodo.[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "4536",
+      "original": "Ahh, this little berserker never misses a chance to cause chaos![lr]",
+      "traduccion": "Ah, ¡esta pequeña berserker no pierde la oportunidad de armar un caos![lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "4537",
+      "original": "This time, the comet makes a beeline for Rider!",
+      "traduccion": "¡Esta vez el cometa va directo hacia Rider!"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "4538",
+      "original": "\"Catch her, Rider!\"[rf][lr]",
+      "traduccion": "\"¡Atrápala, Rider!\"[rf][lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "4539",
+      "original": "\"Huh? Uh, right! [movefg textoff=0 opacity=0 time=300 pos=c accel=3 storage=ライダー私服02b(遠)]...Eeek!?\"[lr]",
+      "traduccion": "\"¿Eh? ¡Ah, claro! [movefg textoff=0 opacity=0 time=300 pos=c accel=3 storage=ライダー私服02b(遠)]...¡¿Ay?!\"[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "4540",
+      "original": "It's okay[line len=2][lr]",
+      "traduccion": "No pasa nada[line len=2][lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "4541",
+      "original": "With Rider's physique and strength, she should easily be able to catch Illya!",
+      "traduccion": "¡Con el físico y la fuerza de Rider, seguro que puede atrapar a Illya sin problema!"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "4542",
+      "original": "Man, being tall sure must be nice.[lr]",
+      "traduccion": "Vaya, qué bien debe de ser tan alta.[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "4543",
+      "original": "See, she won't even stumble when she catches Illya.[lr]",
+      "traduccion": "Mira, ni siquiera va a tambalearse cuando atrape a Illya.[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "4544",
+      "original": "She won't stumble...[lr]",
+      "traduccion": "No se va a tambalear...[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "4545",
+      "original": "\"Um, why?\"[lr]",
+      "traduccion": "\"Eh, ¿por qué?\"[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "4546",
+      "original": "Rider's as still as a stone statue.",
+      "traduccion": "Rider se queda tan quieta como una estatua."
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "4547",
+      "original": "\"...Ah, [wvl][se storage=se045.wav]eek...!\"[lr]",
+      "traduccion": "\"...Ah, [wvl][se storage=se045.wav]¡ay...!\"[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "4548",
+      "original": "\"R-Rider!?\"[lr]",
+      "traduccion": "\"¡¿R-Rider?!\"[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "4549",
+      "original": "\"Yaaay, Rider's scared, ahahaha!\"[lr]",
+      "traduccion": "\"¡Bien, Rider tiene miedo! ¡Ja, ja, ja!\"[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "4550",
+      "original": "\"Ahh, [cacheimage storage=イリヤ06d(遠)][wvl][wm canskip=0][stoplquake][chgfg textoff=0 time=300 storage=イリヤ06d(遠) last=イリヤ05d(遠)]kyaaah!\"[rf]",
+      "traduccion": "\"Ahh, [cacheimage storage=イリヤ06d(遠)][wvl][wm canskip=0][stoplquake][chgfg textoff=0 time=300 storage=イリヤ06d(遠) last=イリヤ05d(遠)]¡aaaaah!\"[rf]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "4551",
+      "original": "Rider is [font italic=true]screaming[font italic=false].[lr]",
+      "traduccion": "Rider está [font italic=true]gritando[font italic=false].[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "4552",
+      "original": "And she's swaying on her feet while Illya's holding on to her. She seems to be going through a severe psychological ordeal.",
+      "traduccion": "Y se tambalea de pie mientras Illya sigue colgada de ella. Parece que lo está pasando fatal."
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "4553",
+      "original": "\"Ah, ah, ah...![cacheimage storage=イリヤ07b(近)][wvl][chgfg opacity=0 textoff=0 time=100 storage=イリヤ07b(近)] No, Shirou, get her off me!\"[lr]",
+      "traduccion": "\"¡Ah, ah, ah...![cacheimage storage=イリヤ07b(近)][wvl][chgfg opacity=0 textoff=0 time=100 storage=イリヤ07b(近)] ¡No, Shirou, quítamela de encima!\"[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "4554",
+      "original": "\"Excuse me, you shouldn't treat a fräulein like a caterpillar.[cacheimage storage=イリヤ03b(近)][wvl][chgfg textoff=0 time=300 storage=イリヤ03b(近)] This is what you get for doing that!\"[lr]",
+      "traduccion": "\"Con permiso. No hay que tratar a una fräulein como a una oruga.[cacheimage storage=イリヤ03b(近)][wvl][chgfg textoff=0 time=300 storage=イリヤ03b(近)] ¡Esto te pasa por hacerlo!\"[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "4555",
+      "original": "Illya hugs Rider around the neck and rubs their cheeks together.",
+      "traduccion": "Illya rodea el cuello de Rider con los brazos y le frota la mejilla con la suya."
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "4556",
+      "original": "\"GAAAAAAAH!!!\"[lr]",
+      "traduccion": "\"¡¡¡GAAAAAAH!!!\"[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "4557",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "4558",
+      "original": "Her reaction is incomprehensible.[lr]",
+      "traduccion": "No hay quien entienda su reacción.[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "4559",
+      "original": "Did I just stumble on some secret about Rider that none of us knew about?",
+      "traduccion": "¿Acabo de descubrir algún secreto de Rider que ninguno de nosotros conocía?"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "4560",
+      "original": "In fact, yes, I did.[lr]",
+      "traduccion": "Pues sí.[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "4561",
+      "original": "Let us now speak of a distant land.[lr]",
+      "traduccion": "Hablemos ahora de una tierra lejana.[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "4562",
+      "original": "It was a dark myth dyed in blood.[lr]",
+      "traduccion": "Era un mito sombrío, teñido de sangre.[lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "4563",
+      "original": "The story of the monster Medusa, whose very name brought dread.",
+      "traduccion": "La historia del monstruo Medusa, cuyo solo nombre inspiraba terror."
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "4564",
+      "original": "There was an otherworldly realm called the Shapeless Isle.[lr]",
+      "traduccion": "Había un reino ajeno al mundo de los hombres llamado Shapeless Isle.[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "4565",
+      "original": "It was an island in the distant reaches of Okeanos, known only to the three Graeae sisters.[lr]",
+      "traduccion": "Era una isla en los confines de Okeanos que solo conocían las tres hermanas Graeae.[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "4566",
+      "original": "It was said the terrible Gorgon lived there, a fallen goddess transformed into a monster.",
+      "traduccion": "Se decía que allí vivía la temible Gorgona, una diosa caída y convertida en monstruo."
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "4567",
+      "original": "Many warriors arrived on the shores of that enigmatic temple.[lr]",
+      "traduccion": "Muchos guerreros llegaron a las costas de aquel templo enigmático.[lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "4568",
+      "original": "Some went to verify the legend of the Gorgon,[lr]",
+      "traduccion": "Algunos fueron a comprobar la leyenda de la Gorgona.[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "4569",
+      "original": "while some sought to make their names by defeating it.[lr]",
+      "traduccion": "Otros querían hacerse un nombre derrotándola.[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "4570",
+      "original": "Others were sent there with great fanfare after being prophesied by an oracle,[lr]",
+      "traduccion": "A unos los mandaron con gran ceremonia tras la profecía de un oráculo,[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "4571",
+      "original": "while others silently took up sword and spear and bow, telling no one of their quest.",
+      "traduccion": "y otros empuñaron en silencio espada, lanza y arco, sin contarle a nadie su empresa."
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "4572",
+      "original": "None returned alive.[lr]",
+      "traduccion": "Ninguno volvió con vida.[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "4573",
+      "original": "Not a single man ever escaped the island.[lr]",
+      "traduccion": "Ni un solo hombre escapó de la isla.[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "4574",
+      "original": "They did not even return to the earth upon their deaths.[lr]",
+      "traduccion": "Ni siquiera volvieron a la tierra al morir.[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "4575",
+      "original": "They were turned to stone on the spot, and their lives ended there.",
+      "traduccion": "Allí mismo se volvieron piedra y allí acabaron sus vidas."
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "4576",
+      "original": "The bearer of Cybele, the Mystic Eyes of Petrification, lurked in the temple.[lr]",
+      "traduccion": "La portadora de Cybele, los Mystic Eyes of Petrification, acechaba en el templo.[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "4577",
+      "original": "Her long hair was like the silken threads from the Orient, and her skin was white like virgin snow.[lr]",
+      "traduccion": "Su larga cabellera parecía hecha de hilos de seda de Oriente, y su piel era blanca como la nieve intacta.[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "4578",
+      "original": "Furthermore, her demeanor was drier than the Nubian desert, and crueler than a sandstorm.",
+      "traduccion": "Además, su trato era más seco que el desierto de Nubia y más cruel que una tormenta de arena."
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "4579",
+      "original": "The bearer looked at the petrified men, and her eyes stopped on one.[lr]",
+      "traduccion": "La portadora observó a los hombres petrificados y fijó la mirada en uno de ellos.[lr]"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "4580",
+      "original": "It was a statue of a large spear-wielding man.[lr]",
+      "traduccion": "Era la estatua de un hombre corpulento que empuñaba una lanza.[lr]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "4581",
+      "original": "His brutish, bulging muscles spoke to the strength he had during his life.[lr]",
+      "traduccion": "Sus músculos abultados y toscos daban fe de la fuerza que había tenido en vida.[lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "4582",
+      "original": "The bearer examined the statue, her lips slightly curling up at the corner.[lr]",
+      "traduccion": "La portadora examinó la estatua, con una sonrisa apenas esbozada.[lr]"
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "4583",
+      "original": "She raised her strangely shaped dagger at the poor man.[se storage=se126.wav][se storage=se140.wav][se storage=se102.wav]",
+      "traduccion": "Levantó su daga de forma extraña y apuntó con ella al pobre hombre.[se storage=se126.wav][se storage=se140.wav][se storage=se102.wav]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "4584",
+      "original": "She wrapped the statue in chains connected to the pommel of her dagger.[lr]",
+      "traduccion": "Envolvió la estatua en las cadenas que salían del pomo de la daga.[lr]"
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "2fcbd99b105032bc45ce65de0a868b17f46a75c488d77776a637f9429fa774ba",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0cm8u754487sr1821uoj2at0lh.epk",
+  "entradas": [
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "45880",
+      "original": "\"In this case, you can 'Koi-Koi' without calling the match.\"",
+      "traduccion": "\"En ese caso puedes hacer Koi-Koi sin declarar el cierre.\""
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "45881",
+      "original": "\"Tweet tweet tweet, koi koi koi koi!\"",
+      "traduccion": "\"¡Pío, pío, pío, koi koi koi koi!\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "45882",
+      "original": "\"Spin round and round! (makes a racket)\"",
+      "traduccion": "\"¡Da vueltas y vueltas! (Arma un escándalo).\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "45883",
+      "original": "\"R-right...\"",
+      "traduccion": "\"S-sí...\""
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "45884",
+      "original": "\"Koi-Koi can be the right move if you're aiming to build high-scoring hands and want to deal more damage to the opponent.\"",
+      "traduccion": "\"Hacer Koi-Koi puede convenirte si buscas una combinación que valga más puntos para infligir más daño a tu oponente.\""
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "45885",
+      "original": "\"If you can't call the match because you don't have a hand, or you decide to Koi-Koi, the other player's turn begins. Everything else is done the same way, in the same order.\"",
+      "traduccion": "\"Si no puedes declarar el cierre porque no tienes una combinación válida, o decides hacer Koi-Koi, comienza el turno del otro jugador. El resto se hace igual, en el mismo orden.\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "45886",
+      "original": "\"Both players continue to alternate turns until someone calls the match or runs out of hand cards.\"",
+      "traduccion": "\"Los jugadores se turnan hasta que alguien declara el cierre o se queda sin cartas en la mano.\""
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "45887",
+      "original": "\"If you run out of hand cards without completing a scoring hand, the cards are re-dealt and the game starts over. This will happen as long as both players have points.\"",
+      "traduccion": "\"Si se acaban las cartas de la mano sin formar una combinación válida, se vuelven a repartir y se empieza de nuevo. Así será mientras ambos jugadores tengan puntos.\""
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "45888",
+      "original": "\"Now, in Koi-Koi, the rule is that points are counted in increments of 'mon'[line len=2]one mon, two mon...\"",
+      "traduccion": "\"Ahora bien, en Koi-Koi los puntos se cuentan en «mon»: [line len=2]un mon, dos mon...\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "45889",
+      "original": "\"Each player begins the game with 12 points, and the player who gets the match called on them loses points according to the challenger's hand.\"",
+      "traduccion": "\"Cada jugador empieza con 12 puntos. Cuando uno declara el cierre, su oponente pierde tantos puntos como valga la combinación.\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "45890",
+      "original": "\"The game ends once a player has zero points. The player who still has points remaining wins.\"",
+      "traduccion": "\"La partida termina cuando un jugador se queda sin puntos. Gana quien aún tenga puntos.\""
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "45891",
+      "original": "\"...If the player who isn't the dealer manages to create a hand with the last card they gain, the match will automatically be called. Be aware of that.\"",
+      "traduccion": "\"...Si el jugador que va segundo forma una combinación con la última carta que recoge, el cierre se declara automáticamente. Ténganlo presente.\""
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "45892",
+      "original": "\"Is that understood?\"",
+      "traduccion": "\"¿Se entendió?\""
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "45893",
+      "original": "\"Too easy.\"",
+      "traduccion": "\"Demasiado fácil.\""
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "45894",
+      "original": "\"Too easy.\"",
+      "traduccion": "\"Demasiado fácil.\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "45895",
+      "original": "\"Now to discuss the cards themselves. In addition to the months, each card has four types:\"",
+      "traduccion": "\"Ahora hablemos de las cartas. Además de clasificarse por mes, se dividen en cuatro tipos:\""
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "45896",
+      "original": "\"Ko, Tane, Tan, and Kasu.\"",
+      "traduccion": "\"Ko, Tane, Tan y Kasu.\""
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "45897",
+      "original": "\"There are 5 Ko cards with vivid illustrations corresponding to January, March, August, November, and December.\"",
+      "traduccion": "\"Hay 5 cartas Ko con ilustraciones llamativas. Corresponden a enero, marzo, agosto, noviembre y diciembre.\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "45898",
+      "original": "\"You can use Ko cards to create high-scoring hands ranging from Sanko to Goko.\"",
+      "traduccion": "\"Con las cartas Ko puedes formar combinaciones de muchos puntos, desde Sanko hasta Goko.\""
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "45899",
+      "original": "\"Tane cards are illustrated mainly with animals.\"",
+      "traduccion": "\"Las cartas Tane suelen llevar dibujos de animales.\""
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "45900",
+      "original": "\"You can create hands such as Tane or Inoshikacho with them.\"",
+      "traduccion": "\"Con ellas puedes formar combinaciones como Tane o Inoshikacho.\""
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "45901",
+      "original": "\"Kitty, deer, butterfly?\"",
+      "traduccion": "\"¿Gatito, ciervo y mariposa?\""
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "45902",
+      "original": "\"No cats here. Sorry!\"",
+      "traduccion": "\"¡Aquí no hay gatos! ¡Lo siento!\""
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "45903",
+      "original": "\"Moving on... The Tan cards have red and blue ribbons on them. They can form the Tan, Akatan, and Aotan hands.\"",
+      "traduccion": "\"Sigamos... Las cartas Tan llevan cintas rojas o azules. Sirven para formar las combinaciones Tan, Akatan y Aotan.\""
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "45904",
+      "original": "\"There are three blue Ribbon cards. However, there are 3 red Ribbon cards with text, and 4 red Ribbon cards without text, for a total of 7.\"",
+      "traduccion": "\"Hay 3 cartas de cinta azul. Las de cinta roja son 7 en total: 3 con texto y 4 sin él.\""
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "45905",
+      "original": "\"Cards that are neither Ko, Tane, nor Tan cards fall under the Kasu category.\"",
+      "traduccion": "\"Las cartas que no son Ko, Tane ni Tan pertenecen a la categoría Kasu.\""
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "45906",
+      "original": "\"Even among us, there are those who cannot grasp their merits...\"",
+      "traduccion": "\"Hasta entre los nuestros hay quienes no saben apreciar su valor...\""
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "45907",
+      "original": "\"Even Kasu cards can form Kasu hands.\"",
+      "traduccion": "\"Incluso con las cartas Kasu se puede formar una combinación Kasu.\""
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "45908",
+      "original": "\"Only a fool might try to win a battle one point at a time... a fool...[wvl canskip=false time=400][hffacechg2 chara=アサ子 face=哀 pos=winner time=400 textclear=0][hfsweat layer=2 ox=-150 oy=30][hfangry layer=2]Zayd... I'm sorry, so sorry...\"",
+      "traduccion": "\"Solo un necio intentaría ganar una batalla punto a punto... un necio...[wvl canskip=false time=400][hffacechg2 chara=アサ子 face=哀 pos=winner time=400 textclear=0][hfsweat layer=2 ox=-150 oy=30][hfangry layer=2] Zayd... Lo siento, lo siento mucho...\""
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "45909",
+      "original": "\"That should do for the cards. Now let's move on to the hands.\"",
+      "traduccion": "\"Con eso basta para las cartas. Pasemos a las combinaciones.\""
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "45910",
+      "original": "\"There are 12 scoring hands in Koi-Koi. Essentially, you can create hands by collecting the same type of card.\"",
+      "traduccion": "\"Hay 12 combinaciones válidas en Koi-Koi. En esencia, las formas reuniendo cartas del mismo tipo.\""
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "45911",
+      "original": "\"Collect Ko cards to form the Sanko, Shiko, or Goko hands.\"",
+      "traduccion": "\"Reúne cartas Ko para formar Sanko, Shiko o Goko.\""
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "45912",
+      "original": "\"Ame, the 'Rain' card, cannot be part of Sanko, and Ameshiko is worth only 7 points, instead of 8.\"",
+      "traduccion": "\"Ame, la carta de la lluvia, no puede usarse para formar Sanko, y Ameshiko vale 7 puntos en vez de 8.\""
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "45913",
+      "original": "\"Ko cards can also be combined with a Tane card to form the Hanamizake and Tsukimizake hands, as you can see.\"",
+      "traduccion": "\"Como puedes ver, también puedes combinar cartas Ko con una Tane para formar Hanamizake y Tsukimizake.\""
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "45914",
+      "original": "\"Next is Inoshikacho. You can add other Tane cards to this hand to achieve an even higher score. It isn't easy, though.\"",
+      "traduccion": "\"La siguiente es Inoshikacho. Puedes añadir otras cartas Tane a esta combinación para conseguir más puntos. No es fácil.\""
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "45915",
+      "original": "\"The Akatan and Aotan hands can also be combined with other Tan cards for extra points.\"",
+      "traduccion": "\"También puedes añadir otras cartas Tan a las combinaciones Akatan y Aotan para conseguir puntos extra.\""
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "45916",
+      "original": "\"Akatan requires Tan cards with text on them, so be careful. If both Aotan and Akatan are present, they are worth a total of 10 points.\"",
+      "traduccion": "\"Ojo, para Akatan necesitas cartas Tan con texto. Si completas Aotan y Akatan, las dos juntas valen 10 puntos.\""
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "45917",
+      "original": "\"Collect all five Tane cards to form the Tane hand.\"",
+      "traduccion": "\"Reúne cinco cartas Tane para formar la combinación Tane.\""
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "45918",
+      "original": "\"Similarly, collecting any five Tan cards will form the Tan hand, even if you lack enough for Aotan or Akatan.\"",
+      "traduccion": "\"Del mismo modo, con cinco cartas Tan cualesquiera formas la combinación Tan, aunque no te alcancen para Aotan o Akatan.\""
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "45919",
+      "original": "\"For each additional card, you gain 1 extra point. With 6 cards, you get 2 points, and 7 cards give 3 points.\" ",
+      "traduccion": "\"Cada carta adicional vale 1 punto extra. Con 6 cartas consigues 2 puntos y con 7, consigues 3.\" "
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "45920",
+      "original": "\"Finally, you can form a Kasu hand by collecting 10 Kasu cards. It's only worth 1 point...\"",
+      "traduccion": "\"Por último, puedes formar Kasu reuniendo 10 cartas Kasu. Solo vale 1 punto...\""
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "45921",
+      "original": "\"That covers the rules of Koi-Koi. Now I'll explain how the main game [font italic=true]Rise! Operation Super Space-Time Tiger&Shorts Hanafuda[font italic=false] works.\"",
+      "traduccion": "\"Eso es todo sobre las reglas de Koi-Koi. Ahora explicaré cómo funciona el juego principal, [font italic=true]Rise! Operation Super Space-Time Tiger&Shorts Hanafuda[font italic=false].\""
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "45922",
+      "original": "\"Select 'Rules' from the title screen to view detailed conditions for creating hands.\"",
+      "traduccion": "\"Elige «Reglas» en la pantalla de título para consultar cómo se forma cada combinación.\""
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "45923",
+      "original": "\"Select 'Options' from the title screen to adjust your play environment.\"",
+      "traduccion": "\"Elige «Opciones» en la pantalla de título para ajustar el juego a tu gusto.\""
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "45924",
+      "original": "\"'View Hands' and 'View Cards' should be helpful as you play.\"",
+      "traduccion": "\"«Ver combinaciones» y «Ver cartas» te servirán mientras juegas.\""
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "45925",
+      "original": "\"Thanks for bearing with me. Now let's talk about Noble Phantasms, the most unique aspect of [font italic=true]Rise! Operation Super Space-Time Tiger&Shorts Hanafuda[font italic=false].\"",
+      "traduccion": "\"Gracias por su paciencia. Ahora veamos los Noble Phantasms, lo más distintivo de [font italic=true]Rise! Operation Super Space-Time Tiger&Shorts Hanafuda[font italic=false].\""
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "45926",
+      "original": "\"Noble Phantasms are ultimate moves unique to each character in this game.\"",
+      "traduccion": "\"Los Noble Phantasms son técnicas definitivas propias de cada personaje del juego.\""
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "45927",
+      "original": "\"Each team has MP that can be spent to activate Noble Phantasms, which can quickly turn the tide of battle.\"",
+      "traduccion": "\"Cada equipo tiene puntos de magia (MP) que puede gastar para activar Noble Phantasms y cambiar el rumbo de la partida en un instante.\""
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "45928",
+      "original": "\"Acquire Ko cards to increase your MP. You can't just have them in your hand. You need to play them on the field to collect them.\"",
+      "traduccion": "\"Recoge cartas Ko para conseguir MP. Tenerlas en la mano no basta. Tienes que jugarlas en la mesa para recogerlas.\""
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "45929",
+      "original": "\"Additionally, each team has certain cards that increase MP, but I'll keep that a secret for now.\"",
+      "traduccion": "\"Además, cada equipo tiene ciertas cartas que le dan MP, pero por ahora guardaré el secreto.\""
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "45930",
+      "original": "\"Noble Phantasms have wide-ranging effects. Select 'NP Details' from the 'Options' menu to learn more.\"",
+      "traduccion": "\"Los Noble Phantasms tienen efectos muy variados. Para saber más, elige «Detalles del Noble Phantasm» en el menú «Opciones».\""
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "45932",
+      "original": "\"What about Mini-Asa's Noble Phantasm?\"",
+      "traduccion": "\"¿Y el Noble Phantasm de Mini-Asa?\""
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "45933",
+      "original": "\"Hmm. We don't have one. Actually, we're only in the tutorial this time.\"",
+      "traduccion": "\"Mmm. No tenemos. La verdad es que esta vez solo salimos en el tutorial.\""
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "45934",
+      "original": "\"Weeeh... Why did Zayd die so quickly...\"",
+      "traduccion": "\"Buaaa... ¿Por qué Zayd murió tan pronto...?\""
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "45935",
+      "original": "\"I-I'm sure he'll get his time to shine in the fifth war! Look forward to our exploits in [font italic=true]Fate/stay night![font italic=false]\"",
+      "traduccion": "\"¡S-seguro que tendrá su momento de gloria en la quinta guerra! ¡No se pierdan nuestras hazañas en [font italic=true]Fate/stay night![font italic=false]\""
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "45936",
+      "original": "\"Let's try out a practice game, then.\"",
+      "traduccion": "\"Pues probemos con una partida de práctica.\""
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "45937",
+      "original": "\"Okay!\"",
+      "traduccion": "\"¡Está bien!\""
+    }
+  ]
+}

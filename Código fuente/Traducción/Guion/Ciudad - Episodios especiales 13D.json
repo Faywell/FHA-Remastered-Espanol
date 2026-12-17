@@ -1,0 +1,518 @@
+{
+  "sha256_origen": "74489a46cd036effca6543be980cf9d31580a766917ed0eb60a1df7227960b74",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/228p63us5mt0ib64rlcbdj9mbg.epk",
+  "entradas": [
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "40742",
+      "original": "When I look at the clock, it's already past 12 PM.",
+      "traduccion": "Cuando miro el reloj, ya pasó el mediodía."
+    },
+    {
+      "linea": 224,
+      "columna": "text",
+      "id": "40743",
+      "original": "\"...Oh, it's already past noon.[lr]",
+      "traduccion": "\"...Ah, ya pasó el mediodía.[lr]"
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "40744",
+      "original": "Tohsaka, do you have any appetite?\"[lr]",
+      "traduccion": "Tohsaka, ¿tienes apetito?\"[lr]"
+    },
+    {
+      "linea": 226,
+      "columna": "text",
+      "id": "40745",
+      "original": "\"A little bit, [cacheimage storage=凛私服11a頬(中)][wvl][chgfg time=300 storage=凛私服11a頬(中) textoff=0]but fatty stuff is a bit too much...\"[lr]",
+      "traduccion": "\"Un poco, [cacheimage storage=凛私服11a頬(中)][wvl][chgfg time=300 storage=凛私服11a頬(中) textoff=0]pero no creo que pueda con algo muy grasoso...\".[lr]"
+    },
+    {
+      "linea": 227,
+      "columna": "text",
+      "id": "40746",
+      "original": "\"Then I'll borrow your kitchen and make something quick.\"",
+      "traduccion": "\"Entonces usaré tu cocina para preparar algo rápido\"."
+    },
+    {
+      "linea": 228,
+      "columna": "text",
+      "id": "40747",
+      "original": "...Now.[lr]",
+      "traduccion": "...Bien.[lr]"
+    },
+    {
+      "linea": 229,
+      "columna": "text",
+      "id": "40748",
+      "original": "I borrow the kitchen, finish cooking, and come back with the nursing goods.",
+      "traduccion": "Uso su cocina, termino de preparar la comida y vuelvo con lo que necesito para cuidarla."
+    },
+    {
+      "linea": 230,
+      "columna": "text",
+      "id": "40749",
+      "original": "\"I'm coming in, Tohsaka.\"[lr]",
+      "traduccion": "\"Voy a entrar, Tohsaka\".[lr]"
+    },
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "40750",
+      "original": "\"...Go ahead. I'm done changing.\"",
+      "traduccion": "\"...Adelante. Ya me cambié\"."
+    },
+    {
+      "linea": 233,
+      "columna": "text",
+      "id": "40752",
+      "original": "I gasp slightly.[lr]",
+      "traduccion": "Se me corta un poco la respiración.[lr]"
+    },
+    {
+      "linea": 234,
+      "columna": "text",
+      "id": "40753",
+      "original": "Just pajamas that I've never seen before are making me feel like this.",
+      "traduccion": "Me basta con verla en una pijama que no conocía para ponerme así."
+    },
+    {
+      "linea": 235,
+      "columna": "text",
+      "id": "40754",
+      "original": "\"...Umm... Let's see, how are you feeling?\"[lr]",
+      "traduccion": "\"...Eh... A ver, ¿cómo te sientes?\"[lr]"
+    },
+    {
+      "linea": 236,
+      "columna": "text",
+      "id": "40755",
+      "original": "\"I feel a little better.[lr]",
+      "traduccion": "\"Un poco mejor.[lr]"
+    },
+    {
+      "linea": 237,
+      "columna": "text",
+      "id": "40756",
+      "original": "That's a lot of stuff.\"",
+      "traduccion": "Traes un montón de cosas\"."
+    },
+    {
+      "linea": 238,
+      "columna": "text",
+      "id": "40757",
+      "original": "Nothing I can do about it. I have the ice pillow under my arm and the tray of food in my hands.[lr]",
+      "traduccion": "No puedo hacer nada. Llevo la bolsa de hielo bajo el brazo y la bandeja con comida en las manos.[lr]"
+    },
+    {
+      "linea": 239,
+      "columna": "text",
+      "id": "40758",
+      "original": "Tohsaka is looking in my direction, sitting in bed.[lr]",
+      "traduccion": "Tohsaka me mira desde la cama, donde está sentada.[lr]"
+    },
+    {
+      "linea": 240,
+      "columna": "text",
+      "id": "40759",
+      "original": "...It seems like she's not feeling better yet.",
+      "traduccion": "...Parece que aún no se siente mejor."
+    },
+    {
+      "linea": 241,
+      "columna": "text",
+      "id": "40760",
+      "original": "\"Here's the ice pillow... Come to think of it, I didn't bring any medicine, but what are you gonna do?\"[lr]",
+      "traduccion": "\"Aquí está la bolsa de hielo... Ahora que lo pienso, no traje medicinas. ¿Qué vas a hacer?\"[lr]"
+    },
+    {
+      "linea": 242,
+      "columna": "text",
+      "id": "40761",
+      "original": "\"Oh, that's okay. I had my family's specially made medicine.\"[lr]",
+      "traduccion": "\"Ah, está bien. Ya tomé un remedio que prepara mi familia\".[lr]"
+    },
+    {
+      "linea": 243,
+      "columna": "text",
+      "id": "40762",
+      "original": "Guh. When I hear about Tohsaka's specially made medicine...[lr]",
+      "traduccion": "Uf. Cuando oigo lo de los remedios especiales de los Tohsaka...[lr]"
+    },
+    {
+      "linea": 244,
+      "columna": "text",
+      "id": "40763",
+      "original": "I can't help but think of something like [font italic=true]that.[font italic=false]",
+      "traduccion": "No puedo evitar acordarme de [font italic=true]aquello[font italic=false]."
+    },
+    {
+      "linea": 245,
+      "columna": "text",
+      "id": "40764",
+      "original": "\"If I take this and rest for about half a day, most of my cold will go away. And if worst comes to worst, the soil here is good for me, so I can go to the basement and[line len=2]\"[lr]",
+      "traduccion": "\"Si tomo esto y descanso medio día, se me pasará casi todo el resfriado. Y, en el peor de los casos, la tierra de aquí me hace bien, así que puedo bajar al sótano y[line len=2]\"[lr]"
+    },
+    {
+      "linea": 246,
+      "columna": "text",
+      "id": "40765",
+      "original": "\"Then, you need nutrients. Can you eat this, Tohsaka?\"[lr]",
+      "traduccion": "\"Entonces necesitas comer algo nutritivo. ¿Puedes comer esto, Tohsaka?\"[lr]"
+    },
+    {
+      "linea": 247,
+      "columna": "text",
+      "id": "40766",
+      "original": "I interrupt her disturbing talk about what she would do in the dirt and take her tray.",
+      "traduccion": "Interrumpo esa charla inquietante sobre lo que haría con la tierra y le acerco la bandeja."
+    },
+    {
+      "linea": 248,
+      "columna": "text",
+      "id": "40767",
+      "original": "Tohsaka is looking at me dubiously, as if her eyes are asking what on earth I made.",
+      "traduccion": "Tohsaka me mira con recelo, como si sus ojos preguntaran qué demonios preparé."
+    },
+    {
+      "linea": 249,
+      "columna": "text",
+      "id": "40768",
+      "original": "\"Emiya, what did you make?\"[lr]",
+      "traduccion": "\"Emiya, ¿qué hiciste?\"[lr]"
+    },
+    {
+      "linea": 250,
+      "columna": "text",
+      "id": "40769",
+      "original": "\"Oatmeal.\"[lr]",
+      "traduccion": "\"Avena\".[lr]"
+    },
+    {
+      "linea": 251,
+      "columna": "text",
+      "id": "40770",
+      "original": "As expected, Tohsaka looks disgusted.[lr]",
+      "traduccion": "Como era de esperar, Tohsaka pone cara de asco.[lr]"
+    },
+    {
+      "linea": 252,
+      "columna": "text",
+      "id": "40771",
+      "original": "It seems like it's also established within Tohsaka that oatmeal porridge for a sick person is something bad.",
+      "traduccion": "También ella parece convencida de que darle gachas de avena a un enfermo es mala idea."
+    },
+    {
+      "linea": 253,
+      "columna": "text",
+      "id": "40772",
+      "original": "\"Oof... Could it be Haferflockensuppe?\"[lr]",
+      "traduccion": "\"Uf... ¿Será Haferflockensuppe?\"[lr]"
+    },
+    {
+      "linea": 254,
+      "columna": "text",
+      "id": "40773",
+      "original": "\"Are you talking about oat milk porridge? I thought it would taste awful, so I decided against it.[lr]",
+      "traduccion": "\"¿Hablas de las gachas de avena con leche? Pensé que sabrían fatal, así que descarté la idea.[lr]"
+    },
+    {
+      "linea": 255,
+      "columna": "text",
+      "id": "40774",
+      "original": "For now, I made porridge using consommé with turnips and green onions.\"",
+      "traduccion": "Por ahora preparé una sopa espesa de avena en consomé, con nabos y cebollín\"."
+    },
+    {
+      "linea": 256,
+      "columna": "text",
+      "id": "40775",
+      "original": "I confidently offer Tohsaka a plate.[lr]",
+      "traduccion": "Le ofrezco el plato con confianza.[lr]"
+    },
+    {
+      "linea": 257,
+      "columna": "text",
+      "id": "40776",
+      "original": "[chgfg time=300 storage=凛パジャマ_髪下ろし02d頬(中) textoff=0]The light and fragrant smell of consommé comes in a whiff, and it's different from what you would call oatmeal porridge. At first glance, it is unmistakably porridge with assorted grains.",
+      "traduccion": "[chgfg time=300 storage=凛パジャマ_髪下ろし02d頬(中) textoff=0]Me llega el aroma ligero y agradable del consomé. Es distinto al de unas gachas de avena. A simple vista, se diría que es una sopa de cereales variados."
+    },
+    {
+      "linea": 258,
+      "columna": "text",
+      "id": "40777",
+      "original": "Tohsaka holds her spoon and looks hard at the plate.[lr]",
+      "traduccion": "Tohsaka sujeta la cuchara y examina el plato.[lr]"
+    },
+    {
+      "linea": 259,
+      "columna": "text",
+      "id": "40778",
+      "original": "She must either have oatmeal-related trauma or be cautious about food that she's never seen before.[lr]",
+      "traduccion": "O tiene un trauma con la avena o desconfía de la comida que nunca ha visto.[lr]"
+    },
+    {
+      "linea": 260,
+      "columna": "text",
+      "id": "40779",
+      "original": "\"Ah... Hm...\"",
+      "traduccion": "\"Ah... Mmm...\""
+    },
+    {
+      "linea": 261,
+      "columna": "text",
+      "id": "40780",
+      "original": "Tohsaka is stealing glances at me, with the spoon in her mouth.",
+      "traduccion": "Tohsaka me mira de reojo con la cuchara en la boca."
+    },
+    {
+      "linea": 262,
+      "columna": "text",
+      "id": "40781",
+      "original": "\"Mm... It's pretty good...\"[lr]",
+      "traduccion": "\"Mmm... Está bastante rica...\".[lr]"
+    },
+    {
+      "linea": 263,
+      "columna": "text",
+      "id": "40782",
+      "original": "\"I made it on the spot though. It's not as nourishing as milk porridge, but...it seems like it's good for digestion.\"",
+      "traduccion": "\"Aunque la improvisé en el momento. No alimenta tanto como unas gachas con leche, pero... parece que se digiere bien\"."
+    },
+    {
+      "linea": 264,
+      "columna": "text",
+      "id": "40783",
+      "original": "[chgfg time=300 storage=凛パジャマ_髪下ろし02h頬(中) textoff=0]We poke at the oatmeal porridge together.[lr]",
+      "traduccion": "[chgfg time=300 storage=凛パジャマ_髪下ろし02h頬(中) textoff=0]Comemos juntos la sopa de avena a cucharadas.[lr]"
+    },
+    {
+      "linea": 265,
+      "columna": "text",
+      "id": "40784",
+      "original": "What a lunch date this has become.[lr]",
+      "traduccion": "En esto terminó nuestra cita para almorzar.[lr]"
+    },
+    {
+      "linea": 266,
+      "columna": "text",
+      "id": "40785",
+      "original": "Well, having homemade porridge in her bedroom is more relaxing than eating at a restaurant in Shinto.",
+      "traduccion": "Bueno, tomar sopa casera en su cuarto es más relajante que comer en un restaurante de Shinto."
+    },
+    {
+      "linea": 267,
+      "columna": "text",
+      "id": "40786",
+      "original": "\"...Fine. I'll approve of your cooking skills just this time.[lr]",
+      "traduccion": "\"...Bien. Voy a reconocer lo bien que cocinas, solo por esta vez.[lr]"
+    },
+    {
+      "linea": 268,
+      "columna": "text",
+      "id": "40787",
+      "original": "You just watch, I'm going to leave you speechless when you're sick next time.\"[lr]",
+      "traduccion": "Ya verás. La próxima vez que te enfermes, te voy a dejar sin palabras\".[lr]"
+    },
+    {
+      "linea": 269,
+      "columna": "text",
+      "id": "40788",
+      "original": "\"...With an oatmeal dish?\"",
+      "traduccion": "\"...¿Con un plato de avena?\""
+    },
+    {
+      "linea": 270,
+      "columna": "text",
+      "id": "40789",
+      "original": "\"Forget oatmeal. With Chinese food that's been fed to the sick for three thousand years, and a balanced diet leading to a healthy body, I'll make you...[cacheimage storage=凛パジャマ_髪下ろし02g頬(中)][wvl][chgfg time=300 storage=凛パジャマ_髪下ろし02g頬(中) textoff=0]ahh...\"",
+      "traduccion": "\"Olvídate de la avena. Con comida china que llevan tres mil años sirviendo a los enfermos, y una dieta equilibrada para un cuerpo sano, te voy a preparar...[cacheimage storage=凛パジャマ_髪下ろし02g頬(中)][wvl][chgfg time=300 storage=凛パジャマ_髪下ろし02g頬(中) textoff=0]aaah...\"."
+    },
+    {
+      "linea": 271,
+      "columna": "text",
+      "id": "40790",
+      "original": "I figured she'd get excited from burning with revenge.[lr]",
+      "traduccion": "Me imaginé que se entusiasmaría con la idea de la revancha.[lr]"
+    },
+    {
+      "linea": 272,
+      "columna": "text",
+      "id": "40791",
+      "original": "[chgfg time=300 storage=凛パジャマ_髪下ろし02h頬(中) textoff=0]Tohsaka sets her spoon down onto her almost empty plate. I guess it was too much.",
+      "traduccion": "[chgfg time=300 storage=凛パジャマ_髪下ろし02h頬(中) textoff=0]Tohsaka deja la cuchara en el plato, casi vacío. Supongo que se exigió demasiado."
+    },
+    {
+      "linea": 273,
+      "columna": "text",
+      "id": "40792",
+      "original": "\"...Thank you for the food, Emiya.\"[lr]",
+      "traduccion": "\"...Gracias por la comida, Emiya\".[lr]"
+    },
+    {
+      "linea": 274,
+      "columna": "text",
+      "id": "40793",
+      "original": "\"No problem. Well, sorry for using your kitchen and ingredients without asking.\"[lr]",
+      "traduccion": "\"De nada. Bueno, perdón por usar la cocina y los ingredientes sin pedirte permiso\".[lr]"
+    },
+    {
+      "linea": 275,
+      "columna": "text",
+      "id": "40794",
+      "original": "\"It's fine. I'm the one who got treated...\"",
+      "traduccion": "\"No importa. La que comió fui yo...\"."
+    },
+    {
+      "linea": 276,
+      "columna": "text",
+      "id": "40795",
+      "original": "I put away the dishes and sit by her bed.[lr]",
+      "traduccion": "Retiro los platos y me siento junto a su cama.[lr]"
+    },
+    {
+      "linea": 277,
+      "columna": "text",
+      "id": "40796",
+      "original": "...Now, I want a post-meal drink.[lr]",
+      "traduccion": "...Ahora me vendría bien algo de beber después de comer.[lr]"
+    },
+    {
+      "linea": 278,
+      "columna": "text",
+      "id": "40797",
+      "original": "\"I'll go pour some tea. I'll borrow your kitchen again, Tohsaka.\"[lr]",
+      "traduccion": "\"Voy a preparar un té. Usaré tu cocina otra vez, Tohsaka\".[lr]"
+    },
+    {
+      "linea": 279,
+      "columna": "text",
+      "id": "40798",
+      "original": "\"Oh, then can you make me some chamomile tea, Emiya?\"",
+      "traduccion": "\"Ah, en ese caso, ¿me preparas una manzanilla, Emiya?\""
+    },
+    {
+      "linea": 280,
+      "columna": "text",
+      "id": "40799",
+      "original": "I nod and get up, holding the dishes.[lr]",
+      "traduccion": "Asiento y me levanto con los platos.[lr]"
+    },
+    {
+      "linea": 281,
+      "columna": "text",
+      "id": "40800",
+      "original": "I work more briskly when Tohsaka is the one I'm nursing...no, I guess it doesn't change much from what I usually do.[lr]",
+      "traduccion": "Cuando cuido a Tohsaka, me muevo con más brío... No, supongo que no cambia tanto de lo que hago normalmente.[lr]"
+    },
+    {
+      "linea": 282,
+      "columna": "text",
+      "id": "40801",
+      "original": "Just from the fact that Tohsaka has a cold, my state of mind is completely different.[lr]",
+      "traduccion": "El solo hecho de que Tohsaka esté resfriada hace que me sienta completamente distinto.[lr]"
+    },
+    {
+      "linea": 283,
+      "columna": "text",
+      "id": "40802",
+      "original": "It's like my paternal instinct comes out, or maybe it's because Tohsaka is cute when she's weak...",
+      "traduccion": "Es como si me saliera el instinto paternal, o quizá Tohsaka se ve linda cuando está débil..."
+    },
+    {
+      "linea": 284,
+      "columna": "text",
+      "id": "40803",
+      "original": "\"...If she had a cold like this forever... No, that's not good.\"[lr]",
+      "traduccion": "\"...Si se quedara resfriada así para siempre... No, eso no está bien\".[lr]"
+    },
+    {
+      "linea": 285,
+      "columna": "text",
+      "id": "40804",
+      "original": "A meek Tohsaka isn't good after all.",
+      "traduccion": "Al final, una Tohsaka dócil no sería ella misma."
+    },
+    {
+      "linea": 286,
+      "columna": "text",
+      "id": "40805",
+      "original": "\"...If she's having chamomile tea, she's probably going to rest.\"[lr]",
+      "traduccion": "\"...Si va a tomar manzanilla, probablemente quiera descansar\".[lr]"
+    },
+    {
+      "linea": 287,
+      "columna": "text",
+      "id": "40806",
+      "original": "I remember the herb knowledge that I was taught and choose a light blue tea cup.[lr]",
+      "traduccion": "Recuerdo lo que me enseñaron sobre las hierbas y elijo una taza azul claro.[lr]"
+    },
+    {
+      "linea": 288,
+      "columna": "text",
+      "id": "40807",
+      "original": "Once Tohsaka sleeps, I'll have Sakura come over. I feel like there would be a lot of obstacles for me as a guy once it becomes nighttime.",
+      "traduccion": "Cuando Tohsaka se duerma, le pediré a Sakura que venga. A mí, por ser hombre, seguro que se me complicarán algunas cosas cuando caiga la noche."
+    },
+    {
+      "linea": 289,
+      "columna": "text",
+      "id": "40808",
+      "original": "\"...I'm coming in, Tohsaka...\"[lr]",
+      "traduccion": "\"...Voy a entrar, Tohsaka...\".[lr]"
+    },
+    {
+      "linea": 291,
+      "columna": "text",
+      "id": "40810",
+      "original": "Tohsaka must be dozing off, as there's no answer.[lr]",
+      "traduccion": "Tohsaka se debe de estar quedando dormida, porque no me responde.[lr]"
+    },
+    {
+      "linea": 292,
+      "columna": "text",
+      "id": "40811",
+      "original": "When I slowly open the door, there's Tohsaka with a flushed face...is she getting worse?",
+      "traduccion": "Abro la puerta despacio y la veo con la cara roja... ¿Estará empeorando?"
+    },
+    {
+      "linea": 293,
+      "columna": "text",
+      "id": "40812",
+      "original": "\"Oh... Emiya, thank you.\"[lr]",
+      "traduccion": "\"Ah... Emiya, gracias\".[lr]"
+    },
+    {
+      "linea": 294,
+      "columna": "text",
+      "id": "40813",
+      "original": "\"Here... You're going to rest once you have a drink, right? I'll stay with you until then.\"[lr]",
+      "traduccion": "\"Toma... Vas a descansar cuando termines de beber, ¿verdad? Me quedaré contigo hasta entonces\".[lr]"
+    },
+    {
+      "linea": 295,
+      "columna": "text",
+      "id": "40814",
+      "original": "I'll watch over her until she falls asleep... If I told the usual Tohsaka this, she would laugh at me.",
+      "traduccion": "La acompañaré hasta que se duerma... Si se lo dijera a la Tohsaka de siempre, se reiría de mí."
+    },
+    {
+      "linea": 296,
+      "columna": "text",
+      "id": "40815",
+      "original": "Tohsaka drinks her herb tea.[lr]",
+      "traduccion": "Tohsaka toma la infusión.[lr]"
+    },
+    {
+      "linea": 297,
+      "columna": "text",
+      "id": "40816",
+      "original": "...She's weakened from a cold right now, but I'm sure she'll be back to the usual invincible, confident, and energetic Tohsaka.[lr]",
+      "traduccion": "...Ahora el resfriado la tiene débil, pero seguro que pronto volverá a ser la Tohsaka invencible, segura de sí misma y llena de energía de siempre.[lr]"
+    }
+  ]
+}

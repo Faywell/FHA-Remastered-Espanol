@@ -1,0 +1,483 @@
+{
+  "sha256_origen": "8fd5470e030948e2cbc4770c5f693cb98f4456615a0ac12411db6db479cbe857",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/270pptv5rtedgd0123n96c64aa.epk",
+  "entradas": [
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "38831",
+      "original": "\"Huh? W-well, it is very hard to say whether I like it or hate it...\"[lr]",
+      "traduccion": "\"¿Eh? B-bueno, me cuesta mucho decir si me gusta o si la detesto...\".[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "38832",
+      "original": "\"It's Sella's third swimsuit since we came. Impressive.\"[lr]",
+      "traduccion": "\"Es el tercer traje de baño de Sella desde que llegamos. Impresionante\".[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "38833",
+      "original": "\"L-L-L-Leysritt...![lr]",
+      "traduccion": "\"¡L-L-L-Leysritt...![lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "38834",
+      "original": "...Hmph. The pool itself is innocent.[lr]",
+      "traduccion": "...Bah. La piscina en sí es inocente.[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "38835",
+      "original": "What I consider problematic are the people that swarm around the pool[line len=2]\"[lr]",
+      "traduccion": "Lo que me parece problemático es la gente que se amontona a su alrededor[line len=2]\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "38836",
+      "original": "\"Oh. Then we can reserve it.\"",
+      "traduccion": "\"Ah. Entonces podemos reservarla\"."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "38837",
+      "original": "\"Wh[line len=2]\"[lr]",
+      "traduccion": "\"¿Qu[line len=2]\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "38838",
+      "original": "\"[line len=2]at?\"[lr]",
+      "traduccion": "\"[line len=2]é?\"[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "38839",
+      "original": "I unconsciously meet eyes with Sella.",
+      "traduccion": "Sin pensarlo, cruzo la mirada con Sella."
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "38840",
+      "original": "\"Illya, by reserve... You mean reserving Waku Waku Zabuun?\"[lr]",
+      "traduccion": "\"Illya, cuando dices reservar... ¿Te refieres a reservar Waku Waku Zabuun?\"[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "38841",
+      "original": "\"Huh? Yes, it's not that strange, right?[lr]",
+      "traduccion": "\"¿Eh? Sí. No es tan raro, ¿verdad?[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "38842",
+      "original": "You know, when you go to the department store, you would reserve it for the entire day.\"[lr]",
+      "traduccion": "Ya sabes, cuando vas a una tienda departamental, la reservas para todo el día\".[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "38843",
+      "original": "She stares at me like I'm the weird one.[lr]",
+      "traduccion": "Me mira como si yo fuera el raro.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "38845",
+      "original": "...What's strange is why a princess like this is killing time at the Emiya house.",
+      "traduccion": "...Lo raro es que una princesa como ella pase el rato en casa de los Emiya."
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "38846",
+      "original": "\"Sella, arrange it right away. I won't question the method. It hasn't opened yet, and you should be able to solve it just with money without using magecraft.\"[lr]",
+      "traduccion": "\"Sella, encárgate enseguida. No voy a preguntar cómo. Todavía no han abierto, y deberías poder arreglarlo con dinero sin usar hechicería\".[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "38847",
+      "original": "\"Oh... Um, Mistress, that is[line len=2]\"",
+      "traduccion": "\"Ah... Eh, señorita, eso es[line len=2]\""
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "38848",
+      "original": "\"You're not going to say 'impossible' now, are you?[lr]",
+      "traduccion": "\"No me vas a decir ahora que es imposible, ¿verdad?[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "38849",
+      "original": "I am Einzbern's successor, and you are the head maid. Are you going to deny something that I decided is possible?\"",
+      "traduccion": "Yo soy la sucesora de los Einzbern y tú eres la jefa de las sirvientas. ¿Vas a decirme que no se puede hacer algo que ya decidí que es posible?\""
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "38850",
+      "original": "\"I-I can at least reserve a facility that size; I shall manage somehow... Right away![lr]",
+      "traduccion": "\"P-puedo al menos reservar un lugar de ese tamaño. Me las arreglaré de algún modo... ¡Enseguida![lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "38851",
+      "original": "However, having Master Emiya accompany you is[line len=2]\"[lr]",
+      "traduccion": "Sin embargo, que el señor Emiya la acompañe es[line len=2]\"[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "38852",
+      "original": "\"That's no problem either. Shirou is my future partner. Accompanying me to the pool is natural, right?\"",
+      "traduccion": "\"Eso tampoco supone un problema. Shirou es mi futura pareja. Es natural que me acompañe a la piscina, ¿no?\""
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "38853",
+      "original": "\"Wha[line len=2]\"[lr]",
+      "traduccion": "\"¿Qu[line len=2]\"[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "38854",
+      "original": "\"[line len=2]aaat!?\"[lr]",
+      "traduccion": "\"[line len=2]ééé!?\"[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "38855",
+      "original": "Instinctively...[wait canskip=0 time=300][textoff][clfg][fg opacity=0 left=133 index=4000 top=124 storage=035_赤a][fg opacity=0 left=86 index=5000 top=137 storage=035_赤b][fg index=3000 pos=c storage=イリヤ02b(中)][fg index=2000 pos=l storage=セラ02a(中)][fg index=1000 pos=r storage=リズ01a(中)][move page=back spread=1 mx=191 magnify=6 time=1200 my=151 path=(191,151,255,1) storage=035_赤a accel=2][move page=back spread=1 mx=146 magnify=6 time=1200 my=165 path=(146,165,255,1) storage=035_赤b accel=2][se volume=80 time=400 storage=se655.wav][fadein time=300 storage=i衛宮邸居間(fd) noclear=1][wm canskip=0][wm canskip=0][wait canskip=0 time=800][sestop storage=se655.wav time=1000 nowait=1]I couldn't make eye contact with Sella.[lr]",
+      "traduccion": "Por instinto...[wait canskip=0 time=300][textoff][clfg][fg opacity=0 left=133 index=4000 top=124 storage=035_赤a][fg opacity=0 left=86 index=5000 top=137 storage=035_赤b][fg index=3000 pos=c storage=イリヤ02b(中)][fg index=2000 pos=l storage=セラ02a(中)][fg index=1000 pos=r storage=リズ01a(中)][move page=back spread=1 mx=191 magnify=6 time=1200 my=151 path=(191,151,255,1) storage=035_赤a accel=2][move page=back spread=1 mx=146 magnify=6 time=1200 my=165 path=(146,165,255,1) storage=035_赤b accel=2][se volume=80 time=400 storage=se655.wav][fadein time=300 storage=i衛宮邸居間(fd) noclear=1][wm canskip=0][wm canskip=0][wait canskip=0 time=800][sestop storage=se655.wav time=1000 nowait=1]no pude mirar a Sella a los ojos.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "38856",
+      "original": "I'm scared. I'm super scared.[lr]",
+      "traduccion": "Tengo miedo. Muchísimo miedo.[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "38857",
+      "original": "Also, things have gotten rather rowdy in here.",
+      "traduccion": "Y encima todo esto se ha vuelto un alboroto."
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "38858",
+      "original": "\"...Understood.[lr]",
+      "traduccion": "\"...Entendido.[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "38859",
+      "original": "Then, you are saying that you will go to the pool with Master Emiya no matter what, correct?\"[lr]",
+      "traduccion": "Entonces, ¿dice que irá a la piscina con el señor Emiya pase lo que pase?\"[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "38860",
+      "original": "\"Yes. I won't listen even if you try to stop me.\"",
+      "traduccion": "\"Sí. Aunque intentes detenerme, no te haré caso\"."
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "38861",
+      "original": "Illya's resolution is firm.[lr]",
+      "traduccion": "Illya está decidida.[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "38862",
+      "original": "After Sella glances at Illya worriedly and gives me the stink eye...",
+      "traduccion": "Sella mira a Illya con preocupación y luego me fulmina con la mirada..."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "38863",
+      "original": "\"...Understood. If you are willing to go that far, then I will not stop you. I shall surely, absolutely reserve Waku Waku Zabuun.[lr]",
+      "traduccion": "\"...Entendido. Si está dispuesta a llegar tan lejos, no la detendré. Reservaré Waku Waku Zabuun sin falta.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "38864",
+      "original": "However, I also have one condition.\"[lr]",
+      "traduccion": "Sin embargo, también tengo una condición\".[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "38865",
+      "original": "\"Condition?\"[lr]",
+      "traduccion": "\"¿Una condición?\"[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "38866",
+      "original": "\"Yes. If you are saying that you will go to the pool with Master Emiya no matter what...\"",
+      "traduccion": "\"Sí. Si dice que va a ir con el señor Emiya pase lo que pase...\"."
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "38867",
+      "original": "The wicked maid smirks.[lr]",
+      "traduccion": "La malvada sirvienta sonríe con picardía.[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "38868",
+      "original": "She briefly and concisely states her terms.",
+      "traduccion": "Expone su condición en pocas palabras."
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "38869",
+      "original": "\"Huh? Just that?\"[lr]",
+      "traduccion": "\"¿Eh? ¿Solo eso?\"[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "38870",
+      "original": "\"Yes, it is something along those lines.\"[lr]",
+      "traduccion": "\"Sí, algo así\".[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "38871",
+      "original": "An anticlimactic answer.[lr]",
+      "traduccion": "Qué respuesta tan decepcionante.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "38872",
+      "original": "Sella's terms were simple, and Illya accepted Sella's request.[lr]",
+      "traduccion": "La condición era sencilla e Illya aceptó lo que Sella le pidió.[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "38873",
+      "original": "...Correction.[lr]",
+      "traduccion": "...Me corrijo.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "38874",
+      "original": "She unfortunately accepted it.",
+      "traduccion": "Por desgracia, aceptó."
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "38875",
+      "original": "\"Mm, it's the perfect day for the pool![lr]",
+      "traduccion": "\"Mmm, ¡hoy hace un día perfecto para ir a la piscina![lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "38876",
+      "original": "It's as expected of Einzbern to be able to reserve Zabuun on a day like this. I wouldn't ever want to waste money like that even if I was going to die, but it feels good when someone else does it! [humming]\"",
+      "traduccion": "Solo alguien de los Einzbern podría reservar Zabuun un día así. Yo no desperdiciaría dinero de esa forma ni aunque me fuera la vida en ello, ¡pero qué bien se siente cuando lo hace otra persona! [humming]\""
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "38877",
+      "original": "\"Indeed. And on top of that, you invited us even though we were not part of the plan originally.[lr]",
+      "traduccion": "\"Así es. Además, nos invitaste aunque al principio no formábamos parte del plan.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "38878",
+      "original": "I appreciate this, Illyasviel. It seems as though I had misunderstood you.[lr]",
+      "traduccion": "Te lo agradezco, Illyasviel. Parece que te había juzgado mal.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "38879",
+      "original": "And Shirou, I also misunderstood you too.\"",
+      "traduccion": "Y a ti también, Shirou\"."
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "38880",
+      "original": "\"Woah, it really says, 'Closed for Today'... Wow. This is something that people might only get to experience once in their lives.[lr]",
+      "traduccion": "\"Vaya, de verdad dice «Cerrado por hoy»... Guau. Esto es algo que tal vez te pase una sola vez en la vida.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "38881",
+      "original": "Actually, this probably wouldn't even happen once![lr]",
+      "traduccion": "¡En realidad, seguramente ni una sola vez![lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "38882",
+      "original": "Thank you very much, Illya! I-I will be staying quiet on the side!\"",
+      "traduccion": "¡Muchas gracias, Illya! ¡Y-yo me quedaré tranquila en un rincón!\""
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "38883",
+      "original": "\"Sakura, there is no need to be modest.[lr]",
+      "traduccion": "\"Sakura, no hace falta que seas modesta.[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "38884",
+      "original": "Everyone is equal at the poolside. That is a place where one competes with just their physique... I'm sure you would be able to take over the spotlight.\"",
+      "traduccion": "Junto a la piscina todos somos iguales. Allí se compite solo con el físico... Seguro que acapararías todas las miradas\"."
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "38885",
+      "original": "\"Wow, you're rather confident, Rider.[lr]",
+      "traduccion": "\"Vaya, cuánta confianza, Rider.[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "38886",
+      "original": "But, the poolside goddess should be a perfectionist. Even if one part is grown, it won't mean anything if the other parts are inferior.[lr]",
+      "traduccion": "Pero una diosa de la piscina debe ser perfeccionista. De nada sirve destacar en algo si lo demás se queda atrás.[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "38887",
+      "original": "Didn't you gain a bit of weight, Sakura?\"",
+      "traduccion": "¿No ganaste un poco de peso, Sakura?\""
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "38888",
+      "original": "\"...Is it the golden rule? ...I guess there is a concerning factor in that regard...\"[lr]",
+      "traduccion": "\"...¿Será la proporción áurea? ...Supongo que sí hay algo que me preocupa por ese lado...\".[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "38889",
+      "original": "\"...Oof... Then, Rider is number one...\"[lr]",
+      "traduccion": "\"...Uf... Entonces Rider está en primer lugar...\".[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "38890",
+      "original": "\"What is it, Rider? Is there something on my shoulder?\"[lr]",
+      "traduccion": "\"¿Qué pasa, Rider? ¿Tengo algo en el hombro?\"[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "38891",
+      "original": "\"No... And it is true that everyone has their own preferences.[lr]",
+      "traduccion": "\"No... Y es cierto que cada quien tiene sus preferencias.[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "38892",
+      "original": "Some prefer volume, some look for balance, and some even think that less is more.[lr]",
+      "traduccion": "A algunos les gusta el volumen, otros buscan el equilibrio y otros hasta creen que menos es más.[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "38893",
+      "original": "If the judge's tastes are biased, then the strongest enemy is Saber, or...\"",
+      "traduccion": "Si el juez tiene gustos muy marcados, entonces nuestra rival más fuerte es Saber, o...\"."
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "38894",
+      "original": "\"It's the balance. It's meaningless if the parameter isn't perfectly balanced. Do you know Liebig's barrel?\"[lr]",
+      "traduccion": "\"Lo que importa es el equilibrio. No sirve de nada si los atributos no están perfectamente equilibrados. ¿Conoces el barril de Liebig?\"[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "38895",
+      "original": "\"I-isn't it like how Japanese people like indulging in one luxurious item? You know, like that principle from that one show, something-Yamato?\"",
+      "traduccion": "\"¿N-no es como cuando en Japón nos damos un solo lujo a lo grande? Ya sabes, ¿ese principio de aquel programa, algo de Yamato?\""
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "38896",
+      "original": "\"...I cannot comprehend what you two are talking about, but... What about you, Rider?\"[lr]",
+      "traduccion": "\"...No entiendo de qué están hablando, pero... ¿Y tú, Rider?\"[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "38897",
+      "original": "\"...I'm out of the question. Even if I do have a marginally good physique, I am nowhere close to others here.[lr]",
+      "traduccion": "\"...Yo quedo fuera de toda consideración. Aunque tenga una figura aceptable, ni de lejos estoy a la altura de las demás.[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "38898",
+      "original": "...Saber, you must appreciate how wonderful your body is more.\"",
+      "traduccion": "...Saber, deberías apreciar más lo extraordinario que es tu físico\"."
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "38899",
+      "original": "The group strides through the park in front of the station in a lively manner.[lr]",
+      "traduccion": "El grupo cruza con entusiasmo el parque frente a la estación.[lr]"
+    }
+  ]
+}

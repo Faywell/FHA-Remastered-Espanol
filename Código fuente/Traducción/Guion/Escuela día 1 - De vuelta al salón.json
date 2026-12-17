@@ -1,0 +1,56 @@
+{
+  "sha256_origen": "2340da8dcb1c2dbbf5311562de9119bd727f8db04430ac08c019f0f39ecf3cad",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3ej5arjucrlbl69ok0gfafpr1j.epk",
+  "entradas": [
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "10843",
+      "original": "\"[shock vmax=20 time=300 count=-4]What?\"",
+      "traduccion": "\"[shock vmax=20 time=300 count=-4]¿Qué?\""
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "10844",
+      "original": "\"W-what about Gotou? H-he was supposed to cover for me!\"[lr]",
+      "traduccion": "\"¿Q-qué hay de Gotou? ¡S-se suponía que iba a cubrirme!\"[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "10845",
+      "original": "\"Fool, he died.\"[lr]",
+      "traduccion": "\"Tonto, murió\".[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "10846",
+      "original": "Gotou...![shock vmax=30 time=600 count=7]",
+      "traduccion": "¡Gotou...![shock vmax=30 time=600 count=7]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "10847",
+      "original": "\"Taiga Fujimura~ returns to her classroom~[humming]\"[lr]",
+      "traduccion": "\"Taiga Fujimura~ regresa a su salón~[humming]\"[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "10848",
+      "original": "...I'm taken away to the bloody slaughterhouse known as the classroom, wriggling like a suffocating bonito.",
+      "traduccion": "...Me llevan al sangriento matadero conocido como salón de clases mientras me retuerzo como un bonito que se asfixia."
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "910789",
+      "original": "\"I have come to deliver your lunch, Lord Souichirou!\"[r]",
+      "traduccion": "\"¡Vine a traerle el almuerzo, señor Souichirou!\"[r]"
+    }
+  ]
+}

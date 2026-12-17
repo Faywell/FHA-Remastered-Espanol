@@ -1,0 +1,357 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1701,
+      "columna": "string",
+      "id": "150600",
+      "original": "Education: Don't give up easily",
+      "traduccion": "Estudios: No te rindas tan fácilmente"
+    },
+    {
+      "linea": 1702,
+      "columna": "string",
+      "id": "150601",
+      "original": "Education: Effort will save you",
+      "traduccion": "Estudios: Tu esfuerzo te salvará"
+    },
+    {
+      "linea": 1703,
+      "columna": "string",
+      "id": "150602",
+      "original": "Education: Weak at English",
+      "traduccion": "Estudios: Te cuesta el inglés"
+    },
+    {
+      "linea": 1704,
+      "columna": "string",
+      "id": "150603",
+      "original": "Education: Take older students' advice",
+      "traduccion": "Estudios: Acepta los consejos de los alumnos mayores"
+    },
+    {
+      "linea": 1705,
+      "columna": "string",
+      "id": "150604",
+      "original": "Education: Overcome your weaknesses",
+      "traduccion": "Estudios: Supera tus debilidades"
+    },
+    {
+      "linea": 1706,
+      "columna": "string",
+      "id": "150605",
+      "original": "Education: Rapid progress in the sciences",
+      "traduccion": "Estudios: Avanzarás rápido en ciencias"
+    },
+    {
+      "linea": 1707,
+      "columna": "string",
+      "id": "150606",
+      "original": "Education: Repetition is lucky",
+      "traduccion": "Estudios: Repetir trae suerte"
+    },
+    {
+      "linea": 1708,
+      "columna": "string",
+      "id": "150607",
+      "original": "Education: Practical skills will improve",
+      "traduccion": "Estudios: Mejorarán tus habilidades prácticas"
+    },
+    {
+      "linea": 1709,
+      "columna": "string",
+      "id": "150608",
+      "original": "Education: Language skills will improve",
+      "traduccion": "Estudios: Mejorarás en los idiomas"
+    },
+    {
+      "linea": 1710,
+      "columna": "string",
+      "id": "150609",
+      "original": "Education: Lucky in your strong subjects",
+      "traduccion": "Estudios: Suerte en las materias que dominas"
+    },
+    {
+      "linea": 1711,
+      "columna": "string",
+      "id": "150610",
+      "original": "Education: Enjoy learning",
+      "traduccion": "Estudios: Disfruta aprendiendo"
+    },
+    {
+      "linea": 1712,
+      "columna": "string",
+      "id": "150611",
+      "original": "Education: Review the basics",
+      "traduccion": "Estudios: Repasa lo básico"
+    },
+    {
+      "linea": 1713,
+      "columna": "string",
+      "id": "150612",
+      "original": "Education: Read aloud for slight luck",
+      "traduccion": "Estudios: Leer en voz alta trae algo de suerte"
+    },
+    {
+      "linea": 1714,
+      "columna": "string",
+      "id": "150613",
+      "original": "Education: Last-minute cramming is unlucky",
+      "traduccion": "Estudios: Estudiar a última hora trae mala suerte"
+    },
+    {
+      "linea": 1715,
+      "columna": "string",
+      "id": "150614",
+      "original": "Education: Concentration is lucky",
+      "traduccion": "Estudios: Concentrarte trae suerte"
+    },
+    {
+      "linea": 1716,
+      "columna": "string",
+      "id": "150615",
+      "original": "Education: Consistent effort will bear fruit",
+      "traduccion": "Estudios: El esfuerzo constante dará frutos"
+    },
+    {
+      "linea": 1717,
+      "columna": "string",
+      "id": "150616",
+      "original": "Education: Habits are important",
+      "traduccion": "Estudios: Los hábitos importan"
+    },
+    {
+      "linea": 1718,
+      "columna": "string",
+      "id": "150617",
+      "original": "Education: Don't forget to rest",
+      "traduccion": "Estudios: No olvides descansar"
+    },
+    {
+      "linea": 1719,
+      "columna": "string",
+      "id": "150618",
+      "original": "Education: Setting goals is lucky",
+      "traduccion": "Estudios: Fijar metas trae suerte"
+    },
+    {
+      "linea": 1720,
+      "columna": "string",
+      "id": "150619",
+      "original": "Education: Don't count on others",
+      "traduccion": "Estudios: No dependas de los demás"
+    },
+    {
+      "linea": 1721,
+      "columna": "string",
+      "id": "150620",
+      "original": "Romance: Troubles will resolve",
+      "traduccion": "Amor: Los problemas se resolverán"
+    },
+    {
+      "linea": 1722,
+      "columna": "string",
+      "id": "150621",
+      "original": "Romance: Carry a lucky charm and be sensible",
+      "traduccion": "Amor: Lleva un amuleto y actúa con sensatez"
+    },
+    {
+      "linea": 1723,
+      "columna": "string",
+      "id": "150622",
+      "original": "Romance: Not as hoped",
+      "traduccion": "Amor: No saldrá como esperas"
+    },
+    {
+      "linea": 1724,
+      "columna": "string",
+      "id": "150623",
+      "original": "Romance: Confess for good luck",
+      "traduccion": "Amor: Declararte trae suerte"
+    },
+    {
+      "linea": 1725,
+      "columna": "string",
+      "id": "150624",
+      "original": "Romance: Watch the drink",
+      "traduccion": "Amor: Ten cuidado con lo que bebes"
+    },
+    {
+      "linea": 1726,
+      "columna": "string",
+      "id": "150625",
+      "original": "Romance: Fortune favors you",
+      "traduccion": "Amor: La suerte está de tu lado"
+    },
+    {
+      "linea": 1727,
+      "columna": "string",
+      "id": "150626",
+      "original": "Romance: Find allies",
+      "traduccion": "Amor: Busca aliados"
+    },
+    {
+      "linea": 1728,
+      "columna": "string",
+      "id": "150627",
+      "original": "Romance: Games are lucky",
+      "traduccion": "Amor: Los juegos traen suerte"
+    },
+    {
+      "linea": 1729,
+      "columna": "string",
+      "id": "150628",
+      "original": "Romance: Be confident enough to listen",
+      "traduccion": "Amor: Ten la seguridad para saber escuchar"
+    },
+    {
+      "linea": 1730,
+      "columna": "string",
+      "id": "150629",
+      "original": "Romance: React rationally",
+      "traduccion": "Amor: Reacciona con la cabeza fría"
+    },
+    {
+      "linea": 1731,
+      "columna": "string",
+      "id": "150630",
+      "original": "Romance: Meet face-to-face for good luck",
+      "traduccion": "Amor: Verse cara a cara trae suerte"
+    },
+    {
+      "linea": 1732,
+      "columna": "string",
+      "id": "150631",
+      "original": "Romance: Have a clear attitude",
+      "traduccion": "Amor: Define tu postura"
+    },
+    {
+      "linea": 1733,
+      "columna": "string",
+      "id": "150632",
+      "original": "Romance: Past incidents are trouble",
+      "traduccion": "Amor: El pasado puede traer problemas"
+    },
+    {
+      "linea": 1734,
+      "columna": "string",
+      "id": "150633",
+      "original": "Romance: Same-sex friends are a blessing",
+      "traduccion": "Amor: Las amistades del mismo sexo son una bendición"
+    },
+    {
+      "linea": 1735,
+      "columna": "string",
+      "id": "150634",
+      "original": "Romance: Playing games can be lucky sometimes",
+      "traduccion": "Amor: A veces jugar trae suerte"
+    },
+    {
+      "linea": 1736,
+      "columna": "string",
+      "id": "150635",
+      "original": "Romance: Don't get cuckolded",
+      "traduccion": "Amor: Cuidado con las infidelidades"
+    },
+    {
+      "linea": 1737,
+      "columna": "string",
+      "id": "150636",
+      "original": "Romance: Be forgiving",
+      "traduccion": "Amor: Aprende a perdonar"
+    },
+    {
+      "linea": 1738,
+      "columna": "string",
+      "id": "150637",
+      "original": "Romance: Temper expectations",
+      "traduccion": "Amor: Modera tus expectativas"
+    },
+    {
+      "linea": 1739,
+      "columna": "string",
+      "id": "150638",
+      "original": "Romance: Change your hairstyle",
+      "traduccion": "Amor: Cambia de peinado"
+    },
+    {
+      "linea": 1740,
+      "columna": "string",
+      "id": "150639",
+      "original": "Romance: Chance with someone unexpected",
+      "traduccion": "Amor: Una oportunidad con alguien inesperado"
+    },
+    {
+      "linea": 1741,
+      "columna": "string",
+      "id": "150640",
+      "original": "Romance: OK to be selfish",
+      "traduccion": "Amor: Está bien pensar en ti"
+    },
+    {
+      "linea": 1742,
+      "columna": "string",
+      "id": "150641",
+      "original": "Romance: Substance over style",
+      "traduccion": "Amor: El fondo importa más que la forma"
+    },
+    {
+      "linea": 1743,
+      "columna": "string",
+      "id": "150642",
+      "original": "Romance: Be flashy for good luck",
+      "traduccion": "Amor: Llamar la atención trae suerte"
+    },
+    {
+      "linea": 1744,
+      "columna": "string",
+      "id": "150643",
+      "original": "Romance: Will hear multiple opinions",
+      "traduccion": "Amor: Oirás distintas opiniones"
+    },
+    {
+      "linea": 1745,
+      "columna": "string",
+      "id": "150644",
+      "original": "Romance: Express gratitude",
+      "traduccion": "Amor: Exprésales tu gratitud"
+    },
+    {
+      "linea": 1746,
+      "columna": "string",
+      "id": "150645",
+      "original": "Romance: Group encounters are OK",
+      "traduccion": "Amor: Las citas en grupo están bien"
+    },
+    {
+      "linea": 1747,
+      "columna": "string",
+      "id": "150646",
+      "original": "Romance: Be quick on the uptake",
+      "traduccion": "Amor: Capta las indirectas"
+    },
+    {
+      "linea": 1748,
+      "columna": "string",
+      "id": "150647",
+      "original": "Romance: Just be natural",
+      "traduccion": "Amor: Sé natural"
+    },
+    {
+      "linea": 1749,
+      "columna": "string",
+      "id": "150648",
+      "original": "Romance: A prompt decision will create a chance",
+      "traduccion": "Amor: Una decisión rápida abrirá una oportunidad"
+    },
+    {
+      "linea": 1750,
+      "columna": "string",
+      "id": "150649",
+      "original": "Romance: Look around you",
+      "traduccion": "Amor: Mira a tu alrededor"
+    }
+  ]
+}

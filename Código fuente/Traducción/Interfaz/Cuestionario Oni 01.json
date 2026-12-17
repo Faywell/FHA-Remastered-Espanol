@@ -1,0 +1,287 @@
+{
+  "sha256_origen": "9aec12fbf47477637db04d0cb622bcb87b2591a5265caae993b2783ce077b33d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/quiz_oni.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "string",
+      "id": "1001",
+      "original": "How many Servants can be summoned in one Holy Grail War?",
+      "traduccion": "¿Cuántos Servants se pueden invocar en una Holy Grail War?"
+    },
+    {
+      "linea": 4,
+      "columna": "string",
+      "id": "1002",
+      "original": "Seven.",
+      "traduccion": "Siete."
+    },
+    {
+      "linea": 5,
+      "columna": "string",
+      "id": "1003",
+      "original": "Eight.",
+      "traduccion": "Ocho."
+    },
+    {
+      "linea": 6,
+      "columna": "string",
+      "id": "1004",
+      "original": "No limit, as long as there are Command Spells.",
+      "traduccion": "No hay límite mientras queden Command Spells."
+    },
+    {
+      "linea": 7,
+      "columna": "string",
+      "id": "1005",
+      "original": "How many Noble Phantasms does Saber have?",
+      "traduccion": "¿Cuántos Noble Phantasms tiene Saber?"
+    },
+    {
+      "linea": 8,
+      "columna": "string",
+      "id": "1006",
+      "original": "One.",
+      "traduccion": "Uno."
+    },
+    {
+      "linea": 9,
+      "columna": "string",
+      "id": "1007",
+      "original": "Three.",
+      "traduccion": "Tres."
+    },
+    {
+      "linea": 10,
+      "columna": "string",
+      "id": "1008",
+      "original": "Five.",
+      "traduccion": "Cinco."
+    },
+    {
+      "linea": 11,
+      "columna": "string",
+      "id": "1009",
+      "original": "Where does this story take place?",
+      "traduccion": "¿Dónde transcurre esta historia?"
+    },
+    {
+      "linea": 12,
+      "columna": "string",
+      "id": "1010",
+      "original": "Haruhi City",
+      "traduccion": "Ciudad de Haruhi"
+    },
+    {
+      "linea": 13,
+      "columna": "string",
+      "id": "1011",
+      "original": "Natsumi City",
+      "traduccion": "Ciudad de Natsumi"
+    },
+    {
+      "linea": 14,
+      "columna": "string",
+      "id": "1012",
+      "original": "Fuyuki City",
+      "traduccion": "Ciudad de Fuyuki"
+    },
+    {
+      "linea": 15,
+      "columna": "string",
+      "id": "1013",
+      "original": "Where is Lancer from?",
+      "traduccion": "¿De dónde es Lancer?"
+    },
+    {
+      "linea": 16,
+      "columna": "string",
+      "id": "1014",
+      "original": "England",
+      "traduccion": "Inglaterra"
+    },
+    {
+      "linea": 17,
+      "columna": "string",
+      "id": "1015",
+      "original": "Ireland",
+      "traduccion": "Irlanda"
+    },
+    {
+      "linea": 18,
+      "columna": "string",
+      "id": "1016",
+      "original": "Iceland",
+      "traduccion": "Islandia"
+    },
+    {
+      "linea": 19,
+      "columna": "string",
+      "id": "1017",
+      "original": "How do you pronounce Gilgamesh's first-person pronoun!?",
+      "traduccion": "¿¡Cómo se pronuncia el pronombre de primera persona que usa Gilgamesh!?"
+    },
+    {
+      "linea": 23,
+      "columna": "string",
+      "id": "1021",
+      "original": "Where is Shirou's main part-time job?",
+      "traduccion": "¿Cuál es el principal trabajo de medio tiempo de Shirou?"
+    },
+    {
+      "linea": 26,
+      "columna": "string",
+      "id": "1024",
+      "original": "Mount Miyama Shopping Center",
+      "traduccion": "Centro comercial del monte Miyama"
+    },
+    {
+      "linea": 27,
+      "columna": "string",
+      "id": "1025",
+      "original": "What is the Tohsaka family motto?",
+      "traduccion": "¿Cuál es el lema de la familia Tohsaka?"
+    },
+    {
+      "linea": 28,
+      "columna": "string",
+      "id": "1026",
+      "original": "Always be a klutz.",
+      "traduccion": "Sé torpe en todo momento."
+    },
+    {
+      "linea": 29,
+      "columna": "string",
+      "id": "1027",
+      "original": "Always be elegant.",
+      "traduccion": "Sé elegante en todo momento."
+    },
+    {
+      "linea": 30,
+      "columna": "string",
+      "id": "1028",
+      "original": "Always wear a miniskirt.",
+      "traduccion": "Usa minifalda en todo momento."
+    },
+    {
+      "linea": 31,
+      "columna": "string",
+      "id": "1029",
+      "original": "What subject does the alluring Taiga Fujimura teach?",
+      "traduccion": "¿Qué asignatura enseña la fascinante Taiga Fujimura?"
+    },
+    {
+      "linea": 32,
+      "columna": "string",
+      "id": "1030",
+      "original": "Japanese",
+      "traduccion": "Japonés"
+    },
+    {
+      "linea": 33,
+      "columna": "string",
+      "id": "1031",
+      "original": "English",
+      "traduccion": "Inglés"
+    },
+    {
+      "linea": 35,
+      "columna": "string",
+      "id": "1033",
+      "original": "What club does the miraculous Taiga Fujimura advise?",
+      "traduccion": "¿Qué club dirige la milagrosa Taiga Fujimura?"
+    },
+    {
+      "linea": 36,
+      "columna": "string",
+      "id": "1034",
+      "original": "Kendo club",
+      "traduccion": "Club de kendo"
+    },
+    {
+      "linea": 37,
+      "columna": "string",
+      "id": "1035",
+      "original": "Kyudo club",
+      "traduccion": "Club de kyudo"
+    },
+    {
+      "linea": 38,
+      "columna": "string",
+      "id": "1036",
+      "original": "Going-home club",
+      "traduccion": "Club de los que se van a casa"
+    },
+    {
+      "linea": 39,
+      "columna": "string",
+      "id": "1037",
+      "original": "Who doesn't belong in this list?",
+      "traduccion": "¿Quién sobra en esta lista?"
+    },
+    {
+      "linea": 43,
+      "columna": "string",
+      "id": "1100",
+      "original": "Who is Sakura's big sister?",
+      "traduccion": "¿Quién es la hermana mayor de Sakura?"
+    },
+    {
+      "linea": 47,
+      "columna": "string",
+      "id": "1104",
+      "original": "What is the name of the department store by the train station?",
+      "traduccion": "¿Cómo se llama la tienda departamental que queda junto a la estación?"
+    },
+    {
+      "linea": 51,
+      "columna": "string",
+      "id": "1108",
+      "original": "What animal does Illya dislike?",
+      "traduccion": "¿Qué animal no le gusta a Illya?"
+    },
+    {
+      "linea": 52,
+      "columna": "string",
+      "id": "1109",
+      "original": "Tiger",
+      "traduccion": "Tigre"
+    },
+    {
+      "linea": 53,
+      "columna": "string",
+      "id": "1110",
+      "original": "Cat",
+      "traduccion": "Gato"
+    },
+    {
+      "linea": 54,
+      "columna": "string",
+      "id": "1111",
+      "original": "Bear",
+      "traduccion": "Oso"
+    },
+    {
+      "linea": 55,
+      "columna": "string",
+      "id": "1112",
+      "original": "Who first bought Saber's clothes?",
+      "traduccion": "¿Quién compró por primera vez la ropa de Saber?"
+    },
+    {
+      "linea": 59,
+      "columna": "string",
+      "id": "1116",
+      "original": "What is written on the left hanging scroll in the Emiya dojo?",
+      "traduccion": "¿Qué dice el pergamino de la izquierda en el dojo de los Emiya?"
+    },
+    {
+      "linea": 60,
+      "columna": "string",
+      "id": "1117",
+      "original": "Inexhaustible",
+      "traduccion": "Inagotable"
+    }
+  ]
+}

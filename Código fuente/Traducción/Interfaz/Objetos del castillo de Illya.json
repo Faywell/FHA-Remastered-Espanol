@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "7bdcb2f153ae94ae6c38e3076011b8b064910f37eed0540dcc4eaf8e77367921",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/ir_item.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "description",
+      "id": "1020",
+      "original": "The Golden Sword of Assured Victory.\tIt can even be used to choose the class representative or the person for cleaning duty!",
+      "traduccion": "La espada dorada de la victoria asegurada.\t¡Incluso sirve para elegir al representante de la clase o decidir a quién le toca limpiar!"
+    },
+    {
+      "linea": 4,
+      "columna": "name",
+      "id": "1021",
+      "original": "Rin's Pendant",
+      "traduccion": "Colgante de Rin"
+    },
+    {
+      "linea": 4,
+      "columna": "caption",
+      "id": "1021",
+      "original": "<NAME>: Accessory",
+      "traduccion": "<NAME>: Accesorio"
+    },
+    {
+      "linea": 4,
+      "columna": "description",
+      "id": "1021",
+      "original": "A memory pendant. Sadly, it's all empty inside.",
+      "traduccion": "Un colgante lleno de recuerdos. Por desgracia, está vacío por dentro."
+    },
+    {
+      "linea": 5,
+      "columna": "caption",
+      "id": "1022",
+      "original": "<NAME>: Other",
+      "traduccion": "<NAME>: Otros"
+    },
+    {
+      "linea": 5,
+      "columna": "description",
+      "id": "1022",
+      "original": "Handmade by Sakura. A handy item that always comes with an included Rider.",
+      "traduccion": "Hecho a mano por Sakura. Un objeto práctico que siempre trae una Rider incluida."
+    },
+    {
+      "linea": 6,
+      "columna": "name",
+      "id": "1023",
+      "original": "Cup of Heaven",
+      "traduccion": "Copa del Cielo"
+    },
+    {
+      "linea": 6,
+      "columna": "caption",
+      "id": "1023",
+      "original": "<NAME>: Accessory",
+      "traduccion": "<NAME>: Accesorio"
+    },
+    {
+      "linea": 6,
+      "columna": "description",
+      "id": "1023",
+      "original": "A Einzbern secret treasure.\tPut this on, and even your Illya will become Perfect Illya!",
+      "traduccion": "Un tesoro secreto de los Einzbern.\t¡Póntelo y hasta tu Illya se convertirá en Perfect Illya!"
+    },
+    {
+      "linea": 7,
+      "columna": "caption",
+      "id": "1024",
+      "original": "<NAME>: Other",
+      "traduccion": "<NAME>: Otros"
+    },
+    {
+      "linea": 7,
+      "columna": "description",
+      "id": "1024",
+      "original": "Illya's revenge notebook. Contains her plan to assassinate Shirou.",
+      "traduccion": "El cuaderno de venganza de Illya. Contiene su plan para asesinar a Shirou."
+    },
+    {
+      "linea": 8,
+      "columna": "name",
+      "id": "1025",
+      "original": "Saber's Stuffed Animal",
+      "traduccion": "Peluche de Saber"
+    },
+    {
+      "linea": 8,
+      "columna": "caption",
+      "id": "1025",
+      "original": "<NAME>: Accessory",
+      "traduccion": "<NAME>: Accesorio"
+    },
+    {
+      "linea": 8,
+      "columna": "description",
+      "id": "1025",
+      "original": "Saber's favorite stuffed lion. A gift from Shirou.",
+      "traduccion": "El león de peluche favorito de Saber. Fue un regalo de Shirou."
+    },
+    {
+      "linea": 9,
+      "columna": "name",
+      "id": "1026",
+      "original": "Saber's Rice Bowl",
+      "traduccion": "Tazón de arroz de Saber"
+    },
+    {
+      "linea": 9,
+      "columna": "caption",
+      "id": "1026",
+      "original": "<NAME>: Kitchenware",
+      "traduccion": "<NAME>: Utensilio de cocina"
+    },
+    {
+      "linea": 9,
+      "columna": "description",
+      "id": "1026",
+      "original": "The bowl that Saber piles high with delicious rice.\tIn a sense, it could also be considered a Holy Grail.",
+      "traduccion": "El tazón que Saber llena de arroz delicioso hasta el borde.\tEn cierto sentido, también se podría considerar un Holy Grail."
+    },
+    {
+      "linea": 10,
+      "columna": "name",
+      "id": "1027",
+      "original": "Rider's Glasses",
+      "traduccion": "Gafas de Rider"
+    },
+    {
+      "linea": 10,
+      "columna": "caption",
+      "id": "1027",
+      "original": "<NAME>: Accessory",
+      "traduccion": "<NAME>: Accesorio"
+    },
+    {
+      "linea": 10,
+      "columna": "description",
+      "id": "1027",
+      "original": "Mystic Eye Killers which seal her eyes of petrification. \tCarelessly removing them would be a catastrophe. ",
+      "traduccion": "Los Mystic Eye Killers sellan sus ojos petrificadores. \tQuitárselos sin cuidado sería una catástrofe. "
+    },
+    {
+      "linea": 11,
+      "columna": "name",
+      "id": "1028",
+      "original": "Caster's Coin",
+      "traduccion": "Moneda de Caster"
+    },
+    {
+      "linea": 11,
+      "columna": "description",
+      "id": "1028",
+      "original": "This coin looks very valuable. Unfortunately, it can't be used in vending machines.",
+      "traduccion": "Esta moneda parece muy valiosa. Por desgracia, no se puede usar en máquinas expendedoras."
+    },
+    {
+      "linea": 12,
+      "columna": "name",
+      "id": "1029",
+      "original": "Caster's Ring",
+      "traduccion": "Anillo de Caster"
+    },
+    {
+      "linea": 12,
+      "columna": "caption",
+      "id": "1029",
+      "original": "<NAME>: Accessory",
+      "traduccion": "<NAME>: Accesorio"
+    },
+    {
+      "linea": 12,
+      "columna": "description",
+      "id": "1029",
+      "original": "A gift from her beloved Mr. Kuzuki...or not. It's just a ring.",
+      "traduccion": "Un regalo de su querido señor Kuzuki... o quizá no. Es solo un anillo."
+    },
+    {
+      "linea": 13,
+      "columna": "description",
+      "id": "1030",
+      "original": "Gilgamesh dropped this sword. It looks a lot like Excalibur.\tIs it stronger when thrown?",
+      "traduccion": "Gilgamesh dejó caer esta espada. Se parece mucho a Excalibur.\t¿Será más fuerte cuando se lanza?"
+    },
+    {
+      "linea": 14,
+      "columna": "name",
+      "id": "1031",
+      "original": "Shiny Gold Earrings",
+      "traduccion": "Pendientes de oro brillante"
+    },
+    {
+      "linea": 14,
+      "columna": "caption",
+      "id": "1031",
+      "original": "<NAME>: Accessory",
+      "traduccion": "<NAME>: Accesorio"
+    },
+    {
+      "linea": 14,
+      "columna": "description",
+      "id": "1031",
+      "original": "Royal-looking earrings. They're probably made of pure gold, so they'll fetch a high price.",
+      "traduccion": "Unos pendientes dignos de un rey. Probablemente sean de oro puro, así que valdrán una fortuna."
+    },
+    {
+      "linea": 15,
+      "columna": "name",
+      "id": "1032",
+      "original": "Lancer's Fishing Rod",
+      "traduccion": "Caña de pescar de Lancer"
+    },
+    {
+      "linea": 15,
+      "columna": "caption",
+      "id": "1032",
+      "original": "<NAME>: Tool",
+      "traduccion": "<NAME>: Herramienta"
+    },
+    {
+      "linea": 15,
+      "columna": "description",
+      "id": "1032",
+      "original": "The Deadly Barbed Rod that reverses causality.\tCatches fish before going fishing.",
+      "traduccion": "La caña de púas letal que invierte la causalidad.\tAtrapa los peces antes de salir a pescar."
+    },
+    {
+      "linea": 16,
+      "columna": "name",
+      "id": "1033",
+      "original": "Archer's Slippers",
+      "traduccion": "Pantuflas de Archer"
+    },
+    {
+      "linea": 16,
+      "columna": "caption",
+      "id": "1033",
+      "original": "<NAME>: Accessory",
+      "traduccion": "<NAME>: Accesorio"
+    },
+    {
+      "linea": 16,
+      "columna": "description",
+      "id": "1033",
+      "original": "Exceptional footwear that allows him to keep his boots on even at home. No shoes allowed indoors.",
+      "traduccion": "Un calzado extraordinario con el que puede llevar las botas puestas incluso en casa. No se permite entrar con zapatos."
+    },
+    {
+      "linea": 17,
+      "columna": "name",
+      "id": "1034",
+      "original": "Archer's Ladle",
+      "traduccion": "Cucharón de Archer"
+    },
+    {
+      "linea": 17,
+      "columna": "caption",
+      "id": "1034",
+      "original": "<NAME>: Kitchenware",
+      "traduccion": "<NAME>: Utensilio de cocina"
+    },
+    {
+      "linea": 17,
+      "columna": "description",
+      "id": "1034",
+      "original": "An iron chef's ladle, projected by Archer.\tUnlimited Cooking Works.",
+      "traduccion": "Un cucharón de hierro para chefs, proyectado por Archer.\tUnlimited Cooking Works."
+    },
+    {
+      "linea": 18,
+      "columna": "name",
+      "id": "1035",
+      "original": "Tiger Charm",
+      "traduccion": "Amuleto del Tigre"
+    },
+    {
+      "linea": 18,
+      "columna": "caption",
+      "id": "1035",
+      "original": "<NAME>: Accessory",
+      "traduccion": "<NAME>: Accesorio"
+    },
+    {
+      "linea": 18,
+      "columna": "description",
+      "id": "1035",
+      "original": "A tiger charm that brings luck just by having it.\tBe careful; the tail is fragile.",
+      "traduccion": "Un amuleto de tigre que da suerte con solo llevarlo.\tCuidado, la cola es frágil."
+    },
+    {
+      "linea": 19,
+      "columna": "name",
+      "id": "1036",
+      "original": "Maid Outfit",
+      "traduccion": "Atuendo de sirvienta"
+    },
+    {
+      "linea": 19,
+      "columna": "caption",
+      "id": "1036",
+      "original": "<NAME>: Accessory",
+      "traduccion": "<NAME>: Accesorio"
+    },
+    {
+      "linea": 19,
+      "columna": "description",
+      "id": "1036",
+      "original": "A white maid outfit reminiscent of a nurse's. Smells like aristocracy!",
+      "traduccion": "Un atuendo blanco de sirvienta que recuerda al de una enfermera. ¡Huele a aristocracia!"
+    },
+    {
+      "linea": 20,
+      "columna": "name",
+      "id": "1037",
+      "original": "Hanging Scroll",
+      "traduccion": "Pergamino colgante"
+    },
+    {
+      "linea": 20,
+      "columna": "caption",
+      "id": "1037",
+      "original": "<NAME>: Other",
+      "traduccion": "<NAME>: Otros"
+    },
+    {
+      "linea": 20,
+      "columna": "description",
+      "id": "1037",
+      "original": "The wall scroll decorating the Emiya dojo. Are there multiple scrolls, or does the writing change...?",
+      "traduccion": "El pergamino que decora la pared del dojo de los Emiya. ¿Hay varios pergaminos o lo que cambia es el texto...?"
+    },
+    {
+      "linea": 21,
+      "columna": "caption",
+      "id": "1038",
+      "original": "<NAME>: Food",
+      "traduccion": "<NAME>: Comida"
+    },
+    {
+      "linea": 21,
+      "columna": "description",
+      "id": "1038",
+      "original": "Tasty cat food. ...Correction, it seems tasty.",
+      "traduccion": "Comida sabrosa para gatos. ...Mejor dicho, parece sabrosa."
+    },
+    {
+      "linea": 22,
+      "columna": "name",
+      "id": "1039",
+      "original": "Taishan Soup Spoon",
+      "traduccion": "Cuchara sopera de Taishan"
+    },
+    {
+      "linea": 22,
+      "columna": "description",
+      "id": "1039",
+      "original": "A utensil from Hongzhou Yansai Guan - Taishan.\tAllows one to enjoy mapo tofu.",
+      "traduccion": "Un utensilio de Hongzhou Yansai Guan - Taishan.\tSirve para disfrutar del mapo tofu."
+    }
+  ]
+}

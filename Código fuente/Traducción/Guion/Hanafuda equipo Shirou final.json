@@ -1,0 +1,133 @@
+{
+  "sha256_origen": "35ad924dc2f277b92f47f9ddbbe137aeabd71a7e8534564317bf548894bc16c1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/52l7qnkp5une8cuakr6rb6m2fm.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42612",
+      "original": "\"Shirou, are these...onsen eggs?\"",
+      "traduccion": "\"Shirou, ¿estos son... huevos de onsen?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42613",
+      "original": "\"Yeah.\"",
+      "traduccion": "\"Sí.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42614",
+      "original": "\"Is it normal for them to have faces drawn on them?\"",
+      "traduccion": "\"¿Es normal que tengan caras dibujadas?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42615",
+      "original": "\"I'm not sure. I bet there are people who do it, but it's probably not common.\"",
+      "traduccion": "\"No estoy seguro. Seguro que hay gente que lo hace, pero no creo que sea común.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42616",
+      "original": "\"I see. Still...I am unsure about this. I find it difficult to eat bizarre-looking foods, but in this case, I feel it's a waste to break something so adorable.\"",
+      "traduccion": "\"Entiendo. Aun así... me cuesta comer cosas de aspecto extraño, pero en este caso me parece una pena romper algo tan adorable.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42617",
+      "original": "\"Yeah. That one kinda looks like Sakura, doesn't it?\"",
+      "traduccion": "\"Sí. Ese se parece un poco a Sakura, ¿verdad?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42618",
+      "original": "\"It does. I would say this one bears some resemblance to Taiga's features, as well.\"",
+      "traduccion": "\"Así es. Diría que este también se parece un poco a Taiga.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42619",
+      "original": "\"Wow, you're right. It has the same happy-go-lucky aura.\"",
+      "traduccion": "\"Vaya, tienes razón. Tiene la misma expresión despreocupada.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42620",
+      "original": "\"Hehe. Should I tell her that, Shirou?\"",
+      "traduccion": "\"Je, je. ¿Se lo digo, Shirou?\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42621",
+      "original": "\"Er. Please don't. She's a pain to deal with after she starts sulking.\"",
+      "traduccion": "\"Eh... Por favor, no. Cuando se pone de mal humor, no hay quien la aguante.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42622",
+      "original": "\"I understand. I do feel some regret at having to break these to eat them.\"",
+      "traduccion": "\"Entiendo. Siento un poco de pena por tener que romperlos para comérmelos.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42623",
+      "original": "\"Just think of it as creative food presentation and try to get past it. I'm not saying this makes up for anything, but you can eat as much as you want.\"",
+      "traduccion": "\"Piensa que es una forma creativa de presentar la comida e intenta dejarlo de lado. No digo que esto compense nada, pero puedes comer todo lo que quieras.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42624",
+      "original": "\"Hm... Very well. Then I'll start with this oddly catlike one.\"",
+      "traduccion": "\"Mmm... Muy bien. Entonces empezaré por este que se parece tanto a un gato.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42625",
+      "original": "\"And I'll take this...\"",
+      "traduccion": "\"Y yo tomaré este...\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42626",
+      "original": "\"You're going to eat Sakura, Shirou?\"",
+      "traduccion": "\"¿Vas a comerte a Sakura, Shirou?\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42627",
+      "original": "\"Hehe. I'm sure Sakura wouldn't object... [wait canskip=0 time=400][l][hffacechg chara=セイバー face=驚 layer=1 time=200][say storage=HSHIE_SAV_0100 _name=セイバー]What's wrong, Shirou? I just heard you choke.\"",
+      "traduccion": "\"Je, je. Seguro que Sakura no tendría nada en contra... [wait canskip=0 time=400][l][hffacechg chara=セイバー face=驚 layer=1 time=200][say storage=HSHIE_SAV_0100 _name=セイバー]¿Qué pasa, Shirou? Acabo de oír que te atragantaste.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42628",
+      "original": "\"Nothing! Nothing at all! Come on, before it gets cold!\"",
+      "traduccion": "\"¡Nada! ¡Absolutamente nada! ¡Vamos, antes de que se enfríe!\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42629",
+      "original": "\"Then, if you'll excuse me... Om nom nom.\"",
+      "traduccion": "\"Con permiso, entonces... Ñam, ñam, ñam.\""
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "sha256_origen": "6b4814ad27682286deb124b962ee69a4f5807bd60999eb0c99d5a4b69ffc0294",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5v9jo8dvb8340ketunpquom8pj.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42558",
+      "original": "\"Found you, Shirou![humming]\"",
+      "traduccion": "\"¡Te encontré, Shirou![humming]\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42559",
+      "original": "\"Hm? What a coincidence, Illya. [wait canskip=0 time=400][l][hffacechg chara=士郎 face=哀 time=200][say storage=HSHI3_SHI_0020 _name=士郎]Wow, Berserker's with you. We aren't supposed to fight in broad daylight, you know.\"",
+      "traduccion": "\"¿Mmm? Qué coincidencia, Illya. [wait canskip=0 time=400][l][hffacechg chara=士郎 face=哀 time=200][say storage=HSHI3_SHI_0020 _name=士郎]Vaya, viniste con Berserker. No se supone que peleemos a plena luz del día, ¿sabes?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42561",
+      "original": "\"It's okay, Shirou. I don't need to kill the other Masters anymore.\"",
+      "traduccion": "\"No pasa nada, Shirou. Ya no necesito matar a los otros Masters.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42562",
+      "original": "\"R-right. Then why's he with you?\"",
+      "traduccion": "\"C-claro. Entonces, ¿por qué lo trajiste?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42563",
+      "original": "\"To capture you.\"",
+      "traduccion": "\"Para capturarte.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42564",
+      "original": "\"Huh, to capture me... [wait canskip=0 time=400][l][hffacechg chara=士郎 face=哀 time=200][hfchance layer=1][say storage=HSHI3_SHI_0060 _name=士郎]Wait...\"",
+      "traduccion": "\"Ah, para capturarme... [wait canskip=0 time=400][l][hffacechg chara=士郎 face=哀 time=200][hfchance layer=1][say storage=HSHI3_SHI_0060 _name=士郎]Espera...\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42565",
+      "original": "\"What is the meaning of this, Illyasviel?\"",
+      "traduccion": "\"¿Qué significa esto, Illyasviel?\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42566",
+      "original": "\"Hehehe. I'm going to take Shirou to the Valhalla Onsen.\"",
+      "traduccion": "\"Je, je, je. Voy a llevarme a Shirou al Onsen Valhalla.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42567",
+      "original": "\"That, uh, onsen name sounds awfully close to heaven.\"",
+      "traduccion": "\"Eh, el nombre de ese onsen suena peligrosamente celestial.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42568",
+      "original": "\"Yeah. It felt so good when I brought Taiga last time that it turned into a whole crisis.\"",
+      "traduccion": "\"Sí. La última vez que llevé a Taiga se sintió tan bien que acabó en crisis.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42569",
+      "original": "\"Why does Shirou have to go with you?\"",
+      "traduccion": "\"¿Por qué tiene que ir Shirou contigo?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42570",
+      "original": "\"Because I want him to, of course.\"",
+      "traduccion": "\"Porque yo quiero, claro.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42571",
+      "original": "\"Illyasviel, Shirou is not your possession. We already have a reservation today, so come back another time.\"",
+      "traduccion": "\"Illyasviel, Shirou no es de tu propiedad. Hoy ya tenemos una reserva, así que vuelve en otra ocasión.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42572",
+      "original": "\"I figured you'd try to stop me, Saber.\"",
+      "traduccion": "\"Me imaginé que intentarías detenerme, Saber.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42573",
+      "original": "\"...Illya, wait. Did you bring Berserker to...\"",
+      "traduccion": "\"...Illya, espera. ¿Trajiste a Berserker para...?\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42574",
+      "original": "\"To deal with Saber when she tries to stop me. I can do whatever I want to you once she's not around.\"",
+      "traduccion": "\"Para que se encargue de Saber cuando intente detenerme. En cuanto se quite de en medio, podré hacer contigo lo que quiera.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42575",
+      "original": "\"No, but... Okay, I would be pretty helpless on my own.\"",
+      "traduccion": "\"No, pero... Bueno, solo estaría bastante indefenso.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42576",
+      "original": "\"Here they come, Shirou!\"",
+      "traduccion": "\"¡Ahí vienen, Shirou!\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42577",
+      "original": "\"Go, Berserker.\"",
+      "traduccion": "\"Ve, Berserker.\""
+    }
+  ]
+}

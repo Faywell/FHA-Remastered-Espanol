@@ -1,0 +1,308 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 2931,
+      "columna": "string",
+      "id": "311072",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2932,
+      "columna": "string",
+      "id": "311073",
+      "original": "Forces the opponent to skip a turn.",
+      "traduccion": "Obliga al rival a saltarse un turno."
+    },
+    {
+      "linea": 2934,
+      "columna": "string",
+      "id": "311075",
+      "original": "MP cost: 5",
+      "traduccion": "Costo de MP: 5"
+    },
+    {
+      "linea": 2935,
+      "columna": "string",
+      "id": "311076",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2936,
+      "columna": "string",
+      "id": "311077",
+      "original": "When ending a round, powers up Kasu hands to deal double damage.\t(Active for the rest of the game)",
+      "traduccion": "Al cerrar una ronda, hace que las combinaciones Kasu inflijan el doble de daño.\t(Sigue activo hasta el final de la partida)"
+    },
+    {
+      "linea": 2938,
+      "columna": "string",
+      "id": "311079",
+      "original": "MP cost: 10",
+      "traduccion": "Costo de MP: 10"
+    },
+    {
+      "linea": 2939,
+      "columna": "string",
+      "id": "311080",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2940,
+      "columna": "string",
+      "id": "311081",
+      "original": "Unconditionally creates the Bellerophon hand.",
+      "traduccion": "Forma la combinación Bellerophon sin condiciones."
+    },
+    {
+      "linea": 2942,
+      "columna": "string",
+      "id": "311083",
+      "original": "MP cost: ",
+      "traduccion": "Costo de MP: "
+    },
+    {
+      "linea": 2943,
+      "columna": "string",
+      "id": "311084",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2944,
+      "columna": "string",
+      "id": "311085",
+      "original": "Draws a card to complete a hand...maybe.",
+      "traduccion": "Roba una carta para completar una combinación... quizá."
+    },
+    {
+      "linea": 2946,
+      "columna": "string",
+      "id": "311087",
+      "original": "MP cost: 5",
+      "traduccion": "Costo de MP: 5"
+    },
+    {
+      "linea": 2947,
+      "columna": "string",
+      "id": "311088",
+      "original": "Activates automatically during the opponent's round.",
+      "traduccion": "Se activa automáticamente durante el turno del rival."
+    },
+    {
+      "linea": 2948,
+      "columna": "string",
+      "id": "311089",
+      "original": "Forces the opponent into Koi-Koi when they are about to win.",
+      "traduccion": "Obliga al rival a declarar Koi-Koi cuando está a punto de ganar."
+    },
+    {
+      "linea": 2950,
+      "columna": "string",
+      "id": "311091",
+      "original": "MP cost: 20",
+      "traduccion": "Costo de MP: 20"
+    },
+    {
+      "linea": 2951,
+      "columna": "string",
+      "id": "311092",
+      "original": "Activates automatically during the opponent's round.",
+      "traduccion": "Se activa automáticamente durante el turno del rival."
+    },
+    {
+      "linea": 2952,
+      "columna": "string",
+      "id": "311093",
+      "original": "Activates when you have zero points, as long as you still have MP.\t1 in 3 chance to convert a loss into a win.",
+      "traduccion": "Se activa al quedarte sin puntos, si aún te quedan MP.\tLa probabilidad de convertir una derrota en victoria es de 1 entre 3."
+    },
+    {
+      "linea": 2954,
+      "columna": "string",
+      "id": "311095",
+      "original": "MP cost: 7",
+      "traduccion": "Costo de MP: 7"
+    },
+    {
+      "linea": 2955,
+      "columna": "string",
+      "id": "311096",
+      "original": "Activates automatically during the opponent's round.",
+      "traduccion": "Se activa automáticamente durante el turno del rival."
+    },
+    {
+      "linea": 2956,
+      "columna": "string",
+      "id": "311097",
+      "original": "Nullifies up to 7 pts of damage.\t(No damage is taken from the first 7 pts, and 8 pts of damage are reduced to 1 pt)",
+      "traduccion": "Anula hasta 7 puntos de daño.\t(Anula los primeros 7 puntos. Si recibes 8, solo sufres 1)"
+    },
+    {
+      "linea": 2958,
+      "columna": "string",
+      "id": "311099",
+      "original": "MP cost: 3",
+      "traduccion": "Costo de MP: 3"
+    },
+    {
+      "linea": 2959,
+      "columna": "string",
+      "id": "311100",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2960,
+      "columna": "string",
+      "id": "311101",
+      "original": "Nullifies the opponent's Tane and Inoshikacho hands.",
+      "traduccion": "Anula las combinaciones Tane e Inoshikacho del rival."
+    },
+    {
+      "linea": 2962,
+      "columna": "string",
+      "id": "311103",
+      "original": "MP cost: ",
+      "traduccion": "Costo de MP: "
+    },
+    {
+      "linea": 2963,
+      "columna": "string",
+      "id": "311104",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2964,
+      "columna": "string",
+      "id": "311105",
+      "original": "Restores a random number of points.\t(1–5 pts)",
+      "traduccion": "Recupera una cantidad de puntos al azar.\t(1 a 5 ptos.)"
+    },
+    {
+      "linea": 2966,
+      "columna": "string",
+      "id": "311107",
+      "original": "MP cost: ",
+      "traduccion": "Costo de MP: "
+    },
+    {
+      "linea": 2967,
+      "columna": "string",
+      "id": "311108",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2968,
+      "columna": "string",
+      "id": "311109",
+      "original": "View two cards in the opponent's hand.",
+      "traduccion": "Muestra dos cartas de la mano del rival."
+    },
+    {
+      "linea": 2970,
+      "columna": "string",
+      "id": "311111",
+      "original": "MP cost: ",
+      "traduccion": "Costo de MP: "
+    },
+    {
+      "linea": 2971,
+      "columna": "string",
+      "id": "311112",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2972,
+      "columna": "string",
+      "id": "311113",
+      "original": "Draws a card to complete a hand...maybe.",
+      "traduccion": "Roba una carta para completar una combinación... quizá."
+    },
+    {
+      "linea": 2974,
+      "columna": "string",
+      "id": "311115",
+      "original": "MP cost: 8",
+      "traduccion": "Costo de MP: 8"
+    },
+    {
+      "linea": 2975,
+      "columna": "string",
+      "id": "311116",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2976,
+      "columna": "string",
+      "id": "311117",
+      "original": "Seizes 3–5 Tane, Tan, or Kasu cards \tfrom the deck.\t※ May not take cards if there are insufficient cards in the deck.",
+      "traduccion": "Toma de 3 a 5 cartas Tane, Tan o Kasu \tdel mazo.\t※ Puede que no tomes ninguna carta si no quedan suficientes en el mazo."
+    },
+    {
+      "linea": 2977,
+      "columna": "string",
+      "id": "311118",
+      "original": "★Can be used once per round",
+      "traduccion": "★Se puede usar una vez por ronda"
+    },
+    {
+      "linea": 2979,
+      "columna": "string",
+      "id": "311120",
+      "original": "MP cost: 1 mikan",
+      "traduccion": "Costo de MP: 1 mikan"
+    },
+    {
+      "linea": 2980,
+      "columna": "string",
+      "id": "311121",
+      "original": "Activates automatically during combat.",
+      "traduccion": "Se activa automáticamente durante el combate."
+    },
+    {
+      "linea": 2981,
+      "columna": "string",
+      "id": "311122",
+      "original": "Grand magecraft that temporarily bends the rules of the world\tto materialize the caster's mental landscape?",
+      "traduccion": "¿Hechicería de gran escala que altera temporalmente las reglas del mundo\tpara materializar el paisaje mental de quien la usa?"
+    },
+    {
+      "linea": 2982,
+      "columna": "string",
+      "id": "311123",
+      "original": "NP Details",
+      "traduccion": "Detalles del Noble Phantasm"
+    },
+    {
+      "linea": 2983,
+      "columna": "string",
+      "id": "312003",
+      "original": "GOAL",
+      "traduccion": "META"
+    },
+    {
+      "linea": 2984,
+      "columna": "string",
+      "id": "312004",
+      "original": "START",
+      "traduccion": "INICIO"
+    },
+    {
+      "linea": 2985,
+      "columna": "string",
+      "id": "312005",
+      "original": "This map is an imaginary drawing.",
+      "traduccion": "Este mapa representa un lugar imaginario."
+    }
+  ]
+}

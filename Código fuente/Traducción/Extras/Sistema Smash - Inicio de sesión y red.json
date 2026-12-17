@@ -1,0 +1,567 @@
+{
+  "sha256_origen": "461a3d80ed43623e9c888364d49346f3d196babc45cfd539fc1e9e87f893bf33",
+  "contenedor": "smashboot.dat",
+  "ruta_interna": ".smash/locale/us/epk/smashsysteminternalstring.epk",
+  "entradas": [
+    {
+      "linea": 79,
+      "columna": "jp",
+      "id": "74",
+      "original": "Failed to retrieve product information.\tPlease check the status of Google Play.",
+      "traduccion": "No se pudo obtener la información del producto.\tComprueba el estado de Google Play."
+    },
+    {
+      "linea": 80,
+      "columna": "jp",
+      "id": "79",
+      "original": "Purchase processing failed.",
+      "traduccion": "No se pudo procesar la compra."
+    },
+    {
+      "linea": 81,
+      "columna": "jp",
+      "id": "81",
+      "original": "The purchase process has been cancelled.",
+      "traduccion": "Se canceló la compra."
+    },
+    {
+      "linea": 82,
+      "columna": "jp",
+      "id": "88",
+      "original": "No account to transfer.",
+      "traduccion": "No hay ninguna cuenta para transferir."
+    },
+    {
+      "linea": 83,
+      "columna": "jp",
+      "id": "96",
+      "original": "fuzz ID not found.",
+      "traduccion": "No se encontró el ID de fuzz."
+    },
+    {
+      "linea": 84,
+      "columna": "jp",
+      "id": "11309",
+      "original": "Failed to write the file. Please check if the storage capacity is insufficient, etc.",
+      "traduccion": "No se pudo escribir el archivo. Comprueba que haya suficiente espacio de almacenamiento."
+    },
+    {
+      "linea": 85,
+      "columna": "jp",
+      "id": "11313",
+      "original": "Failed to write the file. Please check if the storage capacity is insufficient, etc.",
+      "traduccion": "No se pudo escribir el archivo. Comprueba que haya suficiente espacio de almacenamiento."
+    },
+    {
+      "linea": 86,
+      "columna": "jp",
+      "id": "11321",
+      "original": "Failed to download Google Play Asset.",
+      "traduccion": "No se pudo descargar el recurso de Google Play."
+    },
+    {
+      "linea": 87,
+      "columna": "jp",
+      "id": "11322",
+      "original": "The app is set to download only via Wi-Fi. Please connect to Wi-Fi or check your settings.",
+      "traduccion": "La aplicación está configurada para descargar solo mediante Wi-Fi. Conéctate a una red Wi-Fi o revisa la configuración."
+    },
+    {
+      "linea": 88,
+      "columna": "jp",
+      "id": "11334",
+      "original": "Failed to download Google Play Asset.\tPlease wait a few minutes and try again.\tor check your network settings.",
+      "traduccion": "No se pudo descargar el recurso de Google Play.\tEspera unos minutos y vuelve a intentarlo,\to revisa la configuración de red."
+    },
+    {
+      "linea": 89,
+      "columna": "jp",
+      "id": "11335",
+      "original": "Failed to download Google Play Asset.\tPlease wait a few minutes and try again.\tor check your network settings.",
+      "traduccion": "No se pudo descargar el recurso de Google Play.\tEspera unos minutos y vuelve a intentarlo,\to revisa la configuración de red."
+    },
+    {
+      "linea": 90,
+      "columna": "jp",
+      "id": "11336",
+      "original": "Failed to download Google Play Asset.\tPlease check the status of your Google Account and Google Play Store.",
+      "traduccion": "No se pudo descargar el recurso de Google Play.\tComprueba el estado de tu cuenta de Google y de Google Play Store."
+    },
+    {
+      "linea": 91,
+      "columna": "jp",
+      "id": "12003",
+      "original": "Server connection failed.",
+      "traduccion": "Falló la conexión con el servidor."
+    },
+    {
+      "linea": 92,
+      "columna": "jp",
+      "id": "12004",
+      "original": "Could not connect to DNS server.",
+      "traduccion": "No se pudo conectar al servidor DNS."
+    },
+    {
+      "linea": 93,
+      "columna": "jp",
+      "id": "13000",
+      "original": "Unable to log in to DMM. Check that the startup method and DMM ID are correct.",
+      "traduccion": "No se pudo iniciar sesión en DMM. Comprueba que el método de inicio y el ID de DMM sean correctos."
+    },
+    {
+      "linea": 94,
+      "columna": "jp",
+      "id": "13001",
+      "original": "You have not logged in to Steam. Check that the startup method and SteamID are correct.",
+      "traduccion": "No has iniciado sesión en Steam. Comprueba que el método de inicio y el SteamID sean correctos."
+    },
+    {
+      "linea": 95,
+      "columna": "jp",
+      "id": "13005",
+      "original": "Cloud saving is not supported.",
+      "traduccion": "El guardado en la nube no está disponible."
+    },
+    {
+      "linea": 96,
+      "columna": "jp",
+      "id": "14110",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 97,
+      "columna": "jp",
+      "id": "14111",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 98,
+      "columna": "jp",
+      "id": "14112",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 99,
+      "columna": "jp",
+      "id": "14113",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 100,
+      "columna": "jp",
+      "id": "14114",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 101,
+      "columna": "jp",
+      "id": "14115",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 102,
+      "columna": "jp",
+      "id": "14116",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 103,
+      "columna": "jp",
+      "id": "14117",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 104,
+      "columna": "jp",
+      "id": "14118",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 105,
+      "columna": "jp",
+      "id": "14119",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 106,
+      "columna": "jp",
+      "id": "14120",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 107,
+      "columna": "jp",
+      "id": "14121",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 108,
+      "columna": "jp",
+      "id": "14122",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 109,
+      "columna": "jp",
+      "id": "14123",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 110,
+      "columna": "jp",
+      "id": "14124",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 111,
+      "columna": "jp",
+      "id": "14125",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 112,
+      "columna": "jp",
+      "id": "14126",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 113,
+      "columna": "jp",
+      "id": "14127",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 114,
+      "columna": "jp",
+      "id": "14128",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 115,
+      "columna": "jp",
+      "id": "14129",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 116,
+      "columna": "jp",
+      "id": "14130",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 117,
+      "columna": "jp",
+      "id": "14131",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 118,
+      "columna": "jp",
+      "id": "14132",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 119,
+      "columna": "jp",
+      "id": "14133",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 120,
+      "columna": "jp",
+      "id": "14134",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 121,
+      "columna": "jp",
+      "id": "14135",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 122,
+      "columna": "jp",
+      "id": "14136",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 123,
+      "columna": "jp",
+      "id": "14137",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 124,
+      "columna": "jp",
+      "id": "14138",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 125,
+      "columna": "jp",
+      "id": "14139",
+      "original": "Could not sign in to Game Center.",
+      "traduccion": "No se pudo iniciar sesión en Game Center."
+    },
+    {
+      "linea": 126,
+      "columna": "jp",
+      "id": "14330",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 127,
+      "columna": "jp",
+      "id": "14331",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 128,
+      "columna": "jp",
+      "id": "14332",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 129,
+      "columna": "jp",
+      "id": "14333",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 130,
+      "columna": "jp",
+      "id": "14334",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 131,
+      "columna": "jp",
+      "id": "14335",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 132,
+      "columna": "jp",
+      "id": "14336",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 133,
+      "columna": "jp",
+      "id": "14337",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 134,
+      "columna": "jp",
+      "id": "14338",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 135,
+      "columna": "jp",
+      "id": "14339",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 136,
+      "columna": "jp",
+      "id": "14340",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 137,
+      "columna": "jp",
+      "id": "14341",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 138,
+      "columna": "jp",
+      "id": "14342",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 139,
+      "columna": "jp",
+      "id": "14343",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 140,
+      "columna": "jp",
+      "id": "14344",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 141,
+      "columna": "jp",
+      "id": "14345",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 142,
+      "columna": "jp",
+      "id": "14346",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 143,
+      "columna": "jp",
+      "id": "14347",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 144,
+      "columna": "jp",
+      "id": "14348",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 145,
+      "columna": "jp",
+      "id": "14349",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 146,
+      "columna": "jp",
+      "id": "14350",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 147,
+      "columna": "jp",
+      "id": "14351",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 148,
+      "columna": "jp",
+      "id": "14352",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 149,
+      "columna": "jp",
+      "id": "14353",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 150,
+      "columna": "jp",
+      "id": "14355",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 151,
+      "columna": "jp",
+      "id": "14356",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 152,
+      "columna": "jp",
+      "id": "14357",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 153,
+      "columna": "jp",
+      "id": "14358",
+      "original": "Could not sign in to Google Play Games.",
+      "traduccion": "No se pudo iniciar sesión en Google Play Games."
+    },
+    {
+      "linea": 154,
+      "columna": "jp",
+      "id": "15003",
+      "original": "Login processing was interrupted.",
+      "traduccion": "Se interrumpió el inicio de sesión."
+    },
+    {
+      "linea": 155,
+      "columna": "jp",
+      "id": "15019",
+      "original": "The login process has failed. You may be undergoing maintenance or experiencing some other problem.",
+      "traduccion": "No se pudo iniciar sesión. Es posible que el servicio esté en mantenimiento o que haya otro problema."
+    },
+    {
+      "linea": 156,
+      "columna": "jp",
+      "id": "15201",
+      "original": "fuzz ID login process has failed.\tfuzz ID does not exist or password is incorrect.",
+      "traduccion": "No se pudo iniciar sesión con el ID de fuzz.\tEl ID de fuzz no existe o la contraseña es incorrecta."
+    },
+    {
+      "linea": 157,
+      "columna": "jp",
+      "id": "15202",
+      "original": "The Product Key is incorrect.",
+      "traduccion": "La clave de producto es incorrecta."
+    },
+    {
+      "linea": 158,
+      "columna": "jp",
+      "id": "20001",
+      "original": "Processing was aborted.",
+      "traduccion": "Se interrumpió la operación."
+    }
+  ]
+}

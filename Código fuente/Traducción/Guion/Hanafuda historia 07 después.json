@@ -1,0 +1,287 @@
+{
+  "sha256_origen": "317c6040781c8e8c23c95b997c568be320277088e9b3e27a34f8c6698ed6cd1a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3qpud0ci2h2k87psm4hiuvuoo3.epk",
+  "entradas": [
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44119",
+      "original": "\"AWWWW YEAHHHHHH!\"[rf]",
+      "traduccion": "\"¡SÍÍÍÍÍÍÍ!\"[rf]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44120",
+      "original": "\"Goldy and Lancer down in one! Total victory to us, no complaints!\"",
+      "traduccion": "\"¡El Doradito y Lancer derrotados de una! ¡Victoria total para nosotras, sin quejas!\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "44121",
+      "original": "\"That was incredible! BOOM! This is the moment when we transcended human history!\"",
+      "traduccion": "\"¡Fue increíble! ¡PUM! ¡Este es el momento en el que trascendimos la historia de la humanidad!\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "44122",
+      "original": "\"What a bunch of pushovers.\"",
+      "traduccion": "\"Vaya montón de debiluchos.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "44123",
+      "original": "\"I refuse to accept this![lr]",
+      "traduccion": "\"¡Me niego a aceptar esto![lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "44124",
+      "original": "I am humanity's King of Heroes, the oldest and greatest! This child's game is no true battle!\"",
+      "traduccion": "¡Soy el Rey de los Héroes de la humanidad, el más antiguo y el más grande! ¡Un juego de niños como este no es una batalla de verdad!\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "44125",
+      "original": "\"Huh!? [l][hfchance layer=1][say storage=HSTR7A_TIG_0040 _name=藤ねえ]No way, the dojo's disappearing![lr]",
+      "traduccion": "\"¡¿Eh?! [l][hfchance layer=1][say storage=HSTR7A_TIG_0040 _name=藤ねえ]¡No puede ser, el dojo está desapareciendo![lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "44126",
+      "original": "That Goldy's turning as murderous as he was in the main story!\"[wt canskip=0][current withback=false]",
+      "traduccion": "¡El Doradito se está poniendo tan asesino como en la historia principal!\"[wt canskip=0][current withback=false]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "44127",
+      "original": "\"Ahhhh! It's bringing back my trauma from the other game!\"",
+      "traduccion": "\"¡Aaaah! ¡Me está volviendo el trauma del otro juego!\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "44128",
+      "original": "\"[hfangry layer=1]Master, my heart is throbbing again! This has to be love!\"",
+      "traduccion": "\"[hfangry layer=1]¡Master, el corazón me late fuerte otra vez! ¡Esto debe ser amor!\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "44129",
+      "original": "\"Who needs love like that!?[lr]",
+      "traduccion": "\"¡¿Y quién necesita un amor así?![lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "44130",
+      "original": "No time for that now! We're in trouble!\"",
+      "traduccion": "¡Ahora no hay tiempo para eso! ¡Estamos en problemas!\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "44131",
+      "original": "\"Dang it, do I have no choice but to flip the Proton Switch I've been hiding inside my Tiger Bamboo Sword...!?\"",
+      "traduccion": "\"Rayos, ¿no me queda más remedio que activar el Proton Switch que he mantenido oculto dentro de mi Tiger Bamboo Sword...? ¡Allá va!\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "44132",
+      "original": "\"Fool! Did you really think you could match my firepower!? You only had a chance because I tripped up first!\"",
+      "traduccion": "\"¡Necia! ¡¿De verdad creíste que podías igualar mi poder de fuego?! ¡Solo tuviste una oportunidad porque tropecé primero!\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "44133",
+      "original": "\"Ahhhh! A new clear romance![lr]",
+      "traduccion": "\"¡Aaaah! ¡Un romance nuclear![lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "44134",
+      "original": "[hfwww layer=1]Whether Taiga or the gold man wins, Fuyuki's doomed!\"",
+      "traduccion": "[hfwww layer=1]¡Gane Taiga o gane el dorado, Fuyuki está condenada!\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "44135",
+      "original": "\"Time's up for mankind![lr]",
+      "traduccion": "\"¡Se acabó el tiempo de la humanidad![lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "44136",
+      "original": "Die with me! DIEEEE!\"",
+      "traduccion": "¡Mueran conmigo! ¡MUEEEERAN!\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "44137",
+      "original": "\"You just said the same thing twice![lr]",
+      "traduccion": "\"¡Acabas de decir lo mismo dos veces![lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "44138",
+      "original": "Ahhhh! Someone heeelllp!\"[nolr][p]",
+      "traduccion": "¡Aaaah! ¡Que alguien nos ayuuude!\"[nolr][p]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "44139",
+      "original": "\"...Rrgh. Goodbye, me.\"[nolr][p]",
+      "traduccion": "\"...Grr. Adiós, yo.\"[nolr][p]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "44140",
+      "original": "\"...[hfsigh layer=0]Man, why do I always get mixed up in this shite?\"",
+      "traduccion": "\"...[hfsigh layer=0]Caray, ¿por qué siempre acabo metido en esta mierda?\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "44141",
+      "original": "\"Lancer...? Are you here to save us?\"",
+      "traduccion": "\"¿Lancer...? ¿Viniste a salvarnos?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "44142",
+      "original": "\"No one's saving anyone. If I leave this dimwit alone, he'll drag me into it, too. I'm just nipping this crisis in the bud.\"",
+      "traduccion": "\"Nadie está salvando a nadie. Si dejo a este idiota a su aire, me acaba arrastrando a mí también. Solo estoy cortando la crisis de raíz.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "44143",
+      "original": "\"Take it, lass. You win this round.\"",
+      "traduccion": "\"Toma, muchacha. Ganaste esta ronda.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "44144",
+      "original": "\"Are you sure...?[lr]",
+      "traduccion": "\"¿Estás seguro...?[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "44145",
+      "original": "If I take it, that means I really will have won the Holy Grail War.\"",
+      "traduccion": "Si la tomo, eso significa que habré ganado la Holy Grail War de verdad.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "44146",
+      "original": "\"Go ahead. My own creed is more important to me than the Holy Grail.\"",
+      "traduccion": "\"Adelante. Mi propio credo me importa más que el Holy Grail.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "44147",
+      "original": "\"...Winners take and losers lose.[lr]",
+      "traduccion": "\"...El que gana se lleva el premio y el que pierde, pierde.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "44148",
+      "original": "[hfsigh layer=0]...I'm old-fashioned, you see. That's something I just can't hide.\"",
+      "traduccion": "[hfsigh layer=0]...Soy anticuado, ya ves. Es algo que no puedo ocultar.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "44149",
+      "original": "\"Lancer, bro... You're such a good character this time. After the golden man. Hngh, my chest is getting all tight.\"",
+      "traduccion": "\"Lancer, hermano... Esta vez sí eres un gran personaje. Después del dorado. Uf, se me está apretando el pecho.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "44151",
+      "original": "\"Eeek! Be careful, Lancer, you'll die! If you raise Illya's affection points any more, she'll kill you!\"",
+      "traduccion": "\"¡Iiiiih! ¡Cuidado, Lancer, te vas a morir! ¡Si subes más los puntos de afecto de Illya, te va a matar!\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "44152",
+      "original": "\"Sure thing. Come by again and hang out if you're ever free.\"",
+      "traduccion": "\"Claro. Pasen otro día a hacerme compañía, si tienen tiempo.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "44153",
+      "original": "\"But you need to wrap up your business, first.\"",
+      "traduccion": "\"Pero primero terminen lo suyo.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "44154",
+      "original": "\"Now, get going while he's spaced out. He said something about the summoning site being behind Ryudou Temple.\"",
+      "traduccion": "\"Vamos, váyanse mientras él está distraído. Dijo algo de que el lugar de invocación está detrás del templo Ryudou.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "44155",
+      "original": "\"You've done us a favor, Lancer.[lr]",
+      "traduccion": "\"Nos has hecho un favor, Lancer.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "44156",
+      "original": "We're going. Let's play again if we ever get a chance.\"",
+      "traduccion": "Nos vamos. Volvamos a jugar si se presenta otra ocasión.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "44157",
+      "original": "\"Farewell, brother! We'll be back someday to eat some of that fish you catch!\"[nolr][p]",
+      "traduccion": "\"¡Adiós, hermano! ¡Algún día volveremos a comer ese pescado que atrapas!\"[nolr][p]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "44158",
+      "original": "\"Sure thing. Godspeed.[lr]",
+      "traduccion": "\"Claro. Buena suerte.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "44159",
+      "original": "Now, what to do... I guess I'll think about it after I clean up here.\"[nolr][p]",
+      "traduccion": "Bien, ¿y ahora qué hago...? Supongo que lo pensaré después de limpiar todo esto.\"[nolr][p]"
+    }
+  ]
+}

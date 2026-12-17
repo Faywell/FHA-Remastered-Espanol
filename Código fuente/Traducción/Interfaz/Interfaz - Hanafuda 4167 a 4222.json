@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4167,
+      "columna": "string",
+      "id": "322025",
+      "original": "...Humph.",
+      "traduccion": "...Hum."
+    },
+    {
+      "linea": 4168,
+      "columna": "string",
+      "id": "322026",
+      "original": "Ahh!?",
+      "traduccion": "¡¿Aaah?!"
+    },
+    {
+      "linea": 4169,
+      "columna": "string",
+      "id": "322027",
+      "original": "H-how dare you!",
+      "traduccion": "¡C-cómo te atreves!"
+    },
+    {
+      "linea": 4170,
+      "columna": "string",
+      "id": "322028",
+      "original": "Prepare yourself.",
+      "traduccion": "Prepárate."
+    },
+    {
+      "linea": 4171,
+      "columna": "string",
+      "id": "322029",
+      "original": "Let's begin.",
+      "traduccion": "Empecemos."
+    },
+    {
+      "linea": 4172,
+      "columna": "string",
+      "id": "322030",
+      "original": "Pardon me.",
+      "traduccion": "Con permiso."
+    },
+    {
+      "linea": 4173,
+      "columna": "string",
+      "id": "322031",
+      "original": "I cannot allow myself to lose.",
+      "traduccion": "No puedo permitirme perder."
+    },
+    {
+      "linea": 4174,
+      "columna": "string",
+      "id": "322032",
+      "original": "I will assemble a hand.",
+      "traduccion": "Formaré una jugada."
+    },
+    {
+      "linea": 4175,
+      "columna": "string",
+      "id": "322033",
+      "original": "A slight adjustment...",
+      "traduccion": "Un pequeño ajuste..."
+    },
+    {
+      "linea": 4176,
+      "columna": "string",
+      "id": "322034",
+      "original": "All according to my calculations, if you will.",
+      "traduccion": "Todo de acuerdo con mis cálculos, si me permiten."
+    },
+    {
+      "linea": 4177,
+      "columna": "string",
+      "id": "322035",
+      "original": "An easy task.",
+      "traduccion": "Una tarea sencilla."
+    },
+    {
+      "linea": 4178,
+      "columna": "string",
+      "id": "322036",
+      "original": "How delightful.",
+      "traduccion": "Qué delicia."
+    },
+    {
+      "linea": 4179,
+      "columna": "string",
+      "id": "322037",
+      "original": "If you please.[humming]",
+      "traduccion": "Por favor.[humming]"
+    },
+    {
+      "linea": 4180,
+      "columna": "string",
+      "id": "322038",
+      "original": "It is no inconvenience.",
+      "traduccion": "No es ninguna molestia."
+    },
+    {
+      "linea": 4181,
+      "columna": "string",
+      "id": "322039",
+      "original": "I seem to have misplaced that.",
+      "traduccion": "Parece que no sé dónde puse eso."
+    },
+    {
+      "linea": 4182,
+      "columna": "string",
+      "id": "322040",
+      "original": "Th-this shouldn't be happening!",
+      "traduccion": "¡E-esto no debería estar pasando!"
+    },
+    {
+      "linea": 4183,
+      "columna": "string",
+      "id": "322041",
+      "original": "This can happen, too.",
+      "traduccion": "Esto también puede suceder."
+    },
+    {
+      "linea": 4184,
+      "columna": "string",
+      "id": "322042",
+      "original": "Events seem to be askew.",
+      "traduccion": "Parece que las cosas se han torcido."
+    },
+    {
+      "linea": 4185,
+      "columna": "string",
+      "id": "322043",
+      "original": "My calculations...",
+      "traduccion": "Mis cálculos..."
+    },
+    {
+      "linea": 4186,
+      "columna": "string",
+      "id": "322044",
+      "original": "Where did I go wrong...?",
+      "traduccion": "¿Dónde me equivoqué...?"
+    },
+    {
+      "linea": 4187,
+      "columna": "string",
+      "id": "322045",
+      "original": "This is extremely unusual.",
+      "traduccion": "Esto es sumamente inusual."
+    },
+    {
+      "linea": 4188,
+      "columna": "string",
+      "id": "322046",
+      "original": "I deeply apologize.",
+      "traduccion": "Te pido mis más sinceras disculpas."
+    },
+    {
+      "linea": 4189,
+      "columna": "string",
+      "id": "322047",
+      "original": "Forgive the impropriety.",
+      "traduccion": "Perdona el atrevimiento."
+    },
+    {
+      "linea": 4190,
+      "columna": "string",
+      "id": "322048",
+      "original": "A slight correction needs to be made.",
+      "traduccion": "Hace falta una pequeña corrección."
+    },
+    {
+      "linea": 4191,
+      "columna": "string",
+      "id": "322049",
+      "original": "This won't go so simply, it seems.",
+      "traduccion": "Al parecer, no será tan sencillo."
+    },
+    {
+      "linea": 4193,
+      "columna": "string",
+      "id": "322051",
+      "original": "H-how shameless!",
+      "traduccion": "¡Q-qué descaro!"
+    },
+    {
+      "linea": 4194,
+      "columna": "string",
+      "id": "322052",
+      "original": "W-what a mistake to make...",
+      "traduccion": "Q-qué error cometí..."
+    },
+    {
+      "linea": 4195,
+      "columna": "string",
+      "id": "322053",
+      "original": "I-I calculated this would happen, Leysritt!",
+      "traduccion": "¡Y-ya calculaba que esto pasaría, Leysritt!"
+    },
+    {
+      "linea": 4196,
+      "columna": "string",
+      "id": "322054",
+      "original": "I calculated...",
+      "traduccion": "Calculé..."
+    },
+    {
+      "linea": 4197,
+      "columna": "string",
+      "id": "322055",
+      "original": "It isn't inconceivable.",
+      "traduccion": "No es inconcebible."
+    },
+    {
+      "linea": 4198,
+      "columna": "string",
+      "id": "322056",
+      "original": "...I see.",
+      "traduccion": "...Ya veo."
+    },
+    {
+      "linea": 4199,
+      "columna": "string",
+      "id": "322057",
+      "original": "This field is mine.",
+      "traduccion": "Este campo es mío."
+    },
+    {
+      "linea": 4200,
+      "columna": "string",
+      "id": "322058",
+      "original": "It will not happen again.",
+      "traduccion": "No volverá a ocurrir."
+    },
+    {
+      "linea": 4201,
+      "columna": "string",
+      "id": "322059",
+      "original": "I failed to foresee this turn of events.",
+      "traduccion": "No preví este giro de los acontecimientos."
+    },
+    {
+      "linea": 4202,
+      "columna": "string",
+      "id": "322060",
+      "original": "A Noble Phantasm... I see.",
+      "traduccion": "Un Noble Phantasm... Ya veo."
+    },
+    {
+      "linea": 4203,
+      "columna": "string",
+      "id": "322061",
+      "original": "You will unleash it here?",
+      "traduccion": "¿Lo desplegarás aquí?"
+    },
+    {
+      "linea": 4204,
+      "columna": "string",
+      "id": "322062",
+      "original": "You seem confident.",
+      "traduccion": "Pareces tener mucha confianza."
+    },
+    {
+      "linea": 4205,
+      "columna": "string",
+      "id": "322063",
+      "original": "Here I come.",
+      "traduccion": "Allá voy."
+    },
+    {
+      "linea": 4206,
+      "columna": "string",
+      "id": "322064",
+      "original": "Are you ready, Leys?",
+      "traduccion": "¿Estás lista, Leys?"
+    },
+    {
+      "linea": 4208,
+      "columna": "string",
+      "id": "322066",
+      "original": "Feel free to consider your next move.",
+      "traduccion": "Puedes tomarte tu tiempo para pensar en tu próxima jugada."
+    },
+    {
+      "linea": 4209,
+      "columna": "string",
+      "id": "322067",
+      "original": "How's that!",
+      "traduccion": "¡¿Qué te parece?!"
+    },
+    {
+      "linea": 4210,
+      "columna": "string",
+      "id": "322068",
+      "original": "Order up!",
+      "traduccion": "¡Pedido listo!"
+    },
+    {
+      "linea": 4211,
+      "columna": "string",
+      "id": "322069",
+      "original": "One guest checking out!",
+      "traduccion": "¡Se va un huésped!"
+    },
+    {
+      "linea": 4212,
+      "columna": "string",
+      "id": "322070",
+      "original": "Ow.",
+      "traduccion": "Ay."
+    },
+    {
+      "linea": 4213,
+      "columna": "string",
+      "id": "322071",
+      "original": "That smarts...",
+      "traduccion": "Eso duele..."
+    },
+    {
+      "linea": 4214,
+      "columna": "string",
+      "id": "322072",
+      "original": "BUT WHY!?",
+      "traduccion": "¡¿PERO POR QUÉ?!"
+    },
+    {
+      "linea": 4215,
+      "columna": "string",
+      "id": "322073",
+      "original": "I'm playing for keeps!",
+      "traduccion": "¡Juego para ganar!"
+    },
+    {
+      "linea": 4216,
+      "columna": "string",
+      "id": "322074",
+      "original": "All right, let's go!",
+      "traduccion": "¡Bien, vamos!"
+    },
+    {
+      "linea": 4217,
+      "columna": "string",
+      "id": "322075",
+      "original": "Just so you know, I'm not messing around.",
+      "traduccion": "Para que lo sepas, me lo tomo en serio."
+    },
+    {
+      "linea": 4218,
+      "columna": "string",
+      "id": "322076",
+      "original": "Trace, on... This'll finish it!",
+      "traduccion": "Trace, on... ¡Con esto acabaré!"
+    },
+    {
+      "linea": 4219,
+      "columna": "string",
+      "id": "322077",
+      "original": "This works, right?",
+      "traduccion": "Esto funciona, ¿verdad?"
+    },
+    {
+      "linea": 4220,
+      "columna": "string",
+      "id": "322078",
+      "original": "I'll put these three cards together.",
+      "traduccion": "Combinaré estas tres cartas."
+    },
+    {
+      "linea": 4221,
+      "columna": "string",
+      "id": "322079",
+      "original": "All right!",
+      "traduccion": "¡Muy bien!"
+    },
+    {
+      "linea": 4222,
+      "columna": "string",
+      "id": "322080",
+      "original": "This could work.",
+      "traduccion": "Esto podría funcionar."
+    }
+  ]
+}

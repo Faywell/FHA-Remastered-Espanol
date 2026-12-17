@@ -1,0 +1,462 @@
+{
+  "sha256_origen": "d78503994f3d68b447ea35d7eae38bce9e487489bf09d560fa86322c0a32abdc",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3bpjklbc8fq54puvvk2npb86c1.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "22140",
+      "original": "The sky is clear.[lr]",
+      "traduccion": "El cielo está despejado.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "22141",
+      "original": "The strong sunlight is numbing my sense of seasons.[lr]",
+      "traduccion": "El sol pega tan fuerte que me hace olvidar en qué estación estamos.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "22142",
+      "original": "The sea breeze brushing my cheeks feels good, and the cries of the black-tailed gulls are mitigating my sadness.",
+      "traduccion": "La brisa marina me acaricia las mejillas y los gritos de las gaviotas de cola negra me alivian la tristeza."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "22143",
+      "original": "A perfect location that brings no complaints.[lr]",
+      "traduccion": "Un lugar perfecto. No hay de qué quejarse.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "22144",
+      "original": "Fuyuki's port that would seem to be favored by a father with his family or by lovers. However...[lr]",
+      "traduccion": "El puerto de Fuyuki parece ideal para un padre con su familia o para una pareja. Y, sin embargo...[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "22145",
+      "original": "Because of this man who looks like he's involved with the gang, it has turned into a demonic realm that people can't go near...!",
+      "traduccion": "¡Por culpa de este hombre con pinta de mafioso, se ha convertido en un territorio demoníaco al que nadie osa acercarse...!"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "22146",
+      "original": "\"But there's actually nothing strange about it.\"[lr]",
+      "traduccion": "\"Aunque, en realidad, no desentona\".[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "22147",
+      "original": "He's integrating so well that it's scary.[lr]",
+      "traduccion": "Se integra tan bien que da miedo.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "22148",
+      "original": "They say that the mental state of a swordsman is one with nature, but that is certainly the realm of an expert.[lr]",
+      "traduccion": "Dicen que la mente de un espadachín se hace una con la naturaleza, pero esto ya es dominio de un experto.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "22149",
+      "original": "To pay respect to that splendor, I buy a can of coffee from the vending machine.",
+      "traduccion": "Para rendir homenaje a tal destreza, compro una lata de café en la máquina."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "22150",
+      "original": "\"Hey, are you catching any fish?\"[lr]",
+      "traduccion": "\"Oye, ¿estás pescando algo?\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "22151",
+      "original": "\"Yeah, here and there. I've got a mountain of mackerel, four black seabream, and three filefish.\"[lr]",
+      "traduccion": "\"Sí, una cosa y otra. Tengo un montón de caballas, cuatro sargos negros y tres peces lija\".[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "22152",
+      "original": "\"Damn. Man, you have no principles. Are you able to fish that many at the port?\"[lr]",
+      "traduccion": "\"Caray. Vaya, no tienes ningún criterio. ¿Se puede pescar tanto en el puerto?\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "22153",
+      "original": "\"It is the ocean. Obviously there's a lot of variety.[lr]",
+      "traduccion": "\"Esto es el mar. Claro que hay variedad.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "22154",
+      "original": "Well, there's still too many different things mixed in, but isn't it fine since they're rare?\"",
+      "traduccion": "Bueno, hay demasiada mezcla, pero si son peces raros, ¿qué más da?\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "22155",
+      "original": "So arbitrary.[lr]",
+      "traduccion": "Qué arbitrario.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "22156",
+      "original": "I pass him the canned coffee and peek into the bucket.[lr]",
+      "traduccion": "Le paso la lata de café y me asomo a la cubeta.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "22157",
+      "original": "The caught fish have more variation than Lancer's statement.",
+      "traduccion": "Los peces que sacó son todavía más variados de lo que da a entender Lancer."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "22158",
+      "original": "\"You have a lot of mackerel.\"[lr]",
+      "traduccion": "\"Tienes muchas caballas\".[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "22159",
+      "original": "\"I don't know why, but they were biting at every cast. Oh yeah, I was able to catch an octopus until recently.\"[lr]",
+      "traduccion": "\"No sé por qué. Picaban cada vez que lanzaba el anzuelo. Ah, hasta hace un rato también podía sacar pulpos\".[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "22160",
+      "original": "[font italic=true]Is that rod a magical rod?[font italic=false][lr]",
+      "traduccion": "[font italic=true]¿Esa caña será mágica?[font italic=false][lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "22161",
+      "original": "With this amount, this man will be able to conquer all the sushi toppings... [font italic=true]Huh?[font italic=false][lr]",
+      "traduccion": "A este paso, este hombre va a conseguir todos los ingredientes para sushi... [font italic=true]¿Eh?[font italic=false][lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "22162",
+      "original": "There appears to be something crucial missing when looking closely.",
+      "traduccion": "Al mirar más de cerca, parece que falta algo fundamental."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "22163",
+      "original": "\"Lancer, you've been fishing here all day, right? Do you not have a rod holder?\"[lr]",
+      "traduccion": "\"Lancer, llevas pescando aquí todo el día, ¿verdad? ¿No tienes un soporte para la caña?\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "22164",
+      "original": "A rod holder is something that holds the fishing rod still and is an item that is essential for a long fishing session.[lr]",
+      "traduccion": "El soporte sirve para que la caña se quede quieta y es esencial para una jornada larga de pesca.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "22165",
+      "original": "Fishing rods are pretty heavy, and targeted prey can escape from slight movements.[lr]",
+      "traduccion": "Las cañas pesan bastante, y el menor movimiento puede espantar a la presa.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "22166",
+      "original": "If you're fishing with a rod for over half a day, a rod holder is a necessity.",
+      "traduccion": "Si vas a pescar con caña más de medio día, necesitas un soporte."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "22167",
+      "original": "\"Oh, that would be convenient to have, but I don't need one. It's fun to watch the ocean with a rod and a line.[lr]",
+      "traduccion": "\"Ah, sería práctico, pero no lo necesito. Es divertido mirar el mar con una caña y un sedal.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "22168",
+      "original": "Well, it's more fun if the hit is bigger.\"[lr]",
+      "traduccion": "Eso sí, cuanto más grande sea lo que pica, mejor\".[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "22169",
+      "original": "Even while complaining, his fishing rod doesn't waver.[lr]",
+      "traduccion": "Hasta mientras se queja, la caña no le tiembla.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "22170",
+      "original": "Lo and behold Lancer's arms.[lr]",
+      "traduccion": "Ahí están los brazos de Lancer.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "22171",
+      "original": "Not just his power, but it's his machine-like accuracy and stamina too.",
+      "traduccion": "Además de fuerza, tiene la precisión y la resistencia de una máquina."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "22172",
+      "original": "\"Come to think of it, that's true. There's no way that you would rely on modern tools. Did you pick up that rod somewhere?\"",
+      "traduccion": "\"Ahora que lo pienso, tienes razón. Tú jamás dependerías de herramientas modernas. ¿Encontraste esa caña en alguna parte?\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "22173",
+      "original": "\"Yeah, there was this nice guy![lr]",
+      "traduccion": "\"¡Sí! Me la dio un tipo muy amable.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "22174",
+      "original": "I spent a day fixing his bent back, so he gave it to me to thank me. For some reason, I didn't see him anymore from the next day onward though!\"[lr]",
+      "traduccion": "Me pasé un día enderezándole la espalda torcida, así que me la regaló en agradecimiento. ¡Por algún motivo, desde el día siguiente no volví a verlo!\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "22175",
+      "original": "He laughs out loud.[lr]",
+      "traduccion": "Se ríe a carcajadas.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "22177",
+      "original": "Master Lancer, that's close to threatening.",
+      "traduccion": "Maestro Lancer, eso se parece mucho a una amenaza."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "22178",
+      "original": "\"Well, it was Matou's older brother.\"[lr]",
+      "traduccion": "\"Bueno, era el hermano mayor de Matou\".[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "22179",
+      "original": "\"It was Shinji!?\"[lr]",
+      "traduccion": "\"¿¡Era Shinji!?\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "22180",
+      "original": "[font italic=true]Geez, no wonder he always seems lonely sitting at the edge of the port...[font italic=false]",
+      "traduccion": "[font italic=true]Con razón siempre se ve tan solo, sentado al borde del muelle...[font italic=false]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "22181",
+      "original": "\"...Hm. And you're using it to its fullest extent because you received it? So that's why you're spending every day fishing, huh?[lr]",
+      "traduccion": "\"...Mmm. ¿Y le sacas todo el partido posible porque te la regalaron? ¿Por eso te pasas todos los días pescando?[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "22182",
+      "original": "...Well, it makes me relieved that you're behaving. Is fishing that fun?\"",
+      "traduccion": "...Bueno, me tranquiliza ver que te portas bien. ¿Tan divertido es pescar?\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "22183",
+      "original": "\"It's like training that comes along with fun.[lr]",
+      "traduccion": "\"Es como entrenar y divertirse al mismo tiempo.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "22184",
+      "original": "I have some confidence in this. I take pride in being the strongest among all Servants when it comes to fishing.[lr]",
+      "traduccion": "En esto me tengo confianza. Me enorgullezco de ser el más fuerte de todos los Servants en la pesca.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "22185",
+      "original": "The Greek great heroes aside, it's a man's world where some copycat idiot or poor prince that doesn't even have a rod can't join.\"",
+      "traduccion": "Dejando de lado a los grandes héroes griegos, es cosa de hombres. Aquí no pinta nada un imbécil imitador ni un príncipe pobre que ni caña tiene\"."
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "22186",
+      "original": "[font italic=true]Oh.[font italic=false][lr]",
+      "traduccion": "[font italic=true]Ah.[font italic=false][lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "22187",
+      "original": "A crack forms.[lr]",
+      "traduccion": "Se abre una grieta.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "22188",
+      "original": "I feel a sign of a storm just at the port.",
+      "traduccion": "Presiento que se viene una tormenta justo en el puerto."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "22189",
+      "original": "\"Are you sure it's okay for you to say that? Words are the source of disaster, Lancer.\"[lr]",
+      "traduccion": "\"¿Seguro que te conviene decir eso? Por la boca se buscan las desgracias, Lancer\".[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "22190",
+      "original": "\"Hm? Does it mean that gossip has its consequences? That won't spread if you don't go around talking about it.[lr]",
+      "traduccion": "\"¿Mmm? ¿Dices que los chismes tienen consecuencias? Pues no se va a correr la voz si no vas contándolo.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "22191",
+      "original": "Well, there's nothing to be done about it even if it does spread. I'll accept the challenge if people want to kill each other.\"",
+      "traduccion": "Y aunque se corra, qué más da. Si quieren matarse conmigo, aceptaré el desafío\"."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "22192",
+      "original": "So Lancer has no intention to start a fight, but he'll accept if he's challenged.[lr]",
+      "traduccion": "Así que Lancer no piensa buscar pelea, pero hará frente a quien lo desafíe.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "22193",
+      "original": "Lancer reels in a hit.[lr]",
+      "traduccion": "Pica algo y Lancer recoge el sedal.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "22194",
+      "original": "\"A mackerel.\"[lr]",
+      "traduccion": "\"Una caballa\".[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "22195",
+      "original": "\"A mackerel it is.\"[lr]",
+      "traduccion": "\"Otra caballa\".[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "22196",
+      "original": "Looks like he's not pleased with the fish he caught, [se volume=70 storage=se552.wav]as Lancer removes the fish hook and returns it to the ocean.",
+      "traduccion": "No parece contento con lo que pescó, [se volume=70 storage=se552.wav]así que lo desengancha y lo devuelve al mar."
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "22199",
+      "original": "The conversation stops.[lr]",
+      "traduccion": "Se acaba la conversación.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "22200",
+      "original": "There's nothing more awkward than a fishing spot with nothing to talk about.",
+      "traduccion": "No hay nada más incómodo que un sitio de pesca donde ya no queda nada de qué hablar."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "22201",
+      "original": "\"Sorry for interrupting. Keep on fishing mackerel.\"[lr]",
+      "traduccion": "\"Perdón por interrumpir. Que sigas pescando caballas\".[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "22202",
+      "original": "\"Yeah. Thanks for the drink.\"",
+      "traduccion": "\"Sí. Gracias por el café\"."
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "22203",
+      "original": "l leave the port.[lr]",
+      "traduccion": "Me voy del puerto.[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "22204",
+      "original": "You don't know how people are until you talk to them.[lr]",
+      "traduccion": "Nunca sabes cómo es alguien hasta que hablas con él.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "22205",
+      "original": "The port is extremely boring for me, but it seems to be Lancer's favorite spot.[lr]",
+      "traduccion": "A mí el puerto me aburre muchísimo, pero parece ser el lugar favorito de Lancer.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "22206",
+      "original": "A bright port that could be mistaken as a summer day.[lr]",
+      "traduccion": "El puerto está tan luminoso que parece un día de verano.[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "22207",
+      "original": "Hopefully, this peace won't be disturbed by heartless intruders.",
+      "traduccion": "Ojalá ningún intruso desalmado venga a perturbar esta paz."
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "sha256_origen": "e8b7b06fe8a7d29c8a2b3c7f8893031bc94dd38e426d4bb5851dbc2165828d69",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/19p5t7i0kg8knkms1nl2errqbj.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "6132",
+      "original": "...That's unusual.[lr]",
+      "traduccion": "...Qué raro.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "6133",
+      "original": "Caster's just standing there, seemingly lost in thought.",
+      "traduccion": "Caster está ahí de pie, como perdida en sus pensamientos."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "6134",
+      "original": "Good timing.[lr]",
+      "traduccion": "Llegué justo a tiempo.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "6135",
+      "original": "There's no one else around, so I'll ask her about the restarted Holy Grail War.[lr]",
+      "traduccion": "No hay nadie más cerca, así que le preguntaré por la reanudación de la Holy Grail War.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "6136",
+      "original": "Caster's settled down for now, but she did cast a Bounded Field on the entire town before.[lr]",
+      "traduccion": "De momento Caster se ha calmado, pero antes llegó a extender un Bounded Field sobre toda la ciudad.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "6137",
+      "original": "I should make sure she isn't up to no good again, even if it's unlikely.",
+      "traduccion": "Aunque sea poco probable, debería asegurarme de que no esté tramando nada otra vez."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "6138",
+      "original": "\"Caster. Do you mind if we talk a bit?\"[lr]",
+      "traduccion": "\"Caster. ¿Tienes un momento para hablar?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "6139",
+      "original": "She removes her gloomy hood and shoots me an icy look.",
+      "traduccion": "Se quita su lúgubre capucha y me lanza una mirada helada."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "6140",
+      "original": "\"About what? I doubt it's anything good, coming from you.\"[lr]",
+      "traduccion": "\"¿De qué? Viniendo de ti, dudo que sea nada bueno.\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "6141",
+      "original": "...I feel like she's on her guard. [l]She was so sociable when I ran into her in town, but now it's like she's back to half a year ago.",
+      "traduccion": "...Me parece que está en guardia. [l]Cuando me la encontré en la ciudad estaba de lo más sociable, pero ahora es como si hubiera vuelto a ser la de hace medio año."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "6142",
+      "original": "\"Well, that depends on you.[lr]",
+      "traduccion": "\"Bueno, eso depende de ti.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "6143",
+      "original": "I'll get straight to the point. You aren't up to anything lately, are you? [l][say storage=ryu0117_shi_0012 name=士郎]I hope cloistered temple life hasn't been so stressful for you that you've fallen back on old habits.\"[lr]",
+      "traduccion": "Iré al grano. No estarás tramando nada últimamente, ¿verdad? [l][say storage=ryu0117_shi_0012 name=士郎]Espero que vivir encerrada en el templo no te haya agobiado tanto que hayas vuelto a las andadas.\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "6144",
+      "original": "We seem to have gotten off on the wrong foot, so I try to phrase it delicately without offending Caster.",
+      "traduccion": "Parece que empezamos con el pie izquierdo, así que procuro elegir mis palabras para no ofender a Caster."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "6145",
+      "original": "\"Ohoho. What an interesting question, boy.[lr]",
+      "traduccion": "\"Jo, jo, jo. Qué pregunta tan interesante, muchacho.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "6146",
+      "original": "Did you come all this way to ask me that so I could murder and bury you without anyone ever finding out?\"",
+      "traduccion": "¿Viniste hasta aquí a preguntarme eso para que pueda matarte y enterrarte sin que nadie se entere?\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "6147",
+      "original": "\"My mistake. Have you noticed anything strange going on in town recently?\"[lr]",
+      "traduccion": "\"Fue error mío. ¿Has notado que pase algo raro en la ciudad últimamente?\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "6148",
+      "original": "Sorry, ma'am. You scared me straight. The most cunning strategist of the Servants flashes me a devilish smile, showing me she hasn't lost her edge after six months of domestic life after all. Lesson learned.",
+      "traduccion": "Perdón, señora. Qué susto. La estratega más astuta de los Servants me dedica una sonrisa diabólica y me demuestra que, después de seis meses de vida doméstica, sigue tan afilada como siempre. Lección aprendida."
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "6149",
+      "original": "\"Start with that next time.[lr]",
+      "traduccion": "\"Empieza por eso la próxima vez.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "6150",
+      "original": "And no, I am not feeling any particular stress.\"[lr]",
+      "traduccion": "Y no, no me siento especialmente agobiada.\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "6151",
+      "original": "...It's like hearing a drunk person insist that they're not drunk.[lr]",
+      "traduccion": "...Es como oír a un borracho insistir en que está sobrio.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "6152",
+      "original": "...I sure hope things are okay at Ryudou Temple.",
+      "traduccion": "...Espero que de verdad esté todo bien en el templo Ryudou."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "6153",
+      "original": "\"Oh. Well, some exercise might be good for you. You could run a marathon, fix the temple stairs, even put on a light show in the Einzbern Forest.\"[lr]",
+      "traduccion": "\"Ah. Bueno, quizá te vendría bien hacer ejercicio. Podrías correr un maratón, reparar las escaleras del templo o montar un espectáculo de luces en el bosque Einzbern.\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "6154",
+      "original": "The mountain woods would be a more than sufficient proving ground for Caster to blow off some steam. Plus, Berserker might even be willing to play along for a mock battle.",
+      "traduccion": "El bosque de la montaña le daría a Caster espacio de sobra para desahogarse. Incluso puede que Berserker acceda a participar en un combate de práctica."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "6155",
+      "original": "\"Why, thank you for thinking of me. But I don't need to go all the way to the forest, you know. I could start with a warm-up right here.[lr]",
+      "traduccion": "\"Qué atento de tu parte. Pero no necesito ir hasta el bosque, ¿sabes? Podría empezar a calentar aquí mismo.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "6156",
+      "original": "...Though, I wouldn't be the one doing the running.\"[lr]",
+      "traduccion": "...Aunque no sería yo la que saldría corriendo.\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "6157",
+      "original": "\"Urgh.\"[lr]",
+      "traduccion": "\"Ghh.\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "6158",
+      "original": "Uh-oh. We really are getting off on the wrong foot.[lr]",
+      "traduccion": "Uy. De verdad que empezamos con el pie izquierdo.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "6159",
+      "original": "At this rate, the war really will just repeat itself. I should stick to business.",
+      "traduccion": "A este paso, la guerra sí que se repetirá. Mejor vuelvo al asunto."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "6160",
+      "original": "\"Maybe another time.[lr]",
+      "traduccion": "\"Quizá en otro momento.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "6161",
+      "original": "So, about what's going on...\"[lr]",
+      "traduccion": "Bueno, sobre lo que está pasando...\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "6162",
+      "original": "\"I haven't the slightest clue. [l][say storage=ryu0117_cas_0041 name=キャスター]I have noticed that something feels strange about the city, but its cause is unknown to me, nor am I interested.\"",
+      "traduccion": "\"No tengo la menor idea. [l][say storage=ryu0117_cas_0041 name=キャスター]Sí he notado algo extraño en la ciudad, pero desconozco la causa y tampoco me interesa.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "6163",
+      "original": "\"...I see.[lr]",
+      "traduccion": "\"...Ya veo.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "6164",
+      "original": "I guess you wouldn't know right away, though.\"[lr]",
+      "traduccion": "Supongo que tampoco lo sabrías de inmediato.\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "6165",
+      "original": "If I asked Caster, it might not take her much effort to figure out exactly what's happening.[lr]",
+      "traduccion": "Si le pidiera a Caster que investigara, quizá no le costaría mucho averiguar qué está pasando.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "6166",
+      "original": "The Holy Grail War has restarted.[lr]",
+      "traduccion": "La Holy Grail War ha vuelto a empezar.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "6167",
+      "original": "All of the Servants are present.[lr]",
+      "traduccion": "Todos los Servants están aquí.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "6168",
+      "original": "And I have this odd sense of...déjà vu.",
+      "traduccion": "Y tengo esta extraña sensación de... déjà vu."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "6169",
+      "original": "\"Setting that aside...[lr]",
+      "traduccion": "\"Dejando eso de lado...[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "6170",
+      "original": "Can I take that to mean you have nothing to do with it?\"[lr]",
+      "traduccion": "¿Puedo dar por hecho que no tienes nada que ver con esto?\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "6171",
+      "original": "\"Yes. You can choose to believe me, or not.\"",
+      "traduccion": "\"Sí. Puedes creerme o no.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "6172",
+      "original": "\"I believe you. You like to scheme, but you don't lie.\"[lr]",
+      "traduccion": "\"Te creo. Te gusta tramar cosas, pero no mientes.\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "6173",
+      "original": "Actually, Caster never lies.[lr]",
+      "traduccion": "De hecho, Caster nunca miente.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "6174",
+      "original": "I wonder if it's her idea of virtue or fairness.",
+      "traduccion": "Me pregunto si será su forma de entender la virtud o el juego limpio."
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "6175",
+      "original": "\"So this situation doesn't matter to you.[lr]",
+      "traduccion": "\"Entonces la situación te da igual.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "6176",
+      "original": "You won't try and fight any of the other Servants, then?\"",
+      "traduccion": "¿No intentarás pelear con los demás Servants?\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "6177",
+      "original": "\"Of course not. No mage would expend magical energy with nothing to gain for it.[lr]",
+      "traduccion": "\"Por supuesto que no. Ningún mago gastaría energía mágica si no tiene nada que ganar.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "6178",
+      "original": "That goes for you as[line len=2][lr]",
+      "traduccion": "Eso también vale para[line len=2][lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "6179",
+      "original": "No, I suppose that wouldn't be important to you.\"",
+      "traduccion": "No, supongo que eso a ti no te importaría.\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "6180",
+      "original": "Caster chuckles.[lr]",
+      "traduccion": "Caster se ríe por lo bajo.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "6181",
+      "original": "I can tell she's making fun of me, but not in a mean-spirited way.[lr]",
+      "traduccion": "Me doy cuenta de que se está burlando de mí, pero lo hace sin mala intención.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "6182",
+      "original": "She sounds bright and cheerful.[lr]",
+      "traduccion": "Suena animada y de buen humor.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "6183",
+      "original": "Anyway, it's clear she has no intention of helping me figure this out. She might even prefer things to stay as they are.",
+      "traduccion": "En cualquier caso, está claro que no piensa ayudarme a resolver esto. Quizá hasta prefiera que todo siga como está."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "6184",
+      "original": "\"All right, I get it. So you won't pull any funny business?\"[lr]",
+      "traduccion": "\"Bien, ya entendí. Entonces, ¿no harás ninguna jugarreta?\"[lr]"
+    }
+  ]
+}

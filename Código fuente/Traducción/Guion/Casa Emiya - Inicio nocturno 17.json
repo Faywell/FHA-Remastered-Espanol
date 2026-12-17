@@ -1,0 +1,28 @@
+{
+  "sha256_origen": "60a6ffde15de7af616efd5b4b682d3c28ecd77864dc95f4cf98e889e590779ea",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3e8dvsbbbpkmipg6obvnbilola.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "31096",
+      "original": "\"...Okay. Tomorrow was...\"[lr]",
+      "traduccion": "\"...Bien. Mañana tocaba...\".[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "31097",
+      "original": "I get into bed and remember plans I made.[lr]",
+      "traduccion": "Me meto en la cama y recuerdo los planes que hice.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "31098",
+      "original": "If memory serves, then tomorrow at Ryudou Temple...",
+      "traduccion": "Si no me falla la memoria, mañana en el templo Ryudou..."
+    }
+  ]
+}

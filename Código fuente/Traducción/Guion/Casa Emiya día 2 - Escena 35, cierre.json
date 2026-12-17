@@ -1,0 +1,175 @@
+{
+  "sha256_origen": "1fcb520daf43b89aecd81463d6c6f02db8b85567f5e95d0c92ff6588be494c57",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4atc39p63lps49e5n0r7grfpcp.epk",
+  "entradas": [
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "3361",
+      "original": "\"Foie is goose. So why don't we begin by raising a goose?\"[lr]",
+      "traduccion": "\"Foie quiere decir ganso. ¿Por qué no empezamos criando uno?\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "3362",
+      "original": "\"And gras is...No, hold on one second[line len=2]\"",
+      "traduccion": "\"Y gras quiere decir... No, espera un momento[line len=2]\""
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "3363",
+      "original": "\"If a goose is too much trouble, then we could raise a pig. Pigs are the ideal livestock.[lr]",
+      "traduccion": "\"Si un ganso da demasiado trabajo, podemos criar un cerdo. Los cerdos son los animales de granja ideales.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "3364",
+      "original": "Shirou, did you know that this magazine says that only sows can find Mediterranean truffles?[lr]",
+      "traduccion": "Shirou, ¿sabías que según esta revista solo las cerdas pueden encontrar trufas mediterráneas?[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "3365",
+      "original": "Of course, we could also make ham from one. There's no need to be fixated on a particular delicacy.\"",
+      "traduccion": "Por supuesto, también podríamos hacer jamón. No hace falta empeñarse en una sola exquisitez.\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "3366",
+      "original": "\"Give me that magazine. I'm sending it back where it came from!\"",
+      "traduccion": "\"¡Dame esa revista! ¡Voy a devolverla a donde vino!\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "3367",
+      "original": "Saber quickly stands up and evades my outstretched hand.[lr]",
+      "traduccion": "Saber se pone de pie enseguida y esquiva mi mano.[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "3368",
+      "original": "Then she briskly makes her way into the hallway, dons sandals, and goes out into the yard.[lr]",
+      "traduccion": "Luego sale a paso rápido al pasillo, se pone las sandalias y se va al jardín.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "3369",
+      "original": "\"Hey!\"",
+      "traduccion": "\"¡Oye!\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "3370",
+      "original": "\"Saber, it's dangerous to walk around while reading...\"",
+      "traduccion": "\"Saber, es peligroso caminar mientras lees...\""
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "3371",
+      "original": "\"I've finally noticed something, Shirou.[lr]",
+      "traduccion": "\"Por fin me he dado cuenta de algo, Shirou.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "3372",
+      "original": "This mansion is missing something the castle in my homeland had...[se storage=se089.wav][movefg opacity=0 left=200 time=80 accel=-1 storage=セイバー私服01a(中) textoff=0][wait canskip=false time=120][fg opacity=0 left=0 top=74 time=10 storage=セイバー私服09a(近) textoff=0][movefg opacity=255 left=200 top=74 time=300 accel=-2 storage=セイバー私服09a(近) textoff=0][se storage=se092.wav][wvl canskip=true time=300]a vegetable garden and an animal pen! Fortunately, our yard is very spacious...\"[wait canskip=0 time=500][cltransparent]",
+      "traduccion": "En esta casa falta algo que sí tenía el castillo de mi tierra...[se storage=se089.wav][movefg opacity=0 left=200 time=80 accel=-1 storage=セイバー私服01a(中) textoff=0][wait canskip=false time=120][fg opacity=0 left=0 top=74 time=10 storage=セイバー私服09a(近) textoff=0][movefg opacity=255 left=200 top=74 time=300 accel=-2 storage=セイバー私服09a(近) textoff=0][se storage=se092.wav][wvl canskip=true time=300]¡un huerto y un corral! Por suerte, nuestro jardín es muy amplio...\"[wait canskip=0 time=500][cltransparent]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "3373",
+      "original": "\"Wait, don't tell me Kiritsugu chose this plot of land with that in mind!\"",
+      "traduccion": "\"¡Espera! ¡No me digas que Kiritsugu eligió este terreno pensando en eso!\""
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "3374",
+      "original": "\"Nope. I guarantee you that my old man wasn't that weirdly resourceful.[lr]",
+      "traduccion": "\"No. Te aseguro que mi viejo no se anticipaba de formas tan raras.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "3375",
+      "original": "I'll admit that it could be nice to grow a vegetable garden, though.[lr]",
+      "traduccion": "Aunque admito que podría ser agradable tener un huerto.[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "3376",
+      "original": "But we aren't raising any pigs or geese or soft-shelled turtles. Our hands are already full with one she-tiger!\"",
+      "traduccion": "Pero ni hablar de criar cerdos, gansos ni tortugas de caparazón blando. ¡Con una tigresa ya tenemos de sobra!\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "3377",
+      "original": "\"A tiger...[lr]",
+      "traduccion": "\"Un tigre...[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "3378",
+      "original": "In ancient times, tiger meat was prized as 'bamboo' to the 'cherry blossom' of horse meat. I wonder how it would taste... Hmm... With butter...?\"",
+      "traduccion": "En la antigüedad, la carne de tigre era muy apreciada. La llamaban 'bambú', como a la de caballo le decían 'flor de cerezo'. ¿A qué sabrá?... Mmm... ¿Con mantequilla...?\""
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "3379",
+      "original": "Saber spaces out in the middle of the yard. There's a filter on her ears that only lets through what she wants to hear.[lr]",
+      "traduccion": "Saber se queda en las nubes en medio del jardín. Es como si tuviera un filtro en los oídos que solo deja pasar lo que quiere oír.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "3380",
+      "original": "\"Heyyy! Come home, Your Majesty! Your Grace!\"",
+      "traduccion": "\"¡Oyeee! ¡Vuelve con nosotros, majestad! ¡Su excelencia!\""
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "3381",
+      "original": "\"There's still hope, even if it can't be done in this yard. We're fortunate that Fuyuki is abundant in natural wealth.[lr]",
+      "traduccion": "\"Todavía hay esperanza, aunque no se pueda hacer en este jardín. Por suerte, Fuyuki abunda en riquezas naturales.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "3382",
+      "original": "It is a fertile land blessed by God with the bounties of the mountains, the forest, and the sea. Ahh...a dream come true.\"",
+      "traduccion": "Es una tierra fértil, bendecida por Dios con los frutos de las montañas, del bosque y del mar. Ah... Un sueño hecho realidad.\""
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "3383",
+      "original": "\"Okay, but wipe your drool first, Saber.\"[lr]",
+      "traduccion": "\"Está bien, pero primero límpiate la baba, Saber.\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "3384",
+      "original": "Saber gazes out into the autumn sky, clutching that devilish rag to her chest and dreaming of an ever-distant kingdom of food.",
+      "traduccion": "Saber alza los ojos hacia el cielo otoñal, con esa revista endemoniada apretada contra el pecho, y sueña con un reino de manjares que cada vez parece más lejano."
+    }
+  ]
+}

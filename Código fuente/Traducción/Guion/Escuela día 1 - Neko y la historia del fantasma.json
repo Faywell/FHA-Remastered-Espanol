@@ -1,0 +1,504 @@
+{
+  "sha256_origen": "1266d103e59c35fb08ff1dbfe31b455a52b04d416694ad48c339d3e2fc5d5d39",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2egg38ra1ve2edn91peqtbnf2t.epk",
+  "entradas": [
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "10637",
+      "original": "\"You can see right through me, huh? But you can't take the recent Kitamura Chaya lightly. The taste went up, prices went down, service got worse, and there's some weird scary story haunting it.\"[lr]",
+      "traduccion": "\"Me conoces demasiado bien, ¿eh? Pero no subestimes al Kitamura Chaya de ahora. Mejoró la comida, bajaron los precios, empeoró el servicio y encima circula una historia de terror de lo más rara\".[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "10638",
+      "original": "\"...Weird story? What's that, Ms. Neko?\"",
+      "traduccion": "\"...¿Una historia rara? ¿Cuál, señorita Neko?\""
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "10639",
+      "original": "\"I don't know much about it either. It's what I heard from Furumi, but a super beautiful young woman appears past midnight. [l][say storage=sch0118_cat_0151 name=ネコ]She orders for two people even though she's by herself, and she consumes it before you realize.[lr]",
+      "traduccion": "\"Yo tampoco sé mucho. Me lo contó Furumi. Por lo visto, después de medianoche aparece una joven guapísima. [l][say storage=sch0118_cat_0151 name=ネコ]Aunque va sola, pide comida para dos y se la acaba antes de que te des cuenta.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "10640",
+      "original": "Then, when the employee who receives the payment looks up, there's no one there.\"",
+      "traduccion": "Y cuando el empleado que cobra levanta la vista, ya no hay nadie\"."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "10641",
+      "original": "\"I see... Um, it's hard to tell whether it's scary or not.\"[lr]",
+      "traduccion": "\"Entiendo... Eh, no sabría decir si da miedo\".[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "10642",
+      "original": "\"Huh? Why not?\"[lr]",
+      "traduccion": "\"¿Eh? ¿Por qué no?\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "10643",
+      "original": "\"She's beautiful, right? Then that's something positive. It's not like she haunts you. It's polite if she disappears after paying too.\"",
+      "traduccion": "\"Es hermosa, ¿verdad? Eso ya es algo bueno. Y tampoco se dedica a atormentarte. Hasta es de buena educación desaparecer después de pagar\"."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "10644",
+      "original": "\"...Hmm. I think a ghost that pays money is more scary than a ghost that haunts. Ghosts are always just intangible, right?[l][say storage=sch0118_cat_0171 name=ネコ] Then they're not scary or anything, but if they can pay, that means they can be interacted with, which means you can get in a fist fight with them, and you'll die if hit somewhere vital.[lr]",
+      "traduccion": "\"...Mmm. A mí me da más miedo un fantasma que paga que uno que te persigue. Los fantasmas son intangibles, ¿verdad?[l][say storage=sch0118_cat_0171 name=ネコ] Entonces no dan miedo. Pero, si pueden pagar, puedes tocarlos. Y, si puedes tocarlos, podrías acabar a puñetazos con ellos y morir si te aciertan en un punto vital.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "10645",
+      "original": "That isn't even a ghost anymore. [wvl canskip=0 time=900]Well, it's fine though. As long as that girl isn't a drunkard.\"",
+      "traduccion": "Eso ya ni siquiera es un fantasma. [wvl canskip=0 time=900]Bueno, qué más da. Con tal de que esa chica no sea una borracha\"."
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "10646",
+      "original": "...I see, so there's that way of thinking.[lr]",
+      "traduccion": "...Entiendo. También se puede ver así.[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "10647",
+      "original": "Ghosts aren't supposed to be seen by humans.[lr]",
+      "traduccion": "Se supone que los humanos no pueden ver a los fantasmas.[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "10648",
+      "original": "As long as they can't be seen, it doesn't matter whether their manners are good or not.[lr]",
+      "traduccion": "Mientras no se los vea, qué importa si tienen buenos modales.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "10649",
+      "original": "But, it's a different story if they actually follow human rules.[lr]",
+      "traduccion": "Pero la cosa cambia si de verdad siguen las reglas de los humanos.[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "10650",
+      "original": "That isn't a ghost anymore.[lr]",
+      "traduccion": "Eso ya ni siquiera es un fantasma.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "10651",
+      "original": "That is none other than a human that can do harm to other living beings.",
+      "traduccion": "Es una persona capaz de hacerles daño a otros seres vivos."
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "10652",
+      "original": "...For example.[lr]",
+      "traduccion": "...Por ejemplo.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "10653",
+      "original": "An unknown woman that wanders about during the night...",
+      "traduccion": "Una mujer desconocida que deambula de noche..."
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "10654",
+      "original": "\"...Hey Ms. Neko, can I meet that employee who saw that ghost[line len=2]?\"[lr]",
+      "traduccion": "\"...Oiga, señorita Neko, ¿podría conocer al empleado que vio al fantasma[line len=2]?\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "10655",
+      "original": "\"Oh? Is that Otoko and Shirou?\"",
+      "traduccion": "\"¿Eh? ¿Son Otoko y Shirou?\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "10656",
+      "original": "\"So it is![lr]",
+      "traduccion": "\"¡Sí que son ustedes![lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "10657",
+      "original": "What are you two doing here? It's still during working hours, right? Copenhagen should be further into the backstreets near the industrial area, right?\"",
+      "traduccion": "¿Qué hacen aquí? Todavía están en horario de trabajo, ¿no? Copenhagen queda más adentro, por los callejones cerca de la zona industrial, ¿verdad?\""
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "10658",
+      "original": "\"Fujimura, you're forgetting our promise.\"[lr]",
+      "traduccion": "\"Fujimura, te estás olvidando de nuestra promesa\".[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "10659",
+      "original": "\"Huh? Come on, I paid my debt from the other time. There's nothing else... Wait...[cacheimage storage=藤08b(中)][wvl canskip=0 time=300][chgfg textoff=0 time=200 storage=藤08b(中)]oh.[lr]",
+      "traduccion": "\"¿Eh? Vamos, ya pagué lo de la otra vez. No hay nada más... Espera...[cacheimage storage=藤08b(中)][wvl canskip=0 time=300][chgfg textoff=0 time=200 storage=藤08b(中)] Ah.[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "10660",
+      "original": "Oh yeah, I forgot because it was so sudden. Sorry, sorry. Can you just turn a blind eye like usual?\"",
+      "traduccion": "Sí, se me olvidó porque me sorprendió verlos. Perdón, perdón. ¿Puedes hacer la vista gorda como siempre?\""
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "10661",
+      "original": "\"As if I can do that![lr]",
+      "traduccion": "\"¡Como si pudiera![lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "10662",
+      "original": "First of all, we made this kind of promise because of your nonsense. Emiyan doesn't know yet, so I said not to say any unnecessary things.\"",
+      "traduccion": "Para empezar, si hicimos esa promesa fue por tus tonterías. Emiyan todavía no lo sabe, así que dije que no hablaras de más\"."
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "10663",
+      "original": "\"Huh? No way, Shirou doesn't know? Even though you've known each other for five years already?[lr]",
+      "traduccion": "\"¿Eh? No puede ser. ¿Shirou todavía no lo sabe? ¿Aunque se conocen desde hace cinco años?[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "10664",
+      "original": "...Wow, I can't believe it. I'm impressed I kept quiet for so long.\"[lr]",
+      "traduccion": "...Vaya, no me lo creo. Me impresiona haber guardado el secreto tanto tiempo\".[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "10665",
+      "original": "\"Well, I found out that Emiyan is your sworn brother a year ago. You also found out that Emiyan is working at our place a year ago too, right?[lr]",
+      "traduccion": "\"Bueno, yo me enteré hace un año de que Emiyan era como tu hermano. Tú también te enteraste hace un año de que Emiyan trabaja con nosotros, ¿verdad?[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "10666",
+      "original": "Right, Emiyan?\"",
+      "traduccion": "¿Cierto, Emiyan?\""
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "10667",
+      "original": "\"Yeah. Fuji-nee started telling me to go get some sake. They don't sell it at regular stores, so I unwillingly cycled all the way to Copenhagen, and then she was asking me why I went to Neko's.\"",
+      "traduccion": "\"Sí. Fuji-nee me mandó a comprar sake. Como no lo vendían en las tiendas comunes, fui de mala gana en bicicleta hasta Copenhagen. Después me preguntó por qué había ido al local de Neko\"."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "10668",
+      "original": "\"Oh, oh. That's right, that's right.[lr]",
+      "traduccion": "\"Ah, ah. Es verdad, es verdad.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "10669",
+      "original": "Did I go straight to Neko's after that?\"[lr]",
+      "traduccion": "¿Y después fui directamente al local de Neko?\"[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "10670",
+      "original": "\"Carrying your bamboo sword. I was a humanities student, yet I couldn't even imagine I would be raided by Fuyuki City's tiger.[lr]",
+      "traduccion": "\"Con tu espada de bambú en mano. Yo era una estudiante de humanidades. Ni en sueños habría imaginado que me atacaría la tigresa de Fuyuki.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "10671",
+      "original": "You should be thankful, Fujimura. Had Emiyan not stopped us, we both wouldn't have been able to stay in this world.\"",
+      "traduccion": "Deberías estar agradecida, Fujimura. Si Emiyan no nos hubiera detenido, ninguna de las dos habría podido seguir en este mundo\"."
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "10672",
+      "original": "...Hahaha.[lr]",
+      "traduccion": "...Ja, ja, ja.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "10673",
+      "original": "She means that one of them would be behind bars as a murderer, and the other would be in a hospital bed or in a grave.[lr]",
+      "traduccion": "Quiere decir que una habría acabado entre rejas por asesinato y la otra en una cama de hospital o en una tumba.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "10674",
+      "original": "I'll withhold the name of which one started it for their honor, but other than that, Ms. Neko has my absolute obedience.",
+      "traduccion": "Por respeto, me guardaré el nombre de la que empezó. Por lo demás, como diga la señorita Neko."
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "10675",
+      "original": "\"Humph, you were completely at fault for that.[lr]",
+      "traduccion": "\"Hum. Todo fue culpa tuya.[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "10676",
+      "original": "I regretted not bringing my real sword when I heard that he'd actually been working there for four years.[lr]",
+      "traduccion": "Cuando supe que ya llevaba cuatro años trabajando allí, lamenté no haber traído mi espada de verdad.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "10677",
+      "original": "You're at fault too, Shirou. Why did it have to be a liquor store of all places? Copenhagen even turns into a pub at night. You knew that's the hangout for Homurahara's alumni and the nest of cougars where she-devils gather.\"",
+      "traduccion": "Tú también tienes la culpa, Shirou. De todos los sitios, ¿por qué tenía que ser una tienda de bebidas? De noche, Copenhagen hasta se convierte en bar. Sabías que allí se reúnen los exalumnos de Homurahara y que es una guarida de mujeres peligrosas al acecho\"."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "10678",
+      "original": "\"I didn't. First of all, all of our customers are decent. You're the only one who is dangerous among the Homurahara alumni.\"[lr]",
+      "traduccion": "\"No lo sabía. Para empezar, todos nuestros clientes son gente decente. De los exalumnos de Homurahara, la única peligrosa eres tú\".[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "10679",
+      "original": "\"Oh, well said, Emiyan! As expected from the rising star that bears the future of Copenhagen![cacheimage storage=ネコ01a(中)][wvl][chgfg textoff=0 time=300 storage=ネコ01a(中)] Good boy, come work here after you graduate. I shall turn you into a super bartender of my type!\"",
+      "traduccion": "\"¡Ah, bien dicho, Emiyan! ¡Eso es lo que espero de la joven promesa de la que depende el futuro de Copenhagen![cacheimage storage=ネコ01a(中)][wvl][chgfg textoff=0 time=300 storage=ネコ01a(中)] Buen chico, ven a trabajar aquí cuando te gradúes. ¡Haré de ti un camarero de primera, a mi gusto!\""
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "10680",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "10681",
+      "original": "She pulls my left arm.",
+      "traduccion": "Me tira del brazo izquierdo."
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "10682",
+      "original": "\"Don't be ridiculous, Otoko. I won't approve of that as his teacher and guardian![lr]",
+      "traduccion": "\"No digas disparates, Otoko. ¡Como su profesora y tutora, no lo apruebo![lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "10683",
+      "original": "Shirou is going to pursue higher education, so I won't let him take such an unconventional yet cool path in life!\"[lr]",
+      "traduccion": "¡Shirou va a seguir estudiando! ¡No voy a dejar que tome un camino tan poco convencional y tan genial!\"[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "10684",
+      "original": "\"Huuuh?\"[lr]",
+      "traduccion": "\"¿Eeeh?\"[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "10685",
+      "original": "She pulls my right arm.",
+      "traduccion": "Me tira del brazo derecho."
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "10686",
+      "original": "\"Mrgh, you have no learning ability either, Fujimura![lr]",
+      "traduccion": "\"Mmm, ¡tú tampoco aprendes, Fujimura![lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "10687",
+      "original": "What is he going to become after pursuing higher education? Can't you tell that it'd be a waste to throw him into education!?[lr]",
+      "traduccion": "¿En qué se va a convertir cuando termine sus estudios? ¡¿No te das cuenta de que sería un desperdicio mandarlo a estudiar?![lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "10688",
+      "original": "You're a good example of that!\"",
+      "traduccion": "¡Tú eres un buen ejemplo!\""
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "10689",
+      "original": "\"That's my line, stupid Otoko![lr]",
+      "traduccion": "\"¡Eso te lo iba a decir yo, tonta de Otoko![lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "10690",
+      "original": "You good-for-nothing that threw away everything by being a workaholic despite being the smartest one![lr]",
+      "traduccion": "¡Inútil, que lo echó todo a perder por adicta al trabajo aunque era la más lista![lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "10691",
+      "original": "We all looked up to you, [cacheimage storage=藤08d(近)][wvl][chgfg time=300 storage=藤08d(近)]yet you casually dropped out [cacheimage storage=藤03a(近)b][wvl canskip=0 time=400][chgfg time=300 storage=藤03a(近)b][shock vmax=15 time=400 count=3]saying 'I'm quitting because it's a lot of work, hehe[whitestar]'!!![wvl canskip=0 time=400][shock vmax=15 time=400 count=4] And you set up a flour bomb in my desk in the very end!!!\"",
+      "traduccion": "Todos te admirábamos, [cacheimage storage=藤08d(近)][wvl][chgfg time=300 storage=藤08d(近)]pero abandonaste como si nada [cacheimage storage=藤03a(近)b][wvl canskip=0 time=400][chgfg time=300 storage=藤03a(近)b][shock vmax=15 time=400 count=3]diciendo ‘Lo dejo porque es mucho trabajo, je, je[whitestar]’.[wvl canskip=0 time=400][shock vmax=15 time=400 count=4] ¡Y para rematar me pusiste una bomba de harina en el escritorio!\""
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "10692",
+      "original": "This sure is a thing.[lr]",
+      "traduccion": "Sí que se está armando.[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "10693",
+      "original": "Please stop. Don't air all your dirty laundry here.",
+      "traduccion": "Deténganse, por favor. No saquen aquí todos sus trapos sucios."
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "10694",
+      "original": "\"What? You should be grateful that I didn't set it at your house![lr]",
+      "traduccion": "\"¿Qué? ¡Da las gracias de que no la pusiera en tu casa![lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "10695",
+      "original": "First of all, ever since you went and weirdly pronounced my name on national TV, my youth had no boys in it!\"",
+      "traduccion": "Para empezar, desde que pronunciaste mi nombre de aquella forma rara en la televisión nacional, ¡mi juventud se quedó sin chicos!\""
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "10696",
+      "original": "\"Why not!? Otoko is a lovely name! Yet you made me promise to call you Neko in front of others![cacheimage storage=藤03a頬(近)][wvl][chgfg time=300 storage=藤03a頬(近)] Do you want to trade names, huh!?\"",
+      "traduccion": "\"¡¿Y por qué?! ¡Otoko es un nombre precioso! ¡Y aun así me hiciste prometerte que te llamaría Neko delante de los demás![cacheimage storage=藤03a頬(近)][wvl][chgfg time=300 storage=藤03a頬(近)] ¡¿Quieres que intercambiemos nombres?!\""
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "10697",
+      "original": "\"Ha, no thanks! If I were to trade names, I'd rather trade names with Mr. Gai from District 3!\"",
+      "traduccion": "\"¡Ja, no, gracias! Si voy a cambiar de nombre, prefiero cambiárselo al señor Gai del distrito tres\"."
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "10698",
+      "original": "Wooo[wait canskip=0 time=400]w.[lr]",
+      "traduccion": "Vaaa[wait canskip=0 time=400]ya.[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "10699",
+      "original": "Fuji-nee is, well, within her tolerable range I guess, but...[lr]",
+      "traduccion": "Fuji-nee, bueno, sigue dentro de lo que se puede esperar de ella, pero...[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "10700",
+      "original": "It's the first time that I've seen Ms. Neko this crazy.[lr]",
+      "traduccion": "Es la primera vez que veo a la señorita Neko tan desatada.[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "10701",
+      "original": "...I see, I didn't know she was actually a cultured person and capable of polite speech.",
+      "traduccion": "...Ya veo. No sabía que en realidad era una persona culta y capaz de hablar con tanta educación."
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "10702",
+      "original": "Wait, no, this is bad, bad, bad![lr]",
+      "traduccion": "Un momento. No, esto va mal, muy mal.[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "10703",
+      "original": "Do the two of them know that all three of us soon \"won't be able to stay in this world\" like this?",
+      "traduccion": "¿Se dan cuenta de que, a este paso, ninguno de los tres podrá ‘seguir en este mundo’?"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "10704",
+      "original": "\"Mm, as expected from a woman who spent her teens carrying beer bottles and dumbbells! I wonder if it's true that there was lead in the reference book!\"[cacheimage storage=white][wvs][movefg opacity=255 left=0 top=0 time=100 accel=0 storage=white textoff=0][wm canskip=0][se storage=se707.wav][shock vmax=15 time=400 count=3][movefg opacity=0 left=0 top=0 time=200 accel=0 storage=white textoff=0][wm canskip=0][movefg opacity=255 left=0 top=0 time=200 accel=0 storage=white textoff=0][wm canskip=0][se storage=se707.wav][shock vmax=15 time=400 count=3][movefg opacity=0 left=0 top=0 time=300 accel=0 storage=white textoff=0][wm canskip=0][lr]",
+      "traduccion": "\"Mmm, justo lo que esperaba de una mujer que pasó su adolescencia cargando botellas de cerveza y pesas. ¿Será cierto que el libro de consulta tenía plomo dentro?\"[cacheimage storage=white][wvs][movefg opacity=255 left=0 top=0 time=100 accel=0 storage=white textoff=0][wm canskip=0][se storage=se707.wav][shock vmax=15 time=400 count=3][movefg opacity=0 left=0 top=0 time=200 accel=0 storage=white textoff=0][wm canskip=0][movefg opacity=255 left=0 top=0 time=200 accel=0 storage=white textoff=0][wm canskip=0][se storage=se707.wav][shock vmax=15 time=400 count=3][movefg opacity=0 left=0 top=0 time=300 accel=0 storage=white textoff=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "10705",
+      "original": "\"Wha[line len=2]Those groundless rumors were all you, huh!?[lr]",
+      "traduccion": "\"Pero qué[line len=2]¡¿Así que tú inventaste todos esos rumores?![lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "10706",
+      "original": "You're the only one I told that my arm strength is from helping out at the store!\"",
+      "traduccion": "¡Tú eres la única a quien le conté que tengo tanta fuerza en los brazos por ayudar en la tienda!\""
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "10707",
+      "original": "They're literally like a wildcat and tiger.[lr]",
+      "traduccion": "Son como una gata montés y una tigresa, tal cual.[lr]"
+    }
+  ]
+}

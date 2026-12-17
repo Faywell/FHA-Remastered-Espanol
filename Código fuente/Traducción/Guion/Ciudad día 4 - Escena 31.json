@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "9723c6edf9674e1e8ebc06a910768f70257d5c03957b414a5622b08a0aacf5b1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0dhgobg01e0kkkskbsm08mtlhq.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "17930",
+      "original": "\"Oh?\"[lr]",
+      "traduccion": "\"¿Ah?\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "17931",
+      "original": "There's no one at the end of the pier.[lr]",
+      "traduccion": "No hay nadie al final del muelle.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "17932",
+      "original": "I feel like that was Shinji's usual place...[lr]",
+      "traduccion": "Creí que ese era el lugar habitual de Shinji...[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "17933",
+      "original": "\"Huh, the weather...\"[lr]",
+      "traduccion": "\"Eh, el clima...\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "17934",
+      "original": "I wonder what happened.[lr]",
+      "traduccion": "¿Qué habrá pasado?[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "17935",
+      "original": "[se volume=60 storage=se023.wav]The weather was so good earlier, yet the sky took a turn and is now covered with thick clouds.",
+      "traduccion": "[se volume=60 storage=se023.wav]Hace un momento hacía tan buen tiempo, pero el cielo cambió de golpe y ahora está cubierto de nubarrones."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "17936",
+      "original": "\"...It seems as if a typhoon is coming...[lr]",
+      "traduccion": "\"...Parece que se viene un tifón...[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "17937",
+      "original": "I need to go back before it starts raining...\"[lr]",
+      "traduccion": "Tengo que volver antes de que empiece a llover...\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "17938",
+      "original": "...No.[lr]",
+      "traduccion": "...No.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "17939",
+      "original": "I can't turn back now. I need to call out to Shinji if a storm is coming.",
+      "traduccion": "No puedo dar marcha atrás. Si se acerca una tormenta, tengo que avisarle a Shinji."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "17940",
+      "original": "\"Hey, Shinji, are you there!?[lr]",
+      "traduccion": "\"¡Oye, Shinji! ¡¿Estás ahí?![lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "17941",
+      "original": "It's gonna start raining, the wind's already strong, you need to get back before you get swallowed up by the waves and join the seaweed club!\"[lr]",
+      "traduccion": "¡Va a llover! ¡Ya sopla fuerte el viento! ¡Regresa antes de que te traguen las olas y pases a formar parte del club de las algas!\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "17942",
+      "original": "The wind is starting to become unbelievably strong.[lr]",
+      "traduccion": "El viento cobra una fuerza increíble.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "17943",
+      "original": "...No matter how you look at it, this is unnatural.[lr]",
+      "traduccion": "...Se mire por donde se mire, esto no es natural.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "17944",
+      "original": "It's almost like a cataclysm for such a storm to come the moment I came to the port...",
+      "traduccion": "Que se desate una tormenta así justo al llegar al puerto parece todo un cataclismo..."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "17945",
+      "original": "\"What...!? The card is starting to glow...!?\"",
+      "traduccion": "\"¡¿Qué...?! ¡¿La carta está empezando a brillar...?!\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "17946",
+      "original": "...The time has come. Let the war between kings to conquer the Earth begin.",
+      "traduccion": "...Ha llegado la hora. Que comience la guerra entre reyes por la conquista de la Tierra."
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "17947",
+      "original": "You are the strongest, chosen hero, Gobatchnen.",
+      "traduccion": "Tú eres Gobatchnen, el héroe elegido y el más fuerte."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "17948",
+      "original": "You've made it to the lair of the flame dragon Payapaya who's plotting to overthrow the kingdom,",
+      "traduccion": "Has llegado a la guarida del dragón de fuego Payapaya, que trama derrocar al reino."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "17949",
+      "original": "but the Sequel Curse has reset your level and all of your gear!",
+      "traduccion": "¡Pero la Maldición de la Secuela ha reiniciado tu nivel y todo tu equipo!"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "17950",
+      "original": "Still, destiny waits for no one.",
+      "traduccion": "Aun así, el destino no espera a nadie."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "17951",
+      "original": "As you're overcome with grief, Lord Goblin Peyang III appears before you, even though you beat him before!",
+      "traduccion": "En plena desesperación, ¡aparece ante ti Lord Goblin Peyang III, aunque ya lo derrotaste antes!"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "17952",
+      "original": "If you want to fight, go to 14. If you want to turn back, go to 14.",
+      "traduccion": "Si quieres luchar, ve al 14. Si quieres regresar, ve al 14."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "17953",
+      "original": "\"...[fadebgm time=100 volume=30][se storage=se564.wav]Wha[line len=2]\"[fadebgm time=1500 volume=100][lr]",
+      "traduccion": "\"...[fadebgm time=100 volume=30][se storage=se564.wav]Qué[line len=2]\"[fadebgm time=1500 volume=100][lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "17954",
+      "original": "Something is talking directly to my heart.[lr]",
+      "traduccion": "Algo me habla directamente al corazón.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "17955",
+      "original": "Because they're using such archaic language, I wasn't able to tell what they're saying at all...",
+      "traduccion": "Como usaba un lenguaje tan arcaico, no entendí nada de lo que decía..."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "17956",
+      "original": "\"W-what the...! This card comes from a game that's endorsed by the Mage's Association, apparently today is the championship match, and the victor can do whatever they want with the whole world...!?\"[lr]",
+      "traduccion": "\"¡¿Q-qué demonios...?! ¡¿Esta carta es de un juego avalado por la Asociación de Magos, hoy es la final y el ganador podrá hacer lo que quiera con el mundo entero...?!\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "17957",
+      "original": "I was able to grasp the general outline.",
+      "traduccion": "Más o menos capté la idea."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "17958",
+      "original": "\"Ha, ha, ha! Woohoo, kukakakokokokiikii![lr]",
+      "traduccion": "\"¡Ja, ja, ja! ¡Yuuhú, kukakakokokokiikii![lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "17959",
+      "original": "Exactly, O chosen red cardmaster! I've been waiting for you, our fated duelist!\"",
+      "traduccion": "¡Exactamente, oh, elegido de la carta roja! ¡Te he estado esperando, duelista del destino!\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "17960",
+      "original": "\"Who are you...!?\"",
+      "traduccion": "\"¡¿Quién eres...?!\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "17961",
+      "original": "I can't open my eyes from the strong wind.[lr]",
+      "traduccion": "Con este viento tan fuerte no puedo abrir los ojos.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "17962",
+      "original": "The mysterious person that appeared from the side of the port laughs like a person high on drugs.",
+      "traduccion": "La figura misteriosa que aparece por un costado del puerto se ríe como si estuviera bajo los efectos de alguna droga."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "17963",
+      "original": "\"Hahahahahaha![lr]",
+      "traduccion": "\"¡Ja, ja, ja, ja, ja![lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "17964",
+      "original": "Who am I? Who am I? Who am I, you said!?[lr]",
+      "traduccion": "¿Quién soy? ¿Quién soy? ¡¿Preguntaste quién soy?![lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "17965",
+      "original": "You don't know, huh! Yeah, you don't know my gorgeous self! Wow, how gross![lr]",
+      "traduccion": "¡No sabes, eh! ¡No reconoces mi esplendor! ¡Puaj, qué asco![lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "17966",
+      "original": "Look, Emiya! I'm swimming in so much dark god aura and negative feelings I don't know what to do with it all!\"",
+      "traduccion": "¡Mira, Emiya! ¡Estoy nadando en tanta aura de dios oscuro y tanta negatividad que ya no sé qué hacer con ellas!\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "17967",
+      "original": "The turbulent wind, the raging lightning, [se storage=se608.wav]the blue sea that shakes severely.[lr]",
+      "traduccion": "El viento turbulento, los relámpagos furiosos, [se storage=se608.wav]el mar azul sacudido con violencia.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "17968",
+      "original": "[se storage=se023.wav]And the black-tailed gulls that screech overhead.[lr]",
+      "traduccion": "[se storage=se023.wav]Y las gaviotas de cola negra que chillan sobre nuestras cabezas.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "17969",
+      "original": "A scene that could be considered the end of the world in a variety of ways unfolds unsparingly.[lr]",
+      "traduccion": "Ante mí se despliega sin tregua una escena que podría considerarse el fin del mundo en más de un sentido.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "17970",
+      "original": "[se storage=se545.wav]Khh...[se storage=se544.wav]are you saying that even the stars are also shaking violently from this Armageddon that appeared out of nowhere!!!???",
+      "traduccion": "[se storage=se545.wav]Grr...[se storage=se544.wav]¡¿Acaso hasta las estrellas tiemblan por este Armagedón que apareció de la nada?!"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "17971",
+      "original": "\"C-Could it be that you're...[wvl][se storage=se023.wav] Shinji [wvl canskip=0 time=500][se storage=se023.wav]Matou...!!!???[lr]",
+      "traduccion": "\"¡¿P-puede ser que tú seas...[wvl][se storage=se023.wav] Shinji [wvl canskip=0 time=500][se storage=se023.wav]Matou...?!\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "17972",
+      "original": "No way, you should be dead!\"[lr]",
+      "traduccion": "¡No puede ser, se supone que estabas muerto!\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "17973",
+      "original": "\"I'm not dead![lr]",
+      "traduccion": "\"¡No estoy muerto![lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "17974",
+      "original": "[se storage=se023.wav]Well, character-wise, I'm mostly dead, [wvl][se storage=se545.wav]but that's why I revived from hell, Champion Emiya! ",
+      "traduccion": "[se storage=se023.wav]Bueno, como personaje estoy casi muerto, [wvl][se storage=se545.wav]¡pero por eso volví del infierno, campeón Emiya! "
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "17975",
+      "original": "Koohoohoo, the rage of those who were oppressed revived me. Mm, I want you to see the power boiling within me.\"",
+      "traduccion": "Ju, ju, ju. La ira de los oprimidos me devolvió a la vida. Mmm, quiero que veas el poder que hierve dentro de mí.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "17976",
+      "original": "A swirl of magical energy appears that reminds me of Saber.[lr]",
+      "traduccion": "Surge un remolino de energía mágica que me recuerda a Saber.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "17977",
+      "original": "J-Just how much power does he have...!!!???",
+      "traduccion": "¡¿C-cuánto poder tiene exactamente?!"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "17978",
+      "original": "\"Wait, [wvl canskip=0 time=500][se storage=se564.wav][shock vmax=20 time=400 count=5]you haven't changed one bit!\"[lr]",
+      "traduccion": "\"Un momento, [wvl canskip=0 time=500][se storage=se564.wav][shock vmax=20 time=400 count=5]¡no has cambiado nada!\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "17979",
+      "original": "\"Heheheh, I understand how you feel, but I don't want you to be surprised.[lr]",
+      "traduccion": "\"Je, je, je. Entiendo cómo te sientes, pero no quiero que te sorprendas.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "17980",
+      "original": "Yes, [wvl][se storage=se023.wav]the me until now was not me![lr]",
+      "traduccion": "Sí, [wvl][se storage=se023.wav]¡el que yo era hasta ahora no era yo![lr]"
+    }
+  ]
+}

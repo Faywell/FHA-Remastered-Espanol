@@ -1,0 +1,217 @@
+{
+  "sha256_origen": "d5c40db0c9a6a73445e885c51800147099c8aaf51733dd9cdbc86b02700d7a37",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7mjv2n66dcai8jngaf502euimn.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42674",
+      "original": "\"Welcome to the Delusional Onsen, Brother.[lr]",
+      "traduccion": "\"Bienvenido al Onsen de los Delirios, hermano.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42675",
+      "original": "I'm Dark Sakura, the spirit of these hot springs.\"",
+      "traduccion": "Soy Sakura oscura, el espíritu de estas aguas termales.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42676",
+      "original": "\"Did you lose something? The Shinji Matou route, perhaps? Or was it your dignity as a rival character?\"",
+      "traduccion": "\"¿Perdiste algo? ¿Quizá la ruta de Shinji Matou? ¿O tu dignidad como personaje rival?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42677",
+      "original": "\"Oh, it's you, Sakura. [se storage=se060.wav]Next.\"",
+      "traduccion": "\"Ah, eres tú, Sakura. [se storage=se060.wav]Que pase la siguiente.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42678",
+      "original": "\"Grr... Just be cool, Sakura...\"",
+      "traduccion": "\"Grr... Cálmate, Sakura...\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42679",
+      "original": "\"Don't get mad... You went to the trouble of playing the fairy, so be small, cute, and modest... [wait canskip=0 time=500][hfstopquake][hffacechg chara=黒桜 face=楽 layer=0 time=200][sestop time=3000 nowait=1][fadebgm time=3000 volume=100]Okay. [wait canskip=0 time=200][hfsigh layer=0]Yes. [wait canskip=0 time=200]Cool.\"",
+      "traduccion": "\"No te enojes... Con lo que te costó hacer de hada, sé pequeña, linda y modesta... [wait canskip=0 time=500][hfstopquake][hffacechg chara=黒桜 face=楽 layer=0 time=200][sestop time=3000 nowait=1][fadebgm time=3000 volume=100]Bien. [wait canskip=0 time=200][hfsigh layer=0]Sí. [wait canskip=0 time=200]Con calma.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42680",
+      "original": "\"Um, let me start over.\"",
+      "traduccion": "\"Eh, voy a empezar de nuevo.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42681",
+      "original": "\"Did you lose your illicit love for a high-handed schoolmate? Or your love for your lovely little sister?\"",
+      "traduccion": "\"¿Perdiste tu amor prohibido por una compañera de clase arrogante? ¿O el amor por tu adorable hermanita?\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42682",
+      "original": "\"I don't want any of those. [hffacechg chara=慎二 face=哀 layer=1 time=200][hfchance layer=1]Damn, you're as stupid as ever. All you can think of is love this, love that. Is your Japanese skill at rank E?\"",
+      "traduccion": "\"No quiero ninguna de esas cosas. [hffacechg chara=慎二 face=哀 layer=1 time=200][hfchance layer=1]Caray, sigues igual de tonta. Solo sabes hablar de amor por aquí y amor por allá. ¿Tu japonés es de rango E?\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42683",
+      "original": "\"Nngh...!\"",
+      "traduccion": "\"¡Urgh...!\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42684",
+      "original": "\"I-it's alliteration! [hfangry layer=0]I'm trying to keep a consistent theme!\"",
+      "traduccion": "\"¡E-es una aliteración! [hfangry layer=0]¡Estoy tratando de mantener un tema!\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42685",
+      "original": "\"Ah ha ha. Don't bother.\"",
+      "traduccion": "\"Ja, ja, ja. No te molestes.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42686",
+      "original": "\"And what's this about being tiny?[lr]",
+      "traduccion": "\"¿Y eso de ser pequeña?[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42687",
+      "original": "A diet at this point won't do anything to shrink that overnourished chest.\"",
+      "traduccion": "A estas alturas, una dieta no te va a reducir ese busto tan bien alimentado.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42689",
+      "original": "\"Calm down, Sakura.[lr]",
+      "traduccion": "\"Tranquila, Sakura.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42690",
+      "original": "It's just Shinji being Shinji. He doesn't particularly mean anything malic[line len=2]\"[wvs][nolr]",
+      "traduccion": "Es Shinji, que se porta como siempre. No lo dice con mala intenci[line len=2]\"[wvs][nolr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42691",
+      "original": "\"Hey, the telephone pole's here, too.[lr]",
+      "traduccion": "\"Oye, el poste de teléfono también está aquí.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42692",
+      "original": "I wouldn't order a couple of rejects like you even on a good day.\"",
+      "traduccion": "No pediría un par de descartes como ustedes ni en un buen día.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42693",
+      "original": "\"I need my girls to be [font italic=true]balanced[font italic=false], you dig me?\"[skip_next_tag][br]",
+      "traduccion": "\"A mí me gustan las chicas [font italic=true]proporcionadas[font italic=false], ¿me explico?\"[skip_next_tag][br]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42694",
+      "original": "\"T-telephone pole...\"",
+      "traduccion": "\"P-poste de teléfono...\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42695",
+      "original": "\"O-[hfchance layer=0][wvs][wait canskip=0 time=400][say storage=HSIN6_KSK_0180 _name=黒桜]oh, no! [wait canskip=0 time=400][l][hffacechg chara=黒桜 face=哀 layer=0 time=200][hfwww layer=0][say storage=HSIN6_KSK_0190 _name=黒桜]That's not what he meant, Rider! He must be talking about something else that's electric! You know, like a cute little animal...\"",
+      "traduccion": "\"¡N-[hfchance layer=0][wvs][wait canskip=0 time=400][say storage=HSIN6_KSK_0180 _name=黒桜]no! [wait canskip=0 time=400][l][hffacechg chara=黒桜 face=哀 layer=0 time=200][hfwww layer=0][say storage=HSIN6_KSK_0190 _name=黒桜]¡No quiso decir eso, Rider! Seguro que se refería a otra cosa eléctrica. Ya sabes, un animalito lindo o algo así...\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "42697",
+      "original": "\"Well, look at you two, all buddy-buddy. Keep doing that. I got business up ahead, not with my gloomy little sister.\"",
+      "traduccion": "\"Bueno, mírense, qué amiguitas. Sigan así. Tengo asuntos más adelante, ninguno con mi hermanita sombría.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "42698",
+      "original": "\"...I can't believe this.[lr]",
+      "traduccion": "\"...No puedo creerlo.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "42699",
+      "original": "He actually ignored us, the sexiest women in Fuyuki!\"",
+      "traduccion": "¡Resulta que nos ignoró a nosotras, las mujeres más atractivas de Fuyuki!\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "42700",
+      "original": "\"Let's murder him. [wait canskip=0 time=400] [lr][say storage=HSIN6_RAD_0050 _name=ライダー][font italic=true]Right now[font italic=false], Sakura.\"",
+      "traduccion": "\"Vamos a matarlo. [wait canskip=0 time=400] [lr][say storage=HSIN6_RAD_0050 _name=ライダー][font italic=true]Ahora mismo[font italic=false], Sakura.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "42701",
+      "original": "\"...Time for a role change.[lr]",
+      "traduccion": "\"...Hora de cambiar de papel.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "42702",
+      "original": "Big Brother, it's time to beg for your life for all the evils you've done!\"",
+      "traduccion": "Hermano mayor, ¡vas a suplicar por tu vida y pagar todo el mal que has hecho!\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "42703",
+      "original": "\"Now that's what I call a load of POPPYCOCK!\"",
+      "traduccion": "\"¡A eso le llamo yo una sarta de TONTERÍAS!\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "42704",
+      "original": "\"You're so dense. Blood sisters lack [font italic=true]moe[font italic=false], y'know? If that makes you mad, then go be reborn as my foster sister!\"",
+      "traduccion": "\"Qué dura eres de entendederas. A las hermanas de sangre les falta [font italic=true]moe[font italic=false], ¿sabes? Si eso te enoja, ¡vuelve a nacer como mi hermana adoptiva!\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "42705",
+      "original": "\"She is your foster sister, though...\"",
+      "traduccion": "\"Pero si ya es tu hermana adoptiva...\""
+    }
+  ]
+}

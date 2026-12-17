@@ -1,0 +1,434 @@
+{
+  "sha256_origen": "a88dbe8934e9f3b29c1a28ebe7faeae5a9730d860bb5e537bbebff44c757a40b",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0cilrvob0t66sfdodfbtintb3s.epk",
+  "entradas": [
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "11268",
+      "original": "We go to a corner of the rooftop that's hard to see from other students.[lr]",
+      "traduccion": "Vamos a un rincón de la azotea donde los otros alumnos apenas pueden vernos.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "11269",
+      "original": "For us to come over here must mean she has something to talk about that she can't have others hearing.",
+      "traduccion": "Si vinimos hasta aquí, debe de querer hablar de algo que no puede oír nadie más."
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "11270",
+      "original": "\"Tohsaka, did you catch a cold on the way back from England?\"[lr]",
+      "traduccion": "\"Tohsaka, ¿te resfriaste de vuelta de Inglaterra?\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "11272",
+      "original": "\"There's times where you let your guard down since it's the way back and get sick the moment you arrive. That's why I thought it might be that.\"",
+      "traduccion": "\"A veces uno baja la guardia de regreso y se enferma en cuanto llega. Por eso pensé que podía ser eso\"."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "11273",
+      "original": "...There's no answer.[lr]",
+      "traduccion": "...No responde.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "11274",
+      "original": "We eat our bread sitting next to each other, but it's uncomfortable without any conversation. Oh yeah, I bought Tohsaka's drink too.",
+      "traduccion": "Comemos el pan sentados uno al lado del otro, pero es incómodo no hablar de nada. Ah, cierto, también compré la bebida de Tohsaka."
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "11275",
+      "original": "\"Here. It got cold so you'll probably only appreciate it less than half as much.\"[lr]",
+      "traduccion": "\"Toma. Ya se enfrió, así que seguro que te gusta menos de la mitad de lo que te habría gustado caliente\".[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "11276",
+      "original": "\"...[wait canskip=0 time=400][chgfg time=300 storage=凛制服02a(近) textoff=0][say storage=sch0153_rin_0130 name=凛]Thanks.\"[lr]",
+      "traduccion": "\"...[wait canskip=0 time=400][chgfg time=300 storage=凛制服02a(近) textoff=0][say storage=sch0153_rin_0130 name=凛]Gracias\".[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "11277",
+      "original": "She thanks me modestly.[lr]",
+      "traduccion": "Me da las gracias tímidamente.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "11278",
+      "original": "Tohsaka has been feeling down this whole time, and it troubles me since my attempts end in failure as well.",
+      "traduccion": "Tohsaka lleva todo este rato decaída. Me preocupa que tampoco funcionen mis intentos de animarla."
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "11279",
+      "original": "\"...Ugh. Sorry for earlier, Emiya.\"[lr]",
+      "traduccion": "\"...Uf. Perdón por lo de antes, Emiya\".[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "11280",
+      "original": "\"Huh? No, it's okay. As long as you're fine.\"[lr]",
+      "traduccion": "\"¿Eh? No, está bien. Con tal de que tú estés bien\".[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "11281",
+      "original": "I'm sure the opportunity to carry Tohsaka won't come along again anytime soon. That was a perk.",
+      "traduccion": "Seguro que por un buen tiempo no tendré otra oportunidad de cargar a Tohsaka en brazos. Eso fue una ventaja."
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "11282",
+      "original": "\"Just as you said, I might've let my guard down returning to Fuyuki. I thought I was fine in the morning, but I started feeling sick again.\"",
+      "traduccion": "\"Como dijiste, quizá bajé la guardia al regresar a Fuyuki. Pensé que por la mañana estaba bien, pero volví a sentirme mal\"."
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "11283",
+      "original": "Tohsaka is touching her arm.[lr]",
+      "traduccion": "Tohsaka se toca el brazo.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "11284",
+      "original": "...It would be hard to imagine collapsing because of arm pain, unless there's a fracture. [lr]",
+      "traduccion": "...Cuesta imaginar que alguien se desplome por un dolor en el brazo, a menos que se lo haya roto. [lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "11285",
+      "original": "But, I can understand why if I think about what Tohsaka has on her arm.",
+      "traduccion": "Pero, si pienso en lo que Tohsaka tiene en ese brazo, puedo entenderlo."
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "11286",
+      "original": "\"...Your Magic Crest?\"[lr]",
+      "traduccion": "\"...¿Tu Magic Crest?\"[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "11287",
+      "original": "It's definitely difficult to talk about in a big voice.[lr]",
+      "traduccion": "Sin duda es difícil hablar de esto en voz alta.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "11288",
+      "original": "Tohsaka also looks around before she nods.",
+      "traduccion": "Tohsaka también mira alrededor antes de asentir."
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "11289",
+      "original": "The Mystics of a mage that is passed down[line len=2]in other words, the Magic Crest, is a mage's inheritance engraved upon the body.[lr]",
+      "traduccion": "Los Mystics que transmite un mago[line len=2]es decir, el Magic Crest, constituyen la herencia mágica grabada en el cuerpo.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "11290",
+      "original": "I don't have one, but Tohsaka has one on her arm from her ancestors.",
+      "traduccion": "Yo no tengo uno, pero Tohsaka lleva en el brazo el que le dejaron sus antepasados."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "11291",
+      "original": "\"Long story short, it's like my ancestors of the Tohsaka family have been transplanted onto my arm.\"[lr]",
+      "traduccion": "\"En pocas palabras, es como si me hubieran trasplantado al brazo a los antepasados de la familia Tohsaka\".[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "11292",
+      "original": "\"...That's not very appealing.\"[lr]",
+      "traduccion": "\"...No suena muy agradable\".[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "11293",
+      "original": "Tohsaka's analogy is creepy, but accurate.[lr]",
+      "traduccion": "La comparación de Tohsaka da escalofríos, pero es precisa.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "11294",
+      "original": "It's pretty much that, where mages engrave the resolve of their ancestors onto the body. That is no simple tool, but rather, it is more reminiscent of a curse or a grudge.",
+      "traduccion": "Es casi eso. Los magos graban la voluntad de sus antepasados en el cuerpo. Eso va más allá de una simple herramienta. Recuerda más a una maldición o a un rencor."
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "11295",
+      "original": "\"I've gotten used to many things since I was little, but when the cycles don't match up...\"",
+      "traduccion": "\"Desde pequeña me he acostumbrado a muchas cosas, pero cuando los ciclos no coinciden...\""
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "11296",
+      "original": "\"I'm glad you were there at that time.[lr]",
+      "traduccion": "\"Me alegra que estuvieras ahí en ese momento.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "11297",
+      "original": "Well, I didn't think I would be princess carried.\"[lr]",
+      "traduccion": "Aunque no me imaginé que me llevarías en brazos como a una princesa\".[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "11298",
+      "original": "\"...There was no other way, I couldn't help it.\"",
+      "traduccion": "\"...No había otra forma, no pude evitarlo\"."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "11299",
+      "original": "\"Oh, I'm not complaining. [cacheimage storage=凛制服05e(近)][wvl][chgfg time=300 storage=凛制服05e(近) textoff=0]I was just zoning out thinking that you're rather bold despite your appearance.\"[lr]",
+      "traduccion": "\"Ah, no me quejo. [cacheimage storage=凛制服05e(近)][wvl][chgfg time=300 storage=凛制服05e(近) textoff=0]Solo estaba distraída pensando que eres bastante atrevido para lo que aparentas\".[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "11300",
+      "original": "I also laugh uncomfortably hearing Tohsaka's words.",
+      "traduccion": "Al oírla, también me río con cierta incomodidad."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "11301",
+      "original": "[clfg textoff=0 pos=all time=300]It was rather bold for an immediate action.[lr]",
+      "traduccion": "[clfg textoff=0 pos=all time=300]Para haber sido una reacción inmediata, sí que fue atrevido.[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "11302",
+      "original": "I carried the number one model student of the school, Rin Tohsaka.[lr]",
+      "traduccion": "Cargué en brazos a Rin Tohsaka, la alumna modelo número uno de la escuela.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "11303",
+      "original": "I'm worried what others would say about Tohsaka more than me, but her attitude got a lot brighter as we talked.",
+      "traduccion": "Me preocupa más lo que puedan decir de ella que lo que digan de mí, aunque se le animó mucho la cara mientras hablábamos."
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "11304",
+      "original": "\"...You seem to be a lot better; is it because you ate something?\"[lr]",
+      "traduccion": "\"...Te ves mucho mejor. ¿Será porque comiste algo?\"[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "11305",
+      "original": "\"Ahaha, maybe...[cacheimage storage=凛制服04a(近)][wvl canskip=0 time=300][chgfg time=300 storage=凛制服04a(近) textoff=0]well no, my Crest will get suppressed if I rest a bit and focus. Although it seems like it'll take a bit of time before I get back to normal.\"",
+      "traduccion": "\"Ja, ja, ja, quizá...[cacheimage storage=凛制服04a(近)][wvl canskip=0 time=300][chgfg time=300 storage=凛制服04a(近) textoff=0]Bueno, no. Si descanso un poco y me concentro, puedo contener el Magic Crest. Aunque me parece que tardaré en volver a la normalidad\"."
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "11306",
+      "original": "Well that's good.[lr]",
+      "traduccion": "Bueno, menos mal.[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "11307",
+      "original": "[chgfg time=300 storage=凛制服01e(近) textoff=0]She has a lot more color in her face, and it seems like her appetite is coming back. Lunch break is almost over, and Tohsaka talks to me as she wraps her lunch box.",
+      "traduccion": "[chgfg time=300 storage=凛制服01e(近) textoff=0]Tiene mucho más color en la cara y parece que le vuelve el apetito. Casi termina el descanso del almuerzo y Tohsaka me habla mientras envuelve su lonchera."
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "11308",
+      "original": "\"...I owe you another one now.\"[lr]",
+      "traduccion": "\"...Ahora te debo otra\".[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "11309",
+      "original": "\"Why? I'm the one that keeps owing you. This finally balances it out.\"",
+      "traduccion": "\"¿Por qué? Soy yo el que siempre te debe favores. Con esto al fin quedamos a mano\"."
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "11310",
+      "original": "\"...Just let me pay you back.[lr]",
+      "traduccion": "\"...Deja que te lo devuelva.[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "11311",
+      "original": "It's no fun getting paid back for some time that I don't even remember.\"[lr]",
+      "traduccion": "No tiene gracia que me paguen por algo que ni siquiera recuerdo\".[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "11312",
+      "original": "Tohsaka's opinion is so on-brand, it makes me want to smile.[lr]",
+      "traduccion": "Esa opinión es tan propia de Tohsaka que me dan ganas de sonreír.[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "11313",
+      "original": "It seems like she's really back to her usual self.[lr]",
+      "traduccion": "Parece que de verdad vuelve a ser la de siempre.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "11314",
+      "original": "\"All right, fine, how about we have a date sometime soon?\"[lr]",
+      "traduccion": "\"Está bien. ¿Qué tal si tenemos una cita uno de estos días?\"[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "11315",
+      "original": "I feel at ease, so my tongue slips.[lr]",
+      "traduccion": "Me siento tan tranquilo que se me escapa decirlo.[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "11316",
+      "original": "\"Sure, when?\"[lr]",
+      "traduccion": "\"Claro, ¿cuándo?\"[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "11317",
+      "original": "\"...What?\"",
+      "traduccion": "\"...¿Qué?\""
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "11318",
+      "original": "...I can't believe it.[lr]",
+      "traduccion": "...No me lo creo.[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "11319",
+      "original": "Tohsaka nods easily.[lr]",
+      "traduccion": "Tohsaka asiente sin pensárselo.[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "11320",
+      "original": "Man, it's worth giving it a try and asking!",
+      "traduccion": "Vaya, ¡valía la pena probar y preguntar!"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "11321",
+      "original": "\"Going to hang out in Shinto sounds good. We can do a lot of shopping too.\"[lr]",
+      "traduccion": "\"Me parece bien salir a pasear por Shinto. También podemos hacer bastantes compras\".[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "11322",
+      "original": "\"Um, are you sure, Tohsaka?\"[lr]",
+      "traduccion": "\"Eh, ¿estás segura, Tohsaka?\"[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "11323",
+      "original": "\"Huh? Well, you want to go, right?[lr]",
+      "traduccion": "\"¿Eh? Bueno, quieres ir, ¿verdad?[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "11324",
+      "original": "On a date with me.\"[lr]",
+      "traduccion": "A una cita conmigo\".[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "11325",
+      "original": "\"Uh...\"",
+      "traduccion": "\"Eh...\""
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "11326",
+      "original": "I can only say yes if she asks me that.[lr]",
+      "traduccion": "Si me lo pregunta así, solo puedo decir que sí.[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "11327",
+      "original": "Should I have asked her for something more?[lr]",
+      "traduccion": "¿Debí pedirle algo más?[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "11328",
+      "original": "[chgfg time=300 storage=凛制服05b(近) textoff=0]But if I get ahead of myself and say something weird, I might ruin everything.",
+      "traduccion": "[chgfg time=300 storage=凛制服05b(近) textoff=0]Pero, si me adelanto y digo una tontería, podría arruinarlo todo."
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "11329",
+      "original": "\"Okay, it's decided then. Let's hang out during the weekend.\"[lr]",
+      "traduccion": "\"Bien, decidido. Salgamos el fin de semana\".[lr]"
+    }
+  ]
+}

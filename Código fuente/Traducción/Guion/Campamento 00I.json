@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "37418721d7541c293d59575d6be68325d2540453978837abd8fa62803fc45382",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2n9mnjcc2ivubn8att4mp8ed0u.epk",
+  "entradas": [
+    {
+      "linea": 529,
+      "columna": "text",
+      "id": "527",
+      "original": "\"Yeah? What's up?\"",
+      "traduccion": "\"Sí, ¿qué pasa?\""
+    },
+    {
+      "linea": 530,
+      "columna": "text",
+      "id": "528",
+      "original": "\"I have never attended school like you. But today, I met several of your friends from school.\"[lr]",
+      "traduccion": "\"Nunca he asistido a la escuela como tú. Pero hoy conocí a varios de tus amigos de la escuela.\"[lr]"
+    },
+    {
+      "linea": 531,
+      "columna": "text",
+      "id": "529",
+      "original": "\"Interesting bunch, right?\"[lr]",
+      "traduccion": "\"Son todo un grupo, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 532,
+      "columna": "text",
+      "id": "530",
+      "original": "\"Yes. [wvl canskip=0 time=400]I have met Issei before, but now...[lr]",
+      "traduccion": "\"Sí. [wvl canskip=0 time=400]Ya conocía a Issei, pero ahora...[lr]"
+    },
+    {
+      "linea": 533,
+      "columna": "text",
+      "id": "531",
+      "original": "Ayako, Yukika, Kane...and Makiji. [cacheimage storage=セイバー私服05d(中)][wvl][chgfg time=300 storage=セイバー私服05d(中) textoff=0]Ah, no, it was Kaede, right?\"[lr]",
+      "traduccion": "Ayako, Yukika, Kane... y Makiji. [cacheimage storage=セイバー私服05d(中)][wvl][chgfg time=300 storage=セイバー私服05d(中) textoff=0]Ah, no. Era Kaede, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 534,
+      "columna": "text",
+      "id": "532",
+      "original": "\"Haha...yeah.\"",
+      "traduccion": "\"Ja, ja... Sí.\""
+    },
+    {
+      "linea": 535,
+      "columna": "text",
+      "id": "533",
+      "original": "\"They're a very pleasant group of people.\"[lr]",
+      "traduccion": "\"Son personas de lo más agradables.\"[lr]"
+    },
+    {
+      "linea": 536,
+      "columna": "text",
+      "id": "534",
+      "original": "Saber whispers each of their names one more time, as if to carve them into her memory.[lr]",
+      "traduccion": "Saber susurra cada nombre una vez más, como si quisiera grabarlos en su memoria.[lr]"
+    },
+    {
+      "linea": 537,
+      "columna": "text",
+      "id": "535",
+      "original": "\"Thank you, Shirou.\"[lr]",
+      "traduccion": "\"Gracias, Shirou.\"[lr]"
+    },
+    {
+      "linea": 538,
+      "columna": "text",
+      "id": "536",
+      "original": "She ends with my name.",
+      "traduccion": "Termina con mi nombre."
+    },
+    {
+      "linea": 539,
+      "columna": "text",
+      "id": "537",
+      "original": "\"I didn't do anything, though.\"[lr]",
+      "traduccion": "\"Pero si yo no hice nada.\"[lr]"
+    },
+    {
+      "linea": 540,
+      "columna": "text",
+      "id": "538",
+      "original": "\"No, this is all thanks to you.[lr]",
+      "traduccion": "\"Al contrario, todo esto es gracias a ti.[lr]"
+    },
+    {
+      "linea": 541,
+      "columna": "text",
+      "id": "539",
+      "original": "Otherwise, I never would have had a chance to laugh with so many people.\"",
+      "traduccion": "De otro modo, jamás habría tenido la oportunidad de reír con tanta gente.\""
+    },
+    {
+      "linea": 542,
+      "columna": "text",
+      "id": "540",
+      "original": "\"Well, then I should be thanking you, too.[lr]",
+      "traduccion": "\"Entonces también te debo las gracias.[lr]"
+    },
+    {
+      "linea": 543,
+      "columna": "text",
+      "id": "541",
+      "original": "I'm grateful for the help with rehearsal, of course, but I'm happy you changed your mind and came.\"[lr]",
+      "traduccion": "Agradezco que nos ayudaras con el ensayo, claro, pero sobre todo me alegra que cambiaras de opinión y vinieras.\"[lr]"
+    },
+    {
+      "linea": 544,
+      "columna": "text",
+      "id": "542",
+      "original": "\"I'm ashamed to say that I lost my temper this morning.\"",
+      "traduccion": "\"Me avergüenza haber perdido la paciencia esta mañana.\""
+    },
+    {
+      "linea": 545,
+      "columna": "text",
+      "id": "543",
+      "original": "\"But...\"[lr]",
+      "traduccion": "\"Pero...\"[lr]"
+    },
+    {
+      "linea": 546,
+      "columna": "text",
+      "id": "544",
+      "original": "A bitter smile crosses Saber's face, and she shrugs.[lr]",
+      "traduccion": "Una sonrisa amarga cruza el rostro de Saber. Luego se encoge de hombros.[lr]"
+    },
+    {
+      "linea": 547,
+      "columna": "text",
+      "id": "545",
+      "original": "\"I just can't get used to acting.[lr]",
+      "traduccion": "\"No consigo acostumbrarme a actuar.[lr]"
+    },
+    {
+      "linea": 548,
+      "columna": "text",
+      "id": "546",
+      "original": "If I'm being honest, I'd like someone else to take over for me right away.\"[lr]",
+      "traduccion": "Si he de ser sincera, me gustaría que alguien me reemplazara cuanto antes.\"[lr]"
+    },
+    {
+      "linea": 549,
+      "columna": "text",
+      "id": "547",
+      "original": "\"Haha...\"",
+      "traduccion": "\"Ja, ja...\""
+    },
+    {
+      "linea": 550,
+      "columna": "text",
+      "id": "548",
+      "original": "It's getting noisy in the hallway. Makidera again?[lr]",
+      "traduccion": "Se oye alboroto en el pasillo. ¿Otra vez Makidera?[lr]"
+    },
+    {
+      "linea": 551,
+      "columna": "text",
+      "id": "549",
+      "original": "The hungry bunch are about to arrive.[lr]",
+      "traduccion": "El grupo hambriento está por llegar.[lr]"
+    },
+    {
+      "linea": 552,
+      "columna": "text",
+      "id": "550",
+      "original": "Good timing. I can ask them to set the table.",
+      "traduccion": "Justo a tiempo. Puedo pedirles que pongan la mesa."
+    },
+    {
+      "linea": 553,
+      "columna": "text",
+      "id": "551",
+      "original": "\"Mm, Emiyan. The springtime of youth...\"[lr]",
+      "traduccion": "\"Mmm, Emiyan. La primavera de la juventud...\"[lr]"
+    },
+    {
+      "linea": 554,
+      "columna": "text",
+      "id": "552",
+      "original": "\"Though, I can't say eavesdropping is very admirable, Neko.\"[lr]",
+      "traduccion": "\"Aunque escuchar a escondidas no tiene mucho mérito, Neko.\"[lr]"
+    },
+    {
+      "linea": 555,
+      "columna": "text",
+      "id": "553",
+      "original": "\"Perish the thought. At least phrase it like we're watching over them.[lr]",
+      "traduccion": "\"Ni se te ocurra llamarlo así. Al menos di que velamos por ellos.[lr]"
+    },
+    {
+      "linea": 556,
+      "columna": "text",
+      "id": "554",
+      "original": "I can't let that lazy, laissez-faire teacher be the only one to raise a young man with such a promising future.\"",
+      "traduccion": "No puedo dejar que esa profesora holgazana, que todo lo deja pasar, sea la única que críe a un joven con tanto futuro.\""
+    },
+    {
+      "linea": 557,
+      "columna": "text",
+      "id": "555",
+      "original": "\"Great expectations can be a heavy burden, too.[lr]",
+      "traduccion": "\"Las grandes expectativas también pueden ser una carga.[lr]"
+    },
+    {
+      "linea": 558,
+      "columna": "text",
+      "id": "556",
+      "original": "In my eyes, Emiya is already an upstanding young man. In fact, the adults caring for him could learn a thing or two from his example.\"[lr]",
+      "traduccion": "Para mí, Emiya ya es todo un joven de bien. De hecho, los adultos que lo cuidan podrían aprender de su ejemplo.\"[lr]"
+    },
+    {
+      "linea": 559,
+      "columna": "text",
+      "id": "557",
+      "original": "\"Fujimura relies too much on him.[lr]",
+      "traduccion": "\"Fujimura depende demasiado de él.[lr]"
+    },
+    {
+      "linea": 560,
+      "columna": "text",
+      "id": "558",
+      "original": "Wait, are you talking about me, too?\"[lr]",
+      "traduccion": "Espera, ¿lo dices por mí también?\"[lr]"
+    },
+    {
+      "linea": 561,
+      "columna": "text",
+      "id": "559",
+      "original": "\"Mm, I smell Shirou's curry!\"",
+      "traduccion": "\"¡Mmm, huele al curry de Shirou!\""
+    },
+    {
+      "linea": 562,
+      "columna": "text",
+      "id": "560",
+      "original": "\"Hi there, Fujimura the Third. Your nose is spot-on, but this is the service entrance.\"[lr]",
+      "traduccion": "\"Hola, Fujimura tercera. Tu olfato no falla, pero esta es la entrada de servicio.\"[lr]"
+    },
+    {
+      "linea": 563,
+      "columna": "text",
+      "id": "561",
+      "original": "\"What the heck are you doing here!?\"[lr]",
+      "traduccion": "\"¡¿Qué demonios haces aquí?!\"[lr]"
+    },
+    {
+      "linea": 564,
+      "columna": "text",
+      "id": "562",
+      "original": "\"Ooh? Rei and Otoko?\"[lr]",
+      "traduccion": "\"¿Eh? ¿Rei y Otoko?\"[lr]"
+    },
+    {
+      "linea": 565,
+      "columna": "text",
+      "id": "563",
+      "original": "\"Yeah, we came to check on them. Thought we'd give Shirou a hand.\"[lr]",
+      "traduccion": "\"Sí, vinimos a ver cómo les iba. Pensamos echarle una mano a Shirou.\"[lr]"
+    },
+    {
+      "linea": 566,
+      "columna": "text",
+      "id": "564",
+      "original": "\"Ah, I see.[lr]",
+      "traduccion": "\"Ah, ya veo.[lr]"
+    },
+    {
+      "linea": 567,
+      "columna": "text",
+      "id": "565",
+      "original": "Thanks for doing that.\"",
+      "traduccion": "Gracias por venir.\""
+    },
+    {
+      "linea": 568,
+      "columna": "text",
+      "id": "566",
+      "original": "\"...Good grief. You said you'd be handling the logistics. Are you slacking off already?\"[lr]",
+      "traduccion": "\"...Por el amor de Dios. Dijiste que te encargarías de la logística. ¿Ya estás perdiendo el tiempo?\"[lr]"
+    },
+    {
+      "linea": 569,
+      "columna": "text",
+      "id": "567",
+      "original": "\"Aw, c'mon! I spent the whoooole day buried in paperwork, you know. I had to really rush to make it here in time for dinner!\"[lr]",
+      "traduccion": "\"¡Ay, vamos! Me pasé toooodo el día enterrada en papeleo. ¡Tuve que darme muchísima prisa para llegar a tiempo para la cena!\"[lr]"
+    },
+    {
+      "linea": 570,
+      "columna": "text",
+      "id": "568",
+      "original": "\"Rush, eh?[lr]",
+      "traduccion": "\"¿Prisa, eh?[lr]"
+    },
+    {
+      "linea": 571,
+      "columna": "text",
+      "id": "569",
+      "original": "I heard you're in charge of the students taking entrance exams.\"",
+      "traduccion": "Me dijeron que estás a cargo de los estudiantes que van a presentar los exámenes de ingreso.\""
+    },
+    {
+      "linea": 572,
+      "columna": "text",
+      "id": "570",
+      "original": "\"Yeah.\"[lr]",
+      "traduccion": "\"Sí.\"[lr]"
+    },
+    {
+      "linea": 573,
+      "columna": "text",
+      "id": "571",
+      "original": "\"Wow, I can't believe what I'm hearing. What's Homurahara coming to, asking [font italic=true]you[font italic=false] to handle that!?[lr]",
+      "traduccion": "\"Vaya, no me lo puedo creer. ¡¿En qué está pensando Homurahara para encargárte[font italic=true]lo a ti[font italic=false]?![lr]"
+    },
+    {
+      "linea": 574,
+      "columna": "text",
+      "id": "572",
+      "original": "It's our alma mater, y'know. You should pay attention to more than just dinner.\"",
+      "traduccion": "Es la escuela donde estudiamos, ¿sabes? Deberías pensar en algo más que la cena.\""
+    },
+    {
+      "linea": 575,
+      "columna": "text",
+      "id": "573",
+      "original": "\"Could you [font italic=true]be[font italic=false] any more rude!?[cacheimage storage=藤02d腕c(近)][wvl][chgfg time=300 storage=藤02d腕c(近)][shock vmax=20 time=300 count=2] Otoko, you should stop slacking and get back to your own shop. [wvl][se storage=se251.wav][shock vmax=20 time=250 count=2]Aren't you supposed to be serving customers now?\"[shock vmax=20 time=250 count=2][lr]",
+      "traduccion": "\"¡¿Puedes ser [font italic=true]más[font italic=false] grosera?![cacheimage storage=藤02d腕c(近)][wvl][chgfg time=300 storage=藤02d腕c(近)][shock vmax=20 time=300 count=2] Otoko, deja de perder el tiempo y vuelve a tu negocio. [wvl][se storage=se251.wav][shock vmax=20 time=250 count=2]¿No deberías estar atendiendo clientes a estas horas?\"[shock vmax=20 time=250 count=2][lr]"
+    },
+    {
+      "linea": 576,
+      "columna": "text",
+      "id": "574",
+      "original": "\"Yeah, yeah. It's about time. I was going to leave anyway, since just talking to you is tiring me out.[lr]",
+      "traduccion": "\"Sí, sí. Ya casi es hora. De todos modos, pensaba irme. Solo hablar contigo me está cansando.[lr]"
+    },
+    {
+      "linea": 577,
+      "columna": "text",
+      "id": "575",
+      "original": "Also, don't call me Otoko in front of the others.\"[lr]",
+      "traduccion": "Y no me llames Otoko delante de los demás.\"[lr]"
+    },
+    {
+      "linea": 578,
+      "columna": "text",
+      "id": "576",
+      "original": "\"I'll walk you out. The stairs are dark at this time of night.\"",
+      "traduccion": "\"Te acompaño a la salida. A esta hora las escaleras están a oscuras.\""
+    },
+    {
+      "linea": 579,
+      "columna": "text",
+      "id": "577",
+      "original": "\"You honor me, brother monk.[lr]",
+      "traduccion": "\"Me honra, hermano monje.[lr]"
+    }
+  ]
+}

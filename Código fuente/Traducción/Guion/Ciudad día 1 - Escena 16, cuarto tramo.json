@@ -1,0 +1,259 @@
+{
+  "sha256_origen": "90b660980cef452931ee8843b52d2af63efa7328e7b15fc269a29c33e5361855",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/25i9em67k9sc67fl1ojv27rgv3.epk",
+  "entradas": [
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "12161",
+      "original": "\"Essential? Not important or precious?[lr]",
+      "traduccion": "\"¿Indispensable? ¿No importante o querida?[lr]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "12162",
+      "original": "Ahh... Are you hiding something from Sakura?\"",
+      "traduccion": "Ah... ¿Le estás ocultando algo a Sakura?\""
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "12163",
+      "original": "\"...What are you talking about?\"[lr]",
+      "traduccion": "\"...¿De qué hablas?\"[lr]"
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "12164",
+      "original": "How suspicious. She's outright suspicious.",
+      "traduccion": "Qué sospechosa. Sospechosa a todas luces."
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "12165",
+      "original": "\"No, Shirou, I...\"",
+      "traduccion": "\"No, Shirou, yo...\""
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "12167",
+      "original": "\"Are you snatching food!? Senpai!\"[lr]",
+      "traduccion": "\"¡¿Estás comiendo a escondidas?! ¡Senpai!\"[lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "12168",
+      "original": "\"Hrrk!!!\"",
+      "traduccion": "\"¡¡¡Ghj!!!\""
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "12170",
+      "original": "\"Y-You two, don't get so mad!\"[lr]",
+      "traduccion": "\"¡N-No se enfaden tanto!\"[lr]"
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "12171",
+      "original": "\"Fuji-nee, is that something you can say after devouring all that?[lr]",
+      "traduccion": "\"Fuji-nee, ¿cómo dices eso después de devorarlo todo?[lr]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "12172",
+      "original": "You should reflect on your actions.\"[lr]",
+      "traduccion": "Deberías pensar en lo que hiciste.\"[lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "12173",
+      "original": "\"Yes, you should've said so if you wanted snacks.[lr]",
+      "traduccion": "\"Sí, si querías algo para picar, solo tenías que decirlo.[lr]"
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "12174",
+      "original": "You should reflect on your actions.\"",
+      "traduccion": "Deberías pensar en lo que hiciste.\""
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "12175",
+      "original": "\"Well, I don't want to be that impersonal with Shirou's snacks, [wvl][move textoff=0 time=120 path=(-30,6,187)(-30,24,187)(-30,9,187)(-30,30,187)(-30,20,187) storage=藤02g腕a(近) accel=0]what I want is a dining table all to myself! Shirou's things are my things, booo!\"",
+      "traduccion": "\"Bueno, no quiero tener que andar con formalidades para comerme lo de Shirou. [wvl][move textoff=0 time=120 path=(-30,6,187)(-30,24,187)(-30,9,187)(-30,30,187)(-30,20,187) storage=藤02g腕a(近) accel=0]¡Lo que quiero es una mesa para mí sola! ¡Lo de Shirou es mío! ¡Buuu!\""
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "12177",
+      "original": "\"Still, how many times do I have to tell you [wvl][shock vmax=20 time=300 count=-4]that stealing is bad!?\"",
+      "traduccion": "\"¡¿Cuántas veces tengo que decirte [wvl][shock vmax=20 time=300 count=-4]que robar está mal?!\""
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "12178",
+      "original": "\"Eek!\"",
+      "traduccion": "\"¡Ay!\""
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "12179",
+      "original": "\"Man! Sakura is so scary.\"[lr]",
+      "traduccion": "\"¡Vaya! Sakura da mucho miedo.\"[lr]"
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "12180",
+      "original": "\"...Well, it is the special limited edition cake that Sakura reserved from Fleur that she had been looking forward to since a month prior... If someone had stolen it, even I would[line len=2]\"[lr]",
+      "traduccion": "\"...Bueno, era el pastel especial de edición limitada de Fleur que Sakura había reservado y llevaba un mes esperando... Si alguien se lo hubiera robado, hasta yo[line len=2]\"[lr]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "12181",
+      "original": "\"Sen[wvl][shock vmax=30 time=300 count=-4]pai! You are too soft on Ms. Fujimura! As someone who is in charge of housework, please do not mix business with private matters!\"[lr]",
+      "traduccion": "\"¡Sen[wvl][shock vmax=30 time=300 count=-4]pai! ¡Eres demasiado indulgente con la señorita Fujimura! ¡Como encargado de las tareas de la casa, no mezcles tus obligaciones con los asuntos personales!\"[lr]"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "12182",
+      "original": "\"Yes, you must be more serious, Fuji-nee.[lr]",
+      "traduccion": "\"Sí, Fuji-nee, tómate esto más en serio.[lr]"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "12183",
+      "original": "You should reflect on your actions. Sakura is seriously scary.\"",
+      "traduccion": "Deberías pensar en lo que hiciste. Sakura sí que da miedo.\""
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "12185",
+      "original": "\"How many times do I have to tell you that stealing food is bad!?\"[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][rf]",
+      "traduccion": "\"¡¿Cuántas veces tengo que decirte que está mal robar comida?!\"[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][rf]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "12187",
+      "original": "\"Heheheheh... Rider?[lr]",
+      "traduccion": "\"Je, je, je... ¿Rider?[lr]"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "12188",
+      "original": "You were secretly drinking Senpai's blood, weren't you?\"[lr]",
+      "traduccion": "Estabas bebiendo la sangre de Senpai a escondidas, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "12190",
+      "original": "\"Oh, did you think that I wouldn't notice if you stayed quiet?[lr]",
+      "traduccion": "\"Ah, ¿creíste que no me daría cuenta si te quedabas callada?[lr]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "12191",
+      "original": "Even if I can overlook Ms. Fujimura stealing some food, when it comes to you secretly drinking Senpai's blood... [cacheimage storage=黒衣桜05b(遠)][wvl][chgfg textoff=0 time=200 storage=黒衣桜05b(遠)]Heheheh.\"[lr]",
+      "traduccion": "Puedo pasar por alto que la señorita Fujimura robe algo de comida, pero cuando tú bebes la sangre de Senpai a escondidas... [cacheimage storage=黒衣桜05b(遠)][wvl][chgfg textoff=0 time=200 storage=黒衣桜05b(遠)]Je, je, je.\"[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "12193",
+      "original": "\"I need to punish you...don't I, Rider?\"[lr]",
+      "traduccion": "\"Tendré que castigarte... ¿verdad, Rider?\"[lr]"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "12196",
+      "original": "\"I said I'm reflecting, Sakura and Shirou!\"[lr]",
+      "traduccion": "\"¡Ya dije que estoy pensando en lo que hice, Sakura y Shirou!\"[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "12197",
+      "original": "\"C'mon, she said she's reflecting, Sakura.\"[lr]",
+      "traduccion": "\"Vamos, Sakura, ya dijo que está pensando en lo que hizo.\"[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "12198",
+      "original": "\"Yep. I ate it in the heat of the moment, but I didn't mean to eat it all. I'm reflecting on it.\"[lr]",
+      "traduccion": "\"Sí. Me lo comí por un impulso, pero no quería comérmelo todo. Estoy pensando en lo que hice.\"[lr]"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "12199",
+      "original": "\"Your clumsy comment that sounds like it's coming from a juvenile crime suspect is very much like you, but... Umm?\"",
+      "traduccion": "\"Suena a la torpe excusa de una menor sospechosa de un delito. Muy propio de ti, pero... ¿Mmm?\""
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "12200",
+      "original": "\"Understood! [wm canskip=0]I, Fujimura, am sorry for causing all you respectable people trouble. I shall properly apologize![lr]",
+      "traduccion": "\"¡Entendido! [wm canskip=0]Yo, Fujimura, lamento haberles causado molestias a todos ustedes, personas tan respetables. ¡Presentaré mis disculpas como corresponde![lr]"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "12201",
+      "original": "I won't be able to face my grandfather if you all think I'm a fellow that doesn't have the debt of gratitude for a night's lodging and a meal.\"",
+      "traduccion": "No podré mirar a mi abuelo a la cara si piensan que soy de las que olvidan que les dieron techo y comida.\""
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "12202",
+      "original": "\"Hrrk!\"",
+      "traduccion": "\"¡Ghj!\""
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "12203",
+      "original": "\"An apology huh... Stop getting more persimmons, our shelf is about to reach its limit.\"[lr]",
+      "traduccion": "\"¿Una disculpa, eh?... No traigas más caquis. Ya casi no nos queda espacio en el estante.\"[lr]"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "12204",
+      "original": "\"But, we must accept the will of Ms. Fujimura's apology, right, Senpai?\"[lr]",
+      "traduccion": "\"Pero debemos aceptar la buena voluntad de la señorita Fujimura al disculparse, ¿verdad, Senpai?\"[lr]"
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "12205",
+      "original": "\"...Well, that's true.\"",
+      "traduccion": "\"...Bueno, es cierto.\""
+    }
+  ]
+}

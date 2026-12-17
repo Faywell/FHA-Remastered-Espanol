@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "5b391eb70496739cc1224a70d38905ccda985c86bab28804e771337980992048",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/02urc2e6ku2kt4io7f9tj14f48.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "4256",
+      "original": "I absently look at the yard, and see that there's quite a lot of fallen leaves.[lr]",
+      "traduccion": "Miro el jardín distraído y veo que hay bastantes hojas caídas.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "4257",
+      "original": "I do have some time, so I'll clean up the yard a bit.[seloop storage=se513.wav][lr]",
+      "traduccion": "Como tengo algo de tiempo, voy a limpiar un poco el jardín.[seloop storage=se513.wav][lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "4258",
+      "original": "There's no wind today, so I make good time gathering up all the dead leaves.[lr]",
+      "traduccion": "Hoy no hay viento, así que avanzo rápido recogiendo todas las hojas secas.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "4259",
+      "original": "\"What are you doing, Shirou?\"",
+      "traduccion": "\"¿Qué estás haciendo, Shirou?\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "4260",
+      "original": "I turn to face the speaker. Saber is watching me. It looks like she just came from the front door of the house.[lr]",
+      "traduccion": "Me vuelvo hacia la voz. Saber me está mirando. Parece que acaba de salir por la entrada de la casa.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "4261",
+      "original": "\"Oh, Saber. I'm cleaning the yard, as you can see.\"[lr]",
+      "traduccion": "\"Ah, Saber. Estoy limpiando el jardín, como ves.\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "4262",
+      "original": "[chgfg time=300 storage=セイバー私服04e(遠) textoff=0]I show her the broom I'm holding.[lr]",
+      "traduccion": "[chgfg time=300 storage=セイバー私服04e(遠) textoff=0]Le enseño la escoba que tengo en la mano.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "4263",
+      "original": "Saber looks at my pile of leaves, then at the size of the yard, and sighs.",
+      "traduccion": "Saber mira mi montón de hojas, luego el tamaño del jardín, y suspira."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "4264",
+      "original": "\"It must be difficult on your own. Why haven't you asked anyone to help you?\"[lr]",
+      "traduccion": "\"Debe de ser difícil para una sola persona. ¿Por qué no le pediste ayuda a nadie?\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "4265",
+      "original": "\"Eh...? No real reason. I just thought I'd do it myself.\"",
+      "traduccion": "\"¿Eh?... Por nada en particular. Solo pensé en hacerlo yo.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "4266",
+      "original": "\"Shirou, two sets of hands work faster than one. It will reduce the burden on you. The rest of us live in this house, too, so you should have asked.\"[lr]",
+      "traduccion": "\"Shirou, entre dos se termina más rápido. También te quitas una carga de encima. Los demás también vivimos aquí. Deberías habernos pedido ayuda.\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "4267",
+      "original": "Exasperated, Saber grabs the broom from my hand.[lr]",
+      "traduccion": "Exasperada, Saber me quita la escoba de la mano.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "4268",
+      "original": "\"Well, sure, but[line len=2]\"",
+      "traduccion": "\"Bueno, claro, pero[line len=2]\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "4269",
+      "original": "\"Listen. It is not wrong to ask for help. If any of us are idle, then it's completely natural to ask us for help.\"[lr]",
+      "traduccion": "\"Escucha. No está mal pedir ayuda. Si alguno de nosotros está desocupado, es de lo más natural que le pidas una mano.\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "4270",
+      "original": "She pokes the tip of the broom shaft at my nose.",
+      "traduccion": "Me apunta a la nariz con la punta del palo de la escoba."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "4271",
+      "original": "\"Um, okay. I'll do my best.\"",
+      "traduccion": "\"Eh, de acuerdo. Lo intentaré.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "4272",
+      "original": "\"...Hrm. Very well. Now you know what to do in the future.[wait canskip=false time=300][wvs][seloop storage=se513.wav][clfg time=300 rule=シャッター左から storage=セイバー私服02c(中) textoff=0]\"[lr]",
+      "traduccion": "\"...Mmm. Muy bien. Ya sabes qué hacer la próxima vez.[wait canskip=false time=300][wvs][seloop storage=se513.wav][clfg time=300 rule=シャッター左から storage=セイバー私服02c(中) textoff=0]\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "4273",
+      "original": "Saber helps me clean the rest of the yard.",
+      "traduccion": "Saber me ayuda a limpiar el resto del jardín."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "4274",
+      "original": "...She's a hard worker.[lr]",
+      "traduccion": "...Es muy trabajadora.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "4275",
+      "original": "I was only going to do a light cleaning, [sestop time=1000 nowait=true]but while we're at it, we pull out the cart and load all of the dead leaves into it.[lr]",
+      "traduccion": "Solo pensaba limpiar por encima, [sestop time=1000 nowait=true]pero, ya que estamos en ello, sacamos la carretilla y cargamos todas las hojas secas.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "4276",
+      "original": "By the time we've finished one round of the yard, the cart is completely full.",
+      "traduccion": "Para cuando terminamos de recorrer el jardín, la carretilla está llena hasta arriba."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "4277",
+      "original": "\"Shirou, what are you going to do with these leaves?\"[lr]",
+      "traduccion": "\"Shirou, ¿qué vas a hacer con estas hojas?\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "4278",
+      "original": "\"Normally, I'd put them out for collection with the other burnable trash.\"[lr]",
+      "traduccion": "\"Normalmente, las sacaría con el resto de la basura combustible para que se las lleven.\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "4279",
+      "original": "[chgfg time=300 storage=セイバー私服04e(中) textoff=0]But we have a lot of them today, so there's something I want to try.",
+      "traduccion": "[chgfg time=300 storage=セイバー私服04e(中) textoff=0]Pero hoy hay muchas, así que quiero probar algo."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "4280",
+      "original": "\"You intend to do something different this time?\"[lr]",
+      "traduccion": "\"¿Esta vez piensas hacer algo diferente?\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "4281",
+      "original": "\"Yeah. I'm thinking we could build a bonfire while we have the time.\"[lr]",
+      "traduccion": "\"Sí. Ya que tenemos tiempo, podríamos hacer una fogata.\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "4282",
+      "original": "\"A bonfire?\"[lr]",
+      "traduccion": "\"¿Una fogata?\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "4283",
+      "original": "\"Yep. We may as well take advantage of it.[lr]",
+      "traduccion": "\"Sí. Así la aprovechamos.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "4284",
+      "original": "And I've got these today.\"[lr]",
+      "traduccion": "Y hoy tengo esto.\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "4285",
+      "original": "I show her the bag I brought from the kitchen.",
+      "traduccion": "Le enseño la bolsa que traje de la cocina."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "4286",
+      "original": "\"Hm? What are those...?\"[lr]",
+      "traduccion": "\"¿Mmm? ¿Qué es eso...?\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "4287",
+      "original": "\"Sweet potatoes. It's a tradition in this country to roast them over a bonfire.\"[lr]",
+      "traduccion": "\"Batatas. En este país es tradición asarlas en una fogata.\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "4288",
+      "original": "\"A tradition?\"[lr]",
+      "traduccion": "\"¿Una tradición?\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "4289",
+      "original": "That might be overstating it, but it is a thing we do.",
+      "traduccion": "Quizá sea exagerar un poco, pero es algo que hacemos."
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "4290",
+      "original": "[chgfg time=300 storage=セイバー私服01a(中) textoff=0]After wrapping the potatoes in aluminum foil, I build a fire using the dead leaves.[lr]",
+      "traduccion": "[chgfg time=300 storage=セイバー私服01a(中) textoff=0]Después de envolver las batatas en papel de aluminio, enciendo una fogata con las hojas secas.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "4291",
+      "original": "The leaves are dry since it hasn't rained recently, and the fire roars to life quickly.",
+      "traduccion": "No ha llovido en los últimos días, así que las hojas están secas y las llamas prenden enseguida."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "4292",
+      "original": "\"You seem experienced at this. Do you do it often?\"[lr]",
+      "traduccion": "\"Pareces tener práctica. ¿Lo haces a menudo?\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "4293",
+      "original": "\"Nah. Maybe once or twice a year.\"",
+      "traduccion": "\"No. Quizá una o dos veces al año.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "4294",
+      "original": "[chgfg time=300 storage=セイバー私服01b(中) textoff=0]I listen to the fire crackle. Next to me, Saber looks even more at ease than usual.",
+      "traduccion": "[chgfg time=300 storage=セイバー私服01b(中) textoff=0]Escucho el crepitar del fuego. A mi lado, Saber se ve aún más tranquila que de costumbre."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "4295",
+      "original": "\"...This takes me back.\"[lr]",
+      "traduccion": "\"...Esto me trae recuerdos.\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "4296",
+      "original": "\"The fire?\"",
+      "traduccion": "\"¿El fuego?\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "4297",
+      "original": "\"Yes. Fire has always been indispensable for keeping warm, cooking, or illumination.[lr]",
+      "traduccion": "\"Sí. El fuego siempre fue indispensable para calentarse, cocinar o alumbrarse.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "4298",
+      "original": "It's no longer something I see often in these times, so seeing it reminds me of the past.\"",
+      "traduccion": "Ya no lo veo a menudo en estos tiempos. Por eso me recuerda al pasado.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "4299",
+      "original": "[chgfg time=300 storage=セイバー私服06a腕b(中) textoff=0]...I see. Energy sources like electricity and natural gas only became universal in the last century or so. There's only one Servant around that would have been familiar with them during his lifetime.",
+      "traduccion": "[chgfg time=300 storage=セイバー私服06a腕b(中) textoff=0]...Ya veo. Fuentes de energía como la electricidad y el gas natural solo se generalizaron en el último siglo, más o menos. De los Servants que hay aquí, solo uno debió de conocerlas en vida."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "4300",
+      "original": "\"It's a relaxing sight.\"[lr]",
+      "traduccion": "\"Es una vista que da paz.\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "4301",
+      "original": "[chgfg time=300 storage=セイバー私服01b(中) textoff=0]I wonder what Saber sees beyond the flames.[lr]",
+      "traduccion": "[chgfg time=300 storage=セイバー私服01b(中) textoff=0]Me pregunto qué ve Saber más allá de las llamas.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "4302",
+      "original": "Fire doesn't bring up good memories for me, so I can't share her nostalgia.",
+      "traduccion": "El fuego no me trae buenos recuerdos, así que no puedo compartir su nostalgia."
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "4303",
+      "original": "The bonfire dies once most of the dead leaves are exhausted.[lr]",
+      "traduccion": "La fogata se apaga cuando se consume casi toda la hojarasca.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "4304",
+      "original": "Taking care not to scatter the black ashes, I remove the roasted potatoes with a fire poker.[lr]",
+      "traduccion": "Con cuidado de no esparcir las cenizas negras, saco las batatas asadas con un atizador.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "4305",
+      "original": "\"Okay. That should be plenty.\"[lr]",
+      "traduccion": "\"Bien. Con eso basta.\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "4306",
+      "original": "Wearing mittens, I dust off the soot and wrap them in newspaper.[lr]",
+      "traduccion": "Con las manoplas puestas, les quito el hollín y las envuelvo en papel de periódico.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "4307",
+      "original": "I haven't broken them open yet, but they already smell good.",
+      "traduccion": "Todavía no las he partido, pero ya huelen bien."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "4308",
+      "original": "\"Here, Saber. They're hot, so be careful.\"[lr]",
+      "traduccion": "\"Toma, Saber. Están calientes, así que ten cuidado.\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "4309",
+      "original": "[chgfg time=300 storage=セイバー私服05d(中) textoff=0]I hand the first sweet potato to Saber, and start to dig out the rest from the ashes.",
+      "traduccion": "[chgfg time=300 storage=セイバー私服05d(中) textoff=0]Le doy a Saber la primera batata y empiezo a sacar las demás de las cenizas."
+    }
+  ]
+}

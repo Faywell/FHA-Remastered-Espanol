@@ -1,0 +1,378 @@
+{
+  "sha256_origen": "f2a5c423408e25bd00f43b2bc2360858377f6a104360b41f5c32fd96b3a9648e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4bqknamuqgjuemcmg48aac4d6s.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "7138",
+      "original": "Ryudou Temple is the symbol of Fuyuki's mountain.[lr]",
+      "traduccion": "El templo Ryudou es el símbolo de la montaña de Fuyuki.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "7139",
+      "original": "It's also a famous temple, apparently. Once, I asked Issei about its origins, and he showed me a list of confusing kanji names that sent my head spinning.[lr]",
+      "traduccion": "Por lo visto, también es un templo famoso. Una vez le pregunté a Issei por sus orígenes y me mostró una lista de nombres escritos en kanji tan enredados que me mareé.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "7140",
+      "original": "...Not that normal city residents care. To them, it's just a place they visit to pray on holidays or when their daily troubles could use a little spiritual help.[lr]",
+      "traduccion": "...A la gente de la ciudad eso le da igual. Para ellos, solo es un sitio donde rezar en las fiestas o buscar un poco de ayuda espiritual para las preocupaciones de todos los días.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "7141",
+      "original": "And today, I've run into one such worshipper.",
+      "traduccion": "Y hoy me he cruzado con una de esas personas."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "7142",
+      "original": "\"Hey, Fuji-nee. Are you here to hang out?\"[lr]",
+      "traduccion": "\"Hola, Fuji-nee. ¿Viniste a pasar el rato?\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "7143",
+      "original": "\"Mrgh. What exactly is fun about climbing those stone stairs?\"[lr]",
+      "traduccion": "\"Mmm. ¿Qué tiene de divertido subir esos escalones de piedra?\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "7144",
+      "original": "It's a long way up from the base of the mountain, that's for sure.[lr]",
+      "traduccion": "Desde el pie de la montaña hasta aquí hay un buen trecho, eso seguro.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "7145",
+      "original": "[clfg textoff=0 rule=シャッター左から pos=all time=300]The fact that she made it all the way without getting out of breath speaks a lot to Fuji-nee's fitness.",
+      "traduccion": "[clfg textoff=0 rule=シャッター左から pos=all time=300]Que Fuji-nee haya llegado hasta arriba sin quedarse sin aire dice mucho de lo bien que está en forma."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "7146",
+      "original": "\"Y'know, Shirou, I bet you could bunny-hop up those stairs, no sweat.\"[lr]",
+      "traduccion": "\"Shirou, seguro que tú podrías subir esas escaleras a saltitos sin siquiera sudar.\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "7147",
+      "original": "\"My knees would give out way before that.\"[lr]",
+      "traduccion": "\"Las rodillas me fallarían mucho antes.\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "7148",
+      "original": "\"Huh? Don't kids these days work out by carrying tires around and wearing iron sandals?\"[lr]",
+      "traduccion": "\"¿Eh? ¿Los jóvenes de hoy no se entrenan cargando neumáticos y usando sandalias de hierro?\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "7149",
+      "original": "Who the heck owns iron sandals? Er, I guess the Fujimura Group might.[lr]",
+      "traduccion": "¿Quién demonios tiene sandalias de hierro? Eh, supongo que el grupo Fujimura podría tenerlas.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "7150",
+      "original": "I can imagine Grandpa Raiga lording himself over the place in a pair of high sandals with a single tooth.",
+      "traduccion": "Me imagino al abuelo Raiga pavoneándose por ahí con unas sandalias altas de un solo diente."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "7151",
+      "original": "\"What are you doing here, Shirou? I'll get worried if you tell me you're here to pray at your age.[l][say storage=ryu0302_tig_0031 name=藤ねえ]",
+      "traduccion": "\"¿Qué haces aquí, Shirou? Voy a preocuparme si dices que viniste a rezar a tu edad.[l][say storage=ryu0302_tig_0031 name=藤ねえ]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "7152",
+      "original": "[chgfg storage=藤10a(中) time=300 textoff=0] When did I raise such a gloomy child?\"[lr]",
+      "traduccion": "[chgfg storage=藤10a(中) time=300 textoff=0] ¿Cuándo crié a un niño tan sombrío?\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "7153",
+      "original": "\"Relax. No kid would ever turn out that dull under your parenting.\"[lr]",
+      "traduccion": "\"Tranquila. Con tu manera de criar, ningún niño saldría tan aburrido.\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "7154",
+      "original": "\"I know, right? Okay, time to go through the motions!\"[lr]",
+      "traduccion": "\"¿Verdad que no? Bien, ¡vamos a cumplir con el ritual!\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "7155",
+      "original": "We cross the threshold together and ritually wash our hands.",
+      "traduccion": "Cruzamos juntos el umbral y nos lavamos las manos como dicta el ritual."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "7156",
+      "original": "[clfg textoff=0 rule=シャッター左から pos=all time=300]It's been a long time since Fuji-nee and I visited a temple together.[lr]",
+      "traduccion": "[clfg textoff=0 rule=シャッター左から pos=all time=300]Hacía mucho tiempo que Fuji-nee y yo no visitábamos juntos un templo.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "7157",
+      "original": "Since the new year, I think.[lr]",
+      "traduccion": "Desde Año Nuevo, creo.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "7158",
+      "original": "She likes to wear a...tasteful long-sleeved kimono for the occasion, but that's a story for another time.",
+      "traduccion": "Para la ocasión le gusta usar un kimono de mangas largas muy... elegante, pero esa historia quedará para otro día."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "7159",
+      "original": "\"Oh. Got any change?\"[lr]",
+      "traduccion": "\"Ah. ¿Tienes monedas?\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "7160",
+      "original": "\"...I-it just so happens that I have five yen.\"[lr]",
+      "traduccion": "\"...D-da la casualidad de que tengo cinco yenes.\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "7161",
+      "original": "\"Please don't say you only have five hundred otherwise.\"[lr]",
+      "traduccion": "\"Por favor, no digas que la única otra moneda que tienes es de quinientos.\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "7162",
+      "original": "\"F-f-fifty yen!\"[lr]",
+      "traduccion": "\"¡C-c-cincuenta yenes!\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "7163",
+      "original": "We mourn the loss of ten times the currency we expected to pay.[lr]",
+      "traduccion": "Lamentamos tener que desprendernos de diez veces lo que pensábamos ofrecer.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "7164",
+      "original": "At least it isn't as appalling as having to shell out paper bills.[lr]",
+      "traduccion": "Al menos no es tan terrible como tener que sacar billetes.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "7165",
+      "original": "Faith is what really counts...or so I hope.",
+      "traduccion": "Lo que importa es la fe... o eso espero."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "7166",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "7167",
+      "original": "Now, what to pray for?[lr]",
+      "traduccion": "Bien, ¿qué pido?[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "7168",
+      "original": "A safe home? A safe commute? Good grades at school?[lr]",
+      "traduccion": "¿Seguridad en casa? ¿Que no me pase nada de camino a la escuela? ¿Buenas notas?[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "7169",
+      "original": "I glance at Fuji-nee to see what she's doing.",
+      "traduccion": "Miro de reojo a Fuji-nee para ver qué hace."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "7170",
+      "original": "\"Please let Shirou grow up big and strong...\"[lr]",
+      "traduccion": "\"Por favor, que Shirou crezca sano y fuerte...\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "7171",
+      "original": "...Oh no, that's heavy.[lr]",
+      "traduccion": "...Ay, eso pesa.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "7172",
+      "original": "Has she been that worried about me?",
+      "traduccion": "¿Tanto le preocupo?"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "7173",
+      "original": "\"...Also, let me find a wonderful boyfriend.\"[lr]",
+      "traduccion": "\"...Y que encuentre un novio maravilloso.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "7174",
+      "original": "Ah... Just as I was praying for her to have a safe and healthy life.[lr]",
+      "traduccion": "Ah... Justo cuando yo rezaba para que ella tuviera una vida tranquila y saludable.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "7175",
+      "original": "That's such a cliché wish, Fuji-nee.",
+      "traduccion": "Qué deseo tan típico, Fuji-nee."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "7176",
+      "original": "\"...Also, save the Siberian tiger from extinction... [cacheimage storage=藤10b(近)][wvl][chgfg time=300 storage=藤10b(近) textoff=0]And the Bengal tiger, too.\"[lr]",
+      "traduccion": "\"...Y que el tigre siberiano se salve de la extinción... [cacheimage storage=藤10b(近)][wvl][chgfg time=300 storage=藤10b(近) textoff=0]Y el de Bengala también.\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "7177",
+      "original": "Now she's praying for the tigers... [l][chgfg time=300 storage=藤08f(近) textoff=0]I have mixed feelings about my well-meaning wishes being comically lumped in with hers.",
+      "traduccion": "Ahora reza por los tigres... [l][chgfg time=300 storage=藤08f(近) textoff=0]No sé qué pensar de que mis deseos bienintencionados terminen en el mismo saco que los suyos."
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "7178",
+      "original": "\"What'd you wish for, Shirou?\"[lr]",
+      "traduccion": "\"¿Qué pediste, Shirou?\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "7179",
+      "original": "\"...World peace.\"[lr]",
+      "traduccion": "\"...La paz mundial.\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "7180",
+      "original": "\"You say that every time. [cacheimage storage=藤06b(近)][wvl][chgfg storage=藤06b(近) time=300 textoff=0]Why don't you ask for a girl, for once?\"[lr]",
+      "traduccion": "\"Siempre dices lo mismo. [cacheimage storage=藤06b(近)][wvl][chgfg storage=藤06b(近) time=300 textoff=0]¿Por qué no pides una novia, por una vez?\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "7181",
+      "original": "That would be a bother. Not for me, but the mountain deity. [l]It isn't a god of marriage, to begin with.",
+      "traduccion": "Eso sería un problema. Para mí no. Para la deidad de la montaña. [l]Para empezar, no es una deidad del matrimonio."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "7182",
+      "original": "[rep fliplr=0 tops=56,, storages=一成私服01a(遠),一成兄01a(遠),藤08d(近) time=300 flipud=0 lefts=110,, poss=,110,c bg=o境内(秋)-(昼) indexes=1000,2000,3000 opacities=0,0,255]Besides...who would I wish to be in a relationship with?[lr]",
+      "traduccion": "[rep fliplr=0 tops=56,, storages=一成私服01a(遠),一成兄01a(遠),藤08d(近) time=300 flipud=0 lefts=110,, poss=,110,c bg=o境内(秋)-(昼) indexes=1000,2000,3000 opacities=0,0,255]Además... ¿con quién pediría estar?[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "7183",
+      "original": "Just as my thoughts begin to wander, a familiar voice breaks through my reverie.",
+      "traduccion": "Justo cuando empiezo a divagar, una voz conocida interrumpe mis pensamientos."
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "7184",
+      "original": "\"Well, if it isn't Shirou and Fujimura the Third.[lr]",
+      "traduccion": "\"Vaya, pero si son Shirou y Fujimura la Tercera.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "7185",
+      "original": "Morning to you both. It sure is a nice day today.\"[lr]",
+      "traduccion": "Buenos días a los dos. Qué buen día hace hoy.\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "7186",
+      "original": "\"Good morning, Ms. Fujimura.[lr]",
+      "traduccion": "\"Buenos días, señorita Fujimura.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "7187",
+      "original": "Morning, Emiya.\"",
+      "traduccion": "Buenos días, Emiya.\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "7188",
+      "original": "Issei and his older brother Reikan emerge from the temple.[lr]",
+      "traduccion": "Issei y su hermano mayor, Reikan, salen del templo.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "7189",
+      "original": "Fuji-nee was making so much noise that they probably came to see what the commotion was about.",
+      "traduccion": "Fuji-nee hacía tanto ruido que seguro vinieron a ver de dónde salía el alboroto."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "7190",
+      "original": "\"Hello. Good morning.\"[lr]",
+      "traduccion": "\"Hola. Buenos días.\"[lr]"
+    }
+  ]
+}

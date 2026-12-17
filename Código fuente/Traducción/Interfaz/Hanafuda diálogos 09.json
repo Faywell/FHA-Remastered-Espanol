@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5361,
+      "columna": "string",
+      "id": "324875",
+      "original": "おら、かかってきな",
+      "traduccion": "Vamos, ven por mí."
+    },
+    {
+      "linea": 5362,
+      "columna": "string",
+      "id": "324876",
+      "original": "いいねぇ、背水のなんとやらだ！",
+      "traduccion": "¡Eso me gusta! ¡Un combate contra las cuerdas, o como sea!"
+    },
+    {
+      "linea": 5363,
+      "columna": "string",
+      "id": "324877",
+      "original": "ああ。行くよ、綾香",
+      "traduccion": "Sí. Vamos, Ayaka."
+    },
+    {
+      "linea": 5364,
+      "columna": "string",
+      "id": "324878",
+      "original": "準備はいいか、ランサー？",
+      "traduccion": "¿Estás listo, Lancer?"
+    },
+    {
+      "linea": 5365,
+      "columna": "string",
+      "id": "324879",
+      "original": "仕掛けるぞ、アーチャー",
+      "traduccion": "Vamos a atacar, Archer."
+    },
+    {
+      "linea": 5366,
+      "columna": "string",
+      "id": "324880",
+      "original": "任せて！",
+      "traduccion": "¡Déjamelo a mí!"
+    },
+    {
+      "linea": 5367,
+      "columna": "string",
+      "id": "324881",
+      "original": "どうかな？",
+      "traduccion": "¿Qué te parece?"
+    },
+    {
+      "linea": 5368,
+      "columna": "string",
+      "id": "324882",
+      "original": "これで安心だね",
+      "traduccion": "Ya podemos estar tranquilos."
+    },
+    {
+      "linea": 5369,
+      "columna": "string",
+      "id": "324883",
+      "original": "うん、まとめておこう",
+      "traduccion": "Sí, mejor las junto."
+    },
+    {
+      "linea": 5370,
+      "columna": "string",
+      "id": "324884",
+      "original": "こういうのはどうかな？",
+      "traduccion": "¿Qué tal algo así?"
+    },
+    {
+      "linea": 5371,
+      "columna": "string",
+      "id": "324885",
+      "original": "いただくよ",
+      "traduccion": "Me la llevo."
+    },
+    {
+      "linea": 5372,
+      "columna": "string",
+      "id": "324886",
+      "original": "隙は見せない",
+      "traduccion": "No dejaré ninguna abertura."
+    },
+    {
+      "linea": 5373,
+      "columna": "string",
+      "id": "324887",
+      "original": "いい調子だね、綾香",
+      "traduccion": "Vamos bien, Ayaka."
+    },
+    {
+      "linea": 5374,
+      "columna": "string",
+      "id": "324888",
+      "original": "おや、かすりもしないか",
+      "traduccion": "Vaya, ni por asomo."
+    },
+    {
+      "linea": 5375,
+      "columna": "string",
+      "id": "324889",
+      "original": "ごめん、綾香！",
+      "traduccion": "¡Perdón, Ayaka!"
+    },
+    {
+      "linea": 5376,
+      "columna": "string",
+      "id": "324890",
+      "original": "まずいな、攻めてくるぞ",
+      "traduccion": "Esto va mal. Van a atacar."
+    },
+    {
+      "linea": 5377,
+      "columna": "string",
+      "id": "324891",
+      "original": "綾香、深呼吸。なに、ここからだ",
+      "traduccion": "Ayaka, respira hondo. Tranquila, esto apenas empieza."
+    },
+    {
+      "linea": 5378,
+      "columna": "string",
+      "id": "324892",
+      "original": "……今回はたまたまだ。なぜ君がえばる？",
+      "traduccion": "...Esta vez fue casualidad. ¿Por qué presumes tú?"
+    },
+    {
+      "linea": 5379,
+      "columna": "string",
+      "id": "324893",
+      "original": "ある意味、平和的だね",
+      "traduccion": "En cierto sentido, es una solución pacífica."
+    },
+    {
+      "linea": 5380,
+      "columna": "string",
+      "id": "324894",
+      "original": "やったな綾香、ハイタッチだ！",
+      "traduccion": "¡Lo lograste, Ayaka! ¡Choca esos cinco!"
+    },
+    {
+      "linea": 5381,
+      "columna": "string",
+      "id": "324895",
+      "original": "合わせるぞ、ランサー！",
+      "traduccion": "¡Te sigo, Lancer!"
+    },
+    {
+      "linea": 5382,
+      "columna": "string",
+      "id": "324896",
+      "original": "それ、いただくよ",
+      "traduccion": "Esa me la llevo."
+    },
+    {
+      "linea": 5383,
+      "columna": "string",
+      "id": "324897",
+      "original": "任せろ！",
+      "traduccion": "¡Déjamelo a mí!"
+    },
+    {
+      "linea": 5384,
+      "columna": "string",
+      "id": "324898",
+      "original": "先を越されたね",
+      "traduccion": "Se nos adelantaron."
+    },
+    {
+      "linea": 5385,
+      "columna": "string",
+      "id": "324899",
+      "original": "狙われていたか……",
+      "traduccion": "Así que nos tenían en la mira..."
+    },
+    {
+      "linea": 5386,
+      "columna": "string",
+      "id": "324900",
+      "original": "あ、ちょっと待った！",
+      "traduccion": "¡Ah, espera un momento!"
+    },
+    {
+      "linea": 5387,
+      "columna": "string",
+      "id": "324901",
+      "original": "うん、ちょっと怖いな",
+      "traduccion": "Sí, da un poco de miedo."
+    },
+    {
+      "linea": 5388,
+      "columna": "string",
+      "id": "324902",
+      "original": "はい、落ち着いて綾香",
+      "traduccion": "Bien, tranquila, Ayaka."
+    },
+    {
+      "linea": 5389,
+      "columna": "string",
+      "id": "324903",
+      "original": "ようやくお出ましか",
+      "traduccion": "Conque al fin apareces."
+    },
+    {
+      "linea": 5390,
+      "columna": "string",
+      "id": "324904",
+      "original": "こちらこそ。いい指揮だった、マスター",
+      "traduccion": "Gracias a ti. Buenas órdenes, Master."
+    },
+    {
+      "linea": 5391,
+      "columna": "string",
+      "id": "324905",
+      "original": "このまま押しきるよ、綾香",
+      "traduccion": "Sigamos presionando hasta el final, Ayaka."
+    },
+    {
+      "linea": 5392,
+      "columna": "string",
+      "id": "324906",
+      "original": "なに、かすり傷さ",
+      "traduccion": "Bah, solo es un rasguño."
+    },
+    {
+      "linea": 5393,
+      "columna": "string",
+      "id": "324907",
+      "original": "息つく間もない、だね",
+      "traduccion": "No nos dejan ni respirar, ¿eh?"
+    },
+    {
+      "linea": 5394,
+      "columna": "string",
+      "id": "324908",
+      "original": "綾香、下がって！",
+      "traduccion": "¡Ayaka, retrocede!"
+    },
+    {
+      "linea": 5395,
+      "columna": "string",
+      "id": "324909",
+      "original": "続けていくぞ",
+      "traduccion": "Sigamos adelante."
+    },
+    {
+      "linea": 5396,
+      "columna": "string",
+      "id": "324910",
+      "original": "エクス、カリバーーー！",
+      "traduccion": "¡Ex... calibur!"
+    },
+    {
+      "linea": 5397,
+      "columna": "string",
+      "id": "324911",
+      "original": "紅茶の時間かな？",
+      "traduccion": "¿Ya será la hora del té?"
+    },
+    {
+      "linea": 5398,
+      "columna": "string",
+      "id": "324912",
+      "original": "ごゆっくりどうぞ",
+      "traduccion": "Tómate tu tiempo."
+    },
+    {
+      "linea": 5399,
+      "columna": "string",
+      "id": "324913",
+      "original": "安心して、きっちりやっておいたよ",
+      "traduccion": "Tranquila, ya me aseguré de hacerlo bien."
+    },
+    {
+      "linea": 5400,
+      "columna": "string",
+      "id": "324914",
+      "original": "いいのかい？　後がないよ？",
+      "traduccion": "¿Estás seguro? Ya no hay marcha atrás."
+    },
+    {
+      "linea": 5401,
+      "columna": "string",
+      "id": "324915",
+      "original": "まだまだ",
+      "traduccion": "Todavía no."
+    },
+    {
+      "linea": 5402,
+      "columna": "string",
+      "id": "324916",
+      "original": "ふむ、それではいくぞ坊主！",
+      "traduccion": "Mmm, ¡entonces vamos, muchacho!"
+    },
+    {
+      "linea": 5403,
+      "columna": "string",
+      "id": "324917",
+      "original": "ははははは！　こういう文化的な戦いも悪くはない！",
+      "traduccion": "¡Ja, ja, ja, ja! ¡Esta clase de combate cultural tampoco está mal!"
+    },
+    {
+      "linea": 5404,
+      "columna": "string",
+      "id": "324918",
+      "original": "さあ、出陣だ！　銅鑼を打ち鳴らせ！",
+      "traduccion": "¡A la batalla! ¡Que suenen los gongs!"
+    },
+    {
+      "linea": 5405,
+      "columna": "string",
+      "id": "324919",
+      "original": "勝負だ。では坊主、札を並べよ",
+      "traduccion": "Luchemos. Anda, muchacho, pon las cartas."
+    },
+    {
+      "linea": 5406,
+      "columna": "string",
+      "id": "324920",
+      "original": "征服王イスカンダル、参る！",
+      "traduccion": "¡Iskandar, Rey de Conquistadores, se presenta!"
+    },
+    {
+      "linea": 5407,
+      "columna": "string",
+      "id": "324921",
+      "original": "ほほう、来よったか",
+      "traduccion": "Vaya, conque ahí viene."
+    },
+    {
+      "linea": 5408,
+      "columna": "string",
+      "id": "324922",
+      "original": "うむ、大義である！",
+      "traduccion": "¡Sí, buen trabajo!"
+    },
+    {
+      "linea": 5409,
+      "columna": "string",
+      "id": "324923",
+      "original": "まとめるぞ",
+      "traduccion": "Voy a juntar estas cartas."
+    },
+    {
+      "linea": 5410,
+      "columna": "string",
+      "id": "324924",
+      "original": "略奪させてもらおうか！",
+      "traduccion": "¡Con su permiso, voy a saquearlos!"
+    },
+    {
+      "linea": 5411,
+      "columna": "string",
+      "id": "324925",
+      "original": "うむ！",
+      "traduccion": "¡Sí!"
+    },
+    {
+      "linea": 5412,
+      "columna": "string",
+      "id": "324926",
+      "original": "ふははは、これぞ王の運よ！",
+      "traduccion": "¡Ja, ja, ja! ¡Esto sí es la suerte de un rey!"
+    },
+    {
+      "linea": 5413,
+      "columna": "string",
+      "id": "324927",
+      "original": "いいではないか！",
+      "traduccion": "¡Nada mal!"
+    },
+    {
+      "linea": 5414,
+      "columna": "string",
+      "id": "324928",
+      "original": "ぬぅ……！",
+      "traduccion": "¡Grr...!"
+    }
+  ]
+}

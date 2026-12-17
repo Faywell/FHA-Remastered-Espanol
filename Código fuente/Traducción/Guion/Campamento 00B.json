@@ -1,0 +1,532 @@
+{
+  "sha256_origen": "37418721d7541c293d59575d6be68325d2540453978837abd8fa62803fc45382",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2n9mnjcc2ivubn8att4mp8ed0u.epk",
+  "entradas": [
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "68",
+      "original": "\"...Hm. Someone should help you carry things. I'll let Reikan know that I'll be late.\"",
+      "traduccion": "\"...Mmm. Alguien debería ayudarte a cargar las cosas. Le diré a Reikan que llegaré tarde\"."
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "69",
+      "original": "\"Y-yes. I'll get ready right away!\"[lr]",
+      "traduccion": "\"S-sí. ¡Me prepararé enseguida!\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "70",
+      "original": "Mr. Kuzuki nods, and Caster cheerfully trots off to their room.",
+      "traduccion": "El profesor Kuzuki asiente y Caster se aleja al trote, muy contenta, hacia su habitación."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "71",
+      "original": "\"Until later, then. I'm sure we'll be seeing more of each other.\"[lr]",
+      "traduccion": "\"Hasta luego, entonces. Seguro que nos veremos más\".[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "72",
+      "original": "I bow and see him off.[lr]",
+      "traduccion": "Me inclino y lo despido.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "73",
+      "original": "He's as stiff as ever, whether in the workplace or at home.[lr]",
+      "traduccion": "Es tan rígido como siempre, en el trabajo o en su casa.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "74",
+      "original": "And Caster's newlywed act is as forced as ever.",
+      "traduccion": "Y Caster sigue igual de forzada en su papel de recién casada."
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "75",
+      "original": "\"Morning. Sorry I'm late.\"[lr]",
+      "traduccion": "\"Buenos días. Perdón por llegar tarde\".[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "76",
+      "original": "\"Oh, Emiya. Morning[line len=2]ngh.\"[lr]",
+      "traduccion": "\"Ah, Emiya. Buenos días[line len=2]uf\".[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "77",
+      "original": "\"Hm. You're late, Emiya.\"[lr]",
+      "traduccion": "\"Mmm. Llegas tarde, Emiya\".[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "78",
+      "original": "\"Good morning, Senpai.\"",
+      "traduccion": "\"Buenos días, Senpai\"."
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "79",
+      "original": "\"...Um, what are you doing?\"[lr]",
+      "traduccion": "\"...Eh, ¿qué estás haciendo?\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "80",
+      "original": "Mitsuzuri is spread-eagle on the floor in the middle of the room.",
+      "traduccion": "Mitsuzuri está tumbada en el suelo, en mitad de la sala, con los brazos y las piernas abiertos."
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "81",
+      "original": "\"...Having fun so early in the morning, Mitsuzuri?\"[lr]",
+      "traduccion": "\"...¿Ya divirtiéndote tan temprano, Mitsuzuri?\"[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "82",
+      "original": "\"Yeah. Rich temples sure are something else.[lr]",
+      "traduccion": "\"Sí. Los templos ricos son otra cosa.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "83",
+      "original": "You see this tatami flooring? It's all freshly cut. Any real Japanese person would want to roll on them.[lr]",
+      "traduccion": "¿Ves este tatami? La hierba está recién cortada. A cualquier japonés de verdad le darían ganas de revolcarse aquí.[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "84",
+      "original": "Must be nice. I bet Ryudou did this yesterday.\"[lr]",
+      "traduccion": "Qué gusto. Seguro que Ryudou lo preparó ayer\".[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "85",
+      "original": "\"As if! I am not a zoo panda!\"",
+      "traduccion": "\"¡Ya quisieras! ¡No soy un panda de zoológico!\""
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "86",
+      "original": "\"Sure, okay. We'll just enjoy this without you.[lr]",
+      "traduccion": "\"Sí, claro. Entonces lo disfrutaremos sin ti.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "87",
+      "original": "C'mon, Matou, join me! It feels really good!\"[wm canskip=0][lr]",
+      "traduccion": "¡Vamos, Matou, acompáñame! ¡Se siente genial!\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "88",
+      "original": "\"I-I think I'm okay... Mitsuzuri-senpai, this is a temple, you know...\"",
+      "traduccion": "\"Y-yo estoy bien así... Mitsuzuri-senpai, recuerda que esto es un templo...\"."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "89",
+      "original": "\"Mmm, the aroma of fresh-cut grass![wvs][shock vmax=15 time=800 count=4][se storage=se040.wav][lr]",
+      "traduccion": "\"¡Mmm, el aroma de la hierba recién cortada![wvs][shock vmax=15 time=800 count=4][se storage=se040.wav][lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "90",
+      "original": "I claim this banquet hall in the name of the kyudo club!\"[lr]",
+      "traduccion": "¡Reclamo este salón de banquetes en nombre del club de kyudo!\"[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "91",
+      "original": "Roll. Tumble. Mitsuzuri's sure in a great mood.",
+      "traduccion": "Rueda. Da vueltas. Mitsuzuri sí que está de buen humor."
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "92",
+      "original": "\"Mitsuzuri, you should listen to Matou. This is neither a banquet hall nor a lobby. It's a lecture hall, to be precise.[lr]",
+      "traduccion": "\"Mitsuzuri, deberías escuchar a Matou. Esto no es un salón de banquetes ni un vestíbulo. Para ser precisos, es una sala de enseñanza.[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "93",
+      "original": "Here, the Lotus Sutra is recited day and night. In other words, it's a place for learning Buddhist morals, making it a school.[lr]",
+      "traduccion": "Aquí se recita el Sutra del Loto día y noche. Es decir, es un lugar para aprender los preceptos budistas. Una escuela.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "94",
+      "original": "While this may be a training camp, I ask that you conduct yourself with[line len=2]\"[lr]",
+      "traduccion": "Aunque esto sea un campamento, te pido que te comportes con[line len=2]\"[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "95",
+      "original": "\"Look, look! Spread eagle reverse somersault!\"[lr]",
+      "traduccion": "\"¡Miren, miren! ¡Voltereta hacia atrás con brazos y piernas abiertos!\"[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "96",
+      "original": "Sakura watches Mitsuzuri's gymnastics with a mixture of worry and amazement.",
+      "traduccion": "Sakura contempla la gimnasia de Mitsuzuri entre preocupada y maravillada."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "97",
+      "original": "\"...Emiya, do something about this feral panda.\"[lr]",
+      "traduccion": "\"...Emiya, haz algo con este panda salvaje\".[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "98",
+      "original": "\"Just let her be, she's having fun. We've done that before, too.\"",
+      "traduccion": "\"Déjala, se está divirtiendo. Nosotros también lo hicimos una vez\"."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "99",
+      "original": "\"What year exactly are you referring to?\"[lr]",
+      "traduccion": "\"¿A qué año te refieres, exactamente?\"[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "100",
+      "original": "\"Hahaha. You broke the door, but I got in trouble for it.\"[lr]",
+      "traduccion": "\"Ja, ja, ja. Tú rompiste la puerta, pero me regañaron a mí\".[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "101",
+      "original": "\"Wha...!?\"[lr]",
+      "traduccion": "\"¿¡Qué...!?\"[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "102",
+      "original": "\"Hehe.\"",
+      "traduccion": "\"Je, je\"."
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "103",
+      "original": "\"G-good morning, everyone!\"[lr]",
+      "traduccion": "\"¡B-buenos días a todos!\"[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "104",
+      "original": "\"Thanks for having us.\"[lr]",
+      "traduccion": "\"Gracias por recibirnos\".[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "105",
+      "original": "\"W-WHOOOOA IT'S HUGE![lr]",
+      "traduccion": "\"¡V-vaya, esto es enormeee![lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "106",
+      "original": "I-is this the legendary thousand-tatami hall!?\"[lr]",
+      "traduccion": "¿¡E-es el legendario salón de los mil tatamis!?\"[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "107",
+      "original": "\"Maki?\"",
+      "traduccion": "\"¿Maki?\""
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "108",
+      "original": "\"Check this out, flying front flip!\"[lr]",
+      "traduccion": "\"¡Miren esto, mortal hacia delante!\"[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "109",
+      "original": "With a running start, Makidera dives into the sea of tatami. She twists her body from a front flip into a graceful back roll.[lr]",
+      "traduccion": "Makidera toma carrera y se lanza al mar de tatamis. Gira en el aire y convierte el salto mortal en una elegante vuelta hacia atrás.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "110",
+      "original": "\"M-Maki, you shouldn't!\"[lr]",
+      "traduccion": "\"¡M-Maki, no hagas eso!\"[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "111",
+      "original": "\"She's the type to swim in an open-air bath. Nothing we can do.\"",
+      "traduccion": "\"Es de las que se ponen a nadar en un baño al aire libre. No tiene remedio\"."
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "112",
+      "original": "Issei pokes my shoulder.[lr]",
+      "traduccion": "Issei me toca el hombro.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "113",
+      "original": "\"Emiya. How can you stand it? They're going to be here for two whole days. I am very worr[line len=2]no, I'm terrified.\"[lr]",
+      "traduccion": "\"Emiya. ¿Cómo lo soportas? Van a estar aquí dos días enteros. Estoy muy preocu[line len=2]no, estoy aterrado\".[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "114",
+      "original": "\"...Yeah. It's no laughing matter.[lr]",
+      "traduccion": "\"...Sí. No tiene gracia.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "115",
+      "original": "I'm sure I'm gonna get in trouble again.\"",
+      "traduccion": "Seguro que me meten en problemas otra vez\"."
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "116",
+      "original": "Issei clutches his head [shock vmax=25 time=600 count=-5][se storage=se040.wav]next to me.[lr]",
+      "traduccion": "Issei se agarra la cabeza [shock vmax=25 time=600 count=-5][se storage=se040.wav]a mi lado.[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "117",
+      "original": "Makidera does a loud belly flop into the center of the room, then she rolls onto her back and flexes her bicep.[lr]",
+      "traduccion": "Makidera cae de panza con estrépito en medio de la sala, se da la vuelta y flexiona el bíceps.[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "118",
+      "original": "\"Did you see that!? It was the moonsault that Rob Van Dam gave up his ACL to pull off!\"",
+      "traduccion": "\"¿¡Lo vieron!? ¡Fue el moonsault por el que Rob Van Dam sacrificó el ligamento cruzado!\""
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "120",
+      "original": "Mitsuzuri is watching coldly, arms folded. When did she get there?",
+      "traduccion": "Mitsuzuri observa con frialdad, de brazos cruzados. ¿Cuándo llegó ahí?"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "121",
+      "original": "\"Urgh... [wvl canskip=0 time=300]Mitsuzuri!\"[lr]",
+      "traduccion": "\"Uf... [wvl canskip=0 time=300]¡Mitsuzuri!\"[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "122",
+      "original": "\"...Ha. Can't believe you'd get so worked up over this...\"[lr]",
+      "traduccion": "\"...Ja. No puedo creer que te entusiasmes tanto con esto...\".[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "123",
+      "original": "\"Sh-she's looking down on me![lr]",
+      "traduccion": "\"¡M-me mira por encima del hombro![lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "124",
+      "original": "This woman, of all people, is looking down on me!\"[lr]",
+      "traduccion": "¡De todas las personas, justo esta mujer me mira por encima del hombro!\"[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "126",
+      "original": "I wish I could point it out.[lr]",
+      "traduccion": "Cómo me gustaría señalarlo.[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "127",
+      "original": "She's acting all high-and-mighty now, but I want to expose her for doing the exact same thing a moment ago!",
+      "traduccion": "Ahora se da aires de superioridad, ¡pero hace un segundo estaba haciendo exactamente lo mismo!"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "128",
+      "original": "\"Well, what was I expecting? They say that this is what happens when someone has a repressed childhood.\"[lr]",
+      "traduccion": "\"Bueno, ¿qué esperaba? Dicen que esto es lo que pasa cuando alguien reprime sus impulsos de niño\".[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "129",
+      "original": "\"Keeeeeee! You mega jerk! I've always been this way!\"[lr]",
+      "traduccion": "\"¡Iiiih! ¡Qué imbécil eres! ¡Siempre he sido así!\"[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "130",
+      "original": "\"Makino-G. Quit while you're ahead. We can't back you up this time.\"[lr]",
+      "traduccion": "\"Makino-G. Déjalo mientras puedas. Esta vez no podemos defenderte\".[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "131",
+      "original": "\"Yes, ma'am.\"",
+      "traduccion": "\"Sí, señora\"."
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "132",
+      "original": "\"Enough![lr]",
+      "traduccion": "\"¡Basta![lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "133",
+      "original": "Is this everyone? If so, I'll call my brother. We have something to discuss first.\"[lr]",
+      "traduccion": "¿Ya están todos? Si es así, llamaré a mi hermano. Primero tenemos que hablar de algo\".[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "134",
+      "original": "\"Tohsaka's not here yet.\"[lr]",
+      "traduccion": "\"Tohsaka todavía no llegó\".[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "135",
+      "original": "\"That's fine. Hold on a minute.\"",
+      "traduccion": "\"No importa. Espera un momento\"."
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "136",
+      "original": "Issei vanishes from the lecture hall, leaving me as the only male in the room.[lr]",
+      "traduccion": "Issei desaparece de la sala de enseñanza y me deja como el único hombre del lugar.[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "137",
+      "original": "...He's obviously on edge.[lr]",
+      "traduccion": "...Está claramente nervioso.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "138",
+      "original": "It's only to be expected when this many girls are around... In fact, I'm a little frightened at how coolly I'm handling this gender ratio.",
+      "traduccion": "Es de esperarse con tantas chicas alrededor... De hecho, a mí me asusta un poco lo tranquilo que estoy con esta proporción."
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "139",
+      "original": "\"Senpai, um...\"[lr]",
+      "traduccion": "\"Senpai, eh...\".[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "140",
+      "original": "\"Sakura, have you heard from Tohsaka? Is she late even though this was her idea?\"[lr]",
+      "traduccion": "\"Sakura, ¿tienes noticias de Tohsaka? ¿Se retrasó aunque la idea fue suya?\"[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "141",
+      "original": "\"I heard she pulled an all-nighter.\"[lr]",
+      "traduccion": "\"Me dijeron que pasó la noche en vela\".[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "142",
+      "original": "\"An all-nighter... Don't tell me she went straight back to that haunted house and stayed up turning her library over for reference materials?\"[lr]",
+      "traduccion": "\"¿Toda la noche...? No me digas que volvió directo a la casa embrujada y se pasó la noche poniendo su biblioteca patas arriba para buscar referencias\".[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "143",
+      "original": "\"Yeah.\"",
+      "traduccion": "\"Sí\"."
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "144",
+      "original": "\"Yup. I'm pretty sleepy too, actually.\"[lr]",
+      "traduccion": "\"Así es. De hecho, yo también tengo un poco de sueño\".[lr]"
+    }
+  ]
+}

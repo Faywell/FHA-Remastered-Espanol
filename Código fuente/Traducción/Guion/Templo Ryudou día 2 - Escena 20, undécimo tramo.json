@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "f50ac3e355f664f1a4839cdf6c6d8a5e16d4b7a58a24c504a79f517816ab1e7a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6kvaqm68cp0525uv8jv928csg5.epk",
+  "entradas": [
+    {
+      "linea": 533,
+      "columna": "text",
+      "id": "7023",
+      "original": "\"What are you saying!? Stay with me! I will heal you, I swear it. I won't let you die, Master...!\"[lr]",
+      "traduccion": "\"¡¿Qué estás diciendo?! ¡Quédate conmigo! Te curaré, te lo juro. ¡No dejaré que mueras, Master...!\"[lr]"
+    },
+    {
+      "linea": 534,
+      "columna": "text",
+      "id": "7024",
+      "original": "The woman didn't leave.[lr]",
+      "traduccion": "La mujer no se marchó.[lr]"
+    },
+    {
+      "linea": 535,
+      "columna": "text",
+      "id": "7025",
+      "original": "This was rather illogical.[lr]",
+      "traduccion": "Era bastante ilógico.[lr]"
+    },
+    {
+      "linea": 536,
+      "columna": "text",
+      "id": "7026",
+      "original": "While it would be a great setback for Caster to lose her Master, her physical host, it wasn't a death sentence.[lr]",
+      "traduccion": "Para Caster, perder a su Master, su ancla física, sería un gran contratiempo, pero no una sentencia de muerte.[lr]"
+    },
+    {
+      "linea": 537,
+      "columna": "text",
+      "id": "7027",
+      "original": "She had already lost one Master before this.[lr]",
+      "traduccion": "Ya había perdido a un Master antes.[lr]"
+    },
+    {
+      "linea": 538,
+      "columna": "text",
+      "id": "7028",
+      "original": "If she feared being attacked again, then she should retreat as soon as possible and make a pact with a new Master.",
+      "traduccion": "Si temía que volvieran a atacarla, le convenía retirarse cuanto antes y pactar con otro Master."
+    },
+    {
+      "linea": 539,
+      "columna": "text",
+      "id": "7029",
+      "original": "\"Don't underestimate my skills. I am a witch! I can easily patch up a dying human or two...!\"[lr]",
+      "traduccion": "\"No subestimes mi capacidad. ¡Soy una bruja! ¡Puedo curar a uno o dos humanos moribundos sin problema...!\"[lr]"
+    },
+    {
+      "linea": 540,
+      "columna": "text",
+      "id": "7030",
+      "original": "The miracle didn't happen.[lr]",
+      "traduccion": "El milagro no ocurrió.[lr]"
+    },
+    {
+      "linea": 541,
+      "columna": "text",
+      "id": "7031",
+      "original": "An enemy Servant destroyed the stored magical energy at Ryudou Temple and inflicted a cursed wound with their Noble Phantasm that couldn't be healed.",
+      "traduccion": "Un Servant enemigo había destruido las reservas de energía mágica del templo Ryudou y, con su Noble Phantasm, le había infligido una herida maldita que no se podía curar."
+    },
+    {
+      "linea": 542,
+      "columna": "text",
+      "id": "7032",
+      "original": "\"I can...easily... [wvl][move textoff=0 spread=1 mx=234 magnify=1 time=80 my=474 path=(234,474,255,0.91)(234,474,255,1.11) storage=063_血a accel=0]I've done this more times than I can count... [wvl][move textoff=0 spread=1 mx=646 magnify=1.3 time=60 my=390 path=(646,390,255,0.91)(646,390,255,1.11) storage=063_血d accel=0]I won't fail, I won't fail, I won't fail...! [wvl canskip=0 time=400][move textoff=0 spread=1 mx=107 magnify=1.3 time=80 my=354 path=(107,354,255,1.01)(107,354,255,1.11) storage=063_血b accel=0]I've never had any trouble healing something this simple...!\"[lr]",
+      "traduccion": "\"Puedo hacerlo... sin problema... [wvl][move textoff=0 spread=1 mx=234 magnify=1 time=80 my=474 path=(234,474,255,0.91)(234,474,255,1.11) storage=063_血a accel=0]Lo he hecho más veces de las que puedo contar... [wvl][move textoff=0 spread=1 mx=646 magnify=1.3 time=60 my=390 path=(646,390,255,0.91)(646,390,255,1.11) storage=063_血d accel=0]¡No voy a fallar, no voy a fallar, no voy a fallar...! [wvl canskip=0 time=400][move textoff=0 spread=1 mx=107 magnify=1.3 time=80 my=354 path=(107,354,255,1.01)(107,354,255,1.11) storage=063_血b accel=0]¡Nunca me ha costado curar algo tan sencillo...!\"[lr]"
+    },
+    {
+      "linea": 543,
+      "columna": "text",
+      "id": "7033",
+      "original": "Sobbing, the woman chanted her spell like an apology.[lr]",
+      "traduccion": "Entre sollozos, la mujer recitó el hechizo como si pidiera perdón.[lr]"
+    },
+    {
+      "linea": 544,
+      "columna": "text",
+      "id": "7034",
+      "original": "But it didn't work. The divine language she spoke lacked its usual power.[lr]",
+      "traduccion": "Pero no surtió efecto. La lengua divina que hablaba carecía de su poder habitual.[lr]"
+    },
+    {
+      "linea": 545,
+      "columna": "text",
+      "id": "7035",
+      "original": "Minute by minute, grief filled the woman's face.",
+      "traduccion": "Minuto a minuto, el dolor fue apoderándose de su rostro."
+    },
+    {
+      "linea": 546,
+      "columna": "text",
+      "id": "7036",
+      "original": "\"Eeeugh, ah, aahh, ah... [wvl][se volume=50 storage=se023.wav]N-no, help, someone, someone pleeeease...! [l][say storage=ryu0220_cas_0191 name=キャスター]Help us, someone help us...![lr]",
+      "traduccion": "\"Agh, ah, aaah, ah... [wvl][se volume=50 storage=se023.wav]¡N-No, ayuda, alguien, alguien por favooor...! [l][say storage=ryu0220_cas_0191 name=キャスター]¡Ayúdennos! ¡Que alguien nos ayude...![lr]"
+    },
+    {
+      "linea": 547,
+      "columna": "text",
+      "id": "7037",
+      "original": "This can't be happening! I've, I've never failed at this before! NEVER...!!!\"",
+      "traduccion": "¡Esto no puede estar pasando! ¡N-Nunca había fallado en esto! ¡¡¡NUNCA...!!!\""
+    },
+    {
+      "linea": 548,
+      "columna": "text",
+      "id": "7038",
+      "original": "It was too late to heal the wound, too late to revive his flesh.[lr]",
+      "traduccion": "Ya era demasiado tarde para cerrar la herida, demasiado tarde para devolverle vida a su carne.[lr]"
+    },
+    {
+      "linea": 549,
+      "columna": "text",
+      "id": "7039",
+      "original": "She couldn't save anything.[lr]",
+      "traduccion": "No podía salvar nada.[lr]"
+    },
+    {
+      "linea": 550,
+      "columna": "text",
+      "id": "7040",
+      "original": "The witch's only role was to debase others.[lr]",
+      "traduccion": "El único papel de la bruja era arrastrar a los demás a la ruina.[lr]"
+    },
+    {
+      "linea": 551,
+      "columna": "text",
+      "id": "7041",
+      "original": "She could heal people or animate the dead, but she was simply unable to [font italic=true]save[font italic=false] them.[lr]",
+      "traduccion": "Podía curar a los vivos o reanimar a los muertos, pero era del todo incapaz de [font italic=true]salvarlos[font italic=false].[lr]"
+    },
+    {
+      "linea": 552,
+      "columna": "text",
+      "id": "7042",
+      "original": "...It must be because she had never genuinely tried to save anyone before.[lr]",
+      "traduccion": "...Debía de ser porque jamás había intentado salvar de verdad a nadie.[lr]"
+    },
+    {
+      "linea": 553,
+      "columna": "text",
+      "id": "7043",
+      "original": "Up until now, she was unaware of that rule.",
+      "traduccion": "Hasta entonces desconocía esa regla."
+    },
+    {
+      "linea": 554,
+      "columna": "text",
+      "id": "7044",
+      "original": "\"Ah... Aahh, [wvl][se volume=40 storage=se023.wav]AAAAHHHHH...!\"[lr]",
+      "traduccion": "\"Ah... Aaah, [wvl][se volume=40 storage=se023.wav]¡AAAAAHHHH...!\"[lr]"
+    },
+    {
+      "linea": 555,
+      "columna": "text",
+      "id": "7045",
+      "original": "Magecraft wouldn't work.[lr]",
+      "traduccion": "La hechicería no iba a funcionar.[lr]"
+    },
+    {
+      "linea": 556,
+      "columna": "text",
+      "id": "7046",
+      "original": "She could cry for help, but none would come.[lr]",
+      "traduccion": "Podía gritar pidiendo ayuda, pero nadie vendría.[lr]"
+    },
+    {
+      "linea": 557,
+      "columna": "text",
+      "id": "7047",
+      "original": "She looks up. The sky is distant. She can't stop the warmth from leaving his body.",
+      "traduccion": "Alza la vista. El cielo queda lejos. No puede impedir que el calor abandone el cuerpo de él."
+    },
+    {
+      "linea": 558,
+      "columna": "text",
+      "id": "7048",
+      "original": "\"No... Don't...die. Don't die, don't die, don't die, Souichirou...!!!\"[lr]",
+      "traduccion": "\"No... No... mueras. ¡No mueras, no mueras, no mueras, Souichirou...!\"[lr]"
+    },
+    {
+      "linea": 559,
+      "columna": "text",
+      "id": "7049",
+      "original": "He hears her sobbing.[lr]",
+      "traduccion": "La oye sollozar.[lr]"
+    },
+    {
+      "linea": 560,
+      "columna": "text",
+      "id": "7050",
+      "original": "Her crying face gives him a headache.[lr]",
+      "traduccion": "Verla llorar le da dolor de cabeza.[lr]"
+    },
+    {
+      "linea": 561,
+      "columna": "text",
+      "id": "7051",
+      "original": "He knows it's because she is sad, and finally accepts that he was unable to become a tool.",
+      "traduccion": "Sabe que es porque ella está triste, y por fin acepta que no logró convertirse en una herramienta."
+    },
+    {
+      "linea": 562,
+      "columna": "text",
+      "id": "7052",
+      "original": "...He thought he'd just live normally.[lr]",
+      "traduccion": "...Pensó que se limitaría a vivir con normalidad.[lr]"
+    },
+    {
+      "linea": 563,
+      "columna": "text",
+      "id": "7053",
+      "original": "When he killed someone and became free, he thought that he had no choice but to live out his remaining life.[lr]",
+      "traduccion": "Cuando mató a alguien y quedó libre, pensó que no tenía otra opción que vivir el resto de su vida.[lr]"
+    },
+    {
+      "linea": 564,
+      "columna": "text",
+      "id": "7054",
+      "original": "   What a bold-faced lie that was.[lr]",
+      "traduccion": "   Qué mentira tan descarada.[lr]"
+    },
+    {
+      "linea": 565,
+      "columna": "text",
+      "id": "7055",
+      "original": "He simply didn't admit that he regretted it.[lr]",
+      "traduccion": "Solo se negaba a admitir que se arrepentía.[lr]"
+    },
+    {
+      "linea": 566,
+      "columna": "text",
+      "id": "7056",
+      "original": "His meaningless twenty years, and the person he killed had always lingered in his heart.[lr]",
+      "traduccion": "Aquellos veinte años sin sentido y la persona que había matado nunca dejaron de pesarle en el corazón.[lr]"
+    },
+    {
+      "linea": 567,
+      "columna": "text",
+      "id": "7057",
+      "original": "He'd always thought that it was wrong to kill someone when he only knew their name.",
+      "traduccion": "Siempre había pensado que estaba mal matar a alguien de quien solo conocía el nombre."
+    },
+    {
+      "linea": 568,
+      "columna": "text",
+      "id": "7058",
+      "original": "             ...He wasn't born to be an assassin, had not made that choice himself.[lr]",
+      "traduccion": "             ...No había nacido para ser asesino ni lo había elegido por su cuenta.[lr]"
+    },
+    {
+      "linea": 569,
+      "columna": "text",
+      "id": "7059",
+      "original": "             ...He didn't grow up to be the person he wanted to be.",
+      "traduccion": "             ...Al crecer, no se convirtió en la persona que quería ser."
+    },
+    {
+      "linea": 570,
+      "columna": "text",
+      "id": "7060",
+      "original": "How could he make up for that mistake...?[lr]",
+      "traduccion": "¿Cómo podía reparar aquel error...?[lr]"
+    },
+    {
+      "linea": 571,
+      "columna": "text",
+      "id": "7061",
+      "original": "It was fun.[lr]",
+      "traduccion": "Había sido divertido.[lr]"
+    },
+    {
+      "linea": 572,
+      "columna": "text",
+      "id": "7062",
+      "original": "It was easy to train single-mindedly to master a single technique, to stop thinking and be a tool.[lr]",
+      "traduccion": "Era fácil dedicarse por entero a dominar una sola técnica, dejar de pensar y ser una herramienta.[lr]"
+    },
+    {
+      "linea": 573,
+      "columna": "text",
+      "id": "7063",
+      "original": "He was so focused on that, never bothering to look back, that he erased two lives.[lr]",
+      "traduccion": "Se concentró tanto en eso, sin molestarse en mirar atrás, que borró dos vidas.[lr]"
+    },
+    {
+      "linea": 574,
+      "columna": "text",
+      "id": "7064",
+      "original": "What could be more evil than that?[lr]",
+      "traduccion": "¿Qué podía haber peor que eso?[lr]"
+    },
+    {
+      "linea": 575,
+      "columna": "text",
+      "id": "7065",
+      "original": "Even if part of the blame lay with those who raised him...[lr]",
+      "traduccion": "Aunque parte de la culpa fuera de quienes lo criaron...[lr]"
+    },
+    {
+      "linea": 576,
+      "columna": "text",
+      "id": "7066",
+      "original": "Even if he did not know what it was for...[lr]",
+      "traduccion": "Aunque él no supiera para qué lo preparaban...[lr]"
+    },
+    {
+      "linea": 577,
+      "columna": "text",
+      "id": "7067",
+      "original": "He had slain someone with his own hands.",
+      "traduccion": "Había matado a alguien con sus propias manos."
+    },
+    {
+      "linea": 578,
+      "columna": "text",
+      "id": "7068",
+      "original": "He left that life because he didn't know how to make up for it.[lr]",
+      "traduccion": "Dejó aquella vida porque no sabía cómo repararlo.[lr]"
+    },
+    {
+      "linea": 579,
+      "columna": "text",
+      "id": "7069",
+      "original": "He stopped training the only art that gave his life any meaning, and gently immersed himself in a peaceful existence.[lr]",
+      "traduccion": "Dejó de practicar el único arte que le daba sentido a su vida y se sumergió poco a poco en una existencia tranquila.[lr]"
+    },
+    {
+      "linea": 580,
+      "columna": "text",
+      "id": "7070",
+      "original": "He wished for nothing and obtained nothing.[lr]",
+      "traduccion": "No deseó nada ni obtuvo nada.[lr]"
+    },
+    {
+      "linea": 581,
+      "columna": "text",
+      "id": "7071",
+      "original": "This was the best atonement he could think of.",
+      "traduccion": "Era la mejor forma de expiar su culpa que se le había ocurrido."
+    },
+    {
+      "linea": 582,
+      "columna": "text",
+      "id": "7072",
+      "original": "...And that life fell apart once he met this woman.[lr]",
+      "traduccion": "...Y esa vida se vino abajo cuando conoció a aquella mujer.[lr]"
+    },
+    {
+      "linea": 583,
+      "columna": "text",
+      "id": "7073",
+      "original": "This pale woman, lost in the cold rain.[lr]",
+      "traduccion": "Aquella mujer pálida, perdida bajo la lluvia fría.[lr]"
+    },
+    {
+      "linea": 584,
+      "columna": "text",
+      "id": "7074",
+      "original": "She was simply beautiful.[lr]",
+      "traduccion": "Era, sencillamente, hermosa.[lr]"
+    },
+    {
+      "linea": 585,
+      "columna": "text",
+      "id": "7075",
+      "original": "More beautiful than any woman he'd ever seen.[lr]",
+      "traduccion": "Más hermosa que cualquier mujer que hubiera visto.[lr]"
+    },
+    {
+      "linea": 586,
+      "columna": "text",
+      "id": "7076",
+      "original": "That was the only reason.[lr]",
+      "traduccion": "Esa fue la única razón.[lr]"
+    },
+    {
+      "linea": 587,
+      "columna": "text",
+      "id": "7077",
+      "original": "He extended his hand to something beautiful.[lr]",
+      "traduccion": "Le tendió la mano a algo hermoso.[lr]"
+    },
+    {
+      "linea": 588,
+      "columna": "text",
+      "id": "7078",
+      "original": "Looking back...[lr]",
+      "traduccion": "Ahora que miraba atrás...[lr]"
+    },
+    {
+      "linea": 589,
+      "columna": "text",
+      "id": "7079",
+      "original": "The fact that he managed to turn his back on his daily atonement and become a source of strength to her was surely...",
+      "traduccion": "Que hubiera logrado dejar atrás su penitencia diaria y convertirse en un apoyo para ella sin duda significaba que..."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "0a06b15104b9539e22412fb4ad75e8e1f48e30e1568762dcec018bb31d984ee2",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/42rv4i8df6msoob6v6al6l7tbp.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "19864",
+      "original": "...I've arrived at the castle.[lr]",
+      "traduccion": "...He llegado al castillo.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "19865",
+      "original": "I feel like a lot has happened, but I won't sweat the details right now.",
+      "traduccion": "Siento que han pasado muchas cosas, pero ahora no voy a darle vueltas a los detalles."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "19866",
+      "original": "It's past noon.[lr]",
+      "traduccion": "Ya es pasado el mediodía.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "19867",
+      "original": "Now that I'm here, I'll spend my afternoon...",
+      "traduccion": "Ahora que estoy aquí, voy a pasar la tarde..."
+    }
+  ]
+}

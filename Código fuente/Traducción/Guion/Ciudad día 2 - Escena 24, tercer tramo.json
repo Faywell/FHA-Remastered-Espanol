@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "12957adb3a3a990e15f491e5ed7598c55d04dc5bf2ae03b5a2f0dc21be1d6b93",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0e48k71fsdomgcpo2k9299ump3.epk",
+  "entradas": [
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "14820",
+      "original": "\"...Haah. Yeah, I guess it would be bad if I didn't tell you at this point.[lr]",
+      "traduccion": "\"...Uf. Sí, supongo que a estas alturas estaría mal no decírtelo.[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "14821",
+      "original": "...I don't really want to talk about it, but this wand is called a Kaleidostick.[lr]",
+      "traduccion": "...No tengo muchas ganas de hablar de esto, pero esta varita se llama Kaleidostick.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "14822",
+      "original": "It's a Mystic Code that Zelretch made just like this box, and it's like a magic booster that supplies a vast amount of magical energy to the user that makes a contract with it.\"",
+      "traduccion": "Es un Mystic Code que hizo Zelretch, igual que este cofre. Funciona como un amplificador que suministra una enorme cantidad de energía mágica a quien haga un contrato con ella.\""
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "14823",
+      "original": "\"Zelretch again... So, does that mean that wand can use 2nd True Magic too?\"[lr]",
+      "traduccion": "\"Otra vez Zelretch... Entonces, ¿esa varita también puede usar la 2nd True Magic?\"[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "14824",
+      "original": "\"...Well, yeah. It seems like it, but...\"[lr]",
+      "traduccion": "\"...Bueno, sí. Eso parece, pero...\"[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "14825",
+      "original": "She's not very articulate.[lr]",
+      "traduccion": "No se explica con mucha claridad.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "14826",
+      "original": "Maybe Tohsaka doesn't know the truth behind the Kaleido-whatever either. Wait, but...",
+      "traduccion": "Quizá ni Tohsaka sepa la verdad de esa Kaleido-lo-que-sea. Espera, pero..."
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "14827",
+      "original": "\"Then, why are you treating it like something so dangerous?[lr]",
+      "traduccion": "\"Entonces, ¿por qué la tratas como si fuera tan peligrosa?[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "14828",
+      "original": "Oh, well, it's got a lot of magical energy, and I'm only getting a bad feeling from it, so it's clear that it's something cursed.\"",
+      "traduccion": "Ah, bueno, tiene mucha energía mágica y solo me da mala espina, así que está claro que tiene alguna maldición.\""
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "14829",
+      "original": "\"...This thing gave me hell in the past.[lr]",
+      "traduccion": "\"...Esta cosa me hizo pasar un infierno hace tiempo.[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "14830",
+      "original": "Since then, I've been careful not to activate it no matter what... [cacheimage storage=凛私服08d(近)][wvl canskip=0 time=500][chgfg textoff=0 time=300 storage=凛私服08d(近)]This is bad, it seems like it awakened since I spilled my blood earlier.[lr]",
+      "traduccion": "Desde entonces he tenido cuidado de no activarla por nada del mundo... [cacheimage storage=凛私服08d(近)][wvl canskip=0 time=500][chgfg textoff=0 time=300 storage=凛私服08d(近)]Estamos en problemas. Parece que se despertó con la sangre que derramé antes.[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "14831",
+      "original": "C'mon. Enough with the pretending to be asleep, you bad spirit.\"[lr]",
+      "traduccion": "Vamos. Ya deja de fingir que duermes, espíritu malicioso.\"[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "14832",
+      "original": "\"[line len=3]What?\"",
+      "traduccion": "\"[line len=3]¿Qué?\""
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "14833",
+      "original": "Tohsaka glares at the wand that gives off a dull red light.[lr]",
+      "traduccion": "Tohsaka fulmina con la mirada a la varita, que emite un débil brillo rojo.[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "14834",
+      "original": "The Kaleidostick flickers, as if chuckling.",
+      "traduccion": "El Kaleidostick parpadea como si se riera por lo bajo."
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "14835",
+      "original": "\"Heh[line len=3]heheheh, how excellent, Rin![lr]",
+      "traduccion": "\"Je[line len=3]je, je, je. ¡Excelente, Rin![lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "14836",
+      "original": "You have (rather annoyingly) matured that much in only six years![cacheimage storage=カレイドステッキ(あおり)][wvl canskip=0 time=600][wm canskip=0][se storage=se083.wav][movefg opacity=255 left=2 top=-722 time=300 accel=3 storage=カレイドステッキ(あおり)][wm canskip=0][move time=300 path=(118,49,128)(118,-46,255)(118,28,255)(118,2,255) storage=カレイドステッキ(マイルド)01b accel=-2][wvl canskip=0 time=400][stophaze][se storage=irse003.wav][playstop time=200 nowait=1][sestop storage=se167.wav time=100 nowait=1][dash textoff=0 hidefg=0 mx=0 opacity=255 layer=base irot=-0.0 cx=400 imag=6.1 time=1000 cy=300 mag=1 my=0 storage=ルビーちゃん感激です rot=-0.0 accel=0] Ruby is impressed!\"",
+      "traduccion": "¡Has madurado tanto (para mi desgracia) en solo seis años![cacheimage storage=カレイドステッキ(あおり)][wvl canskip=0 time=600][wm canskip=0][se storage=se083.wav][movefg opacity=255 left=2 top=-722 time=300 accel=3 storage=カレイドステッキ(あおり)][wm canskip=0][move time=300 path=(118,49,128)(118,-46,255)(118,28,255)(118,2,255) storage=カレイドステッキ(マイルド)01b accel=-2][wvl canskip=0 time=400][stophaze][se storage=irse003.wav][playstop time=200 nowait=1][sestop storage=se167.wav time=100 nowait=1][dash textoff=0 hidefg=0 mx=0 opacity=255 layer=base irot=-0.0 cx=400 imag=6.1 time=1000 cy=300 mag=1 my=0 storage=ルビーちゃん感激です rot=-0.0 accel=0] ¡Ruby está impresionada!\""
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "14837",
+      "original": "\"[line len=3]What?\"[lr]",
+      "traduccion": "\"[line len=3]¿Qué?\"[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "14838",
+      "original": "Some girl's voice[line len=2]that's cheerful yet mischievous, mature yet girly, and sounds like she would look good in an apron[line len=2]echoes throughout my head.",
+      "traduccion": "Una voz de chica[line len=2]alegre y traviesa, madura y juvenil a la vez, de esas a las que les quedaría bien un delantal[line len=2]me resuena en la cabeza."
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "14839",
+      "original": "\"...You haven't changed as much. You were covered in dust for six years, so you could be reflecting on yourself a bit more.\"[lr]",
+      "traduccion": "\"...Tú no has cambiado tanto. Llevas seis años juntando polvo. Podrías haber aprovechado para reflexionar un poco más.\"[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "14840",
+      "original": "\"No, no worries. I have reflected enough.[lr]",
+      "traduccion": "\"No, no te preocupes. He reflexionado lo suficiente.[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "14841",
+      "original": "I will not allow for my owner to do something as half-hearted as getting scared and running away from now on. [wvl][move textoff=0 time=150 path=(347,10,255)(347,54,255)(347,34,255) storage=カレイドステッキ(マイルド)02 accel=0 spline=0]Yes, you're doomed once you've made your contract. I shall show you that I will follow you around until my (owner's) death!\"[cacheimage storage=049_黒炎][wvs][wm canskip=0][fg opacity=0 textoff=0 left=445 mono=1 color=0x00e89e17 index=4000 top=-52 time=100 storage=049_黒炎]",
+      "traduccion": "De ahora en adelante, no permitiré que mi dueña se asuste y salga corriendo a medias. [wvl][move textoff=0 time=150 path=(347,10,255)(347,54,255)(347,34,255) storage=カレイドステッキ(マイルド)02 accel=0 spline=0]Sí, una vez que firmas el contrato, estás condenada. ¡Ya verás cómo te sigo hasta mi muerte (o sea, la de mi dueña)!\"[cacheimage storage=049_黒炎][wvs][wm canskip=0][fg opacity=0 textoff=0 left=445 mono=1 color=0x00e89e17 index=4000 top=-52 time=100 storage=049_黒炎]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "14842",
+      "original": "The Kaleidostick argues heatedly, yet dependably.[lr]",
+      "traduccion": "El Kaleidostick discute con vehemencia y absoluta seguridad.[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "14843",
+      "original": "Their words sound like German, but the meaning comes flowing like frank Japanese. It's strange.[lr]",
+      "traduccion": "Las palabras suenan a alemán, pero el sentido me llega en un japonés de lo más claro. Qué extraño.[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "14844",
+      "original": "\"...It's totally strange.[lr]",
+      "traduccion": "\"...Esto sí que es raro.[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "14845",
+      "original": "Tohsaka. It seems like a wand is talking to me.\"",
+      "traduccion": "Tohsaka. Me parece que una varita me está hablando.\""
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "14846",
+      "original": "\"It is talking. Genuinely. This is a talking wand.\"[lr]",
+      "traduccion": "\"Te está hablando, de verdad. Es una varita parlante.\"[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "14847",
+      "original": "\"Oh, excuse me there.[lr]",
+      "traduccion": "\"Ah, con permiso.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "14848",
+      "original": "Nice to meet you, Shirou. My name is Magical Ruby, a man-made natural spirit that can speak for the Kaleidostick's functions, guiding principles, and emotions.[lr]",
+      "traduccion": "Encantada de conocerte, Shirou. Me llamo Magical Ruby. Soy un espíritu natural creado por el hombre y puedo hablar en nombre de las funciones, los principios y las emociones del Kaleidostick.[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "14849",
+      "original": "Please feel free to call me Ruby[heart]\"",
+      "traduccion": "Si quieres, llámame Ruby[heart]\""
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "14850",
+      "original": "\"...I see. Thank you for thoroughly explaining.\"[lr]",
+      "traduccion": "\"...Ya veo. Gracias por explicarlo con tanto detalle.\"[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "14851",
+      "original": "...All right.[lr]",
+      "traduccion": "...Bien.[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "14852",
+      "original": "The sweet voice is deceiving, but that thing is dangerous. It seems like it's an invincible character from the fact that it's natural even though it's man-made, and the magical energy that's released is as poisonous as radioactivity.[lr]",
+      "traduccion": "Su voz dulce engaña, pero esa cosa es peligrosa. Parece uno de esos personajes invencibles, porque es un espíritu natural pese a ser artificial. Y la energía mágica que desprende es tan tóxica como la radiactividad.[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "14853",
+      "original": "First of all, nothing that is named \"Magical\" in this world is decent...!",
+      "traduccion": "Para empezar, ¡en este mundo no hay nada decente que se llame \"Magical\"...!"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "14854",
+      "original": "\"Familiar or not, we won't have any business with you for eternity. Give up and sleep already.[lr]",
+      "traduccion": "\"Seas o no un familiar, no queremos tener nada que ver contigo. Ríndete y vuelve a dormir.[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "14855",
+      "original": "It was just a coincidence that you got covered in blood.[lr]",
+      "traduccion": "Que te mancharas de sangre fue pura casualidad.[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "14856",
+      "original": "Even if I were to be locked in this box for the rest of my life, I don't have the slightest intention of making a contract with you.\"",
+      "traduccion": "Aunque tuviera que quedarme encerrada en este cofre el resto de mi vida, no tengo la menor intención de hacer un contrato contigo.\""
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "14857",
+      "original": "\"All right then.[lr]",
+      "traduccion": "\"De acuerdo, entonces.[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "14858",
+      "original": "I shall be aware of your order.\"[lr]",
+      "traduccion": "Tomo nota de su orden.\"[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "14859",
+      "original": "The Kaleidostick smiles.[lr]",
+      "traduccion": "El Kaleidostick sonríe.[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "14860",
+      "original": "...Oh, they actually understand.",
+      "traduccion": "...Ah, sí que entiende."
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "14861",
+      "original": "\"Then, let us quickly resolve this with some negotiation![lr]",
+      "traduccion": "\"¡Entonces resolvamos esto rápidamente con una negociación![lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "14862",
+      "original": "Now, now. Hurry up and make a contract with me.[lr]",
+      "traduccion": "Vamos, vamos. Date prisa y haz un contrato conmigo.[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "14863",
+      "original": "I cannot sleep in peace by myself [wvl][move textoff=0 time=90 path=(347,10,255)(347,54,255)(347,34,255)(347,10,255)(347,54,255)(347,34,255) storage=カレイドステッキ(マイルド)01b accel=0 spline=0]even though you two are in a tight spot!\"[lr]",
+      "traduccion": "¡No puedo dormir tranquila por mi cuenta [wvl][move textoff=0 time=90 path=(347,10,255)(347,54,255)(347,34,255)(347,10,255)(347,54,255)(347,34,255) storage=カレイドステッキ(マイルド)01b accel=0 spline=0]mientras ustedes dos están en apuros!\"[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "14864",
+      "original": "Or rather...[lr]",
+      "traduccion": "O más bien...[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "14865",
+      "original": "We can't even carry a conversation one bit.",
+      "traduccion": "No podemos mantener una conversación en absoluto."
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "14866",
+      "original": "\"You still don't have a receiving function, you stupid wand... Whatever. I will [font italic=true]never, ever[font italic=false] make a contract with you again.\"[lr]",
+      "traduccion": "\"Sigues sin saber escuchar, varita idiota... Como sea. [font italic=true]Jamás en la vida[font italic=false] volveré a hacer un contrato contigo.\"[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "14867",
+      "original": "Tohsaka turns her face.[lr]",
+      "traduccion": "Tohsaka aparta la cara.[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "14868",
+      "original": "Oh, she kicked it.",
+      "traduccion": "Ah, le dio una patada."
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "14869",
+      "original": "\"...No, more importantly, Tohsaka, by again, you mean[line len=2]\"[lr]",
+      "traduccion": "\"...No, más importante, Tohsaka. Con 'volveré' quieres decir[line len=2]\"[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "14870",
+      "original": "\"Yes. I've made a contract with this thing before.[lr]",
+      "traduccion": "\"Sí. Ya hice un contrato con esa cosa.[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "14871",
+      "original": "It's what you would call mistakes made from your youth. After my father passed away, I found this thing as I was sorting through his belongings. There was a manual, and when I made a contract wondering what it was...\"[lr]",
+      "traduccion": "Es lo que se llama un error de juventud. Después de que muriera mi padre, me la encontré al ordenar sus cosas. Traía un manual, y por curiosidad hice un contrato para ver qué era...\"[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "14872",
+      "original": "\"...What happened once you made a contract?[lr]",
+      "traduccion": "\"...¿Qué pasó cuando hiciste el contrato?[lr]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "14873",
+      "original": "Don't tell me your body got taken over or something...\"",
+      "traduccion": "No me digas que se apoderó de tu cuerpo ni nada por el estilo...\""
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "14874",
+      "original": "\"...The thing is, I can't remember anything.\"[lr]",
+      "traduccion": "\"...El caso es que no recuerdo nada.\"[lr]"
+    }
+  ]
+}

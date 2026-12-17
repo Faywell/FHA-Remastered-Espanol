@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "fe940258c06284e5329528f22144bd296ad7ba58dfeb06d36613d0b944352726",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/ir_quiz.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "question",
+      "id": "1001",
+      "original": "Shirou Emiya's catchphrase is \"umbasa.\"",
+      "traduccion": "La frase de Shirou Emiya es «umbasa»."
+    },
+    {
+      "linea": 4,
+      "columna": "question",
+      "id": "1002",
+      "original": "Rin Tohsaka's catchphrase is \"hearty flab.\"",
+      "traduccion": "La frase de Rin Tohsaka es «grasa del corazón»."
+    },
+    {
+      "linea": 5,
+      "columna": "question",
+      "id": "1003",
+      "original": "Water reaches its minimum volume at zero degrees Celsius.",
+      "traduccion": "El agua alcanza su volumen mínimo a cero grados Celsius."
+    },
+    {
+      "linea": 6,
+      "columna": "question",
+      "id": "1004",
+      "original": "The Human Genome Project uses one specific person's DNA.",
+      "traduccion": "El Proyecto Genoma Humano utiliza el ADN de una sola persona."
+    },
+    {
+      "linea": 7,
+      "columna": "question",
+      "id": "1005",
+      "original": "Hidden bittercress, in the language of flowers, means \"father's blunder.\"",
+      "traduccion": "En el lenguaje de las flores, el mastuerzo amargo significa «el error del padre»."
+    },
+    {
+      "linea": 8,
+      "columna": "question",
+      "id": "1006",
+      "original": "The Spanish words for \"cow\" (\"vaca\") and \"garlic\" (\"ajo\") sound similar to the Japanese words for \"stupid\" (\"baka\") and \"idiot\" (\"aho\").",
+      "traduccion": "Las palabras españolas «vaca» y «ajo» se parecen en sonido a las palabras japonesas «baka» («tonto») y «aho» («idiota»)."
+    },
+    {
+      "linea": 9,
+      "columna": "question",
+      "id": "1007",
+      "original": "Batman, Wizard Island, and Fart\tare all names of real places.",
+      "traduccion": "Batman, Wizard Island y Fart\tson nombres de lugares reales."
+    },
+    {
+      "linea": 10,
+      "columna": "question",
+      "id": "1008",
+      "original": "The Persian word for \"watermelon\" (\"handouane\") sounds similar to the Japanese phrase \"hendawane\" (\"That's weird!\").",
+      "traduccion": "La palabra persa para «sandía» («handouane») se parece a la expresión japonesa «hendawane» («¡Qué raro!»)."
+    },
+    {
+      "linea": 11,
+      "columna": "question",
+      "id": "1009",
+      "original": "According to the Institute of Public Health, raising taxes on the price on cigarettes by 100 yen will generate approximately 4,000,000,000,000 yen in tax revenue.",
+      "traduccion": "Según el Instituto de Salud Pública, aumentar en 100 yenes el impuesto a los cigarrillos generaría ingresos fiscales de unos 4 billones de yenes."
+    },
+    {
+      "linea": 12,
+      "columna": "question",
+      "id": "1010",
+      "original": "In the wild, raccoons do not wash their food.",
+      "traduccion": "En la naturaleza, los mapaches no lavan su comida."
+    },
+    {
+      "linea": 13,
+      "columna": "question",
+      "id": "1011",
+      "original": "There are 30 total Tiger Stamps to collect in Fate/stay night.",
+      "traduccion": "En Fate/stay night hay 30 sellos del Tigre para coleccionar."
+    },
+    {
+      "linea": 14,
+      "columna": "question",
+      "id": "1012",
+      "original": "Copenhagen, where Shirou works part-time,\tis named after the capital of Denmark.",
+      "traduccion": "Copenhagen, donde Shirou trabaja a medio tiempo,\tse llama así por la capital de Dinamarca."
+    },
+    {
+      "linea": 15,
+      "columna": "question",
+      "id": "1013",
+      "original": "A real voice actor records Berserker's roars.",
+      "traduccion": "Un actor de voz de verdad graba los rugidos de Berserker."
+    },
+    {
+      "linea": 16,
+      "columna": "question",
+      "id": "1016",
+      "original": "Shinji has previously confessed his feelings for Rin.",
+      "traduccion": "Shinji ya le confesó sus sentimientos a Rin."
+    },
+    {
+      "linea": 17,
+      "columna": "question",
+      "id": "1017",
+      "original": "In the climactic showdown of Saber's route, \tSaber cuts off Gil's left leg.",
+      "traduccion": "En el enfrentamiento final de la ruta de Saber, \tSaber le corta a Gil la pierna izquierda."
+    },
+    {
+      "linea": 18,
+      "columna": "question",
+      "id": "1018",
+      "original": "The origin of the Holy Grail is the Magic Cauldron.",
+      "traduccion": "El origen del Holy Grail es el Magic Cauldron."
+    },
+    {
+      "linea": 19,
+      "columna": "question",
+      "id": "1019",
+      "original": "The name of Gilgamesh's Noble Phantasm\tis Lord of Babylon.",
+      "traduccion": "El Noble Phantasm de Gilgamesh\tse llama Lord of Babylon."
+    },
+    {
+      "linea": 20,
+      "columna": "question",
+      "id": "1020",
+      "original": "As a general rule, the Holy Grail War repeats every ten years.",
+      "traduccion": "Por regla general, la Holy Grail War se repite cada diez años."
+    },
+    {
+      "linea": 21,
+      "columna": "question",
+      "id": "1021",
+      "original": "Rin is best at cooking Chinese food.",
+      "traduccion": "Lo que mejor cocina Rin es la comida china."
+    },
+    {
+      "linea": 22,
+      "columna": "question",
+      "id": "1022",
+      "original": "Heaven's Feel is the name of the Second Magic.",
+      "traduccion": "Heaven's Feel es el nombre de la Second Magic."
+    },
+    {
+      "linea": 23,
+      "columna": "question",
+      "id": "1023",
+      "original": "There is no justice in this conflict.",
+      "traduccion": "En este conflicto no hay justicia."
+    },
+    {
+      "linea": 24,
+      "columna": "question",
+      "id": "1024",
+      "original": "By the way, what are you doing tonight?",
+      "traduccion": "Por cierto, ¿qué harás esta noche?"
+    },
+    {
+      "linea": 25,
+      "columna": "question",
+      "id": "1025",
+      "original": "Archer never shoots an arrow in Fate/stay night, despite his name.",
+      "traduccion": "Pese a su nombre, Archer nunca dispara una flecha en Fate/stay night."
+    },
+    {
+      "linea": 26,
+      "columna": "question",
+      "id": "1026",
+      "original": "There is a hot spring bath at Einzbern Castle.",
+      "traduccion": "En el castillo de los Einzbern hay un baño termal."
+    },
+    {
+      "linea": 27,
+      "columna": "question",
+      "id": "1027",
+      "original": "It's only natural for there to be secrets between married couples. (According to Caster)",
+      "traduccion": "Es natural que haya secretos entre los esposos. (Según Caster)."
+    },
+    {
+      "linea": 28,
+      "columna": "question",
+      "id": "1028",
+      "original": "Gilgamesh is arrogant.",
+      "traduccion": "Gilgamesh es arrogante."
+    },
+    {
+      "linea": 29,
+      "columna": "question",
+      "id": "1029",
+      "original": "I think these guys might be overeating.",
+      "traduccion": "Creo que estos comen demasiado."
+    },
+    {
+      "linea": 30,
+      "columna": "question",
+      "id": "1030",
+      "original": "We've heard Illya's voice after her heart was ripped out.",
+      "traduccion": "Hemos oído la voz de Illya después de que le arrancaran el corazón."
+    },
+    {
+      "linea": 31,
+      "columna": "question",
+      "id": "1031",
+      "original": "A Rin Tohsaka route in which you ally with Shinji and win the war had a higher chance of being included than the Illya route.",
+      "traduccion": "Una ruta de Rin Tohsaka en la que te alías con Shinji y ganas la guerra tenía más posibilidades de incluirse que la ruta de Illya."
+    },
+    {
+      "linea": 32,
+      "columna": "question",
+      "id": "1032",
+      "original": "Our Saber was once known as the \"mini swordsman\" due to her extremely short height in an early version, but we hesitated when she was lined up next to the other Servants.",
+      "traduccion": "En una versión temprana, a nuestra Saber se la conocía como «miniespadachina» por lo bajita que era. Pero cuando la pusimos junto a los otros Servants, nos entraron dudas."
+    },
+    {
+      "linea": 33,
+      "columna": "question",
+      "id": "1033",
+      "original": "Kinoko likes Sakura.",
+      "traduccion": "A Kinoko le gusta Sakura."
+    },
+    {
+      "linea": 34,
+      "columna": "question",
+      "id": "1034",
+      "original": "Can the fact that Sakura's daily clothes are borrowed from Fuji-nee be only valid for a limited time?",
+      "traduccion": "¿Podemos decir que Sakura solo usa ropa de diario prestada por Fuji-nee durante un tiempo?"
+    },
+    {
+      "linea": 35,
+      "columna": "question",
+      "id": "1035",
+      "original": "When you're on the development team, you get to see a lot of new drawings and magazines for the first time.",
+      "traduccion": "Cuando formas parte del equipo de desarrollo, puedes ver muchos dibujos y revistas antes que nadie."
+    },
+    {
+      "linea": 36,
+      "columna": "question",
+      "id": "1036",
+      "original": "I think \"Emiya\" would win if he really set his mind to it.",
+      "traduccion": "Creo que «Emiya» ganaría si se lo propusiera de verdad."
+    },
+    {
+      "linea": 37,
+      "columna": "question",
+      "id": "1037",
+      "original": "Wait, that's Zhuge Liang's trap!",
+      "traduccion": "¡Espera, es una trampa de Zhuge Liang!"
+    },
+    {
+      "linea": 38,
+      "columna": "question",
+      "id": "1038",
+      "original": "Sakura lost to Illya in the first popularity poll.",
+      "traduccion": "Sakura perdió contra Illya en la primera encuesta de popularidad."
+    },
+    {
+      "linea": 39,
+      "columna": "question",
+      "id": "1039",
+      "original": "Illya's full name is\tIllyasviel von Einzbern.",
+      "traduccion": "El nombre completo de Illya es\tIllyasviel von Einzbern."
+    },
+    {
+      "linea": 40,
+      "columna": "question",
+      "id": "1040",
+      "original": "Rider doesn't like mirrors.",
+      "traduccion": "A Rider no le gustan los espejos."
+    },
+    {
+      "linea": 41,
+      "columna": "question",
+      "id": "1041",
+      "original": "Taiga Fujimura's associated color is tiger stripes.",
+      "traduccion": "El color asociado a Taiga Fujimura son las rayas de tigre."
+    },
+    {
+      "linea": 42,
+      "columna": "question",
+      "id": "1042",
+      "original": "Dark Saber grows bangs only during her Excalibur unleashing scene because her MP gauge is maxed out.",
+      "traduccion": "A Dark Saber solo le crece el flequillo cuando desata Excalibur, porque en esa escena su barra de MP está al máximo."
+    },
+    {
+      "linea": 43,
+      "columna": "question",
+      "id": "1043",
+      "original": "Kirei Kotomine's mullet is removable.",
+      "traduccion": "Kirei Kotomine puede quitarse su mullet."
+    },
+    {
+      "linea": 44,
+      "columna": "question",
+      "id": "1044",
+      "original": "The skirt of Rin the Red Devil's casual outfit is made of steel.",
+      "traduccion": "La falda del atuendo informal de Rin, la Diablesa Roja, es de acero."
+    },
+    {
+      "linea": 45,
+      "columna": "question",
+      "id": "1045",
+      "original": "Issei is captain of the tennis club.",
+      "traduccion": "Issei es el capitán del club de tenis."
+    },
+    {
+      "linea": 46,
+      "columna": "question",
+      "id": "1046",
+      "original": "Early drafts of Tiger Dojo were a puppet theater using pictures\tglued to moving sticks.",
+      "traduccion": "Las primeras versiones de Tiger Dojo eran un teatro de marionetas con dibujos\tpegados en varillas móviles."
+    },
+    {
+      "linea": 47,
+      "columna": "question",
+      "id": "1047",
+      "original": "Fuji-nee's beloved Tiger Bamboo Sword initially had a tiger stripe pattern.",
+      "traduccion": "La querida Tiger Bamboo Sword de Fuji-nee tenía rayas de tigre al principio."
+    },
+    {
+      "linea": 48,
+      "columna": "question",
+      "id": "1048",
+      "original": "Shirou dolls (strings attached) are on sale now!",
+      "traduccion": "¡Ya están a la venta los muñecos de Shirou (con hilos incluidos)!"
+    },
+    {
+      "linea": 49,
+      "columna": "question",
+      "id": "1049",
+      "original": "During the planning stages of FSN, Shinji Matou's name\twas Reiji Matou.",
+      "traduccion": "Durante la planificación de FSN, Shinji Matou\tse llamaba Reiji Matou."
+    },
+    {
+      "linea": 50,
+      "columna": "question",
+      "id": "1050",
+      "original": "Shinji Matou really is popular among the girls at school.",
+      "traduccion": "Shinji Matou sí es popular entre las chicas de la escuela."
+    },
+    {
+      "linea": 51,
+      "columna": "question",
+      "id": "1051",
+      "original": "Sakura Matou is one of the main heroines of Fate.",
+      "traduccion": "Sakura Matou es una de las heroínas principales de Fate."
+    },
+    {
+      "linea": 52,
+      "columna": "question",
+      "id": "1052",
+      "original": "Fate/stay night consists of 3 routes for Saber,\tRin Tohsaka, and Issei Ryudou.",
+      "traduccion": "Fate/stay night tiene tres rutas: la de Saber,\tla de Rin Tohsaka y la de Issei Ryudou."
+    },
+    {
+      "linea": 53,
+      "columna": "question",
+      "id": "1053",
+      "original": "Saber's cowlick is split in two at the base.",
+      "traduccion": "El mechón rebelde de Saber está dividido en dos desde la raíz."
+    },
+    {
+      "linea": 54,
+      "columna": "question",
+      "id": "1054",
+      "original": "Saber's armored gauntlet has five fingers only on the left hand.",
+      "traduccion": "Solo el guantelete de la mano izquierda de Saber tiene cinco dedos."
+    }
+  ]
+}

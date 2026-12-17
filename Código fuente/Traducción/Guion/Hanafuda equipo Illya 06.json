@@ -1,0 +1,287 @@
+{
+  "sha256_origen": "81704af3c23b168896b2303ecd06c4d991a29b4ce30bd9a111fd767f8eef8465",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0tljdo6dotdl99q6r0969num1i.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "19273",
+      "original": "\"Huh... Can't say I wasn't expecting this.[lr]",
+      "traduccion": "\"Vaya... No puedo decir que me sorprenda.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "19274",
+      "original": "So you took Saber down and made your way here...\"",
+      "traduccion": "Así que venciste a Saber y llegaste hasta aquí...\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "19275",
+      "original": "\"But what's the lad doing here?\"",
+      "traduccion": "\"Pero ¿qué hace el muchacho aquí?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "19276",
+      "original": "\"I guess you could say we met up along the way.\"",
+      "traduccion": "\"Digamos que nos encontramos por el camino.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "19277",
+      "original": "\"So is Lancer my last opponent? What a step down compared to Saber.\"",
+      "traduccion": "\"Entonces ¿Lancer es mi último rival? Vaya bajón después de Saber.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "19278",
+      "original": "\"That's harsh, kid.[lr]",
+      "traduccion": "\"Qué dura eres, niña.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "19279",
+      "original": "I'll make you regret[line len=2]\"[wvs]",
+      "traduccion": "Haré que te arrepientas[line len=2]\"[wvs]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "19280",
+      "original": "\"Rage as you please, Berserker!\"",
+      "traduccion": "\"¡Desata tu furia, Berserker!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "19282",
+      "original": "\"Whoa, right off the bat!?\"",
+      "traduccion": "\"¡Vaya! ¿¡Así, de entrada!?\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "19283",
+      "original": "\"You got it! Gáe...[move textoff=0 opacity=255 base=hf_バーサーカー-怒 cx=88 layer=0 py=123 px=125 affine=(124,185,+0.0,1,255,88,88)(127,301,3.691,1,255,88,88)(132,374,24.146,1,255,88,88)(133,331,10.954,1,255,88,88)(136,348,13.57,1,255,88,88) time=300 cy=88 mag=1 deg=+0.0 accel=0][se storage=se115.wav][wm canskip=0][se storage=se290.wav][hffacechg chara=ランサー face=驚 layer=1 time=200][hfchance layer=1] Guagh!\"",
+      "traduccion": "\"¡Ya lo creo! Gáe...[move textoff=0 opacity=255 base=hf_バーサーカー-怒 cx=88 layer=0 py=123 px=125 affine=(124,185,+0.0,1,255,88,88)(127,301,3.691,1,255,88,88)(132,374,24.146,1,255,88,88)(133,331,10.954,1,255,88,88)(136,348,13.57,1,255,88,88) time=300 cy=88 mag=1 deg=+0.0 accel=0][se storage=se115.wav][wm canskip=0][se storage=se290.wav][hffacechg chara=ランサー face=驚 layer=1 time=200][hfchance layer=1] ¡Guaaj!\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "19284",
+      "original": "\"Oh, well. That's all Lancer amounts to.\"",
+      "traduccion": "\"Bueno, eso es todo lo que da Lancer.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "19285",
+      "original": "\"Now that the obstacle's out of the way, let's go, Big Brother. Oh, Berserker, you can leave now.\"",
+      "traduccion": "\"Ya que quitamos el obstáculo, vamos, hermano mayor. Ah, Berserker, ya puedes irte.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "19287",
+      "original": "\"Well, it's not like Lancer would die from that... [wait canskip=0 time=500][hffacechg chara=士郎 face=悩 layer=1 time=200][l][say storage=HIRI6_SHI_0040 _name=士郎]I think.\"",
+      "traduccion": "\"Bueno, no es como si Lancer fuera a morir por eso... [wait canskip=0 time=500][hffacechg chara=士郎 face=悩 layer=1 time=200][l][say storage=HIRI6_SHI_0040 _name=士郎]Creo.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "19288",
+      "original": "\"Hmph. He couldn't even serve as a scout. I suppose that's all spear fodder is good for.\"",
+      "traduccion": "\"Hum. Ni siquiera sirvió de explorador. Supongo que no se puede esperar más de la carne de cañón.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "19289",
+      "original": "\"Wow.\"",
+      "traduccion": "\"Vaya.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "19290",
+      "original": "\"Is defeating a mere peon something to be so happy about, puppet?\"",
+      "traduccion": "\"¿Tanto te alegra derrotar a un simple peón, muñeca?\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "19291",
+      "original": "\"Lancer is the lowest among us. He doesn't even have any basic human rights.\"",
+      "traduccion": "\"Lancer es el más insignificante de nosotros. Ni siquiera tiene derechos humanos básicos.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "19510",
+      "original": "\"...Well, give him some. He deserves that much.\"",
+      "traduccion": "\"...Bueno, dale algunos. Al menos se merece eso.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "19511",
+      "original": "\"...I don't like him, Shirou. I hate him as much as cats and cockroaches. Do something.\"",
+      "traduccion": "\"...No me cae bien, Shirou. Lo odio tanto como a los gatos y las cucarachas. Haz algo.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "19512",
+      "original": "\"H-huh!? [hfsweat layer=1]What do you expect me to do?\"",
+      "traduccion": "\"¿¡E-eh!? [hfsweat layer=1]¿Qué esperas que haga?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "19513",
+      "original": "\"You beat him once before.\"",
+      "traduccion": "\"Ya lo venciste una vez.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "19514",
+      "original": "\"B-but I had Tohsaka to back me up before[line len=2]\"",
+      "traduccion": "\"P-pero esa vez Tohsaka me ayudó[line len=2]\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "19515",
+      "original": "\"What, you can't beat him unless you do the dirty with Rin!?\"",
+      "traduccion": "\"¿¡Qué, no puedes vencerlo sin acostarte con Rin!?\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "19516",
+      "original": "\"Hey! Don't talk about that so loud!\"",
+      "traduccion": "\"¡Oye! ¡No digas eso tan alto!\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "19517",
+      "original": "\"Hmph! I can give you as much magical energy as you want. Hurry up and do something about him.\"",
+      "traduccion": "\"¡Hum! Puedo darte toda la energía mágica que quieras. ¡Apúrate y haz algo con él!\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "19518",
+      "original": "\"Do you have any idea what you're saying, Illya!?\"",
+      "traduccion": "\"¿¡Te das cuenta de lo que estás diciendo, Illya!?\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "19519",
+      "original": "\"...Hm. I'm surprised you would have such desires for a child.[lr]",
+      "traduccion": "\"...Mmm. Me sorprende que tengas esa clase de deseos hacia una niña.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "19520",
+      "original": "And that's coming from me, a Saber enjoyer.\"",
+      "traduccion": "Y eso que te lo digo yo, que soy admirador de Saber.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "19521",
+      "original": "\"What's [font italic=true]that[font italic=false] supposed to mean!?[lr]",
+      "traduccion": "\"¿¡Qué se supone que significa [font italic=true]eso[font italic=false]!?[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "19522",
+      "original": "[hfsweat layer=1]...Damn it, guess we gotta do this, then!\"",
+      "traduccion": "[hfsweat layer=1]...¡Maldición, parece que nos toca pelear!\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "19523",
+      "original": "\"Don't be in such a hurry to die, mongrel. Kotomine is on his way to pick up Lancer.\"",
+      "traduccion": "\"No tengas tanta prisa por morir, mestizo. Kotomine viene de camino a recoger a Lancer.\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "19524",
+      "original": "\"Oh, so the mighty King of Heroes is afraid to face us alone?\"",
+      "traduccion": "\"Ah, ¿así que el poderoso Rey de los Héroes teme enfrentarse solo a nosotros?\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "19525",
+      "original": "\"Surely you aren't asking me to take up cards against the likes of you?\"",
+      "traduccion": "\"No pretenderás que juegue a las cartas contra gente como ustedes, ¿verdad?\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "19526",
+      "original": "\"...Is that why you were waiting for Lancer?\"",
+      "traduccion": "\"...¿Por eso estabas esperando a Lancer?\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "19527",
+      "original": "\"What other reason would there be?\"",
+      "traduccion": "\"¿Por qué otro motivo iba a ser?\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "19528",
+      "original": "\"...Sounds like Lancer's got it rough.\"",
+      "traduccion": "\"...Parece que Lancer la tiene difícil.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "19529",
+      "original": "\"Thanks for waiting, Gilgamesh.\"",
+      "traduccion": "\"Gracias por esperar, Gilgamesh.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "19530",
+      "original": "\"Dammit, it won't go this way next time...\"",
+      "traduccion": "\"Maldición, la próxima vez no terminará así...\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "19531",
+      "original": "\"Lancer, that's a cliché that only losers say.\"",
+      "traduccion": "\"Lancer, esa frase gastada solo la dicen los perdedores.\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "19532",
+      "original": "\"Hmph. Then I'll show you the difference between us. [hffacechg chara=ギルガメッシュ face=喜 layer=0 time=200][l][say storage=HIRI6_GIL_0100 _name=ギルガメッシュ]With my own two hands!\"",
+      "traduccion": "\"Hum. Entonces te mostraré la diferencia entre tú y yo. [hffacechg chara=ギルガメッシュ face=喜 layer=0 time=200][l][say storage=HIRI6_GIL_0100 _name=ギルガメッシュ]¡Con mis propias manos!\""
+    }
+  ]
+}

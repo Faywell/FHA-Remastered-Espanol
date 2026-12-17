@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 3276,
+      "columna": "string",
+      "id": "321130",
+      "original": "The world is transient. Sometimes you have to let things go.",
+      "traduccion": "Todo en este mundo es pasajero. A veces hay que dejar ir las cosas."
+    },
+    {
+      "linea": 3277,
+      "columna": "string",
+      "id": "321131",
+      "original": "I didn't want that card at all.",
+      "traduccion": "No quería esa carta para nada."
+    },
+    {
+      "linea": 3278,
+      "columna": "string",
+      "id": "321132",
+      "original": "Indeed. You might want to start over from square one.",
+      "traduccion": "En efecto. Quizá te convenga empezar de nuevo."
+    },
+    {
+      "linea": 3279,
+      "columna": "string",
+      "id": "321133",
+      "original": "Not yet.",
+      "traduccion": "Todavía no."
+    },
+    {
+      "linea": 3280,
+      "columna": "string",
+      "id": "321134",
+      "original": "Hmm. Perhaps I'll return this minor title.",
+      "traduccion": "Mmm. Tal vez devuelva este título menor."
+    },
+    {
+      "linea": 3281,
+      "columna": "string",
+      "id": "321135",
+      "original": "I can't disappear yet.",
+      "traduccion": "Aún no puedo desaparecer."
+    },
+    {
+      "linea": 3282,
+      "columna": "string",
+      "id": "321136",
+      "original": "Pitiful, pitiful!",
+      "traduccion": "¡Patético, patético!"
+    },
+    {
+      "linea": 3283,
+      "columna": "string",
+      "id": "321137",
+      "original": "Looks like change is inevitable.",
+      "traduccion": "Parece que el cambio es inevitable."
+    },
+    {
+      "linea": 3284,
+      "columna": "string",
+      "id": "321138",
+      "original": "Kane!",
+      "traduccion": "¡Kane!"
+    },
+    {
+      "linea": 3285,
+      "columna": "string",
+      "id": "321139",
+      "original": "Are you coming?",
+      "traduccion": "¿Vienes?"
+    },
+    {
+      "linea": 3286,
+      "columna": "string",
+      "id": "321140",
+      "original": "That's reckless.",
+      "traduccion": "Eso es una imprudencia."
+    },
+    {
+      "linea": 3287,
+      "columna": "string",
+      "id": "321141",
+      "original": "A better-than-half-assed attack!",
+      "traduccion": "¡Al menos esta vez le pusiste ganas al ataque!"
+    },
+    {
+      "linea": 3288,
+      "columna": "string",
+      "id": "321142",
+      "original": "Time just stopped.",
+      "traduccion": "El tiempo acaba de detenerse."
+    },
+    {
+      "linea": 3289,
+      "columna": "string",
+      "id": "321143",
+      "original": "Conserve electricity.",
+      "traduccion": "Ahorra electricidad."
+    },
+    {
+      "linea": 3290,
+      "columna": "string",
+      "id": "321144",
+      "original": "Hmmm. Do you like wooden fish rap?",
+      "traduccion": "Mmm. ¿Te gusta el rap con tambor de madera?"
+    },
+    {
+      "linea": 3291,
+      "columna": "string",
+      "id": "321145",
+      "original": "Here I go!",
+      "traduccion": "¡Allá voy!"
+    },
+    {
+      "linea": 3292,
+      "columna": "string",
+      "id": "321146",
+      "original": "Get ready!",
+      "traduccion": "¡Prepárate!"
+    },
+    {
+      "linea": 3293,
+      "columna": "string",
+      "id": "321147",
+      "original": "I'll finish you in one blow!",
+      "traduccion": "¡Te liquidaré de un solo golpe!"
+    },
+    {
+      "linea": 3294,
+      "columna": "string",
+      "id": "321148",
+      "original": "Ow.",
+      "traduccion": "Ay."
+    },
+    {
+      "linea": 3295,
+      "columna": "string",
+      "id": "321149",
+      "original": "M-mayday! Mayday!",
+      "traduccion": "¡A-Auxilio! ¡Auxilio!"
+    },
+    {
+      "linea": 3296,
+      "columna": "string",
+      "id": "321150",
+      "original": "Master, no!",
+      "traduccion": "¡Master, no!"
+    },
+    {
+      "linea": 3297,
+      "columna": "string",
+      "id": "321151",
+      "original": "Osu! No going back now!",
+      "traduccion": "¡Osu! ¡Ya no hay vuelta atrás!"
+    },
+    {
+      "linea": 3298,
+      "columna": "string",
+      "id": "321152",
+      "original": "Osu! I'll take everything you're worth!",
+      "traduccion": "¡Osu! ¡Voy a quitarte todo lo que tienes!"
+    },
+    {
+      "linea": 3299,
+      "columna": "string",
+      "id": "321153",
+      "original": "You'll regret coming here!",
+      "traduccion": "¡Te arrepentirás de haber venido!"
+    },
+    {
+      "linea": 3300,
+      "columna": "string",
+      "id": "321154",
+      "original": "I did it, Master!",
+      "traduccion": "¡Lo conseguí, Master!"
+    },
+    {
+      "linea": 3301,
+      "columna": "string",
+      "id": "321155",
+      "original": "Heh! That's how you do it.",
+      "traduccion": "¡Je! Así se hace."
+    },
+    {
+      "linea": 3302,
+      "columna": "string",
+      "id": "321156",
+      "original": "Um, gotta collect the same cards...",
+      "traduccion": "Eh, tengo que juntar las cartas iguales..."
+    },
+    {
+      "linea": 3303,
+      "columna": "string",
+      "id": "321157",
+      "original": "Um, I'm gonna put these matching cards together!",
+      "traduccion": "Eh, ¡voy a juntar estas cartas que hacen juego!"
+    },
+    {
+      "linea": 3304,
+      "columna": "string",
+      "id": "321160",
+      "original": "Of course.",
+      "traduccion": "Por supuesto."
+    },
+    {
+      "linea": 3305,
+      "columna": "string",
+      "id": "321161",
+      "original": "Nice get!",
+      "traduccion": "¡Bien tomada!"
+    },
+    {
+      "linea": 3306,
+      "columna": "string",
+      "id": "321162",
+      "original": "That's mine.",
+      "traduccion": "Esa es mía."
+    },
+    {
+      "linea": 3307,
+      "columna": "string",
+      "id": "321163",
+      "original": "You could give me a freebie.",
+      "traduccion": "Podrías regalarme una."
+    },
+    {
+      "linea": 3308,
+      "columna": "string",
+      "id": "321164",
+      "original": "Cheapskate!",
+      "traduccion": "¡Tacaño!"
+    },
+    {
+      "linea": 3309,
+      "columna": "string",
+      "id": "321165",
+      "original": "Oh, can't take it?",
+      "traduccion": "Ah, ¿no la puedes tomar?"
+    },
+    {
+      "linea": 3310,
+      "columna": "string",
+      "id": "321166",
+      "original": "Oh, well.",
+      "traduccion": "Ah, bueno."
+    },
+    {
+      "linea": 3311,
+      "columna": "string",
+      "id": "321167",
+      "original": "Stop slacking off, Taiga.",
+      "traduccion": "Deja de holgazanear, Taiga."
+    },
+    {
+      "linea": 3312,
+      "columna": "string",
+      "id": "321168",
+      "original": "So close...",
+      "traduccion": "Por poco..."
+    },
+    {
+      "linea": 3313,
+      "columna": "string",
+      "id": "321169",
+      "original": "It won't happen again!",
+      "traduccion": "¡No volverá a pasar!"
+    },
+    {
+      "linea": 3314,
+      "columna": "string",
+      "id": "321170",
+      "original": "What?",
+      "traduccion": "¿Qué?"
+    },
+    {
+      "linea": 3315,
+      "columna": "string",
+      "id": "321171",
+      "original": "Heh heh, go ahead.",
+      "traduccion": "Je, je, adelante."
+    },
+    {
+      "linea": 3316,
+      "columna": "string",
+      "id": "321172",
+      "original": "Osu! Don't get careless!",
+      "traduccion": "¡Osu! ¡No bajes la guardia!"
+    },
+    {
+      "linea": 3317,
+      "columna": "string",
+      "id": "321173",
+      "original": "Don't just take it away!",
+      "traduccion": "¡No me la quites así!"
+    },
+    {
+      "linea": 3318,
+      "columna": "string",
+      "id": "321174",
+      "original": "Aaargh!",
+      "traduccion": "¡Aaaargh!"
+    },
+    {
+      "linea": 3319,
+      "columna": "string",
+      "id": "321175",
+      "original": "Don't take it!",
+      "traduccion": "¡No la tomes!"
+    },
+    {
+      "linea": 3320,
+      "columna": "string",
+      "id": "321176",
+      "original": "...I'll murder you.",
+      "traduccion": "...Voy a matarte."
+    },
+    {
+      "linea": 3321,
+      "columna": "string",
+      "id": "321177",
+      "original": "Fine, then.",
+      "traduccion": "Está bien, entonces."
+    },
+    {
+      "linea": 3322,
+      "columna": "string",
+      "id": "321178",
+      "original": "Osu!",
+      "traduccion": "¡Osu!"
+    },
+    {
+      "linea": 3323,
+      "columna": "string",
+      "id": "321179",
+      "original": "Master, I'm grabbing that right now!",
+      "traduccion": "¡Master, voy a tomar esa ahora mismo!"
+    },
+    {
+      "linea": 3324,
+      "columna": "string",
+      "id": "321180",
+      "original": "Ugh, so sloppy.",
+      "traduccion": "Uf, qué descuido."
+    },
+    {
+      "linea": 3325,
+      "columna": "string",
+      "id": "321181",
+      "original": "Why!?",
+      "traduccion": "¡¿Por qué?!"
+    },
+    {
+      "linea": 3326,
+      "columna": "string",
+      "id": "321182",
+      "original": "Aw, why?",
+      "traduccion": "Ay, ¿por qué?"
+    },
+    {
+      "linea": 3327,
+      "columna": "string",
+      "id": "321183",
+      "original": "Ahh, there!",
+      "traduccion": "¡Ah, ahí está!"
+    },
+    {
+      "linea": 3328,
+      "columna": "string",
+      "id": "321184",
+      "original": "It was there, right!?",
+      "traduccion": "¡¿Estaba ahí, verdad?!"
+    },
+    {
+      "linea": 3329,
+      "columna": "string",
+      "id": "321185",
+      "original": "Don't hide it...",
+      "traduccion": "No la escondas..."
+    },
+    {
+      "linea": 3330,
+      "columna": "string",
+      "id": "321186",
+      "original": "Heheheh, I'm not finished yet.",
+      "traduccion": "Je, je, je, aún no he terminado."
+    }
+  ]
+}

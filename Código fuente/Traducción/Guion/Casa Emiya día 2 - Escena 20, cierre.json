@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "5f03b65aecccbe68a1271e64065b57d0e35d5e3fc37a9bc731aee4c77194899f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/105qvi52bkbnu9rdhkssk8a6hb.epk",
+  "entradas": [
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "3257",
+      "original": "\"...So what did you need, Sakura?\"[lr]",
+      "traduccion": "\"...Y bien, Sakura, ¿qué necesitabas?\"[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "3258",
+      "original": "\"Uh, [wvl][shock vmax=20 time=400 count=-4]right! U-um![lr]",
+      "traduccion": "\"Eh, [wvl][shock vmax=20 time=400 count=-4]¡cierto! ¡E-Eh![lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "3259",
+      "original": "Just come with me, Senpai!\"[lr]",
+      "traduccion": "¡Solo ven conmigo, Senpai!\"[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "3260",
+      "original": "Sakura pulls at me.[lr]",
+      "traduccion": "Sakura tira de mí.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "3261",
+      "original": "Then, Rider adds, almost unconsciously,",
+      "traduccion": "Entonces Rider añade, casi sin darse cuenta:"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "3262",
+      "original": "\"Shirou. I know this is sudden, but I've changed my mind.[lr]",
+      "traduccion": "\"Shirou. Sé que es repentino, pero he cambiado de opinión.[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "3263",
+      "original": "I'll lend you the book, so go ahead and take your time with it. I've decided that I want to read alone.\"[lr]",
+      "traduccion": "Te presto el libro. Llévatelo y léelo con calma. He decidido que quiero leer sola.\"[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "3264",
+      "original": "\"Huh? But you just said...\"[lr]",
+      "traduccion": "\"¿Eh? Pero acabas de decir...\"[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "3265",
+      "original": "\"Oh, Senpai! Hurry up and come with me, please!\"",
+      "traduccion": "\"¡Ay, Senpai! ¡Date prisa y ven conmigo, por favor!\""
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "3266",
+      "original": "\"Is this about dinner? Do you want me to grill the fish after all? Or do we not have enough in the fridge? Did you want fresh rice?\"[lr]",
+      "traduccion": "\"¿Es por la cena? ¿Quieres que al final yo ase el pescado? ¿O nos falta algo en el refrigerador? ¿Querías arroz recién hecho?\"[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "3268",
+      "original": "\"It's not about dinner? Then, the kyudo club?\"[lr]",
+      "traduccion": "\"¿No es la cena? Entonces, ¿es algo del club de kyudo?\"[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "3270",
+      "original": "Sakura finally stops.[lr]",
+      "traduccion": "Sakura por fin se detiene.[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "3271",
+      "original": "She tenses, as if about to say something.[lr]",
+      "traduccion": "Se pone tensa, como si fuera a decir algo.[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "3272",
+      "original": "\".........[say storage=emi0220_sak_0130 name=桜][chgfg storage=桜私服03d(中) time=300 textoff=0]...?\"[lr]",
+      "traduccion": "\".........[say storage=emi0220_sak_0130 name=桜][chgfg storage=桜私服03d(中) time=300 textoff=0]...¿?\"[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "3273",
+      "original": "The question mark practically appears over my head.",
+      "traduccion": "Casi puedo ver el signo de interrogación encima de mi cabeza."
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "3274",
+      "original": "\"Sakura?\"[lr]",
+      "traduccion": "\"¿Sakura?\"[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "3275",
+      "original": "\"Ah... I'm sorry. What was I doing again?\"[lr]",
+      "traduccion": "\"Ah... Perdón. ¿Qué estaba haciendo?\"[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "3276",
+      "original": "...Um, that's what I'm asking.",
+      "traduccion": "...Eh, eso te estoy preguntando yo."
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "3277",
+      "original": "\"...That's a big thing to forget.[lr]",
+      "traduccion": "\"...Vaya cosa para olvidarse.[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "3278",
+      "original": "Are you feeling exhausted lately?\"[lr]",
+      "traduccion": "¿Te has sentido agotada últimamente?\"[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "3279",
+      "original": "\"N-no, not really...\"[lr]",
+      "traduccion": "\"N-No, la verdad...\"[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "3280",
+      "original": "\"No, I'm sure you are. You should take the day off. I can handle dinner on my own.[lr]",
+      "traduccion": "\"Seguro que sí. Deberías tomarte el día libre. Yo puedo encargarme de la cena.[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "3281",
+      "original": "Well, if that's all, then I'm going back to Rider's room to get[line len=2]\"",
+      "traduccion": "Bueno, si eso era todo, volveré al cuarto de Rider a buscar[line len=2]\""
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "3282",
+      "original": "\"N-n-n-no! You can't! [wvl canskip=0 time=200]S-Senpai,[cacheimage storage=桜私服10d(中),i衛宮邸廊下][wvl canskip=0 time=400] that's right, dinner. [wshock canskip=0][wm canskip=0][clfg][fg index=1000 pos=c storage=桜私服10d(中)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=-0.0 cx=398 imag=1.9 time=300 cy=43 mag=1 my=410 rot=-0.0 accel=2][fadein textoff=0 time=300 storage=i衛宮邸廊下 noclear=1][se storage=se317.wav][wvl]Okay.[shock vmax=20 time=600 count=4] Let's go make it right now!\"[lr]",
+      "traduccion": "\"¡N-N-N-No! ¡No puedes! [wvl canskip=0 time=200]S-Senpai,[cacheimage storage=桜私服10d(中),i衛宮邸廊下][wvl canskip=0 time=400] eso, la cena. [wshock canskip=0][wm canskip=0][clfg][fg index=1000 pos=c storage=桜私服10d(中)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=-0.0 cx=398 imag=1.9 time=300 cy=43 mag=1 my=410 rot=-0.0 accel=2][fadein textoff=0 time=300 storage=i衛宮邸廊下 noclear=1][se storage=se317.wav][wvl]Bien.[shock vmax=20 time=600 count=4] ¡Vamos a prepararla ahora mismo!\"[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "3283",
+      "original": "...[wait canskip=0 time=300]She's suddenly very spirited.[lr]",
+      "traduccion": "...[wait canskip=0 time=300]De repente se le ve llena de energía.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "3284",
+      "original": "I must have misread her as being tired.",
+      "traduccion": "Debí de equivocarme al pensar que estaba cansada."
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "3285",
+      "original": "\"Okay. Isn't it too early, though?\"[lr]",
+      "traduccion": "\"Bien. ¿Pero no es demasiado temprano?\"[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "3286",
+      "original": "\"That's okay! [cacheimage storage=桜私服03e(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=桜私服03e(中)]We have four, even five mouths to feed these days, and people get hungrier in the fall!\"[lr]",
+      "traduccion": "\"¡No pasa nada! [cacheimage storage=桜私服03e(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=桜私服03e(中)]Estos días tenemos cuatro bocas que alimentar, y a veces hasta cinco. ¡En otoño da más hambre!\"[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "3287",
+      "original": "\"Nah, I mean...maybe you and Saber do. And Fuji-nee too.\"",
+      "traduccion": "\"Bueno, digo... quizá a ti y a Saber. Y también a Fuji-nee.\""
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "3288",
+      "original": "\"Yes! Isn't it nice to work hard at cooking during this season when the rice tastes good!? Ahahaha!\"[lr]",
+      "traduccion": "\"¡Sí! ¡¿No es bonito esmerarse en la cocina justo en esta época, cuando el arroz sabe tan bien?! ¡Ja, ja, ja!\"[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "3289",
+      "original": "Sakura laughs unnaturally.[lr]",
+      "traduccion": "Sakura se ríe con poca naturalidad.[lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "3290",
+      "original": "...She's being very forceful, like she needs to keep me in the kitchen.",
+      "traduccion": "...Está insistiendo mucho, como si necesitara retenerme en la cocina."
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "3291",
+      "original": "\"...All right. Dinner is important to you today, huh?[lr]",
+      "traduccion": "\"...Muy bien. Así que hoy te importa mucho la cena, ¿eh?[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "3292",
+      "original": "Then I'll put some spirit into it. I should go ask Rider what she wants to eat.\"[lr]",
+      "traduccion": "Entonces le pondré ganas. Debería preguntarle a Rider qué quiere comer.\"[lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "3293",
+      "original": "\"N-n-no! I said no! [cacheimage storage=桜私服08k(中),i衛宮邸廊下][wvl][wshock canskip=0][wm canskip=0][clfg][fg index=1000 pos=c storage=桜私服08k(中)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=-0.0 cx=398 imag=1.9 time=300 cy=43 mag=1 my=410 rot=-0.0 accel=2][fadein textoff=0 time=300 storage=i衛宮邸廊下 noclear=1][shock vmax=20 time=600 count=4][se storage=se317.wav]Rider doesn't care about food, so you're only going to bother her!\"",
+      "traduccion": "\"¡N-N-No! ¡Dije que no! [cacheimage storage=桜私服08k(中),i衛宮邸廊下][wvl][wshock canskip=0][wm canskip=0][clfg][fg index=1000 pos=c storage=桜私服08k(中)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=-0.0 cx=398 imag=1.9 time=300 cy=43 mag=1 my=410 rot=-0.0 accel=2][fadein textoff=0 time=300 storage=i衛宮邸廊下 noclear=1][shock vmax=20 time=600 count=4][se storage=se317.wav]¡A Rider le da igual la comida! ¡Solo la vas a molestar!\""
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "3294",
+      "original": "This smells.[lr]",
+      "traduccion": "Esto huele raro.[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "3295",
+      "original": "Sakura's behaving way too suspiciously.[lr]",
+      "traduccion": "Sakura se está comportando de forma demasiado sospechosa.[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "3296",
+      "original": "That said, [lr]",
+      "traduccion": "Dicho eso, [lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "3297",
+      "original": "well, how do I put this...",
+      "traduccion": "bueno, ¿cómo lo explico...?"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "3298",
+      "original": "\"See, look at this! [movefg opacity=0 time=400 pos=l accel=2 storage=桜私服03e(近) textoff=0][cacheimage storage=桜私服07e(近)][wvl canskip=false time=150][movefg opacity=255 time=300 pos=l accel=-2 storage=桜私服07e(近) textoff=0]I actually brought you an apron! Look, it has a crab and egg pattern! I thought it would look good on you, so I wanted to surprise you!\"",
+      "traduccion": "\"¡Mira esto! [movefg opacity=0 time=400 pos=l accel=2 storage=桜私服03e(近) textoff=0][cacheimage storage=桜私服07e(近)][wvl canskip=false time=150][movefg opacity=255 time=300 pos=l accel=-2 storage=桜私服07e(近) textoff=0]¡Te traje un delantal! ¡Fíjate, tiene dibujos de cangrejos y huevos! Pensé que te quedaría bien y quise darte una sorpresa.\""
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "3299",
+      "original": "[move time=120 path=(-24,51,255)(-32,63,255) storage=桜私服07e(近) accel=0 spline=1 textoff=0]\"And look, [wait canskip=false time=250][move time=80 path=(-21,53,255)(4,50,255)(21,52,255)(33,63,255) storage=桜私服07e(近) accel=2 spline=1 textoff=0]it does look [wait canskip=false time=220][move time=80 path=(21,52,255)(4,50,255)(-21,53,255)(-32,63,255) storage=桜私服07e(近) accel=2 spline=1 textoff=0]great on you!\" [wait canskip=false time=200][movefg opacity=255 time=300 pos=l accel=3 storage=桜私服07e(近) textoff=0]Sakura fusses over me.[lr]",
+      "traduccion": "[move time=120 path=(-24,51,255)(-32,63,255) storage=桜私服07e(近) accel=0 spline=1 textoff=0]\"¡Y mira, [wait canskip=false time=250][move time=80 path=(-21,53,255)(4,50,255)(21,52,255)(33,63,255) storage=桜私服07e(近) accel=2 spline=1 textoff=0]sí que te queda [wait canskip=false time=220][move time=80 path=(21,52,255)(4,50,255)(-21,53,255)(-32,63,255) storage=桜私服07e(近) accel=2 spline=1 textoff=0]genial!\" [wait canskip=false time=200][movefg opacity=255 time=300 pos=l accel=3 storage=桜私服07e(近) textoff=0]Sakura revolotea a mi alrededor.[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "3300",
+      "original": "I'm not sure why she's doing this, but[lr]",
+      "traduccion": "No sé muy bien por qué lo hace, pero[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "3301",
+      "original": "somehow, [wm canskip=0][chgfg time=200 storage=桜私服10b(近) textoff=0 last=桜私服07e(近)]watching her gives me energy.",
+      "traduccion": "de algún modo [wm canskip=0][chgfg time=200 storage=桜私服10b(近) textoff=0 last=桜私服07e(近)]verla así me anima."
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "3302",
+      "original": "\"Okay. I don't know what's going on, but I can tell how driven you are.[lr]",
+      "traduccion": "\"Bien. No sé qué está pasando, pero se nota que tienes muchas ganas.[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "3303",
+      "original": "I'll do everything I can to help you, so let's make a dinner that'll blow everyone's socks off.\"[lr]",
+      "traduccion": "Te ayudaré en todo lo que pueda. Hagamos una cena que deje a todos con la boca abierta.\"[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "3304",
+      "original": "\"Y-yay! Thank you so much, Senpai! [wvl][move textoff=0 time=120 path=(190,74,255)(190,48,255)(190,68,255)(190,41,255)(190,68,255)(190,41,255) storage=桜私服07e(近) accel=0]Let's try your apron on right now!\"",
+      "traduccion": "\"¡B-Bien! ¡Muchas gracias, Senpai! [wvl][move textoff=0 time=120 path=(190,74,255)(190,48,255)(190,68,255)(190,41,255)(190,68,255)(190,41,255) storage=桜私服07e(近) accel=0]¡Vamos a probarte el delantal ahora mismo!\""
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "3305",
+      "original": "Sakura puts the apron on me, looking genuinely happy.[lr]",
+      "traduccion": "Sakura me pone el delantal con expresión de genuina alegría.[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "3306",
+      "original": "Now...[lr]",
+      "traduccion": "Y ahora...[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "3307",
+      "original": "My plans have changed, but Sakura's smile gives me energy.[lr]",
+      "traduccion": "Mis planes han cambiado, pero la sonrisa de Sakura me anima.[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "3308",
+      "original": "I'll put everything I've got into making a feast tonight.",
+      "traduccion": "Voy a darlo todo para que esta noche tengamos un festín."
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "903265",
+      "original": "\"Oh, Senpai! Hurry up and come with me, please!\"[r]",
+      "traduccion": "\"¡Ay, Senpai! ¡Date prisa y ven conmigo, por favor!\"[r]"
+    }
+  ]
+}

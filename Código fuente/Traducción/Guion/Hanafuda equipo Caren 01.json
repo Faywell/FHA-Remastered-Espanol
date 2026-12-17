@@ -1,0 +1,357 @@
+{
+  "sha256_origen": "ee6c5f9d31b316237959aa267e7ec7c33f2d9905da0a5208e1427401c22eb886",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3pro7a4vc2n8ji1mi6fhv78csc.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "19545",
+      "original": "\"Let's go on a retreat.\"",
+      "traduccion": "\"Vámonos de retiro.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "19548",
+      "original": "\"...I thought you'd react more, not freeze like the old TV in the lobby.[lr]",
+      "traduccion": "\"...Esperaba que reaccionaran un poco. Se quedaron congelados como el televisor viejo del vestíbulo.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "19549",
+      "original": "Is it time to buy another one, Lancer?\"",
+      "traduccion": "¿Será hora de comprar otro, Lancer?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "19550",
+      "original": "\"Nah, I just froze up because I couldn't decide on a comeback.\"",
+      "traduccion": "\"No. Me quedé en blanco porque no sabía qué contestarte.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "19551",
+      "original": "\"What spurred the sudden change of heart from our slave driver?\"",
+      "traduccion": "\"¿A qué viene este cambio de actitud tan repentino de nuestra capataz?\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "19552",
+      "original": "\"Mm. Was it strange of me to offer?\"",
+      "traduccion": "\"Mmm. ¿Tan extraña te pareció la propuesta?\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "19553",
+      "original": "\"Yeah; [hfchance layer=1]zero preamble, [wm canskip=0][wait canskip=0 time=100][hfchance layer=1]zero context, [wm canskip=0][wait canskip=0 time=100][hfchance layer=1]and zero sincerity.[wm canskip=0][wait canskip=0 time=100][hffacechg chara=アロハランサー face=呆れ layer=1 time=300] That's why I can't believe you're trying to act like a boxer (sister).\"",
+      "traduccion": "\"Sí. [hfchance layer=1]Cero preámbulo, [wm canskip=0][wait canskip=0 time=100][hfchance layer=1]cero contexto [wm canskip=0][wait canskip=0 time=100][hfchance layer=1]y cero sinceridad.[wm canskip=0][wait canskip=0 time=100][hffacechg chara=アロハランサー face=呆れ layer=1 time=300] No me creo que ahora quieras hacerte la boxeadora (hermana).\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "19554",
+      "original": "\"You think so too, right?[lr]",
+      "traduccion": "\"Tú también lo piensas, ¿no?[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "19555",
+      "original": "It's a pretty odd thing to hear from our black-hearted Master.\"",
+      "traduccion": "Es raro oír algo así de nuestra Master de corazón negro.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "19556",
+      "original": "\"...Do you agree, Archer?\"",
+      "traduccion": "\"...¿Estás de acuerdo, Archer?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "19557",
+      "original": "\"Mmm... While this is hardly the first time you've behaved strangely, Caren, this proposal does seem out of character.\"",
+      "traduccion": "\"Mmm... Esta no es la primera vez que te portas de manera extraña, Caren, pero la propuesta sí parece poco propia de ti.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "19558",
+      "original": "\"After all, both the TV in the lobby and Lancer will function if you give them a good smack.\"",
+      "traduccion": "\"Al fin y al cabo, tanto el televisor del vestíbulo como Lancer empiezan a funcionar si les das un buen golpe.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "19559",
+      "original": "\"...I see. Insightful as ever, Archer.\"",
+      "traduccion": "\"...Entiendo. Perspicaz como siempre, Archer.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "19560",
+      "original": "\"We should indeed wait to replace faulty equipment until after it fails. It would be greedy to buy a new appliance before the old one has broken.\"",
+      "traduccion": "\"Ciertamente, deberíamos esperar a que un aparato se estropee antes de cambiarlo. Sería un exceso comprar uno nuevo si el viejo todavía funciona.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "19561",
+      "original": "\"If anyone here is broken, it's obviously you.\"",
+      "traduccion": "\"Si hay alguien que está mal de aquí, salta a la vista que eres tú.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "19562",
+      "original": "\"There's the Caren we all know.\"",
+      "traduccion": "\"Esa es la Caren que todos conocemos.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "19563",
+      "original": "\"Sorry, what were we talking about again? Something about excreting in each other's company?\"",
+      "traduccion": "\"Perdón, ¿de qué hablábamos? ¿De algo como hacer nuestras necesidades en compañía?\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "19564",
+      "original": "\"...Sorry, Caren. I know you're into that stuff, but it's not really up my alley.\"[nolr]",
+      "traduccion": "\"...Perdón, Caren. Sé que te gustan esas cosas, pero no son lo mío.\"[nolr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "19565",
+      "original": "\"Do you want to die?\"[rf][nolr]",
+      "traduccion": "\"¿Quieres morir?\"[rf][nolr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "19566",
+      "original": "\"Aw, don't be like that. Your poor sense of humor is one of your flaws. Even if I was being dead serious.\"",
+      "traduccion": "\"Ay, no te pongas así. El mal sentido del humor es uno de tus defectos. Aunque yo lo decía completamente en serio.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "19567",
+      "original": "\"That sounds like something Avenger might be interested in, so try asking him if you're looking for company.\"",
+      "traduccion": "\"Suena a algo que le interesaría a Avenger. Si buscas compañía, pregúntale a él.\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "19569",
+      "original": "\"[font italic=true]That's[font italic=false] what makes you blush? What a bad joke... [wait canskip=0 time=400][hffacechg chara=アロハランサー face=楽 layer=1 time=200][hfwww layer=1]So, what's this company retreat? We going to an onsen resort in the mountains?\"",
+      "traduccion": "\"¿[font italic=true]Eso[font italic=false] es lo que te hace sonrojar? Qué mal chiste... [wait canskip=0 time=400][hffacechg chara=アロハランサー face=楽 layer=1 time=200][hfwww layer=1]Bueno, ¿en qué consiste ese retiro en grupo? ¿Nos vamos a unas aguas termales en las montañas?\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "19570",
+      "original": "\"Oh, you've heard of it, Lancer?[lr]",
+      "traduccion": "\"Ah, ¿has oído hablar de eso, Lancer?[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "19571",
+      "original": "Did someone mention it to you?\"",
+      "traduccion": "¿Alguien te lo mencionó?\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "19572",
+      "original": "\"A little. I heard something like that going around earlier. The first person to get in the bath gets their wish granted, or whatever.\"",
+      "traduccion": "\"Algo oí. Antes corría un rumor parecido. Que al primero que se meta en el baño se le cumple un deseo o algo así.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "19573",
+      "original": "\"That sounds awfully impressive...\"[lr]",
+      "traduccion": "\"Eso suena impresionante...\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "19574",
+      "original": "\"Wait, you actually have a wish, Caren!?\"",
+      "traduccion": "\"Un momento, ¿¡de verdad tienes un deseo, Caren!?\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "19575",
+      "original": "\"Not particularly. The world is full of misfortune.[lr]",
+      "traduccion": "\"Ninguno en particular. El mundo está lleno de desgracias.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "19576",
+      "original": "I personally feel fulfilled, so there is nothing more that I would wish for.\"",
+      "traduccion": "Por mi parte me siento satisfecha, así que no deseo nada más.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "19577",
+      "original": "\"Huh? Then what's the point in going?\"",
+      "traduccion": "\"¿Eh? ¿Entonces de qué sirve ir?\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "19578",
+      "original": "\"I said it would be a retreat. A vacation.[lr]",
+      "traduccion": "\"Dije que sería un retiro. Unas vacaciones.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "19579",
+      "original": "You two have as much of a right to it as I do.\"",
+      "traduccion": "Los dos tienen tanto derecho como yo.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "19580",
+      "original": "\"...Oi.[lr]",
+      "traduccion": "\"...Oye.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "19581",
+      "original": "What'd you do to get her so hacked off?\"",
+      "traduccion": "¿Qué hiciste para enojarla tanto?\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "19582",
+      "original": "\"Nothing comes to mind. It must have been some blunder of yours. Like that one time you didn't make her an omelet for breakfast.\"",
+      "traduccion": "\"No se me ocurre nada. Seguro que metiste la pata tú. Como aquella vez que no le hiciste una tortilla para desayunar.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "19583",
+      "original": "\"How rude. Do I strike you as the petty sort?\"",
+      "traduccion": "\"Qué groseros. ¿Les parezco tan mezquina?\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "19584",
+      "original": "\"The truth is, this morning I buried a small animal which had been run over by a car.\"",
+      "traduccion": "\"Lo cierto es que esta mañana enterré a un animalito que había atropellado un auto.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "19585",
+      "original": "\"While I did so, it occurred to me that you two deserve a reward.\"",
+      "traduccion": "\"Mientras lo hacía, pensé que los dos se merecían una recompensa.\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "19586",
+      "original": "\"Bollocks.\"",
+      "traduccion": "\"No me lo trago.\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "19587",
+      "original": "\"Who thinks of [font italic=true]vacations[font italic=false] at a time like that?\"",
+      "traduccion": "\"¿Quién piensa en [font italic=true]vacaciones[font italic=false] en un momento así?\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "19589",
+      "original": "So, will you be coming?\"",
+      "traduccion": "Entonces, ¿vendrán?\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "19590",
+      "original": "\"Sure, I'll bite.[lr]",
+      "traduccion": "\"Claro, me apunto.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "19591",
+      "original": "Insane as the source of it might be, I appreciate the thought.\"",
+      "traduccion": "Por disparatado que sea el origen de la idea, agradezco el gesto.\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "19592",
+      "original": "\"True. I doubt we'll ever get another chance to take a vacation again.\"",
+      "traduccion": "\"Es cierto. Dudo que volvamos a tener ocasión de irnos de vacaciones.\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "19593",
+      "original": "\"All right! If it's happening, we'd better get ready. Hey, kid, don't forget your Noble Phantasm. I have a feeling we're going to run into a lot of troublemakers.\"",
+      "traduccion": "\"¡Perfecto! Si vamos a ir, será mejor prepararnos. Oye, chico, no olvides tu Noble Phantasm. Algo me dice que nos toparemos con más de un alborotador.\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "19594",
+      "original": "\"Aw, shucks. Make sure you don't accidentally bring a laundry pole with you instead, Lancer.\"[nolr]",
+      "traduccion": "\"Vaya. Asegúrate de no traer un palo de tender la ropa por error, Lancer.\"[nolr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "19595",
+      "original": "\"...Hehe. You're all so eager.[lr]",
+      "traduccion": "\"...Je, je. Qué entusiasmo.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "19596",
+      "original": "I'm happy to see this look on your faces, even if you were tricked into it.\"",
+      "traduccion": "Me alegra verles esa cara, aunque haya tenido que engañarlos.\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "19597",
+      "original": "\"Yes, let us enjoy this day to the fullest.\"",
+      "traduccion": "\"Sí, disfrutemos el día al máximo.\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "19598",
+      "original": "\"Now... [wait canskip=0 time=800][hfstamp layer=0]Scurry forth in the name of my desires, you pitiful dogs.\"",
+      "traduccion": "\"Ahora... [wait canskip=0 time=800][hfstamp layer=0]Pónganse en marcha y cumplan mis deseos, perros miserables.\""
+    }
+  ]
+}

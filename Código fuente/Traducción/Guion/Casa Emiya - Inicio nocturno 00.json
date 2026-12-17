@@ -1,0 +1,28 @@
+{
+  "sha256_origen": "3d7f910c8f7df2566fb1b5840ced5a632ddf271629599fcca8f2c1082cdaa310",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2i9sket02t757s204ikdk7invp.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "29774",
+      "original": "It's past 9:00 PM, after dinner.[lr]",
+      "traduccion": "Ya pasaron las nueve de la noche. Ya cenamos.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "29775",
+      "original": "Dinner ended without any major incidents, and everyone returned to their own rooms.[lr]",
+      "traduccion": "La cena terminó sin grandes incidentes y cada quien volvió a su cuarto.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "29776",
+      "original": "It's still too early to sleep, so how should I enjoy the rest of my time?",
+      "traduccion": "Todavía es temprano para dormir. ¿Cómo aprovecho lo que queda de la noche?"
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "12957adb3a3a990e15f491e5ed7598c55d04dc5bf2ae03b5a2f0dc21be1d6b93",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0e48k71fsdomgcpo2k9299ump3.epk",
+  "entradas": [
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "14875",
+      "original": "\"You don't remember?\"",
+      "traduccion": "\"¿No lo recuerdas?\""
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "14876",
+      "original": "\"Yeah. When I came to my senses, I was lying on the floor, the wand was inside the box, and there was just a note written to myself that said to 'never use that stupid wand ever again.'\"[lr]",
+      "traduccion": "\"Sí. Cuando volví en mí, estaba tirada en el suelo, la varita estaba dentro del cofre y solo había una nota que me había dejado yo misma: 'No vuelvas a usar esa varita idiota jamás'.\"[lr]"
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "14877",
+      "original": "\"So you don't have any memory of right after you used the wand to when you let go of it... So, what other actual damage was there?\"",
+      "traduccion": "\"O sea, no recuerdas nada entre el momento en que usaste la varita y el momento en que la soltaste... ¿Y qué otros daños llegaste a notar?\""
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "14878",
+      "original": "\"...I have no idea. But from that day on, I lost my friends.[lr]",
+      "traduccion": "\"...No tengo idea. Pero desde aquel día perdí a mis amigos.[lr]"
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "14879",
+      "original": "...Of course I was sticking through as an overachiever, so they all kept their distance from me. They all seemed to run away from me with eyes like they were looking at something scary or crazy.\"",
+      "traduccion": "...Claro, como siempre me esforzaba por sobresalir, ya guardaban las distancias. Pero a partir de entonces parecían huir de mí y me miraban como si hubieran visto algo aterrador o de locos.\""
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "14881",
+      "original": "What happened during that blank gap of hours?[lr]",
+      "traduccion": "¿Qué pasó en esas horas en blanco?[lr]"
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "14882",
+      "original": "So the only ones that know the truth are Tohsaka's friends at the time and this wand.[lr]",
+      "traduccion": "Entonces los únicos que saben la verdad son los amigos de Tohsaka de aquella época y esta varita.[lr]"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "14883",
+      "original": "\"...I see... Either way, that means we shouldn't involve ourselves with it.\"[lr]",
+      "traduccion": "\"...Ya veo... Sea como sea, mejor no nos metamos con ella.\"[lr]"
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "14884",
+      "original": "That thing's definitely a cursed item.",
+      "traduccion": "Sin duda es un objeto maldito."
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "14885",
+      "original": "\"No, it's a misunderstanding, Shirou![lr]",
+      "traduccion": "\"¡No, es un malentendido, Shirou![lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "14886",
+      "original": "The reason that Rin lost her friends was her own fault. That was not my responsibility!\"[lr]",
+      "traduccion": "Rin perdió a sus amigos por culpa suya. ¡Yo no tuve nada que ver!\"[lr]"
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "14887",
+      "original": "\"It's not a matter of a misunderstanding.[lr]",
+      "traduccion": "\"No es cuestión de un malentendido.[lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "14888",
+      "original": "If you're going to plead innocence, then be clear about what you did to me and what happened that day.\"",
+      "traduccion": "Si vas a declararte inocente, dime con claridad qué me hiciste y qué pasó ese día.\""
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "14889",
+      "original": "\"All you did was go out to town and went onstage at the park that everyone gathers at.[lr]",
+      "traduccion": "\"Solo saliste a la ciudad y te subiste al escenario del parque en el que se reúne todo el mundo.[lr]"
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "14890",
+      "original": "Like an idol from the 1980s. [cacheimage storage=カレイドステッキ(マイルド)04][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=カレイドステッキ(マイルド)04]Like, \"Hey everyone, thanks for gathering for me today!\"[cacheimage storage=カレイドステッキ(マイルド)02][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=カレイドステッキ(マイルド)02] That kind of thing.[lr]",
+      "traduccion": "Como una idol de los años ochenta. [cacheimage storage=カレイドステッキ(マイルド)04][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=カレイドステッキ(マイルド)04]Algo así como: '¡Hola a todos! ¡Gracias por venir a verme hoy!'.[cacheimage storage=カレイドステッキ(マイルド)02][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=カレイドステッキ(マイルド)02] Por el estilo.[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "14891",
+      "original": "Everyone was totally turned off by it, but you seemed like you were having fun from start to finish[heart]\"",
+      "traduccion": "A todos les dio muchísima vergüenza ajena, pero tú parecías divertirte de principio a fin[heart]\""
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "14893",
+      "original": "What is this mental trauma that just hurts to think about?",
+      "traduccion": "¿Qué clase de trauma es ese, que duele solo de imaginarlo?"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "14894",
+      "original": "\"...I-I know that. I captured one of the kids running away and asked about it. The problem is why I did such a thing.\"[lr]",
+      "traduccion": "\"...E-Eso ya lo sé. Atrapé a uno de los niños que salían corriendo y se lo pregunté. La cuestión es por qué hice algo así.\"[lr]"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "14895",
+      "original": "\"Oh, the reason is clear.[lr]",
+      "traduccion": "\"Ah, el motivo está clarísimo.[lr]"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "14896",
+      "original": "You used me and transformed into 'Rin that's good at singing.'\"[lr]",
+      "traduccion": "Me usaste para transformarte en 'la Rin que canta bien'.\"[lr]"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "14897",
+      "original": "\"[line len=3]Huh?\"",
+      "traduccion": "\"[line len=3]¿Qué?\""
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "14898",
+      "original": "\"Yes. You were adorable that day.[lr]",
+      "traduccion": "\"Sí. Aquel día estabas adorable.[lr]"
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "14899",
+      "original": "You were feeling down that you were laughed at from hiccuping at the best part while you were singing.[lr]",
+      "traduccion": "Estabas abatida porque se habían reído de ti cuando te dio hipo en la mejor parte de la canción.[lr]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "14900",
+      "original": "'I have to be the best at singing,' [wvl canskip=0 time=400]you said. I was touched by you crying while practicing, [cacheimage storage=カレイドステッキ(あおり),カレイドステッキ(マイルド)02][wvl][movefg textoff=0 opacity=255 left=0 top=152 time=200 accel=2 storage=カレイドステッキ(あおり)][movefg textoff=0 opacity=255 left=-594 top=-44 time=200 accel=0 storage=カレイドステッキ(マイルド)02][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=255 left=0 top=-36 time=8000 accel=0 storage=カレイドステッキ(あおり)]so I thought that I should toy with you, [wvl canskip=0 time=500]I mean, be of help to you.\"",
+      "traduccion": "'Tengo que ser la mejor cantando', [wvl canskip=0 time=400]dijiste. Me conmovió verte llorar mientras practicabas. [cacheimage storage=カレイドステッキ(あおり),カレイドステッキ(マイルド)02][wvl][movefg textoff=0 opacity=255 left=0 top=152 time=200 accel=2 storage=カレイドステッキ(あおり)][movefg textoff=0 opacity=255 left=-594 top=-44 time=200 accel=0 storage=カレイドステッキ(マイルド)02][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=255 left=0 top=-36 time=8000 accel=0 storage=カレイドステッキ(あおり)]Así que pensé que debía jugar contigo, [wvl canskip=0 time=500]digo, prestarte mi ayuda.\""
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "14901",
+      "original": "\"T-The details don't matter![lr]",
+      "traduccion": "\"¡L-Los detalles dan igual![lr]"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "14902",
+      "original": "W-What? That's the most terrifying phrase in the world. Transforming into a 'me that's good at singing'!?\"",
+      "traduccion": "¿Q-Qué? Esa es la frase más aterradora del mundo. ¡¿Transformarme en 'una yo que cante bien'?!\""
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "14903",
+      "original": "\"Like I said, transforming is transforming.[lr]",
+      "traduccion": "\"Como dije, transformarse es transformarse.[lr]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "14904",
+      "original": "I am the Kaleidostick, the happy Mystic Code like no other that was made by Zelretch, who travels through parallel worlds![lr]",
+      "traduccion": "¡Soy el Kaleidostick, el Mystic Code más alegre que existe, fabricado por Zelretch, el viajero entre mundos paralelos![lr]"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "14905",
+      "original": "Shall I call this ability 'Prism Trance'?[lr]",
+      "traduccion": "¿Y si llamo a esta habilidad 'Prism Trance'?[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "14906",
+      "original": "I am a lyrical item of nightmares that can allow the user, Rin, to change her skills with another Rin!\"",
+      "traduccion": "¡Soy un objeto lírico de pesadilla que permite a su usuaria, Rin, intercambiar habilidades con otra Rin!\""
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "14907",
+      "original": "[font italic=true]...Huh?[font italic=false][lr]",
+      "traduccion": "[font italic=true]...¿Eh?[font italic=false][lr]"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "14908",
+      "original": "[font italic=true]The skills of another Tohsaka, with this Tohsaka... What?[font italic=false]",
+      "traduccion": "[font italic=true]Las habilidades de otra Tohsaka, con esta Tohsaka... ¿Qué?[font italic=false]"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "14909",
+      "original": "\"...No way. So, you actually mean I transformed!?\"[lr]",
+      "traduccion": "\"...No puede ser. ¡¿Dices que de verdad me transformé?!\"[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "14910",
+      "original": "\"Heh heh heh. As expected of the family head of the Tohsaka family, you understood my explanation well. [l][say storage=cty0224_maj_0101 name=マジカルルビー][wm canskip=0][chgfg textoff=0 time=200 storage=カレイドステッキ(マイルド)01b][chgfg textoff=0 time=100 storage=カレイドステッキ(マイルド)01a][chgfg textoff=0 time=200 storage=カレイドステッキ(マイルド)01b]Ruby is surprised. [l][say storage=cty0224_maj_0102 name=マジカルルビー][chgfg textoff=0 time=300 storage=カレイドステッキ(マイルド)03]Really I wanted to keep it vague like this. [move textoff=0 time=180 path=(348,36,255)(348,19,255) storage=カレイドステッキ(マイルド)03 accel=-2]Teehee.\"",
+      "traduccion": "\"Je, je, je. Como era de esperar de la cabeza de la familia Tohsaka, entendiste bien mi explicación. [l][say storage=cty0224_maj_0101 name=マジカルルビー][wm canskip=0][chgfg textoff=0 time=200 storage=カレイドステッキ(マイルド)01b][chgfg textoff=0 time=100 storage=カレイドステッキ(マイルド)01a][chgfg textoff=0 time=200 storage=カレイドステッキ(マイルド)01b]Ruby está sorprendida. [l][say storage=cty0224_maj_0102 name=マジカルルビー][chgfg textoff=0 time=300 storage=カレイドステッキ(マイルド)03]La verdad, quería dejarlo así de vago. [move textoff=0 time=180 path=(348,36,255)(348,19,255) storage=カレイドステッキ(マイルド)03 accel=-2]Je, je.\""
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "14911",
+      "original": "She smiles saying she gives up... A voice like that...belongs to Kaleidostick, no, Magical Ruby.[lr]",
+      "traduccion": "Se ríe como diciendo que se rinde... Esa voz es del Kaleidostick, no, de Magical Ruby.[lr]"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "14912",
+      "original": "I repeat, but just her voice is catastrophically adorable.",
+      "traduccion": "Lo repito, pero su voz por sí sola es desastrosamente adorable."
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "14913",
+      "original": "\"...No, don't get fooled.[lr]",
+      "traduccion": "\"...No, no te dejes engañar.[lr]"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "14914",
+      "original": "Hey, Tohsaka. What was that about?\"[lr]",
+      "traduccion": "Oye, Tohsaka, ¿de qué está hablando?\"[lr]"
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "14915",
+      "original": "\"...Like it said, a transformation.[lr]",
+      "traduccion": "\"...De lo que acaba de decir. Una transformación.[lr]"
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "14916",
+      "original": "It's hard to believe, but this wand... The Kaleidostick is an item that can transform the user.\"",
+      "traduccion": "Cuesta creerlo, pero esta varita... El Kaleidostick es un objeto capaz de transformar a su usuario.\""
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "14917",
+      "original": "\"For example, I try to brew you some delicious tea. But I can't brew tea well.[lr]",
+      "traduccion": "\"Por ejemplo, quiero prepararte un té delicioso, pero no sé preparar bien el té.[lr]"
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "14918",
+      "original": "In that moment, all I have to do is wave the wand once and voilà.[lr]",
+      "traduccion": "En ese momento, solo tengo que agitar la varita una vez y voilà.[lr]"
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "14919",
+      "original": "I turn into 'Rin Tohsaka who is an expert at brewing tea' that must be in a parallel universe and will be able to brew delicious tea.[lr]",
+      "traduccion": "Me convierto en 'Rin Tohsaka, experta en preparar el té', que debe de existir en un universo paralelo, y puedo preparar un té delicioso.[lr]"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "14920",
+      "original": "No, to be exact, I can borrow just that skill for a moment.\"",
+      "traduccion": "No, para ser exacta, puedo tomar prestada solo esa habilidad por un momento.\""
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "14921",
+      "original": "\"I see... So you can download just the ability you need... Right?\"[lr]",
+      "traduccion": "\"Ya veo... Entonces puedes descargar solo la habilidad que necesitas... ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "14922",
+      "original": "\"Huh? Download?\"",
+      "traduccion": "\"¿Eh? ¿Descargar?\""
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "14923",
+      "original": "\"Yes. Putting Rin who is behind the times aside, that is correct, Shirou.[lr]",
+      "traduccion": "\"Sí. Dejemos a un lado a Rin, que se quedó en el pasado. Es correcto, Shirou.[lr]"
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "14924",
+      "original": "The Rin in this world may be old-fashioned, but there may be a high-tech Rin in another parallel universe.[lr]",
+      "traduccion": "La Rin de este mundo será anticuada, pero en otro universo paralelo puede haber una Rin que domine la tecnología.[lr]"
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "14925",
+      "original": "I take the exterior of the high-tech Rin and dress it on this Rin.[lr]",
+      "traduccion": "Yo tomo la forma de la Rin tecnológica y se la pongo a esta Rin.[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "14926",
+      "original": "As a result, Rin can become an electronics expert in just one second, yes.\"",
+      "traduccion": "Como resultado, Rin se convierte en experta en electrónica en un segundo, sí.\""
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "14927",
+      "original": "\"Wow, that is...\"[lr]",
+      "traduccion": "\"Vaya, eso es...\"[lr]"
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "14928",
+      "original": "Incredible.[lr]",
+      "traduccion": "Increíble.[lr]"
+    }
+  ]
+}

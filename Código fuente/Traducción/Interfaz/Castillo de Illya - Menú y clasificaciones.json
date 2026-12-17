@@ -1,0 +1,189 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1831,
+      "columna": "string",
+      "id": "200004",
+      "original": "START GAME",
+      "traduccion": "INICIAR PARTIDA"
+    },
+    {
+      "linea": 1832,
+      "columna": "string",
+      "id": "200005",
+      "original": "TUTORIAL",
+      "traduccion": "TUTORIAL"
+    },
+    {
+      "linea": 1833,
+      "columna": "string",
+      "id": "200007",
+      "original": "EXIT",
+      "traduccion": "SALIR"
+    },
+    {
+      "linea": 1834,
+      "columna": "string",
+      "id": "200008",
+      "original": "ALBUM MODE",
+      "traduccion": "MODO ÁLBUM"
+    },
+    {
+      "linea": 1837,
+      "columna": "string",
+      "id": "210001",
+      "original": "Top 5 High Scores",
+      "traduccion": "5 mejores puntuaciones"
+    },
+    {
+      "linea": 1847,
+      "columna": "string",
+      "id": "210011",
+      "original": "With",
+      "traduccion": "Con"
+    },
+    {
+      "linea": 1848,
+      "columna": "string",
+      "id": "210012",
+      "original": "Top 5 by Servant",
+      "traduccion": "Los 5 mejores por Servant"
+    },
+    {
+      "linea": 1849,
+      "columna": "string",
+      "id": "210013",
+      "original": "Top 5 by Stage",
+      "traduccion": "Los 5 mejores por nivel"
+    },
+    {
+      "linea": 1859,
+      "columna": "string",
+      "id": "210023",
+      "original": "Album Mode",
+      "traduccion": "Modo álbum"
+    },
+    {
+      "linea": 1860,
+      "columna": "string",
+      "id": "210024",
+      "original": "Time Rankings",
+      "traduccion": "Clasificación por tiempo"
+    },
+    {
+      "linea": 1861,
+      "columna": "string",
+      "id": "210025",
+      "original": "Score Rankings",
+      "traduccion": "Clasificación por puntuación"
+    },
+    {
+      "linea": 1862,
+      "columna": "string",
+      "id": "210026",
+      "original": "Collection Mode",
+      "traduccion": "Modo colección"
+    },
+    {
+      "linea": 1863,
+      "columna": "string",
+      "id": "210027",
+      "original": "Special CG 1",
+      "traduccion": "Ilustración especial 1"
+    },
+    {
+      "linea": 1864,
+      "columna": "string",
+      "id": "210028",
+      "original": "Special CG 2",
+      "traduccion": "Ilustración especial 2"
+    },
+    {
+      "linea": 1865,
+      "columna": "string",
+      "id": "210029",
+      "original": "Time Rankings",
+      "traduccion": "Clasificación por tiempo"
+    },
+    {
+      "linea": 1866,
+      "columna": "string",
+      "id": "210030",
+      "original": "Score Rankings",
+      "traduccion": "Clasificación por puntuación"
+    },
+    {
+      "linea": 1867,
+      "columna": "string",
+      "id": "210031",
+      "original": "Collection Mode",
+      "traduccion": "Modo colección"
+    },
+    {
+      "linea": 1868,
+      "columna": "string",
+      "id": "210032",
+      "original": "Special CG 1",
+      "traduccion": "Ilustración especial 1"
+    },
+    {
+      "linea": 1869,
+      "columna": "string",
+      "id": "210033",
+      "original": "Special CG 2",
+      "traduccion": "Ilustración especial 2"
+    },
+    {
+      "linea": 1870,
+      "columna": "string",
+      "id": "210034",
+      "original": "Score Rankings",
+      "traduccion": "Clasificación por puntuación"
+    },
+    {
+      "linea": 1871,
+      "columna": "string",
+      "id": "210035",
+      "original": "High Scores",
+      "traduccion": "Mejores puntuaciones"
+    },
+    {
+      "linea": 1872,
+      "columna": "string",
+      "id": "210036",
+      "original": "By Stage",
+      "traduccion": "Por nivel"
+    },
+    {
+      "linea": 1873,
+      "columna": "string",
+      "id": "210037",
+      "original": "By Servant",
+      "traduccion": "Por Servant"
+    },
+    {
+      "linea": 1874,
+      "columna": "string",
+      "id": "210038",
+      "original": "High Scores",
+      "traduccion": "Mejores puntuaciones"
+    },
+    {
+      "linea": 1875,
+      "columna": "string",
+      "id": "210039",
+      "original": "By Stage",
+      "traduccion": "Por nivel"
+    },
+    {
+      "linea": 1876,
+      "columna": "string",
+      "id": "210040",
+      "original": "By Servant",
+      "traduccion": "Por Servant"
+    }
+  ]
+}

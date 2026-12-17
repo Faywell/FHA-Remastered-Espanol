@@ -1,0 +1,189 @@
+{
+  "sha256_origen": "c948b702873fb6ae77853d1bfd271bfa4453a05fe96552d1a79401cbaa696346",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7j3vk9c717il8ia6mchs57d27a.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45076",
+      "original": "\"My castle! The workshop of Kayneth El-Melloi Archibald, ahhhhhh!\"",
+      "traduccion": "\"¡Mi castillo! ¡El taller de Kayneth El-Melloi Archibald, aaaaaah!\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45077",
+      "original": "\"I feel your shame, my lord. The disgrace of being robbed of an honorable duel pains me just as well.\"",
+      "traduccion": "\"Comparto su vergüenza, mi señor. El deshonor de que nos hayan privado de un duelo honorable también me duele.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "45078",
+      "original": "\"That's not the same! How did you fail to catch the rats playing their dirty tricks in our house!? You're even more useless than a pet cat!\"",
+      "traduccion": "\"¡Eso no es lo mismo! ¿¡Cómo no pudiste atrapar a las ratas que tramaban sus fechorías en nuestra casa!? ¡Eres más inútil que un gato doméstico!\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "45079",
+      "original": "\"...It is as you say, my lord.\"",
+      "traduccion": "\"...Como usted dice, mi señor.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "45080",
+      "original": "\"Whoever they are, they are an affront to magery. I will give them what they deserve for laying waste to a workshop that I personally crafted...\"",
+      "traduccion": "\"Sean quienes sean, son una afrenta a la magia. Les daré su merecido por arrasar un taller que construí con mis propias manos...\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "45081",
+      "original": "\"How long are you going to keep dwelling on your failures, Kayneth? We can't help it if a terrorist bombing was the finale. [wvl canskip=false time=150]A terrorist finale.\"",
+      "traduccion": "\"¿Cuánto tiempo vas a seguir dándole vueltas a tus fracasos, Kayneth? No podemos remediar que todo terminara con un atentado. [wvl canskip=false time=150]Un final terrorista.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "45082",
+      "original": "\"Why'd you say that twice?\"",
+      "traduccion": "\"¿Por qué lo dijiste dos veces?\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "45083",
+      "original": "\"Sola-Ui...but...\"",
+      "traduccion": "\"Sola-Ui... pero...\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "45084",
+      "original": "\"Forgive the interruption, my lord, Lady Sola-Ui. This letter just arrived. It appears to be an invitation.\"",
+      "traduccion": "\"Perdonen la interrupción, mi señor, Lady Sola-Ui. Acaba de llegar esta carta. Parece una invitación.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "45085",
+      "original": "\"A little late for an apology from the hotel. Wait...I sense power from it. It's dangerous, Kayneth.\"",
+      "traduccion": "\"Un poco tarde para que se disculpe el hotel. Espera... de ahí emana poder. Es peligroso, Kayneth.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "45086",
+      "original": "\"No, this is... Oh? Splendid. Look, Sola-Ui.\"",
+      "traduccion": "\"No, esto es... ¿Ah? Espléndido. Mira, Sola-Ui.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "45087",
+      "original": "\"'An all-powerful onsen that grants any wish'? That sounds just like the Holy Grail... Wait, it also says 'first come, first served.'\"",
+      "traduccion": "\"¿«Un onsen todopoderoso que concede cualquier deseo»? Suena igual que el Holy Grail... Un momento, también dice «por orden de llegada».\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "45088",
+      "original": "\"...Then we go to war. By the way, Lancer. Do you know how to play cards?\"",
+      "traduccion": "\"...Entonces vamos a la guerra. Por cierto, Lancer. ¿Sabes jugar a las cartas?\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "45089",
+      "original": "\"Why do you ask?\"",
+      "traduccion": "\"¿Por qué lo pregunta?\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "45090",
+      "original": "\"It says here that we must play an Oriental card-matching game called 'hanafuda' to reach the Holy Grail Onsen.\"",
+      "traduccion": "\"Aquí dice que hay que jugar un juego oriental de emparejar cartas llamado «Hanafuda» para llegar al Onsen del Holy Grail.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "45091",
+      "original": "\"I'm sorry to say that I have terrible luck at games of chance...[wvl canskip=false time=150][hffgchg2 chara=ランサー4th face=不安 pos=left time=400 twno=1] In fact, I've been called the greatest sucker of the Knights of Fianna.\"",
+      "traduccion": "\"Lamento decirlo, pero tengo una suerte terrible en los juegos de azar...[wvl canskip=false time=150][hffgchg2 chara=ランサー4th face=不安 pos=left time=400 twno=1] De hecho, me han llamado el mayor ingenuo de los Caballeros de Fianna.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "45093",
+      "original": "\"However! I swear upon my honor that I will bring you victory, my lord[line len=2]\"",
+      "traduccion": "\"¡Sin embargo, juro por mi honor que le traeré la victoria, mi señor[line len=2]\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "45094",
+      "original": "\"Silence, Lancer. I expect nothing from you. Cards are gentlemen's games. You simply need to follow my orders.\"",
+      "traduccion": "\"Silencio, Lancer. No espero nada de ti. Las cartas son un juego de caballeros. Tú solo sigue mis órdenes.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "45095",
+      "original": "\"...As you say, lord. Diarmuid Ua Duibhne is ever your loyal servant.\"",
+      "traduccion": "\"...Como ordene, mi señor. Diarmuid Ua Duibhne será siempre su leal servidor.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "45096",
+      "original": "\"I will wish for the greatest magical workshop! An unassailable fortress of magecraft, impervious to petty bombs and bunker busters!\"",
+      "traduccion": "\"¡Pediré el mejor taller mágico! ¡Una fortaleza mágica inexpugnable, inmune a las bombitas y a los proyectiles antibúnker!\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "45097",
+      "original": "\"And we'll stop at nothing to... Well, whatever.\"",
+      "traduccion": "\"Y nada nos detendrá hasta... Bueno, en fin.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "45098",
+      "original": "\"Hey, Kayneth? Does that onsen have...mixed baths?\"",
+      "traduccion": "\"Oye, ¿Kayneth? ¿Ese onsen tiene... baños mixtos?\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "45099",
+      "original": "\"Huh?[wvl canskip=false time=200] Mixed baths?[wvl canskip=false time=100] U-[wvl canskip=false time=100]um, I don't know.\"",
+      "traduccion": "\"¿Eh?[wvl canskip=false time=200] ¿Baños mixtos?[wvl canskip=false time=100] E-[wvl canskip=false time=100]eh, no lo sé.\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "45100",
+      "original": "\"I'm sure it does! You'd prefer that, wouldn't you? Then let's get going! Okay?[wvl canskip=false time=100][hffgchg2 chara=ソラウ face=照れ pos=left time=300 twno=1] (glance)\"",
+      "traduccion": "\"¡Seguro que sí! Tú los preferirías, ¿verdad? Entonces, ¡vamos! ¿Sí?[wvl canskip=false time=100][hffgchg2 chara=ソラウ face=照れ pos=left time=300 twno=1] (Mira de reojo).\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "45102",
+      "original": "\"Y-yes, of course, Sola-Ui! I will use this victory to let you spread your wings!\"",
+      "traduccion": "\"¡S-sí, por supuesto, Sola-Ui! ¡Usaré esta victoria para que puedas desplegar tus alas!\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "45104",
+      "original": "(Why doesn't my lord notice my loyalty!?)",
+      "traduccion": "(¿¡Por qué mi señor no se da cuenta de mi lealtad!?)"
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 96,
+      "columna": "string",
+      "id": "11050",
+      "original": "OFF",
+      "traduccion": "No"
+    },
+    {
+      "linea": 97,
+      "columna": "string",
+      "id": "12001",
+      "original": "Sound Settings",
+      "traduccion": "Ajustes de sonido"
+    },
+    {
+      "linea": 98,
+      "columna": "string",
+      "id": "12002",
+      "original": "Master volume",
+      "traduccion": "Volumen general"
+    },
+    {
+      "linea": 100,
+      "columna": "string",
+      "id": "12004",
+      "original": "Volume Mix",
+      "traduccion": "Mezcla de audio"
+    },
+    {
+      "linea": 101,
+      "columna": "string",
+      "id": "12005",
+      "original": "Voices",
+      "traduccion": "Voces"
+    },
+    {
+      "linea": 103,
+      "columna": "string",
+      "id": "12007",
+      "original": "BGM",
+      "traduccion": "Música"
+    },
+    {
+      "linea": 104,
+      "columna": "string",
+      "id": "12008",
+      "original": "Custom",
+      "traduccion": "Personalizada"
+    },
+    {
+      "linea": 105,
+      "columna": "string",
+      "id": "12009",
+      "original": "Voices",
+      "traduccion": "Voces"
+    },
+    {
+      "linea": 107,
+      "columna": "string",
+      "id": "12011",
+      "original": "Sound effects",
+      "traduccion": "Efectos de sonido"
+    },
+    {
+      "linea": 109,
+      "columna": "string",
+      "id": "12013",
+      "original": "System sounds",
+      "traduccion": "Sonidos del sistema"
+    },
+    {
+      "linea": 111,
+      "columna": "string",
+      "id": "12015",
+      "original": "Lower BGM while\tvoices play",
+      "traduccion": "Bajar la música al\treproducir voces"
+    },
+    {
+      "linea": 112,
+      "columna": "string",
+      "id": "12016",
+      "original": "ON",
+      "traduccion": "Sí"
+    },
+    {
+      "linea": 113,
+      "columna": "string",
+      "id": "12017",
+      "original": "OFF",
+      "traduccion": "No"
+    },
+    {
+      "linea": 114,
+      "columna": "string",
+      "id": "12018",
+      "original": "Pause voices while\ttext advances",
+      "traduccion": "Pausar las voces al\tavanzar el texto"
+    },
+    {
+      "linea": 115,
+      "columna": "string",
+      "id": "12019",
+      "original": "ON",
+      "traduccion": "Sí"
+    },
+    {
+      "linea": 116,
+      "columna": "string",
+      "id": "12020",
+      "original": "OFF",
+      "traduccion": "No"
+    },
+    {
+      "linea": 117,
+      "columna": "string",
+      "id": "12021",
+      "original": "Individual Voice Settings",
+      "traduccion": "Ajustes de voz por personaje"
+    },
+    {
+      "linea": 144,
+      "columna": "string",
+      "id": "12100",
+      "original": "Other",
+      "traduccion": "Otros"
+    },
+    {
+      "linea": 145,
+      "columna": "string",
+      "id": "12101",
+      "original": "Mute",
+      "traduccion": "Silenciar"
+    },
+    {
+      "linea": 146,
+      "columna": "string",
+      "id": "12102",
+      "original": "Test",
+      "traduccion": "Probar"
+    },
+    {
+      "linea": 147,
+      "columna": "string",
+      "id": "12103",
+      "original": "Reset settings to default",
+      "traduccion": "Restablecer ajustes"
+    },
+    {
+      "linea": 148,
+      "columna": "string",
+      "id": "12104",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 149,
+      "columna": "string",
+      "id": "12105",
+      "original": "OK",
+      "traduccion": "Aceptar"
+    },
+    {
+      "linea": 150,
+      "columna": "string",
+      "id": "12110",
+      "original": "BGM",
+      "traduccion": "Música"
+    },
+    {
+      "linea": 152,
+      "columna": "string",
+      "id": "12112",
+      "original": "Match autoplay speed\tto voice playback",
+      "traduccion": "Ajustar el avance automático\ta la reproducción de voces"
+    },
+    {
+      "linea": 153,
+      "columna": "string",
+      "id": "12113",
+      "original": "Wait for autoplayed\tvoices to finish",
+      "traduccion": "Esperar a que termine\tcada voz en modo automático"
+    },
+    {
+      "linea": 154,
+      "columna": "string",
+      "id": "20001",
+      "original": "Gallery",
+      "traduccion": "Galería"
+    },
+    {
+      "linea": 155,
+      "columna": "string",
+      "id": "20002",
+      "original": "Picture",
+      "traduccion": "Imágenes"
+    },
+    {
+      "linea": 156,
+      "columna": "string",
+      "id": "20003",
+      "original": "Movie",
+      "traduccion": "Videos"
+    },
+    {
+      "linea": 157,
+      "columna": "string",
+      "id": "20004",
+      "original": "Music",
+      "traduccion": "Música"
+    },
+    {
+      "linea": 158,
+      "columna": "string",
+      "id": "20008",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 159,
+      "columna": "string",
+      "id": "20011",
+      "original": "GALLERY",
+      "traduccion": "GALERÍA"
+    },
+    {
+      "linea": 160,
+      "columna": "string",
+      "id": "21001",
+      "original": "Picture",
+      "traduccion": "Imágenes"
+    },
+    {
+      "linea": 161,
+      "columna": "string",
+      "id": "21007",
+      "original": "Another",
+      "traduccion": "Otras"
+    },
+    {
+      "linea": 162,
+      "columna": "string",
+      "id": "21008",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 163,
+      "columna": "string",
+      "id": "21009",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 164,
+      "columna": "string",
+      "id": "21010",
+      "original": "OK",
+      "traduccion": "Aceptar"
+    },
+    {
+      "linea": 165,
+      "columna": "string",
+      "id": "21011",
+      "original": "Move",
+      "traduccion": "Mover"
+    },
+    {
+      "linea": 167,
+      "columna": "string",
+      "id": "21014",
+      "original": "Special",
+      "traduccion": "Especial"
+    },
+    {
+      "linea": 168,
+      "columna": "string",
+      "id": "21015",
+      "original": "Next",
+      "traduccion": "Siguiente"
+    },
+    {
+      "linea": 169,
+      "columna": "string",
+      "id": "21016",
+      "original": "Previous",
+      "traduccion": "Anterior"
+    },
+    {
+      "linea": 170,
+      "columna": "string",
+      "id": "22001",
+      "original": "Movie",
+      "traduccion": "Videos"
+    },
+    {
+      "linea": 171,
+      "columna": "string",
+      "id": "22002",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 172,
+      "columna": "string",
+      "id": "23001",
+      "original": "Music",
+      "traduccion": "Música"
+    },
+    {
+      "linea": 173,
+      "columna": "string",
+      "id": "23002",
+      "original": "Music",
+      "traduccion": "Música"
+    },
+    {
+      "linea": 174,
+      "columna": "string",
+      "id": "23003",
+      "original": "SE",
+      "traduccion": "Efectos"
+    },
+    {
+      "linea": 175,
+      "columna": "string",
+      "id": "23004",
+      "original": "MUSIC VOLUME",
+      "traduccion": "VOLUMEN DE MÚSICA"
+    },
+    {
+      "linea": 176,
+      "columna": "string",
+      "id": "23005",
+      "original": "SE VOLUME",
+      "traduccion": "VOLUMEN DE EFECTOS"
+    },
+    {
+      "linea": 177,
+      "columna": "string",
+      "id": "23006",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 178,
+      "columna": "string",
+      "id": "23007",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 179,
+      "columna": "string",
+      "id": "23008",
+      "original": "OK",
+      "traduccion": "Aceptar"
+    },
+    {
+      "linea": 180,
+      "columna": "string",
+      "id": "23009",
+      "original": "Move",
+      "traduccion": "Mover"
+    },
+    {
+      "linea": 181,
+      "columna": "string",
+      "id": "29001",
+      "original": "Scene",
+      "traduccion": "Escenas"
+    },
+    {
+      "linea": 182,
+      "columna": "string",
+      "id": "29002",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 183,
+      "columna": "string",
+      "id": "29003",
+      "original": "October 8",
+      "traduccion": "8 de octubre"
+    },
+    {
+      "linea": 184,
+      "columna": "string",
+      "id": "29004",
+      "original": "October 9",
+      "traduccion": "9 de octubre"
+    },
+    {
+      "linea": 185,
+      "columna": "string",
+      "id": "29005",
+      "original": "October 10",
+      "traduccion": "10 de octubre"
+    },
+    {
+      "linea": 186,
+      "columna": "string",
+      "id": "29006",
+      "original": "October 11",
+      "traduccion": "11 de octubre"
+    },
+    {
+      "linea": 187,
+      "columna": "string",
+      "id": "29007",
+      "original": "Other",
+      "traduccion": "Otras"
+    },
+    {
+      "linea": 190,
+      "columna": "string",
+      "id": "29010",
+      "original": "Fuyuki City",
+      "traduccion": "Ciudad de Fuyuki"
+    },
+    {
+      "linea": 191,
+      "columna": "string",
+      "id": "29011",
+      "original": "Emiya Residence",
+      "traduccion": "Casa de los Emiya"
+    },
+    {
+      "linea": 192,
+      "columna": "string",
+      "id": "29012",
+      "original": "School",
+      "traduccion": "Escuela"
+    },
+    {
+      "linea": 193,
+      "columna": "string",
+      "id": "29013",
+      "original": "Ryudou Temple",
+      "traduccion": "Templo Ryudou"
+    },
+    {
+      "linea": 194,
+      "columna": "string",
+      "id": "29014",
+      "original": "Night",
+      "traduccion": "Noche"
+    },
+    {
+      "linea": 195,
+      "columna": "string",
+      "id": "29015",
+      "original": "Einzbern Castle",
+      "traduccion": "Castillo Einzbern"
+    },
+    {
+      "linea": 196,
+      "columna": "string",
+      "id": "29016",
+      "original": "Nighttime Holy Grail War",
+      "traduccion": "Holy Grail War nocturna"
+    },
+    {
+      "linea": 197,
+      "columna": "string",
+      "id": "29017",
+      "original": "Special Story",
+      "traduccion": "Historia especial"
+    },
+    {
+      "linea": 198,
+      "columna": "string",
+      "id": "29018",
+      "original": "Main Story",
+      "traduccion": "Historia principal"
+    },
+    {
+      "linea": 199,
+      "columna": "string",
+      "id": "29019",
+      "original": "Side Story",
+      "traduccion": "Historia secundaria"
+    },
+    {
+      "linea": 200,
+      "columna": "string",
+      "id": "29020",
+      "original": "Later Events",
+      "traduccion": "Acontecimientos posteriores"
+    }
+  ]
+}

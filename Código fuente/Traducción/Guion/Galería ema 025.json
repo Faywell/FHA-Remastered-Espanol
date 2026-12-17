@@ -1,0 +1,196 @@
+{
+  "sha256_origen": "3de2abb2220d2bbd818b6e396a75d61da1316316aa0119aa49090b732e4cbf2a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/20uqcb0d071vb0dcoba0sd8r1a.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41564",
+      "original": "\"Leysritt's primary weapon is a halberd.\"[lr]",
+      "traduccion": "\"El arma principal de Leysritt es una alabarda.\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41565",
+      "original": "It's a polearm with an axe blade, like you'd see in an RPG.[br][cacheimage storage=凛巫女服02a(中)][wvl canskip=0 time=400][chgfg time=400 storage=凛巫女服02a(中) last=凛巫女服01a(中)]I'll let you explain this weird weapon.\"",
+      "traduccion": "Es un arma de asta con hoja de hacha, como las que se ven en los juegos de rol.[br][cacheimage storage=凛巫女服02a(中)][wvl canskip=0 time=400][chgfg time=400 storage=凛巫女服02a(中) last=凛巫女服01a(中)]Dejo en tus manos la explicación de esta arma tan rara.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41566",
+      "original": "\"...Are you sure?\"",
+      "traduccion": "\"...¿Estás segura?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41567",
+      "original": "\"You got this!\"",
+      "traduccion": "\"¡Tú puedes!\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41568",
+      "original": "\"Very well. [cacheimage storage=アーチャー神主01g(中)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01g(中) last=アーチャー神主01i(中)]I accept this duty.\"",
+      "traduccion": "\"Muy bien. [cacheimage storage=アーチャー神主01g(中)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01g(中) last=アーチャー神主01i(中)]Acepto el encargo.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "41569",
+      "original": "\"As you might surmise, a halberd is capable of thrusting, cutting, and blunt strikes, but it is much less capable at this than more common but specialized weapons such as spears, swords, and axes.\"",
+      "traduccion": "\"Como puedes imaginar, una alabarda sirve para asestar estocadas, tajos y golpes contundentes, aunque no es tan eficaz en cada una de esas funciones como otras armas más comunes y especializadas, como la lanza, la espada o el hacha.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "41570",
+      "original": "\"This weapon is specialized in breaking the opponent's stance and pulling them to the ground. [wm canskip=0][cacheimage storage=アーチャー神主01a(近)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01a(近) textoff=0]In essence, it is designed to render the opponent vulnerable to a coup de grace.\"",
+      "traduccion": "\"Su especialidad es desequilibrar y derribar al oponente. [wm canskip=0][cacheimage storage=アーチャー神主01a(近)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01a(近) textoff=0]En esencia, está diseñada para dejarlo expuesto a un golpe de gracia.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "41571",
+      "original": "\"The shape of its blades is suited to pulling a mounted enemy from their mount. Halberds are meant to be easily wielded for this purpose...\"",
+      "traduccion": "\"La forma de las hojas permite sacar al enemigo de su montura. Las alabardas se diseñan para que resulte fácil blandirlas con ese fin...\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "41572",
+      "original": "\"But this halberd goes beyond such considerations.[lr]",
+      "traduccion": "\"Pero esta alabarda va más allá de esas consideraciones.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "41573",
+      "original": "For one, it's too heavy for a man to swing. [cacheimage storage=アーチャー神主01b(近)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01b(近)]It's simply an inhuman weapon.\"",
+      "traduccion": "Para empezar, pesa demasiado para que un hombre pueda blandirla. [cacheimage storage=アーチャー神主01b(近)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01b(近)]Sencillamente, no es un arma hecha para humanos.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "41574",
+      "original": "\"If a rational Servant picked up this weapon, he would deem it impractical and immediately discard it. It would be better to fight [font italic=true]bare-handed[font italic=false].\"",
+      "traduccion": "\"Si un Servant sensato se encontrara con esta arma, la consideraría poco práctica y la descartaría al instante. Le convendría más pelear [font italic=true]con las manos desnudas[font italic=false].\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "41575",
+      "original": "\"But this halberd is wielded by an Einzbern homunculus.\"",
+      "traduccion": "\"Pero quien blande esta alabarda es un homúnculo de los Einzbern.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "41576",
+      "original": "\"They do not experience fatigue, and they can match Servants in pure muscular strength. No, they might even surpass us...but their threat level is a separate topic. [wvl canskip=0 time=400]Let us return to the halberd.\"",
+      "traduccion": "\"Los homúnculos no se cansan y, en fuerza muscular, pueden igualar a los Servants. No, quizá hasta nos superen... Pero el peligro que representan es otro tema. [wvl canskip=0 time=400]Volvamos a la alabarda.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "41577",
+      "original": "\"At a glance, this halberd appears not unlike an antique decoration you might see on a castle wall, but there's no doubt that it was created using the Einzberns' state-of-the-art technology.\"",
+      "traduccion": "\"A simple vista parece un adorno antiguo de los que se ven en las paredes de un castillo, pero no hay duda de que la forjaron con la tecnología más avanzada de los Einzbern.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "41578",
+      "original": "\"It goes without saying that they've enchanted it with a variety of magical attributes.[br][cacheimage storage=アーチャー神主01c(近)][wvl][chgfg time=300 storage=アーチャー神主01c(近)]If a homunculus is meant to face an opponent with multiple weapons or a Noble Phantasm...\"",
+      "traduccion": "\"Huelga decir que la imbuyeron de toda clase de propiedades mágicas.[br][cacheimage storage=アーチャー神主01c(近)][wvl][chgfg time=300 storage=アーチャー神主01c(近)]Si un homúnculo debe enfrentarse a un oponente que lleva varias armas o un Noble Phantasm...\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "41579",
+      "original": "\"Its weapon would need to prioritize durability over sharpness. In other words...[br]It would be forged with an emphasis on defense and surviving clashes. It is armor intended for offense.\"",
+      "traduccion": "\"Su arma tendría que priorizar la resistencia sobre el filo. En otras palabras...[br]Se forjaría pensando en la defensa y en soportar choques. Es una armadura pensada para atacar.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "41580",
+      "original": "\"Offensive armor...sounds like an oxymoron.\"",
+      "traduccion": "\"Una armadura ofensiva... Suena contradictorio.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "41581",
+      "original": "\"...Indeed. [cacheimage storage=アーチャー神主01a(近)][wvl canskip=0 time=400][loopmove both=1 time=1200 path=(518,127,255,1000)(537,144,255,1000)(559,144,255,1000)(583,127,255,1000)(559,144,255,1000)(537,144,255,1000)(518,127,255,1000) mover=RestiveMover storage=凛巫女服01m(遠) accel=1 frame=1 decel=2 spline=1][chgfg time=300 storage=アーチャー神主01a(近)]One suitable material would be the tungsten steel used in armor-piercing ammunition, but there's a metal that's even better: [wvl canskip=0 time=400]rhenium.\"",
+      "traduccion": "\"...En efecto. [cacheimage storage=アーチャー神主01a(近)][wvl canskip=0 time=400][loopmove both=1 time=1200 path=(518,127,255,1000)(537,144,255,1000)(559,144,255,1000)(583,127,255,1000)(559,144,255,1000)(537,144,255,1000)(518,127,255,1000) mover=RestiveMover storage=凛巫女服01m(遠) accel=1 frame=1 decel=2 spline=1][chgfg time=300 storage=アーチャー神主01a(近)]Un material adecuado sería el acero al tungsteno que se usa en la munición perforante, pero hay un metal aún mejor: [wvl canskip=0 time=400]el renio.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "41582",
+      "original": "\"Rhenium is far rarer and more expensive than tungsten, but that is no concern to the Einzberns.\"",
+      "traduccion": "\"El renio es mucho más escaso y costoso que el tungsteno, pero eso no preocupa a los Einzbern.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "41583",
+      "original": "\"Supposedly named after the Rhine River, rhenium-based alloys are more durable than tungsten. Rhenium weapons are ideal for the utterly unbalanced homunculi.\"",
+      "traduccion": "\"Se dice que su nombre viene del río Rin. Las aleaciones de renio son más resistentes que el tungsteno. Las armas de renio son ideales para homúnculos completamente desproporcionados.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "41584",
+      "original": "\"...Is it that heavy?\"",
+      "traduccion": "\"...¿Tanto pesa?\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "41585",
+      "original": "\"Extremely.[br][cacheimage storage=アーチャー神主01e(近)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01e(近)]It's three times heavier than iron, and heavier than lead and gold...\"",
+      "traduccion": "\"Muchísimo.[br][cacheimage storage=アーチャー神主01e(近)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01e(近)]Pesa tres veces más que el hierro, y más que el plomo y el oro...\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "41586",
+      "original": "\"Can you imagine being struck by such a weapon?[lr]",
+      "traduccion": "\"¿Puedes imaginar que te golpeen con un arma así?[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "41587",
+      "original": "No, you can't. That alone makes their foes underestimate them.\"",
+      "traduccion": "No, no puedes. Solo eso ya hace que sus enemigos los subestimen.\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "41588",
+      "original": "\"The homunculi are beautiful in appearance, but they wield weapons unseen in the history of war. That is what truly makes them inspire terror.\"",
+      "traduccion": "\"Los homúnculos son de una belleza extraordinaria, pero blanden armas jamás vistas en la historia de la guerra. Eso es lo que de verdad inspira terror.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "41589",
+      "original": "\"You're talking like you just dueled one.\"",
+      "traduccion": "\"Hablas como si acabaras de batirte en duelo con uno.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "41591",
+      "original": "\"I've dreamed of owning such a weapon...[br]So I just let my imagination take over.\"",
+      "traduccion": "\"He soñado con tener un arma así...[br]Solo dejé volar la imaginación.\""
+    }
+  ]
+}

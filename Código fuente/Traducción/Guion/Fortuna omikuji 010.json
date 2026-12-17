@@ -1,0 +1,21 @@
+{
+  "sha256_origen": "fd2c437053331290e963d9445427eca8fb48782fc504c65f82f10da252299f05",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/12o508kg1odi8d8bvvr8r4d3a7.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41365",
+      "original": "\"Yay! Oh, yay![br][cacheimage storage=凛巫女服02b(中)][wvl][wshock canskip=0][chgfg time=300 storage=凛巫女服02b(中)]...Actually, I guess good things are yet to come.\"",
+      "traduccion": "\"¡Bien! ¡Qué bien![br][cacheimage storage=凛巫女服02b(中)][wvl][wshock canskip=0][chgfg time=300 storage=凛巫女服02b(中)]...Aunque, pensándolo bien, lo bueno está por venir.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41366",
+      "original": "\"That's good.[br]It's a lucky find that you have something that you can be excited about for a while.\"",
+      "traduccion": "\"Eso es bueno.[br]Ya es una suerte tener algo que te ilusione por un tiempo.\""
+    }
+  ]
+}

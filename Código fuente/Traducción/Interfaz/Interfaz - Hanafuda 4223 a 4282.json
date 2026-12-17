@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4223,
+      "columna": "string",
+      "id": "322081",
+      "original": "Okay, this should...",
+      "traduccion": "Bien, esto debería..."
+    },
+    {
+      "linea": 4224,
+      "columna": "string",
+      "id": "322082",
+      "original": "I'm going first!",
+      "traduccion": "¡Empiezo yo!"
+    },
+    {
+      "linea": 4225,
+      "columna": "string",
+      "id": "322083",
+      "original": "Mrgh, you're lucky.",
+      "traduccion": "Mmm, qué suerte tienes."
+    },
+    {
+      "linea": 4226,
+      "columna": "string",
+      "id": "322084",
+      "original": "Ugh, it's not over yet.",
+      "traduccion": "Uf, todavía no se acabó."
+    },
+    {
+      "linea": 4227,
+      "columna": "string",
+      "id": "322085",
+      "original": "It happens, I guess.",
+      "traduccion": "Supongo que puede pasar."
+    },
+    {
+      "linea": 4228,
+      "columna": "string",
+      "id": "322086",
+      "original": "...This isn't going my way.",
+      "traduccion": "...Esto no me está saliendo bien."
+    },
+    {
+      "linea": 4229,
+      "columna": "string",
+      "id": "322087",
+      "original": "...Sorry, Saber.",
+      "traduccion": "...Perdón, Saber."
+    },
+    {
+      "linea": 4230,
+      "columna": "string",
+      "id": "322088",
+      "original": "My bad, Saber.",
+      "traduccion": "Fue culpa mía, Saber."
+    },
+    {
+      "linea": 4231,
+      "columna": "string",
+      "id": "322089",
+      "original": "Mrgh. I rushed too much.",
+      "traduccion": "Mmm. Me precipité demasiado."
+    },
+    {
+      "linea": 4232,
+      "columna": "string",
+      "id": "322090",
+      "original": "I thought that would work...",
+      "traduccion": "Creí que iba a funcionar..."
+    },
+    {
+      "linea": 4233,
+      "columna": "string",
+      "id": "322091",
+      "original": "Ugh, that's not good.",
+      "traduccion": "Uf, eso no está bien."
+    },
+    {
+      "linea": 4234,
+      "columna": "string",
+      "id": "322092",
+      "original": "Aw, crud...",
+      "traduccion": "Ay, rayos..."
+    },
+    {
+      "linea": 4235,
+      "columna": "string",
+      "id": "322093",
+      "original": "Sorry, Saber. I panicked a little.",
+      "traduccion": "Perdón, Saber. Me puse un poco nervioso."
+    },
+    {
+      "linea": 4236,
+      "columna": "string",
+      "id": "322094",
+      "original": "Hm?",
+      "traduccion": "¿Mmm?"
+    },
+    {
+      "linea": 4237,
+      "columna": "string",
+      "id": "322095",
+      "original": "Nice, gotcha!",
+      "traduccion": "¡Bien, te atrapé!"
+    },
+    {
+      "linea": 4238,
+      "columna": "string",
+      "id": "322096",
+      "original": "That's some good luck.",
+      "traduccion": "Eso sí que es suerte."
+    },
+    {
+      "linea": 4239,
+      "columna": "string",
+      "id": "322097",
+      "original": "Ah... No, it's not over yet!",
+      "traduccion": "Ah... ¡No, aún no se acaba!"
+    },
+    {
+      "linea": 4240,
+      "columna": "string",
+      "id": "322098",
+      "original": "Agh, I was too slow.",
+      "traduccion": "Ah, fui demasiado lento."
+    },
+    {
+      "linea": 4242,
+      "columna": "string",
+      "id": "322100",
+      "original": "You're even going to use that!?",
+      "traduccion": "¡¿Hasta vas a usar eso?!"
+    },
+    {
+      "linea": 4244,
+      "columna": "string",
+      "id": "322102",
+      "original": "Ahh... You would take that, wouldn't you...",
+      "traduccion": "Aaah... Claro que te ibas a llevar esa..."
+    },
+    {
+      "linea": 4245,
+      "columna": "string",
+      "id": "322103",
+      "original": "Wow, I didn't think you'd find that.",
+      "traduccion": "Vaya, no pensé que la encontrarías."
+    },
+    {
+      "linea": 4246,
+      "columna": "string",
+      "id": "322104",
+      "original": "...I guess this happens.",
+      "traduccion": "...Supongo que puede pasar."
+    },
+    {
+      "linea": 4247,
+      "columna": "string",
+      "id": "322105",
+      "original": "Argh. Gotta start over.",
+      "traduccion": "Argh. Hay que empezar de nuevo."
+    },
+    {
+      "linea": 4248,
+      "columna": "string",
+      "id": "322106",
+      "original": "There!?",
+      "traduccion": "¡¿Ahí?!"
+    },
+    {
+      "linea": 4249,
+      "columna": "string",
+      "id": "322107",
+      "original": "I'll finish this in a flash!",
+      "traduccion": "¡Acabaré en un abrir y cerrar de ojos!"
+    },
+    {
+      "linea": 4250,
+      "columna": "string",
+      "id": "322108",
+      "original": "I can't lose!",
+      "traduccion": "¡No puedo perder!"
+    },
+    {
+      "linea": 4251,
+      "columna": "string",
+      "id": "322109",
+      "original": "We did it, Saber.",
+      "traduccion": "Lo conseguimos, Saber."
+    },
+    {
+      "linea": 4252,
+      "columna": "string",
+      "id": "322110",
+      "original": "All right, I'll win with this.",
+      "traduccion": "Bien, con esto ganaré."
+    },
+    {
+      "linea": 4253,
+      "columna": "string",
+      "id": "322111",
+      "original": "I'm still not caught up to you!?",
+      "traduccion": "¡¿Todavía no te he alcanzado?!"
+    },
+    {
+      "linea": 4254,
+      "columna": "string",
+      "id": "322112",
+      "original": "Oh, no...",
+      "traduccion": "Ay, no..."
+    },
+    {
+      "linea": 4255,
+      "columna": "string",
+      "id": "322113",
+      "original": "Ugh... Not yet!",
+      "traduccion": "Uf... ¡Todavía no!"
+    },
+    {
+      "linea": 4256,
+      "columna": "string",
+      "id": "322114",
+      "original": "You're playing for keeps!",
+      "traduccion": "¡Te lo estás tomando en serio!"
+    },
+    {
+      "linea": 4257,
+      "columna": "string",
+      "id": "322115",
+      "original": "So you're going to keep going?",
+      "traduccion": "¿Así que vas a seguir?"
+    },
+    {
+      "linea": 4258,
+      "columna": "string",
+      "id": "322116",
+      "original": "Do it, Saber!",
+      "traduccion": "¡Hazlo, Saber!"
+    },
+    {
+      "linea": 4259,
+      "columna": "string",
+      "id": "322117",
+      "original": "You've got this, Saber!",
+      "traduccion": "¡Tú puedes, Saber!"
+    },
+    {
+      "linea": 4260,
+      "columna": "string",
+      "id": "322118",
+      "original": "Saber!",
+      "traduccion": "¡Saber!"
+    },
+    {
+      "linea": 4261,
+      "columna": "string",
+      "id": "322119",
+      "original": "...What should I make for dinner?",
+      "traduccion": "...¿Qué haré de cenar?"
+    },
+    {
+      "linea": 4262,
+      "columna": "string",
+      "id": "322120",
+      "original": "The tea's getting cold.",
+      "traduccion": "Se está enfriando el té."
+    },
+    {
+      "linea": 4263,
+      "columna": "string",
+      "id": "322121",
+      "original": "A-aren't you going to surrender yet!?",
+      "traduccion": "¡¿T-todavía no te rindes?!"
+    },
+    {
+      "linea": 4264,
+      "columna": "string",
+      "id": "322122",
+      "original": "Hey, wait, you still aren't dead!?",
+      "traduccion": "¡Un momento! ¡¿Sigues con vida?!"
+    },
+    {
+      "linea": 4265,
+      "columna": "string",
+      "id": "322123",
+      "original": "Th-th-thank god!",
+      "traduccion": "¡G-g-gracias a Dios!"
+    },
+    {
+      "linea": 4266,
+      "columna": "string",
+      "id": "322124",
+      "original": "So annoying.",
+      "traduccion": "Qué fastidio."
+    },
+    {
+      "linea": 4268,
+      "columna": "string",
+      "id": "322126",
+      "original": "Noooo!",
+      "traduccion": "¡Noooo!"
+    },
+    {
+      "linea": 4269,
+      "columna": "string",
+      "id": "322127",
+      "original": "Deluxe Beauty!?",
+      "traduccion": "¡¿Belleza de lujo?!"
+    },
+    {
+      "linea": 4270,
+      "columna": "string",
+      "id": "322128",
+      "original": "I-I told you to stop calling me seaweed!",
+      "traduccion": "¡T-te dije que dejaras de decirme alga!"
+    },
+    {
+      "linea": 4271,
+      "columna": "string",
+      "id": "322129",
+      "original": "Let's get started, then.",
+      "traduccion": "Empecemos, entonces."
+    },
+    {
+      "linea": 4272,
+      "columna": "string",
+      "id": "322130",
+      "original": "Haha, I'll go easy on you.",
+      "traduccion": "Ja, ja, te lo pondré fácil."
+    },
+    {
+      "linea": 4273,
+      "columna": "string",
+      "id": "322131",
+      "original": "It's only natural.",
+      "traduccion": "Es lo más natural."
+    },
+    {
+      "linea": 4274,
+      "columna": "string",
+      "id": "322132",
+      "original": "What should I do...",
+      "traduccion": "¿Qué hago...?"
+    },
+    {
+      "linea": 4275,
+      "columna": "string",
+      "id": "322133",
+      "original": "Too bad.",
+      "traduccion": "Qué lástima."
+    },
+    {
+      "linea": 4276,
+      "columna": "string",
+      "id": "322134",
+      "original": "Hurry up and collect your cards.",
+      "traduccion": "Date prisa y recoge tus cartas."
+    },
+    {
+      "linea": 4277,
+      "columna": "string",
+      "id": "322135",
+      "original": "Eh, that's just normal.",
+      "traduccion": "Eh, es lo normal."
+    },
+    {
+      "linea": 4278,
+      "columna": "string",
+      "id": "322136",
+      "original": "You jealous?",
+      "traduccion": "¿Tienes envidia?"
+    },
+    {
+      "linea": 4279,
+      "columna": "string",
+      "id": "322137",
+      "original": "It's just a hassle, having so many.",
+      "traduccion": "Tener tantas solo da problemas."
+    },
+    {
+      "linea": 4280,
+      "columna": "string",
+      "id": "322138",
+      "original": "Showtime!",
+      "traduccion": "¡Que empiece el espectáculo!"
+    },
+    {
+      "linea": 4281,
+      "columna": "string",
+      "id": "322139",
+      "original": "I-Is it really okay for me to take this many!?",
+      "traduccion": "¡¿D-de verdad puedo llevarme tantas?!"
+    },
+    {
+      "linea": 4282,
+      "columna": "string",
+      "id": "322140",
+      "original": "Sh-sh-show meeee!",
+      "traduccion": "¡E-enséñameee!"
+    }
+  ]
+}

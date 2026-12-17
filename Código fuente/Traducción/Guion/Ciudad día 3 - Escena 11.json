@@ -1,0 +1,350 @@
+{
+  "sha256_origen": "8391fbbbd696672a291b895ab6d26075b2f11694a2306adf112721e6ec92e7b7",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/62nnps5r1tnu7lmjuq0ct2v1dl.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "15529",
+      "original": "I get to a hidden mansion that hides in a high place in the outskirts of Shinto.[lr]",
+      "traduccion": "Llego a una mansión oculta en lo alto, a las afueras de Shinto.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "15530",
+      "original": "I know there isn't anything, but just in case, I want to investigate it one more time.",
+      "traduccion": "Sé que no hay nada, pero por si acaso quiero investigarla una vez más."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "15531",
+      "original": "\"...I left right away last time, so I should take my time today.\"[lr]",
+      "traduccion": "\"...La última vez me fui enseguida. Hoy debería tomarme mi tiempo.\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "15532",
+      "original": "I'm well aware that this is trespassing, but I wanted to see the inside of the mansion for a bit without needing to rush.",
+      "traduccion": "Sé perfectamente que estoy entrando sin permiso, pero quería ver un poco el interior de la mansión sin tener que apresurarme."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "15533",
+      "original": "Both the Tohsaka house and Matou house are magnificent mansions, but I've never had any emotional attachments to the buildings themselves.[lr]",
+      "traduccion": "Tanto la casa de los Tohsaka como la de los Matou son mansiones magníficas, pero nunca he sentido ningún apego por los edificios en sí.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "15534",
+      "original": "However, I like this mansion for some odd reason.[lr]",
+      "traduccion": "Sin embargo, esta mansión me gusta por alguna extraña razón.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "15535",
+      "original": "While being luxurious, the modest make hits the spot for architecture enthusiasts. If it's this mansion, it would seem fun to work as the manager as a part-time job.",
+      "traduccion": "Es lujosa, aunque de construcción sobria, justo lo que apreciaría un aficionado a la arquitectura. Hasta sería divertido trabajar aquí a tiempo parcial como cuidador."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "15536",
+      "original": "The mansion is filled with light.[lr]",
+      "traduccion": "La mansión está llena de luz.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "15537",
+      "original": "There must be a lot of windows.[lr]",
+      "traduccion": "Debe de tener muchas ventanas.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "15538",
+      "original": "It's partly because it's near the top of a mountain, but on days when the weather is good, the field of view becomes white and hazy.[lr]",
+      "traduccion": "En parte se debe a que está cerca de la cima de una montaña, pero en los días despejados todo se ve blanco y difuso.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "15539",
+      "original": "In the middle of what seems to be heaven, there is some definite thing that wasn't there last time.[sestop time=1000 nowait=true]",
+      "traduccion": "En medio de lo que parece el cielo, hay algo muy concreto que no estaba la última vez.[sestop time=1000 nowait=true]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "15540",
+      "original": "\"...There's someone...\"[lr]",
+      "traduccion": "\"...Hay alguien...\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "15541",
+      "original": "I feel the presence of someone on the second floor.[lr]",
+      "traduccion": "Siento la presencia de alguien en el segundo piso.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "15542",
+      "original": "It's not just someone's presence that I'm feeling.[lr]",
+      "traduccion": "Percibo algo más que una mera presencia.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "15543",
+      "original": "Something towards the intruder[line len=3]no, there is clear enmity towards me.",
+      "traduccion": "Algo dirigido al intruso[line len=3]no, una hostilidad dirigida expresamente a mí."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "15544",
+      "original": "I go up to the second floor.[lr]",
+      "traduccion": "Subo al segundo piso.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "15545",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "15546",
+      "original": "...I hear the sound of footsteps approaching.[lr]",
+      "traduccion": "...Oigo pasos que se acercan.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "15547",
+      "original": "From the whiteout, he slowly shows himself...",
+      "traduccion": "Del resplandor blanco, va emergiendo poco a poco..."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "15548",
+      "original": "\"...So it's your stupid face.[lr]",
+      "traduccion": "\"...Conque eras tú y tu cara de idiota.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "15549",
+      "original": "Geez, what a waste of energy, Shirou Emiya.\"[lr]",
+      "traduccion": "Caray, qué desperdicio de energía, Shirou Emiya.\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "15550",
+      "original": "[shock vmax=20 time=400 count=-2]...That's my line.",
+      "traduccion": "[shock vmax=20 time=400 count=-2]...Eso me toca decirlo a mí."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "15551",
+      "original": "\"I got nervous for no reason. Why are you here, Archer? Or what, did Tohsaka get fed up with you and kick you out?\"[lr]",
+      "traduccion": "\"Me puse nervioso por nada. ¿Qué haces aquí, Archer? ¿O es que Tohsaka se hartó de ti y te echó?\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "15552",
+      "original": "\"Hm. You have good instincts. You're not necessarily wrong.[lr]",
+      "traduccion": "\"Mmm. Tienes buen instinto. Algo de razón tienes.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "15553",
+      "original": "I couldn't finish the work that the owner asked me to do, and I haven't been able to go home satisfied these past few days...\"",
+      "traduccion": "No pude terminar el trabajo que me encargó la dueña y llevo varios días sin poder volver a casa satisfecho...\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "15554",
+      "original": "\"However, your speculation sounded credible.[lr]",
+      "traduccion": "\"Pero tu conjetura sonó bastante convincente.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "15555",
+      "original": "I see, being in a dilemma of not having a place to stay and running away probably isn't someone else's business.[lr]",
+      "traduccion": "Ya veo. Eso de no tener adónde ir y acabar huyendo no te toca tan de lejos.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "15556",
+      "original": "Worries that you hold about the future will involuntarily come out of your mouth. Narrow down your target like a man while you can still decide on your course of action.\"[lr]",
+      "traduccion": "Las preocupaciones por el futuro se te escapan por la boca sin que te des cuenta. Elige un objetivo como un hombre mientras aún puedas decidir qué rumbo tomar.\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "15557",
+      "original": "\"...Guh, [wvl][shock vmax=10 time=300 count=-2]that's none of your business. Stay out of it.\"",
+      "traduccion": "\"...Guh, [wvl][shock vmax=10 time=300 count=-2]eso no es asunto tuyo. No te metas.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "15558",
+      "original": "Since even I get worried myself sometimes.[lr]",
+      "traduccion": "Porque hasta yo me preocupo a veces.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "15559",
+      "original": "...Putting that aside, Archer has certainly been watching over the Tohsaka house recently.[lr]",
+      "traduccion": "...Dejando eso de lado, Archer ciertamente se ha ocupado de la casa Tohsaka últimamente.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "15560",
+      "original": "Work that was left to Tohsaka must mean the duties of Fuyuki's administrator...it must be maintaining the peace of the town.",
+      "traduccion": "La tarea a cargo de Tohsaka debe de referirse a sus deberes como administradora de Fuyuki... Supondría mantener la paz en la ciudad."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "15561",
+      "original": "\"...Heh. Did you also think there was something here, too? You wouldn't get close to here if that weren't the case, right?\"",
+      "traduccion": "\"...Je. ¿Tú también pensaste que aquí había algo? Si no, no te habrías acercado, ¿verdad?\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "15562",
+      "original": "\"No. I'm not interested in this mansion at all, and first of all, I didn't even know of its existence. I just finished investigating, but there was nothing particularly unusual. I don't plan to waste any more time here.\"[lr]",
+      "traduccion": "\"No. Esta mansión no me interesa en absoluto. Para empezar, ni sabía que existía. Acabo de investigarla y no hay nada particularmente extraño. No pienso perder más tiempo aquí.\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "15563",
+      "original": "\"Huh??? Then why did you come? You came because you thought it was suspicious, right?\"",
+      "traduccion": "\"¡¿Eh?! ¿Y entonces para qué viniste? ¿No fue porque te pareció sospechosa?\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "15564",
+      "original": "\"You're the reason. You came into this mansion before. That's enough reason to investigate.\"[lr]",
+      "traduccion": "\"Por ti. Ya habías entrado en esta mansión. Motivo suficiente para investigarla.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "15565",
+      "original": "\"What the hell? Does that mean you came to see if I did anything bad?\"[lr]",
+      "traduccion": "\"¿Qué demonios? ¿Viniste a ver si había hecho algo malo?\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "15566",
+      "original": "I glare at him, wondering on what basis he's suspecting me.[lr]",
+      "traduccion": "Lo fulmino con la mirada, preguntándome en qué se apoya para sospechar de mí.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "15567",
+      "original": "After Archer looks me up and down suspiciously,",
+      "traduccion": "Archer me mira de arriba abajo, receloso. Luego dice:"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "15568",
+      "original": "\"What brings [font italic=true]you[font italic=false] here?[lr]",
+      "traduccion": "\"¿Qué te trae [font italic=true]a ti[font italic=false] por aquí?[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "15569",
+      "original": "You said so yourself that you didn't know about this mansion.\"[lr]",
+      "traduccion": "Tú mismo dijiste que no sabías nada de esta mansión.\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "15570",
+      "original": "...Archer...didn't know about it.[lr]",
+      "traduccion": "...Archer... no sabía que existía.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "15571",
+      "original": "It dawns on me that this must mean something...[lr]",
+      "traduccion": "Caigo en la cuenta de que eso tiene que significar algo...[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "15572",
+      "original": "\"Hrrk...\"[lr]",
+      "traduccion": "\"Grr...\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "15573",
+      "original": "I'm dazzled by the bright sunlight that shines.",
+      "traduccion": "El brillo del sol me deslumbra."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "15574",
+      "original": "\"Whatever, it will eventually become clear. Either that or I was expecting that there would be some kind of lead here, but it seems like I was wrong.[lr]",
+      "traduccion": "\"En fin, tarde o temprano se aclarará. En cualquier caso, esperaba encontrar alguna pista aquí, pero parece que me equivoqué.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "15575",
+      "original": "...I suppose I can't gather all the evidence by myself.\"[lr]",
+      "traduccion": "...Supongo que yo solo no puedo reunir todas las pruebas.\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "15576",
+      "original": "Archer heads to the hallway.",
+      "traduccion": "Archer se dirige al pasillo."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "15577",
+      "original": "\"Oh yeah. The owner of this mansion passed away sixty years ago.[lr]",
+      "traduccion": "\"Ah, sí. El dueño de esta mansión falleció hace sesenta años.[lr]"
+    }
+  ]
+}

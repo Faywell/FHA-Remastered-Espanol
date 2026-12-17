@@ -1,0 +1,483 @@
+{
+  "sha256_origen": "6a4f2efeec4287e4b0307284979a1f47bb52473a5aa3abcd7eaa8b1d2ed3e6a6",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2lo8esb76ogsk29gpdbu4i8opa.epk",
+  "entradas": [
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42249",
+      "original": "(*reading)",
+      "traduccion": "(*Lee)."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42251",
+      "original": "\"Hey, Kane. I've been keeping this a secret, but I'm actually a woman from the stars who'll die if I ever get bored. Did you know?\"",
+      "traduccion": "\"Oye, Kane. Lo he mantenido en secreto, pero en realidad soy una mujer de las estrellas y me voy a morir si alguna vez me aburro. ¿Lo sabías?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42252",
+      "original": "\"Yeah. You were born in a commonwealth and you would be beautiful if you just kept your mouth shut. Such a dilemma.\"",
+      "traduccion": "\"Sí. Naciste en una república y serías preciosa si mantuvieras la boca cerrada. Qué dilema.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42253",
+      "original": "\"Hey, you.[lr]",
+      "traduccion": "\"Oye, tú.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42254",
+      "original": "Sorry to ask, [se storage=se269.wav]but get me another coffee.\"",
+      "traduccion": "Perdona que te lo pida, [se storage=se269.wav]pero tráeme otro café.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42255",
+      "original": "\"Don't just ignore me!\"",
+      "traduccion": "\"¡No me ignores!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42256",
+      "original": "\"Listen, Kane. What you lack is self-awareness! A sense of danger![wvl canskip=0 time=300][hffacechg chara=蒔寺 face=喜 layer=0 time=300][hfsigh layer=0] Also, the pluck to treat your friends when they're broke!\"",
+      "traduccion": "\"Escucha, Kane. ¡Te falta conocerte a ti misma! ¡Sentir el peligro![wvl canskip=0 time=300][hffacechg chara=蒔寺 face=喜 layer=0 time=300][hfsigh layer=0] ¡Y tener el valor de invitar a tus amigas cuando no tienen dinero!\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42257",
+      "original": "\"You're being noisier than usual. Something on your mind?[lr]",
+      "traduccion": "\"Estás haciendo más ruido que de costumbre. ¿Te preocupa algo?[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42258",
+      "original": "It's usually some ridiculous mess you need me to clean up for you.\"",
+      "traduccion": "Casi siempre resulta ser algún lío absurdo que tengo que arreglar por ti.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42259",
+      "original": "\"N-nuh uh! I'm not hiding anything![lr]",
+      "traduccion": "\"¡C-claro que no! ¡No estoy ocultando nada![lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42260",
+      "original": "I just wasn't talking about it! Really!\"",
+      "traduccion": "¡Solo que no lo había mencionado! ¡En serio!\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42261",
+      "original": "\"Never mind that. I just, y'know, think this is a pretty crazy situation. Somehow.\"",
+      "traduccion": "\"Olvídalo. Es solo que... bueno, esto me parece una locura. De algún modo.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42262",
+      "original": "\"...Hm. Well, we're girls sitting alone in a cafe during the day on a weekend. Is there an issue with that?\"",
+      "traduccion": "\"...Mmm. Bueno, somos unas chicas sentadas solas en un café, a plena luz del día, en fin de semana. ¿Qué problema hay?\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42263",
+      "original": "\"Huh? Nothing wrong with that.[lr]",
+      "traduccion": "\"¿Eh? Ninguno.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42264",
+      "original": "We're always fine when there's just three of us.\"",
+      "traduccion": "Siempre estamos bien cuando somos solo nosotras tres.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42265",
+      "original": "\"I'm talking about the deathly boredom, and how I don't want to stay in Miyama until it gets dark.\"",
+      "traduccion": "\"Hablo de este aburrimiento mortal y de que no quiero quedarme en Miyama hasta que oscurezca.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42266",
+      "original": "\"...(I see. I thought it was my fault there isn't any lively conversation, but it was because of this...)\"",
+      "traduccion": "\"...(Ya veo. Creía que por mi culpa no había una conversación animada, pero era por esto...)\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42267",
+      "original": "\"...Very well.[lr]",
+      "traduccion": "\"...Está bien.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42268",
+      "original": "Then why don't we go walk around until Yukika arrives?\"",
+      "traduccion": "Entonces, ¿por qué no damos una vuelta hasta que llegue Yukika?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "42269",
+      "original": "\"Fortunately, I've some funds in hand. Our war chest won't run dry.\"",
+      "traduccion": "\"Por suerte, tengo algo de dinero. No nos faltarán fondos para la campaña.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "42270",
+      "original": "\"Woo-hoo! I knew I could count on the bourgeoisie![lr]",
+      "traduccion": "\"¡Yuju! ¡Sabía que podía contar con la burguesía![lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "42271",
+      "original": "Yukika sure is taking a while, though.\"",
+      "traduccion": "Aunque Yukika sí que está tardando.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "42272",
+      "original": "\"It's unusual for her to be late. I wonder if she ran into trouble...[wvs][se storage=se548.wav]\"",
+      "traduccion": "\"Es raro que llegue tarde. ¿Se habrá metido en problemas...?[wvs][se storage=se548.wav]\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "42273",
+      "original": "\"Oh, there she is.[lr]",
+      "traduccion": "\"Ahí viene.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "42274",
+      "original": "Hey, Yukika! Over here! [wvl][hffacechg chara=蒔寺 face=驚 layer=0 time=200]...Wait.\"",
+      "traduccion": "¡Oye, Yukika! ¡Por aquí! [wvl][hffacechg chara=蒔寺 face=驚 layer=0 time=200]...Un momento.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "42275",
+      "original": "\"B-big news, Maki, Kane! I heard something incredible...![wvl canskip=0 time=400][hffacechg chara=由紀香 face=哀 layer=1 time=200][hfsweat layer=1][hfsigh layer=1] And sorry I'm late!\"",
+      "traduccion": "\"¡T-tengo una gran noticia, Maki, Kane! ¡Oí algo increíble...![wvl canskip=0 time=400][hffacechg chara=由紀香 face=哀 layer=1 time=200][hfsweat layer=1][hfsigh layer=1] ¡Y perdón por llegar tarde!\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "42276",
+      "original": "\"H-hey. It's fine, we didn't wait long.[lr]",
+      "traduccion": "\"T-tranquila. No esperamos mucho.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "42277",
+      "original": "Anyway, try to calm down. Want some water?\"",
+      "traduccion": "En fin, respira un poco. ¿Quieres agua?\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "42278",
+      "original": "\"Yeah. Thanks.\"[wvs canskip=0 time=400][nolr][se storage=se410.wav volume=70][wait canskip=0 time=600][se storage=se410.wav volume=70][wait canskip=0 time=600][se storage=se410.wav volume=70][wait canskip=0 time=600]",
+      "traduccion": "\"Sí. Gracias.\"[wvs canskip=0 time=400][nolr][se storage=se410.wav volume=70][wait canskip=0 time=600][se storage=se410.wav volume=70][wait canskip=0 time=600][se storage=se410.wav volume=70][wait canskip=0 time=600]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "42279",
+      "original": "\"Looks like you've calmed down.[lr]",
+      "traduccion": "\"Parece que ya te calmaste.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "42280",
+      "original": "So what's this incredible news, Yukika?\"",
+      "traduccion": "Bueno, ¿cuál es esa noticia increíble, Yukika?\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "42281",
+      "original": "\"Did you know there's an onsen behind Ryudou Temple?\"",
+      "traduccion": "\"¿Sabían que hay un onsen detrás del templo Ryudou?\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "42283",
+      "original": "\"...No, I didn't.[lr]",
+      "traduccion": "\"...No, no lo sabía.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "42284",
+      "original": "And Maki's face says it all. I didn't think there was anything like that back there.\"",
+      "traduccion": "Y la cara de Maki lo dice todo. No creía que hubiera nada así por ahí atrás.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "42285",
+      "original": "\"Me neither, but apparently it's a secret hot spring that only bubbles up once a year.\"",
+      "traduccion": "\"Yo tampoco, pero al parecer es un manantial termal secreto que solo brota una vez al año.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "42286",
+      "original": "\"Only a few people in Fuyuki know about it, and it's said to grant the wish of the first person to enter each year.\"",
+      "traduccion": "\"Pocas personas en Fuyuki lo conocen. Dicen que le concede un deseo a la primera persona que entra cada año.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "42287",
+      "original": "\"N-[wvl canskip=0 time=300]no way. [wvl canskip=0 time=400]You're so silly, Yukicchi. The only people who would believe that are pure, innocent girls, [wvl][hfpop layer=0]or greedy goblins like me!\"",
+      "traduccion": "\"N-[wvl canskip=0 time=300]no puede ser. [wvl canskip=0 time=400]Qué ingenua eres, Yukicchi. ¡Solo se lo creerían unas chicas puras e inocentes [wvl][hfpop layer=0]o unos duendes codiciosos como yo!\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "42288",
+      "original": "\"Also there's already a story about a secret phantom hot spring.\"",
+      "traduccion": "\"Además, ya existe una historia sobre unas aguas termales secretas y fantasmales.\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "42289",
+      "original": "\"Oh... Really?[lr]",
+      "traduccion": "\"Ah... ¿De verdad?[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "42290",
+      "original": "But I heard it from little Gil... He even gave me tickets.\"",
+      "traduccion": "Pero me lo contó el pequeño Gil... Hasta me dio entradas.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "42291",
+      "original": "\"I'm not blaming you for anything, Yukicchi!\"",
+      "traduccion": "\"¡No te estoy echando la culpa de nada, Yukicchi!\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "42292",
+      "original": "\"Just saying that we should leave the spooky stuff to people like Tohsaka, and that it's definitely a waste of our[line len=2]\"",
+      "traduccion": "\"Solo digo que dejemos lo sobrenatural para gente como Tohsaka y que es una pérdida de nuestro[line len=2]\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "42293",
+      "original": "\"...Hm. Wait, Maki.[lr]",
+      "traduccion": "\"...Mmm. Espera, Maki.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "42294",
+      "original": "Yukika's story isn't that far-fetched.\"",
+      "traduccion": "Lo que cuenta Yukika no es tan descabellado.\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "42295",
+      "original": "\"There certainly are such stories about the mountain.[lr]",
+      "traduccion": "\"Desde luego que hay leyendas así sobre la montaña.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "42296",
+      "original": "Ryudou Temple is named after the dragon's cave in the mountain, and the underground spring is supposedly a source of magical power.\"",
+      "traduccion": "El templo Ryudou debe su nombre a la cueva del dragón en la montaña, y supuestamente el manantial subterráneo es una fuente de poder mágico.\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "42297",
+      "original": "\"There are tales of people who were miraculously cured of illness or obtained great riches once a year. That's consistent with what she just said.\"",
+      "traduccion": "\"Hay historias de personas que una vez al año se curaban de alguna enfermedad por milagro o conseguían grandes riquezas. Coincide con lo que acaba de contar.\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "42298",
+      "original": "\"Huh... [wvl canskip=0 time=300]That does sound pretty dreamy. But I'm too pure to wish for anything like that.\"",
+      "traduccion": "\"Vaya... [wvl canskip=0 time=300]Sí que suena tentador. Pero soy demasiado pura para desear algo así.\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "42299",
+      "original": "\"Don't you think it's a good opportunity?[lr]",
+      "traduccion": "\"¿No te parece una buena oportunidad?[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "42300",
+      "original": "I thought you were dying of boredom.[lr]",
+      "traduccion": "Creí que te morías de aburrimiento.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "42301",
+      "original": "Why don't we go check it out together?\"",
+      "traduccion": "¿Por qué no vamos a echar un vistazo juntas?\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "42302",
+      "original": "\"Well, um...\"",
+      "traduccion": "\"Bueno, eh...\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "42303",
+      "original": "\"Yeah!\"",
+      "traduccion": "\"¡Sí!\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "42304",
+      "original": "\"Maki, you were saying you were so bored you wished something as exciting as being reborn would happen!\"",
+      "traduccion": "\"¡Maki, dijiste que estabas tan aburrida que querías que pasara algo tan emocionante como volver a nacer!\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "42305",
+      "original": "\"Hey![lr]",
+      "traduccion": "\"¡Oye![lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "42306",
+      "original": "[small]I...don't have a crazy wish like that, nah...\"[nolr]",
+      "traduccion": "[small]Yo... no tengo ningún deseo loco de esos, ¿eh?\"[nolr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "42307",
+      "original": "\"That's right, Kane. Gil said that other people are trying to reach the onsen, and that we can play hanafuda against them if we run into them.\"",
+      "traduccion": "\"Eso es, Kane. Gil dijo que hay más gente tratando de llegar al onsen y que, si nos cruzamos con ellos, podemos retarlos a Hanafuda.\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "42308",
+      "original": "\"Hanafuda?[lr]",
+      "traduccion": "\"¿Hanafuda?[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "42309",
+      "original": "Now this sounds promising. Hanafuda is Maki's specialty. It's your time to shine, Kaede.\"",
+      "traduccion": "Esto ya promete. El Hanafuda es la especialidad de Maki. Es tu hora de brillar, Kaede.\""
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "42310",
+      "original": "\"Really!?[lr]",
+      "traduccion": "\"¿¡En serio!?[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "42311",
+      "original": "Yay! We're counting on you, Maki![lr]",
+      "traduccion": "¡Qué bien! ¡Contamos contigo, Maki![lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "42312",
+      "original": "Show them why you're called the [hfwww layer=1]Black Panther of Homurahara!\"",
+      "traduccion": "¡Demuéstrales por qué te llaman la [hfwww layer=1]Pantera Negra de Homurahara!\""
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "42313",
+      "original": "\"Oof... You're so aggressive all of a sudden, Yukicchi.\"",
+      "traduccion": "\"Uf... De pronto te pusiste muy intensa, Yukicchi.\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "42314",
+      "original": "\"...As a fellow innocent maiden, I won't let you down.\"",
+      "traduccion": "\"...Como otra doncella inocente, no te voy a fallar.\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "42315",
+      "original": "\"Yeah, I'm a girl, too![lr]",
+      "traduccion": "\"¡Sí, yo también soy una chica![lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "42316",
+      "original": "I can tell how this is going to end, but no pain, no gain!\"",
+      "traduccion": "Ya me imagino cómo va a terminar esto, ¡pero el que no arriesga no gana!\""
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "42317",
+      "original": "\"Follow me, girls![lr]",
+      "traduccion": "\"¡Síganme, chicas![lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "42318",
+      "original": "I'll show you the shortest path [hfpop layer=0]to the tea leaf onsen of your dreams!\"",
+      "traduccion": "¡Les mostraré el camino más corto [hfpop layer=0]al onsen de hojas de té de sus sueños!\""
+    }
+  ]
+}

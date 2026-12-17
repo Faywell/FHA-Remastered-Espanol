@@ -1,0 +1,413 @@
+{
+  "sha256_origen": "ed1943d8eb25d2c743f426c80479011e29362ac930a4475f23a283f6cd454f64",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/47u0i5evkjb60lhc11kjhemtjp.epk",
+  "entradas": [
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "774",
+      "original": "No no, more importantly, if she's investigating the Holy Grail...",
+      "traduccion": "No, no. Lo importante es que, si está investigando el Holy Grail..."
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "775",
+      "original": "\"You're...not an enemy?\"[lr]",
+      "traduccion": "\"¿Tú... no eres mi enemiga?\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "776",
+      "original": "\"If that's what you believe, then I probably won't be treated as one... I can be harmful to others, but harmless people only see me as harmless.\"",
+      "traduccion": "\"Si eso crees, supongo que no me tratarás como tal... Puedo hacerles daño a otros, pero la gente inofensiva me ve igual que a sí misma.\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "777",
+      "original": "She isn't lying.[lr]",
+      "traduccion": "No miente.[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "778",
+      "original": "She puts on a cordial front and she might mislead people, but she would never lie.[lr]",
+      "traduccion": "Se muestra cordial y puede inducir a error a cualquiera, pero jamás mentiría.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "779",
+      "original": "I have no evidence for this, but I'm sure of it.",
+      "traduccion": "No tengo pruebas, pero estoy seguro."
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "780",
+      "original": "\"No, but...\"[lr]",
+      "traduccion": "\"No, pero...\"[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "781",
+      "original": "I did see her draw out the monsters.[lr]",
+      "traduccion": "Sí que la vi hacer salir a los monstruos.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "782",
+      "original": "On the fourth night,[lr]",
+      "traduccion": "En la cuarta noche,[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "783",
+      "original": "when the moon was high in the sky, like tonight...",
+      "traduccion": "cuando la luna estaba en lo alto, como hoy..."
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "785",
+      "original": "The air changes.[lr]",
+      "traduccion": "El aire cambia.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "786",
+      "original": "Tremors paint over the world.",
+      "traduccion": "El mundo entero se desdibuja bajo las sacudidas."
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "787",
+      "original": "The sky is black.[lr]",
+      "traduccion": "El cielo está negro.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "788",
+      "original": "Instantly, the familiar mountain scenery becomes hell on earth,[lr]",
+      "traduccion": "En un instante, el paisaje conocido de la montaña se convierte en un infierno en la tierra,[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "789",
+      "original": "piled high with dead bodies.[wait canskip=false time=1000]",
+      "traduccion": "lleno de cadáveres amontonados.[wait canskip=false time=1000]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "791",
+      "original": "I glare at Caren.[lr]",
+      "traduccion": "Miro a Caren fijamente.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "792",
+      "original": "She's bleeding and suffering, just like some other time.",
+      "traduccion": "Está sangrando y sufre, igual que en otra ocasión."
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "794",
+      "original": "...There are so many.[lr]",
+      "traduccion": "...Son tantos.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "795",
+      "original": "This is where those ghoulish monsters came from.[lr]",
+      "traduccion": "De aquí salieron esos monstruos de ultratumba.[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "796",
+      "original": "One by one, the piled bodies wake up and begin to surround us.",
+      "traduccion": "Los cuerpos apilados despiertan uno a uno y empiezan a rodearnos."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "797",
+      "original": "I hear a chorus of howls.[lr]",
+      "traduccion": "Oigo un coro de aullidos.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "798",
+      "original": "Inaudible low-frequency waves peel away my consciousness.[lr]",
+      "traduccion": "Unas ondas inaudibles de baja frecuencia me arrancan la conciencia.[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "799",
+      "original": "It feels awful, like a centipede crawled into my head through my ear and is tearing at my nerves.",
+      "traduccion": "Es horrible. Como si un ciempiés me hubiera entrado por el oído y me estuviera desgarrando los nervios."
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "801",
+      "original": "...You said you're Caren. What the hell are these things? You're their master, right? Can't you calm them down?\"[lr]",
+      "traduccion": "...Dijiste que te llamas Caren. ¿Qué demonios son estas cosas? Tú las controlas, ¿verdad? ¿No puedes calmarlas?\"[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "802",
+      "original": "\"...As I said, that is incorrect, Shirou Emiya. They have nothing to do with me.\"",
+      "traduccion": "\"...Como ya dije, estás equivocado, Shirou Emiya. No tienen nada que ver conmigo.\""
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "803",
+      "original": "\"Mrgh. Really?\"[lr]",
+      "traduccion": "\"Mmm. ¿En serio?\"[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "804",
+      "original": "\"Really. I swear it before the Lord.\"[lr]",
+      "traduccion": "\"En serio. Lo juro ante el Señor.\"[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "805",
+      "original": "Seeming to recover from her mysterious bleeding, Caren calms her breathing and turns away from me.[lr]",
+      "traduccion": "Caren parece recuperarse de aquel sangrado inexplicable. Su respiración se calma y me da la espalda.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "806",
+      "original": "\"Wai[line len=2]What are you doing? You shouldn't move around so much if you're injured.\"",
+      "traduccion": "\"Espe[line len=2]¿Qué haces? No deberías moverte tanto si estás herida.\""
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "807",
+      "original": "\"...Right now, I am prioritizing your safety over my own.[lr]",
+      "traduccion": "\"...Ahora mismo estoy dando prioridad a tu seguridad.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "808",
+      "original": "They are unrelated to me. The only thing they see, no, the only thing they would voluntarily hurt is you.\"",
+      "traduccion": "No tienen nada que ver conmigo. Solo te ven a ti. Mejor dicho, solo a ti te harían daño por voluntad propia.\""
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "809",
+      "original": "The monsters have me surrounded.[lr]",
+      "traduccion": "Los monstruos me tienen rodeado.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "810",
+      "original": "Countless malicious gazes are directed at me, and only me.[lr]",
+      "traduccion": "Incontables miradas malignas se clavan en mí, y solo en mí.[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "811",
+      "original": "\"Only...me?\"[lr]",
+      "traduccion": "\"¿Solo... a mí?\"[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "812",
+      "original": "Their claws, stained with entrails, indicate that they want to tear me limb from limb.[lr]",
+      "traduccion": "Sus garras manchadas de entrañas dejan claro que quieren despedazarme.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "813",
+      "original": "I know these things.[lr]",
+      "traduccion": "Conozco a estas cosas.[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "814",
+      "original": "I've been ripped apart so many times before...",
+      "traduccion": "Ya me han despedazado tantas veces..."
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "815",
+      "original": "\"That's right, you...\"[lr]",
+      "traduccion": "\"Eso es, tú...\"[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "816",
+      "original": "She's like those monsters. No, they came from her body.[lr]",
+      "traduccion": "Ella se parece a esos monstruos. Mejor dicho, salieron de su cuerpo.[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "817",
+      "original": "\"...You've seen them before.[lr]",
+      "traduccion": "\"...Ya los has visto antes.[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "818",
+      "original": "Be at ease. They won't affect me here.[lr]",
+      "traduccion": "Tranquilo. Aquí no me afectan.[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "819",
+      "original": "No, they cannot transform me. Only phenomena called 'demons' can change me.\"",
+      "traduccion": "No pueden transformarme. Solo los fenómenos que llamamos «demonios» pueden cambiarme.\""
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "820",
+      "original": "She explains impassively.[lr]",
+      "traduccion": "Lo explica sin inmutarse.[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "821",
+      "original": "I hear a wet, rustling sound.[lr]",
+      "traduccion": "Oigo un roce húmedo.[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "822",
+      "original": "Caren's red shroud wraps around me from behind.[lr]",
+      "traduccion": "El manto rojo de Caren me envuelve por detrás.[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "823",
+      "original": "                      \"[line len=3]Round and round, round and round[line len=3]!\"[rf][lr]",
+      "traduccion": "                      \"¡[line len=3]Vueltas y vueltas, vueltas y vueltas[line len=3]!\"[rf][lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "824",
+      "original": "What a drag. The only complaint I can think of is being drowned out by the noise from this beautiful cloth.",
+      "traduccion": "Qué fastidio. El ruido de esta tela hermosa ahoga la única protesta que se me ocurre."
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "825",
+      "original": "...It's in the way.[br]",
+      "traduccion": "...Me estorba.[br]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "826",
+      "original": "I wish I could be calmer.[br]",
+      "traduccion": "Ojalá pudiera mantener la calma.[br]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "827",
+      "original": "I wish I could talk to her more.[br]",
+      "traduccion": "Ojalá pudiera seguir hablando con ella.[br]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "828",
+      "original": "Never mind that. Right now...[wait canskip=0 time=1500][rep fliplr=0 tops=0 storages=@voice_04(object) time=100 flipud=0 lefts=0 bg=black indexes=1000][wait canskip=0 time=2000][br][cm]",
+      "traduccion": "Da igual. Ahora mismo...[wait canskip=0 time=1500][rep fliplr=0 tops=0 storages=@voice_04(object) time=100 flipud=0 lefts=0 bg=black indexes=1000][wait canskip=0 time=2000][br][cm]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "829",
+      "original": "\"Hah... It doesn't...affect you...?\"[lr]",
+      "traduccion": "\"Ah... ¿No... te afecta...?\"[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "830",
+      "original": "\"Correct. All of the monsters here will die. We can continue to converse.\"[lr]",
+      "traduccion": "\"Así es. Todos los monstruos de aquí morirán. Podemos seguir conversando.\"[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "831",
+      "original": "\"You say they'll die...but they're still moving around.\"[lr]",
+      "traduccion": "\"Dices que van a morir... pero siguen moviéndose.\"[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "832",
+      "original": "\"They were never alive to begin with.[lr]",
+      "traduccion": "\"Para empezar, nunca estuvieron vivos.[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "833",
+      "original": "...You can tell if you watch them. They are merely corpses. Individually, none are particularly strong.\"",
+      "traduccion": "... basta con observarlos. Son simples cadáveres. Por separado, ninguno es particularmente fuerte.\""
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "834",
+      "original": "Corpses.[lr]",
+      "traduccion": "Cadáveres.[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "835",
+      "original": "They were piled up like discarded, forgotten tools.[lr]",
+      "traduccion": "Estaban apilados como herramientas desechadas y olvidadas.[lr]"
+    }
+  ]
+}

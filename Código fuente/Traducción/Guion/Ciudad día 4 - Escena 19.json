@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "0820200056648fcc85735b6b80d0d5718638bb2879f3662b69c9e33e12f212bc",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0jjed3vps4t28e0nev4g18jdcf.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "17700",
+      "original": "There are no people by the riverside for a change.[lr]",
+      "traduccion": "Para variar, no hay nadie junto al río.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "17701",
+      "original": "There are only two people at the most beloved spot for relaxation in the city.[lr]",
+      "traduccion": "Solo hay dos personas en el rincón de descanso más querido de la ciudad.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "17702",
+      "original": "A rare pairing that obviously stands out.",
+      "traduccion": "Un dúo tan raro que llama la atención enseguida."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "17703",
+      "original": "\"...[wait canskip=0 time=1000][say storage=cty0419_shi_0000 name=士郎]How rare.\"[lr]",
+      "traduccion": "\"...[wait canskip=0 time=1000][say storage=cty0419_shi_0000 name=士郎]Qué raro.\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "17704",
+      "original": "No, it's not just the pairing that's rare.[lr]",
+      "traduccion": "Y no es solo por quiénes son.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "17705",
+      "original": "They're originally like cat and dog; if they didn't have the same Master, they would kill each other first thing, but they're eating ice cream together while chatting...!",
+      "traduccion": "Se llevan como perros y gatos. Si no tuvieran al mismo Master, lo primero que harían sería matarse. ¡Y ahí están, comiendo helado y charlando...!"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "17706",
+      "original": "\"Oh, it's on me this time.\"[lr]",
+      "traduccion": "\"Ah, esta vez invito yo.\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "17707",
+      "original": "And a shocking truth is revealed.[lr]",
+      "traduccion": "Y se revela una verdad estremecedora.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "17708",
+      "original": "\"Hahaha. Man, Berry Berry Strong is the best ice cream flavor after all!\"[lr]",
+      "traduccion": "\"Ja, ja, ja. ¡Caray, el mejor sabor de helado sigue siendo Berry Berry Strong!\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "17709",
+      "original": "Additionally, a useless opinion is also revealed.[lr]",
+      "traduccion": "De paso, también se revela una opinión que no le importa a nadie.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "17710",
+      "original": "By the way, what Lancer is eating is strawberry flavored gelato.",
+      "traduccion": "Por cierto, Lancer está comiendo gelato de fresa."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "17711",
+      "original": "\"Oh, Mister is shocked.[lr]",
+      "traduccion": "\"Ah, el señor se quedó de piedra.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "17712",
+      "original": "Is it weird for me and him to be together?\"[lr]",
+      "traduccion": "¿Es raro que él y yo estemos juntos?\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "17713",
+      "original": "\"Well, it is actually weird. It's natural for the kid to freeze up.\"",
+      "traduccion": "\"Bueno, sí que es raro. Es lógico que el muchacho se quede helado.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "17714",
+      "original": "\"First of all, it's weird for you to even be remotely lovable.[lr]",
+      "traduccion": "\"Para empezar, es raro que puedas resultar hasta un poquito simpático.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "17715",
+      "original": "You're a totally different person. There's too many mysteries in your growth process. It's even more of a blank space than from an ape to a person.\"",
+      "traduccion": "Eres una persona completamente distinta. Hay demasiados misterios en cómo llegaste a ser quien eres. Es un vacío todavía mayor que el que hay entre el simio y el humano.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "17716",
+      "original": "\"Oh? I really am disliked. I want to get along as those who have the same Master.[lr]",
+      "traduccion": "\"¿Ah? Sí que caigo mal. Me gustaría que nos lleváramos bien, ya que tenemos al mismo Master.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "17717",
+      "original": "Well, looking back, it can't be helped since I've been doing a ton of things that would cause a misunderstanding.\"",
+      "traduccion": "Aunque, mirando atrás, supongo que no hay remedio. He hecho un montón de cosas que dan pie a malentendidos.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "17718",
+      "original": "\"You ain't causing any misunderstandings. That's totally acting like a tyrant. There ain't nothing good about it no matter how you look at it. [cacheimage storage=ランサーアロハ01b(中)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=ランサーアロハ01b(中)]You wouldn't be able to mend your ways unless you destroy it and fix it from the root.\"[cacheimage storage=020_溜息][wvs][fg textoff=0 opacity=0 left=480 index=2000 top=270 time=100 storage=020_溜息]",
+      "traduccion": "\"No has causado ningún malentendido. Te portaste como un tirano de arriba abajo. No hay nada bueno por donde lo mires. [cacheimage storage=ランサーアロハ01b(中)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=ランサーアロハ01b(中)]Para cambiar tendrías que destruirlo todo y corregirlo desde la raíz.\"[cacheimage storage=020_溜息][wvs][fg textoff=0 opacity=0 left=480 index=2000 top=270 time=100 storage=020_溜息]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "17719",
+      "original": "\"That is true. I wonder why I turned into such an adult. But I can't change the future. Ahh, is it this depressing to know the future?\"[lr]",
+      "traduccion": "\"Eso es verdad. ¿Cómo terminé siendo esa clase de adulto? Pero no puedo cambiar el futuro. Ah, ¿siempre deprime tanto conocerlo?\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "17720",
+      "original": "[chgfg textoff=0 time=200 storage=ランサーアロハ01c(中)]The blond child drops his shoulders in disappointment.",
+      "traduccion": "[chgfg textoff=0 time=200 storage=ランサーアロハ01c(中)]El niño rubio baja los hombros, decepcionado."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "17721",
+      "original": "\"I understand. I can kinda get how you feel.\"[lr]",
+      "traduccion": "\"Lo entiendo. Creo que puedo imaginar cómo te sientes.\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "17722",
+      "original": "\"Really? I'm glad, I'll be able to get along with you then.[lr]",
+      "traduccion": "\"¿De verdad? Me alegra. Entonces podremos llevarnos bien.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "17723",
+      "original": "I'm happy, I finally met someone that could become friends with me even when I grow up!\"[lr]",
+      "traduccion": "¡Qué bien! ¡Por fin conozco a alguien que podría ser mi amigo hasta cuando sea mayor!\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "17724",
+      "original": "\"Oh. Sorry, that's not possible. I can't get along with the grown-up you. We fundamentally have different tastes.\"",
+      "traduccion": "\"Ah. Perdona, eso no va a pasar. Con tu yo adulto no puedo llevarme bien. Nuestros gustos son incompatibles.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "17725",
+      "original": "\"I see... I'm in shock. So you're also saying, with a straight face, that you prefer me as a kid... How twisted of you to say that I'm not your taste once I grow up.\"",
+      "traduccion": "\"Ya veo... Qué golpe. Así que tú también me dices, con toda la cara, que me prefieres de niño... Qué retorcido que deje de ser de tu gusto cuando crezca.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "17726",
+      "original": "\"...Mrgh. Kid, are you one of those kinds of people?[cacheimage storage=ランサーアロハ01a(中)][wvl canskip=0 time=300][chgfg textoff=0 time=200 storage=ランサーアロハ01a(中)] ...I see, so that's why. [cacheimage storage=ランサーアロハ01g(中)b][wvl canskip=0 time=300][chgfg textoff=0 time=200 storage=ランサーアロハ01g(中)b]Well, I did think it was weird that you summoned a little kid out of the many Heroic Spirits of the sword.\"",
+      "traduccion": "\"...Mmm. Muchacho, ¿eres de esa clase de gente?[cacheimage storage=ランサーアロハ01a(中)][wvl canskip=0 time=300][chgfg textoff=0 time=200 storage=ランサーアロハ01a(中)] ...Ya veo, por eso. [cacheimage storage=ランサーアロハ01g(中)b][wvl canskip=0 time=300][chgfg textoff=0 time=200 storage=ランサーアロハ01g(中)b]Bueno, ya se me hacía raro que, con tantos Heroic Spirits de espada, invocaras a una niña.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "17727",
+      "original": "\"A-AS IF!!!!![lr]",
+      "traduccion": "\"¡C-CLARO QUE NO![lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "17728",
+      "original": "My interests have always been respectable! Don't lump me in with that Goldy with weird preferences!!!!!\"[lr]",
+      "traduccion": "¡Mis gustos siempre han sido respetables! ¡No me metas en el mismo saco que ese rubio de gustos raros!\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "17729",
+      "original": "\"How rude. I don't want to be told that by you.[lr]",
+      "traduccion": "\"Qué grosero. No quiero que justo tú me digas eso.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "17730",
+      "original": "You became a felon from the moment that you blushed at Illya in her swimsuit.\"",
+      "traduccion": "Te volviste un delincuente en el instante en que te sonrojaste al ver a Illya en traje de baño.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "17731",
+      "original": "\"Guh, why do you know that, (young) King of Heroes...!!![lr]",
+      "traduccion": "\"¡Guh, cómo sabes eso, King of Heroes en miniatura...![lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "17732",
+      "original": "Well, um, however, this matter and that matter are completely separate. First of all, Saber isn't a little kid.\"[lr]",
+      "traduccion": "Bueno, eh, una cosa no tiene nada que ver con la otra. Para empezar, Saber no es una niña.\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "17733",
+      "original": "Unfortunately.",
+      "traduccion": "Por desgracia."
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "17734",
+      "original": "\"Huh? She's enough of a kid. Compared to Rider, I think she's more like a young girl than a woman.\"[lr]",
+      "traduccion": "\"¿Eh? Bastante niña es. Comparada con Rider, para mí parece más una jovencita que una mujer.\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "17735",
+      "original": "\"Shh, that is not good, Lancer. You'll be turning Rider into an enemy with that wild remark, too.\"[lr]",
+      "traduccion": "\"Shh, eso no te conviene, Lancer. Con ese comentario tan imprudente también te vas a ganar a Rider de enemiga.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "17736",
+      "original": "\"Agreed. Please don't say something too scary, Lancer. A rocket might come flying here from over there if you say something wrong.\"",
+      "traduccion": "\"De acuerdo. Por favor, no digas cosas tan aterradoras, Lancer. Como digas algo fuera de lugar, podría venir un cohete desde allá.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "17737",
+      "original": "\"Over there? Over where?\"[lr]",
+      "traduccion": "\"¿Desde allá? ¿Desde dónde?\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "17738",
+      "original": "\"I said over there. I can also call one with a Command Spell, though.\"",
+      "traduccion": "\"Dije desde allá. Aunque también puedo llamar a uno con un Command Spell.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "17739",
+      "original": "\"Don't call one! That's a missile, not a rocket!\"[lr]",
+      "traduccion": "\"¡No llames a ninguno! ¡Eso no es un cohete, es un misil!\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "17740",
+      "original": "\"Ahaha, and a nuclear one at that.\"[lr]",
+      "traduccion": "\"Ja, ja, ja. Y encima nuclear.\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "17741",
+      "original": "\"Yeah. That's what you call giving a knife to a madman. That mistress is merciless towards her enemies.\"",
+      "traduccion": "\"Sí. Eso se llama darle un cuchillo a un loco. Esa señora no tiene piedad de sus enemigos.\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "17742",
+      "original": "The blond child laughs, and Mr. Aloha Shirt shrugs his shoulders.[lr]",
+      "traduccion": "El niño rubio se ríe y el señor de la camisa hawaiana se encoge de hombros.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "17743",
+      "original": "[font italic=true]......Hmm.[font italic=false][lr]",
+      "traduccion": "[font italic=true]......Mmm.[font italic=false][lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "17744",
+      "original": "It must also be because it's at the park on a weekend, but isn't this pairing pretty heartwarming?",
+      "traduccion": "Tal vez sea porque estamos en el parque en fin de semana, pero ¿no resulta enternecedor ver a estos dos juntos?"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "17745",
+      "original": "\"So. What are you two doing here?\"[lr]",
+      "traduccion": "\"Bien. ¿Qué hacen aquí los dos?\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "17746",
+      "original": "Mr. Aloha Shirt makes a blatantly disgusted face.[lr]",
+      "traduccion": "El señor de la camisa hawaiana pone una cara de fastidio que no intenta disimular.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "17747",
+      "original": "The blond child looks away sadly.",
+      "traduccion": "El niño rubio aparta la vista con tristeza."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "17748",
+      "original": "\"That's unlike you guys. It's rare for you guys to be reluctant about something.[lr]",
+      "traduccion": "\"Eso sí que no es propio de ustedes. Es raro que algo les dé tantos reparos.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "17749",
+      "original": "...Oh, could it be related to the Holy Grail War?\"",
+      "traduccion": "...Ah, ¿tiene algo que ver con la Holy Grail War?\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "17750",
+      "original": "\"Hah, don't be ridiculous, as if I would worry about something like the battle. There's a different cause for this headache. Compared to this worry, the Holy Grail War would be in the fun category.\"[lr]",
+      "traduccion": "\"Ja. No digas tonterías, como si me fuera a preocupar por una batalla. Este dolor de cabeza tiene otra causa. Al lado de esto, la Holy Grail War hasta me parece divertida.\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "17751",
+      "original": "\"...Hmm, it's the opposite for me. Compared to participating in the Holy Grail War, well, I can endure it enough...\"",
+      "traduccion": "\"...Mmm, para mí es al revés. Comparado con participar en la Holy Grail War, bueno, esto lo puedo soportar...\""
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "sha256_origen": "6c6c6180a0994e10c8ab3f464f0ffa2bfa8c19d226fc6423eebd20c736c84839",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3j5qcj0k6ee0euc74sa0cm5n52.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "5348",
+      "original": "\"Hm...?\"[lr]",
+      "traduccion": "\"¿Mmm...?\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "5349",
+      "original": "What are Saber and Tohsaka doing in the hall?[lr]",
+      "traduccion": "¿Qué hacen Saber y Tohsaka en el pasillo?[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "5350",
+      "original": "I thought they were chatting, but they're standing there solemnly.[lr]",
+      "traduccion": "Creí que estaban charlando, pero están ahí de pie con toda solemnidad.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "5351",
+      "original": "[chgfg time=200 storage=セイバー私服01a(遠),凛私服06d(遠) textoff=0]Then their eyes fix on me...[lr]",
+      "traduccion": "[chgfg time=200 storage=セイバー私服01a(遠),凛私服06d(遠) textoff=0]Entonces clavan los ojos en mí...[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "5352",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "5353",
+      "original": "I'll just pretend I didn't see that and go over there.[lr]",
+      "traduccion": "Mejor hago como si no hubiera visto nada y sigo por ahí.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "5354",
+      "original": "As I decide to do that...",
+      "traduccion": "En cuanto lo decido..."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "5355",
+      "original": "\"Haah... Have you gained weight?\"[lr]",
+      "traduccion": "\"Aaah... ¿Has subido de peso?\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "5356",
+      "original": "\"R-R-Rider! No I haven't!\"[lr]",
+      "traduccion": "\"¡R-R-Rider! ¡Claro que no!\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "5357",
+      "original": "That sounds like Sakura and Rider.[lr]",
+      "traduccion": "Parecen Sakura y Rider.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "5358",
+      "original": "Body weight is another sensitive subject for women. And it's something best left untouched by men, lest we invite disaster.[lr]",
+      "traduccion": "El peso es otro tema delicado para las mujeres. Si un hombre no quiere buscarse problemas, es mejor que ni lo toque.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "5359",
+      "original": "And a good way to get myself scolded just for accidentally overhearing their conversation.[lr]",
+      "traduccion": "Y basta con oír la conversación por accidente para que me regañen.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "5360",
+      "original": "[chgfg time=300 storage=セイバー私服01c(遠),凛私服07b腕a(遠) textoff=0]Then why are Saber and Tohsaka looking like that?",
+      "traduccion": "[chgfg time=300 storage=セイバー私服01c(遠),凛私服07b腕a(遠) textoff=0]Entonces, ¿por qué ponen esa cara Saber y Tohsaka?"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "5361",
+      "original": "\"But Sakura, an extra-dimensional situation like losing weight while gaining size would normally never happen.\"[lr]",
+      "traduccion": "\"Pero, Sakura, algo tan fuera de lo normal como perder peso y aumentar de talla no suele suceder.\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "5362",
+      "original": "\"Y-you think so?[cacheimage storage=セイバー私服04e(遠),凛私服08d(遠)][wvl][chgfg time=300 storage=セイバー私服04e(遠),凛私服08d(遠) textoff=0] My waist doesn't feel any tighter, though.\"[lr]",
+      "traduccion": "\"¿T-tú crees?[cacheimage storage=セイバー私服04e(遠),凛私服08d(遠)][wvl][chgfg time=300 storage=セイバー私服04e(遠),凛私服08d(遠) textoff=0] No me aprieta más la ropa en la cintura.\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "5363",
+      "original": "\"I see... Pardon me.\"[lr]",
+      "traduccion": "\"Entiendo... Con permiso.\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "5364",
+      "original": "\"Huh? R-Rider!?\"",
+      "traduccion": "\"¿Eh? ¡¿R-Rider?!\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "5365",
+      "original": "What on earth are they doing...? Hmm. I can't tell unless I go look.",
+      "traduccion": "¿Qué demonios están haciendo...? Mmm. No lo sabré si no voy a mirar."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "5366",
+      "original": "\"Ah... Excuse me.\"[lr]",
+      "traduccion": "\"Ah... Con permiso.\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "5367",
+      "original": "I raise my hand in a wave and pass by. I don't need to stay and question them.[lr]",
+      "traduccion": "Levanto la mano en señal de saludo y paso de largo. No tengo que quedarme a preguntarles nada.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "5368",
+      "original": "When I turn their way...",
+      "traduccion": "Cuando volteo hacia ellas..."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "5369",
+      "original": "\"[move time=140 path=(398,101,255)(436,68,255)(508,76,255)(547,97,255)(519,78,255)(472,95,255) storage=桜私服05f(中) accel=-2 spline=1 textoff=0]S-S-S-S-Senpai!!!\"[cacheimage storage=桜私服05f(中)][wvs][wm canskip=0][movefg opacity=255 time=300 pos=r accel=4 storage=桜私服05f(中) textoff=0][wm canskip=0][lr]",
+      "traduccion": "\"[move time=140 path=(398,101,255)(436,68,255)(508,76,255)(547,97,255)(519,78,255)(472,95,255) storage=桜私服05f(中) accel=-2 spline=1 textoff=0]¡S-S-S-S-Senpai!\"[cacheimage storage=桜私服05f(中)][wvs][wm canskip=0][movefg opacity=255 time=300 pos=r accel=4 storage=桜私服05f(中) textoff=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "5370",
+      "original": "\"Hello, Shirou.\"[lr]",
+      "traduccion": "\"Hola, Shirou.\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "5371",
+      "original": "Rider is lifting Sakura by her hips.[lr]",
+      "traduccion": "Rider sostiene a Sakura en el aire por las caderas.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "5372",
+      "original": "Sakura panics when I see her.",
+      "traduccion": "Sakura se altera al verme."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "5373",
+      "original": "\"True, neither your weight nor your waist size have changed.\"[lr]",
+      "traduccion": "\"Es verdad. No ha cambiado tu peso ni la medida de tu cintura.\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "5374",
+      "original": "\"...Were you measuring her?\"[lr]",
+      "traduccion": "\"...¿La estabas midiendo?\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "5375",
+      "original": "Only Rider would be so bold.",
+      "traduccion": "Solo Rider se atrevería a semejante cosa."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "5376",
+      "original": "\"S-Senpai? How long were you listening!?\"[lr]",
+      "traduccion": "\"¿S-Senpai? ¡¿Desde cuándo escuchas?!\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "5377",
+      "original": "\"How long? Um, since you started talking about weight.\"",
+      "traduccion": "\"¿Desde cuándo? Eh, desde que empezaron a hablar del peso.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "5378",
+      "original": "I wasn't sure whether to say anything, but claiming complete ignorance wouldn't work.[lr]",
+      "traduccion": "No sabía si decir algo, pero fingir que no había oído nada no iba a funcionar.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "5379",
+      "original": "\"Uh, you look the same to me, Sakura. I don't think you need to worry.[lr]",
+      "traduccion": "\"Eh, a mí me pareces igual, Sakura. No creo que tengas que preocuparte.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "5380",
+      "original": "...Not that I heard a specific number, of course.\"",
+      "traduccion": "...Aunque claro, no oí ninguna cifra en particular.\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "5381",
+      "original": "\"I weigh 57 kilograms.\"[lr]",
+      "traduccion": "\"Peso cincuenta y siete kilos.\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "5382",
+      "original": "Ugh, I didn't want to ask for that dangerous info![lr]",
+      "traduccion": "¡Uf, yo no quería preguntar por un dato tan peligroso![lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "5383",
+      "original": "But given her height...that must make her really slender. And her sizes...ah, I see.[lr]",
+      "traduccion": "Pero para lo que mide... debe de ser bastante delgada. Y sus medidas... ah, ya entiendo.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "5384",
+      "original": "As for the current topic, if Sakura's gotten bigger in any way, then it must be...",
+      "traduccion": "Volviendo al tema, si Sakura ha aumentado de talla en algún sitio, tiene que ser..."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "5385",
+      "original": "\"Senpai, you're blushing.\"[lr]",
+      "traduccion": "\"Senpai, te estás sonrojando.\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "5386",
+      "original": "\"He's realized that your chest has gotten bigger.[lr]",
+      "traduccion": "\"Se ha dado cuenta de que te ha crecido el pecho.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "5387",
+      "original": "Shirou's examined you carefully, even though he's pretending not to.\"",
+      "traduccion": "Shirou se ha fijado muy bien, por más que finja que no.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "5388",
+      "original": "\"What!?\"[lr]",
+      "traduccion": "\"¡¿Qué?!\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "5389",
+      "original": "Ah, Sakura and I shouted in unison.[lr]",
+      "traduccion": "Ah, Sakura y yo gritamos al mismo tiempo.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "5390",
+      "original": "But my reaction is one of surprise, while Sakura is angry.",
+      "traduccion": "Pero yo reacciono con sorpresa y ella con enojo."
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "5391",
+      "original": "\"[shock vmax=30 time=300 count=-3]Rider! Don't talk about Senpai like that!\"[lr]",
+      "traduccion": "\"[shock vmax=30 time=300 count=-3]¡Rider! ¡No hables así de Senpai!\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "5392",
+      "original": "\"There's no use hiding it.[lr]",
+      "traduccion": "\"No tiene sentido ocultarlo.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "5393",
+      "original": "Sakura, you should be more aware of your own assets. One viable tactic would be to bare all and confess your love right here.\"[lr]",
+      "traduccion": "Sakura, deberías ser más consciente de tus encantos. Una táctica viable sería mostrarlo todo y declararle tu amor aquí mismo.\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "5394",
+      "original": "\"[shock vmax=30 time=300 count=-3]That's just going to put me in a difficult situation!\"",
+      "traduccion": "\"[shock vmax=30 time=300 count=-3]¡Eso solo conseguiría ponerme en un aprieto!\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "5395",
+      "original": "\"Yeah, it would put him in a difficult situation!\"[lr]",
+      "traduccion": "\"¡Sí, lo pondrías en un aprieto!\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "5396",
+      "original": "\"Oh? I think he would be overjoyed, not upset. [cacheimage storage=ライダー私服01c(中),ライダー私服01d(中)][wvl canskip=false time=300][chgfg storage=ライダー私服01c(中) time=300 textoff=0]Although there are some who would be upset by such a development...[wait canskip=false time=300][chgfg storage=ライダー私服01d(中) time=300 textoff=0]\"[lr]",
+      "traduccion": "\"¿Ah, sí? Creo que estaría encantado. [cacheimage storage=ライダー私服01c(中),ライダー私服01d(中)][wvl canskip=false time=300][chgfg storage=ライダー私服01c(中) time=300 textoff=0]Aunque a algunas personas sí que les molestaría un giro semejante...[wait canskip=false time=300][chgfg storage=ライダー私服01d(中) time=300 textoff=0]\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "5397",
+      "original": "Rider glances at the wall.[lr]",
+      "traduccion": "Rider mira de reojo la pared.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "5398",
+      "original": "Is she aware of the other two eavesdropping through it?",
+      "traduccion": "¿Se habrá dado cuenta de que las otras dos espían desde el otro lado?"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "5399",
+      "original": "\"What... My sister wouldn't be upset about that.\"[lr]",
+      "traduccion": "\"Qué... A mi hermana no le molestaría.\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "5400",
+      "original": "\"Rin is only human.[lr]",
+      "traduccion": "\"Rin también es humana.[lr]"
+    }
+  ]
+}

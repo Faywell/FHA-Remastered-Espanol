@@ -1,0 +1,420 @@
+{
+  "sha256_origen": "461223c73e5e58d3da9260bc32ac57cd4192da116765ab3f4108e440890cd300",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/70vf9j985ueph9i6ibo1c38b9t.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "40030",
+      "original": "That's right, I made a promise with Saber. Today is a day off, so it's perfect timing.[lr]",
+      "traduccion": "Cierto, le hice una promesa a Saber. Hoy es día libre, así que es el momento perfecto.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "40031",
+      "original": "\"Saber's shoes are... All right, they're here.\"[lr]",
+      "traduccion": "\"Los zapatos de Saber están... Bien, aquí están\".[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "40032",
+      "original": "Strike while the iron is hot. I should contact Fuji-nee, who's at school, first...",
+      "traduccion": "Hay que aprovechar el momento. Primero debería avisarle a Fuji-nee, que está en la escuela..."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "40033",
+      "original": "Saber and I both leave the house.[lr]",
+      "traduccion": "Saber y yo salimos de la casa.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "40034",
+      "original": "The preparations finished surprisingly smoothly.[lr]",
+      "traduccion": "Los preparativos terminaron con una facilidad sorprendente.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "40035",
+      "original": "I call the school and have them connect me to the kyudo club. When I bring up the school tour with Fuji-nee...[lr]",
+      "traduccion": "Llamo a la escuela y pido que me comuniquen con el club de kyudo. Cuando le menciono a Fuji-nee lo de la visita a la escuela...[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "40036",
+      "original": "\"Hm, you wanna do it today? Sure, I'll go talk to the principal. Oh, make sure to bring lunch!\"[lr]",
+      "traduccion": "\"Mmm, ¿quieres hacerlo hoy? Claro, voy a hablar con el director. ¡Ah, no olvides traer el almuerzo!\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "40037",
+      "original": "She casually gives the green light.",
+      "traduccion": "Nos da luz verde como si nada."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "40038",
+      "original": "I spent about an hour making lunch, but it is still only a little past 11 AM.[lr]",
+      "traduccion": "Tardé alrededor de una hora en hacer el almuerzo, pero solo son las once y un poco.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "40039",
+      "original": "It was something that I thought of on a whim, so the tour could've been from the afternoon, but...",
+      "traduccion": "Fue algo que se me ocurrió sobre la marcha. Podríamos haber hecho la visita por la tarde, pero..."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "40040",
+      "original": "\"No, if we are going to go, we should go right away![lr]",
+      "traduccion": "\"¡No, si vamos a ir, vayamos de una vez![lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "40041",
+      "original": "Do not worry about my plans. [cacheimage storage=セイバー私服10a(中)][wvl canskip=0 time=400][shock vmax=20 time=300 count=-3][chgfg textoff=0 time=300 storage=セイバー私服10a(中)]Let us head off!\"[lr]",
+      "traduccion": "No te preocupes por mis planes. [cacheimage storage=セイバー私服10a(中)][wvl canskip=0 time=400][shock vmax=20 time=300 count=-3][chgfg textoff=0 time=300 storage=セイバー私服10a(中)]¡En marcha!\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "40042",
+      "original": "Saber is aggressive for once and pushes through with it.",
+      "traduccion": "Por una vez, Saber toma la iniciativa e insiste."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "40043",
+      "original": "\"But...don't you think this is a little too sudden, Saber?\"[lr]",
+      "traduccion": "\"Pero... ¿no crees que es un poco repentino, Saber?\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "40044",
+      "original": "\"...? What is it, Shirou?\"[lr]",
+      "traduccion": "\"...¿Eh? ¿Qué te pasa, Shirou?\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "40045",
+      "original": "\"Do you think we hurried too much? A school tour would end in half a day, so we could've prepared a little longer.\"[lr]",
+      "traduccion": "\"¿Crees que nos hemos apresurado demasiado? La visita solo va a durar medio día. Podríamos haber preparado las cosas con más calma\".[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "40046",
+      "original": "\"No, this is enough.[lr]",
+      "traduccion": "\"No, esto basta.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "40047",
+      "original": "You are carefree when you go to school, so please do not be so nervous, and please go to school as you usually would.\"",
+      "traduccion": "Sueles estar tranquilo cuando vas a la escuela. Por favor, no te pongas tan nervioso y ve como irías normalmente\"."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "40048",
+      "original": "\"As usual... All right, I'll try.\"[lr]",
+      "traduccion": "\"¿Como siempre...? Bien, lo intentaré\".[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "40049",
+      "original": "\"Yes. Then, we should hurry, Shirou. If we do not hurry, we will miss what is called 'lunch break.'\"[lr]",
+      "traduccion": "\"Sí. Entonces debemos apurarnos, Shirou. Si no, nos perderemos lo que llaman 'el recreo del almuerzo'\".[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "40050",
+      "original": "Saber hurries me.[lr]",
+      "traduccion": "Saber me apura.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "40051",
+      "original": "...Hmm... I wonder what Saber's excited about.",
+      "traduccion": "...Mmm... Me pregunto qué es lo que tanto le entusiasma."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "40052",
+      "original": "I go up the hill as I usually do.[lr]",
+      "traduccion": "Subo la colina como de costumbre.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "40053",
+      "original": "I steal a glance at Saber.[lr]",
+      "traduccion": "Miro de reojo a Saber.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "40054",
+      "original": "...She's making an unreadable expression.",
+      "traduccion": "...Tiene una expresión indescifrable."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "40055",
+      "original": "I'm still unable to grasp her intentions by the time we arrive at the school gate.[lr]",
+      "traduccion": "Cuando llegamos a la entrada de la escuela, todavía no consigo entender qué pretende.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "40056",
+      "original": "\"Mrgh...?\"[lr]",
+      "traduccion": "\"¿Mmm...?\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "40057",
+      "original": "I don't know if it's my imagination, but the school building seems livelier than usual.",
+      "traduccion": "No sé si es cosa mía, pero el edificio de la escuela parece más animado de lo normal."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "40058",
+      "original": "\"Shirou. Today should be a day off...\"[lr]",
+      "traduccion": "\"Shirou. Se supone que hoy es día libre...\".[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "40059",
+      "original": "\"Yeah... That's weird, even club activities are not this busy... Oh.[lr]",
+      "traduccion": "\"Sí... Qué raro. Ni con las actividades de los clubes hay tanto movimiento... Ah.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "40060",
+      "original": "Oh yeah, [wvl][shock vmax=10 time=400 count=-3]the cultural festival!\"[lr]",
+      "traduccion": "Claro, [wvl][shock vmax=10 time=400 count=-3]¡el festival cultural!\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "40061",
+      "original": "Yeah, it's almost time for the cultural festival.[lr]",
+      "traduccion": "Sí, el festival cultural está cerca.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "40062",
+      "original": "If there's a class with a big project, it isn't odd if there are several people coming to school.",
+      "traduccion": "Si alguna clase tiene un proyecto grande, no es raro que varios estudiantes vengan a la escuela."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "40063",
+      "original": "\"Cultural festival...? Does that mean you hold a festival at school?\"[lr]",
+      "traduccion": "\"¿Festival cultural...? ¿Hacen un festival en la escuela?\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "40064",
+      "original": "\"Yeah. The students hold a festival once a year. It seems like there are several people at school preparing for that.[lr]",
+      "traduccion": "\"Sí. Los estudiantes organizan un festival una vez al año. Parece que hay algunos en la escuela preparando las cosas.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "40065",
+      "original": "But it's nothing to be worried about. There are still probably only like thirty people.\"[lr]",
+      "traduccion": "Pero no hay de qué preocuparse. Seguramente no sean más de treinta\".[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "40067",
+      "original": "Saber goes quiet all of a sudden.[lr]",
+      "traduccion": "Saber se queda callada de golpe.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "40068",
+      "original": "She was so confident until not too long ago, but she's suddenly restless.",
+      "traduccion": "Hasta hace poco se la veía tan segura, pero de pronto está inquieta."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "40069",
+      "original": "\"Hm? Did you want to see a deserted school?\"[lr]",
+      "traduccion": "\"¿Mmm? ¿Querías ver la escuela desierta?\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "40070",
+      "original": "\"No, that is not it... I thought that it might cause you trouble if there were other students.[lr]",
+      "traduccion": "\"No, no es eso... Pensé que podría causarte problemas si había otros alumnos.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "40071",
+      "original": "...Um, had I known, I would have borrowed a school uniform from Rin.\"[lr]",
+      "traduccion": "...Eh, de haberlo sabido, le habría pedido prestado a Rin un uniforme escolar\".[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "40072",
+      "original": "\"...What?\"",
+      "traduccion": "\"...¿Qué?\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "40073",
+      "original": "I'm so shocked from that statement that I switch from being touched to flabbergasted.[lr]",
+      "traduccion": "Lo que dice me sorprende tanto que paso de estar conmovido a quedarme estupefacto.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "40074",
+      "original": "Saber...wearing...the Homurahara uniform...?[lr]",
+      "traduccion": "¿Saber... con... el uniforme de Homurahara...?[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "40075",
+      "original": "W-what is this phenomenon that I didn't even think of?[lr]",
+      "traduccion": "¿Q-qué es esta posibilidad que ni se me había ocurrido?[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "40076",
+      "original": "Tohsaka's uniform would be too big for Saber[line len=2]no, I wonder if it would look good on her in the first place[line len=2]wait, if she's wearing a uniform, that would mean she would be in the same grade as me[line len=2][lr]",
+      "traduccion": "El uniforme de Tohsaka le quedaría grande a Saber[line len=2]no, me pregunto si para empezar le quedaría bien[line len=2]espera, si lleva uniforme, significaría que estaría en el mismo curso que yo[line len=2][lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "40077",
+      "original": "\"[shock vmax=10 time=300 count=-3]Let's go back, Saber. Let's go back right now. It's okay, if Tohsaka's doesn't work, then there's Sakura's[line len=2]\"",
+      "traduccion": "\"[shock vmax=10 time=300 count=-3]Volvamos, Saber. Volvamos ahora mismo. No importa, si el de Tohsaka no sirve, está el de Sakura[line len=2]\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "40078",
+      "original": "\"But, come to think of it, I am a visitor.[lr]",
+      "traduccion": "\"Pero, ahora que lo pienso, vengo de visita.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "40079",
+      "original": "It would become confusing if I were wearing a Homurahara uniform.\"[lr]",
+      "traduccion": "Si llevara un uniforme de Homurahara, crearía confusión\".[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "40080",
+      "original": "\"Oof.\"[lr]",
+      "traduccion": "\"Uf\".[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "40081",
+      "original": "The seek time is merely three seconds.[lr]",
+      "traduccion": "Solo tarda tres segundos en decidirlo.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "40082",
+      "original": "Saber reaches her conclusion with the level-headedness of someone in battle.",
+      "traduccion": "Saber llega a esa conclusión con la sangre fría de quien está en combate."
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "40083",
+      "original": "\"I am sorry, Shirou.[lr]",
+      "traduccion": "\"Lo siento, Shirou.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "40084",
+      "original": "I said to be as you normally are, but I was worrying too much.[lr]",
+      "traduccion": "Te dije que actuaras con naturalidad, pero fui yo quien se preocupó demasiado.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "40085",
+      "original": "Shirou, is there something wrong? You look like you are incredibly down.\"[lr]",
+      "traduccion": "Shirou, ¿ocurre algo? Pareces sumamente desanimado\".[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "40086",
+      "original": "\"...No, it's nothing.[lr]",
+      "traduccion": "\"...No, nada.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "40087",
+      "original": "It's just as you said. There's no need to worry about your own clothes, so let's go inside.\"[wvs][clfg textoff=0 pos=all rule=シャッター左から time=400]",
+      "traduccion": "Es como dices. No tienes que preocuparte por cómo vas vestida. Entremos\".[wvs][clfg textoff=0 pos=all rule=シャッター左から time=400]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "40088",
+      "original": "My daydream ends.[lr]",
+      "traduccion": "Se acaba mi sueño despierto.[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "40089",
+      "original": "I sigh and head to school.[lr]",
+      "traduccion": "Suspiro y entro en la escuela.[lr]"
+    }
+  ]
+}

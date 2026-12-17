@@ -1,0 +1,175 @@
+{
+  "sha256_origen": "1affbea90652a562fc7014601b61bc7c3a39d7dd0cf40944f7b6be49bbf9b8cf",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/790rm4f54fc2n19uf8k6acjc3o.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42493",
+      "original": "\"Welcome.[lr]",
+      "traduccion": "\"Bienvenida.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42494",
+      "original": "You've done well to reach this place, Rin.\"",
+      "traduccion": "Has hecho bien en llegar hasta aquí, Rin.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42495",
+      "original": "\"Ugh. [wait canskip=0 time=400][l][say storage=HRIN6_RIN_0020 _name=凛]And now Kirei's here, of all people...\"",
+      "traduccion": "\"Uf. [wait canskip=0 time=400][l][say storage=HRIN6_RIN_0020 _name=凛]Y ahora, de todos los que podían aparecer, aparece Kirei...\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42496",
+      "original": "\"I have unfortunate news for you.[lr]",
+      "traduccion": "\"Tengo malas noticias para ti.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42497",
+      "original": "This onsen's special trait has only one use left.\"",
+      "traduccion": "El poder especial de este onsen solo se puede usar una vez más.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42498",
+      "original": "\"...Huh? Why do you know about it? You're from the Church.\"",
+      "traduccion": "\"...¿Eh? ¿Por qué sabes eso? Tú eres de la Iglesia.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42499",
+      "original": "\"Hm. What do you mean by that, Rin?\"",
+      "traduccion": "\"Mmm. ¿Qué quieres decir con eso, Rin?\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42500",
+      "original": "\"What do [font italic=true]you[font italic=false] mean, what do I mean[line len=2][wait canskip=0 time=400][l][hffacechg chara=凛 face=楽 time=200][say storage=HRIN6_RIN_0060 _name=凛]Hey, Archer. Why are you smiling?\"",
+      "traduccion": "\"¿Qué quieres decir [font italic=true]tú[font italic=false] con qué quiero decir[line len=2][wait canskip=0 time=400][l][hffacechg chara=凛 face=楽 time=200][say storage=HRIN6_RIN_0060 _name=凛]? Oye, Archer. ¿Por qué sonríes?\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42501",
+      "original": "\"You still haven't realized that he sent the letter.\"",
+      "traduccion": "\"Todavía no te diste cuenta de que él envió la carta.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42502",
+      "original": "\"Huh? [l][hfchance layer=1][say storage=HRIN6_RIN_0090 _name=凛]No way...\"",
+      "traduccion": "\"¿Eh? [l][hfchance layer=1][say storage=HRIN6_RIN_0090 _name=凛]No puede ser...\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42503",
+      "original": "\"Look at the signature on the back of the second page. The fact that it was sent to Shirou Emiya can only mean it was the priest's doing.\"",
+      "traduccion": "\"Mira la firma en el reverso de la segunda página. Si también se la mandaron a Shirou Emiya, solo puede ser obra del sacerdote.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42505",
+      "original": "\"Honestly. That's why you always...\"",
+      "traduccion": "\"De verdad. Por eso siempre acabas...\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42506",
+      "original": "\"Oi, what's this now? So the lass's team was the first to get here, eh?\"",
+      "traduccion": "\"Oye, ¿y ahora qué? Así que el equipo de la muchacha llegó primero, ¿eh?\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42507",
+      "original": "\"Well, well. You're faster than I expected.\"",
+      "traduccion": "\"Vaya, vaya. Eres más rápida de lo que pensaba.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42508",
+      "original": "\"...Why are you both coming out of the bath?\"",
+      "traduccion": "\"...¿Por qué salen los dos del baño?\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42509",
+      "original": "\"Because I told them to. Now, once I enter, its power will be used up... But before that, there is a show to enjoy.\"",
+      "traduccion": "\"Porque yo se lo ordené. Ahora, cuando entre, se agotará su poder... Pero antes hay un espectáculo del que disfrutar.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42510",
+      "original": "\"Meaning?\"",
+      "traduccion": "\"¿Qué quieres decir?\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42511",
+      "original": "\"Once we've beaten you, your anguish will make that bathwater ever so slightly sweeter. I'm sure your rage will soothe these tired bones.\"",
+      "traduccion": "\"Cuando te hayamos vencido, tu angustia hará que el agua del baño sea un poquito más dulce. Seguro que tu rabia me aliviará el cansancio.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42512",
+      "original": "\"Wow. You're a real piece of work.\"",
+      "traduccion": "\"Vaya. Sí que eres de lo peor.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42513",
+      "original": "\"You got that right.\"",
+      "traduccion": "\"Y que lo digas.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42514",
+      "original": "\"She knows what she's talking about.\"",
+      "traduccion": "\"Sabe bien de qué habla.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "42515",
+      "original": "\"Heh. Ah, sweet nectar.[lr]",
+      "traduccion": "\"Je. Ah, dulce néctar.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "42516",
+      "original": "Now, can you defeat us now that we've raised our Luck stats, Rin?\"",
+      "traduccion": "Bien, ¿podrás vencernos ahora que hemos aumentado nuestro atributo de suerte, Rin?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "42517",
+      "original": "\"Hmph. You've made a huge mistake if you think that's enough to beat me!\"",
+      "traduccion": "\"¡Hum! ¡Te equivocas de cabo a rabo si crees que con eso basta para vencerme!\""
+    }
+  ]
+}

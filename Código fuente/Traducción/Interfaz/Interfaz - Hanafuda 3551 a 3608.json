@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 3551,
+      "columna": "string",
+      "id": "321408",
+      "original": "Honestly...",
+      "traduccion": "En serio..."
+    },
+    {
+      "linea": 3552,
+      "columna": "string",
+      "id": "321409",
+      "original": "Go, Lancer.",
+      "traduccion": "Adelante, Lancer."
+    },
+    {
+      "linea": 3553,
+      "columna": "string",
+      "id": "321410",
+      "original": "Whatever your feeble mind can come up with, it's pointless.",
+      "traduccion": "Sea lo que sea que se le ocurra a tu pobre cabeza, no servirá de nada."
+    },
+    {
+      "linea": 3554,
+      "columna": "string",
+      "id": "321411",
+      "original": "Why is Saber keeping her distance from me...",
+      "traduccion": "¿Por qué Saber se mantiene lejos de mí...?"
+    },
+    {
+      "linea": 3555,
+      "columna": "string",
+      "id": "321412",
+      "original": "I won't bother with low points.",
+      "traduccion": "No me molestaré por tan pocos puntos."
+    },
+    {
+      "linea": 3556,
+      "columna": "string",
+      "id": "321413",
+      "original": "Let's enjoy this a bit longer.",
+      "traduccion": "Disfrutemos un poco más."
+    },
+    {
+      "linea": 3557,
+      "columna": "string",
+      "id": "321414",
+      "original": "...Hmm. A safe choice.",
+      "traduccion": "...Mmm. Una elección segura."
+    },
+    {
+      "linea": 3558,
+      "columna": "string",
+      "id": "321415",
+      "original": "That's a big one. Are you sure you can afford it?",
+      "traduccion": "Es una apuesta alta. ¿Seguro que puedes permitírtela?"
+    },
+    {
+      "linea": 3559,
+      "columna": "string",
+      "id": "321416",
+      "original": "You've built up a considerable hand. Getting arrogant, are we?",
+      "traduccion": "Has reunido una mano considerable. ¿Te estás volviendo arrogante?"
+    },
+    {
+      "linea": 3560,
+      "columna": "string",
+      "id": "321417",
+      "original": "...Hmm.",
+      "traduccion": "...Mmm."
+    },
+    {
+      "linea": 3561,
+      "columna": "string",
+      "id": "321418",
+      "original": "...A worthy foe.",
+      "traduccion": "...Un rival digno."
+    },
+    {
+      "linea": 3562,
+      "columna": "string",
+      "id": "321419",
+      "original": "Ugh, is this it for me!?",
+      "traduccion": "Uf, ¡¿hasta aquí llegué?!"
+    },
+    {
+      "linea": 3563,
+      "columna": "string",
+      "id": "321420",
+      "original": "I'll win. As long as Makino-G keeps her mouth shut.",
+      "traduccion": "Ganaré. Siempre que Makino-G mantenga la boca cerrada."
+    },
+    {
+      "linea": 3564,
+      "columna": "string",
+      "id": "321421",
+      "original": "I've heard that you've never lost against your little brothers.",
+      "traduccion": "He oído que nunca has perdido contra tus hermanos menores."
+    },
+    {
+      "linea": 3565,
+      "columna": "string",
+      "id": "321422",
+      "original": "It's sensible to spend all the time you have.",
+      "traduccion": "Conviene agotar todo el tiempo disponible."
+    },
+    {
+      "linea": 3566,
+      "columna": "string",
+      "id": "321423",
+      "original": "Mine.",
+      "traduccion": "Es mío."
+    },
+    {
+      "linea": 3567,
+      "columna": "string",
+      "id": "321424",
+      "original": "Oh? What now?",
+      "traduccion": "¿Ah? ¿Y ahora qué?"
+    },
+    {
+      "linea": 3568,
+      "columna": "string",
+      "id": "321425",
+      "original": "Just be quiet.",
+      "traduccion": "Tú solo guarda silencio."
+    },
+    {
+      "linea": 3569,
+      "columna": "string",
+      "id": "321426",
+      "original": "I'll wrap this up.",
+      "traduccion": "Acabaré con esto."
+    },
+    {
+      "linea": 3570,
+      "columna": "string",
+      "id": "321427",
+      "original": "Surprisingly well done, Makino-G.",
+      "traduccion": "Sorprendentemente bien hecho, Makino-G."
+    },
+    {
+      "linea": 3571,
+      "columna": "string",
+      "id": "321428",
+      "original": "A good omen.",
+      "traduccion": "Un buen augurio."
+    },
+    {
+      "linea": 3572,
+      "columna": "string",
+      "id": "321429",
+      "original": "We don't hold back in competitions.",
+      "traduccion": "Cuando competimos, nos entregamos por completo."
+    },
+    {
+      "linea": 3573,
+      "columna": "string",
+      "id": "321430",
+      "original": "This is surprisingly delightful.",
+      "traduccion": "Esto es sorprendentemente agradable."
+    },
+    {
+      "linea": 3574,
+      "columna": "string",
+      "id": "321431",
+      "original": "This is not going well.",
+      "traduccion": "Esto no va bien."
+    },
+    {
+      "linea": 3575,
+      "columna": "string",
+      "id": "321432",
+      "original": "What a delight.",
+      "traduccion": "Qué delicia."
+    },
+    {
+      "linea": 3576,
+      "columna": "string",
+      "id": "321433",
+      "original": "Now you've done it.",
+      "traduccion": "Ahora sí que te la ganaste."
+    },
+    {
+      "linea": 3577,
+      "columna": "string",
+      "id": "321434",
+      "original": "We'll turn this around.",
+      "traduccion": "Vamos a darle la vuelta."
+    },
+    {
+      "linea": 3578,
+      "columna": "string",
+      "id": "321435",
+      "original": "We're evenly matched...",
+      "traduccion": "Estamos igualados..."
+    },
+    {
+      "linea": 3579,
+      "columna": "string",
+      "id": "321436",
+      "original": "You can still play, can't you?",
+      "traduccion": "Todavía puedes jugar, ¿verdad?"
+    },
+    {
+      "linea": 3580,
+      "columna": "string",
+      "id": "321437",
+      "original": "Inefficient.",
+      "traduccion": "Ineficiente."
+    },
+    {
+      "linea": 3581,
+      "columna": "string",
+      "id": "321438",
+      "original": "Heh. Hehe. Hehehe.",
+      "traduccion": "Je. Je, je. Je, je, je."
+    },
+    {
+      "linea": 3582,
+      "columna": "string",
+      "id": "321439",
+      "original": "Oh?",
+      "traduccion": "¿Ah?"
+    },
+    {
+      "linea": 3583,
+      "columna": "string",
+      "id": "321440",
+      "original": "Singular. Extraordinary.",
+      "traduccion": "Singular. Extraordinario."
+    },
+    {
+      "linea": 3584,
+      "columna": "string",
+      "id": "321441",
+      "original": "Now, be mine.",
+      "traduccion": "Ahora, sé mío."
+    },
+    {
+      "linea": 3585,
+      "columna": "string",
+      "id": "321442",
+      "original": "I'll just turn this humiliation into an opportunity.",
+      "traduccion": "Convertiré esta humillación en una oportunidad."
+    },
+    {
+      "linea": 3586,
+      "columna": "string",
+      "id": "321443",
+      "original": "I liked you, but this is the end.",
+      "traduccion": "Me caías bien, pero hasta aquí llegamos."
+    },
+    {
+      "linea": 3587,
+      "columna": "string",
+      "id": "321444",
+      "original": "My glasses are fogging up. I can't see.",
+      "traduccion": "Se me empañan las gafas. No veo nada."
+    },
+    {
+      "linea": 3588,
+      "columna": "string",
+      "id": "321445",
+      "original": "Ugh. To make matters worse...",
+      "traduccion": "Uf. Para colmo..."
+    },
+    {
+      "linea": 3589,
+      "columna": "string",
+      "id": "321446",
+      "original": "Fine.",
+      "traduccion": "Está bien."
+    },
+    {
+      "linea": 3590,
+      "columna": "string",
+      "id": "321447",
+      "original": "Take it.",
+      "traduccion": "Tómalo."
+    },
+    {
+      "linea": 3591,
+      "columna": "string",
+      "id": "321448",
+      "original": "Take good care of it.",
+      "traduccion": "Cuídalo bien."
+    },
+    {
+      "linea": 3592,
+      "columna": "string",
+      "id": "321449",
+      "original": "Oh...? What are you scheming?",
+      "traduccion": "¿Ah...? ¿Qué estás tramando?"
+    },
+    {
+      "linea": 3593,
+      "columna": "string",
+      "id": "321450",
+      "original": "Excellent. An opportunity.",
+      "traduccion": "Excelente. Una oportunidad."
+    },
+    {
+      "linea": 3594,
+      "columna": "string",
+      "id": "321451",
+      "original": "I don't know what's going to happen next...",
+      "traduccion": "No sé qué pasará ahora..."
+    },
+    {
+      "linea": 3595,
+      "columna": "string",
+      "id": "321452",
+      "original": "There it is.",
+      "traduccion": "Ahí está."
+    },
+    {
+      "linea": 3596,
+      "columna": "string",
+      "id": "321453",
+      "original": "Fight!",
+      "traduccion": "¡A pelear!"
+    },
+    {
+      "linea": 3597,
+      "columna": "string",
+      "id": "321454",
+      "original": "Understood.",
+      "traduccion": "Entendido."
+    },
+    {
+      "linea": 3598,
+      "columna": "string",
+      "id": "321455",
+      "original": "Hmm... Did I underestimate you?",
+      "traduccion": "Mmm... ¿Te habré subestimado?"
+    },
+    {
+      "linea": 3599,
+      "columna": "string",
+      "id": "321456",
+      "original": "I'll show you why the high jump record hasn't \tbeen broken for over a decade.",
+      "traduccion": "Te mostraré por qué el récord de salto de altura no se \tha batido en más de una década."
+    },
+    {
+      "linea": 3600,
+      "columna": "string",
+      "id": "321457",
+      "original": "What is it, Captain Makidera?",
+      "traduccion": "¿Qué pasa, capitana Makidera?"
+    },
+    {
+      "linea": 3601,
+      "columna": "string",
+      "id": "321458",
+      "original": "Then let's disband the trio for now.",
+      "traduccion": "Entonces disolvamos el trío por ahora."
+    },
+    {
+      "linea": 3602,
+      "columna": "string",
+      "id": "321459",
+      "original": "Don't be so sad.",
+      "traduccion": "No estés tan triste."
+    },
+    {
+      "linea": 3603,
+      "columna": "string",
+      "id": "321460",
+      "original": "You made me mad! Time to take the glasses off!",
+      "traduccion": "¡Me hiciste enojar! ¡Hora de quitarme las gafas!"
+    },
+    {
+      "linea": 3604,
+      "columna": "string",
+      "id": "321461",
+      "original": "I read that wrong.",
+      "traduccion": "Lo interpreté mal."
+    },
+    {
+      "linea": 3606,
+      "columna": "string",
+      "id": "321463",
+      "original": "I'll take you on.",
+      "traduccion": "Me enfrentaré a ti."
+    },
+    {
+      "linea": 3607,
+      "columna": "string",
+      "id": "321464",
+      "original": "...And what do you plan to do with that?",
+      "traduccion": "...¿Y qué piensas hacer con eso?"
+    },
+    {
+      "linea": 3608,
+      "columna": "string",
+      "id": "321465",
+      "original": "I'll take a peek.",
+      "traduccion": "Voy a echar un vistazo."
+    }
+  ]
+}

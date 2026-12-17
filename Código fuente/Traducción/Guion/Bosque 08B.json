@@ -1,0 +1,175 @@
+{
+  "sha256_origen": "c871117b4a86030cf909be13cc670a720036ff74aff4f0f4780bd58f97707fec",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0ggkc03kvkg88g7c46rhp1c1ds.epk",
+  "entradas": [
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "18472",
+      "original": "\"What do you mean, [wvl][shock vmax=30 time=300 count=-3]'what'!? How am I supposed to sleep here!? [wvl][dash mx=258 textoff=0 opacity=255 layer=base irot=-0.0 cx=136 imag=1.4 time=4000 cy=393 mag=1.4 my=0 storage=iアインツ監禁部屋(寝袋a)-(深夜) rot=-0.0 accel=0]We're still in a chilly winter castle! This doesn't look fit for human habitation!\"",
+      "traduccion": "\"¡¿Cómo que [wvl][shock vmax=30 time=300 count=-3]«qué sucede»?! ¡¿Cómo se supone que voy a dormir aquí?! [wvl][dash mx=258 textoff=0 opacity=255 layer=base irot=-0.0 cx=136 imag=1.4 time=4000 cy=393 mag=1.4 my=0 storage=iアインツ監禁部屋(寝袋a)-(深夜) rot=-0.0 accel=0]¡Seguimos en un castillo helado, en pleno invierno! ¡Esto no parece habitable!\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "18473",
+      "original": "\"Oh, that. [cacheimage storage=セラ01c(中)][wvl][chgfg textoff=0 time=300 storage=セラ01c(中)]Not to worry. I have provided a sleeping bag. It's a cheap one Leysritt bought from Mount Miyama, but I'm sure you'll manage.\"[lr]",
+      "traduccion": "\"Ah, eso. [cacheimage storage=セラ01c(中)][wvl][chgfg textoff=0 time=300 storage=セラ01c(中)]No te preocupes. Te dejé un saco de dormir. Leysritt compró uno barato en el monte Miyama, pero seguro que te las arreglas.\"[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "18475",
+      "original": "I do see a mattress and sleeping bag in the corner of the room.[lr]",
+      "traduccion": "En efecto, veo un colchón y un saco de dormir en un rincón.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "18476",
+      "original": "But that isn't the problem here.",
+      "traduccion": "Pero ese no es el problema."
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "18477",
+      "original": "\"Sella. I can't spend a night here in a sleeping bag. Actually, I want a different room.[lr]",
+      "traduccion": "\"Sella. No puedo pasar la noche aquí en un saco de dormir. De hecho, quiero otra habitación.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "18478",
+      "original": "To be perfectly frank, I'm just an ordinary commoner. I'd like to experience a night of luxury in the castle.\"",
+      "traduccion": "Para serte franco, soy un plebeyo de lo más común. Me gustaría pasar una noche de lujo en el castillo.\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "18479",
+      "original": "\"...Be that as it may, this is the only room available. I'm terribly sorry, but this storage room is the best I can do, Master Emiya.\"[lr]",
+      "traduccion": "\"...Sea como sea, esta es la única habitación disponible. Lo lamento muchísimo, pero este depósito es lo mejor que puedo ofrecerte, Master Emiya.\"[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "18480",
+      "original": "\"So you admit it's a storage room.\"",
+      "traduccion": "\"O sea que admites que es un depósito.\""
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "18481",
+      "original": "\"Oh, pardon me. I misspoke.[lr]",
+      "traduccion": "\"Ah, perdona. Me expresé mal.[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "18482",
+      "original": "To be precise, it was a storage room until one hour ago. Past tense. The wine from dinner must have addled my head.\"[lr]",
+      "traduccion": "Para ser precisa, era un depósito hasta hace una hora. En pasado. Debe de habérseme subido el vino de la cena a la cabeza.\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "18483",
+      "original": "Sella smiles mildly.[lr]",
+      "traduccion": "Sella sonríe con dulzura.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "18484",
+      "original": "Has a smile ever made me less happy than this?",
+      "traduccion": "¿Alguna vez me habrá alegrado menos una sonrisa?"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "18485",
+      "original": "\"Ahh, I'm getting dizzy again. With your permission, I will retire for the night.\"",
+      "traduccion": "\"Ah, me estoy mareando otra vez. Con tu permiso, me retiro por esta noche.\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "18486",
+      "original": "\"I must stress all other rooms are locked, so do avoid carelessly wandering the premises.[lr]",
+      "traduccion": "\"Debo insistir en que las otras habitaciones están cerradas. Evita pasearte sin cuidado por el castillo.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "18487",
+      "original": "We've deployed some especially potent anti-burglary magecraft tonight, so do take caution. Should you open the wrong door to the washroom...you might meet an untimely death.\"",
+      "traduccion": "Esta noche desplegamos hechicería especialmente potente contra ladrones, así que ten cuidado. Si abres la puerta equivocada al buscar el baño... podrías morir antes de tiempo.\""
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "18488",
+      "original": "\"...This is payback, isn't it? Revenge for everything so far.\"[lr]",
+      "traduccion": "\"...Esto es por desquite, ¿verdad? Te estás vengando por todo lo de antes.\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "18489",
+      "original": "\"Ohoho, surely you jest. What reason would I have to enact vengeance on you, dear Master Emiya?\"[lr]",
+      "traduccion": "\"Jo, jo, jo, seguro que bromeas. ¿Qué razón tendría yo para vengarme de ti, querido Master Emiya?\"[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "18490",
+      "original": "She sure is enjoying this.[lr]",
+      "traduccion": "Está disfrutando mucho de esto.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "18491",
+      "original": "I feel like I'm prey trapped in a cage.",
+      "traduccion": "Me siento como una presa encerrada en una jaula."
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "18492",
+      "original": "\"I will take my leave. I do hope you have a memorable evening, Master Emiya.\"[lr]",
+      "traduccion": "\"Me retiro. Espero que pases una noche memorable, Master Emiya.\"[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "18494",
+      "original": "The devil leaves.[lr]",
+      "traduccion": "La diabla se va.[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "18495",
+      "original": "She doesn't forget to turn off the lights, leaving me in the dark.",
+      "traduccion": "No se olvida de apagar las luces al salir y me deja a oscuras."
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "18497",
+      "original": "Well...[lr]",
+      "traduccion": "Y bien...[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "18498",
+      "original": "Should I behave and go to bed under mini-house arrest?",
+      "traduccion": "¿Me porto bien y me acuesto en esta especie de arresto domiciliario?"
+    }
+  ]
+}

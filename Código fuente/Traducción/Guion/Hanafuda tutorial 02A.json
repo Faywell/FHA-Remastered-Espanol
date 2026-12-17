@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "2fcbd99b105032bc45ce65de0a868b17f46a75c488d77776a637f9429fa774ba",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0cm8u754487sr1821uoj2at0lh.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45822",
+      "original": "\"We are legion, yet one... One, yet legion.\"",
+      "traduccion": "\"Somos legión, y somos uno... Uno, y a la vez legión.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45823",
+      "original": "\"Pine, plum, cherry, wisteria, iris. The phoenix in the paulownia, the moon over the monk, the red of Miyoshino in boar, deer, and butterfly...\"",
+      "traduccion": "\"Pino, ciruelo, cerezo, glicinia, lirio. El fénix en la paulonia, la luna sobre el monje, el rojo de Miyoshino en el jabalí, el ciervo y la mariposa...\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "45824",
+      "original": "\"It is I, Asako: the quickest Hassan to pick up hanafuda among the Hundred Personas.\"",
+      "traduccion": "\"Soy Asako, la Hassan de las Cien Personalidades que más rápido aprendió a jugar Hanafuda.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "45825",
+      "original": "\"In this tutorial, I would like to teach you about hanafuda and the unique rules of [font italic=true]Rise! Operation Super Space-Time Tiger&Shorts Hanafuda[font italic=false].\"",
+      "traduccion": "\"En esta lección quisiera enseñarles Hanafuda y las reglas particulares de [font italic=true]Rise! Operation Super Space-Time Tiger&Shorts Hanafuda[font italic=false].\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "45826",
+      "original": "\"Thank you for your time today.\"",
+      "traduccion": "\"Gracias por acompañarme hoy.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "45827",
+      "original": "\"I should note that my outfit [hfwww layer=2]is neither a Brazilian swimsuit, pectoral posture support, nor a Middle Eastern belly dancer costume.\"",
+      "traduccion": "\"Debo aclarar que lo que llevo puesto [hfwww layer=2]no es un traje de baño brasileño, ni un corrector de postura, ni un atuendo de bailarina oriental.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "45828",
+      "original": "\"My assistant will be another Hassan, Mini Assassin.\"",
+      "traduccion": "\"Mi ayudante será otra Hassan, Mini Assassin.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "45830",
+      "original": "\"...Mini-Asa here is a fearsome Hassan all her own, capable of delivering an instant cat-punch to painstakingly built hanafuda card towers.\"",
+      "traduccion": "\"...Mini-Asa es una Hassan temible por derecho propio. De un zarpazo puede derribar las torres de cartas de Hanafuda que tanto trabajo costó levantar.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "45831",
+      "original": "\"She does not speak due to her tragic past... But that won't pose a problem. Show her your respect.\"",
+      "traduccion": "\"No habla debido a su pasado trágico... Pero no será un problema. Trátenla con respeto.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "45832",
+      "original": "\"...Miss Asako, I need to go potty.\"",
+      "traduccion": "\"...Señorita Asako, tengo que ir al baño.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "45833",
+      "original": "\"I told you to go before we start! Oh...[wvl][hffacechg2 chara=アサ子 face=哀 pos=winner time=400 textclear=0][hfsweat layer=2 ox=-150 oy=30] So now you talk? Breaking character already?\"",
+      "traduccion": "\"¡Te dije que fueras antes de empezar! Ah...[wvl][hffacechg2 chara=アサ子 face=哀 pos=winner time=400 textclear=0][hfsweat layer=2 ox=-150 oy=30] ¿Ahora resulta que hablas? ¿Ya te saliste del papel?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "45834",
+      "original": "\"F-fine, then. It's hardly an issue compared to that famished king's Cambrian explosion...\"",
+      "traduccion": "\"B-bueno. Tampoco es para tanto comparado con la explosión cámbrica de ese rey muerto de hambre...\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "45835",
+      "original": "\"Miss Asako...\"",
+      "traduccion": "\"Señorita Asako...\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "45836",
+      "original": "\"Go already. Make sure you wash your hands, okay? Don't just wipe them on your clothes.\"",
+      "traduccion": "\"Ya, ve. Lávate bien las manos, ¿sí? No te las seques en la ropa.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "45837",
+      "original": "\"Okay! (totters away)\"",
+      "traduccion": "\"¡Está bien! (Se aleja a pasitos).\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "45838",
+      "original": "\"Now, where were we?\"",
+      "traduccion": "\"Bien. ¿En qué estábamos?\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "45839",
+      "original": "\"Hanafuda is a card game played with 48 cards illustrated with flora representing the twelve months.\"",
+      "traduccion": "\"El Hanafuda se juega con 48 cartas ilustradas con plantas que representan los doce meses del año.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "45840",
+      "original": "\"I'm told it's based on the kai'ooi shell-matching game from the Heian period and Tenshou karuta, which was imported from the Portuguese and popularized during the Edo period...\"",
+      "traduccion": "\"Según tengo entendido, se basa en el kai'ooi, un juego de emparejar conchas del período Heian, y en el Tenshou karuta, de origen portugués, que se popularizó durante el período Edo...\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "45841",
+      "original": "\"Anyway, go read a wiki if you want to know more.\"",
+      "traduccion": "\"En fin, si quieren saber más, lean alguna wiki.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "45842",
+      "original": "\"Wicky?\"",
+      "traduccion": "\"¿Güiqui?\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "45843",
+      "original": "\"Welcome back. Whoa, that was fast! [wvl][hfwww layer=2]W-w-we'll keep going, then. All right?\"",
+      "traduccion": "\"Ya volviste. ¡Vaya, qué rápido! [wvl][hfwww layer=2] E-e-entonces sigamos. ¿De acuerdo?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "45844",
+      "original": "\"Yeah.\"",
+      "traduccion": "\"Sí.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "45845",
+      "original": "\"First, we'll cover the most well-known way to play hanafuda: Koi-Koi. That's the basis of [font italic=true]Rise! Operation Super Space-Time Tiger&Shorts Hanafuda[font italic=false].\"",
+      "traduccion": "\"Primero veremos la forma más conocida de jugar Hanafuda: Koi-Koi. Es la base de [font italic=true]Rise! Operation Super Space-Time Tiger&Shorts Hanafuda[font italic=false].\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "45846",
+      "original": "\"Koi-Koi is a 2-player game. Each person plays cards and tries to build scoring hands.\"",
+      "traduccion": "\"El Koi-Koi se juega entre dos personas. Cada una juega cartas e intenta formar combinaciones válidas.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "45847",
+      "original": "\"Hands are worth various amounts of points. Players repeat matches until the victor takes all points from the other player.\"",
+      "traduccion": "\"Cada combinación tiene un valor distinto. Se disputan rondas hasta que un jugador le quita todos los puntos al otro.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "45848",
+      "original": "\"At least remember this common wisdom, even if you have to nap on it. Got it?\"",
+      "traduccion": "\"Al menos quédate con eso, aunque tengas que echarte una siesta para asimilarlo. ¿Entendido?\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "45849",
+      "original": "\"(Trembles)\"",
+      "traduccion": "\"(Tiembla).\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "45850",
+      "original": "\"Aww. You're cute, so I'll forgive you. It's okay, you can learn as you play.\"",
+      "traduccion": "\"Ay, te perdono porque eres adorable. No pasa nada, puedes aprender sobre la marcha.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "45851",
+      "original": "\"Now, I'll explain the topics in order.\"",
+      "traduccion": "\"Bien, voy a explicarlo todo por orden.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "45852",
+      "original": "\"The first step is to determine who the dealer is. Each player draws a card, and whoever draws the earliest month is the dealer and goes first.\"",
+      "traduccion": "\"Primero se decide quién reparte. Cada jugador saca una carta. Quien saque la del mes más temprano reparte y juega primero.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "45853",
+      "original": "\"Okay, Mini-Asa. If we draw May and November, who goes first?\"",
+      "traduccion": "\"A ver, Mini-Asa. Si sacamos mayo y noviembre, ¿quién juega primero?\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "45854",
+      "original": "\"...Asako, because you're my mommy.\"",
+      "traduccion": "\"...Asako, porque eres mi mamá.\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "45855",
+      "original": "\"Whoa whoa WHOA I am not your mother. May goes first, right?\"",
+      "traduccion": "\"¡Un momento, un momento! ¡Yo no soy tu madre! Mayo va primero, ¿verdad?\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "45856",
+      "original": "\"...May?\"",
+      "traduccion": "\"...¿Mayo?\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "45857",
+      "original": "\"Yeah, yeah! Whoever draws May is the dealer, so they go first.\"",
+      "traduccion": "\"¡Sí, sí! Reparte quien sacó mayo, así que juega primero.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "45858",
+      "original": "\"Once you know who the dealer is, it's time to deal out the cards. As for how many to deal...\"",
+      "traduccion": "\"Cuando se ha decidido quién reparte, toca distribuir las cartas. En cuanto a cuántas...\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "45859",
+      "original": "\"Each player is dealt 8 cards for their hand. 8 cards are placed face-up on the field. The remaining 24 go face-down to form the deck.\"",
+      "traduccion": "\"Cada jugador recibe 8 cartas en su mano. Se ponen otras 8 boca arriba en la mesa. Las 24 restantes se dejan boca abajo para formar el mazo.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "45860",
+      "original": "\"Once that's done, you're ready to play. So far, so good.\"",
+      "traduccion": "\"Con eso ya se puede jugar. Hasta aquí todo bien.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "45861",
+      "original": "\"Too easy.\"",
+      "traduccion": "\"Demasiado fácil.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "45862",
+      "original": "\"Too easy.\"",
+      "traduccion": "\"Demasiado fácil.\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "45863",
+      "original": "\"Now the game starts. The dealer goes first.\"[skip_next_tag][br]",
+      "traduccion": "\"Ahora empieza la partida. Quien reparte juega primero.\"[skip_next_tag][br]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "45864",
+      "original": "\"Play one card from your hand onto the field.\"",
+      "traduccion": "\"Juega una carta de tu mano en la mesa.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "45865",
+      "original": "\"If there are any field cards of the same month, they become yours. The cards you acquire are set aside and don't go directly into your hand.\"",
+      "traduccion": "\"Si en la mesa hay cartas del mismo mes, te las quedas. Se ponen aparte y no pasan a tu mano.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "45866",
+      "original": "\"Next, a card is played from the deck onto the field. [wvl canskip=false time=600][fg left=160 index=8000 top=5 time=500 storage=hf_tutorial_プレイヤーターン5 laye=4]If there are any cards of the same month, they become yours.\"",
+      "traduccion": "\"Luego se roba una carta del mazo y se pone en la mesa. [wvl canskip=false time=600][fg left=160 index=8000 top=5 time=500 storage=hf_tutorial_プレイヤーターン5 laye=4]Si hay cartas del mismo mes, te las quedas.\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "45867",
+      "original": "\"In other words, if you're lucky, you could acquire up to 4 cards in a single turn. But you might gain nothing at all, too.\"",
+      "traduccion": "\"En otras palabras, con suerte puedes conseguir hasta 4 cartas en un turno. Aunque también puedes no conseguir ninguna.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "45868",
+      "original": "\"If none of the cards from your hand or the deck share the same month as the cards on the field, they all remain on the field.\"",
+      "traduccion": "\"Si ni la carta de tu mano ni la que robaste del mazo coincide en mes con alguna de la mesa, todas se quedan en la mesa.\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "45869",
+      "original": "\"...Is it over yet?\"",
+      "traduccion": "\"...¿Ya se acabó?\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "45870",
+      "original": "\"No, not yet.\"",
+      "traduccion": "\"No, todavía no.\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "45871",
+      "original": "\"Then we destroy them?\"",
+      "traduccion": "\"¿Entonces los destruimos?\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "45872",
+      "original": "\"You won't get any points by destroying or killing the opponent.\"",
+      "traduccion": "\"No vas a conseguir puntos por destruir ni matar al oponente.\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "45873",
+      "original": "\"Simply acquiring cards doesn't earn you any points. You have to combine them into scoring hands.\"",
+      "traduccion": "\"Reunir cartas no da puntos por sí solo. Tienes que formar combinaciones válidas con ellas.\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "45874",
+      "original": "\"There are a variety of combinations.\"",
+      "traduccion": "\"Hay varias combinaciones posibles.\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "45875",
+      "original": "\"It's a catalog.\"",
+      "traduccion": "\"Es un catálogo.\""
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "45876",
+      "original": "\"If you have any scoring hands, or are one card away from one, they'll be displayed at the bottom of the screen.\"",
+      "traduccion": "\"Si tienes alguna combinación válida, o te falta una sola carta para formarla, aparecerá en la parte inferior de la pantalla.\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "45877",
+      "original": "\"Once you complete hands using the cards you've acquired, you can call the match.\"",
+      "traduccion": "\"Una vez que formes una combinación con las cartas que has reunido, puedes declarar el cierre.\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "45878",
+      "original": "\"...Do you have to?\"",
+      "traduccion": "\"...¿Es obligatorio?\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "45879",
+      "original": "\"Nope, you can keep playing. Calling the match with a weak hand could actually put you at a disadvantage.\"",
+      "traduccion": "\"No, puedes seguir jugando. Declarar el cierre con una combinación débil hasta podría perjudicarte.\""
+    }
+  ]
+}

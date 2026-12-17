@@ -1,0 +1,497 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 6271,
+      "columna": "string",
+      "id": "322501",
+      "original": "……覚悟はよろしいですか？\tそれではチュートリアルを開始します。",
+      "traduccion": "...¿Estás listo?\tEntonces empecemos el tutorial."
+    },
+    {
+      "linea": 6272,
+      "columna": "string",
+      "id": "322502",
+      "original": "うん。",
+      "traduccion": "Sí."
+    },
+    {
+      "linea": 6273,
+      "columna": "string",
+      "id": "322503",
+      "original": "中央にある場札から\tどちらか１枚をお選びください。",
+      "traduccion": "Elige una de las dos\tcartas que hay en el centro de la mesa."
+    },
+    {
+      "linea": 6274,
+      "columna": "string",
+      "id": "322504",
+      "original": "えらぶ。",
+      "traduccion": "A elegir."
+    },
+    {
+      "linea": 6275,
+      "columna": "string",
+      "id": "322505",
+      "original": "選んだ札の「月」が早い方が親です。\t親が先攻になります。",
+      "traduccion": "Quien saque el mes más temprano reparte.\tQuien reparte también juega primero."
+    },
+    {
+      "linea": 6276,
+      "columna": "string",
+      "id": "322506",
+      "original": "あなたが親になりました。\t手札と場札をお配りします。",
+      "traduccion": "Te toca repartir.\tRepartiré las cartas de la mano y de la mesa."
+    },
+    {
+      "linea": 6277,
+      "columna": "string",
+      "id": "322507",
+      "original": "わたしが親になりました。\t手札と場札をお配りします。",
+      "traduccion": "Me toca repartir.\tRepartiré las cartas de la mano y de la mesa."
+    },
+    {
+      "linea": 6278,
+      "columna": "string",
+      "id": "322508",
+      "original": "札を配り終えました。[tefuda][bafuda]\tあなたのターンから開始です。",
+      "traduccion": "Ya repartí todas las cartas.[tefuda][bafuda]\tEmpiezas tú."
+    },
+    {
+      "linea": 6279,
+      "columna": "string",
+      "id": "322509",
+      "original": "札を配り終えました。[tefuda][bafuda]\tわたしのターンから開始です。",
+      "traduccion": "Ya repartí todas las cartas.[tefuda][bafuda]\tEmpiezo yo."
+    },
+    {
+      "linea": 6280,
+      "columna": "string",
+      "id": "322510",
+      "original": "場に同じ月の札が３枚ある時は\tまとめます。",
+      "traduccion": "Si hay tres cartas del mismo mes en la mesa,\tse agrupan."
+    },
+    {
+      "linea": 6281,
+      "columna": "string",
+      "id": "322511",
+      "original": "まとめちゃうの？",
+      "traduccion": "¿Se juntan?"
+    },
+    {
+      "linea": 6282,
+      "columna": "string",
+      "id": "322512",
+      "original": "さらに同じ月の札を出せば\t３枚とも取れます。",
+      "traduccion": "Si juegas la otra carta de ese mes,\tpuedes tomar las tres."
+    },
+    {
+      "linea": 6283,
+      "columna": "string",
+      "id": "322513",
+      "original": "全部で４枚とれるのね。",
+      "traduccion": "Son cuatro cartas en total."
+    },
+    {
+      "linea": 6284,
+      "columna": "string",
+      "id": "322514",
+      "original": "手札を１枚選んでください。\t[tefuda]場札からも選べます。[bafuda]",
+      "traduccion": "Elige una carta de tu mano.\t[tefuda]También puedes empezar por una de la mesa.[bafuda]"
+    },
+    {
+      "linea": 6285,
+      "columna": "string",
+      "id": "322515",
+      "original": "うん。でも、どれ？",
+      "traduccion": "Sí. ¿Pero cuál?"
+    },
+    {
+      "linea": 6286,
+      "columna": "string",
+      "id": "322516",
+      "original": "取れる札には、\t水色の枠が表示されております。",
+      "traduccion": "Las cartas que puedes tomar\taparecen con un marco celeste."
+    },
+    {
+      "linea": 6287,
+      "columna": "string",
+      "id": "322517",
+      "original": "ホントだ。",
+      "traduccion": "Es cierto."
+    },
+    {
+      "linea": 6288,
+      "columna": "string",
+      "id": "322518",
+      "original": "カーソルを合わせたときに\t点滅しているのは同じ月の札です。",
+      "traduccion": "Al colocar el cursor sobre una carta,\tparpadean las del mismo mes."
+    },
+    {
+      "linea": 6289,
+      "columna": "string",
+      "id": "322519",
+      "original": "手札と場札に、同じ月の札がありませんね。\tそれでもやはり札を１枚捨ててください。",
+      "traduccion": "No tienes cartas del mismo mes que las de la mesa.\tDe todos modos, debes jugar una carta."
+    },
+    {
+      "linea": 6290,
+      "columna": "string",
+      "id": "322520",
+      "original": "え～。どれにしよう。",
+      "traduccion": "Ay... ¿Cuál juego?"
+    },
+    {
+      "linea": 6291,
+      "columna": "string",
+      "id": "322521",
+      "original": "ひとまずは\tカス札を捨てるとよろしいかと。",
+      "traduccion": "Para empezar,\tconviene descartar una carta Kasu."
+    },
+    {
+      "linea": 6292,
+      "columna": "string",
+      "id": "322522",
+      "original": "いちばん安い札？",
+      "traduccion": "¿La de menor valor?"
+    },
+    {
+      "linea": 6293,
+      "columna": "string",
+      "id": "322523",
+      "original": "札と役の関係を飲み込んできたら\t残すべき札もだんだんおわかりに\tなるでしょう。",
+      "traduccion": "Cuando entiendas cómo se relacionan las cartas con las combinaciones,\tte resultará cada vez más fácil saber\tqué cartas guardar."
+    },
+    {
+      "linea": 6294,
+      "columna": "string",
+      "id": "322524",
+      "original": "お気づきですね？\t場に同じ月の札があります。",
+      "traduccion": "¿Lo ves?\tHay una carta del mismo mes en la mesa."
+    },
+    {
+      "linea": 6295,
+      "columna": "string",
+      "id": "322525",
+      "original": "ある。",
+      "traduccion": "Sí, ahí está."
+    },
+    {
+      "linea": 6296,
+      "columna": "string",
+      "id": "322526",
+      "original": "場に同じ月の札が２枚ありますね。\tどちらかお選びください。[bafuda]",
+      "traduccion": "Hay dos cartas del mismo mes en la mesa.\tElige una.[bafuda]"
+    },
+    {
+      "linea": 6297,
+      "columna": "string",
+      "id": "322527",
+      "original": "うん。",
+      "traduccion": "Sí."
+    },
+    {
+      "linea": 6298,
+      "columna": "string",
+      "id": "322528",
+      "original": "この札はあなたのものです。\t手元へ移動します。",
+      "traduccion": "Esta carta es tuya.\tPasará a tu zona de cartas capturadas."
+    },
+    {
+      "linea": 6299,
+      "columna": "string",
+      "id": "322529",
+      "original": "取る。",
+      "traduccion": "Me la llevo."
+    },
+    {
+      "linea": 6300,
+      "columna": "string",
+      "id": "322530",
+      "original": "同じ月の札が場にありませんので\t手札は場に残ります。",
+      "traduccion": "Como no hay cartas de ese mes en la mesa,\tla carta que jugaste se queda allí."
+    },
+    {
+      "linea": 6301,
+      "columna": "string",
+      "id": "322531",
+      "original": "取れないんだ……。",
+      "traduccion": "No puedo llevarme ninguna..."
+    },
+    {
+      "linea": 6302,
+      "columna": "string",
+      "id": "322532",
+      "original": "選んだ場札と同じ月の手札が\t２枚あります。\tどちらかお選びください。[tefuda]",
+      "traduccion": "Tienes dos cartas en tu mano del mismo\tmes que la que elegiste de la mesa.\tElige una.[tefuda]"
+    },
+    {
+      "linea": 6303,
+      "columna": "string",
+      "id": "322533",
+      "original": "えらぶ。",
+      "traduccion": "A elegir."
+    },
+    {
+      "linea": 6304,
+      "columna": "string",
+      "id": "322534",
+      "original": "次に山札を１枚引きます。[yamafuda]\tこの札は必ず場に出されます。",
+      "traduccion": "Ahora roba una carta del mazo.[yamafuda]\tEsa carta siempre se juega en la mesa."
+    },
+    {
+      "linea": 6305,
+      "columna": "string",
+      "id": "322535",
+      "original": "場に、引いた札と同じ月の札がありました。",
+      "traduccion": "En la mesa hay una carta del mismo mes que la que robaste."
+    },
+    {
+      "linea": 6306,
+      "columna": "string",
+      "id": "322536",
+      "original": "同じ月の札が２枚あります。\tどちらか選んでください。",
+      "traduccion": "Hay dos cartas del mismo mes.\tElige una."
+    },
+    {
+      "linea": 6307,
+      "columna": "string",
+      "id": "322537",
+      "original": "えらぶ。",
+      "traduccion": "A elegir."
+    },
+    {
+      "linea": 6308,
+      "columna": "string",
+      "id": "322538",
+      "original": "この札はあなたのものです。",
+      "traduccion": "Esta carta es tuya."
+    },
+    {
+      "linea": 6309,
+      "columna": "string",
+      "id": "322539",
+      "original": "うん。",
+      "traduccion": "Sí."
+    },
+    {
+      "linea": 6310,
+      "columna": "string",
+      "id": "322540",
+      "original": "同じ月の札が場にないようですね。\tこの札は場に捨てられます。",
+      "traduccion": "Parece que no hay cartas de ese mes en la mesa.\tLa carta que robaste se queda allí."
+    },
+    {
+      "linea": 6311,
+      "columna": "string",
+      "id": "322541",
+      "original": "取れないのね……。",
+      "traduccion": "No puedo llevarme ninguna..."
+    },
+    {
+      "linea": 6312,
+      "columna": "string",
+      "id": "322542",
+      "original": "よろしいですか？\tここまでがあなたのターンです。",
+      "traduccion": "¿Entendido?\tAquí termina tu turno."
+    },
+    {
+      "linea": 6313,
+      "columna": "string",
+      "id": "322543",
+      "original": "うん。",
+      "traduccion": "Sí."
+    },
+    {
+      "linea": 6314,
+      "columna": "string",
+      "id": "322544",
+      "original": "途中で札の種類や出来役を忘れたら\t左の「役一覧」「札一覧」ボタンを押して\t確認してください。[list]",
+      "traduccion": "Si durante la partida olvidas cómo se clasifican las cartas o qué combinaciones existen,\tpulsa «Lista de combinaciones» o «Lista de cartas», a la izquierda,\tpara consultarlas.[list]"
+    },
+    {
+      "linea": 6315,
+      "columna": "string",
+      "id": "322545",
+      "original": "らじゃー。",
+      "traduccion": "Entendido."
+    },
+    {
+      "linea": 6316,
+      "columna": "string",
+      "id": "322546",
+      "original": "あと一枚で、あなたに役が出来ます。",
+      "traduccion": "Te falta una sola carta para formar una combinación."
+    },
+    {
+      "linea": 6317,
+      "columna": "string",
+      "id": "322547",
+      "original": "あと一枚で、わたしに役が出来ます。",
+      "traduccion": "Me falta una sola carta para formar una combinación."
+    },
+    {
+      "linea": 6318,
+      "columna": "string",
+      "id": "322548",
+      "original": "役のアイコンが出た。",
+      "traduccion": "Apareció el icono de la combinación."
+    },
+    {
+      "linea": 6319,
+      "columna": "string",
+      "id": "322549",
+      "original": "取った札の下にある役アイコンで決定すると、\tどの札が必要なのか表示されます。\tどうぞ、ご参考に。",
+      "traduccion": "Si seleccionas el icono debajo de las cartas capturadas,\tverás qué cartas necesitas.\tPuedes consultarlo cuando quieras."
+    },
+    {
+      "linea": 6320,
+      "columna": "string",
+      "id": "322550",
+      "original": "ご親切にどうも。",
+      "traduccion": "Gracias, qué amable."
+    },
+    {
+      "linea": 6321,
+      "columna": "string",
+      "id": "322551",
+      "original": "わたしの持ち札に役が揃いました。",
+      "traduccion": "He completado una combinación con las cartas que capturé."
+    },
+    {
+      "linea": 6322,
+      "columna": "string",
+      "id": "322552",
+      "original": "えっ。",
+      "traduccion": "¿Eh?"
+    },
+    {
+      "linea": 6323,
+      "columna": "string",
+      "id": "322553",
+      "original": "揃いましたが得点的に不満です。\tまだ新しい役も作れそうです。\tなので「こいこい」してゲームを続けます。",
+      "traduccion": "Ya tengo una combinación, pero me da pocos puntos.\tParece que todavía puedo hacer otra.\tAsí que voy a decir «Koi-Koi» y seguir jugando."
+    },
+    {
+      "linea": 6324,
+      "columna": "string",
+      "id": "322554",
+      "original": "ほっ……。",
+      "traduccion": "Uf..."
+    },
+    {
+      "linea": 6325,
+      "columna": "string",
+      "id": "322555",
+      "original": "役が出来たのであがってみましょう。\tこいこいではあがることを「勝負」と\t呼びます。",
+      "traduccion": "Ya formaste una combinación. Prueba a cerrar.\tEn Koi-Koi, la opción para dar por terminada la mano\tse llama «Cerrar»."
+    },
+    {
+      "linea": 6326,
+      "columna": "string",
+      "id": "322556",
+      "original": "するの？",
+      "traduccion": "¿Lo hago?"
+    },
+    {
+      "linea": 6327,
+      "columna": "string",
+      "id": "322557",
+      "original": "役が出来たら\t「こいこい」か「勝負」を選びます。",
+      "traduccion": "Cuando completas una combinación,\tpuedes elegir entre «Koi-Koi» y «Cerrar»."
+    },
+    {
+      "linea": 6328,
+      "columna": "string",
+      "id": "322558",
+      "original": "う～ん……。",
+      "traduccion": "Mmm..."
+    },
+    {
+      "linea": 6329,
+      "columna": "string",
+      "id": "322559",
+      "original": "まだ役が作れそうだったり、\t点数に不満なときは\t「こいこい」してプレイを継続します。",
+      "traduccion": "Si crees que puedes hacer otra combinación\to los puntos te parecen insuficientes,\telige «Koi-Koi» para seguir jugando."
+    },
+    {
+      "linea": 6330,
+      "columna": "string",
+      "id": "322560",
+      "original": "ふむ。",
+      "traduccion": "Ya veo."
+    },
+    {
+      "linea": 6331,
+      "columna": "string",
+      "id": "322561",
+      "original": "決着をつけるときは「勝負」です。\tこいこいでは、あがることを\t「勝負」と呼びます。",
+      "traduccion": "Cuando quieras dar por terminada la mano, elige «Cerrar».\tEn Koi-Koi, eso significa\tque te plantas con tu combinación."
+    },
+    {
+      "linea": 6332,
+      "columna": "string",
+      "id": "322562",
+      "original": "ふむふむ。",
+      "traduccion": "Ya veo, ya veo."
+    },
+    {
+      "linea": 6333,
+      "columna": "string",
+      "id": "322563",
+      "original": "「勝負」すると、役の点数が\t相手の持ち点から引かれます。",
+      "traduccion": "Al elegir «Cerrar», los puntos de tus combinaciones\tse restan de la puntuación del rival."
+    },
+    {
+      "linea": 6334,
+      "columna": "string",
+      "id": "322564",
+      "original": "おお。",
+      "traduccion": "Oh."
+    },
+    {
+      "linea": 6335,
+      "columna": "string",
+      "id": "322565",
+      "original": "勝ったほうが次回は親になります。",
+      "traduccion": "Quien gana reparte en la mano siguiente."
+    },
+    {
+      "linea": 6336,
+      "columna": "string",
+      "id": "322566",
+      "original": "どちらにも役が出来なかったり、\tまたは「こいこい」してあがりそこねて\tそのまま手札がなくなると「引き分け」です。",
+      "traduccion": "Si nadie consigue una combinación,\to si alguien dice «Koi-Koi» y no puede cerrar,\tla mano acaba empatada cuando se agotan las cartas."
+    },
+    {
+      "linea": 6337,
+      "columna": "string",
+      "id": "322567",
+      "original": "ざんねん。",
+      "traduccion": "Qué pena."
+    },
+    {
+      "linea": 6338,
+      "columna": "string",
+      "id": "322568",
+      "original": "引き分けでは持ち点は減らず、\t親も交代しません。",
+      "traduccion": "En caso de empate no se pierden puntos\ty vuelve a repartir la misma persona."
+    },
+    {
+      "linea": 6339,
+      "columna": "string",
+      "id": "322569",
+      "original": "チュートリアルは１ラウンドのみですが、\t実際のプレイでは相手の点数が０文になる\tまで続けられます。[cpupoint]",
+      "traduccion": "El tutorial consta de una sola ronda,\tpero en el juego puedes seguir hasta que la puntuación\tdel rival llegue a 0 mon.[cpupoint]"
+    },
+    {
+      "linea": 6340,
+      "columna": "string",
+      "id": "322570",
+      "original": "なるほど。",
+      "traduccion": "Ya entiendo."
+    }
+  ]
+}

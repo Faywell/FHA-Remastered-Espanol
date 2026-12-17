@@ -1,0 +1,112 @@
+{
+  "sha256_origen": "81634048a08fba3d508cad43320ec3a41c8bdefdcbd83f2b40aa2cebf80a40b7",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/60iqf5thrhu1obf9s77nadt951.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "32241",
+      "original": "There's nothing strange happening at the docks.[lr]",
+      "traduccion": "No pasa nada raro en los muelles.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "32242",
+      "original": "This is Lancer's territory. I doubt any suspicious characters would be able to get in under his watch.",
+      "traduccion": "Este es el territorio de Lancer. Dudo que alguien sospechoso pueda colarse sin que él se dé cuenta."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "32243",
+      "original": "\"Lancer isn't here.[lr]",
+      "traduccion": "\"Lancer no está aquí.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "32244",
+      "original": "I was sure he'd be roasting something over a campfire with his tent up.\"",
+      "traduccion": "Estaba seguro de que lo encontraríamos con la tienda armada, asando algo sobre una fogata.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "32245",
+      "original": "\"He certainly is a man who follows his impulses no matter where he goes. According to Taiga, he's made camp near the jetty.\"[wvs][move textoff=0 opacity=0 storage=007-矢印 cx=49 py=282 px=220 affine=(220,281,90,1,100,49,40)(210,291,90,1,255,49,40)(220,282,90,1,100,49,40)(220,281,90,1,100,49,40)(210,291,90,1,255,49,40)(220,282,90,1,100,49,40)(220,281,90,1,100,49,40)(210,291,90,1,255,49,40)(220,282,90,1,255,49,40) time=1000 cy=40 mag=1 deg=90 accel=0]",
+      "traduccion": "\"Desde luego, es un hombre que se deja llevar por sus impulsos adondequiera que vaya. Según Taiga, acampó cerca del espigón.\"[wvs][move textoff=0 opacity=0 storage=007-矢印 cx=49 py=282 px=220 affine=(220,281,90,1,100,49,40)(210,291,90,1,255,49,40)(220,282,90,1,100,49,40)(220,281,90,1,100,49,40)(210,291,90,1,255,49,40)(220,282,90,1,100,49,40)(220,281,90,1,100,49,40)(210,291,90,1,255,49,40)(220,282,90,1,255,49,40) time=1000 cy=40 mag=1 deg=90 accel=0]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "32246",
+      "original": "Oh, over there.[wm canskip=0][lr]",
+      "traduccion": "Ah, por allá.[wm canskip=0][lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "32247",
+      "original": "Not even locals venture out here when it isn't summer vacation, so it's virtually Lancer's hideout at this point.[lr]",
+      "traduccion": "Ni los vecinos se aventuran por aquí fuera de las vacaciones de verano, así que a estas alturas es prácticamente el escondite de Lancer.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "32248",
+      "original": "...It might even spawn an urban legend about a survivalist hermit on the outskirts of town.",
+      "traduccion": "...Hasta podría dar pie a una leyenda urbana sobre un ermitaño que sobrevive por su cuenta a las afueras de la ciudad."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "32249",
+      "original": "\"The shoreline looks fine.[lr]",
+      "traduccion": "\"La costa parece estar bien.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "32250",
+      "original": "Let's give the wild man his space and return to the city where we civilized folks belong.\"",
+      "traduccion": "Dejemos tranquilo al salvaje y volvamos a la ciudad, que es donde pertenecemos los civilizados.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "32251",
+      "original": "\"Shirou, you misunderstand Lancer.[lr]",
+      "traduccion": "\"Shirou, no has entendido a Lancer.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "32252",
+      "original": "He understands this era far better than I do, despite his conduct. He is a stalwart man, in both body and mind.\"",
+      "traduccion": "Pese a sus modales, entiende esta época mucho mejor que yo. Es un hombre fuerte, tanto de cuerpo como de espíritu.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "32253",
+      "original": "...Can't argue with that. I can't help but respect Lancer on that front.[lr]",
+      "traduccion": "...Eso no puedo discutírselo. En ese sentido, Lancer se gana mi respeto.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "32254",
+      "original": "Meaning...[lr]",
+      "traduccion": "Lo que significa...[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "32255",
+      "original": "...that Saber must really like him if she doesn't deny that he's a survivalist.",
+      "traduccion": "...que a Saber debe de caerle muy bien si ni siquiera niega que sea un superviviente empedernido."
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4453,
+      "columna": "string",
+      "id": "322408",
+      "original": "...That's nasty, man.",
+      "traduccion": "...Eso es una bajeza, amigo."
+    },
+    {
+      "linea": 4454,
+      "columna": "string",
+      "id": "322409",
+      "original": "Hm, a curse of retaliation...",
+      "traduccion": "Mmm, una maldición de represalia..."
+    },
+    {
+      "linea": 4455,
+      "columna": "string",
+      "id": "322410",
+      "original": "Two steps ahead...!?",
+      "traduccion": "¡¿Dos pasos por delante...?!"
+    },
+    {
+      "linea": 4456,
+      "columna": "string",
+      "id": "322411",
+      "original": "Preposterous, you're faster than me!?",
+      "traduccion": "¡Absurdo! ¡¿Eres más rápido que yo?!"
+    },
+    {
+      "linea": 4457,
+      "columna": "string",
+      "id": "322412",
+      "original": "There you are, SHINJI-OH!",
+      "traduccion": "¡Ahí estás, SHINJI-OH!"
+    },
+    {
+      "linea": 4458,
+      "columna": "string",
+      "id": "322413",
+      "original": "...Huh, it failed?",
+      "traduccion": "...¿Eh? ¿Falló?"
+    },
+    {
+      "linea": 4459,
+      "columna": "string",
+      "id": "322414",
+      "original": "...Mrgh. It's already over...",
+      "traduccion": "...Mmm. Ya se acabó..."
+    },
+    {
+      "linea": 4460,
+      "columna": "string",
+      "id": "322415",
+      "original": "Hey, that's a cheap shot!",
+      "traduccion": "¡Oye, ese fue un golpe bajo!"
+    },
+    {
+      "linea": 4461,
+      "columna": "string",
+      "id": "322416",
+      "original": "Wow, don't see a spell like that every day...",
+      "traduccion": "Vaya, no se ve un hechizo así todos los días..."
+    },
+    {
+      "linea": 4462,
+      "columna": "string",
+      "id": "322417",
+      "original": "The tears...won't stop...",
+      "traduccion": "Las lágrimas... no paran..."
+    },
+    {
+      "linea": 4463,
+      "columna": "string",
+      "id": "322418",
+      "original": "What is this, some new skit?",
+      "traduccion": "¿Qué es esto? ¿Una nueva comedia?"
+    },
+    {
+      "linea": 4464,
+      "columna": "string",
+      "id": "322419",
+      "original": "Well, I'll consider it a participation trophy.",
+      "traduccion": "Bueno, lo tomaré como premio de participación."
+    },
+    {
+      "linea": 4465,
+      "columna": "string",
+      "id": "322420",
+      "original": "Ah... I know this...",
+      "traduccion": "Ah... Esto lo conozco..."
+    },
+    {
+      "linea": 4466,
+      "columna": "string",
+      "id": "322421",
+      "original": "You would wield divine will...!?",
+      "traduccion": "¡¿Empuñarías la voluntad divina...?!"
+    },
+    {
+      "linea": 4467,
+      "columna": "string",
+      "id": "322422",
+      "original": "Y-you have horrible taste, Shinji!",
+      "traduccion": "¡T-tienes un gusto horrible, Shinji!"
+    },
+    {
+      "linea": 4468,
+      "columna": "string",
+      "id": "322423",
+      "original": "Splendid. That's what makes you Shinji.",
+      "traduccion": "Espléndido. Eso es lo que te hace Shinji."
+    },
+    {
+      "linea": 4469,
+      "columna": "string",
+      "id": "322424",
+      "original": "I hope you're ready for what comes next.",
+      "traduccion": "Espero que estés listo para lo que viene."
+    },
+    {
+      "linea": 4470,
+      "columna": "string",
+      "id": "322425",
+      "original": "I-I didn't do anything wrong!",
+      "traduccion": "¡N-no hice nada malo!"
+    },
+    {
+      "linea": 4471,
+      "columna": "string",
+      "id": "322426",
+      "original": "I suppose the Fraga are proving their worth.",
+      "traduccion": "Supongo que los Fraga están demostrando lo que valen."
+    },
+    {
+      "linea": 4472,
+      "columna": "string",
+      "id": "322427",
+      "original": "You won't disappear? ...Hold me!",
+      "traduccion": "¿No vas a desaparecer? ...¡Abrázame!"
+    },
+    {
+      "linea": 4473,
+      "columna": "string",
+      "id": "322428",
+      "original": "Did you think you could win if you were in the ocean?",
+      "traduccion": "¿Creíste que podías ganar si estabas en el mar?"
+    },
+    {
+      "linea": 4474,
+      "columna": "string",
+      "id": "322429",
+      "original": "Is playtime over?",
+      "traduccion": "¿Se acabó el recreo?"
+    },
+    {
+      "linea": 4475,
+      "columna": "string",
+      "id": "322430",
+      "original": "You weaselly rat!",
+      "traduccion": "¡Rata escurridiza!"
+    },
+    {
+      "linea": 4476,
+      "columna": "string",
+      "id": "322431",
+      "original": "...Is this karma?",
+      "traduccion": "...¿Es el karma?"
+    },
+    {
+      "linea": 4478,
+      "columna": "string",
+      "id": "322433",
+      "original": "Not even going to consider your options, eh? I'm impressed!",
+      "traduccion": "¿Ni siquiera vas a considerar tus opciones? ¡Me impresionas!"
+    },
+    {
+      "linea": 4479,
+      "columna": "string",
+      "id": "322434",
+      "original": "I've decided to turn you into a magical item.[whitestar]",
+      "traduccion": "Decidí convertirte en un objeto mágico.[whitestar]"
+    },
+    {
+      "linea": 4480,
+      "columna": "string",
+      "id": "322435",
+      "original": "Th-this era is certainly full of surprises.",
+      "traduccion": "S-sin duda, esta época está llena de sorpresas."
+    },
+    {
+      "linea": 4481,
+      "columna": "string",
+      "id": "322436",
+      "original": "Matou. Would you like remedial lessons?",
+      "traduccion": "Matou. ¿Te gustaría recibir clases de apoyo?"
+    },
+    {
+      "linea": 4482,
+      "columna": "string",
+      "id": "322437",
+      "original": "This looks unavoidable.",
+      "traduccion": "Esto parece inevitable."
+    },
+    {
+      "linea": 4483,
+      "columna": "string",
+      "id": "322438",
+      "original": "W-what was I doing!?",
+      "traduccion": "¡¿Q-qué estaba haciendo?!"
+    },
+    {
+      "linea": 4484,
+      "columna": "string",
+      "id": "322439",
+      "original": "Tch, quite an edge on that one!",
+      "traduccion": "¡Bah, sí que tiene filo!"
+    },
+    {
+      "linea": 4485,
+      "columna": "string",
+      "id": "322440",
+      "original": "Don't tell me I'm supposed to eat that?",
+      "traduccion": "¿No me digas que tengo que comer eso?"
+    },
+    {
+      "linea": 4486,
+      "columna": "string",
+      "id": "322441",
+      "original": "Uh oh. I might lose.",
+      "traduccion": "Uy. Podría perder."
+    },
+    {
+      "linea": 4487,
+      "columna": "string",
+      "id": "322442",
+      "original": "As long as it's just seaweed.",
+      "traduccion": "Mientras solo sean algas."
+    },
+    {
+      "linea": 4488,
+      "columna": "string",
+      "id": "322443",
+      "original": "I can't handle that, so I'm going to kill you now.",
+      "traduccion": "No puedo con eso, así que voy a matarte ahora."
+    },
+    {
+      "linea": 4489,
+      "columna": "string",
+      "id": "322444",
+      "original": "...Yeah. Sorry.",
+      "traduccion": "...Sí. Perdón."
+    },
+    {
+      "linea": 4490,
+      "columna": "string",
+      "id": "322445",
+      "original": "What is this cheating!?",
+      "traduccion": "¡¿Qué clase de trampa es esta?!"
+    },
+    {
+      "linea": 4491,
+      "columna": "string",
+      "id": "322446",
+      "original": "This is a catastrophe...",
+      "traduccion": "Esto es una catástrofe..."
+    },
+    {
+      "linea": 4492,
+      "columna": "string",
+      "id": "322447",
+      "original": "I will tolerate this ridicule no longer!",
+      "traduccion": "¡No toleraré más esta humillación!"
+    },
+    {
+      "linea": 4493,
+      "columna": "string",
+      "id": "322448",
+      "original": "Can you...do that again...?",
+      "traduccion": "¿Puedes... hacerlo otra vez...?"
+    },
+    {
+      "linea": 4494,
+      "columna": "string",
+      "id": "322449",
+      "original": "Hahaha, I'm so freakin' strong!",
+      "traduccion": "¡Ja, ja, ja! ¡Soy tremendamente fuerte!"
+    },
+    {
+      "linea": 4495,
+      "columna": "string",
+      "id": "322450",
+      "original": "Can it, you violent shrew!",
+      "traduccion": "¡Cállate, bruja violenta!"
+    },
+    {
+      "linea": 4496,
+      "columna": "string",
+      "id": "322451",
+      "original": "HEY! HOLD IT!!!",
+      "traduccion": "¡OYE! ¡ESPERA!"
+    },
+    {
+      "linea": 4497,
+      "columna": "string",
+      "id": "322452",
+      "original": "Now's my chance!!!",
+      "traduccion": "¡Esta es mi oportunidad!"
+    },
+    {
+      "linea": 4498,
+      "columna": "string",
+      "id": "322453",
+      "original": "Agh! Next time I'll get you!",
+      "traduccion": "¡Ah! ¡La próxima vez te atraparé!"
+    },
+    {
+      "linea": 4499,
+      "columna": "string",
+      "id": "324001",
+      "original": "Begin the operation.",
+      "traduccion": "Inicien la operación."
+    },
+    {
+      "linea": 4500,
+      "columna": "string",
+      "id": "324013",
+      "original": "Saber, bring me victory!",
+      "traduccion": "¡Saber, tráeme la victoria!"
+    },
+    {
+      "linea": 4501,
+      "columna": "string",
+      "id": "324014",
+      "original": "Everything's going just as Kiritsugu planned... I trust you, my love.",
+      "traduccion": "Todo va según el plan de Kiritsugu... Confío en ti, amor mío."
+    },
+    {
+      "linea": 4502,
+      "columna": "string",
+      "id": "324015",
+      "original": "I'm not the one who's ignorant of battle.",
+      "traduccion": "Yo sí sé lo que es combatir."
+    },
+    {
+      "linea": 4503,
+      "columna": "string",
+      "id": "324016",
+      "original": "I can do this!",
+      "traduccion": "¡Puedo hacerlo!"
+    },
+    {
+      "linea": 4504,
+      "columna": "string",
+      "id": "324017",
+      "original": "Hehehe.",
+      "traduccion": "Je, je, je."
+    },
+    {
+      "linea": 4505,
+      "columna": "string",
+      "id": "324018",
+      "original": "All together, now...",
+      "traduccion": "Ahora, todos juntos..."
+    },
+    {
+      "linea": 4506,
+      "columna": "string",
+      "id": "324019",
+      "original": "That's fine, right?",
+      "traduccion": "Está bien, ¿verdad?"
+    },
+    {
+      "linea": 4507,
+      "columna": "string",
+      "id": "324020",
+      "original": "Mm-hm.",
+      "traduccion": "Ajá."
+    },
+    {
+      "linea": 4508,
+      "columna": "string",
+      "id": "324021",
+      "original": "Just like that!",
+      "traduccion": "¡Así mismo!"
+    },
+    {
+      "linea": 4509,
+      "columna": "string",
+      "id": "324022",
+      "original": "Oh?",
+      "traduccion": "¿Ah?"
+    }
+  ]
+}

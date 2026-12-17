@@ -1,0 +1,28 @@
+{
+  "sha256_origen": "0bdc7e4bb0d1894fe01436b8dc1b4fabba6bdb3fafe9cd0256ff5d604415b817",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/72ikhr3m8p1koftlk4v1de4f5e.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45621",
+      "original": "\"Hurrk...[wvl canskip=false time=200][hffacechg2 chara=雁夜 face=真剣2 pos=winner time=400 textclear=0][hfsweat layer=2 ox=-150 oy=50][hfangry layer=2] We fended them off... That was a temporary lapse of judgment... I know better now. I'm going to dedicate my life to Aoi and Sakura!\"",
+      "traduccion": "\"Urgh...[wvl canskip=false time=200][hffacechg2 chara=雁夜 face=真剣2 pos=winner time=400 textclear=0][hfsweat layer=2 ox=-150 oy=50][hfangry layer=2] Los ahuyentamos... Fue un error pasajero de juicio... Ya entré en razón. ¡Voy a dedicar mi vida a Aoi y a Sakura!\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45622",
+      "original": "\"Barely hanging on by a thread again... Honestly... He's such a feeble uncle, weaker than a bug. A breeze could knock him over...\"",
+      "traduccion": "\"Otra vez apenas se sostiene en pie... De verdad... Es un tío tan frágil, más débil que un insecto. Una brisa podría derribarlo...\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "45623",
+      "original": "\"But...he really is trying his best...\"",
+      "traduccion": "\"Pero... de verdad está haciendo todo lo que puede...\""
+    }
+  ]
+}

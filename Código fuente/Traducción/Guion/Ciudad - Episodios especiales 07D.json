@@ -1,0 +1,532 @@
+{
+  "sha256_origen": "b0c433ece913530eb0dc7c60dbb9ce96cb63d57c1711843b3a11b3e54301f6d6",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6p8vogp2hpbq8qhs1p122jq51e.epk",
+  "entradas": [
+    {
+      "linea": 229,
+      "columna": "text",
+      "id": "39623",
+      "original": "\"Leave it to me... Wait, you said, 'later.' Do you plan on coming again?\"",
+      "traduccion": "\"Déjamelo a mí... Un momento, dijiste 'más adelante'. ¿Piensas venir otra vez?\""
+    },
+    {
+      "linea": 230,
+      "columna": "text",
+      "id": "39624",
+      "original": "\"Nothing's decided, but when we were shopping for swimsuits, Taiga said that we should all go together.\"[lr]",
+      "traduccion": "\"No hay nada decidido. Pero, cuando comprábamos los trajes de baño, Taiga dijo que deberíamos venir todas juntas\".[lr]"
+    },
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "39625",
+      "original": "\"I see.\"[lr]",
+      "traduccion": "\"Ya veo\".[lr]"
+    },
+    {
+      "linea": 232,
+      "columna": "text",
+      "id": "39626",
+      "original": "\"Yes. But, I am glad that I was able to come with you. I appreciate Taiga's consideration.\"",
+      "traduccion": "\"Sí. Pero me alegra haber podido venir contigo. Agradezco la consideración de Taiga\"."
+    },
+    {
+      "linea": 233,
+      "columna": "text",
+      "id": "39627",
+      "original": "\"Yeah. I bet it would be hard for you to say that you've never swum before in front of everyone too.\"[lr]",
+      "traduccion": "\"Sí. Seguro que también te habría costado decir delante de todas que nunca has nadado\".[lr]"
+    },
+    {
+      "linea": 234,
+      "columna": "text",
+      "id": "39628",
+      "original": "\"Mrgh... That is not what I mean, Shirou.\"",
+      "traduccion": "\"Mmm... No me refería a eso, Shirou\"."
+    },
+    {
+      "linea": 235,
+      "columna": "text",
+      "id": "39629",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 236,
+      "columna": "text",
+      "id": "39630",
+      "original": "\"...Haah. I am not very smart myself, but I am nowhere near your level.\"[lr]",
+      "traduccion": "\"...Uf. No soy muy lista, pero no llego a tu nivel\".[lr]"
+    },
+    {
+      "linea": 237,
+      "columna": "text",
+      "id": "39631",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 238,
+      "columna": "text",
+      "id": "39632",
+      "original": "I admit that I'm slow, but when did we start competing to see who's more thickheaded?",
+      "traduccion": "Admito que me cuesta entender las indirectas, pero ¿desde cuándo competimos para ver a quién le cuesta más?"
+    },
+    {
+      "linea": 239,
+      "columna": "text",
+      "id": "39633",
+      "original": "\"...It is fine, never mind.[lr]",
+      "traduccion": "\"...Está bien, no importa.[lr]"
+    },
+    {
+      "linea": 240,
+      "columna": "text",
+      "id": "39634",
+      "original": "Let us start practicing, Shirou.\"[lr]",
+      "traduccion": "Empecemos a practicar, Shirou\".[lr]"
+    },
+    {
+      "linea": 241,
+      "columna": "text",
+      "id": "39635",
+      "original": "\"Y-yeah. Will the practice pool over there be okay?\"",
+      "traduccion": "\"S-sí. ¿Te parece bien la piscina de prácticas que está allá?\""
+    },
+    {
+      "linea": 242,
+      "columna": "text",
+      "id": "39636",
+      "original": "\"Practice pool... They even have a place for that too?\"[lr]",
+      "traduccion": "\"¿Piscina de prácticas...? ¿También tienen un sitio para eso?\"[lr]"
+    },
+    {
+      "linea": 243,
+      "columna": "text",
+      "id": "39637",
+      "original": "\"They do. I'm sure there are other people like you who come to practice swimming.\"[lr]",
+      "traduccion": "\"Sí. Seguro que hay más gente que viene a practicar natación, como tú\".[lr]"
+    },
+    {
+      "linea": 244,
+      "columna": "text",
+      "id": "39638",
+      "original": "However, I don't mention that it's mainly children who use it.",
+      "traduccion": "Lo que no le digo es que la usan sobre todo los niños."
+    },
+    {
+      "linea": 245,
+      "columna": "text",
+      "id": "39639",
+      "original": "\"Umm, there are other pools that are like ones used for competitions, so it's not just exclusively devoted to having fun.\"",
+      "traduccion": "\"Eh, también hay otras piscinas como las de competición. El lugar no está pensado solo para jugar\"."
+    },
+    {
+      "linea": 246,
+      "columna": "text",
+      "id": "39640",
+      "original": "\"Ah... I see, there really is a wide variety.[lr]",
+      "traduccion": "\"Ah... Ya veo. La verdad es que hay mucha variedad.[lr]"
+    },
+    {
+      "linea": 247,
+      "columna": "text",
+      "id": "39641",
+      "original": "I bet there is no other water park that has this much. We should be grateful that such a rare place like this was built in Fuyuki.\"",
+      "traduccion": "Seguro que no hay otro parque acuático con tantas cosas. Debemos agradecer que hayan construido un lugar tan excepcional en Fuyuki\"."
+    },
+    {
+      "linea": 248,
+      "columna": "text",
+      "id": "39642",
+      "original": "Saber is moved.[lr]",
+      "traduccion": "Saber está conmovida.[lr]"
+    },
+    {
+      "linea": 249,
+      "columna": "text",
+      "id": "39643",
+      "original": "...It awakens my desire to tease her... If she's surprised by this pool, I wonder how surprised she would be if I took her to that big amusement park in Tokyo.",
+      "traduccion": "...Me dan ganas de molestarla. Si esta piscina la sorprende, me pregunto qué cara pondría si la llevara a ese gran parque de diversiones de Tokio."
+    },
+    {
+      "linea": 250,
+      "columna": "text",
+      "id": "39644",
+      "original": "We get to the practice pool.[lr]",
+      "traduccion": "Llegamos a la piscina de prácticas.[lr]"
+    },
+    {
+      "linea": 251,
+      "columna": "text",
+      "id": "39645",
+      "original": "Fortunately, there are no small children, and there's no one seriously practicing. We have the whole pool to ourselves.",
+      "traduccion": "Por suerte no hay niños pequeños ni nadie entrenando en serio. Tenemos toda la piscina para nosotros."
+    },
+    {
+      "linea": 252,
+      "columna": "text",
+      "id": "39646",
+      "original": "\"Saber, you're not scared of water, right?\"[lr]",
+      "traduccion": "\"Saber, no le tienes miedo al agua, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 253,
+      "columna": "text",
+      "id": "39647",
+      "original": "\"I am not afraid, but...what do you mean by that?\"[lr]",
+      "traduccion": "\"No me da miedo, pero... ¿por qué lo preguntas?\"[lr]"
+    },
+    {
+      "linea": 254,
+      "columna": "text",
+      "id": "39648",
+      "original": "\"Well, there are apparently quite a lot of people who have a fear of water.[lr]",
+      "traduccion": "\"Bueno, parece que mucha gente le tiene miedo al agua.[lr]"
+    },
+    {
+      "linea": 255,
+      "columna": "text",
+      "id": "39649",
+      "original": "In that case, we would have to start by putting your face in the water.\"",
+      "traduccion": "En ese caso, tendríamos que empezar por meter la cara en el agua\"."
+    },
+    {
+      "linea": 256,
+      "columna": "text",
+      "id": "39650",
+      "original": "\"I do not have any problems. The water is nothing to be scared of. Yes, I shall even swim across Lochlann, infamous for its raging waves, if you wish.\"[lr]",
+      "traduccion": "\"No tengo problema. No le temo al agua. Si quieres, hasta cruzaré a nado Lochlann, famoso por su oleaje furioso\".[lr]"
+    },
+    {
+      "linea": 257,
+      "columna": "text",
+      "id": "39651",
+      "original": "\"That's a quick and specific answer. You aren't scared of anything anyway. That was a dumb question.\"",
+      "traduccion": "\"Qué respuesta tan rápida y concreta. De todos modos, a ti no te da miedo nada. Fue una pregunta tonta\"."
+    },
+    {
+      "linea": 258,
+      "columna": "text",
+      "id": "39652",
+      "original": "\"Mrgh. That is rude. Even I have things that I am scared of.\"[lr]",
+      "traduccion": "\"Mmm. Qué grosero. Hasta yo tengo cosas que me dan miedo\".[lr]"
+    },
+    {
+      "linea": 259,
+      "columna": "text",
+      "id": "39653",
+      "original": "\"Wow! I wanna know. What is it? What are you scared of, Saber?\"[lr]",
+      "traduccion": "\"¡Vaya! Tengo ganas de saberlo. ¿Qué es? ¿A qué le tienes miedo, Saber?\"[lr]"
+    },
+    {
+      "linea": 260,
+      "columna": "text",
+      "id": "39654",
+      "original": "\"...You seem overly excited, Shirou. Do you want to know my weaknesses that much?\"",
+      "traduccion": "\"...Te veo demasiado entusiasmado, Shirou. ¿Tantas ganas tienes de conocer mis puntos débiles?\""
+    },
+    {
+      "linea": 261,
+      "columna": "text",
+      "id": "39655",
+      "original": "\"Of course. It's annoying that I'm the one protected by you. I want to at least know when I can protect you when I need to.\"[lr]",
+      "traduccion": "\"Claro. Me fastidia que siempre seas tú quien me protege. Quisiera al menos saber cuándo puedo protegerte si hace falta\".[lr]"
+    },
+    {
+      "linea": 262,
+      "columna": "text",
+      "id": "39656",
+      "original": "Also, I want to find at least one thing I can tease her about.",
+      "traduccion": "También quiero encontrar al menos algo con lo que pueda molestarla."
+    },
+    {
+      "linea": 263,
+      "columna": "text",
+      "id": "39657",
+      "original": "\"A-ahem.[lr]",
+      "traduccion": "\"E-ejem.[lr]"
+    },
+    {
+      "linea": 264,
+      "columna": "text",
+      "id": "39658",
+      "original": "Yes, we can talk about that later. Right now, it is time for swimming training! Now, Shirou, let us begin practicing!\"[lr]",
+      "traduccion": "Sí, podemos hablarlo más adelante. ¡Ahora toca aprender a nadar! ¡Vamos, Shirou, empecemos a practicar!\"[lr]"
+    },
+    {
+      "linea": 265,
+      "columna": "text",
+      "id": "39659",
+      "original": "\"...Ugh. I promised to teach you, so I guess this is higher priority.\"",
+      "traduccion": "\"...Uf. Prometí enseñarte, así que supongo que esto va primero\"."
+    },
+    {
+      "linea": 266,
+      "columna": "text",
+      "id": "39660",
+      "original": "We push through the water.[lr]",
+      "traduccion": "Nos abrimos paso por el agua.[lr]"
+    },
+    {
+      "linea": 267,
+      "columna": "text",
+      "id": "39661",
+      "original": "I should have her walk through the water first and get her to learn how floating and water resistance feel.",
+      "traduccion": "Primero debería hacerla caminar en el agua para que aprenda cómo se sienten la flotación y la resistencia."
+    },
+    {
+      "linea": 268,
+      "columna": "text",
+      "id": "39662",
+      "original": "\"Follow me, Saber.[lr]",
+      "traduccion": "\"Sígueme, Saber.[lr]"
+    },
+    {
+      "linea": 269,
+      "columna": "text",
+      "id": "39663",
+      "original": "For starters, feel how heavy the water is and how much it pushes against your body[cacheimage storage=セイバーfd特殊01l(中)][wvl][playstop time=100 nowait=1][se storage=se589.wav][wait canskip=0 time=400][movefg textoff=0 opacity=255 left=-310 top=79 time=350 accel=0 storage=セイバーfd特殊01l(中)][wait canskip=0 time=200][se storage=se196.wav][se storage=se608.wav][se storage=se160.wav][movefg textoff=0 opacity=255 left=500 top=-13 time=600 accel=-4 layer=2][wait canskip=0 time=90][movefg textoff=0 opacity=255 left=285 top=-13 time=600 accel=-4 layer=3][wait canskip=0 time=90][movefg textoff=0 opacity=255 left=114 top=-13 time=600 accel=-4 layer=4][wait canskip=0 time=90][movefg textoff=0 opacity=255 left=-124 top=-13 time=600 accel=-4 layer=5]...\"[lr]",
+      "traduccion": "Para empezar, siente cuánto pesa el agua y cómo empuja contra tu cuerpo[cacheimage storage=セイバーfd特殊01l(中)][wvl][playstop time=100 nowait=1][se storage=se589.wav][wait canskip=0 time=400][movefg textoff=0 opacity=255 left=-310 top=79 time=350 accel=0 storage=セイバーfd特殊01l(中)][wait canskip=0 time=200][se storage=se196.wav][se storage=se608.wav][se storage=se160.wav][movefg textoff=0 opacity=255 left=500 top=-13 time=600 accel=-4 layer=2][wait canskip=0 time=90][movefg textoff=0 opacity=255 left=285 top=-13 time=600 accel=-4 layer=3][wait canskip=0 time=90][movefg textoff=0 opacity=255 left=114 top=-13 time=600 accel=-4 layer=4][wait canskip=0 time=90][movefg textoff=0 opacity=255 left=-124 top=-13 time=600 accel=-4 layer=5]...\".[lr]"
+    },
+    {
+      "linea": 270,
+      "columna": "text",
+      "id": "39664",
+      "original": "[font italic=true]...Wait.[font italic=false][lr]",
+      "traduccion": "[font italic=true]...Espera.[font italic=false][lr]"
+    },
+    {
+      "linea": 271,
+      "columna": "text",
+      "id": "39665",
+      "original": "[font italic=true]Was that a gust of wind?[font italic=false]",
+      "traduccion": "[font italic=true]¿Eso fue una ráfaga de viento?[font italic=false]"
+    },
+    {
+      "linea": 272,
+      "columna": "text",
+      "id": "39666",
+      "original": "\"Ah. I see, this is certainly harder to walk on than the ground.[lr]",
+      "traduccion": "\"Ah. Ya veo, sin duda cuesta más que caminar en tierra firme.[lr]"
+    },
+    {
+      "linea": 273,
+      "columna": "text",
+      "id": "39667",
+      "original": "But this is no problem. The weight of water should not be a struggle once I get the hang of it.[lr]",
+      "traduccion": "Pero no es un problema. El peso del agua no me supondrá ninguna dificultad cuando me acostumbre.[lr]"
+    },
+    {
+      "linea": 274,
+      "columna": "text",
+      "id": "39668",
+      "original": "Living beings return to the water after all, you know?\"",
+      "traduccion": "Al fin y al cabo, ¿sabes? Los seres vivos vuelven al agua\"."
+    },
+    {
+      "linea": 276,
+      "columna": "text",
+      "id": "39670",
+      "original": "No, I [font italic=true]don't[font italic=false] know.[lr]",
+      "traduccion": "No, [font italic=true]no[font italic=false] lo sé.[lr]"
+    },
+    {
+      "linea": 277,
+      "columna": "text",
+      "id": "39671",
+      "original": "Saber is smiling proudly.[lr]",
+      "traduccion": "Saber sonríe con orgullo.[lr]"
+    },
+    {
+      "linea": 278,
+      "columna": "text",
+      "id": "39672",
+      "original": "She has no fear during her first time in the water and walks across without difficulty, faster than me and almost at running speed. It's as if she doesn't even need to swim.[lr]",
+      "traduccion": "No le da miedo meterse por primera vez y cruza sin dificultad, más rápido que yo y casi a la carrera. Es como si ni siquiera le hiciera falta nadar.[lr]"
+    },
+    {
+      "linea": 279,
+      "columna": "text",
+      "id": "39673",
+      "original": "...Apparently, she is able to predict an easier flow or path, so it is not that much of a struggle.",
+      "traduccion": "...Al parecer, sabe anticipar la corriente o encontrar el paso más fácil, así que apenas le cuesta."
+    },
+    {
+      "linea": 280,
+      "columna": "text",
+      "id": "39674",
+      "original": "\"...I see. [flicker time=600 count=1]So all-rounders stop the progress of others at times.\"",
+      "traduccion": "\"...Ya veo. [flicker time=600 count=1]A veces, a los que todo les sale bien les toca frenar el progreso de los demás\"."
+    },
+    {
+      "linea": 281,
+      "columna": "text",
+      "id": "39675",
+      "original": "\"Shirou...? W-what are you glaring at me for? I was simply moving forward in a way that felt natural to me.\"[lr]",
+      "traduccion": "\"¿Shirou...? ¿P-por qué me miras así? Solo avancé de la forma que me salió natural\".[lr]"
+    },
+    {
+      "linea": 282,
+      "columna": "text",
+      "id": "39676",
+      "original": "\"That's what's wrong. I'm used to your nonsense, but I think that was beyond the pale.\"[lr]",
+      "traduccion": "\"Ese es el problema. Estoy acostumbrado a que hagas cosas absurdas, pero esto ya es demasiado\".[lr]"
+    },
+    {
+      "linea": 283,
+      "columna": "text",
+      "id": "39677",
+      "original": "Birds naturally fly in the sky.[lr]",
+      "traduccion": "Los pájaros vuelan por el cielo por naturaleza.[lr]"
+    },
+    {
+      "linea": 284,
+      "columna": "text",
+      "id": "39678",
+      "original": "So, I'll pluck those feathers out first.",
+      "traduccion": "Así que primero le voy a arrancar esas plumas."
+    },
+    {
+      "linea": 285,
+      "columna": "text",
+      "id": "39679",
+      "original": "\"H-huh...? Shirou...?[lr]",
+      "traduccion": "\"¿E-eh...? ¿Shirou...?[lr]"
+    },
+    {
+      "linea": 286,
+      "columna": "text",
+      "id": "39680",
+      "original": "What are those hand movements? It's just like that killer robot that we saw last night...!\"[lr]",
+      "traduccion": "¿Por qué mueves así las manos? ¡Te pareces al robot asesino que vimos anoche...!\"[lr]"
+    },
+    {
+      "linea": 287,
+      "columna": "text",
+      "id": "39681",
+      "original": "I'll put her on the hardest course.[lr]",
+      "traduccion": "La llevaré directo a la parte más difícil.[lr]"
+    },
+    {
+      "linea": 288,
+      "columna": "text",
+      "id": "39682",
+      "original": "I will try my best as the representative of ordinary people who can't have it their way.",
+      "traduccion": "Me esforzaré como representante de la gente corriente a la que no le sale todo a la primera."
+    },
+    {
+      "linea": 289,
+      "columna": "text",
+      "id": "39683",
+      "original": "\"H-hold on, I took it a bit too far; I apologize! [cacheimage storage=セイバーfd特殊01j(中),o新都_室内プール02(モブ)-(昼)][wvl canskip=0 time=500][clfg][fg left=287 index=2000 top=99 storage=セイバーfd特殊01j(中)][fg left=0 index=1000 top=0 storage=o新都_室内プール02(モブ)-(昼)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=0.031 cx=400 imag=1.8 time=100 cy=300 mag=1.8 my=0 rot=0.031 accel=0][se storage=se552.wav][transex textoff=0 time=200]Yes, it was immature of me to run on the water to try to surprise you![lr]",
+      "traduccion": "\"E-espera. Me pasé un poco. ¡Perdón! [cacheimage storage=セイバーfd特殊01j(中),o新都_室内プール02(モブ)-(昼)][wvl canskip=0 time=500][clfg][fg left=287 index=2000 top=99 storage=セイバーfd特殊01j(中)][fg left=0 index=1000 top=0 storage=o新都_室内プール02(モブ)-(昼)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=0.031 cx=400 imag=1.8 time=100 cy=300 mag=1.8 my=0 rot=0.031 accel=0][se storage=se552.wav][transex textoff=0 time=200]¡Sí, fue inmaduro correr por el agua para intentar sorprenderte![lr]"
+    },
+    {
+      "linea": 290,
+      "columna": "text",
+      "id": "39684",
+      "original": "I will earnestly and sincerely take your lessons[line len=2][cacheimage storage=white][wvl][se storage=se083.wav][se storage=se552.wav][sestop storage=se195.wav time=300 nowait=1][fadein textoff=0 time=300 rule=走る感じ(上から) storage=white]Ah!?\"[lr]",
+      "traduccion": "Tomaré tus lecciones con toda seriedad[line len=2][cacheimage storage=white][wvl][se storage=se083.wav][se storage=se552.wav][sestop storage=se195.wav time=300 nowait=1][fadein textoff=0 time=300 rule=走る感じ(上から) storage=white]¿¡Ah!?\"[lr]"
+    },
+    {
+      "linea": 291,
+      "columna": "text",
+      "id": "39685",
+      "original": "Yay, I was able to get on her!",
+      "traduccion": "¡Bien, la atrapé!"
+    },
+    {
+      "linea": 293,
+      "columna": "text",
+      "id": "39687",
+      "original": "Shirou, m-my legs aren't touching the grou[line len=2]!?!?!?\"[lr]",
+      "traduccion": "¿¡Shirou, m-mis piernas no tocan el sue[line len=2]!?\"[lr]"
+    },
+    {
+      "linea": 294,
+      "columna": "text",
+      "id": "39688",
+      "original": "Saber struggles in the water, flutter-kicking her legs.[lr]",
+      "traduccion": "Saber forcejea en el agua y patalea.[lr]"
+    },
+    {
+      "linea": 295,
+      "columna": "text",
+      "id": "39689",
+      "original": "She hangs on with her petite body, and [se storage=se552.wav]I drive the fear of water into her. [lr]",
+      "traduccion": "Se aferra con todo su cuerpo menudo, y [se storage=se552.wav]yo le inculco el miedo al agua. [lr]"
+    },
+    {
+      "linea": 296,
+      "columna": "text",
+      "id": "39690",
+      "original": "All right.[lr]",
+      "traduccion": "Bien.[lr]"
+    },
+    {
+      "linea": 297,
+      "columna": "text",
+      "id": "39691",
+      "original": "Now I'll just make this almighty supergirl slowly get a taste of the fun of working hard.",
+      "traduccion": "Ahora solo falta que esta superchica todopoderosa le encuentre poco a poco el gusto a esforzarse."
+    },
+    {
+      "linea": 298,
+      "columna": "text",
+      "id": "39692",
+      "original": "\"Come on, Saber. Lift your butt up more and relax the tension from your stomach.\"[lr]",
+      "traduccion": "\"Vamos, Saber. Levanta un poco más el trasero y relaja el abdomen\".[lr]"
+    },
+    {
+      "linea": 299,
+      "columna": "text",
+      "id": "39693",
+      "original": "\"B-but, Shirou! I am going to sink if I do that, aren't I!?\"",
+      "traduccion": "\"¡P-pero, Shirou! ¿¡No me voy a hundir si hago eso!?\""
+    },
+    {
+      "linea": 300,
+      "columna": "text",
+      "id": "39694",
+      "original": "Saber struggles violently.[lr]",
+      "traduccion": "Saber se agita violentamente.[lr]"
+    },
+    {
+      "linea": 301,
+      "columna": "text",
+      "id": "39695",
+      "original": "Rather than sinking, Submarine Saber is flooding at a breakneck speed.[lr]",
+      "traduccion": "El submarino Saber va camino de inundarse a toda velocidad.[lr]"
+    },
+    {
+      "linea": 302,
+      "columna": "text",
+      "id": "39696",
+      "original": "If I let go of this hand, she will easily get crushed. May God have mercy.",
+      "traduccion": "Si le suelto la mano, se va a pique en un segundo. Que Dios se apiade de ella."
+    },
+    {
+      "linea": 303,
+      "columna": "text",
+      "id": "39697",
+      "original": "\"Glrb, pull me up more, Shirou![lr]",
+      "traduccion": "\"¡Glub! ¡Levántame más, Shirou![lr]"
+    },
+    {
+      "linea": 304,
+      "columna": "text",
+      "id": "39698",
+      "original": "The human body is not made to be able to float!\"[lr]",
+      "traduccion": "¡El cuerpo humano no está hecho para flotar!\"[lr]"
+    },
+    {
+      "linea": 305,
+      "columna": "text",
+      "id": "39699",
+      "original": "\"That depends on one's ability. It's all up to the amount of effort you put in.[lr]",
+      "traduccion": "\"Eso depende de tu habilidad. Todo depende de cuánto te esfuerces.[lr]"
+    }
+  ]
+}

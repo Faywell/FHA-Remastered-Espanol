@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "c213003cd26f945f5728607eb047a9202cb9d7bf81f20c052f9a19a5c8a9ab24",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4uetii6o8186sa36djeh3a07bk.epk",
+  "entradas": [
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "32670",
+      "original": "Archer realizes the enemy's intent, but it's too late.[lr]",
+      "traduccion": "Archer comprende la intención del enemigo, pero ya es tarde.[lr]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "32671",
+      "original": "His arrow has already left the bowstring.",
+      "traduccion": "Su flecha ya ha dejado la cuerda."
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "32672",
+      "original": "Who is more sure of victory?[lr]",
+      "traduccion": "¿Quién tiene más segura la victoria?[lr]"
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "32673",
+      "original": "The sniper can kill his targets from hundreds of meters away, but even he is bound by inviolable physics.[lr]",
+      "traduccion": "El tirador puede matar a sus blancos desde cientos de metros, pero hasta él está sujeto a leyes físicas inviolables.[lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "32674",
+      "original": "Once loosed, an arrow cannot change its point of impact.[lr]",
+      "traduccion": "Una vez disparada, una flecha no puede cambiar su punto de impacto.[lr]"
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "32675",
+      "original": "Even the most precise shooter is not exempt from this law.[lr]",
+      "traduccion": "Ni el tirador más preciso está exento de esa ley.[lr]"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "32676",
+      "original": "[fg textoff=0 opacity=150 left=0 index=2000 top=0 time=300 rule=円形(中から外へ) storage=fd04e]Be that as it may, the arrow is loosed by a Heroic Spirit of the bow! Mere [font italic=true]ballistics[font italic=false] are but a hurdle to be overcome!",
+      "traduccion": "[fg textoff=0 opacity=150 left=0 index=2000 top=0 time=300 rule=円形(中から外へ) storage=fd04e]Aun así, ¡la flecha la dispara un Heroic Spirit del arco! ¡La mera [font italic=true]balística[font italic=false] no es más que un obstáculo que superar!"
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "32677",
+      "original": "\"Ngh...!?\"[lr]",
+      "traduccion": "\"¡¿Ngh...?!\"[lr]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "32678",
+      "original": "The arrow alters its trajectory. In fact, it was always determined to pierce [font italic=true]two[font italic=false] enemies.[lr]",
+      "traduccion": "La flecha cambia de trayectoria. En realidad, desde el principio estaba destinada a atravesar a [font italic=true]dos[font italic=false] enemigos.[lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "32679",
+      "original": "It rebels against theory. Saber has no way to evade it.[lr]",
+      "traduccion": "Contradice toda teoría. Saber no tiene forma de esquivarla.[lr]"
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "32680",
+      "original": "The arcane missile will pulverize Saber.[lr]",
+      "traduccion": "El proyectil arcano pulverizará a Saber.[lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "32681",
+      "original": "Even the largest army could not escape this lethal destiny.[fg textoff=0 left=0 opacity=0 index=5000 top=0 time=200 storage=fd05b][lr]",
+      "traduccion": "Ni el ejército más grande podría escapar de este destino letal.[fg textoff=0 left=0 opacity=0 index=5000 top=0 time=200 storage=fd05b][lr]"
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "32682",
+      "original": "Be that as it may... [wait canskip=0 time=1200][sestop time=100 nowait=true][wdash canskip=0][wm canskip=0][se storage=se430.wav]Who would the Heroic Spirit of the sword be, if not a warrior to surpass any army!?[fadein textoff=0 time=100 storage=fd05b][dash mx=0 textoff=0 opacity=100 layer=base irot=-0.0 cx=356 imag=3 time=300 cy=254 mag=1.2 my=-1 storage=fd05b rot=-0.0 accel=0][wdash canskip=0][dash mx=0 textoff=0 opacity=255 layer=base irot=-0.0 cx=356 imag=1.9 time=100 cy=254 mag=2 my=-1 storage=fd05b rot=-0.0 accel=-2][wdash canskip=0]",
+      "traduccion": "Aun así... [wait canskip=0 time=1200][sestop time=100 nowait=true][wdash canskip=0][wm canskip=0][se storage=se430.wav]¡¿Qué sería el Heroic Spirit de la espada si no una guerrera capaz de superar a cualquier ejército?![fadein textoff=0 time=100 storage=fd05b][dash mx=0 textoff=0 opacity=100 layer=base irot=-0.0 cx=356 imag=3 time=300 cy=254 mag=1.2 my=-1 storage=fd05b rot=-0.0 accel=0][wdash canskip=0][dash mx=0 textoff=0 opacity=255 layer=base irot=-0.0 cx=356 imag=1.9 time=100 cy=254 mag=2 my=-1 storage=fd05b rot=-0.0 accel=-2][wdash canskip=0]"
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "32683",
+      "original": "Light intersects light.[lr]",
+      "traduccion": "La luz se cruza con la luz.[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "32684",
+      "original": "The scales of battle are upended.[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][lr]",
+      "traduccion": "La balanza del combate se invierte.[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "32685",
+      "original": "Blue victory exalts the heavens...[lr]",
+      "traduccion": "La victoria azul se eleva hasta el cielo...[lr]"
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "32686",
+      "original": "while red failure plunges to infernal depths...![wm canskip=0]",
+      "traduccion": "¡mientras la derrota roja se hunde en las profundidades del infierno...![wm canskip=0]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "32687",
+      "original": "Saber throws off all restraint as soon as she feels the shockwave.[lr]",
+      "traduccion": "Saber se libera de toda restricción apenas siente la onda expansiva.[lr]"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "32688",
+      "original": "Her timing is exquisite.[lr]",
+      "traduccion": "Eligió el momento con precisión impecable.[lr]"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "32689",
+      "original": "Still, a Command Spell isn't enough to breach this bridge.[wdash canskip=0][fg left=0 textoff=0 opacity=0 index=1000 top=0 time=200 storage=橋決戦01b]",
+      "traduccion": "Aun así, un Command Spell no basta para franquear este puente.[wdash canskip=0][fg left=0 textoff=0 opacity=0 index=1000 top=0 time=200 storage=橋決戦01b]"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "32690",
+      "original": "Gusts of wind shake the steel beams and smother my vision, but I keep my eyes fixed on the approaching projectile.[wdash canskip=0][wm canskip=0][lr]",
+      "traduccion": "Las ráfagas sacuden las vigas de acero y me nublan la vista, pero sigo con los ojos clavados en el proyectil que se acerca.[wdash canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "32691",
+      "original": "Time stops.[lr]",
+      "traduccion": "El tiempo se detiene.[lr]"
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "32692",
+      "original": "In less than the span of a second, blood surges through my veins.[lr]",
+      "traduccion": "En menos de un segundo, la sangre se me agolpa en las venas.[lr]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "32693",
+      "original": "It's been one second since I used the Command Spell.[lr]",
+      "traduccion": "Pasó un segundo desde que usé el Command Spell.[lr]"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "32694",
+      "original": "I have no time to visualize it.[lr]",
+      "traduccion": "No tengo tiempo para visualizarlo.[lr]"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "32695",
+      "original": "I don't need time to visualize it.[lr]",
+      "traduccion": "No necesito tiempo para visualizarlo.[lr]"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "32696",
+      "original": "I remember everything... [dash textoff=0 mx=0 opacity=30 layer=all irot=-0.0 cx=400 imag=1 time=1000 cy=300 mag=3 my=0 rot=-0.0 accel=-2 copyframebuf=1]It was all for this moment...![wdash canskip=0]",
+      "traduccion": "Lo recuerdo todo... [dash textoff=0 mx=0 opacity=30 layer=all irot=-0.0 cx=400 imag=1 time=1000 cy=300 mag=3 my=0 rot=-0.0 accel=-2 copyframebuf=1]¡Todo era para este momento...![wdash canskip=0]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "32697",
+      "original": "\"...[shock vmax=20 time=300 count=-3]Hah... [wvl canskip=0 time=300][shock vmax=20 time=300 count=-3]Hahh!\"[lr]",
+      "traduccion": "\"...[shock vmax=20 time=300 count=-3]Ja... [wvl canskip=0 time=300][shock vmax=20 time=300 count=-3]¡Jaah!\"[lr]"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "32698",
+      "original": "[font color=0x999999]Tension and terror steal my breath away.[lr]",
+      "traduccion": "[font color=0x999999]La tensión y el terror me quitan el aliento.[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "32699",
+      "original": "My left hand burns.[lr]",
+      "traduccion": "Me arde la mano izquierda.[lr]"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "32700",
+      "original": "I see my death zero seconds in the future.[rf][lr]",
+      "traduccion": "Veo mi muerte a cero segundos de distancia.[rf][lr]"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "32701",
+      "original": "[font italic=true]\"Trace... (Projection...)\"[font italic=false][lr]",
+      "traduccion": "[font italic=true]\"Trace... (Projection...)\"[font italic=false][lr]"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "32702",
+      "original": "[font color=0x999999]I pant like a dog, my tongue hanging out of my mouth.[lr]",
+      "traduccion": "[font color=0x999999]Jadeo como un perro, con la lengua fuera.[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "32703",
+      "original": "Physical data and magical theory rush into my mind.[lr]",
+      "traduccion": "Los datos físicos y la teoría mágica me inundan la mente.[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "32704",
+      "original": "Time to construction, zero seconds. Time to impact...[rf]",
+      "traduccion": "Tiempo de construcción: cero segundos. Tiempo hasta el impacto...[rf]"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "32705",
+      "original": "[font italic=true]\"...on! (...complete!)\"[font italic=false][cacheimage storage=橋決戦04(素材・瓦礫Aブラー),橋決戦04(素材・瓦礫a)][wvs][wdash canskip=0][fg left=32 textoff=0 opacity=0 index=4000 top=102 time=200 storage=橋決戦04(素材・瓦礫Aブラー)][fg left=32 textoff=0 opacity=0 index=5000 top=102 time=200 storage=橋決戦04(素材・瓦礫a)][lr]",
+      "traduccion": "[font italic=true]\"¡...on! (¡...completa!)\"[font italic=false][cacheimage storage=橋決戦04(素材・瓦礫Aブラー),橋決戦04(素材・瓦礫a)][wvs][wdash canskip=0][fg left=32 textoff=0 opacity=0 index=4000 top=102 time=200 storage=橋決戦04(素材・瓦礫Aブラー)][fg left=32 textoff=0 opacity=0 index=5000 top=102 time=200 storage=橋決戦04(素材・瓦礫a)][lr]"
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "32706",
+      "original": "                                       Archer sees it unfold, as sure as fate.[wm canskip=0][wm canskip=0]",
+      "traduccion": "                                       Archer lo ve suceder con la certeza del destino.[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "32707",
+      "original": "The boy concentrated every bit of strength he had, even his will to breathe, into his left arm to unleash a riposte.[wm canskip=0][lr]",
+      "traduccion": "El muchacho concentró hasta el último resto de fuerza, incluso su voluntad de respirar, en el brazo izquierdo para lanzar un contraataque.[wm canskip=0][lr]"
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "32708",
+      "original": "The Projected Noble Phantasm sends sparks flying through the air.[lr]",
+      "traduccion": "El Noble Phantasm creado por Projection llena el aire de chispas.[lr]"
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "32709",
+      "original": "Muscles tear throughout his body.[lr]",
+      "traduccion": "Se le desgarran los músculos por todo el cuerpo.[lr]"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "32710",
+      "original": "Casting aside his fear of death, he managed a once-in-a-lifetime defense.[wm canskip=0]",
+      "traduccion": "Apartando el miedo a morir, logró una defensa que solo se consigue una vez en la vida.[wm canskip=0]"
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "32711",
+      "original": "The bowman still has the edge in this battle.[lr]",
+      "traduccion": "El arquero todavía tiene la ventaja.[lr]"
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "32712",
+      "original": "The boy may have broken a sword to block an arrow, but he's still standing.[lr]",
+      "traduccion": "El muchacho habrá roto una espada para detener una flecha, pero sigue en pie.[lr]"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "32713",
+      "original": "Next, the arrow will make a sharp turn and seek his throat.[wm canskip=0][lr]",
+      "traduccion": "La flecha girará de golpe y buscará su garganta.[wm canskip=0][lr]"
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "32714",
+      "original": "That is...[lr]",
+      "traduccion": "Eso es...[lr]"
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "32715",
+      "original": "...as long as its shooter is still aiming.[wm canskip=0]",
+      "traduccion": "...mientras su tirador siga apuntando.[wm canskip=0]"
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "32716",
+      "original": "\"...Less than two seconds since the fifth shot.[lr]",
+      "traduccion": "\"...Menos de dos segundos desde el quinto disparo.[lr]"
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "32717",
+      "original": "I couldn't even get my swords out before the sixth.[lr]",
+      "traduccion": "Ni siquiera pude sacar mis espadas antes del sexto.[lr]"
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "32718",
+      "original": "...Looks like I've fallen a bit too much back into my original role.\"[lr]",
+      "traduccion": "...Parece que me he aferrado un poco de más a mi papel original.\"[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "32719",
+      "original": "How ironic.[lr]",
+      "traduccion": "Qué ironía.[lr]"
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "32720",
+      "original": "The man's fighting style has always been utterly unlike that of an archer.[lr]",
+      "traduccion": "El estilo de combate de este hombre siempre ha sido muy distinto al de un arquero.[lr]"
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "32721",
+      "original": "This Servant favors close combat with dual swords, but reverted to his class's ranged specialty, rendering him unprepared for Saber's counterattack.",
+      "traduccion": "Este Servant prefiere luchar de cerca con dos espadas, pero volvió a la especialidad de su clase. Por eso el contraataque de Saber lo tomó desprevenido."
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "32722",
+      "original": "\"That feat was worthy of your title, Archer.[lr]",
+      "traduccion": "\"Esa proeza fue digna de tu título, Archer.[lr]"
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "32723",
+      "original": "Had your Master been present, perhaps this would have ended differently.\"",
+      "traduccion": "Si tu Master hubiera estado presente, quizá el final habría sido distinto.\""
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "32724",
+      "original": "\"...Ha. Don't be a fool, Saber.[lr]",
+      "traduccion": "\"...Ja. No seas ingenua, Saber.[lr]"
+    }
+  ]
+}

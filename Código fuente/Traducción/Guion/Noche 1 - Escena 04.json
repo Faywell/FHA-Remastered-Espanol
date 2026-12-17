@@ -1,0 +1,63 @@
+{
+  "sha256_origen": "4b92b6b6a059d3da7d9c7be13767cf05fc79e5b506c229a3b4a72121cfb01141",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7e5rilojuoufp7b95fhr8v2tm9.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "31243",
+      "original": "Nothing out of the ordinary here.[lr]",
+      "traduccion": "Aquí no hay nada fuera de lo común.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "31244",
+      "original": "As usual,[se volume=30 storage=se621.wav] the neighborhoods here feel hardly lived in.[lr]",
+      "traduccion": "Como siempre,[se volume=30 storage=se621.wav] estos barrios apenas parecen habitados.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "31245",
+      "original": "I can't hear any screams nearby, nor any distant animal howls.[lr]",
+      "traduccion": "No oigo gritos cerca ni aullidos de animales a lo lejos.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "31246",
+      "original": "The town looks brighter than usual, perhaps thanks to the white moonlight.",
+      "traduccion": "La ciudad parece más iluminada que de costumbre, quizá por la luz blanca de la luna."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "31247",
+      "original": "\"Nothing out of the ordinary. Guess I'll move on.\"[lr]",
+      "traduccion": "\"Nada fuera de lo común. Será mejor que siga.\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "31248",
+      "original": "I leave the European-style neighborhoods behind.[lr]",
+      "traduccion": "Dejo atrás los barrios de casas de estilo europeo.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "31249",
+      "original": "Once I do, I spot a flash of red in the corner of my eye.[lr]",
+      "traduccion": "Al hacerlo, veo de reojo un destello rojo.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "31250",
+      "original": "One, two freshly painted mailboxes.",
+      "traduccion": "Uno, dos buzones recién pintados."
+    }
+  ]
+}

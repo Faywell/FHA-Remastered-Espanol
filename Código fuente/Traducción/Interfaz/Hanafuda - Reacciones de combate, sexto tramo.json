@@ -1,0 +1,378 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 3381,
+      "columna": "string",
+      "id": "321238",
+      "original": "We're still going...?",
+      "traduccion": "¿Todavía seguimos...?"
+    },
+    {
+      "linea": 3382,
+      "columna": "string",
+      "id": "321239",
+      "original": "Go ahead!",
+      "traduccion": "¡Adelante!"
+    },
+    {
+      "linea": 3383,
+      "columna": "string",
+      "id": "321240",
+      "original": "Kae-!?",
+      "traduccion": "¡¿Kae...?!"
+    },
+    {
+      "linea": 3384,
+      "columna": "string",
+      "id": "321241",
+      "original": "This is reality... An omen...",
+      "traduccion": "Esto es real... Un presagio..."
+    },
+    {
+      "linea": 3385,
+      "columna": "string",
+      "id": "321242",
+      "original": "S-s-s-sorry!",
+      "traduccion": "¡P-P-P-Perdón!"
+    },
+    {
+      "linea": 3386,
+      "columna": "string",
+      "id": "321243",
+      "original": "Eeek! On the r-right? Or was it the left?",
+      "traduccion": "¡Ay! ¿A la d-derecha? ¿O era a la izquierda?"
+    },
+    {
+      "linea": 3387,
+      "columna": "string",
+      "id": "321244",
+      "original": "I'd be happy to!",
+      "traduccion": "¡Con mucho gusto!"
+    },
+    {
+      "linea": 3388,
+      "columna": "string",
+      "id": "321245",
+      "original": "I-impossible, eeek!",
+      "traduccion": "¡I-Imposible! ¡Ay!"
+    },
+    {
+      "linea": 3389,
+      "columna": "string",
+      "id": "321246",
+      "original": "That's club property!",
+      "traduccion": "¡Eso es del club!"
+    },
+    {
+      "linea": 3390,
+      "columna": "string",
+      "id": "321247",
+      "original": "But there's saliva on it...",
+      "traduccion": "Pero está lleno de saliva..."
+    },
+    {
+      "linea": 3391,
+      "columna": "string",
+      "id": "321248",
+      "original": "Ah. Yes. Go ahead. Urgh, ahh...",
+      "traduccion": "Ah. Sí. Adelante. Uf, aaah..."
+    },
+    {
+      "linea": 3392,
+      "columna": "string",
+      "id": "321249",
+      "original": "There's a demon!",
+      "traduccion": "¡Hay un demonio!"
+    },
+    {
+      "linea": 3393,
+      "columna": "string",
+      "id": "321250",
+      "original": "Are you sure? I'll take it, then.",
+      "traduccion": "¿De verdad? Entonces me lo llevo."
+    },
+    {
+      "linea": 3394,
+      "columna": "string",
+      "id": "321251",
+      "original": "Ahhh...",
+      "traduccion": "Aaah..."
+    },
+    {
+      "linea": 3395,
+      "columna": "string",
+      "id": "321252",
+      "original": "Oh, that one...",
+      "traduccion": "Ah, esa..."
+    },
+    {
+      "linea": 3396,
+      "columna": "string",
+      "id": "321253",
+      "original": "Um... Th-this isn't my fault.",
+      "traduccion": "Eh... E-Esto no es culpa mía."
+    },
+    {
+      "linea": 3397,
+      "columna": "string",
+      "id": "321254",
+      "original": "Yukika, Kane, we won!",
+      "traduccion": "¡Yukika, Kane, ganamos!"
+    },
+    {
+      "linea": 3398,
+      "columna": "string",
+      "id": "321255",
+      "original": "I-I'm still not...",
+      "traduccion": "T-Todavía no estoy..."
+    },
+    {
+      "linea": 3399,
+      "columna": "string",
+      "id": "321256",
+      "original": "Not the dojo! Anywhere but there!",
+      "traduccion": "¡Al dojo, no! ¡A cualquier otro lugar!"
+    },
+    {
+      "linea": 3400,
+      "columna": "string",
+      "id": "321257",
+      "original": "I can leave early!?",
+      "traduccion": "¡¿Puedo irme antes?!"
+    },
+    {
+      "linea": 3401,
+      "columna": "string",
+      "id": "321258",
+      "original": "Go? Shin? I-I dunno about Zan...",
+      "traduccion": "¿Go? ¿Shin? N-No sé lo de Zan..."
+    },
+    {
+      "linea": 3402,
+      "columna": "string",
+      "id": "321259",
+      "original": "Ahh...",
+      "traduccion": "Aaah..."
+    },
+    {
+      "linea": 3403,
+      "columna": "string",
+      "id": "321260",
+      "original": "Eep!",
+      "traduccion": "¡Ay!"
+    },
+    {
+      "linea": 3404,
+      "columna": "string",
+      "id": "321261",
+      "original": "I'm still alive!?",
+      "traduccion": "¡¿Sigo con vida?!"
+    },
+    {
+      "linea": 3405,
+      "columna": "string",
+      "id": "321262",
+      "original": "Thought that would help!",
+      "traduccion": "¡Pensé que eso ayudaría!"
+    },
+    {
+      "linea": 3406,
+      "columna": "string",
+      "id": "321263",
+      "original": "Yeowch, I'm awake!",
+      "traduccion": "¡Ay, ya estoy despierta!"
+    },
+    {
+      "linea": 3407,
+      "columna": "string",
+      "id": "321264",
+      "original": "That hand... Um, never mind...",
+      "traduccion": "Esa combinación... Eh, da igual..."
+    },
+    {
+      "linea": 3408,
+      "columna": "string",
+      "id": "321265",
+      "original": "I'm sorry.",
+      "traduccion": "Perdón."
+    },
+    {
+      "linea": 3409,
+      "columna": "string",
+      "id": "321266",
+      "original": "Is it all right if I just mope around?",
+      "traduccion": "¿Está bien si solo me quedo aquí lamentándome?"
+    },
+    {
+      "linea": 3411,
+      "columna": "string",
+      "id": "321268",
+      "original": "That's far enough...",
+      "traduccion": "Hasta aquí llegaste..."
+    },
+    {
+      "linea": 3412,
+      "columna": "string",
+      "id": "321269",
+      "original": "Just kidding around.",
+      "traduccion": "Solo estaba bromeando."
+    },
+    {
+      "linea": 3413,
+      "columna": "string",
+      "id": "321270",
+      "original": "Body!",
+      "traduccion": "¡Al cuerpo!"
+    },
+    {
+      "linea": 3414,
+      "columna": "string",
+      "id": "321271",
+      "original": "Moan! Writhe! Struggle!",
+      "traduccion": "¡Gime! ¡Retuércete! ¡Forcejea!"
+    },
+    {
+      "linea": 3415,
+      "columna": "string",
+      "id": "321272",
+      "original": "You put a scar on my face...!",
+      "traduccion": "¡Me dejaste una cicatriz en la cara...!"
+    },
+    {
+      "linea": 3416,
+      "columna": "string",
+      "id": "321273",
+      "original": "N-not bad!",
+      "traduccion": "¡N-Nada mal!"
+    },
+    {
+      "linea": 3418,
+      "columna": "string",
+      "id": "321275",
+      "original": "You're full of hot air, Himuro!",
+      "traduccion": "¡Puro cuento, Himuro!"
+    },
+    {
+      "linea": 3419,
+      "columna": "string",
+      "id": "321276",
+      "original": "This is fun!",
+      "traduccion": "¡Qué divertido!"
+    },
+    {
+      "linea": 3420,
+      "columna": "string",
+      "id": "321277",
+      "original": "Right!?",
+      "traduccion": "¡¿Verdad?!"
+    },
+    {
+      "linea": 3421,
+      "columna": "string",
+      "id": "321278",
+      "original": "Can I enjoy this?",
+      "traduccion": "¿Puedo disfrutar de esto?"
+    },
+    {
+      "linea": 3422,
+      "columna": "string",
+      "id": "321279",
+      "original": "Hehe. Here's the finished version.",
+      "traduccion": "Je, je. Aquí está la versión final."
+    },
+    {
+      "linea": 3423,
+      "columna": "string",
+      "id": "321280",
+      "original": "Hehe. It's ready...",
+      "traduccion": "Je, je. Ya está listo..."
+    },
+    {
+      "linea": 3424,
+      "columna": "string",
+      "id": "321281",
+      "original": "It's time to think about how rational it is to stay as a trio.",
+      "traduccion": "Es hora de pensar si tiene sentido que sigamos siendo un trío."
+    },
+    {
+      "linea": 3425,
+      "columna": "string",
+      "id": "321282",
+      "original": "Hehe. Hehehe.",
+      "traduccion": "Je, je. Je, je, je."
+    },
+    {
+      "linea": 3426,
+      "columna": "string",
+      "id": "321283",
+      "original": "Gel-gel-gottem!",
+      "traduccion": "¡L-L-Los tengo!"
+    },
+    {
+      "linea": 3427,
+      "columna": "string",
+      "id": "321284",
+      "original": "This is ticking me off.",
+      "traduccion": "Esto me está sacando de quicio."
+    },
+    {
+      "linea": 3428,
+      "columna": "string",
+      "id": "321285",
+      "original": "It happens.",
+      "traduccion": "Suele pasar."
+    },
+    {
+      "linea": 3429,
+      "columna": "string",
+      "id": "321286",
+      "original": "I'm looking forward to the next time.",
+      "traduccion": "Ya quiero que llegue la próxima vez."
+    },
+    {
+      "linea": 3430,
+      "columna": "string",
+      "id": "321287",
+      "original": "Rrgh... Then...",
+      "traduccion": "Grr... Entonces..."
+    },
+    {
+      "linea": 3431,
+      "columna": "string",
+      "id": "321288",
+      "original": "We think alike.",
+      "traduccion": "Pensamos igual."
+    },
+    {
+      "linea": 3432,
+      "columna": "string",
+      "id": "321289",
+      "original": "I want some weak coffee, Kaede.",
+      "traduccion": "Quiero un café suave, Kaede."
+    },
+    {
+      "linea": 3433,
+      "columna": "string",
+      "id": "321290",
+      "original": "That's bad! Really bad!",
+      "traduccion": "¡Esto va mal! ¡Muy mal!"
+    },
+    {
+      "linea": 3434,
+      "columna": "string",
+      "id": "321291",
+      "original": "Oh.",
+      "traduccion": "Ah."
+    },
+    {
+      "linea": 3435,
+      "columna": "string",
+      "id": "321292",
+      "original": "I was thinking the same thing.",
+      "traduccion": "Estaba pensando lo mismo."
+    }
+  ]
+}

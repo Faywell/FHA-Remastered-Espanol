@@ -1,0 +1,182 @@
+{
+  "sha256_origen": "6f161722d8d1d59f6682194b666dcd559982a3d57cb694d528473b8f1160d701",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6ljqauv19mc5ugu9rkagrebhv8.epk",
+  "entradas": [
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "5768",
+      "original": "\"If Sakura is going, I think you would have a better time without me.\"[lr]",
+      "traduccion": "\"Si va Sakura, creo que lo pasarían mejor sin mí.\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "5769",
+      "original": "\"Yeah... But I wouldn't be able to appreciate your swimsuit.\"[lr]",
+      "traduccion": "\"Sí... Pero entonces no podría apreciar tu traje de baño.\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "5770",
+      "original": "Too bad.[lr]",
+      "traduccion": "Qué lástima.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "5771",
+      "original": "[chgfg time=300 storage=ライダー私服03a(中) textoff=0]I won't be able to persuade Rider.[lr]",
+      "traduccion": "[chgfg time=300 storage=ライダー私服03a(中) textoff=0]No voy a convencer a Rider.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "5772",
+      "original": "[chgfg time=300 storage=ライダー私服03b(中) textoff=0]Seeing my dejection, Rider sips her tea and chuckles.",
+      "traduccion": "[chgfg time=300 storage=ライダー私服03b(中) textoff=0]Al verme desanimado, Rider da un sorbo al té y se ríe por lo bajo."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "5773",
+      "original": "\"Don't be sad, Shirou.[lr]",
+      "traduccion": "\"No estés triste, Shirou.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "5774",
+      "original": "We may encounter each other at the pool by chance, if you're lucky.\"[lr]",
+      "traduccion": "Con un poco de suerte, podríamos encontrarnos por casualidad en la piscina.\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "5775",
+      "original": "\"I'll keep my hopes up, then...\"[lr]",
+      "traduccion": "\"Entonces no perderé la esperanza...\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "5776",
+      "original": "If I don't lose hope, I might get to see Rider in her swimsuit someplace, someday.[lr]",
+      "traduccion": "Si no pierdo la esperanza, algún día y en algún sitio podría ver a Rider en traje de baño.[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "5777",
+      "original": "I bet she strikes a hell of a figure.",
+      "traduccion": "Apuesto a que llamaría muchísimo la atención."
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "5778",
+      "original": "...Hold on.[lr]",
+      "traduccion": "...Un momento.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "5779",
+      "original": "I just tried to imagine it, and realized a major problem.",
+      "traduccion": "Acabo de imaginármelo y me di cuenta de un problema importante."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "5780",
+      "original": "\"Rider, wait.\"[lr]",
+      "traduccion": "\"Rider, espera.\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "5781",
+      "original": "\"What is it, Shirou?\"[lr]",
+      "traduccion": "\"¿Qué pasa, Shirou?\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "5782",
+      "original": "\"What do you do with your glasses when you're at the pool?\"",
+      "traduccion": "\"¿Qué haces con las gafas en la piscina?\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "5783",
+      "original": "[chgfg time=300 storage=ライダー私服01b(中) textoff=0]She can't keep them on all the time while swimming, but she has those Mystic Eyes.[lr]",
+      "traduccion": "[chgfg time=300 storage=ライダー私服01b(中) textoff=0]No puede llevarlas todo el tiempo cuando nada, pero tiene esos Mystic Eyes.[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "5784",
+      "original": "They're supposed to be a special class of eyes that even she can't control whenever she takes the glasses off[line len=2]",
+      "traduccion": "Se supone que sus ojos son de una clase especial que ni ella puede controlar cuando se quita las gafas[line len=2]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "5785",
+      "original": "Wait, does she wear a blindfold with the swimsuit?[lr]",
+      "traduccion": "Un momento, ¿se pone una venda con el traje de baño?[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "5786",
+      "original": "She already stands out in her usual Servant outfit, and the blindfold just ups the sexiness. That sounds way too dangerous with a swimsuit!",
+      "traduccion": "Su ropa habitual de Servant ya llama la atención, y la venda la hace todavía más atractiva. ¡Con un traje de baño sería demasiado peligroso!"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "5787",
+      "original": "Rider laughs.[lr]",
+      "traduccion": "Rider se ríe.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "5788",
+      "original": "\"Who knows?\"[lr]",
+      "traduccion": "\"¿Quién sabe?\"[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "5789",
+      "original": "\"Rider! It's an important question!\"",
+      "traduccion": "\"¡Rider! ¡Es una pregunta importante!\""
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "5790",
+      "original": "\"Rin said that women with many secrets are more beautiful, so I will take a page from her.\"[lr]",
+      "traduccion": "\"Rin dijo que las mujeres con muchos secretos son más hermosas, así que seguiré su ejemplo.\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "5791",
+      "original": "\"Wait, what!? N-now I'm [font italic=true]really[font italic=false] curious!\"",
+      "traduccion": "\"¡¿Cómo?! ¡A-ahora sí que tengo [font italic=true]mucha[font italic=false] curiosidad!\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "905733",
+      "original": "\"Do you know of the pool in Shinto?\"[r]",
+      "traduccion": "\"¿Conoces la piscina de Shinto?\"[r]"
+    }
+  ]
+}

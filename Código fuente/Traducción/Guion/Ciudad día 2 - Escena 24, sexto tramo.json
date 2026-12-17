@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "12957adb3a3a990e15f491e5ed7598c55d04dc5bf2ae03b5a2f0dc21be1d6b93",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0e48k71fsdomgcpo2k9299ump3.epk",
+  "entradas": [
+    {
+      "linea": 273,
+      "columna": "text",
+      "id": "14981",
+      "original": "I haven't been bargaining with you from the start!\"",
+      "traduccion": "¡Si ni siquiera he estado negociando contigo!\""
+    },
+    {
+      "linea": 274,
+      "columna": "text",
+      "id": "14982",
+      "original": "Tohsaka shouts hysterically.[lr]",
+      "traduccion": "Tohsaka grita fuera de sí.[lr]"
+    },
+    {
+      "linea": 275,
+      "columna": "text",
+      "id": "14983",
+      "original": "...This is definitely not good. We need to call for help as soon as possible.[lr]",
+      "traduccion": "...Esto definitivamente no va bien. Tenemos que pedir ayuda cuanto antes.[lr]"
+    },
+    {
+      "linea": 276,
+      "columna": "text",
+      "id": "14984",
+      "original": "Not to get out of this box, but to get away from this wand.",
+      "traduccion": "Más que salir de este cofre, tenemos que alejarnos de la varita."
+    },
+    {
+      "linea": 277,
+      "columna": "text",
+      "id": "14985",
+      "original": "\"Oh, by the way, what kind of personality type do you like?[lr]",
+      "traduccion": "\"Ah, por cierto, ¿qué tipo de personalidad te gusta?[lr]"
+    },
+    {
+      "linea": 278,
+      "columna": "text",
+      "id": "14986",
+      "original": "A small-animal type full of wildness, a slightly mature fairy type,[lr]",
+      "traduccion": "¿Un animalito muy salvaje, un hada más bien adulta,[lr]"
+    },
+    {
+      "linea": 279,
+      "columna": "text",
+      "id": "14987",
+      "original": "a classy spirit type who guides young girls, [cacheimage storage=カレイドステッキ(あおり)][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=カレイドステッキ(あおり) last=カレイドステッキ(マイルド)03][move textoff=0 time=250 path=(264,-62,255)(264,20,255) storage=カレイドステッキ(あおり) accel=-2 spline=0][se volume=60 storage=se170.wav]a giant transforming fusion robot type,[lr]",
+      "traduccion": "un espíritu refinado que guía a las jovencitas, [cacheimage storage=カレイドステッキ(あおり)][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=カレイドステッキ(あおり) last=カレイドステッキ(マイルド)03][move textoff=0 time=250 path=(264,-62,255)(264,20,255) storage=カレイドステッキ(あおり) accel=-2 spline=0][se volume=60 storage=se170.wav]o un robot gigante que se transforma y se fusiona?[lr]"
+    },
+    {
+      "linea": 280,
+      "columna": "text",
+      "id": "14988",
+      "original": "and so on and so forth. Shall I meet your various needs?\"",
+      "traduccion": "Hay muchas opciones. ¿Quieres que me adapte a lo que necesites?\""
+    },
+    {
+      "linea": 281,
+      "columna": "text",
+      "id": "14989",
+      "original": "\"...I'm fine with the way things are right now.\"[lr]",
+      "traduccion": "\"...A mí me parece bien como estamos.\"[lr]"
+    },
+    {
+      "linea": 282,
+      "columna": "text",
+      "id": "14990",
+      "original": "Since it's bothersome.[lr]",
+      "traduccion": "Menos complicaciones.[lr]"
+    },
+    {
+      "linea": 283,
+      "columna": "text",
+      "id": "14991",
+      "original": "You're a silly enough mascot type even without having to create some weird character.",
+      "traduccion": "Ya eres una mascota bastante ridícula sin tener que inventar otro personaje raro."
+    },
+    {
+      "linea": 284,
+      "columna": "text",
+      "id": "14992",
+      "original": "\"Oh my.\"[lr]",
+      "traduccion": "\"Vaya.\"[lr]"
+    },
+    {
+      "linea": 285,
+      "columna": "text",
+      "id": "14993",
+      "original": "...It must've sounded like a compliment, as Magical Ruby sounds happy.[lr]",
+      "traduccion": "...Debe de habérselo tomado como un halago, porque Magical Ruby suena contenta.[lr]"
+    },
+    {
+      "linea": 286,
+      "columna": "text",
+      "id": "14994",
+      "original": "I'll repeat this persistently, but just her voice is adorable without a doubt.",
+      "traduccion": "Voy a insistir en ello: su voz, por sí sola, es adorable sin duda."
+    },
+    {
+      "linea": 287,
+      "columna": "text",
+      "id": "14995",
+      "original": "\"C'mon, Rin, Shirou is saying so too![lr]",
+      "traduccion": "\"¡Vamos, Rin! ¡Shirou dice lo mismo![lr]"
+    },
+    {
+      "linea": 288,
+      "columna": "text",
+      "id": "14996",
+      "original": "Why don't you just make a contract with me without worrying about anything?[lr]",
+      "traduccion": "¿Por qué no haces un contrato conmigo sin preocuparte por nada?[lr]"
+    },
+    {
+      "linea": 289,
+      "columna": "text",
+      "id": "14997",
+      "original": "You'll easily be able to pry open the box that old geezer... [cacheimage storage=カレイドステッキ(マイルド)03][wvl canskip=0 time=500][wm canskip=0][chgfg textoff=0 time=300 storage=カレイドステッキ(マイルド)03]Ahem, I mean, [cacheimage storage=カレイドステッキ(マイルド)04][wvl][chgfg textoff=0 time=300 storage=カレイドステッキ(マイルド)04]Zelretch made.\"",
+      "traduccion": "Podrás abrir en un momento el cofre que hizo ese viejo decrépito... [cacheimage storage=カレイドステッキ(マイルド)03][wvl canskip=0 time=500][wm canskip=0][chgfg textoff=0 time=300 storage=カレイドステッキ(マイルド)03]Ejem, quiero decir, [cacheimage storage=カレイドステッキ(マイルド)04][wvl][chgfg textoff=0 time=300 storage=カレイドステッキ(マイルド)04]Zelretch.\""
+    },
+    {
+      "linea": 290,
+      "columna": "text",
+      "id": "14998",
+      "original": "\"Ahaha, I'd rather die.[lr]",
+      "traduccion": "\"Ja, ja, ja. Prefiero morirme.[lr]"
+    },
+    {
+      "linea": 291,
+      "columna": "text",
+      "id": "14999",
+      "original": "If you want to form a contract that badly, why don't you make one with your beloved Shirou who's been talking to you in such a friendly manner?\"[lr]",
+      "traduccion": "Si tanto quieres hacer un contrato, ¿por qué no lo haces con tu querido Shirou? Mira qué amable te está hablando.\"[lr]"
+    },
+    {
+      "linea": 292,
+      "columna": "text",
+      "id": "15000",
+      "original": "\"I would love to, but I am a Mystic Code limited to women. I have already taken your blood and registered you as a Master, [cacheimage storage=カレイドステッキ(マイルド)04][wvl][chgfg textoff=0 time=300 storage=カレイドステッキ(マイルド)04]so you know, you'd really be rescuing me[line len=2]\"",
+      "traduccion": "\"Me encantaría, pero soy un Mystic Code de uso exclusivo para mujeres. Ya tomé tu sangre y te registré como Master, [cacheimage storage=カレイドステッキ(マイルド)04][wvl][chgfg textoff=0 time=300 storage=カレイドステッキ(マイルド)04]así que, ya sabes, me estarías rescatando[line len=2]\""
+    },
+    {
+      "linea": 293,
+      "columna": "text",
+      "id": "15001",
+      "original": "\"Shut up. We're the ones that want to be rescued.[lr]",
+      "traduccion": "\"Cállate. Somos nosotros los que queremos que nos rescaten.[lr]"
+    },
+    {
+      "linea": 294,
+      "columna": "text",
+      "id": "15002",
+      "original": "Ugh, I'm already at my breaking point...!\"[lr]",
+      "traduccion": "Uf, ¡ya estoy al límite...!\"[lr]"
+    },
+    {
+      "linea": 295,
+      "columna": "text",
+      "id": "15003",
+      "original": "\"Oh, that is right.[lr]",
+      "traduccion": "\"Ah, es verdad.[lr]"
+    },
+    {
+      "linea": 296,
+      "columna": "text",
+      "id": "15004",
+      "original": "You will wet yourself if you aren't honest.\"[lr]",
+      "traduccion": "Te vas a hacer pis encima si no eres sincera.\"[lr]"
+    },
+    {
+      "linea": 297,
+      "columna": "text",
+      "id": "15005",
+      "original": "In an instant.[lr]",
+      "traduccion": "En un instante.[lr]"
+    },
+    {
+      "linea": 298,
+      "columna": "text",
+      "id": "15006",
+      "original": "The temperature inside the box switches to below zero.",
+      "traduccion": "La temperatura dentro del cofre cae bajo cero."
+    },
+    {
+      "linea": 300,
+      "columna": "text",
+      "id": "15008",
+      "original": "\"A little 'accident,' if you will?[lr]",
+      "traduccion": "\"Digamos que vas a tener un pequeño 'accidente', ¿sí?[lr]"
+    },
+    {
+      "linea": 301,
+      "columna": "text",
+      "id": "15009",
+      "original": "It is natural for a human body and an unavoidable system. [cacheimage storage=カレイドステッキ(マイルド)01a][wvl][chgfg lv2off=1 textoff=0 time=300 storage=カレイドステッキ(マイルド)01a]But it can't be helped. If you count from before you were waiting for Shirou, you'll have been holding it for four hours already.\"",
+      "traduccion": "Es un mecanismo natural e inevitable del cuerpo humano. [cacheimage storage=カレイドステッキ(マイルド)01a][wvl][chgfg lv2off=1 textoff=0 time=300 storage=カレイドステッキ(マイルド)01a]Pero es lo que hay. Si contamos desde antes de que esperaras a Shirou, ya llevas cuatro horas aguantándote.\""
+    },
+    {
+      "linea": 302,
+      "columna": "text",
+      "id": "15010",
+      "original": "\"[line len=12]Oh. Oh, oh, oh...\"[lr]",
+      "traduccion": "\"[line len=12]Ah. Ah, ah, ah...\"[lr]"
+    },
+    {
+      "linea": 303,
+      "columna": "text",
+      "id": "15011",
+      "original": "Tohsaka shakes.[lr]",
+      "traduccion": "Tohsaka tiembla.[lr]"
+    },
+    {
+      "linea": 304,
+      "columna": "text",
+      "id": "15012",
+      "original": "And she'll act violently. She'll act extremely violently in a second.",
+      "traduccion": "Y va a ponerse violenta. Dentro de un segundo va a ponerse muy violenta."
+    },
+    {
+      "linea": 305,
+      "columna": "text",
+      "id": "15013",
+      "original": "I bet...[lr]",
+      "traduccion": "Seguro que...[lr]"
+    },
+    {
+      "linea": 306,
+      "columna": "text",
+      "id": "15014",
+      "original": "\"Eheheheheheheh![lr]",
+      "traduccion": "\"¡Je, je, je, je, je, je![lr]"
+    },
+    {
+      "linea": 307,
+      "columna": "text",
+      "id": "15015",
+      "original": "Yes, that's right, that's the punchline anyway, it's my fault for drinking tea before sorting through the things, I'm the one who has descended from the proper Tohsakas...!\"[lr]",
+      "traduccion": "Sí, exacto. En eso acaba el chiste. La culpa es mía por haber tomado té antes de ponerme a ordenar. ¡Soy yo quien ha deshonrado a la respetable familia Tohsaka...!\"[lr]"
+    },
+    {
+      "linea": 308,
+      "columna": "text",
+      "id": "15016",
+      "original": "Or like...",
+      "traduccion": "O algo como..."
+    },
+    {
+      "linea": 309,
+      "columna": "text",
+      "id": "15017",
+      "original": "\"But I can't die alone![lr]",
+      "traduccion": "\"¡Pero no pienso morir sola![lr]"
+    },
+    {
+      "linea": 310,
+      "columna": "text",
+      "id": "15018",
+      "original": "No, in fact, goodbye humanity! If that happens, I'll destroy you along with the rest of the world...![lr]",
+      "traduccion": "¡Es más, adiós, humanidad! ¡Si eso pasa, te destruiré junto con el resto del mundo...![lr]"
+    },
+    {
+      "linea": 311,
+      "columna": "text",
+      "id": "15019",
+      "original": "Yes, so for that reason, you should clench your teeth, Emiya...!\"[lr]",
+      "traduccion": "¡Sí, así que aprieta los dientes, Emiya...!\"[lr]"
+    },
+    {
+      "linea": 312,
+      "columna": "text",
+      "id": "15020",
+      "original": "Or something like that. It's not hard to imagine.",
+      "traduccion": "Algo así. No cuesta imaginárselo."
+    },
+    {
+      "linea": 313,
+      "columna": "text",
+      "id": "15021",
+      "original": "Tohsaka awkwardly looks ashamed.[lr]",
+      "traduccion": "Tohsaka baja la mirada, incómoda y avergonzada.[lr]"
+    },
+    {
+      "linea": 314,
+      "columna": "text",
+      "id": "15022",
+      "original": "I can painfully understand how she feels, and I'm the one who should feel ashamed.[lr]",
+      "traduccion": "Entiendo muy bien cómo se siente, y soy yo quien debería sentir vergüenza.[lr]"
+    },
+    {
+      "linea": 315,
+      "columna": "text",
+      "id": "15023",
+      "original": "...At this time. If I was more carefree and outgoing, then I could ignore it like it was nothing.",
+      "traduccion": "...En un momento así, si fuera más despreocupado y desenvuelto, podría hacer como si no pasara nada."
+    },
+    {
+      "linea": 316,
+      "columna": "text",
+      "id": "15024",
+      "original": "\"...Sorry, Tohsaka. I wasn't being considerate.\"[lr]",
+      "traduccion": "\"...Perdón, Tohsaka. No fui considerado.\"[lr]"
+    },
+    {
+      "linea": 317,
+      "columna": "text",
+      "id": "15025",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "\"...¿Eh?\"[lr]"
+    },
+    {
+      "linea": 318,
+      "columna": "text",
+      "id": "15026",
+      "original": "I try to sound as earnest as possible. If I act embarrassed here, then Tohsaka will be even more embarrassed.",
+      "traduccion": "Procuro sonar lo más sincero posible. Si me muestro avergonzado, Tohsaka se avergonzará todavía más."
+    },
+    {
+      "linea": 319,
+      "columna": "text",
+      "id": "15027",
+      "original": "\"I was only thinking about the time.[lr]",
+      "traduccion": "\"Solo estaba pensando en la hora.[lr]"
+    },
+    {
+      "linea": 320,
+      "columna": "text",
+      "id": "15028",
+      "original": "...No, let's quit talking about this topic and just think about getting out right now. Just watch. I'll get us out of this box in no time.\"[lr]",
+      "traduccion": "...En fin, dejemos este tema y pensemos en cómo salir de aquí ahora mismo. Ya verás. Nos sacaré de este cofre en un instante.\"[lr]"
+    },
+    {
+      "linea": 321,
+      "columna": "text",
+      "id": "15029",
+      "original": "That was the best that I could do.[lr]",
+      "traduccion": "Fue lo mejor que se me ocurrió.[lr]"
+    },
+    {
+      "linea": 322,
+      "columna": "text",
+      "id": "15030",
+      "original": "I can't help but be aware of it, but it's way better than awkwardly trying to laugh it off.",
+      "traduccion": "No puedo evitar tenerlo presente, pero esto es mucho mejor que intentar quitarle importancia con una risa incómoda."
+    },
+    {
+      "linea": 323,
+      "columna": "text",
+      "id": "15031",
+      "original": "\"Y-Yeah... You're...right.[lr]",
+      "traduccion": "\"S-Sí... Tienes... razón.[lr]"
+    },
+    {
+      "linea": 324,
+      "columna": "text",
+      "id": "15032",
+      "original": "I was also worrying about it too much.\"[lr]",
+      "traduccion": "Yo también me estaba preocupando demasiado.\"[lr]"
+    },
+    {
+      "linea": 325,
+      "columna": "text",
+      "id": "15033",
+      "original": "\"Haha. I'm thick-headed, that much is true.\"[lr]",
+      "traduccion": "\"Ja, ja. Soy lento para entender, eso sí es verdad.\"[lr]"
+    }
+  ]
+}

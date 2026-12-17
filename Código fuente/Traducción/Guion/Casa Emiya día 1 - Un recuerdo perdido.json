@@ -1,0 +1,154 @@
+{
+  "sha256_origen": "7a2ba529737fc407f2cf3cb04bc8a3208259da40eeb7b43fc53b740ee971e71f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5791hei8asoqjh7mn6u77fblet.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "2624",
+      "original": "I walk to the shed for some reason, even though I have nothing to do there.[lr]",
+      "traduccion": "Por alguna razón, voy al cobertizo aunque no tengo nada que hacer allí.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "2625",
+      "original": "\"...Huh? Did I forget something in here...?\"[lr]",
+      "traduccion": "\"...¿Eh? ¿Olvidé algo aquí...?\"[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "2626",
+      "original": "I don't remember leaving any stuff in the shed, but I'll check just in case.",
+      "traduccion": "No recuerdo haber dejado nada en el cobertizo, pero voy a revisar por si acaso."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "2627",
+      "original": "\"...Wait, what was I doing?\"[lr]",
+      "traduccion": "\"...Espera, ¿qué estaba haciendo?\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "2628",
+      "original": "After tidying up some shelves, I finally remember my original purpose for coming here.[lr]",
+      "traduccion": "Después de ordenar unos estantes, por fin recuerdo para qué vine en un principio.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "2629",
+      "original": "The shed is filled with junk, but not really forgotten items.[lr]",
+      "traduccion": "El cobertizo está lleno de trastos, pero en realidad no hay nada que me haya olvidado aquí.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "2630",
+      "original": "Though to begin with, if you're not sure what you have forgotten, you might never find it again.",
+      "traduccion": "Aunque, si ni siquiera sabes qué olvidaste, quizá no vuelvas a encontrarlo jamás."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "2631",
+      "original": "\"I just have a feeling, though... I must've left something [wvl][shock vmax=20 hmax=20 time=600 count=-3]in here.\"[lr]",
+      "traduccion": "\"Es solo una sensación... Debí de dejar algo [wvl][shock vmax=20 hmax=20 time=600 count=-3]aquí dentro\".[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "2632",
+      "original": "I flick myself in the forehead.[lr]",
+      "traduccion": "Me doy un golpecito con el dedo en la frente.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "2633",
+      "original": "The physical shock doesn't shake any forgotten memories loose, leaving only pain.",
+      "traduccion": "El golpe no me trae ningún recuerdo perdido. Solo me deja dolor."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "2634",
+      "original": "\"Ow...\"[lr]",
+      "traduccion": "\"Ay...\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "2635",
+      "original": "Did I bump my head while I was asleep?[lr]",
+      "traduccion": "¿Me habré golpeado la cabeza mientras dormía?[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "2636",
+      "original": "I feel a sharp pain where I lightly tapped my forehead.[lr]",
+      "traduccion": "Me da una punzada justo donde me toqué la frente.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "2637",
+      "original": "It evokes an awful image of being drilled through the head by an arrow.",
+      "traduccion": "Me viene la imagen espantosa de una flecha atravesándome la cabeza."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "2638",
+      "original": "\"If I still haven't found it, then I must not have left it in the shed.[lr]",
+      "traduccion": "\"Si todavía no lo encontré, será que no lo dejé en el cobertizo.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "2639",
+      "original": "...This place is for fixing broken things, so I wouldn't have left anything valuable here.\"[lr]",
+      "traduccion": "...Este lugar es para arreglar cosas rotas. No dejaría aquí nada valioso\".[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "2640",
+      "original": "Convinced, I leave the shed behind.[playstop time=3000 nowait=true][lr]",
+      "traduccion": "Convencido, salgo del cobertizo.[playstop time=3000 nowait=true][lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "2641",
+      "original": "\"...?\"[lr]",
+      "traduccion": "\"...¿?\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "2642",
+      "original": "Upon leaving, I feel a brief flash of uneasiness...[lr]",
+      "traduccion": "Al salir me asalta una inquietud pasajera...[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "2643",
+      "original": "...not toward the shed, but toward my own offhanded remark.",
+      "traduccion": "...por el comentario que acabo de soltar sin pensar, más que por el cobertizo."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "902624",
+      "original": "I walk to the shed for some reason, even though I have nothing to do there.[r]",
+      "traduccion": "Por alguna razón, voy al cobertizo aunque no tengo nada que hacer allí.[r]"
+    }
+  ]
+}

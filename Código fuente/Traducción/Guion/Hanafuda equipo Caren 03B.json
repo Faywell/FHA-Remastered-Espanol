@@ -1,0 +1,315 @@
+{
+  "sha256_origen": "39742e7a9cd38b08918c05c228b07eb9ce7631e221c79ca9ec6999622e7e6e01",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/067tpscq984p7bo0k3dllg93v2.epk",
+  "entradas": [
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "41750",
+      "original": "\"Now, Lancer, Archer...[lr]",
+      "traduccion": "\"Ahora, Lancer, Archer...[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "41751",
+      "original": "There's no need to hold back. Destroy them utterly.\"[nolr]",
+      "traduccion": "No hace falta que se contengan. Háganlos pedazos.\"[nolr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "41752",
+      "original": "\"If it isn't the exorcist from the church.[lr]",
+      "traduccion": "\"Mira nada más. La exorcista de la iglesia.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "41753",
+      "original": "...I don't recall inviting you.\"",
+      "traduccion": "...No recuerdo haberte invitado.\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "41754",
+      "original": "\"I believe a wraith like you, who drains the Luck of everyone merely in her presence, is well-suited to be shut away in an underground church.\"",
+      "traduccion": "\"Creo que un espectro como tú, que con solo estar presente les quita la suerte a todos, estaría mejor encerrado en una iglesia subterránea.\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "41755",
+      "original": "\"Oh, don't be like that, Caster.[lr]",
+      "traduccion": "\"Ay, no seas así, Caster.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "41756",
+      "original": "That makes her sound positively adorable. I wouldn't call her a wraith. She's more like a li[line len=2]\"",
+      "traduccion": "Dicho así parece hasta adorable. Eso de espectro no le queda. Es más bien una li[line len=2]\""
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "41757",
+      "original": "\"...How unfortunate.[lr]",
+      "traduccion": "\"...Qué pena.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "41758",
+      "original": "You've gone soft, Caster.\"",
+      "traduccion": "Te has ablandado, Caster.\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "41759",
+      "original": "\"I can't believe you're being tempted by the happiness dangling in front of you, when there's an onsen that can grant your wish so close by.[lr]",
+      "traduccion": "\"Me cuesta creer que te dejes tentar por la felicidad que tienes delante cuando hay un onsen tan cerca que puede concederte un deseo.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "41760",
+      "original": "It's a stain on your name as a witch.\"",
+      "traduccion": "Es una mancha para tu reputación de bruja.\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "41761",
+      "original": "\"...Hmph. I suppose I wasn't clear enough the first time.\"",
+      "traduccion": "\"...Hum. Parece que no fui lo bastante clara la primera vez.\""
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "41762",
+      "original": "\"Listen, little girl. I've [hfwww layer=0]graduated from all that. You loners are free to wage that awful war amongst yourselves.\"",
+      "traduccion": "\"Escucha, niñita. [hfwww layer=0]Ya estoy de vuelta de todo eso. Ustedes, los que no tienen a nadie, pueden seguir con esa guerra espantosa.\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "41763",
+      "original": "\"Besides, I no longer have anything to wish for. [hfpop layer=0]Magecraft, war...I don't need them anymore.\"",
+      "traduccion": "\"Además, ya no tengo ningún deseo que pedir. [hfpop layer=0]La magia, la guerra... Ya no las necesito.\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "41764",
+      "original": "\"What a surprise.[lr]",
+      "traduccion": "\"Qué sorpresa.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "41765",
+      "original": "Kuzuki, does your Servant truly not use magecraft for personal gain anymore?\"",
+      "traduccion": "Kuzuki, ¿de verdad su Servant ya no practica la magia en beneficio propio?\""
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "41766",
+      "original": "\"Apparently. I haven't forbidden her from doing so, but I won't object if that's what Caster has decided for herself.\"",
+      "traduccion": "\"Por lo visto. No se lo he prohibido, pero si es lo que Caster decidió, no tengo objeciones.\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "41767",
+      "original": "\"I see.[lr]",
+      "traduccion": "\"Ya veo.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "41768",
+      "original": "[playstop time=2000 nowait=1]...Then I take it you still haven't told Kuzuki, Caster.\"",
+      "traduccion": "[playstop time=2000 nowait=1]...Entonces supongo que todavía no se lo has contado a Kuzuki, Caster.\""
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "41769",
+      "original": "\"Wha...![lr]",
+      "traduccion": "\"¿Q-qué...?[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "41770",
+      "original": "T-told him about what?\"",
+      "traduccion": "¿Q-qué cosa no le he contado?\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "41771",
+      "original": "\"Your credit card.[lr]",
+      "traduccion": "\"Tu tarjeta de crédito.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "41772",
+      "original": "Is completely.[lr]",
+      "traduccion": "Está completamente.[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "41773",
+      "original": "Maxed out.\"",
+      "traduccion": "Al límite.\""
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "41774",
+      "original": "\"W-w-w-what...!?\"",
+      "traduccion": "\"¿¡Q-q-q-qué...!?\""
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "41775",
+      "original": "\"How did you know about that[se storage=se251.wav]!?\"",
+      "traduccion": "\"¿¡Cómo te enteraste de eso[se storage=se251.wav]!?\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "41776",
+      "original": "\"Well, my company owns the stores you shop at.\"",
+      "traduccion": "\"Bueno, las tiendas donde compras son de mi empresa.\""
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "41777",
+      "original": "\"We did have a rush of new product releases this month, and you actually bought them all just because you had nothing better to do. Way to support the modeling hobby.\"",
+      "traduccion": "\"Este mes sacamos un montón de productos nuevos y fuiste a comprarlos todos porque no tenías nada mejor que hacer. Eso sí que es apoyar el modelismo.\""
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "41778",
+      "original": "\"That's... That's a secret.[lr]",
+      "traduccion": "\"Eso... Eso es un secreto.[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "41779",
+      "original": "I'll do whatever you want, so keep it a [wait canskip=0 time=600]secret...\"",
+      "traduccion": "Haré lo que quieras, pero guárdame el [wait canskip=0 time=600]secreto...\""
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "41780",
+      "original": "\"...You really have lost your edge, Caster.[lr]",
+      "traduccion": "\"...De verdad has perdido el filo, Caster.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "41781",
+      "original": "Do you really take me for a girl who'd just sit on such delicious gossip?\"",
+      "traduccion": "¿En serio me tomas por una chica que se guardaría un chisme tan jugoso?\""
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "41782",
+      "original": "\"Argh...! Then it looks like I'll have to silence you by force!\"",
+      "traduccion": "\"¡Argh...! ¡Entonces tendré que callarte por las malas!\""
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "41783",
+      "original": "\"I only need 20,000 yen to pay off my balance![lr]",
+      "traduccion": "\"¡Solo necesito 20.000 yenes para pagar mi deuda![lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "41784",
+      "original": "I'll be in the clear as long as I incapacitate you here!\"",
+      "traduccion": "¡Si te dejo fuera de combate aquí mismo, me salvo!\""
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "41785",
+      "original": "\"Anyone from the countryside would make the same mistake with a new credit card. Next time, I'll do better!\"",
+      "traduccion": "\"Cualquiera que venga del campo cometería el mismo error con una tarjeta nueva. ¡La próxima vez lo haré mejor!\""
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "41787",
+      "original": "\"I think it's far too late for that now, Caster.\"",
+      "traduccion": "\"Me parece que ya es demasiado tarde para eso, Caster.\""
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "41788",
+      "original": "\"You wannabe samurai![lr]",
+      "traduccion": "\"¡Samurái de pacotilla![lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "41789",
+      "original": "This is all because you didn't do your job and guard the gate!\"",
+      "traduccion": "¡Todo esto es porque no cumpliste con tu deber de vigilar el portón!\""
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "41790",
+      "original": "\"Oh, don't be like that, Major.[lr]",
+      "traduccion": "\"Ay, no se ponga así, Mayor.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "41791",
+      "original": "I suppose an unreasonable curse struck me in the chest and hampered my duties.\"",
+      "traduccion": "Me parece que una maldición injustificada me dio en el pecho y me impidió cumplir con mis deberes.\""
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "41792",
+      "original": "\"Tch! This is the problem with handsome men...!\"",
+      "traduccion": "\"¡Tsk! ¡Ese es el problema con los hombres guapos...!\""
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "41793",
+      "original": "\"...Fine, then. I accept your challenge, little witch-in-training.\"",
+      "traduccion": "\"...Muy bien. Acepto tu desafío, aprendiz de brujita.\""
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "41794",
+      "original": "\"Get ready for me to feed you some lethally toxic bubuzuke distilled from your repeated failures!\"",
+      "traduccion": "\"¡Prepárate para probar un bubuzuke mortal, destilado de todos tus fracasos!\""
+    }
+  ]
+}

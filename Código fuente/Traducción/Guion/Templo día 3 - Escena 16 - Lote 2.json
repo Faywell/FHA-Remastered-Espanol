@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "97b4aa2b19ff25a7b39532a5741607ee7d262883d537eff23e032b88bcfe9de4",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4vkqcs5c1tnk1jdpfa9co6ovq2.epk",
+  "entradas": [
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "7502",
+      "original": "\"Oh, it's just an odd delight of mine. I'm sure she would be happy to have the blessing of an innocent girl like you.\"[lr]",
+      "traduccion": "\"Ah, no es más que un gusto raro que tengo. Seguro que a ella le haría feliz recibir la bendición de una chica inocente como tú.\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "7503",
+      "original": "[chgfg time=300 storage=小次郎04b(中) textoff=0]Kojirou murmurs and sits down on the stairs.",
+      "traduccion": "[chgfg time=300 storage=小次郎04b(中) textoff=0]Kojirou lo murmura y se sienta en la escalera."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "7504",
+      "original": "\"I'm...innocent?\"[lr]",
+      "traduccion": "\"¿Soy... inocente?\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "7505",
+      "original": "Kojirou's body language seems intended to shoo Saegusa away, but she sits down next to him, instead.",
+      "traduccion": "Por su postura, parece que Kojirou quiere que Saegusa se vaya, pero ella se sienta a su lado."
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "7506",
+      "original": "\"...?\"[lr]",
+      "traduccion": "\"...¿?\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "7507",
+      "original": "\"Um... Kojirou, I'm not i-imagining you, am I?\"[wm canskip=0][lr]",
+      "traduccion": "\"Eh... Kojirou, no me lo estoy i-imaginando, ¿verdad?\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "7508",
+      "original": "Saegusa pokes at Kojirou's robes as she asks her question. The object of her curiosity doesn't seem to react, but I can tell it bothers him.",
+      "traduccion": "Al preguntárselo, Saegusa le toca la ropa con un dedo. El objeto de su curiosidad parece no reaccionar, pero se nota que le incomoda."
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "7509",
+      "original": "\"Maki and Kane say that there's no samurai at the temple gate. [cacheimage storage=由紀香私服02b(近)][wvl canskip=0 time=500][chgfg time=200 storage=由紀香私服02b(近) textoff=0][move textoff=0 time=80 path=(386,153,255)(401,147,255)(424,150,255)(438,157,255)(443,152,255) storage=由紀香私服02b(近) accel=1 spline=1]But you're really here.\"[wm canskip=0][lr]",
+      "traduccion": "\"Maki y Kane dicen que no hay ningún samurái en la entrada del templo. [cacheimage storage=由紀香私服02b(近)][wvl canskip=0 time=500][chgfg time=200 storage=由紀香私服02b(近) textoff=0][move textoff=0 time=80 path=(386,153,255)(401,147,255)(424,150,255)(438,157,255)(443,152,255) storage=由紀香私服02b(近) accel=1 spline=1]Pero usted sí está aquí.\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "7510",
+      "original": "\"...They just came at the wrong time.\"[lr]",
+      "traduccion": "\"...Es que vinieron a destiempo.\"[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "7511",
+      "original": "Kojirou looks bewildered.[lr]",
+      "traduccion": "Kojirou parece desconcertado.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "7512",
+      "original": "Even he would find it hard to deny a puppy's curiosity.",
+      "traduccion": "Hasta a él le costaría resistirse a la curiosidad de un cachorro."
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "7513",
+      "original": "\"Really? You were inside the whole time?\"[lr]",
+      "traduccion": "\"¿De verdad? ¿Estaba adentro todo el tiempo?\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "7514",
+      "original": "\"No...I was on top of the gate. My job is to watch for unsavory characters hiding among the pilgrims.\"[lr]",
+      "traduccion": "\"No... Estaba encima de la puerta. Mi trabajo es buscar a los indeseables que se esconden entre los peregrinos.\"[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "7515",
+      "original": "He isn't lying, but it isn't the whole truth, either.[lr]",
+      "traduccion": "Lo que dice es verdad, aunque se guarda parte de la historia.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "7516",
+      "original": "I'm sure he's hesitant to tell her all about Servants.",
+      "traduccion": "Seguro que no sabe si contarle todo lo de los Servants."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "7517",
+      "original": "\"Oh, so that's why you're dressed like a samurai? [cacheimage storage=由紀香私服02a(中)][wvl canskip=0 time=400][chgfg time=300 storage=由紀香私服02a(中) textoff=0]I was wondering if you were practicing for one of the festival shows.\"[lr]",
+      "traduccion": "\"Ah, ¿por eso va vestido de samurái? [cacheimage storage=由紀香私服02a(中)][wvl canskip=0 time=400][chgfg time=300 storage=由紀香私服02a(中) textoff=0]Me preguntaba si estaba ensayando para algún espectáculo del festival.\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "7518",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "7519",
+      "original": "[chgfg time=300 storage=由紀香私服02b(中) textoff=0]Aha. Kojirou looks like he's at a loss, while Saegusa smiles innocently.",
+      "traduccion": "[chgfg time=300 storage=由紀香私服02b(中) textoff=0]Ajá. Kojirou parece no saber qué decir, mientras Saegusa sonríe con inocencia."
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "7520",
+      "original": "\"That's amazing, Kojirou. You look like an actual samurai. Uh... [cacheimage storage=由紀香私服02c(中)][wvl][chgfg time=300 storage=由紀香私服02c(中) textoff=0]Is that longsword on your back real?\"[lr]",
+      "traduccion": "\"Es increíble, Kojirou. Parece un samurái de verdad. Eh... [cacheimage storage=由紀香私服02c(中)][wvl][chgfg time=300 storage=由紀香私服02c(中) textoff=0]¿Esa espada larga que lleva a la espalda es de verdad?\"[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "7521",
+      "original": "\"...Its name is Bicchuu Aoe. It is over five shaku long.\"[lr]",
+      "traduccion": "\"...Se llama Bicchuu Aoe. Mide más de cinco shaku de largo.\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "7522",
+      "original": "\"Wah... Wawawawah...\"[wm canskip=0]",
+      "traduccion": "\"Ah... A-a-aah...\"[wm canskip=0]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "7523",
+      "original": "When she hears that it's a real sword, Saegusa jumps backward, babbling.[lr]",
+      "traduccion": "Al oír que la espada es de verdad, Saegusa salta hacia atrás, balbuceando.[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "7524",
+      "original": "...It's only to be expected. Anyone would be scared if a man carrying a real sword was in front of them. In fact, something's wrong with me for not reacting that way.",
+      "traduccion": "...Era de esperar. Cualquiera se asustaría al tener delante a un hombre con una espada de verdad. De hecho, el raro soy yo por no reaccionar igual."
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "7525",
+      "original": "\"Haha, don't be afraid. I would not slay a helpless child.\"[lr]",
+      "traduccion": "\"Ja, ja. No temas. No mataría a una niña indefensa.\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "7526",
+      "original": "\"But aren't you worried about the police?\"[lr]",
+      "traduccion": "\"¿Pero no le preocupa la policía?\"[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "7527",
+      "original": "\"Temples have always been off-limits to local wardens. They are of no concern.\"[lr]",
+      "traduccion": "\"Los oficiales del lugar nunca han tenido autoridad en los templos. No son asunto mío.\"[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "7528",
+      "original": "What century are we talking about here?[lr]",
+      "traduccion": "¿De qué siglo estamos hablando?[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "7529",
+      "original": "[move textoff=0 time=100 path=(571,89,255)(564,98,255)(557,84,255)(539,77,255)(527,84,255)(521,93,255)(509,75,255) storage=由紀香私服02i(中) accel=-2 spline=1]Still looking terrified, Saegusa works up her courage and sits down next to Kojirou again.[wm canskip=0][chgfg time=300 storage=由紀香私服02b(中) textoff=0]",
+      "traduccion": "[move textoff=0 time=100 path=(571,89,255)(564,98,255)(557,84,255)(539,77,255)(527,84,255)(521,93,255)(509,75,255) storage=由紀香私服02i(中) accel=-2 spline=1]Aunque todavía parece aterrada, Saegusa se arma de valor y vuelve a sentarse al lado de Kojirou.[wm canskip=0][chgfg time=300 storage=由紀香私服02b(中) textoff=0]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "7530",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "7531",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "7532",
+      "original": "There's no place for the conversation to resume from, but they seem to be getting along well enough.[lr]",
+      "traduccion": "No queda por dónde retomar la conversación, pero parecen llevarse bastante bien.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "7533",
+      "original": "As I'm watching them from behind the gate... The sudden shame of peering in on their conversation makes me scratch my head in embarrassment.",
+      "traduccion": "Mientras los observo detrás de la puerta... me rasco la cabeza, de pronto avergonzado por estar espiando su conversación."
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "7534",
+      "original": "\"Kojirou...um...\"[lr]",
+      "traduccion": "\"Kojirou... eh...\"[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "7535",
+      "original": "\"What is it?\"[lr]",
+      "traduccion": "\"¿Qué ocurre?\"[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "7536",
+      "original": "\"If it's all right with you...er...\"[lr]",
+      "traduccion": "\"Si a usted le parece bien... eh...\"[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "7537",
+      "original": "I'm getting anxious just listening to this.[lr]",
+      "traduccion": "Me pongo nervioso solo de oírla.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "7538",
+      "original": "Saegusa's talking to a man all by herself![lr]",
+      "traduccion": "¡Saegusa está hablando con un hombre sin que nadie la acompañe![lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "7539",
+      "original": "I wonder what makes her so curious about Kojirou that she's being just a little bolder than usual. If Makidera were here, she'd be making a mess of things, no doubt.",
+      "traduccion": "Me pregunto qué le intriga tanto de Kojirou para que se atreva a ir un poco más allá de lo normal. Si Makidera estuviera aquí, seguro que ya lo habría arruinado todo."
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "7540",
+      "original": "\"I was wondering if you'd be willing to meet Maki and Kane...\"[lr]",
+      "traduccion": "\"Quería saber si estaría dispuesto a conocer a Maki y a Kane...\"[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "7541",
+      "original": "\"Your friends? Yes, I do recall seeing this Kane before.\"[lr]",
+      "traduccion": "\"¿Tus amigas? Sí, recuerdo haber visto a esa Kane.\"[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "7542",
+      "original": "Kojirou nods, but his expression is stern.",
+      "traduccion": "Kojirou asiente, pero su expresión es severa."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "7543",
+      "original": "\"Really? You've met Kane before?\"[lr]",
+      "traduccion": "\"¿De verdad? ¿Ya conoce a Kane?\"[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "7544",
+      "original": "\"I simply happened to catch sight of her. I was up above the last time she came by.[lr]",
+      "traduccion": "\"Solo la vi de casualidad. La última vez que vino, yo estaba arriba.[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "7545",
+      "original": "Is it truly a good idea, though, for your friends to meet a hermit such as me?\"",
+      "traduccion": "Pero ¿de verdad crees que sería buena idea que tus amigas conocieran a un ermitaño como yo?\""
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "7546",
+      "original": "He lets out a light, theatrical sigh.[lr]",
+      "traduccion": "Suelta un suspiro leve y teatral.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "7547",
+      "original": "It looks like he's taking advantage of Saegusa's naïveté to entertain himself.",
+      "traduccion": "Parece que se aprovecha de la ingenuidad de Saegusa para entretenerse."
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "7548",
+      "original": "\"Ah... I-I'm sorry. I didn't mean to bother you... You're right.\"[lr]",
+      "traduccion": "\"Ah... L-lo siento. No quería molestarlo... Tiene razón.\"[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "7549",
+      "original": "Saegusa looks disappointed.[lr]",
+      "traduccion": "Saegusa parece decepcionada.[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "7550",
+      "original": "It would take someone as pushy as Makidera or Tohsaka to get him to agree to that.",
+      "traduccion": "Haría falta alguien tan insistente como Makidera o Tohsaka para convencerlo."
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "7551",
+      "original": "\"U-um!\"[lr]",
+      "traduccion": "\"¡E-eh!\"[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "7552",
+      "original": "\"Yes, Lady Yukika?\"[lr]",
+      "traduccion": "\"¿Sí, señorita Yukika?\"[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "7553",
+      "original": "\"In that case, would you...be so kind as to meet my little brothers sometime?\"",
+      "traduccion": "\"En ese caso, ¿tendría... la amabilidad de conocer a mis hermanitos algún día?\""
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "7554",
+      "original": "\"And why would I do that?\"[lr]",
+      "traduccion": "\"¿Y por qué habría de hacerlo?\"[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "7555",
+      "original": "\"I think they would be amazed to see a real live samurai. [cacheimage storage=由紀香私服01j(中)][wvl canskip=0 time=400][chgfg time=300 storage=由紀香私服01j(中) textoff=0]If you'd be willing to make time for them, that is...\"[lr]",
+      "traduccion": "\"Creo que les asombraría ver a un samurái de verdad y en persona. [cacheimage storage=由紀香私服01j(中)][wvl canskip=0 time=400][chgfg time=300 storage=由紀香私服01j(中) textoff=0]Si está dispuesto a dedicarles un rato, claro...\"[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "7556",
+      "original": "[chgfg time=300 storage=由紀香私服01k(中) textoff=0]Saegusa trails off again.[lr]",
+      "traduccion": "[chgfg time=300 storage=由紀香私服01k(中) textoff=0]A Saegusa vuelve a apagársele la voz.[lr]"
+    }
+  ]
+}

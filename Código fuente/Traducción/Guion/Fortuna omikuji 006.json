@@ -1,0 +1,21 @@
+{
+  "sha256_origen": "ea773b9fbb2a4229b745e9b1bf96d1f7547ba650382f486a92c1a759391fdd8a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0huequrdghlbp2ib3bqitg70o2.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41352",
+      "original": "\"Now, this is what you call adversity.[br]Fortune and misfortune are intertwined.\"",
+      "traduccion": "\"Ahora bien, a esto se le llama adversidad.[br]La buena y la mala suerte van de la mano.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41353",
+      "original": "\"Even if things are tough now, they shall become good memories if you boldly confront them.\"",
+      "traduccion": "\"Aunque ahora las cosas estén difíciles, serán un buen recuerdo si las afrontas con valentía.\""
+    }
+  ]
+}

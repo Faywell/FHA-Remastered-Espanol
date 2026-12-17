@@ -1,0 +1,280 @@
+{
+  "sha256_origen": "ad849e704df78af7e473fd4a727ae9aa1ce178131b2dfa39e3787eac232fac8f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/488591pvsm0ond2f68q43pqs50.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45199",
+      "original": "\"Here goes...! Feuer!\"[wvs]",
+      "traduccion": "\"¡Allá voy...! ¡Feuer!\"[wvs]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45200",
+      "original": "\"The bullets are too big. Illya, at your current output, you should focus your magical energy more.\"",
+      "traduccion": "\"Los proyectiles son demasiado grandes. Illya, con tu potencia actual, deberías concentrar más la energía mágica.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "45202",
+      "original": "\"Okay! [wvl][hffgchg2 chara=イリヤpzm face=真剣 pos=left time=300]Um... I'll imagine it and...Feuer!\"[wvs]",
+      "traduccion": "\"¡Bien! [wvl][hffgchg2 chara=イリヤpzm face=真剣 pos=left time=300]Eh... Voy a imaginármelo y... ¡Feuer!\"[wvs]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "45203",
+      "original": "\"That's much better. Next, try to imagine rotating it to give it more penetrative power...\"",
+      "traduccion": "\"Mucho mejor. Ahora intenta imaginarlos girando para darles más potencia de penetración...\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "45204",
+      "original": "\"...Hey.\"",
+      "traduccion": "\"...Oye.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "45205",
+      "original": "\"You want me to rotate it? Right or left?\"",
+      "traduccion": "\"¿Quieres que los haga girar? ¿A la derecha o a la izquierda?\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "45206",
+      "original": "\"Either way works, but the rotational axis should follow the trajectory of fire...\"",
+      "traduccion": "\"Da igual el sentido, pero el eje de rotación debe alinearse con la trayectoria del disparo...\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "45207",
+      "original": "\"Hey!\"",
+      "traduccion": "\"¡Oigan!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "45208",
+      "original": "\"Hm? What is it, Chloe?\"",
+      "traduccion": "\"¿Mmm? ¿Qué pasa, Chloe?\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "45209",
+      "original": "\"Do you have an opinion to add about Illya developing new combat techniques?\"",
+      "traduccion": "\"¿Quieres opinar sobre las nuevas técnicas de combate de Illya?\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "45210",
+      "original": "\"I'm not interested in her puny little tricks. More importantly, isn't something wrong!?\"",
+      "traduccion": "\"No me interesan sus truquitos. Y, más importante, ¿¡no ven que algo anda mal!?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "45211",
+      "original": "\"Nothing's wrong.\"",
+      "traduccion": "\"Todo está bien.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "45212",
+      "original": "\"Nothing's wrong.\"",
+      "traduccion": "\"Todo está bien.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "45213",
+      "original": "\"Don't just parrot that at me![wait time=400 canskip=0] [hfwww layer=2]This is obviously off! Hurry up and realize it, you two!\"",
+      "traduccion": "\"¡No me repitan eso como loros![wait time=400 canskip=0] [hfwww layer=2]¡Está clarísimo que algo no cuadra! ¡Dense cuenta de una vez, las dos!\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "45214",
+      "original": "\"Well...\"",
+      "traduccion": "\"Bueno...\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "45215",
+      "original": "\"...Um. I noticed this morning, but I've been pretending not to. You mean...the colors?\"",
+      "traduccion": "\"...Eh, me di cuenta esta mañana, pero fingí no verlo. ¿Te refieres al... color?\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "45216",
+      "original": "\"You were [font italic=true]pretending[font italic=false]!?\"",
+      "traduccion": "\"¿¡Estabas [font italic=true]fingiendo[font italic=false]!?\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "45217",
+      "original": "\"Also my voice is...how do I put it, it transcends language.\"",
+      "traduccion": "\"Y mi voz... ¿cómo decirlo? Trasciende el lenguaje.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "45218",
+      "original": "\"Yeah! I don't know why, but my voice and color are gone![wait time=400 canskip=0] [hfwww layer=2]I don't get it! What's happening!? Is this a glitch!?\"",
+      "traduccion": "\"¡Sí! ¡Por algún motivo perdí la voz y el color![wait time=400 canskip=0] [hfwww layer=2]¡No lo entiendo! ¿¡Qué pasa!? ¿¡Es un fallo del juego!?\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "45219",
+      "original": "\"Urgh, all I hear is just 'popopopo,' but I can understand what you're saying... It feels gross...\"",
+      "traduccion": "\"Uf, solo oigo «popopopo», pero entiendo lo que dices... Es desagradable...\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "45220",
+      "original": "\"...Is your existence becoming unstable again due to a lack of magical energy?\"",
+      "traduccion": "\"...¿Tu existencia vuelve a ser inestable por falta de energía mágica?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "45221",
+      "original": "\"Well, that's the first thing I considered. ...Oh, well. I didn't want to do this, but I guess I gotta.\"",
+      "traduccion": "\"Bueno, fue lo primero que pensé. ...En fin. No quería hacerlo, pero supongo que me toca.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "45222",
+      "original": "\"Huh? Why are you gripping my shoulder so tightly, Chloe? [wvl][hffgchg2 chara=イリヤpzm face=驚き2 pos=left time=300][hfangry layer=0]Why are you closing in on me with that dazed look!?\"",
+      "traduccion": "\"¿Eh? ¿Por qué me aprietas el hombro con tanta fuerza, Chloe? [wvl][hffgchg2 chara=イリヤpzm face=驚き2 pos=left time=300][hfangry layer=0]¿¡Por qué te me acercas con esa mirada perdida!?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "45223",
+      "original": "\"Thanks for the meal...\"",
+      "traduccion": "\"Gracias por la comida...\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "45224",
+      "original": "\"...Mm, that's rich.\"",
+      "traduccion": "\"...Mmm, qué rico.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "45225",
+      "original": "\"Haah, haah...! Th-that was awful! You stole a pure maiden's lips by force again!\"",
+      "traduccion": "\"¡Uf, uf...! ¡E-eso fue horrible! ¡Otra vez le robaste un beso a una doncella pura!\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "45226",
+      "original": "\"Phew. I don't take magical energy this way because I enjoy it, you know. If you don't like it, then take it up with whoever wrote my backstory.\"",
+      "traduccion": "\"Uf. Que sepas que no extraigo energía mágica así porque me guste. Si no te gusta, quéjate con quien escribió mi historia.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "45227",
+      "original": "\"But Chloe...\"",
+      "traduccion": "\"Pero Chloe...\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "45228",
+      "original": "\"Looks like...it didn't work. I already had enough power, so I assumed it wouldn't.\"",
+      "traduccion": "\"Parece que... no funcionó. Ya tenía suficiente energía, así que me lo imaginaba.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "45229",
+      "original": "\"You kissed me when you thought it wouldn't help!?\"",
+      "traduccion": "\"¿¡Me besaste creyendo que no serviría de nada!?\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "45230",
+      "original": "\"...So what now? I can't think of any cause or cure for this bizarre condition.\"",
+      "traduccion": "\"...¿Y ahora qué? No se me ocurre ni la causa ni la cura de esta condición tan rara.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "45231",
+      "original": "\"Bizarre, indeed...[wait time=400 canskip=0][se storage=se04015.wav] Perhaps it requires an equally extraordinary treatment.\"",
+      "traduccion": "\"Rara, en efecto...[wait time=400 canskip=0][se storage=se04015.wav] Quizá haga falta un tratamiento igual de extraordinario.\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "45232",
+      "original": "\"Um, what's that envelope? ...An invitation?\"",
+      "traduccion": "\"Eh, ¿qué es ese sobre? ...¿Una invitación?\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "45233",
+      "original": "\"It's an invitation to an onsen that came this morning. Apparently, it's a magical hot spring that grants wishes.\"",
+      "traduccion": "\"Una invitación a un onsen que llegó esta mañana. Al parecer son unas aguas termales mágicas que conceden deseos.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "45234",
+      "original": "\"A magical onsen...?\"",
+      "traduccion": "\"¿Un onsen mágico...?\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "45235",
+      "original": "\"That's so sketchy... It doesn't even list the sender... [wvl canskip=false time=200][hffgchg2 chara=イリヤpzm face=驚き pos=left time=300][hfchance layer=0]Whoa, this was postmarked 10 years ago!\"",
+      "traduccion": "\"Qué sospechoso... Ni siquiera dice quién lo envió... [wvl canskip=false time=200][hffgchg2 chara=イリヤpzm face=驚き pos=left time=300][hfchance layer=0]¡Vaya, el matasellos es de hace diez años!\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "45236",
+      "original": "\"Looks credible.\"",
+      "traduccion": "\"Parece creíble.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "45237",
+      "original": "\"In what way!?\"",
+      "traduccion": "\"¿¡En qué sentido!?\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "45238",
+      "original": "\"Anyway! Let's go to the onsen! So I can get my voice and color back!\"",
+      "traduccion": "\"¡Da igual! ¡Vamos al onsen! ¡Así recuperaré mi voz y mi color!\""
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "sha256_origen": "f149d82a8f61925f8b62979bc8065a4ac1887bd65fa2bf752150057e838f648e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1fd3skee5d5kq6oqaqsi20bjh7.epk",
+  "entradas": [
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "25893",
+      "original": "\"...Yes. To be honest, my abilities are impaired right now.[lr]",
+      "traduccion": "\"...Sí. La verdad es que ahora no estoy en plenitud de facultades.[lr]"
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "25894",
+      "original": "It doesn't pose a physical problem, but I'm having some mental confusion. My memories from yesterday are especially unclear.\"",
+      "traduccion": "No hay ningún impedimento físico, pero estoy algo confundida. Tengo especialmente borrosos los recuerdos de ayer\"."
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "25895",
+      "original": "There's nothing to be gained by concealing my memory problems.[lr]",
+      "traduccion": "Nada gano ocultando mis problemas de memoria.[lr]"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "25896",
+      "original": "I return my Servant's gaze and admit that there's something wrong with me.[lr]",
+      "traduccion": "Le sostengo la mirada a mi Servant y admito que me pasa algo.[lr]"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "25897",
+      "original": "But I'll hide what I can.[lr]",
+      "traduccion": "Pero ocultaré lo que pueda.[lr]"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "25898",
+      "original": "I can't reveal the fact that my vision is impaired, nor that my memories are missing, not just unclear.[lr]",
+      "traduccion": "No puedo revelar que tengo la vista afectada, ni que hay recuerdos que han desaparecido por completo.[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "25899",
+      "original": "...Those are my current weaknesses. If this Servant realizes them, he'll probably pounce right away.[lr]",
+      "traduccion": "...Esas son mis debilidades en este momento. Si este Servant las descubre, seguramente se me eche encima de inmediato.[lr]"
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "25900",
+      "original": "The best I can do now is to act as naturally as I can, try to extract intelligence from him, and try to restore my memories.",
+      "traduccion": "Lo mejor que puedo hacer es actuar con naturalidad, intentar sacarle información y tratar de recuperar la memoria."
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "25901",
+      "original": "\"Your memories aren't clear? You don't know anything even after talking to me? You don't know what the Holy Grail is, or even who you are?[lr]",
+      "traduccion": "\"¿Tienes los recuerdos borrosos? ¿Sigues sin saber nada después de hablar conmigo? ¿No sabes qué es el Holy Grail, ni siquiera quién eres?[lr]"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "25902",
+      "original": "Whoa, whoa, gimme a break! That's even worse than teaming up with a total amateur!\"",
+      "traduccion": "¡Eh, eh, no me hagas esto! ¡Es peor que hacer equipo con una completa novata!\""
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "25903",
+      "original": "\"No, I have a firm idea of who I am.[lr]",
+      "traduccion": "\"No, tengo muy claro quién soy.[lr]"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "25904",
+      "original": "I also remember summoning you and joining the Holy Grail War. My memories after that are vague.[lr]",
+      "traduccion": "También recuerdo haberte invocado y haber entrado en la Holy Grail War. Lo que vino después lo tengo borroso.[lr]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "25905",
+      "original": "For example, I just can't remember why I was asleep here.\"",
+      "traduccion": "Por ejemplo, no consigo recordar por qué estaba dormida aquí\"."
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "25906",
+      "original": "I state the facts, showing no weakness.[lr]",
+      "traduccion": "Expongo los hechos sin mostrar debilidad.[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "25907",
+      "original": "It seems to work. The Servant's air of suspicion recedes.",
+      "traduccion": "Parece funcionar. Mi Servant se muestra menos receloso."
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "25908",
+      "original": "\"Now it is my turn to ask a question: [lr]",
+      "traduccion": "\"Ahora me toca preguntar a mí: [lr]"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "25909",
+      "original": "can you tell me why I was asleep here?\"[lr]",
+      "traduccion": "¿puedes decirme por qué estaba dormida aquí?\"[lr]"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "25910",
+      "original": "\"How am I supposed to know that?[lr]",
+      "traduccion": "\"¿Cómo voy a saberlo?[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "25911",
+      "original": "You said this mansion would be our hideout, and you're the one who said right after you summoned me that you were tired so you wanted to rest.[lr]",
+      "traduccion": "Dijiste que esta mansión sería nuestro escondite. Y tú misma dijiste, justo después de invocarme, que estabas cansada y querías descansar.[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "25912",
+      "original": "Do you remember that much?\"",
+      "traduccion": "¿Al menos recuerdas eso?\""
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "25913",
+      "original": "...Hm.[lr]",
+      "traduccion": "...Mmm.[lr]"
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "25914",
+      "original": "I do remember looking for a place to make my base of operations before I arrived in Fuyuki.[lr]",
+      "traduccion": "Sí recuerdo que busqué un sitio como base de operaciones antes de llegar a Fuyuki.[lr]"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "25915",
+      "original": "This mansion...yes, this place was a potential location.[lr]",
+      "traduccion": "Esta mansión... sí, era uno de los lugares posibles.[lr]"
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "25916",
+      "original": "...My consciousness dims.[lr]",
+      "traduccion": "...Se me nubla la conciencia.[lr]"
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "25917",
+      "original": "I feel faint when I try to recall my memories.[lr]",
+      "traduccion": "Al esforzarme por recordar, siento que voy a desmayarme.[lr]"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "25918",
+      "original": "I shouldn't push myself too hard now. ",
+      "traduccion": "No debería exigirme tanto por ahora. "
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "25919",
+      "original": "\"I must have made the decision to make this my base. I remember doing that.[lr]",
+      "traduccion": "\"Debí de decidir que esta sería mi base. Recuerdo haberlo hecho.[lr]"
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "25920",
+      "original": "And then...I summoned you.\"[lr]",
+      "traduccion": "Y después... te invoqué\".[lr]"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "25921",
+      "original": "I remember it, vaguely.[lr]",
+      "traduccion": "Lo recuerdo vagamente.[lr]"
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "25922",
+      "original": "I'm sure I made a pact with this Servant, in this mansion.",
+      "traduccion": "Estoy segura de que hice un pacto con este Servant en esta mansión."
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "25923",
+      "original": "\"Right, right. Then you went straight to sleep. You just told me your name and said not to do anything until you woke up.[lr]",
+      "traduccion": "\"Exacto. Y te fuiste a dormir de inmediato. Solo me dijiste tu nombre y me ordenaste que no hiciera nada hasta que despertaras.[lr]"
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "25924",
+      "original": "So I've been stuck here, too.[lr]",
+      "traduccion": "Así que yo también he estado aquí encerrado.[lr]"
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "25925",
+      "original": "You summoned me to do some killing, so why do we have to put it all on hold?\"",
+      "traduccion": "Me invocaste para matar, ¿por qué tenemos que dejarlo todo en suspenso?\""
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "25926",
+      "original": "I only told him my name...?[lr]",
+      "traduccion": "¿Solo le dije mi nombre...?[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "25927",
+      "original": "Wait... More importantly, this Servant's behavior is dangerous.[lr]",
+      "traduccion": "Espera... Lo más importante es que este Servant tiene una actitud peligrosa.[lr]"
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "25928",
+      "original": "He seems belligerent and reliable, but it would be a concern if he enjoyed combat too much.",
+      "traduccion": "Parece combativo y capaz, pero sería preocupante que disfrutara demasiado de la pelea."
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "25929",
+      "original": "\"Wait. Just to confirm, we never talked about our basic strategy?\"",
+      "traduccion": "\"Espera. Para estar segura, ¿nunca hablamos de nuestra estrategia básica?\""
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "25930",
+      "original": "\"Nope. We probably didn't need to.[lr]",
+      "traduccion": "\"No. Seguramente no hacía falta.[lr]"
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "25931",
+      "original": "You already did your research into this town, and they pounded what the Holy Grail War is into my head as soon as I was summoned.[lr]",
+      "traduccion": "Ya investigaste esta ciudad y, en cuanto me invocaron, me metieron en la cabeza todo lo que es la Holy Grail War.[lr]"
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "25932",
+      "original": "So we just need to be fast, efficient, and ruthless about killing the other Masters. No need to have a meeting about it.\"",
+      "traduccion": "Así que lo único que tenemos que hacer es matar a los otros Masters rápido, con eficacia y sin piedad. No hace falta organizar una reunión\"."
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "25934",
+      "original": "\"...Ugh, stop making that scary face. Your glare gives me the chills.[lr]",
+      "traduccion": "\"...Uf, deja esa cara de miedo. Tu mirada me da escalofríos.[lr]"
+    },
+    {
+      "linea": 226,
+      "columna": "text",
+      "id": "25935",
+      "original": "Did I say something to offend you?\"[lr]",
+      "traduccion": "¿Dije algo que te ofendió?\"[lr]"
+    },
+    {
+      "linea": 227,
+      "columna": "text",
+      "id": "25936",
+      "original": "\"Yes. We need to understand each other better. It annoys me that my Servant is so thoughtless.[lr]",
+      "traduccion": "\"Sí. Tenemos que entendernos mejor. Me molesta que mi Servant actúe sin pensar.[lr]"
+    },
+    {
+      "linea": 228,
+      "columna": "text",
+      "id": "25937",
+      "original": "I am a mage representing the Association, and I don't intend to be a beast tamer.\"",
+      "traduccion": "Soy una maga que representa a la Asociación. No pienso dedicarme a domar bestias\"."
+    },
+    {
+      "linea": 229,
+      "columna": "text",
+      "id": "25938",
+      "original": "I cow my Servant with a glare.[lr]",
+      "traduccion": "Lo intimido con la mirada.[lr]"
+    },
+    {
+      "linea": 230,
+      "columna": "text",
+      "id": "25939",
+      "original": "My Servant muses and looks away.[lr]",
+      "traduccion": "Mi Servant reflexiona y aparta la vista.[lr]"
+    },
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "25940",
+      "original": "\"...Well, I don't expect we'll understand much about each other.\"[lr]",
+      "traduccion": "\"...Bueno, no creo que lleguemos a entendernos demasiado\".[lr]"
+    },
+    {
+      "linea": 232,
+      "columna": "text",
+      "id": "25941",
+      "original": "He murmurs as if it doesn't concern him.",
+      "traduccion": "Lo murmura como si no le importara."
+    },
+    {
+      "linea": 233,
+      "columna": "text",
+      "id": "25942",
+      "original": "\"Fine. Well, oh great Association representative, what kind of war do you want to wage?\"[lr]",
+      "traduccion": "\"Está bien. Dime, oh, gran representante de la Asociación, ¿qué clase de guerra quieres librar?\"[lr]"
+    },
+    {
+      "linea": 234,
+      "columna": "text",
+      "id": "25943",
+      "original": "\"A covert one, without unnecessary conflict.[lr]",
+      "traduccion": "\"Una guerra discreta, sin enfrentamientos innecesarios.[lr]"
+    },
+    {
+      "linea": 235,
+      "columna": "text",
+      "id": "25944",
+      "original": "Our first priority is to investigate the enemy Masters. Once we know the particulars of this Holy Grail War, we can consider the order in which to defeat our enemies and begin eliminating them.\"",
+      "traduccion": "Nuestra prioridad es investigar a los Masters enemigos. En cuanto conozcamos las particularidades de esta Holy Grail War, podremos decidir en qué orden derrotarlos y empezar a eliminarlos\"."
+    },
+    {
+      "linea": 236,
+      "columna": "text",
+      "id": "25945",
+      "original": "Those were my orders from the Association.[lr]",
+      "traduccion": "Esas fueron las órdenes que me dio la Asociación.[lr]"
+    },
+    {
+      "linea": 237,
+      "columna": "text",
+      "id": "25946",
+      "original": "First, I need to investigate the three families administering the war: the Einzbern, Tohsaka, and Makiri Masters.[lr]",
+      "traduccion": "Primero debo investigar a los Masters de las tres familias que administran la guerra: los Einzbern, los Tohsaka y los Makiri.[lr]"
+    },
+    {
+      "linea": 238,
+      "columna": "text",
+      "id": "25947",
+      "original": "Then, I'll look into the other three Masters.[lr]",
+      "traduccion": "Después investigaré a los otros tres Masters.[lr]"
+    },
+    {
+      "linea": 239,
+      "columna": "text",
+      "id": "25948",
+      "original": "Dialogue might help me identify mages who are willing to give up being Masters. They might even be worth securing for the Association.[lr]",
+      "traduccion": "Hablar con ellos podría ayudarme a identificar a magos dispuestos a renunciar a su papel de Master. Incluso podría valer la pena reclutarlos para la Asociación.[lr]"
+    },
+    {
+      "linea": 240,
+      "columna": "text",
+      "id": "25949",
+      "original": "In any case, I would be embarrassing myself as an Association mage if I took action before I've gathered all of the necessary information.",
+      "traduccion": "En cualquier caso, actuar antes de reunir toda la información necesaria me dejaría en ridículo como maga de la Asociación."
+    },
+    {
+      "linea": 241,
+      "columna": "text",
+      "id": "25950",
+      "original": "\"Whaaat? What are you taking it so slow for? You're not their dog.[lr]",
+      "traduccion": "\"¿Quééé? ¿Por qué te lo tomas con tanta calma? Tú no eres su perro.[lr]"
+    },
+    {
+      "linea": 242,
+      "columna": "text",
+      "id": "25951",
+      "original": "Just find your enemies and kill them, Master. You're all in the same business of crushing each other. Once you meet, there's no running from that fate, nor will anyone let you run.\"[lr]",
+      "traduccion": "Encuentra a tus enemigos y mátalos, Master. Todos están aquí para aplastarse unos a otros. Cuando se enfrenten, no habrá forma de huir de ese destino, ni nadie te dejará hacerlo\".[lr]"
+    },
+    {
+      "linea": 244,
+      "columna": "text",
+      "id": "25953",
+      "original": "...He's right, of course.[lr]",
+      "traduccion": "...Tiene razón, claro.[lr]"
+    },
+    {
+      "linea": 245,
+      "columna": "text",
+      "id": "25954",
+      "original": "I agree with him, but I can't go against the Association's orders.",
+      "traduccion": "Estoy de acuerdo con él, pero no puedo desobedecer las órdenes de la Asociación."
+    },
+    {
+      "linea": 246,
+      "columna": "text",
+      "id": "25955",
+      "original": "\"Do what I say. The Association exists to conceal Mystics from the public. We can't act rashly.[lr]",
+      "traduccion": "\"Haz lo que digo. La Asociación existe para mantener los Mystics ocultos al público. No podemos actuar a la ligera.[lr]"
+    },
+    {
+      "linea": 247,
+      "columna": "text",
+      "id": "25956",
+      "original": "A chaotic war would also harm civilians.[lr]",
+      "traduccion": "Una guerra caótica también haría daño a los civiles.[lr]"
+    },
+    {
+      "linea": 248,
+      "columna": "text",
+      "id": "25957",
+      "original": "Obtaining the Holy Grail is a non-negotiable, but we should try to avoid involving bystanders as much as possible.\"",
+      "traduccion": "Conseguir el Holy Grail es innegociable, pero debemos evitar involucrar a terceros en lo posible\"."
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "sha256_origen": "bc1e99a3a8f85568cdef99bb3b6a78e43cb21385e6785553a71046512287d534",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6dqcshrvriv9p4pnbjr3bfjes0.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "1039",
+      "original": "\"...What the?\"[lr]",
+      "traduccion": "\"...¿Pero qué...?\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "1040",
+      "original": "I open the refrigerator to start prepping lunch, only to find it packed with ingredients I don't recognize.[lr]",
+      "traduccion": "Abro el refrigerador para empezar a preparar el almuerzo y me lo encuentro lleno de ingredientes que no reconozco.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "1041",
+      "original": "No one's gone shopping today, so whose work is this?[se storage=se506.wav]",
+      "traduccion": "Hoy nadie ha ido de compras. ¿De quién habrá sido obra?[se storage=se506.wav]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "1042",
+      "original": "\"Shirou, I have a message from Taiga.[lr]",
+      "traduccion": "\"Shirou, tengo un recado de Taiga.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "1043",
+      "original": "She said, 'I brought some tasty-looking stuff over, so I leave the rest to you.'\"[lr]",
+      "traduccion": "Dice: ‘Traje unas cosas que se veían ricas. Te dejo el resto a ti’\".[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "1044",
+      "original": "\"Hahaha. Yeah, I figured.\"",
+      "traduccion": "\"Ja, ja, ja. Ya me lo imaginaba\"."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "1045",
+      "original": "The culprit was Fuji-nee, just as I suspected. One mystery solved in record time.[lr]",
+      "traduccion": "La culpable era Fuji-nee, como sospechaba. Un misterio resuelto en tiempo récord.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "1046",
+      "original": "...Well, I can make a lot of different things with all these ingredients, so what to do...",
+      "traduccion": "...Con estos ingredientes puedo preparar de todo. ¿Qué haré...?"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "1047",
+      "original": "\"Hey, you two. What do you want to eat for lunch?\"[lr]",
+      "traduccion": "\"Oigan, ustedes dos. ¿Qué quieren almorzar?\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "1048",
+      "original": "\"No strong preference at this time. I don't have any objections to anything you cook.\"[lr]",
+      "traduccion": "\"En este momento no tengo una preferencia marcada. No pondré objeciones a nada de lo que cocines\".[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "1049",
+      "original": "Hmmm.[lr]",
+      "traduccion": "Mmm.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "1050",
+      "original": "For now, I'll make a mental note that Saber's fine with anything.",
+      "traduccion": "Por ahora me quedo con que a Saber le da igual."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "1051",
+      "original": "\"What about you, Rider?\"[lr]",
+      "traduccion": "\"¿Y tú, Rider?\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "1052",
+      "original": "Rider won this morning's TV channel struggle and is now watching a national news broadcast.",
+      "traduccion": "Rider ganó la disputa de esta mañana por el canal de televisión y está viendo un noticiero nacional."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "1053",
+      "original": "\"I have no particular preference.\"[lr]",
+      "traduccion": "\"No tengo ninguna preferencia en particular\".[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "1054",
+      "original": "\"Hmmm.\"[lr]",
+      "traduccion": "\"Mmm\".[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "1055",
+      "original": "I half expected this, but she says the same thing.[lr]",
+      "traduccion": "En parte me lo esperaba, pero dice lo mismo.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "1056",
+      "original": "Which means it falls to me to decide...",
+      "traduccion": "Así que me toca decidir a mí..."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "1057",
+      "original": "\"Hey, Rider. I've been wondering for a while, but do you not have anything you like to eat?\"[lr]",
+      "traduccion": "\"Oye, Rider. Hace tiempo que me lo pregunto. ¿No hay nada que te guste comer?\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "1058",
+      "original": "\"What do you mean?\"[lr]",
+      "traduccion": "\"¿A qué te refieres?\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "1059",
+      "original": "\"Well, you always eat quietly.[lr]",
+      "traduccion": "\"Bueno, siempre comes en silencio.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "1060",
+      "original": "I just hope we aren't pressuring you into eating something you don't like.\"",
+      "traduccion": "Solo espero que no te sientas obligada a comer algo que no te gusta\"."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "1061",
+      "original": "Fuji-nee and Illya let me know immediately when they don't like something. In fact, they don't even try to eat it.[lr]",
+      "traduccion": "Cuando algo no les gusta, Fuji-nee e Illya me lo dicen enseguida. De hecho, ni siquiera se molestan en probarlo.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "1062",
+      "original": "Sakura and Tohsaka both cook and give me their opinions about the food. Saber requires no explanation.[lr]",
+      "traduccion": "Sakura y Tohsaka cocinan y me dan su opinión sobre la comida. Lo de Saber no necesita explicación.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "1063",
+      "original": "But, I've never heard Rider give an opinion about the food.",
+      "traduccion": "Pero jamás he oído a Rider opinar sobre la comida."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "1064",
+      "original": "\"Shirou, if you are trying to tell me something, please say it clearly.\"[lr]",
+      "traduccion": "\"Shirou, si quieres decirme algo, te ruego que hables con claridad\".[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "1065",
+      "original": "\"It's not that I'm trying to say anything...[lr]",
+      "traduccion": "\"No es que quiera decirte nada...[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "1066",
+      "original": "But you're always happy to eat whatever I cook, so it's easy to come up with a menu for you.\"",
+      "traduccion": "Pero a ti siempre te parece bien lo que cocine, así que es fácil elegir un menú para ti\"."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "1067",
+      "original": "\"W-what do you mean, Shirou?[lr]",
+      "traduccion": "\"¿Q-qué quieres decir, Shirou?[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "1068",
+      "original": "That makes it sound like I don't have any composure when I eat!\"[lr]",
+      "traduccion": "¡Lo dices como si yo perdiera la compostura cuando como!\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "1069",
+      "original": "\"You call that composed?\"",
+      "traduccion": "\"¿Tú a eso le llamas compostura?\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "1070",
+      "original": "\"O-of course I do.[lr]",
+      "traduccion": "\"C-claro que sí.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "1071",
+      "original": "...How rude. What does it look like to you, then?\"[lr]",
+      "traduccion": "...Qué grosería. ¿Y a ti qué te parece?\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "1073",
+      "original": "Rider exercises her right to silence.[lr]",
+      "traduccion": "Rider se acoge al derecho a guardar silencio.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "1074",
+      "original": "Thank goodness.[lr]",
+      "traduccion": "Menos mal.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "1075",
+      "original": "I'm really glad that Rider's a mature adult.",
+      "traduccion": "Me alegra mucho que Rider sea una adulta madura."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "1076",
+      "original": "\"Uh...back to the topic of likes and dislikes.[lr]",
+      "traduccion": "\"Eh... Volviendo a los gustos de cada una.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "1077",
+      "original": "Have you been forcing yourself not to share your opinion?\"[lr]",
+      "traduccion": "¿Te has estado conteniendo para no dar tu opinión?\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "1078",
+      "original": "\"Not particularly.[lr]",
+      "traduccion": "\"No especialmente.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "1079",
+      "original": "Was I making you worried?\"[lr]",
+      "traduccion": "¿Te estaba preocupando?\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "1080",
+      "original": "\"Just a little. If you at least reacted openly like Saber does, it would be easier for me to understand.\"",
+      "traduccion": "\"Solo un poco. Si al menos reaccionaras de forma tan abierta como Saber, me sería más fácil entenderte\"."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "1081",
+      "original": "\"Shirou! Are you taking her side!?\"[lr]",
+      "traduccion": "\"¡Shirou! ¡¿Te pones de su lado?!\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "1082",
+      "original": "\"I just said that it's easier for me because you're sincere about liking the food.[lr]",
+      "traduccion": "\"Solo dije que me lo pones más fácil porque eres sincera cuando algo te gusta.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "1083",
+      "original": "And Rider, Saber does have good table manners.\"[lr]",
+      "traduccion": "Y, Rider, Saber sí tiene buenos modales en la mesa\".[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "1084",
+      "original": "Saber nods smugly.[lr]",
+      "traduccion": "Saber asiente, satisfecha de sí misma.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "1085",
+      "original": "No matter how rushed Saber feels, she never moves her chopsticks any faster.",
+      "traduccion": "Por mucha prisa que tenga Saber, jamás acelera el ritmo de los palillos."
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "1086",
+      "original": "\"You say that it's easier to cook if you know what we like and dislike.[lr]",
+      "traduccion": "\"Dices que cocinar se te hace más fácil si sabes lo que nos gusta y lo que no.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "1087",
+      "original": "I understand that, but like Saber, I am satisfied with whatever you and Sakura make.[lr]",
+      "traduccion": "Lo entiendo, pero, igual que Saber, estoy conforme con lo que tú y Sakura preparen.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "1088",
+      "original": "That's why I don't think your concern is warranted.\"[lr]",
+      "traduccion": "Por eso no creo que haga falta que te preocupes\".[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "1089",
+      "original": "Hrm. I'm grateful for the thought, but we're getting nowhere.",
+      "traduccion": "Mmm. Agradezco la intención, pero no estamos llegando a ninguna parte."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "1090",
+      "original": "\"Okay, let's try a different approach.[lr]",
+      "traduccion": "\"Bien, probemos de otra manera.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "1091",
+      "original": "Is there anything you refuse to eat, Rider?\"[lr]",
+      "traduccion": "¿Hay algo que te niegues a comer, Rider?\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "1092",
+      "original": "\"...So it's come to this.\"",
+      "traduccion": "\"...Así que hemos llegado a esto\"."
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "1093",
+      "original": "\"Let me think... Most likely,[cacheimage storage=セイバー私服04e(中)][wvl][chgfg time=300 storage=セイバー私服04e(中) textoff=0] nothing that you would cook applies.\"[lr]",
+      "traduccion": "\"Déjame pensar... Lo más probable es que[cacheimage storage=セイバー私服04e(中)][wvl][chgfg time=300 storage=セイバー私服04e(中) textoff=0] no sea nada que tú cocinarías\".[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "1094",
+      "original": "\"Oh. So there is something?\"[lr]",
+      "traduccion": "\"Ah. ¿Entonces sí hay algo?\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "1095",
+      "original": "\"Yes, although snake meat is not commonly served in this country, I believe.\"",
+      "traduccion": "\"Sí, aunque creo que en este país no se suele servir carne de serpiente\"."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "1096",
+      "original": "...I see. Considering Rider's identity, she wouldn't like eating that.[lr]",
+      "traduccion": "...Entiendo. Dada la identidad de Rider, no es raro que no quiera comer eso.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "1097",
+      "original": "On that note, her class and Noble Phantasm give me another idea.",
+      "traduccion": "Pensándolo bien, su clase y su Noble Phantasm me hacen pensar en otra cosa."
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "1098",
+      "original": "\"Rider, do you dislike eating horse, too?\"[lr]",
+      "traduccion": "\"Rider, ¿tampoco te gusta comer carne de caballo?\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "1099",
+      "original": "\"Yes. I don't dislike the meat itself, but...\"[lr]",
+      "traduccion": "\"Así es. La carne en sí no me disgusta, pero...\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "1100",
+      "original": "\"I get it. Snake isn't very common here, but I'll be careful about horse.\"",
+      "traduccion": "\"Entiendo. Aquí no se come mucho la serpiente, pero tendré cuidado con el caballo\"."
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "1101",
+      "original": "\"Shirou, then should we not ask Taiga to take back the snake wine she brought over the other day?\"[lr]",
+      "traduccion": "\"Shirou, entonces, ¿no deberíamos pedirle a Taiga que se lleve el licor de serpiente que trajo el otro día?\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "1102",
+      "original": "\"Snake wine... Fuji-nee brought something like that over?\"",
+      "traduccion": "\"Licor de serpiente... ¿Fuji-nee trajo algo así?\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "1103",
+      "original": "Saber nods, and then goes into the kitchen and opens the cabinet under the sink.[lr]",
+      "traduccion": "Saber asiente. Luego va a la cocina y abre el armario de debajo del fregadero.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "1104",
+      "original": "A bottle with a snake inside of it is there.",
+      "traduccion": "Adentro hay una botella con una serpiente."
+    }
+  ]
+}

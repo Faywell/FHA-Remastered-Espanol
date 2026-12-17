@@ -1,0 +1,105 @@
+{
+  "sha256_origen": "fda3d6df74fd1d794cbe4c4c2d4ef5200cfe03ad91d56d12425cfa658a89b4fa",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/34nvpr1f0r8na3nlrme1mk1geq.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42233",
+      "original": "\"Sella, it's so pretty. The forest is glowing.\"",
+      "traduccion": "\"Sella, qué bonito. El bosque brilla.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42234",
+      "original": "\"What you see are fireflies. They're a summer insect.[lr]",
+      "traduccion": "\"Lo que ves son luciérnagas. Son insectos de verano.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42235",
+      "original": "Not something you would see in our homeland.\"",
+      "traduccion": "En nuestra tierra no se ven.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42236",
+      "original": "\"Yeah. The buildings were made from wood, too. Curious.\"",
+      "traduccion": "\"Sí. Y los edificios eran de madera. Qué curioso.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42237",
+      "original": "\"...Yes. I can't claim to like humans as a whole, but there are things to admire about this land's culture.\"",
+      "traduccion": "\"...Sí. No diría que me agraden los humanos en general, pero hay cosas admirables en la cultura de este lugar.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42238",
+      "original": "\"Yes, once we return here, let us enjoy the hot springs again.\"",
+      "traduccion": "\"Sí, cuando volvamos, disfrutemos otra vez de las aguas termales.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42239",
+      "original": "\"I'll do it too.[lr]",
+      "traduccion": "\"Yo también.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42240",
+      "original": "Let's bathe together next time, Sella.\"",
+      "traduccion": "Bañémonos juntas la próxima vez, Sella.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42241",
+      "original": "\"N-[wait canskip=0 time=200][wvs][say storage=HMEDE_SER_0060 _name=セラ]no, [wait canskip=0 time=200][wvs][say storage=HMEDE_SER_0070 _name=セラ]that would be... [wait canskip=0 time=300][l][say storage=HMEDE_SER_0080 _name=セラ]E-enjoy it on your own, Leysritt. You should take advantage of the reservation to enjoy the bath to its fullest.\"",
+      "traduccion": "\"N-[wait canskip=0 time=200][wvs][say storage=HMEDE_SER_0060 _name=セラ]no, [wait canskip=0 time=200][wvs][say storage=HMEDE_SER_0070 _name=セラ]eso sería... [wait canskip=0 time=300][l][say storage=HMEDE_SER_0080 _name=セラ]D-disfrútalo tú sola, Leysritt. Aprovecha la reserva para disfrutar del baño todo lo que puedas.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42242",
+      "original": "\"...Mrgh.[lr]",
+      "traduccion": "\"...Mmm.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42243",
+      "original": "Are you covering your chest, Sella?\"",
+      "traduccion": "¿Te estás cubriendo el pecho, Sella?\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42244",
+      "original": "\"I am n-n-not!\"",
+      "traduccion": "\"¡C-c-claro que no!\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42245",
+      "original": "\"...Good grief.[lr]",
+      "traduccion": "\"...Por todos los cielos.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42246",
+      "original": "Why is there such a difference in build when we're supposed to be homunculi of the same template...?\"",
+      "traduccion": "¿Por qué somos tan distintas de cuerpo si se supone que somos homúnculos hechos con el mismo molde...?\""
+    }
+  ]
+}

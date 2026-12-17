@@ -1,0 +1,329 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 2871,
+      "columna": "string",
+      "id": "311012",
+      "original": "Can only be used on the first turn.",
+      "traduccion": "Solo se puede usar en el primer turno."
+    },
+    {
+      "linea": 2872,
+      "columna": "string",
+      "id": "311013",
+      "original": "Your scoring cards are invisible to the opponent.",
+      "traduccion": "El rival no puede ver las cartas con las que puntúas."
+    },
+    {
+      "linea": 2874,
+      "columna": "string",
+      "id": "311015",
+      "original": "MP cost: 10",
+      "traduccion": "Costo de MP: 10"
+    },
+    {
+      "linea": 2875,
+      "columna": "string",
+      "id": "311016",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2876,
+      "columna": "string",
+      "id": "311017",
+      "original": "Points are tripled if you end the round on the turn this is used.",
+      "traduccion": "Triplica los puntos si cierras la ronda en el turno en que lo usas."
+    },
+    {
+      "linea": 2877,
+      "columna": "string",
+      "id": "311018",
+      "original": "Example",
+      "traduccion": "Ejemplo"
+    },
+    {
+      "linea": 2878,
+      "columna": "string",
+      "id": "311019",
+      "original": "Points at end of round\t5 pts",
+      "traduccion": "Puntos al final de la ronda\t5 ptos."
+    },
+    {
+      "linea": 2880,
+      "columna": "string",
+      "id": "311021",
+      "original": "NP Effect (×2)\t10 points",
+      "traduccion": "Efecto del Noble Phantasm (×2)\t10 puntos"
+    },
+    {
+      "linea": 2882,
+      "columna": "string",
+      "id": "311023",
+      "original": "Total\t15 points",
+      "traduccion": "Total\t15 puntos"
+    },
+    {
+      "linea": 2884,
+      "columna": "string",
+      "id": "311025",
+      "original": "MP cost: 20",
+      "traduccion": "Costo de MP: 20"
+    },
+    {
+      "linea": 2885,
+      "columna": "string",
+      "id": "311026",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2886,
+      "columna": "string",
+      "id": "311027",
+      "original": "Damage increased by 10 pts if you end the round on the turn this is used.",
+      "traduccion": "Aumenta en 10 el daño si cierras la ronda en el turno en que lo usas."
+    },
+    {
+      "linea": 2887,
+      "columna": "string",
+      "id": "311028",
+      "original": "Example",
+      "traduccion": "Ejemplo"
+    },
+    {
+      "linea": 2888,
+      "columna": "string",
+      "id": "311029",
+      "original": "Points at end of round\t3 pts",
+      "traduccion": "Puntos al final de la ronda\t3 ptos."
+    },
+    {
+      "linea": 2890,
+      "columna": "string",
+      "id": "311031",
+      "original": "NP Effect (+10)\t10 pts",
+      "traduccion": "Efecto del Noble Phantasm (+10)\t10 ptos."
+    },
+    {
+      "linea": 2892,
+      "columna": "string",
+      "id": "311033",
+      "original": "Total\t13 pts",
+      "traduccion": "Total\t13 ptos."
+    },
+    {
+      "linea": 2894,
+      "columna": "string",
+      "id": "311035",
+      "original": "MP cost: ",
+      "traduccion": "Costo de MP: "
+    },
+    {
+      "linea": 2895,
+      "columna": "string",
+      "id": "311036",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2896,
+      "columna": "string",
+      "id": "311037",
+      "original": "Restores a random number of points.\t(1–5 pts)",
+      "traduccion": "Recupera una cantidad de puntos al azar.\t(1 a 5 ptos.)"
+    },
+    {
+      "linea": 2898,
+      "columna": "string",
+      "id": "311039",
+      "original": "MP cost: 8",
+      "traduccion": "Costo de MP: 8"
+    },
+    {
+      "linea": 2899,
+      "columna": "string",
+      "id": "311040",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2900,
+      "columna": "string",
+      "id": "311041",
+      "original": "Draws a card to complete a hand.\t(Draws a card still in the deck that will give the highest-scoring hand)",
+      "traduccion": "Roba una carta para completar una combinación.\t(Del mazo, roba la que te dé la combinación con más puntos)"
+    },
+    {
+      "linea": 2901,
+      "columna": "string",
+      "id": "311042",
+      "original": "Example",
+      "traduccion": "Ejemplo"
+    },
+    {
+      "linea": 2902,
+      "columna": "string",
+      "id": "311043",
+      "original": "When one more card is needed\tto create Inoshikacho",
+      "traduccion": "Si falta una carta\tpara formar Inoshikacho"
+    },
+    {
+      "linea": 2903,
+      "columna": "string",
+      "id": "311044",
+      "original": "and a Butterfly card is still in the deck,",
+      "traduccion": "y aún queda una carta de mariposa en el mazo,"
+    },
+    {
+      "linea": 2904,
+      "columna": "string",
+      "id": "311045",
+      "original": "the next card drawn\twill be Butterfly.",
+      "traduccion": "la próxima carta que robes\tserá la de mariposa."
+    },
+    {
+      "linea": 2906,
+      "columna": "string",
+      "id": "311047",
+      "original": "MP cost: ",
+      "traduccion": "Costo de MP: "
+    },
+    {
+      "linea": 2907,
+      "columna": "string",
+      "id": "311048",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2908,
+      "columna": "string",
+      "id": "311049",
+      "original": "View two cards in the opponent's hand.",
+      "traduccion": "Muestra dos cartas de la mano del rival."
+    },
+    {
+      "linea": 2910,
+      "columna": "string",
+      "id": "311051",
+      "original": "MP cost: 3",
+      "traduccion": "Costo de MP: 3"
+    },
+    {
+      "linea": 2911,
+      "columna": "string",
+      "id": "311052",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2912,
+      "columna": "string",
+      "id": "311053",
+      "original": "Steal one random scoring card from the opponent.",
+      "traduccion": "Roba al azar una carta válida para puntuar del rival."
+    },
+    {
+      "linea": 2914,
+      "columna": "string",
+      "id": "311055",
+      "original": "MP cost: 5",
+      "traduccion": "Costo de MP: 5"
+    },
+    {
+      "linea": 2915,
+      "columna": "string",
+      "id": "311056",
+      "original": "Can only be used on the first turn.",
+      "traduccion": "Solo se puede usar en el primer turno."
+    },
+    {
+      "linea": 2916,
+      "columna": "string",
+      "id": "311057",
+      "original": "Change 1–2 Kasu cards into Ko cards.\tHowever, when the Kasu cards are January, March, August, November, or December, and there are still Ko cards in the deck...",
+      "traduccion": "Convierte una o dos cartas Kasu en cartas Ko.\tPara ello, las cartas Kasu deben ser de enero, marzo, agosto, noviembre o diciembre, y deben quedar cartas Ko en el mazo..."
+    },
+    {
+      "linea": 2917,
+      "columna": "string",
+      "id": "311058",
+      "original": "Example",
+      "traduccion": "Ejemplo"
+    },
+    {
+      "linea": 2918,
+      "columna": "string",
+      "id": "311059",
+      "original": "When there are Kasu cards in the hand",
+      "traduccion": "Si tienes cartas Kasu en la mano"
+    },
+    {
+      "linea": 2919,
+      "columna": "string",
+      "id": "311060",
+      "original": "and Ko cards in the deck,",
+      "traduccion": "y quedan cartas Ko en el mazo,"
+    },
+    {
+      "linea": 2920,
+      "columna": "string",
+      "id": "311061",
+      "original": "Kasu cards in the hand will be changed into Ko cards.",
+      "traduccion": "las cartas Kasu de tu mano se convierten en cartas Ko."
+    },
+    {
+      "linea": 2922,
+      "columna": "string",
+      "id": "311063",
+      "original": "MP cost: 0",
+      "traduccion": "Costo de MP: 0"
+    },
+    {
+      "linea": 2923,
+      "columna": "string",
+      "id": "311064",
+      "original": "Activates automatically at the start of the match.",
+      "traduccion": "Se activa automáticamente al comienzo de la partida."
+    },
+    {
+      "linea": 2924,
+      "columna": "string",
+      "id": "311065",
+      "original": "Nullifies up to 11 pts of damage.\t(Adds 11 to owned points)",
+      "traduccion": "Anula hasta 11 puntos de daño.\t(Suma 11 a tus puntos)"
+    },
+    {
+      "linea": 2926,
+      "columna": "string",
+      "id": "311067",
+      "original": "MP cost: 6",
+      "traduccion": "Costo de MP: 6"
+    },
+    {
+      "linea": 2927,
+      "columna": "string",
+      "id": "311068",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Se puede usar al comienzo de tu turno."
+    },
+    {
+      "linea": 2928,
+      "columna": "string",
+      "id": "311069",
+      "original": "While you are in Koi-Koi,\tdeals 1 point of damage to the opponent each turn\tand restores 1 MP per turn.",
+      "traduccion": "Mientras estés en Koi-Koi,\tinflige 1 punto de daño al rival por turno\ty recupera 1 MP por turno."
+    },
+    {
+      "linea": 2930,
+      "columna": "string",
+      "id": "311071",
+      "original": "MP cost: 5",
+      "traduccion": "Costo de MP: 5"
+    }
+  ]
+}

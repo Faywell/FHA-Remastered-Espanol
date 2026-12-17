@@ -1,0 +1,518 @@
+{
+  "sha256_origen": "461a3d80ed43623e9c888364d49346f3d196babc45cfd539fc1e9e87f893bf33",
+  "contenedor": "smashboot.dat",
+  "ruta_interna": ".smash/locale/us/epk/smashsysteminternalstring.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "jp",
+      "id": "3000000001",
+      "original": "OK",
+      "traduccion": "ACEPTAR"
+    },
+    {
+      "linea": 4,
+      "columna": "jp",
+      "id": "3000000002",
+      "original": "CANCEL",
+      "traduccion": "CANCELAR"
+    },
+    {
+      "linea": 5,
+      "columna": "jp",
+      "id": "3000000003",
+      "original": "YES",
+      "traduccion": "SÍ"
+    },
+    {
+      "linea": 6,
+      "columna": "jp",
+      "id": "3000000004",
+      "original": "NO",
+      "traduccion": "NO"
+    },
+    {
+      "linea": 7,
+      "columna": "jp",
+      "id": "3000000005",
+      "original": "RETRY",
+      "traduccion": "REINTENTAR"
+    },
+    {
+      "linea": 8,
+      "columna": "jp",
+      "id": "3000000006",
+      "original": "BACK TO TITLE",
+      "traduccion": "VOLVER AL TÍTULO"
+    },
+    {
+      "linea": 9,
+      "columna": "jp",
+      "id": "3000000007",
+      "original": "Verifying Files...",
+      "traduccion": "Verificando archivos..."
+    },
+    {
+      "linea": 10,
+      "columna": "jp",
+      "id": "3000000008",
+      "original": "Extracting...",
+      "traduccion": "Extrayendo..."
+    },
+    {
+      "linea": 11,
+      "columna": "jp",
+      "id": "3000000009",
+      "original": "Downloading...",
+      "traduccion": "Descargando..."
+    },
+    {
+      "linea": 12,
+      "columna": "jp",
+      "id": "3000000010",
+      "original": "Installing…",
+      "traduccion": "Instalando…"
+    },
+    {
+      "linea": 14,
+      "columna": "jp",
+      "id": "3000000012",
+      "original": "Check",
+      "traduccion": "Comprobar"
+    },
+    {
+      "linea": 15,
+      "columna": "jp",
+      "id": "3000000013",
+      "original": "Information",
+      "traduccion": "Información"
+    },
+    {
+      "linea": 16,
+      "columna": "jp",
+      "id": "3000000014",
+      "original": "Game Pad Device Configuration",
+      "traduccion": "Configuración del mando"
+    },
+    {
+      "linea": 17,
+      "columna": "jp",
+      "id": "3000000015",
+      "original": "Button",
+      "traduccion": "Botón"
+    },
+    {
+      "linea": 18,
+      "columna": "jp",
+      "id": "3000000016",
+      "original": "Z-aN Account(Email Address)",
+      "traduccion": "Cuenta de Z-aN (correo electrónico)"
+    },
+    {
+      "linea": 19,
+      "columna": "jp",
+      "id": "3000000017",
+      "original": "Password",
+      "traduccion": "Contraseña"
+    },
+    {
+      "linea": 20,
+      "columna": "jp",
+      "id": "3000000018",
+      "original": "fuzz ID(Email Address)",
+      "traduccion": "ID de fuzz (correo electrónico)"
+    },
+    {
+      "linea": 21,
+      "columna": "jp",
+      "id": "3000000019",
+      "original": "Password",
+      "traduccion": "Contraseña"
+    },
+    {
+      "linea": 22,
+      "columna": "jp",
+      "id": "3000000020",
+      "original": "Email Address",
+      "traduccion": "Dirección de correo electrónico"
+    },
+    {
+      "linea": 23,
+      "columna": "jp",
+      "id": "3000000021",
+      "original": "Product key",
+      "traduccion": "Clave de producto"
+    },
+    {
+      "linea": 26,
+      "columna": "jp",
+      "id": "4000000002",
+      "original": "WSST Western Samoa Time",
+      "traduccion": "Hora de Samoa Occidental (WSST)"
+    },
+    {
+      "linea": 27,
+      "columna": "jp",
+      "id": "4000000003",
+      "original": "HST Hawaii Time",
+      "traduccion": "Hora de Hawái (HST)"
+    },
+    {
+      "linea": 28,
+      "columna": "jp",
+      "id": "4000000004",
+      "original": "AKST Alaska time",
+      "traduccion": "Hora de Alaska (AKST)"
+    },
+    {
+      "linea": 29,
+      "columna": "jp",
+      "id": "4000000005",
+      "original": "PST Pacific time",
+      "traduccion": "Hora del Pacífico (PST)"
+    },
+    {
+      "linea": 30,
+      "columna": "jp",
+      "id": "4000000006",
+      "original": "MST Mountain time",
+      "traduccion": "Hora de la Montaña (MST)"
+    },
+    {
+      "linea": 31,
+      "columna": "jp",
+      "id": "4000000007",
+      "original": "CST Central time",
+      "traduccion": "Hora central (CST)"
+    },
+    {
+      "linea": 32,
+      "columna": "jp",
+      "id": "4000000008",
+      "original": "COT Colombia time",
+      "traduccion": "Hora de Colombia (COT)"
+    },
+    {
+      "linea": 33,
+      "columna": "jp",
+      "id": "4000000009",
+      "original": "VET Venezuela time",
+      "traduccion": "Hora de Venezuela (VET)"
+    },
+    {
+      "linea": 34,
+      "columna": "jp",
+      "id": "4000000010",
+      "original": "ART Argentina time",
+      "traduccion": "Hora de Argentina (ART)"
+    },
+    {
+      "linea": 35,
+      "columna": "jp",
+      "id": "4000000011",
+      "original": "FNT Fernando de Noronha time",
+      "traduccion": "Hora de Fernando de Noronha (FNT)"
+    },
+    {
+      "linea": 36,
+      "columna": "jp",
+      "id": "4000000012",
+      "original": "AZOT Azores time",
+      "traduccion": "Hora de las Azores (AZOT)"
+    },
+    {
+      "linea": 37,
+      "columna": "jp",
+      "id": "4000000013",
+      "original": "GMT Greenwich Mean Time",
+      "traduccion": "Hora media de Greenwich (GMT)"
+    },
+    {
+      "linea": 38,
+      "columna": "jp",
+      "id": "4000000014",
+      "original": "CET Central European Time",
+      "traduccion": "Hora de Europa Central (CET)"
+    },
+    {
+      "linea": 39,
+      "columna": "jp",
+      "id": "4000000015",
+      "original": "SAST South Africa time",
+      "traduccion": "Hora de Sudáfrica (SAST)"
+    },
+    {
+      "linea": 40,
+      "columna": "jp",
+      "id": "4000000016",
+      "original": "AST Arabic time",
+      "traduccion": "Hora de Arabia (AST)"
+    },
+    {
+      "linea": 41,
+      "columna": "jp",
+      "id": "4000000017",
+      "original": "MSK Moscow time",
+      "traduccion": "Hora de Moscú (MSK)"
+    },
+    {
+      "linea": 42,
+      "columna": "jp",
+      "id": "4000000018",
+      "original": "IST India Time",
+      "traduccion": "Hora de India (IST)"
+    },
+    {
+      "linea": 43,
+      "columna": "jp",
+      "id": "4000000019",
+      "original": "MMT Myanmar time",
+      "traduccion": "Hora de Myanmar (MMT)"
+    },
+    {
+      "linea": 44,
+      "columna": "jp",
+      "id": "4000000020",
+      "original": "WIB Western Indonesia time",
+      "traduccion": "Hora de Indonesia Occidental (WIB)"
+    },
+    {
+      "linea": 45,
+      "columna": "jp",
+      "id": "4000000021",
+      "original": "CST Beijing time",
+      "traduccion": "Hora de Pekín (CST)"
+    },
+    {
+      "linea": 46,
+      "columna": "jp",
+      "id": "4000000022",
+      "original": "JST Japan time",
+      "traduccion": "Hora de Japón (JST)"
+    },
+    {
+      "linea": 47,
+      "columna": "jp",
+      "id": "4000000023",
+      "original": "AEST Australia Eastern Time",
+      "traduccion": "Hora del este de Australia (AEST)"
+    },
+    {
+      "linea": 48,
+      "columna": "jp",
+      "id": "4000000024",
+      "original": "VLAT Vladivostok time",
+      "traduccion": "Hora de Vladivostok (VLAT)"
+    },
+    {
+      "linea": 49,
+      "columna": "jp",
+      "id": "4000000025",
+      "original": "NZST New Zealand time",
+      "traduccion": "Hora de Nueva Zelanda (NZST)"
+    },
+    {
+      "linea": 50,
+      "columna": "jp",
+      "id": "4000000026",
+      "original": "WSST Western Samoa Time",
+      "traduccion": "Hora de Samoa Occidental (WSST)"
+    },
+    {
+      "linea": 51,
+      "columna": "jp",
+      "id": "4000000027",
+      "original": "LINT Rhine Islands time",
+      "traduccion": "Hora de las islas de la Línea (LINT)"
+    },
+    {
+      "linea": 52,
+      "columna": "jp",
+      "id": "1",
+      "original": "Could not connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 53,
+      "columna": "jp",
+      "id": "3",
+      "original": "Network timed out.",
+      "traduccion": "Se agotó el tiempo de espera de la conexión."
+    },
+    {
+      "linea": 54,
+      "columna": "jp",
+      "id": "4",
+      "original": "No response from DNS server. Check your network environment.",
+      "traduccion": "El servidor DNS no respondió. Comprueba la conexión de red."
+    },
+    {
+      "linea": 55,
+      "columna": "jp",
+      "id": "6",
+      "original": "Failed to receive data.",
+      "traduccion": "No se pudieron recibir los datos."
+    },
+    {
+      "linea": 56,
+      "columna": "jp",
+      "id": "12",
+      "original": "Failed to send data.",
+      "traduccion": "No se pudieron enviar los datos."
+    },
+    {
+      "linea": 57,
+      "columna": "jp",
+      "id": "18",
+      "original": "Out of memory.",
+      "traduccion": "No hay suficiente memoria."
+    },
+    {
+      "linea": 58,
+      "columna": "jp",
+      "id": "22",
+      "original": "Processing was aborted.",
+      "traduccion": "Se interrumpió la operación."
+    },
+    {
+      "linea": 59,
+      "columna": "jp",
+      "id": "23",
+      "original": "The application was forcibly closed the last time it was started. A repair process will now be performed.",
+      "traduccion": "La última vez que se inició, la aplicación se cerró de forma forzada. Ahora se repararán los archivos."
+    },
+    {
+      "linea": 60,
+      "columna": "jp",
+      "id": "24",
+      "original": "No items available for sale.",
+      "traduccion": "No hay artículos a la venta."
+    },
+    {
+      "linea": 61,
+      "columna": "jp",
+      "id": "26",
+      "original": "Repair process failed.",
+      "traduccion": "No se pudo completar la reparación."
+    },
+    {
+      "linea": 62,
+      "columna": "jp",
+      "id": "27",
+      "original": "The purchase process has been aborted.",
+      "traduccion": "Se interrumpió la compra."
+    },
+    {
+      "linea": 63,
+      "columna": "jp",
+      "id": "28",
+      "original": "An error occurred during purchase.",
+      "traduccion": "Ocurrió un error durante la compra."
+    },
+    {
+      "linea": 64,
+      "columna": "jp",
+      "id": "30",
+      "original": "An error occurred during purchase.",
+      "traduccion": "Ocurrió un error durante la compra."
+    },
+    {
+      "linea": 65,
+      "columna": "jp",
+      "id": "31",
+      "original": "Purchases are prohibited by the device settings.",
+      "traduccion": "La configuración del dispositivo impide realizar compras."
+    },
+    {
+      "linea": 66,
+      "columna": "jp",
+      "id": "37",
+      "original": "Could not purchase. Check your settings.",
+      "traduccion": "No se pudo realizar la compra. Comprueba la configuración."
+    },
+    {
+      "linea": 67,
+      "columna": "jp",
+      "id": "43",
+      "original": "Could not purchase. Check your settings.",
+      "traduccion": "No se pudo realizar la compra. Comprueba la configuración."
+    },
+    {
+      "linea": 68,
+      "columna": "jp",
+      "id": "44",
+      "original": "Could not purchase. Check your settings.",
+      "traduccion": "No se pudo realizar la compra. Comprueba la configuración."
+    },
+    {
+      "linea": 69,
+      "columna": "jp",
+      "id": "47",
+      "original": "Already purchased.",
+      "traduccion": "Ya comprado."
+    },
+    {
+      "linea": 70,
+      "columna": "jp",
+      "id": "48",
+      "original": "Failed to write the file. Please check if the storage capacity is insufficient, etc.",
+      "traduccion": "No se pudo escribir el archivo. Comprueba que haya suficiente espacio de almacenamiento."
+    },
+    {
+      "linea": 71,
+      "columna": "jp",
+      "id": "49",
+      "original": "Out of memory.",
+      "traduccion": "No hay suficiente memoria."
+    },
+    {
+      "linea": 72,
+      "columna": "jp",
+      "id": "51",
+      "original": "Could not read file.",
+      "traduccion": "No se pudo leer el archivo."
+    },
+    {
+      "linea": 73,
+      "columna": "jp",
+      "id": "59",
+      "original": "Wrong password, or password has expired.",
+      "traduccion": "La contraseña es incorrecta o ha caducado."
+    },
+    {
+      "linea": 74,
+      "columna": "jp",
+      "id": "61",
+      "original": "Data has been moved to another device.",
+      "traduccion": "Los datos se trasladaron a otro dispositivo."
+    },
+    {
+      "linea": 75,
+      "columna": "jp",
+      "id": "62",
+      "original": " Invalid gift code.",
+      "traduccion": " Código de regalo no válido."
+    },
+    {
+      "linea": 76,
+      "columna": "jp",
+      "id": "63",
+      "original": "This gift code has already been used.",
+      "traduccion": "Este código de regalo ya se utilizó."
+    },
+    {
+      "linea": 77,
+      "columna": "jp",
+      "id": "65",
+      "original": "The purchase process has been cancelled.",
+      "traduccion": "Se canceló la compra."
+    },
+    {
+      "linea": 78,
+      "columna": "jp",
+      "id": "68",
+      "original": "No purchase history found.",
+      "traduccion": "No se encontró un historial de compras."
+    }
+  ]
+}

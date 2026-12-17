@@ -1,0 +1,504 @@
+{
+  "sha256_origen": "74489a46cd036effca6543be980cf9d31580a766917ed0eb60a1df7227960b74",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/228p63us5mt0ib64rlcbdj9mbg.epk",
+  "entradas": [
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "40592",
+      "original": "No message from Tohsaka... At this point, I can only try calling her house.",
+      "traduccion": "Ningún mensaje de Tohsaka... A estas alturas, solo me queda llamar a su casa."
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "40593",
+      "original": "I can think that it's proof that she's out if I don't get ahold of her. Did she have any convenient ways to reach her like a voicemail...? I'm sure she did.[lr]",
+      "traduccion": "Si no contesta, puedo dar por hecho que salió. ¿Tendría algo práctico para dejarle recados, como un contestador...? Seguro que sí.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "40594",
+      "original": "Even if we miss each other, I can just leave a message there...",
+      "traduccion": "Aunque no coincidamos, puedo dejarle un mensaje ahí..."
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "40595",
+      "original": "\"...Hello, this is Tohsaka.\"[lr]",
+      "traduccion": "\"...Hola. Habla Tohsaka\".[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "40596",
+      "original": "\"...Wait.\"[lr]",
+      "traduccion": "\"...Un momento\".[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "40597",
+      "original": "Why is Tohsaka answering the phone?",
+      "traduccion": "¿Por qué contesta Tohsaka?"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "40598",
+      "original": "\"Hello, this is Emiya... It's you, right, Tohsaka?\"[lr]",
+      "traduccion": "\"Hola, soy Emiya... Eres tú, ¿verdad, Tohsaka?\"[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "40599",
+      "original": "\"Yes, who else...would pick up the phone here?\"[lr]",
+      "traduccion": "\"Sí, ¿quién más... iba a contestar aquí?\"[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "40600",
+      "original": "\"That's true, but... Hey, Tohsaka, what time is it over there?\"[lr]",
+      "traduccion": "\"Es verdad, pero... Oye, Tohsaka, ¿qué hora tienes?\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "40601",
+      "original": "\"11:25...\"[lr]",
+      "traduccion": "\"Las once y veinticinco...\".[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "40602",
+      "original": "\"We said we were meeting in Shinto at 11, right?\"",
+      "traduccion": "\"Quedamos de vernos en Shinto a las once, ¿verdad?\""
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "40603",
+      "original": "...I hear a small gasp.[lr]",
+      "traduccion": "...Oigo un pequeño sobresalto.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "40604",
+      "original": "That's weird... She's breathing a little hard, isn't she...?",
+      "traduccion": "Qué raro... Se le oye respirar con algo de dificultad, ¿verdad...?"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "40605",
+      "original": "\"Oh... So my clock wasn't ahead...\"[lr]",
+      "traduccion": "\"Ah... Así que mi reloj no estaba adelantado...\".[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "40606",
+      "original": "\"Hey, are you okay, Tohsaka? You're acting weird, is there something wrong?\"[lr]",
+      "traduccion": "\"Oye, ¿estás bien, Tohsaka? Estás actuando raro. ¿Pasa algo?\"[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "40607",
+      "original": "\"Weird? That's not true, I... Oh...\"",
+      "traduccion": "\"¿Raro? No es verdad. Yo... Ah...\""
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "40608",
+      "original": "I hear something collapse.[playstop time=800 nowait=true][lr]",
+      "traduccion": "Oigo que algo cae.[playstop time=800 nowait=true][lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "40609",
+      "original": "My stomach area gets cold from worry.",
+      "traduccion": "Se me hace un nudo helado en el estómago."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "40610",
+      "original": "\"[shock vmax=20 time=300 count=-2]Tohsaka! Are you okay!?\"[lr]",
+      "traduccion": "\"[shock vmax=20 time=300 count=-2]¡Tohsaka! ¿¡Estás bien!?\"[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "40611",
+      "original": "\"I'm fine... I just tripped...\"[lr]",
+      "traduccion": "\"Estoy bien... Solo tropecé...\".[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "40612",
+      "original": "Tohsaka's voice fades and I hear the echo of a thumping sound.[lr]",
+      "traduccion": "La voz de Tohsaka se desvanece y oigo el eco de un golpe seco.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "40613",
+      "original": "The receiver must've fallen from Tohsaka's hand...[se storage=se028 nowait=true]",
+      "traduccion": "Se le debe haber caído el auricular de la mano...[se storage=se028 nowait=true]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "40614",
+      "original": "\"Tohsaka! Hey, answer me! What happened!?\"[lr]",
+      "traduccion": "\"¡Tohsaka! ¡Oye, contéstame! ¿¡Qué pasó!?\"[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "40616",
+      "original": "I don't hear anything from the receiver.[lr]",
+      "traduccion": "No oigo nada por el auricular.[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "40618",
+      "original": "I don't know what's going on, but Tohsaka has collapsed at her home. There's no mistake about that.[lr]",
+      "traduccion": "No sé qué pasa, pero Tohsaka se ha desplomado en casa. De eso no hay duda.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "40619",
+      "original": "I don't want to think about it, but if Tohsaka got attacked by someone[line len=2]",
+      "traduccion": "No quiero ni pensarlo, pero si alguien la atacó[line len=2]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "40620",
+      "original": "I slam the receiver down and run to the bus stop.[lr]",
+      "traduccion": "Cuelgo de golpe y corro a la parada del autobús.[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "40621",
+      "original": "Before I think about things, my body reacts first.",
+      "traduccion": "Antes de que pueda pensar, mi cuerpo ya está en marcha."
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "40622",
+      "original": "I put the fare into the fare box in frustration and head to Tohsaka's house at full speed.",
+      "traduccion": "Echo el dinero en la caja del autobús, desesperado, y parto hacia la casa de Tohsaka lo más rápido que puedo."
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "40624",
+      "original": "Worst case scenario, should I call an ambulance?[lr]",
+      "traduccion": "En el peor de los casos, ¿debería llamar a una ambulancia?[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "40625",
+      "original": "No, Tohsaka's house is a workshop, so it's not good to have outsiders inside.[lr]",
+      "traduccion": "No, la casa de Tohsaka es un taller de magia. No conviene que entren personas ajenas.[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "40626",
+      "original": "If it's beyond my control, I'll get help from Sakura or Saber.",
+      "traduccion": "Si la situación me supera, pediré ayuda a Sakura o a Saber."
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "40627",
+      "original": "I run up the hill with big strides.[lr]",
+      "traduccion": "Subo la colina a zancadas.[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "40628",
+      "original": "I haven't trained enough. I'm about to run out of breath from all this confusion.[lr]",
+      "traduccion": "No he entrenado lo suficiente. Con toda esta confusión, estoy a punto de quedarme sin aliento.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "40629",
+      "original": "Tohsaka has been acting weird since this morning. Had I noticed at that time, then it wouldn't have turned into this situation...!",
+      "traduccion": "Tohsaka se comportaba raro desde esta mañana. ¡Si me hubiera dado cuenta entonces, no habríamos acabado así...!"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "40631",
+      "original": "A bad image flashes through my mind.[lr]",
+      "traduccion": "Una imagen terrible me cruza la mente.[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "40632",
+      "original": "\"...What am I thinking...!?\"[lr]",
+      "traduccion": "\"¿¡En qué estoy pensando...!?\"[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "40633",
+      "original": "There's no need for that.[lr]",
+      "traduccion": "No hace falta pensar eso.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "40634",
+      "original": "I just need to run at full speed and check up on her.",
+      "traduccion": "Solo tengo que llegar cuanto antes y ver cómo está."
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "40635",
+      "original": "I arrive.[shock vmax=15 time=1700 count=5][lr]",
+      "traduccion": "Llego.[shock vmax=15 time=1700 count=5][lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "40636",
+      "original": "\"Tohsaka! I'm coming in!\"[lr]",
+      "traduccion": "\"¡Tohsaka! ¡Voy a entrar!\"[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "40637",
+      "original": "I push open the door.[lr]",
+      "traduccion": "Empujo la puerta.[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "40638",
+      "original": "And Tohsaka...doesn't show up to complain about me being loud.[lr]",
+      "traduccion": "Y Tohsaka... no aparece para quejarse del ruido.[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "40639",
+      "original": "I didn't have to break open the door. I get in, as if rolling in through the crack of the open door.",
+      "traduccion": "No tengo que echar abajo la puerta. Me cuelo por la abertura casi rodando."
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "40640",
+      "original": "The telephone cord is stretched out, leaving the receiver hanging on the floor.[playstop time=800 nowait=true][lr]",
+      "traduccion": "El cable del teléfono está estirado y el auricular cuelga hasta el suelo.[playstop time=800 nowait=true][lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "40641",
+      "original": "\"...Tohsaka.\"[lr]",
+      "traduccion": "\"...Tohsaka\".[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "40642",
+      "original": "For a moment, the red furniture creates the illusion that they're covered in blood. I look for Tohsaka among them.[lr]",
+      "traduccion": "Por un momento, el rojo de los muebles me hace creer que están cubiertos de sangre. Busco a Tohsaka entre ellos.[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "40643",
+      "original": "...There she is. She was collapsed face up on the sofa in the middle of the room.",
+      "traduccion": "...Ahí está. Se desplomó boca arriba en el sofá del centro de la sala."
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "40645",
+      "original": "I look to see if there are any wounds or bleeding.[lr]",
+      "traduccion": "Busco heridas o rastros de sangre.[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "40646",
+      "original": "There are no wounds that stand out, but I need to be careful to not move her in case she hit herself somewhere.[lr]",
+      "traduccion": "No veo ninguna herida evidente, pero tengo que evitar moverla por si se golpeó en alguna parte.[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "40647",
+      "original": "No, more importantly, is she conscious?",
+      "traduccion": "No, antes que nada, ¿está consciente?"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "40648",
+      "original": "\"...Hey, Tohsaka.\"[lr]",
+      "traduccion": "\"...Oye, Tohsaka\".[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "40649",
+      "original": "I call out to her timidly.[lr]",
+      "traduccion": "La llamo con cautela.[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "40650",
+      "original": "I have to continue calling to her in a loud voice until there's a reaction, ensure that her airways are unobstructed and relaxed, and call the ambulance right away...",
+      "traduccion": "Tengo que seguir llamándola en voz alta hasta que reaccione, comprobar que puede respirar sin obstrucciones y llamar enseguida a una ambulancia..."
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "40651",
+      "original": "\"...Mm... O-oh?\"[lr]",
+      "traduccion": "\"...Mmm... ¿A-ah?\"[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "40652",
+      "original": "I must've woken her, as Tohsaka shakes her head like she's clearing cobwebs.[lr]",
+      "traduccion": "Debí de despertarla, porque Tohsaka sacude la cabeza como si tratara de despejarse.[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "40653",
+      "original": "[move textoff=0 opacity=255 base=凛私服10d頬(中) cx=110 storage=凛私服10d頬(中) py=531 px=219 affine=(196,544,3.814,1,200,110,278)(154,575,5.528,1,0,110,278) time=350 cy=278 mag=1 deg=+0.0 accel=2 spline=1][se storage=se215.wav]But, she collapses back on the sofa without energy.[wm canskip=0][movefg textoff=0 opacity=0 left=6 top=604 time=0 accel=0 storage=凛私服10d頬(中)][chgfg textoff=0 time=300 storage=凛私服10a頬(中)]",
+      "traduccion": "[move textoff=0 opacity=255 base=凛私服10d頬(中) cx=110 storage=凛私服10d頬(中) py=531 px=219 affine=(196,544,3.814,1,200,110,278)(154,575,5.528,1,0,110,278) time=350 cy=278 mag=1 deg=+0.0 accel=2 spline=1][se storage=se215.wav]Pero vuelve a dejarse caer en el sofá, sin fuerzas.[wm canskip=0][movefg textoff=0 opacity=0 left=6 top=604 time=0 accel=0 storage=凛私服10d頬(中)][chgfg textoff=0 time=300 storage=凛私服10a頬(中)]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "40654",
+      "original": "\"Why...are you...here...?\"[lr]",
+      "traduccion": "\"¿Por qué... estás... aquí...?\"[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "40655",
+      "original": "\"Well, you collapsed in the middle of our call. Don't you remember?\"[lr]",
+      "traduccion": "\"Bueno, te desplomaste en mitad de la llamada. ¿No te acuerdas?\"[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "40656",
+      "original": "\"Oh...yeah.[lr]",
+      "traduccion": "\"Ah... sí.[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "40657",
+      "original": "[chgfg time=300 storage=凛私服12d頬(中) textoff=0]That's why I tried to go out and came back once...[chgfg time=300 storage=凛私服08b頬(中) textoff=0]I...\"",
+      "traduccion": "[chgfg time=300 storage=凛私服12d頬(中) textoff=0]Por eso intenté salir y volví un momento...[chgfg time=300 storage=凛私服08b頬(中) textoff=0] Yo...\""
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "40658",
+      "original": "...Her usual spirit is gone.[lr]",
+      "traduccion": "...Se le ha ido toda la energía que tiene siempre.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "40659",
+      "original": "As if being overcome by an intense memory lapse, Tohsaka answers unsteadily, faltering between her words.",
+      "traduccion": "Responde con dificultad, tropieza con las palabras como si hubiera perdido el hilo de lo ocurrido."
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "40660",
+      "original": "\"Thanks for...coming to get me... We need to leave soon.\"[lr]",
+      "traduccion": "\"Gracias por... venir a buscarme... Tenemos que salir pronto\".[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "40661",
+      "original": "[chgfg time=300 storage=凛私服12a頬(中) textoff=0][move textoff=0 time=270 path=(149,147,255)(161,159,255)(108,112,255)(91,111,255)(127,86,255)(132,98,255)(159,85,255) storage=凛私服12a頬(中) accel=-1.2 spline=1]Tohsaka tries to get up again, but her arm on the sofa is shaking.[wm canskip=0][lr]",
+      "traduccion": "[chgfg time=300 storage=凛私服12a頬(中) textoff=0][move textoff=0 time=270 path=(149,147,255)(161,159,255)(108,112,255)(91,111,255)(127,86,255)(132,98,255)(159,85,255) storage=凛私服12a頬(中) accel=-1.2 spline=1]Tohsaka trata de incorporarse, pero le tiembla el brazo que apoya en el sofá.[wm canskip=0][lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "40662",
+      "original": "[chgfg time=300 storage=凛私服13a(中) textoff=0]No, she can't even get up like this.[lr]",
+      "traduccion": "[chgfg time=300 storage=凛私服13a(中) textoff=0]No. Así no puede ni levantarse.[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "40663",
+      "original": "I go to Tohsaka's side and put a hand on her forehead.",
+      "traduccion": "Me acerco y le pongo una mano en la frente."
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "40664",
+      "original": "\"...I knew it. You still haven't gotten better, right?\"[lr]",
+      "traduccion": "\"...Lo sabía. Todavía no te recuperas, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "40665",
+      "original": "Just as I expected, Tohsaka's forehead is hot.[lr]",
+      "traduccion": "Tal como esperaba, tiene la frente ardiendo.[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "40666",
+      "original": "Her fever's gotten so bad that she'll collapse if she forces herself.[lr]",
+      "traduccion": "Tiene tanta fiebre que se desplomará si se esfuerza.[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "40667",
+      "original": "She's fainted before at school too, so she must not be feeling well. She might've cooled her body even more by sleeping here.",
+      "traduccion": "Ya se había desmayado antes en la escuela, así que debe de sentirse mal. Dormir aquí quizá haya hecho que se enfriara aún más."
+    }
+  ]
+}

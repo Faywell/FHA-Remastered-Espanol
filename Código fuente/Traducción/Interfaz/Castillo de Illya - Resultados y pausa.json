@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 2293,
+      "columna": "string",
+      "id": "260009",
+      "original": "Who will you play as?",
+      "traduccion": "¿Con quién vas a jugar?"
+    },
+    {
+      "linea": 2294,
+      "columna": "string",
+      "id": "260010",
+      "original": "pick a",
+      "traduccion": "elige un"
+    },
+    {
+      "linea": 2295,
+      "columna": "string",
+      "id": "260011",
+      "original": "character",
+      "traduccion": "personaje"
+    },
+    {
+      "linea": 2298,
+      "columna": "string",
+      "id": "260014",
+      "original": "Are you sure? Yes No",
+      "traduccion": "¿Confirmas? Sí No"
+    },
+    {
+      "linea": 2299,
+      "columna": "string",
+      "id": "270017",
+      "original": "1st",
+      "traduccion": "1.º"
+    },
+    {
+      "linea": 2300,
+      "columna": "string",
+      "id": "270018",
+      "original": "2nd",
+      "traduccion": "2.º"
+    },
+    {
+      "linea": 2301,
+      "columna": "string",
+      "id": "270019",
+      "original": "3rd",
+      "traduccion": "3.º"
+    },
+    {
+      "linea": 2302,
+      "columna": "string",
+      "id": "270020",
+      "original": "4th",
+      "traduccion": "4.º"
+    },
+    {
+      "linea": 2303,
+      "columna": "string",
+      "id": "270021",
+      "original": "5th",
+      "traduccion": "5.º"
+    },
+    {
+      "linea": 2304,
+      "columna": "string",
+      "id": "270022",
+      "original": "Retire",
+      "traduccion": "Abandonar"
+    },
+    {
+      "linea": 2305,
+      "columna": "string",
+      "id": "270023",
+      "original": "Scores",
+      "traduccion": "Puntuaciones"
+    },
+    {
+      "linea": 2306,
+      "columna": "string",
+      "id": "270024",
+      "original": "High Scores",
+      "traduccion": "Mejores puntuaciones"
+    },
+    {
+      "linea": 2307,
+      "columna": "string",
+      "id": "270025",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2308,
+      "columna": "string",
+      "id": "270026",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2309,
+      "columna": "string",
+      "id": "270027",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2310,
+      "columna": "string",
+      "id": "270028",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2311,
+      "columna": "string",
+      "id": "270029",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2312,
+      "columna": "string",
+      "id": "270030",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2313,
+      "columna": "string",
+      "id": "270031",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2314,
+      "columna": "string",
+      "id": "270032",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2315,
+      "columna": "string",
+      "id": "270033",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2316,
+      "columna": "string",
+      "id": "270034",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2317,
+      "columna": "string",
+      "id": "270035",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2318,
+      "columna": "string",
+      "id": "270036",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2319,
+      "columna": "string",
+      "id": "270037",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2320,
+      "columna": "string",
+      "id": "270038",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2321,
+      "columna": "string",
+      "id": "270039",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2322,
+      "columna": "string",
+      "id": "270040",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2323,
+      "columna": "string",
+      "id": "270041",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2324,
+      "columna": "string",
+      "id": "270042",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2325,
+      "columna": "string",
+      "id": "270043",
+      "original": "WINNER",
+      "traduccion": "VICTORIA"
+    },
+    {
+      "linea": 2326,
+      "columna": "string",
+      "id": "280001",
+      "original": "Menu",
+      "traduccion": "Menú"
+    },
+    {
+      "linea": 2327,
+      "columna": "string",
+      "id": "280003",
+      "original": "Return to title",
+      "traduccion": "Volver al título"
+    },
+    {
+      "linea": 2328,
+      "columna": "string",
+      "id": "280004",
+      "original": "Back to game",
+      "traduccion": "Volver al juego"
+    },
+    {
+      "linea": 2329,
+      "columna": "string",
+      "id": "280009",
+      "original": "Tutorial",
+      "traduccion": "Tutorial"
+    },
+    {
+      "linea": 2330,
+      "columna": "string",
+      "id": "280017",
+      "original": "Return to title",
+      "traduccion": "Volver al título"
+    },
+    {
+      "linea": 2331,
+      "columna": "string",
+      "id": "280018",
+      "original": "Back to game",
+      "traduccion": "Volver al juego"
+    },
+    {
+      "linea": 2332,
+      "columna": "string",
+      "id": "280022",
+      "original": "Yes",
+      "traduccion": "Sí"
+    },
+    {
+      "linea": 2333,
+      "columna": "string",
+      "id": "280023",
+      "original": "No",
+      "traduccion": "No"
+    },
+    {
+      "linea": 2334,
+      "columna": "string",
+      "id": "280025",
+      "original": "Tutorial",
+      "traduccion": "Tutorial"
+    },
+    {
+      "linea": 2335,
+      "columna": "string",
+      "id": "280032",
+      "original": "You can't attempt the final battle unless you're in first place overall! Try again!",
+      "traduccion": "¡Debes ir en primer lugar en la clasificación general para disputar la batalla final! ¡Inténtalo de nuevo!"
+    },
+    {
+      "linea": 2336,
+      "columna": "string",
+      "id": "280033",
+      "original": "End the game and return to the title screen?",
+      "traduccion": "¿Terminar la partida y volver a la pantalla de título?"
+    },
+    {
+      "linea": 2337,
+      "columna": "string",
+      "id": "280034",
+      "original": "Yes",
+      "traduccion": "Sí"
+    },
+    {
+      "linea": 2338,
+      "columna": "string",
+      "id": "280035",
+      "original": "No",
+      "traduccion": "No"
+    },
+    {
+      "linea": 2339,
+      "columna": "string",
+      "id": "280036",
+      "original": "Try this stage again?",
+      "traduccion": "¿Volver a intentar este nivel?"
+    },
+    {
+      "linea": 2340,
+      "columna": "string",
+      "id": "280037",
+      "original": "Restart from the first stage?",
+      "traduccion": "¿Volver a empezar desde el primer nivel?"
+    },
+    {
+      "linea": 2341,
+      "columna": "string",
+      "id": "290001",
+      "original": "Tutorial",
+      "traduccion": "Tutorial"
+    },
+    {
+      "linea": 2342,
+      "columna": "string",
+      "id": "290002",
+      "original": "Basic Controls",
+      "traduccion": "Controles básicos"
+    },
+    {
+      "linea": 2347,
+      "columna": "string",
+      "id": "290007",
+      "original": "Back",
+      "traduccion": "Atrás"
+    },
+    {
+      "linea": 2348,
+      "columna": "string",
+      "id": "290008",
+      "original": "Basic Controls",
+      "traduccion": "Controles básicos"
+    },
+    {
+      "linea": 2353,
+      "columna": "string",
+      "id": "290013",
+      "original": "Back",
+      "traduccion": "Atrás"
+    }
+  ]
+}

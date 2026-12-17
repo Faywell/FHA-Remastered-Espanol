@@ -1,0 +1,427 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4841,
+      "columna": "string",
+      "id": "324355",
+      "original": "不敬な！",
+      "traduccion": "¡Insolente!"
+    },
+    {
+      "linea": 4842,
+      "columna": "string",
+      "id": "324356",
+      "original": "我は挑発には死をもって遇するぞ",
+      "traduccion": "Respondo a las provocaciones con la muerte."
+    },
+    {
+      "linea": 4843,
+      "columna": "string",
+      "id": "324357",
+      "original": "悪食なる犬めが",
+      "traduccion": "Perro de gustos repugnantes."
+    },
+    {
+      "linea": 4844,
+      "columna": "string",
+      "id": "324358",
+      "original": "嬉しいか？　雑種",
+      "traduccion": "¿Estás contento, mestizo?"
+    },
+    {
+      "linea": 4845,
+      "columna": "string",
+      "id": "324359",
+      "original": "誰の許しを得てそれを拾う？　痴れ者が！",
+      "traduccion": "¿Quién te dio permiso para tomar eso? ¡Insensato!"
+    },
+    {
+      "linea": 4846,
+      "columna": "string",
+      "id": "324360",
+      "original": "大儀である",
+      "traduccion": "Buen trabajo."
+    },
+    {
+      "linea": 4847,
+      "columna": "string",
+      "id": "324361",
+      "original": "フン、惜しくもない",
+      "traduccion": "Bah, no me importa perderlo."
+    },
+    {
+      "linea": 4848,
+      "columna": "string",
+      "id": "324362",
+      "original": "決めたぞ。貴様はこの我が手ずから殺す",
+      "traduccion": "Ya está decidido. Te mataré con mis propias manos."
+    },
+    {
+      "linea": 4849,
+      "columna": "string",
+      "id": "324363",
+      "original": "実に、我好みの顔だ",
+      "traduccion": "Esa cara sí que es de mi agrado."
+    },
+    {
+      "linea": 4850,
+      "columna": "string",
+      "id": "324364",
+      "original": "どうだ、楽しいか？　綺礼",
+      "traduccion": "¿Qué tal? ¿Te diviertes, Kirei?"
+    },
+    {
+      "linea": 4851,
+      "columna": "string",
+      "id": "324365",
+      "original": "勝った負けたの戯言よりも、\tその思い上がった得意面が目障りだ。\t続けるぞ。拒否は許さん",
+      "traduccion": "Más que esa palabrería sobre ganar o perder,\tme irrita esa cara de suficiencia.\tSeguimos. No admito negativas."
+    },
+    {
+      "linea": 4852,
+      "columna": "string",
+      "id": "324366",
+      "original": "王の財に手を伸ばす盗人か。極刑に値するな",
+      "traduccion": "¿Un ladrón que osa tocar los tesoros del rey? Mereces la pena máxima."
+    },
+    {
+      "linea": 4853,
+      "columna": "string",
+      "id": "324367",
+      "original": "どうした？　何か面白い芸でも見せるのか？",
+      "traduccion": "¿Qué pasa? ¿Vas a mostrarme algún truco entretenido?"
+    },
+    {
+      "linea": 4854,
+      "columna": "string",
+      "id": "324368",
+      "original": "王には王たるに相応しい勝利があるのだ",
+      "traduccion": "Hay victorias que solo son dignas de un rey."
+    },
+    {
+      "linea": 4855,
+      "columna": "string",
+      "id": "324369",
+      "original": "王者には天空の高みこそが相応しい",
+      "traduccion": "Solo las alturas del cielo son dignas de un soberano."
+    },
+    {
+      "linea": 4856,
+      "columna": "string",
+      "id": "324370",
+      "original": "まだ理解できんのか？　どう足掻いても逃げ道などないのだ",
+      "traduccion": "¿Aún no entiendes? No tienes escapatoria, por más que te debatas."
+    },
+    {
+      "linea": 4857,
+      "columna": "string",
+      "id": "324371",
+      "original": "どうした？　我を興じさせるという務めを忘れたか？",
+      "traduccion": "¿Qué sucede? ¿Olvidaste que tu deber es entretenerme?"
+    },
+    {
+      "linea": 4858,
+      "columna": "string",
+      "id": "324372",
+      "original": "我の忍耐を安く見るなよ",
+      "traduccion": "No menosprecies mi paciencia."
+    },
+    {
+      "linea": 4859,
+      "columna": "string",
+      "id": "324373",
+      "original": "さて、そろそろ度重なる非礼を罰するとするか",
+      "traduccion": "Bien, ya es hora de castigarte por tanta insolencia."
+    },
+    {
+      "linea": 4860,
+      "columna": "string",
+      "id": "324374",
+      "original": "それじゃ行くよ、みんな！",
+      "traduccion": "¡Vamos, todos!"
+    },
+    {
+      "linea": 4861,
+      "columna": "string",
+      "id": "324375",
+      "original": "あ、その笑い方なんか強そう！",
+      "traduccion": "¡Ah, esa risa suena poderosa!"
+    },
+    {
+      "linea": 4862,
+      "columna": "string",
+      "id": "324376",
+      "original": "花札に後衛ってあるのかなぁ……？",
+      "traduccion": "¿Habrá retaguardia en el Hanafuda...?"
+    },
+    {
+      "linea": 4863,
+      "columna": "string",
+      "id": "324377",
+      "original": "ポーカーフェイスって、和訳するとイマイチだね……",
+      "traduccion": "«Cara de póquer» suena un poco raro en japonés..."
+    },
+    {
+      "linea": 4864,
+      "columna": "string",
+      "id": "324378",
+      "original": "手加減なんてしないんだから！",
+      "traduccion": "¡No pienso contenerme!"
+    },
+    {
+      "linea": 4865,
+      "columna": "string",
+      "id": "324379",
+      "original": "あ、これって……！",
+      "traduccion": "¡Ah, esto es...!"
+    },
+    {
+      "linea": 4866,
+      "columna": "string",
+      "id": "324380",
+      "original": "調子良いかも！",
+      "traduccion": "¡Creo que me está yendo bien!"
+    },
+    {
+      "linea": 4867,
+      "columna": "string",
+      "id": "324381",
+      "original": "まとめ……っと",
+      "traduccion": "A juntar estas... listo."
+    },
+    {
+      "linea": 4868,
+      "columna": "string",
+      "id": "324382",
+      "original": "もらいまーす",
+      "traduccion": "¡Me la llevo!"
+    },
+    {
+      "linea": 4869,
+      "columna": "string",
+      "id": "324383",
+      "original": "えへへ",
+      "traduccion": "Je, je."
+    },
+    {
+      "linea": 4870,
+      "columna": "string",
+      "id": "324384",
+      "original": "良いんじゃないこれ？",
+      "traduccion": "¿Nada mal, verdad?"
+    },
+    {
+      "linea": 4871,
+      "columna": "string",
+      "id": "324385",
+      "original": "いけそうかも！",
+      "traduccion": "¡Creo que se puede!"
+    },
+    {
+      "linea": 4872,
+      "columna": "string",
+      "id": "324386",
+      "original": "ざんねん……",
+      "traduccion": "Qué pena..."
+    },
+    {
+      "linea": 4873,
+      "columna": "string",
+      "id": "324387",
+      "original": "ダメかー",
+      "traduccion": "No se pudo..."
+    },
+    {
+      "linea": 4874,
+      "columna": "string",
+      "id": "324388",
+      "original": "うむむ……",
+      "traduccion": "Mmm..."
+    },
+    {
+      "linea": 4875,
+      "columna": "string",
+      "id": "324389",
+      "original": "ついてないなぁ……",
+      "traduccion": "Qué mala suerte..."
+    },
+    {
+      "linea": 4876,
+      "columna": "string",
+      "id": "324390",
+      "original": "ここからが本番、ってこと？",
+      "traduccion": "¿Ahora empieza lo bueno?"
+    },
+    {
+      "linea": 4877,
+      "columna": "string",
+      "id": "324391",
+      "original": "流れちゃった",
+      "traduccion": "Se anuló la mano."
+    },
+    {
+      "linea": 4878,
+      "columna": "string",
+      "id": "324392",
+      "original": "がっくり……",
+      "traduccion": "Qué desilusión..."
+    },
+    {
+      "linea": 4879,
+      "columna": "string",
+      "id": "324393",
+      "original": "ウソ……こんなはずじゃ……！",
+      "traduccion": "No puede ser... ¡No debía pasar esto!"
+    },
+    {
+      "linea": 4880,
+      "columna": "string",
+      "id": "324394",
+      "original": "わわっ",
+      "traduccion": "¡U-uy!"
+    },
+    {
+      "linea": 4881,
+      "columna": "string",
+      "id": "324395",
+      "original": "すご……こんなこともあるんだ！",
+      "traduccion": "Vaya... ¡No sabía que eso podía pasar!"
+    },
+    {
+      "linea": 4882,
+      "columna": "string",
+      "id": "324396",
+      "original": "これ欲しかったやつ！",
+      "traduccion": "¡Esa era la que quería!"
+    },
+    {
+      "linea": 4883,
+      "columna": "string",
+      "id": "324397",
+      "original": "お、なにやらよさげなのが……",
+      "traduccion": "Oh, parece que salió algo bueno..."
+    },
+    {
+      "linea": 4884,
+      "columna": "string",
+      "id": "324398",
+      "original": "え、それ取っちゃうの！？",
+      "traduccion": "¡¿Eh, te vas a llevar esa?!"
+    },
+    {
+      "linea": 4885,
+      "columna": "string",
+      "id": "324399",
+      "original": "はうう、ひどい……",
+      "traduccion": "Ay, qué crueldad..."
+    },
+    {
+      "linea": 4886,
+      "columna": "string",
+      "id": "324400",
+      "original": "そんなのが欲しいの？",
+      "traduccion": "¿Eso es lo que quieres?"
+    },
+    {
+      "linea": 4887,
+      "columna": "string",
+      "id": "324401",
+      "original": "別にいいけど……",
+      "traduccion": "Bueno, da igual..."
+    },
+    {
+      "linea": 4888,
+      "columna": "string",
+      "id": "324402",
+      "original": "あ、さっきわたしが捨てたやつ",
+      "traduccion": "Ah, esa es la que descarté hace un rato."
+    },
+    {
+      "linea": 4889,
+      "columna": "string",
+      "id": "324403",
+      "original": "拾われちゃった",
+      "traduccion": "Se la llevaron..."
+    },
+    {
+      "linea": 4890,
+      "columna": "string",
+      "id": "324404",
+      "original": "ちゃーんす！",
+      "traduccion": "¡Mi oportunidad!"
+    },
+    {
+      "linea": 4891,
+      "columna": "string",
+      "id": "324405",
+      "original": "攻めるなら今、だね！",
+      "traduccion": "Si voy a atacar, ¡es ahora!"
+    },
+    {
+      "linea": 4892,
+      "columna": "string",
+      "id": "324406",
+      "original": "もらっちゃおう！",
+      "traduccion": "¡Me la quedo!"
+    },
+    {
+      "linea": 4893,
+      "columna": "string",
+      "id": "324407",
+      "original": "ああー……流れちゃった……",
+      "traduccion": "Ah... Se anuló la mano..."
+    },
+    {
+      "linea": 4894,
+      "columna": "string",
+      "id": "324408",
+      "original": "あれ！？",
+      "traduccion": "¡¿Eh?!"
+    },
+    {
+      "linea": 4895,
+      "columna": "string",
+      "id": "324409",
+      "original": "大・勝・利！",
+      "traduccion": "¡Vic-to-ria to-tal!"
+    },
+    {
+      "linea": 4896,
+      "columna": "string",
+      "id": "324410",
+      "original": "いつの間にそんなルールになったのよ！",
+      "traduccion": "¡¿Desde cuándo existe esa regla?!"
+    },
+    {
+      "linea": 4897,
+      "columna": "string",
+      "id": "324411",
+      "original": "かっ……かっこいいー……",
+      "traduccion": "Q-qué genial..."
+    },
+    {
+      "linea": 4898,
+      "columna": "string",
+      "id": "324412",
+      "original": "やったー！　勝った、勝っちゃった－！",
+      "traduccion": "¡Sí! ¡Gané, gané!"
+    },
+    {
+      "linea": 4899,
+      "columna": "string",
+      "id": "324413",
+      "original": "そ……そんなぁー……",
+      "traduccion": "N-no puede ser..."
+    },
+    {
+      "linea": 4900,
+      "columna": "string",
+      "id": "324414",
+      "original": "人間ごときに負けるとは、イリヤの面汚しよ……って、\tどういう設定なのこれ？",
+      "traduccion": "«Perder ante un simple humano es manchar el nombre de Illya»...\t¿Qué se supone que significa eso?"
+    }
+  ]
+}

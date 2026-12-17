@@ -1,0 +1,357 @@
+{
+  "sha256_origen": "76119f9f64bfd88c86a78e8e86f7fb28242b994e78203c991630a00ddbc9a72a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/68ja7a83atqtuaos0kh3p1jfit.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42792",
+      "original": "\"It is long past noon, lord mage.[lr]",
+      "traduccion": "\"Ya pasó la hora del almuerzo, mi señor.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42793",
+      "original": "What will you be having for lun[line len=2][wait canskip=0 time=800][hfchance layer=1]Hm.\"",
+      "traduccion": "¿Qué desea para almor[line len=2][wait canskip=0 time=800][hfchance layer=1] Mmm?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42794",
+      "original": "\"(So messy again...)[lr]",
+      "traduccion": "\"(Otra vez este desorden...)[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42795",
+      "original": "He doesn't know how to tidy up, just like his grandson. Perhaps it's a family illness of the Makiri...\"",
+      "traduccion": "No sabe ordenar, igual que su nieto. Debe de ser un mal de familia de los Makiri...\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42796",
+      "original": "\"...(He is from a respectable house, after all. Perhaps he is used to leaving such matters to domestic servants...)\"",
+      "traduccion": "\"...(Después de todo, viene de una casa respetable. Quizá esté acostumbrado a dejar estas cosas en manos del servicio doméstico...)\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42797",
+      "original": "\"...All part of the job, I suppose. I'm not complaining.[lr]",
+      "traduccion": "\"...Supongo que es parte del trabajo. No me quejo.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42798",
+      "original": "Heave, ho. [se storage=se044.wav]Hm?\"",
+      "traduccion": "Vamos, arriba. [se storage=se044.wav]¿Mmm?\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42799",
+      "original": "\"Oh. [wait canskip=0 time=500][sestop time=1000 nowait=1]Now what's this?\"[nolr]",
+      "traduccion": "\"Vaya. [wait canskip=0 time=500][sestop time=1000 nowait=1]¿Y esto qué es?\"[nolr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42800",
+      "original": "\"...How vexing.[lr]",
+      "traduccion": "\"...Qué fastidio.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42801",
+      "original": "Their refinement drops year after year. I cannot stop the regression even with my perfected techniques...\"",
+      "traduccion": "Cada año pierden más refinamiento. Ni con mis técnicas perfeccionadas puedo frenar el retroceso...\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42802",
+      "original": "\"Lord mage.[lr]",
+      "traduccion": "\"Mi señor.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42803",
+      "original": "I apologize for disturbing your leisure.\"",
+      "traduccion": "Disculpe que perturbe su descanso.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42804",
+      "original": "\"What's all this morning commotion?[lr]",
+      "traduccion": "\"¿A qué viene este alboroto tan temprano?[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42805",
+      "original": "I'm resting. Bother me with the trivialities later.\"",
+      "traduccion": "Estoy descansando. Ven a molestarme con tus pequeñeces más tarde.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42806",
+      "original": "\"It's long past morning, my lord.[lr]",
+      "traduccion": "\"Ya es más de mediodía, mi señor.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42807",
+      "original": "You're losing your sense of time due to being cooped up at home all day.\"",
+      "traduccion": "De tanto quedarse encerrado en casa, está perdiendo la noción del tiempo.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42808",
+      "original": "\"What else do you expect? I'm weak to sunlight.\"",
+      "traduccion": "\"¿Y qué esperabas? La luz del sol me debilita.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42809",
+      "original": "\"You lead a rather regimented lifestyle, patrolling the city during the day. What do they call your type nowadays? [wait canskip=0 time=200]...[wait canskip=0 time=200]...[wait canskip=0 time=200]An outbreakman?\"",
+      "traduccion": "\"Tú sí que llevas una vida metódica, patrullando la ciudad a plena luz del día. ¿Cómo les dicen ahora a los de tu tipo? [wait canskip=0 time=200]...[wait canskip=0 time=200]...[wait canskip=0 time=200]¿Un aventado?\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42810",
+      "original": "\"I believe the word is 'outdoorsman.'[lr]",
+      "traduccion": "\"Creo que la palabra es «aventurero».[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42811",
+      "original": "I am simply gathering intelligence.\"",
+      "traduccion": "Solo estoy recabando información.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42812",
+      "original": "\"More importantly, lord mage...[lr]",
+      "traduccion": "\"Y, más importante, mi señor...[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42813",
+      "original": "You seem disappointed. Is something the matter?\"",
+      "traduccion": "Se lo ve decepcionado. ¿Ocurre algo?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "42814",
+      "original": "\"Ah, well... It's Monta.\"",
+      "traduccion": "\"Ah, bueno... Se trata de Monta.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "42815",
+      "original": "\"Please don't feel competitive towards a household celebrity.[lr]",
+      "traduccion": "\"No me diga que quiere competir con una celebridad de la televisión.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "42816",
+      "original": "Have you forgotten what your own profession is?\"",
+      "traduccion": "¿Ya olvidó a qué se dedica usted?\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "42817",
+      "original": "\"Mmm. I suppose I am being a bit immodest for a mage.[lr]",
+      "traduccion": "\"Mmm. Supongo que me falta humildad para ser mago.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "42818",
+      "original": "But you see, Sakura...\"",
+      "traduccion": "Pero verás, Sakura...\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "42819",
+      "original": "\"Ahh, it pains me to watch.[lr]",
+      "traduccion": "\"Ah, me duele verlo.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "42820",
+      "original": "I can't help but be curious about the host of this show. He's kind of like you, Grandfather.\"",
+      "traduccion": "Pero no puedo evitar sentir curiosidad por el presentador. Se parece un poco a ti, abuelo.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "42821",
+      "original": "\"...said that, and I've been curious to see what sort of luminary she was talking about.\"",
+      "traduccion": "\"...dijo eso, y me entró curiosidad por ver a qué lumbrera se refería.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "42822",
+      "original": "\"Even if I've been secretly following him ever since his debut.\"",
+      "traduccion": "\"Aunque lo sigo en secreto desde su debut.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "42823",
+      "original": "[large]\"If I may change the topic, lord mage...\"[rf][nolr]",
+      "traduccion": "[large]\"Si me permite cambiar de tema, mi señor...\"[rf][nolr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "42824",
+      "original": "\"I was organizing the basement earlier, and came across this.[lr]",
+      "traduccion": "\"Estaba ordenando el sótano y encontré esto.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "42825",
+      "original": "I believe it is a letter from your granddaughter.\"",
+      "traduccion": "Creo que es una carta de su nieta.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "42826",
+      "original": "\"Oh? Show me.[lr]",
+      "traduccion": "\"¿Ah, sí? Déjame ver.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "42827",
+      "original": "Let's see...\"",
+      "traduccion": "Veamos...\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "42828",
+      "original": "\"Dear Grandfather,[lr]",
+      "traduccion": "\"Querido abuelo:[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "42829",
+      "original": "I've prepared an onsen as a gift of appreciation.\"",
+      "traduccion": "He preparado un onsen como muestra de agradecimiento.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "42830",
+      "original": "\"Rider and I are working on it with all our heart, so I hope you can visit.\"",
+      "traduccion": "\"Rider y yo le estamos poniendo todo el corazón. Espero que puedas venir.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "42831",
+      "original": "\"P.S.[lr]",
+      "traduccion": "\"P. D.:[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "42832",
+      "original": "This is legit. Super serious.[heart]\"[nolr][p]",
+      "traduccion": "No es broma. Lo digo muy en serio.[heart]\"[nolr][p]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "42833",
+      "original": "\"Hahaha![lr]",
+      "traduccion": "\"¡Ja, ja, ja![lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "42834",
+      "original": "How admirable, Sakura!\"",
+      "traduccion": "¡Qué admirable, Sakura!\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "42835",
+      "original": "\"(...Really, though? This letter positively oozes a dark aura not unlike Zabaniya, so to speak.)\"",
+      "traduccion": "\"(...¿En serio? De esta carta emana un aura oscura digna de Zabaniya, por decirlo de algún modo.)\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "42836",
+      "original": "\"Prepare to depart, Assassin![lr]",
+      "traduccion": "\"¡Prepárate para partir, Assassin![lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "42837",
+      "original": "My forgetful granddaughter is doing her best to show filial piety.[lr]",
+      "traduccion": "Mi olvidadiza nieta se esfuerza por mostrar respeto a sus mayores.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "42838",
+      "original": "I must be sure to accept it.\"[p][hfmsg2layer src=0 dest=2][nolr]",
+      "traduccion": "No puedo dejar de aceptar.\"[p][hfmsg2layer src=0 dest=2][nolr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "42839",
+      "original": "\"...And he's gone.\"",
+      "traduccion": "\"...Y se fue.\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "42840",
+      "original": "\"Like father, like daughter, I suppose.[lr]",
+      "traduccion": "\"De tal padre, tal hija, supongo.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "42841",
+      "original": "This is a trap, any way you slice it.\"",
+      "traduccion": "Esto es una trampa, por donde se mire.\""
+    }
+  ]
+}

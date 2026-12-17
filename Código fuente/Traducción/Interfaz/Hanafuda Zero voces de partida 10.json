@@ -1,0 +1,665 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5401,
+      "columna": "string",
+      "id": "324915",
+      "original": "We're not done yet.",
+      "traduccion": "Todavía no hemos terminado."
+    },
+    {
+      "linea": 5402,
+      "columna": "string",
+      "id": "324916",
+      "original": "Let us be off, boy!",
+      "traduccion": "¡Pongámonos en marcha, muchacho!"
+    },
+    {
+      "linea": 5403,
+      "columna": "string",
+      "id": "324917",
+      "original": "Hahahahaha! Cultural battles aren't so bad, either!",
+      "traduccion": "¡Ja, ja, ja, ja! ¡Las batallas culturales tampoco están nada mal!"
+    },
+    {
+      "linea": 5404,
+      "columna": "string",
+      "id": "324918",
+      "original": "Advance! Sound the gong of war!",
+      "traduccion": "¡Avancen! ¡Que suene el gong de guerra!"
+    },
+    {
+      "linea": 5405,
+      "columna": "string",
+      "id": "324919",
+      "original": "This is a contest. Now, set up your cards, boy.",
+      "traduccion": "Esto es una competencia. Bien, ordena tus cartas, muchacho."
+    },
+    {
+      "linea": 5406,
+      "columna": "string",
+      "id": "324920",
+      "original": "Iskandar, King of Conquerors, will take the field!",
+      "traduccion": "¡Iskandar, Rey de los Conquistadores, entra en combate!"
+    },
+    {
+      "linea": 5407,
+      "columna": "string",
+      "id": "324921",
+      "original": "Oh? So it's here.",
+      "traduccion": "¿Ah, sí? Así que está aquí."
+    },
+    {
+      "linea": 5408,
+      "columna": "string",
+      "id": "324922",
+      "original": "Admirably done!",
+      "traduccion": "¡Admirable!"
+    },
+    {
+      "linea": 5409,
+      "columna": "string",
+      "id": "324923",
+      "original": "I'll put them together.",
+      "traduccion": "Las voy a juntar."
+    },
+    {
+      "linea": 5410,
+      "columna": "string",
+      "id": "324924",
+      "original": "Let us plunder!",
+      "traduccion": "¡Vamos a saquear!"
+    },
+    {
+      "linea": 5411,
+      "columna": "string",
+      "id": "324925",
+      "original": "Yes!",
+      "traduccion": "¡Sí!"
+    },
+    {
+      "linea": 5412,
+      "columna": "string",
+      "id": "324926",
+      "original": "Wahahaha! This is a king's luck!",
+      "traduccion": "¡Guajajaja! ¡Esta es la suerte de un rey!"
+    },
+    {
+      "linea": 5413,
+      "columna": "string",
+      "id": "324927",
+      "original": "Why not?",
+      "traduccion": "¿Por qué no?"
+    },
+    {
+      "linea": 5415,
+      "columna": "string",
+      "id": "324929",
+      "original": "Tch. This isn't working.",
+      "traduccion": "Tsk. Así no va a funcionar."
+    },
+    {
+      "linea": 5416,
+      "columna": "string",
+      "id": "324930",
+      "original": "This isn't going well.",
+      "traduccion": "Esto no va bien."
+    },
+    {
+      "linea": 5417,
+      "columna": "string",
+      "id": "324931",
+      "original": "Argh, good grief...",
+      "traduccion": "Argh, por todos los cielos..."
+    },
+    {
+      "linea": 5418,
+      "columna": "string",
+      "id": "324932",
+      "original": "Neither of us dealt a telling blow, eh?",
+      "traduccion": "Ninguno de los dos asestó un golpe decisivo, ¿eh?"
+    },
+    {
+      "linea": 5419,
+      "columna": "string",
+      "id": "324933",
+      "original": "What is with the lack of vigor in this battle...?",
+      "traduccion": "¿Por qué le falta tanto brío a esta batalla...?"
+    },
+    {
+      "linea": 5420,
+      "columna": "string",
+      "id": "324934",
+      "original": "Ahh, what a waste. A waste!",
+      "traduccion": "Aaah, qué desperdicio. ¡Un desperdicio!"
+    },
+    {
+      "linea": 5421,
+      "columna": "string",
+      "id": "324935",
+      "original": "How could this be? It shames my title as King of Conquerors!",
+      "traduccion": "¿Cómo puede ser? ¡Es una deshonra para mi título de Rey de los Conquistadores!"
+    },
+    {
+      "linea": 5422,
+      "columna": "string",
+      "id": "324936",
+      "original": "Oooh!",
+      "traduccion": "¡Oooh!"
+    },
+    {
+      "linea": 5423,
+      "columna": "string",
+      "id": "324937",
+      "original": "How unusual!",
+      "traduccion": "¡Qué raro!"
+    },
+    {
+      "linea": 5424,
+      "columna": "string",
+      "id": "324938",
+      "original": "Victory nears!",
+      "traduccion": "¡La victoria se acerca!"
+    },
+    {
+      "linea": 5425,
+      "columna": "string",
+      "id": "324939",
+      "original": "Let us go!",
+      "traduccion": "¡Vamos!"
+    },
+    {
+      "linea": 5426,
+      "columna": "string",
+      "id": "324940",
+      "original": "H-hold on!",
+      "traduccion": "¡U-un momento!"
+    },
+    {
+      "linea": 5428,
+      "columna": "string",
+      "id": "324942",
+      "original": "Hmm, do you need that?",
+      "traduccion": "Mmm, ¿necesitas esa?"
+    },
+    {
+      "linea": 5429,
+      "columna": "string",
+      "id": "324943",
+      "original": "Take it and go.",
+      "traduccion": "Tómala y vete."
+    },
+    {
+      "linea": 5430,
+      "columna": "string",
+      "id": "324944",
+      "original": "To think you would take it from me, Iskandar.",
+      "traduccion": "Quién iba a pensar que me la quitarías, Iskandar."
+    },
+    {
+      "linea": 5431,
+      "columna": "string",
+      "id": "324945",
+      "original": "Mrgh. Well played.",
+      "traduccion": "Mmm. Bien jugado."
+    },
+    {
+      "linea": 5432,
+      "columna": "string",
+      "id": "324946",
+      "original": "Oh, boy. Look at that!",
+      "traduccion": "¡Ah, muchacho! ¡Mira eso!"
+    },
+    {
+      "linea": 5433,
+      "columna": "string",
+      "id": "324947",
+      "original": "Yes, this is our chance!",
+      "traduccion": "¡Sí, esta es nuestra oportunidad!"
+    },
+    {
+      "linea": 5434,
+      "columna": "string",
+      "id": "324948",
+      "original": "Hahahahaha! I'm enjoying this!",
+      "traduccion": "¡Ja, ja, ja, ja! ¡Lo estoy disfrutando!"
+    },
+    {
+      "linea": 5436,
+      "columna": "string",
+      "id": "324950",
+      "original": "Argh, no!",
+      "traduccion": "¡Argh, no!"
+    },
+    {
+      "linea": 5437,
+      "columna": "string",
+      "id": "324951",
+      "original": "Hahahahaha! Victory is in my hands!",
+      "traduccion": "¡Ja, ja, ja, ja! ¡La victoria está en mis manos!"
+    },
+    {
+      "linea": 5438,
+      "columna": "string",
+      "id": "324952",
+      "original": "What's wrong? You're breathing hard.",
+      "traduccion": "¿Qué pasa? Estás jadeando."
+    },
+    {
+      "linea": 5439,
+      "columna": "string",
+      "id": "324953",
+      "original": "To think that you would rob the King of Conquerors of his riches!",
+      "traduccion": "¡Quién iba a pensar que robarías sus riquezas al Rey de los Conquistadores!"
+    },
+    {
+      "linea": 5440,
+      "columna": "string",
+      "id": "324954",
+      "original": "Hehehe. My blood sings!",
+      "traduccion": "Je, je, je. ¡Me hierve la sangre!"
+    },
+    {
+      "linea": 5441,
+      "columna": "string",
+      "id": "324955",
+      "original": "Hahahahaha! This is where we will settle this!",
+      "traduccion": "¡Ja, ja, ja, ja! ¡Aquí mismo resolveremos esto!"
+    },
+    {
+      "linea": 5442,
+      "columna": "string",
+      "id": "324956",
+      "original": "Time to end this match!",
+      "traduccion": "¡Hora de acabar esta partida!"
+    },
+    {
+      "linea": 5443,
+      "columna": "string",
+      "id": "324957",
+      "original": "None shall bar my path of conquest!",
+      "traduccion": "¡Nadie detendrá mi conquista!"
+    },
+    {
+      "linea": 5444,
+      "columna": "string",
+      "id": "324958",
+      "original": "Take a good look at my glorious Noble Phantasm!",
+      "traduccion": "¡Contempla bien mi glorioso Noble Phantasm!"
+    },
+    {
+      "linea": 5445,
+      "columna": "string",
+      "id": "324959",
+      "original": "In the name of Iskandar...trample them into the dust!",
+      "traduccion": "En nombre de Iskandar... ¡reduzcan a esos enemigos a polvo bajo sus pies!"
+    },
+    {
+      "linea": 5446,
+      "columna": "string",
+      "id": "324960",
+      "original": "Whoa, slipping up now is just pathetic.",
+      "traduccion": "Vaya, tropezar ahora sí que es lamentable."
+    },
+    {
+      "linea": 5447,
+      "columna": "string",
+      "id": "324961",
+      "original": "Skulking in the shadows... Even a rat should show some valor.",
+      "traduccion": "Acechando en las sombras... Hasta una rata debería mostrar algo de valor."
+    },
+    {
+      "linea": 5448,
+      "columna": "string",
+      "id": "324962",
+      "original": "What a pity. All you could do was tremble.",
+      "traduccion": "Qué lástima. Solo pudiste temblar."
+    },
+    {
+      "linea": 5449,
+      "columna": "string",
+      "id": "324963",
+      "original": "Are you ready, boy?\tYou can still stop this with your Command Spell.",
+      "traduccion": "¿Estás listo, muchacho?\tTodavía puedes detener esto con tu Command Spell."
+    },
+    {
+      "linea": 5450,
+      "columna": "string",
+      "id": "324964",
+      "original": "No objections from me! Let us fly, Gordius Wheel!",
+      "traduccion": "¡Por mí no hay objeción! ¡Volemos, Gordius Wheel!"
+    },
+    {
+      "linea": 5451,
+      "columna": "string",
+      "id": "324965",
+      "original": "It's all good. I'm sure she's watching you, big guy!",
+      "traduccion": "¡Todo está bien! ¡Seguro que te está mirando, grandulón!"
+    },
+    {
+      "linea": 5452,
+      "columna": "string",
+      "id": "324966",
+      "original": "Aw, I want something to make tableware out of.",
+      "traduccion": "Ay, quiero algo para hacer unos platos."
+    },
+    {
+      "linea": 5453,
+      "columna": "string",
+      "id": "324967",
+      "original": "Sure, boss. Super COOL!",
+      "traduccion": "Claro, jefe. ¡Súper GENIAL!"
+    },
+    {
+      "linea": 5454,
+      "columna": "string",
+      "id": "324968",
+      "original": "Hehehe. I haven't played hanafuda since I was a kid.",
+      "traduccion": "Je, je, je. No juego al Hanafuda desde niño."
+    },
+    {
+      "linea": 5455,
+      "columna": "string",
+      "id": "324969",
+      "original": "All right, it's here!",
+      "traduccion": "¡Bien, ahí está!"
+    },
+    {
+      "linea": 5456,
+      "columna": "string",
+      "id": "324970",
+      "original": "Okay, it's here!",
+      "traduccion": "¡Ya llegó!"
+    },
+    {
+      "linea": 5457,
+      "columna": "string",
+      "id": "324971",
+      "original": "Whoa, gotta put 'em together.",
+      "traduccion": "Vaya, hay que juntarlas."
+    },
+    {
+      "linea": 5459,
+      "columna": "string",
+      "id": "324973",
+      "original": "Hehe, my bad.",
+      "traduccion": "Je, je. Error mío."
+    },
+    {
+      "linea": 5460,
+      "columna": "string",
+      "id": "324974",
+      "original": "Let's do this, big guy!",
+      "traduccion": "¡Vamos, grandulón!"
+    },
+    {
+      "linea": 5461,
+      "columna": "string",
+      "id": "324975",
+      "original": "Man, I'm having so much fun!",
+      "traduccion": "¡Vaya, me estoy divirtiendo muchísimo!"
+    },
+    {
+      "linea": 5462,
+      "columna": "string",
+      "id": "324976",
+      "original": "Hmm... Awkward.",
+      "traduccion": "Mmm... Qué incómodo."
+    },
+    {
+      "linea": 5463,
+      "columna": "string",
+      "id": "324978",
+      "original": "Dammit!",
+      "traduccion": "¡Maldición!"
+    },
+    {
+      "linea": 5464,
+      "columna": "string",
+      "id": "324979",
+      "original": "Well, THAT'S weird.",
+      "traduccion": "Vaya, ESO sí que es raro."
+    },
+    {
+      "linea": 5465,
+      "columna": "string",
+      "id": "324980",
+      "original": "Not cool...",
+      "traduccion": "Qué poco genial..."
+    },
+    {
+      "linea": 5466,
+      "columna": "string",
+      "id": "324981",
+      "original": "Eh, I'll try harder next time.",
+      "traduccion": "Eh, me esforzaré más la próxima vez."
+    },
+    {
+      "linea": 5467,
+      "columna": "string",
+      "id": "324982",
+      "original": "Time to get my head back on straight.",
+      "traduccion": "Hora de poner la cabeza en orden."
+    },
+    {
+      "linea": 5468,
+      "columna": "string",
+      "id": "324983",
+      "original": "What the hell!? Dammit!",
+      "traduccion": "¿¡Qué demonios!? ¡Maldición!"
+    },
+    {
+      "linea": 5469,
+      "columna": "string",
+      "id": "324984",
+      "original": "No shit!?",
+      "traduccion": "¿¡En serio!?"
+    },
+    {
+      "linea": 5470,
+      "columna": "string",
+      "id": "324985",
+      "original": "Wow, don't see that every day!",
+      "traduccion": "¡Vaya, eso no se ve todos los días!"
+    },
+    {
+      "linea": 5471,
+      "columna": "string",
+      "id": "324986",
+      "original": "Whoa, I wanted this!",
+      "traduccion": "¡Vaya, esta era la que quería!"
+    },
+    {
+      "linea": 5472,
+      "columna": "string",
+      "id": "324987",
+      "original": "Nice, I can win!",
+      "traduccion": "¡Bien, puedo ganar!"
+    },
+    {
+      "linea": 5473,
+      "columna": "string",
+      "id": "324988",
+      "original": "Ah, crap. You took it!",
+      "traduccion": "¡Ah, maldición! ¡Te la llevaste!"
+    },
+    {
+      "linea": 5474,
+      "columna": "string",
+      "id": "324989",
+      "original": "Argh, this ain't working...",
+      "traduccion": "Argh, esto no funciona..."
+    },
+    {
+      "linea": 5475,
+      "columna": "string",
+      "id": "324990",
+      "original": "Hmm, you're taking that.",
+      "traduccion": "Mmm, te vas a llevar esa."
+    },
+    {
+      "linea": 5476,
+      "columna": "string",
+      "id": "324991",
+      "original": "Sure, whatever.",
+      "traduccion": "Sí, como quieras."
+    },
+    {
+      "linea": 5477,
+      "columna": "string",
+      "id": "324992",
+      "original": "Uh-huh, go ahead.",
+      "traduccion": "Ajá, adelante."
+    },
+    {
+      "linea": 5478,
+      "columna": "string",
+      "id": "324993",
+      "original": "Tch. Feels like I wasted my time.",
+      "traduccion": "Tsk. Siento que perdí el tiempo."
+    },
+    {
+      "linea": 5479,
+      "columna": "string",
+      "id": "324994",
+      "original": "We can do this, big guy!",
+      "traduccion": "¡Podemos ganar, grandulón!"
+    },
+    {
+      "linea": 5480,
+      "columna": "string",
+      "id": "324995",
+      "original": "Oh, this means we can win, big guy!",
+      "traduccion": "¡Ah, entonces podemos ganar, grandulón!"
+    },
+    {
+      "linea": 5481,
+      "columna": "string",
+      "id": "324996",
+      "original": "You look like you're having fun, big guy!",
+      "traduccion": "¡Se nota que te diviertes, grandulón!"
+    },
+    {
+      "linea": 5484,
+      "columna": "string",
+      "id": "324999",
+      "original": "Nice, I'm on a roll!",
+      "traduccion": "¡Bien, estoy de racha!"
+    },
+    {
+      "linea": 5485,
+      "columna": "string",
+      "id": "325000",
+      "original": "Okay. Let's do this all cool-like!",
+      "traduccion": "Bien. ¡Hagámoslo con estilo!"
+    },
+    {
+      "linea": 5486,
+      "columna": "string",
+      "id": "325001",
+      "original": "One cut, and they're in pieces!",
+      "traduccion": "¡Un corte y quedan hechos pedazos!"
+    },
+    {
+      "linea": 5487,
+      "columna": "string",
+      "id": "325002",
+      "original": "Is...is this something a human being would do!?",
+      "traduccion": "¿¡E-esto es algo que haría un ser humano!?"
+    },
+    {
+      "linea": 5488,
+      "columna": "string",
+      "id": "325003",
+      "original": "Shit, you can do that!?",
+      "traduccion": "Mierda, ¿¡puedes hacer eso!?"
+    },
+    {
+      "linea": 5489,
+      "columna": "string",
+      "id": "325004",
+      "original": "Sure thing, big guy!",
+      "traduccion": "¡Claro que sí, grandulón!"
+    },
+    {
+      "linea": 5490,
+      "columna": "string",
+      "id": "325005",
+      "original": "Let's do this! Match time!",
+      "traduccion": "¡Hagámoslo! ¡Hora de jugar!"
+    },
+    {
+      "linea": 5491,
+      "columna": "string",
+      "id": "325006",
+      "original": "Boooooss! Show me the coolest cool of all time!!!",
+      "traduccion": "¡Jefeeee! ¡¡¡Muéstrame lo más genial que se haya visto!!!"
+    },
+    {
+      "linea": 5492,
+      "columna": "string",
+      "id": "325007",
+      "original": "Hahaha, it's all good.\tI'm just doing whatever, too.",
+      "traduccion": "Ja, ja, ja, todo bien.\tYo también estoy haciendo lo que se me antoja."
+    },
+    {
+      "linea": 5493,
+      "columna": "string",
+      "id": "325008",
+      "original": "Tch... This isn't cool OR hot.",
+      "traduccion": "Tsk... Esto no es genial ni emocionante."
+    },
+    {
+      "linea": 5494,
+      "columna": "string",
+      "id": "325009",
+      "original": "Oh, is it over?\tLet's keep going, then.",
+      "traduccion": "Ah, ¿se acabó?\tEntonces sigamos jugando."
+    },
+    {
+      "linea": 5495,
+      "columna": "string",
+      "id": "325010",
+      "original": "Nice! Winning and losing are two sides of the same coin!\tIt's fun to keep flipping back and forth!",
+      "traduccion": "¡Genial! ¡Ganar y perder son dos caras de la misma moneda!\t¡Lo divertido es darle la vuelta una y otra vez!"
+    },
+    {
+      "linea": 5496,
+      "columna": "string",
+      "id": "325011",
+      "original": "Oh, these monsters are our weapons, so they don't count.[humming]",
+      "traduccion": "Ah, estos monstruos son nuestras armas, así que no cuentan.[humming]"
+    },
+    {
+      "linea": 5497,
+      "columna": "string",
+      "id": "325012",
+      "original": "Owww...",
+      "traduccion": "Ayyy..."
+    },
+    {
+      "linea": 5498,
+      "columna": "string",
+      "id": "325013",
+      "original": "It's starting, Uncle.",
+      "traduccion": "Ya empieza, tío."
+    },
+    {
+      "linea": 5499,
+      "columna": "string",
+      "id": "325014",
+      "original": "Goko, or Akatan?",
+      "traduccion": "¿Goko o Akatan?"
+    },
+    {
+      "linea": 5500,
+      "columna": "string",
+      "id": "325015",
+      "original": "Th-that might be hard, haha, ha...",
+      "traduccion": "E-eso podría estar difícil, ja, ja, ja..."
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "sha256_origen": "9aec12fbf47477637db04d0cb622bcb87b2591a5265caae993b2783ce077b33d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/quiz_oni.epk",
+  "entradas": [
+    {
+      "linea": 61,
+      "columna": "string",
+      "id": "1118",
+      "original": "Blank mind",
+      "traduccion": "Mente en blanco"
+    },
+    {
+      "linea": 62,
+      "columna": "string",
+      "id": "1119",
+      "original": "Reincarnation",
+      "traduccion": "Reencarnación"
+    },
+    {
+      "linea": 63,
+      "columna": "string",
+      "id": "1120",
+      "original": "Pretty Witch Zelretch?",
+      "traduccion": "¿La linda brujita Zelretch?"
+    },
+    {
+      "linea": 64,
+      "columna": "string",
+      "id": "1121",
+      "original": "Yes.",
+      "traduccion": "Sí."
+    },
+    {
+      "linea": 66,
+      "columna": "string",
+      "id": "1123",
+      "original": "Kotomine taught Rin: ",
+      "traduccion": "Kotomine le enseñó a Rin: "
+    },
+    {
+      "linea": 67,
+      "columna": "string",
+      "id": "1124",
+      "original": "Fundamentals of Jewel Magecraft",
+      "traduccion": "Fundamentos de Jewel Magecraft"
+    },
+    {
+      "linea": 68,
+      "columna": "string",
+      "id": "1125",
+      "original": "Fundamentals of self-defense",
+      "traduccion": "Fundamentos de defensa personal"
+    },
+    {
+      "linea": 69,
+      "columna": "string",
+      "id": "1126",
+      "original": "Fundamentals of Chinese cooking",
+      "traduccion": "Fundamentos de cocina china"
+    },
+    {
+      "linea": 70,
+      "columna": "string",
+      "id": "1127",
+      "original": "Which of the following is NOT one of Saber's Skills?",
+      "traduccion": "¿Cuál de las siguientes NO es una habilidad de Saber?"
+    },
+    {
+      "linea": 73,
+      "columna": "string",
+      "id": "1130",
+      "original": "Eating and Sleeping",
+      "traduccion": "Comer y dormir"
+    },
+    {
+      "linea": 74,
+      "columna": "string",
+      "id": "1131",
+      "original": "What is Leys's full name?",
+      "traduccion": "¿Cuál es el nombre completo de Leys?"
+    },
+    {
+      "linea": 78,
+      "columna": "string",
+      "id": "1135",
+      "original": "Do you know my grandpa's name?",
+      "traduccion": "¿Te sabes el nombre de mi abuelo?"
+    },
+    {
+      "linea": 82,
+      "columna": "string",
+      "id": "1139",
+      "original": "What else do we call the Star of Creation that Divided Heaven and Earth!?",
+      "traduccion": "¿¡Con qué otro nombre se conoce a Star of Creation that Divided Heaven and Earth!?"
+    },
+    {
+      "linea": 86,
+      "columna": "string",
+      "id": "1143",
+      "original": "What fish is easy to find at the Fuyuki port?",
+      "traduccion": "¿Qué animal es fácil encontrar en el puerto de Fuyuki?"
+    },
+    {
+      "linea": 87,
+      "columna": "string",
+      "id": "1144",
+      "original": "Octopus",
+      "traduccion": "Pulpo"
+    },
+    {
+      "linea": 88,
+      "columna": "string",
+      "id": "1145",
+      "original": "Mackerel",
+      "traduccion": "Caballa"
+    },
+    {
+      "linea": 89,
+      "columna": "string",
+      "id": "1146",
+      "original": "Whale",
+      "traduccion": "Ballena"
+    },
+    {
+      "linea": 90,
+      "columna": "string",
+      "id": "1147",
+      "original": "Which Master first summoned Lancer?",
+      "traduccion": "¿Qué Master invocó primero a Lancer?"
+    },
+    {
+      "linea": 94,
+      "columna": "string",
+      "id": "1151",
+      "original": "Caster has elf ears.",
+      "traduccion": "Caster tiene orejas de elfo."
+    },
+    {
+      "linea": 95,
+      "columna": "string",
+      "id": "1152",
+      "original": "Yeah.",
+      "traduccion": "Sí."
+    },
+    {
+      "linea": 96,
+      "columna": "string",
+      "id": "1153",
+      "original": "Yeah. But we need to patch them out.",
+      "traduccion": "Sí. Pero hay que quitárselas con un parche."
+    },
+    {
+      "linea": 97,
+      "columna": "string",
+      "id": "1154",
+      "original": "Why isn't anyone stopping us...?",
+      "traduccion": "¿Por qué nadie nos detiene...?"
+    },
+    {
+      "linea": 98,
+      "columna": "string",
+      "id": "1155",
+      "original": "What cuisine is Shirou good at making?",
+      "traduccion": "¿Qué tipo de cocina se le da bien a Shirou?"
+    },
+    {
+      "linea": 99,
+      "columna": "string",
+      "id": "1156",
+      "original": "Japanese",
+      "traduccion": "Japonesa"
+    },
+    {
+      "linea": 100,
+      "columna": "string",
+      "id": "1157",
+      "original": "Western",
+      "traduccion": "Occidental"
+    },
+    {
+      "linea": 101,
+      "columna": "string",
+      "id": "1158",
+      "original": "Chinese",
+      "traduccion": "China"
+    },
+    {
+      "linea": 102,
+      "columna": "string",
+      "id": "1200",
+      "original": "When was FSN released?",
+      "traduccion": "¿Cuándo se lanzó FSN?"
+    },
+    {
+      "linea": 103,
+      "columna": "string",
+      "id": "1201",
+      "original": "August 30, 2003",
+      "traduccion": "30 de agosto de 2003"
+    },
+    {
+      "linea": 104,
+      "columna": "string",
+      "id": "1202",
+      "original": "November 28, 2003",
+      "traduccion": "28 de noviembre de 2003"
+    },
+    {
+      "linea": 105,
+      "columna": "string",
+      "id": "1203",
+      "original": "January 30, 2004",
+      "traduccion": "30 de enero de 2004"
+    },
+    {
+      "linea": 106,
+      "columna": "string",
+      "id": "1204",
+      "original": "What number was the Holy Grail in FSN?",
+      "traduccion": "¿Qué número de Holy Grail aparece en FSN?"
+    },
+    {
+      "linea": 107,
+      "columna": "string",
+      "id": "1205",
+      "original": "777th",
+      "traduccion": "777.º"
+    },
+    {
+      "linea": 108,
+      "columna": "string",
+      "id": "1206",
+      "original": "726th",
+      "traduccion": "726.º"
+    },
+    {
+      "linea": 109,
+      "columna": "string",
+      "id": "1207",
+      "original": "783rd",
+      "traduccion": "783.º"
+    },
+    {
+      "linea": 110,
+      "columna": "string",
+      "id": "1208",
+      "original": "How much does all of Archer's fishing gear cost?",
+      "traduccion": "¿Cuánto cuesta todo el equipo de pesca de Archer?"
+    },
+    {
+      "linea": 111,
+      "columna": "string",
+      "id": "1209",
+      "original": "200,000 yen plus tax",
+      "traduccion": "200.000 yenes más impuestos"
+    },
+    {
+      "linea": 112,
+      "columna": "string",
+      "id": "1210",
+      "original": "200,300 yen",
+      "traduccion": "200.300 yenes"
+    },
+    {
+      "linea": 113,
+      "columna": "string",
+      "id": "1211",
+      "original": "203,000 yen",
+      "traduccion": "203.000 yenes"
+    },
+    {
+      "linea": 114,
+      "columna": "string",
+      "id": "1212",
+      "original": "What do you think Makidera's ancestors did for a living?",
+      "traduccion": "¿A qué crees que se dedicaban los antepasados de Makidera?"
+    },
+    {
+      "linea": 115,
+      "columna": "string",
+      "id": "1213",
+      "original": "Bandits",
+      "traduccion": "Bandidos"
+    },
+    {
+      "linea": 116,
+      "columna": "string",
+      "id": "1214",
+      "original": "Pirates",
+      "traduccion": "Piratas"
+    },
+    {
+      "linea": 117,
+      "columna": "string",
+      "id": "1215",
+      "original": "Seditionists",
+      "traduccion": "Sediciosos"
+    },
+    {
+      "linea": 118,
+      "columna": "string",
+      "id": "1216",
+      "original": "What's the name of the flame dragon that might destroy the world with cards?",
+      "traduccion": "¿Cómo se llama el dragón de fuego capaz de destruir el mundo con cartas?"
+    },
+    {
+      "linea": 122,
+      "columna": "string",
+      "id": "1220",
+      "original": "Which of Saber's parameters isn't rank A? (when Rin Tohsaka is her Master)",
+      "traduccion": "¿Qué parámetro de Saber no es de rango A cuando Rin Tohsaka es su Master?"
+    },
+    {
+      "linea": 126,
+      "columna": "string",
+      "id": "1224",
+      "original": "What is the name of the river dividing Fuyuki City?",
+      "traduccion": "¿Cómo se llama el río que divide la ciudad de Fuyuki?"
+    },
+    {
+      "linea": 127,
+      "columna": "string",
+      "id": "1225",
+      "original": "Kinu River",
+      "traduccion": "Río Kinu"
+    },
+    {
+      "linea": 128,
+      "columna": "string",
+      "id": "1226",
+      "original": "Ryuto River",
+      "traduccion": "Río Ryuto"
+    },
+    {
+      "linea": 129,
+      "columna": "string",
+      "id": "1227",
+      "original": "Mion River",
+      "traduccion": "Río Mion"
+    },
+    {
+      "linea": 130,
+      "columna": "string",
+      "id": "1300",
+      "original": "The heroine of FSN is Taiga Fujimura.",
+      "traduccion": "La heroína de FSN es Taiga Fujimura."
+    },
+    {
+      "linea": 131,
+      "columna": "string",
+      "id": "1301",
+      "original": "Naturally, the Taiga route is the True Ending.",
+      "traduccion": "Naturalmente, la ruta de Taiga es el Final Verdadero."
+    },
+    {
+      "linea": 132,
+      "columna": "string",
+      "id": "1302",
+      "original": "What FSN game are we talking about, exactly?",
+      "traduccion": "¿De qué FSN estamos hablando, exactamente?"
+    },
+    {
+      "linea": 133,
+      "columna": "string",
+      "id": "1303",
+      "original": "FSN contains a secret fourth route: \"Fuji-nee's Heart-Pounding Honey Seventh Period Class.\"",
+      "traduccion": "FSN tiene una cuarta ruta secreta: «La séptima clase, dulce y emocionante, de Fuji-nee»."
+    },
+    {
+      "linea": 134,
+      "columna": "string",
+      "id": "1304",
+      "original": "That describes all of the time, not just seventh period.",
+      "traduccion": "Eso se aplica a todas sus clases, no solo a la séptima."
+    },
+    {
+      "linea": 135,
+      "columna": "string",
+      "id": "1305",
+      "original": "Even more secret than that is the syrupy eighth period class.",
+      "traduccion": "Y más secreta aún es la empalagosa octava clase."
+    },
+    {
+      "linea": 136,
+      "columna": "string",
+      "id": "1306",
+      "original": "There aren't any schools that hold seven periods anymore.",
+      "traduccion": "Ya no hay escuelas con siete clases al día."
+    },
+    {
+      "linea": 137,
+      "columna": "string",
+      "id": "1307",
+      "original": "Taiga Fujimura overwhelmingly took first place in FSN's first popularity poll.",
+      "traduccion": "Taiga Fujimura ganó por goleada la primera encuesta de popularidad de FSN."
+    },
+    {
+      "linea": 138,
+      "columna": "string",
+      "id": "1308",
+      "original": "That's right. The bonus illustrations still grace the Fuyuki Art Museum to this day.",
+      "traduccion": "Así es. Las ilustraciones adicionales todavía adornan el Museo de Arte de Fuyuki."
+    },
+    {
+      "linea": 139,
+      "columna": "string",
+      "id": "1309",
+      "original": "In fact, she came in first through to tenth place.",
+      "traduccion": "De hecho, ocupó del primer al décimo puesto."
+    },
+    {
+      "linea": 140,
+      "columna": "string",
+      "id": "1310",
+      "original": "What is this, a typo? You were ninth place.",
+      "traduccion": "¿Qué es esto? ¿Un error de escritura? Quedaste novena."
+    },
+    {
+      "linea": 141,
+      "columna": "string",
+      "id": "1311",
+      "original": "Taiga Fujimura is the heroine of this fan disc.",
+      "traduccion": "Taiga Fujimura es la heroína de este fan disc."
+    },
+    {
+      "linea": 142,
+      "columna": "string",
+      "id": "1312",
+      "original": "Anything else is inconceivable.",
+      "traduccion": "Cualquier otra cosa es inconcebible."
+    },
+    {
+      "linea": 143,
+      "columna": "string",
+      "id": "1313",
+      "original": "That's enough, Fujimura.",
+      "traduccion": "Ya basta, Fujimura."
+    },
+    {
+      "linea": 144,
+      "columna": "string",
+      "id": "1314",
+      "original": "It is the era of Taiga Fujimura.",
+      "traduccion": "Ha llegado la era de Taiga Fujimura."
+    },
+    {
+      "linea": 145,
+      "columna": "string",
+      "id": "1315",
+      "original": "Naturally. Undoubtedly.",
+      "traduccion": "Por supuesto. Sin duda."
+    },
+    {
+      "linea": 146,
+      "columna": "string",
+      "id": "1316",
+      "original": "On the contrary, the times have finally caught up to her.",
+      "traduccion": "Al contrario. Por fin el mundo se puso a su altura."
+    },
+    {
+      "linea": 147,
+      "columna": "string",
+      "id": "1317",
+      "original": "...Hey, a girl can dream, right?",
+      "traduccion": "...Oye, soñar no cuesta nada, ¿verdad?"
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "sha256_origen": "357b60ba960919ea819bbdf4272192ff2faf6e380d61fb1d7106e8e6c992d024",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7jc530n36eitj8hdpp2kcalgjj.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "3931",
+      "original": "\"...Whew.\"[lr]",
+      "traduccion": "\"...Uf.\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "3932",
+      "original": "I pause, surrounded by salvage in the shed.[lr]",
+      "traduccion": "Me detengo un momento en el cobertizo, entre cosas que he rescatado para reparar.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "3933",
+      "original": "It's nice and cool. The smell of grease and metal calms my nerves.[lr]",
+      "traduccion": "Aquí se está fresco. El olor a grasa y a metal me calma los nervios.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "3934",
+      "original": "\"Oh yeah, the VCR. About time I get to that...\"[lr]",
+      "traduccion": "\"Ah, cierto, la videocasetera. Ya va siendo hora de que me ocupe de ella...\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "3935",
+      "original": "Just as I began to rummage around again...",
+      "traduccion": "Justo cuando vuelvo a rebuscar..."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "3936",
+      "original": "\"AAAAAAAHHHHHHH!\"[lr]",
+      "traduccion": "\"¡AAAAAAAHHHHHHH!\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "3937",
+      "original": "I hear a distant scream.[lr]",
+      "traduccion": "Oigo un grito lejano.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "3938",
+      "original": "...It came from far away.[lr]",
+      "traduccion": "...Vino de lejos.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "3939",
+      "original": "That wasn't Sakura's voice, meaning it was either Fuji-nee, Saber, Rider, or... Anyway, it should be fine.",
+      "traduccion": "No era la voz de Sakura, así que debió de ser Fuji-nee, Saber, Rider o... En fin, no será nada."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "3940",
+      "original": "\"...I have a feeling this thing isn't viable.\"[lr]",
+      "traduccion": "\"...Me parece que esto ya no tiene arreglo.\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "3941",
+      "original": "I wipe the dust off the deck cover.[lr]",
+      "traduccion": "Limpio el polvo de la tapa.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "3942",
+      "original": "Even if I had a service manual, this is way beyond my ability to fix.[lr]",
+      "traduccion": "Aunque tuviera un manual de reparación, esto escapa por mucho a lo que sé hacer.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "3943",
+      "original": "Of course, lately everything has become so modular that it's difficult for amateur hobbyists to get a hold of them.",
+      "traduccion": "Claro que últimamente todo es tan modular que a los aficionados apenas nos dejan meter mano."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "3944",
+      "original": "\"I'm surprised it still works even with the loader broken.\"[lr]",
+      "traduccion": "\"Me sorprende que todavía funcione con el mecanismo de carga roto.\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "3945",
+      "original": "This looks like it could take a while. I spread out my tools and organize my sheet.[lr]",
+      "traduccion": "Parece que va para largo. Extiendo mis herramientas y ordeno el paño de trabajo.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "3946",
+      "original": "Now to take another look inside...[lr]",
+      "traduccion": "Ahora, a mirar otra vez por dentro...[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "3948",
+      "original": "I feel a storm coming.[lr]",
+      "traduccion": "Siento que se acerca una tormenta.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "3949",
+      "original": "Like an air pressure drop bringing in clouds overhead, and winds blowing the wrong way.[se storage=se271.wav][lr]",
+      "traduccion": "Como una caída de presión que atrae nubarrones y hace que el viento sople en la dirección equivocada.[se storage=se271.wav][lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "3950",
+      "original": "I hear footsteps shaking the earth...[lr]",
+      "traduccion": "Oigo unos pasos que hacen temblar el suelo...[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "3952",
+      "original": "And they're headed straight for the shed.[lr]",
+      "traduccion": "Y vienen directos hacia el cobertizo.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "3953",
+      "original": "It's clear from a glance that it's Tohsaka, but the vortex of magical energy is a living typhoon.",
+      "traduccion": "A primera vista queda claro que es Tohsaka, pero el torbellino de energía mágica parece un tifón con vida propia."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "3954",
+      "original": "\"Hey, Tohsaka.\"[lr]",
+      "traduccion": "\"Hola, Tohsaka.\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "3955",
+      "original": "I wave in greeting.[lr]",
+      "traduccion": "La saludo con la mano.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "3957",
+      "original": "She glares at me like I killed her parents.[lr]",
+      "traduccion": "Me fulmina con la mirada como si yo hubiera matado a sus padres.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "3958",
+      "original": "What on earth happened?[lr]",
+      "traduccion": "¿Qué demonios pasó?[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "3959",
+      "original": "It feels like she could unleash Gandr and kick off the \"Murder in the Emiya Shed\" case at any moment.",
+      "traduccion": "Parece que en cualquier momento podría lanzar un Gandr y dar inicio al caso del \"Asesinato en el cobertizo de los Emiya\"."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "3960",
+      "original": "\"...You know the toilet?\"[lr]",
+      "traduccion": "\"...¿Sabes el inodoro?\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "3961",
+      "original": "\"Which one? In the main building?\"[lr]",
+      "traduccion": "\"¿Cuál? ¿El del edificio principal?\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "3962",
+      "original": "\"The guesthouse.\"[lr]",
+      "traduccion": "\"El del pabellón de invitados.\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "3963",
+      "original": "As we all know, this is a big place.[lr]",
+      "traduccion": "Como todos sabemos, este lugar es grande.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "3964",
+      "original": "There are restrooms in both the main house and the guesthouse.",
+      "traduccion": "Hay baños tanto en la casa principal como en el pabellón de invitados."
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "3965",
+      "original": "\"Water was coming out.\"[lr]",
+      "traduccion": "\"Salía agua.\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "3966",
+      "original": "\"There's a leak? Uh oh.\"[lr]",
+      "traduccion": "\"¿Hay una fuga? Uy.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "3967",
+      "original": "A plumbing problem could cause a lot of damage if left alone.[lr]",
+      "traduccion": "Si no hago nada, una falla de plomería puede causar muchos daños.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "3968",
+      "original": "I should fix it. Pretty sure I have some sealant and gaskets on hand...",
+      "traduccion": "Debería arreglarlo. Creo que tengo sellador y algunas juntas por aquí..."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "3969",
+      "original": "\"No.\"[lr]",
+      "traduccion": "\"No.\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "3970",
+      "original": "\"It isn't broken?\"[lr]",
+      "traduccion": "\"¿No está roto?\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "3971",
+      "original": "I'm starting to feel very uneasy about Tohsaka's curt answers.[lr]",
+      "traduccion": "Las respuestas cortantes de Tohsaka empiezan a inquietarme.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "3972",
+      "original": "It's like I'm looking at a dam that's about to burst.",
+      "traduccion": "Es como mirar una represa a punto de reventar."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "3973",
+      "original": "\"...What was [font italic=true]that[font italic=false], Shirou?\"[lr]",
+      "traduccion": "\"...¿Qué era [font italic=true]eso[font italic=false], Shirou?\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "3974",
+      "original": "\"What's what? Wait, do you mean...\"[lr]",
+      "traduccion": "\"¿Qué era qué? Espera, ¿te refieres a...?\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "3975",
+      "original": "Come to think of it the guesthouse is a Western-style building, so I think it had some construction done to the facilities.[lr]",
+      "traduccion": "Ahora que lo pienso, el pabellón de invitados es de estilo occidental. Creo que hicieron algunas reformas en las instalaciones.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "3976",
+      "original": "And while Tohsaka was out, I had a state-of-the-art toilet seat installed...",
+      "traduccion": "Y, mientras Tohsaka estaba fuera, hice instalar un asiento de inodoro de última generación..."
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "3977",
+      "original": "\"Are you talking about the electronic bidet?\"[lr]",
+      "traduccion": "\"¿Hablas del bidé electrónico?\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "3978",
+      "original": "\"Why didn't you tell me about that!?\"[rf][lr]",
+      "traduccion": "\"¡¿Por qué no me avisaste?!\"[rf][lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "3979",
+      "original": "Annnd the dam burst.[lr]",
+      "traduccion": "Y ahí reventó la represa.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "3980",
+      "original": "Like an idiot, I try to stand my ground against the overwhelming torrent.",
+      "traduccion": "Como un idiota, intento mantenerme en pie ante el torrente."
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "sha256_origen": "37418721d7541c293d59575d6be68325d2540453978837abd8fa62803fc45382",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2n9mnjcc2ivubn8att4mp8ed0u.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "1",
+      "original": "I'm on the mountain path leading to Ryudou Temple.[lr]",
+      "traduccion": "Estoy en el sendero de montaña que lleva al templo Ryudou.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "2",
+      "original": "The colorful fallen leaves have already been neatly brushed aside, indicating morning is over.[lr]",
+      "traduccion": "Las hojas caídas de colores ya están barridas y apartadas con cuidado. La mañana terminó.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "3",
+      "original": "Today is the first day of the training camp.[lr]",
+      "traduccion": "Hoy es el primer día del campamento.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "4",
+      "original": "Once I get to the top, a mild party atmosphere, that can only be found on peaceful days like this, will begin.",
+      "traduccion": "Cuando llegue arriba, habrá un ambiente de fiesta tranquila como el que solo se encuentra en días tan apacibles."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "5",
+      "original": "There's still plenty of time until we're supposed to meet up.[lr]",
+      "traduccion": "Todavía queda mucho tiempo para la hora a la que acordamos reunirnos.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "6",
+      "original": "Normally, I would have gone to the temple earlier and helped them prepare for the day, but...",
+      "traduccion": "Normalmente habría ido antes al templo para ayudar con los preparativos, pero..."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "7",
+      "original": "\"No, I won't feel lonely.[lr]",
+      "traduccion": "\"No, no me voy a sentir sola.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "8",
+      "original": "You'll only be gone for two nights. Please, rest easy and leave the house to me.\"[lr]",
+      "traduccion": "Solo estarás fuera dos noches. Por favor, ve tranquilo y déjame la casa a mí\".[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "9",
+      "original": "\"That's not what I meant. I actually want you to come, Saber.\"[lr]",
+      "traduccion": "\"No me refería a eso. De hecho, quiero que vengas, Saber\".[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "10",
+      "original": "\"Then I beg your patience. You have many school friends.[lr]",
+      "traduccion": "\"Entonces te pido paciencia. Tienes muchos amigos en la escuela.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "11",
+      "original": "I doubt there would be much for me to help with.\"",
+      "traduccion": "Dudo que haya mucho en lo que yo pueda ayudar\"."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "12",
+      "original": "\"Mrgh. Would it bother you that much to meet them?\"[lr]",
+      "traduccion": "\"Mmm. ¿Tanto te molestaría conocerlos?\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "13",
+      "original": "\"'Bother' might be putting it strongly...[lr]",
+      "traduccion": "\"'Molestar' quizá sea decirlo con demasiada dureza...[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "14",
+      "original": "During the camp, you'll be focused on taking care of your friends. I wouldn't want you to concern yourself with an outsider like me on top of that.\"",
+      "traduccion": "Durante el campamento estarás pendiente de tus amigos. No quisiera que además te preocuparas por alguien de fuera como yo\"."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "15",
+      "original": "\"It's not like that, Saber. Nobody thinks of you as an outsider. Plus, the people going aren't my friends so much as...\"[lr]",
+      "traduccion": "\"No es así, Saber. Nadie piensa que seas de fuera. Además, los que van no son tanto amigos míos como...\".[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "16",
+      "original": "My enemies.[lr]",
+      "traduccion": "Mis enemigos.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "17",
+      "original": "But if I say that, Saber might literally cut Makidera in half.",
+      "traduccion": "Pero, si le digo eso, Saber podría cortar a Makidera en dos, literalmente."
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "18",
+      "original": "\"Oh, um.[lr]",
+      "traduccion": "\"Ah, eh.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "19",
+      "original": "I mean, they're friends that you don't have to worry about.[lr]",
+      "traduccion": "Quiero decir que son amigos con los que no tienes que preocuparte.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "20",
+      "original": "We planned this on short notice, so we could use the help. Makidera's group said they'd ask someone they know, too.\"[lr]",
+      "traduccion": "Lo planeamos con poco aviso, así que la ayuda nos vendría bien. El grupo de Makidera dijo que también iba a invitar a alguien que conoce\".[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "21",
+      "original": "\"Be that as it may...[lr]",
+      "traduccion": "\"Aun así...[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "22",
+      "original": "What would I do while everyone else is practicing?\"",
+      "traduccion": "¿Qué haría yo mientras los demás practican?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "23",
+      "original": "\"W-well...\"[lr]",
+      "traduccion": "\"B-bueno...\".[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "24",
+      "original": "...Oof.[lr]",
+      "traduccion": "...Uf.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "25",
+      "original": "I knew it. Tohsaka didn't tell her anything.[lr]",
+      "traduccion": "Lo sabía. Tohsaka no le contó nada.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "26",
+      "original": "Argh, how did we get involved with this funny business to begin with?",
+      "traduccion": "Rayos, ¿cómo acabamos metidos en todo este asunto?"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "27",
+      "original": "This is more than a typical sports training camp.[lr]",
+      "traduccion": "Esto es más que un campamento deportivo típico.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "28",
+      "original": "It's a joint event between the kyudo and track clubs, and on top of that...[lr]",
+      "traduccion": "Es una actividad conjunta de los clubes de kyudo y atletismo. Y, además...[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "29",
+      "original": "\"...Actually, we want you to get on stage.[lr]",
+      "traduccion": "\"...En realidad queremos que subas al escenario.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "30",
+      "original": "It's Tohsaka's idea.\"[lr]",
+      "traduccion": "Fue idea de Tohsaka\".[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "31",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "\"...¿Eh?\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "32",
+      "original": "\"I-in a play!? Me!?\"",
+      "traduccion": "\"¿¡E-en una obra!? ¿¡Yo!?\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "33",
+      "original": "That's right. This camp is going to be a rehearsal of the play we plan to perform at the cultural festival.[lr]",
+      "traduccion": "Así es. Este campamento será un ensayo de la obra que pensamos representar en el festival cultural.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "34",
+      "original": "Saber's right to be astonished.[lr]",
+      "traduccion": "Saber tiene motivos para estar asombrada.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "35",
+      "original": "The devil alone knows how we got mixed-up this deeply.[lr]",
+      "traduccion": "Solo el diablo sabe cómo llegamos a involucrarnos tanto.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "36",
+      "original": "\"Are you serious, Shirou?\"[lr]",
+      "traduccion": "\"¿Lo dices en serio, Shirou?\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "37",
+      "original": "\"Well... I won't force you to do it...\"",
+      "traduccion": "\"Bueno... No te voy a obligar...\"."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "38",
+      "original": "\"But it would make me happy if you do. The kyudo club would really appreciate it, too.\"[lr]",
+      "traduccion": "\"Pero me alegraría que lo hicieras. El club de kyudo también te lo agradecería mucho\".[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "40",
+      "original": "\"...Are you amusing yourself at my expense, Shirou?\"[lr]",
+      "traduccion": "\"...¿Te estás divirtiendo a mi costa, Shirou?\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "41",
+      "original": "\"Sorry. I'd be lying if I said I wasn't looking forward to it.\"",
+      "traduccion": "\"Perdón. Mentiría si dijera que no tengo ganas de verlo\"."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "42",
+      "original": "\"I appreciate your honesty. Have a good trip.\"[lr]",
+      "traduccion": "\"Aprecio tu sinceridad. Buen viaje\".[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "43",
+      "original": "\"Hey!\"",
+      "traduccion": "\"¡Oye!\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "44",
+      "original": "\"No need to worry about my meals! I've already planned it all out: [wvl]sushi, [wvl canskip=0 time=400]pizza, [wvl canskip=0 time=400]and tempura bowls!\"[lr]",
+      "traduccion": "\"¡No te preocupes por mis comidas! Ya lo tengo todo planeado: [wvl]sushi, [wvl canskip=0 time=400]pizza [wvl canskip=0 time=400]y tazones de tempura\".[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "45",
+      "original": "\"That's way too much junk food, Saber!\"",
+      "traduccion": "\"¡Eso es demasiada comida chatarra, Saber!\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "46",
+      "original": "I'm at my wits' end.[lr]",
+      "traduccion": "Ya no sé qué hacer.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "47",
+      "original": "In the end, Saber stubbornly kicked me out of the house.[lr]",
+      "traduccion": "Al final, Saber insistió hasta echarme de la casa.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "48",
+      "original": "When I get back from camp, I am [font italic=true]not[font italic=false] looking forward to seeing the delicately balanced mountain of take-out and delivery boxes piled outside the front door.",
+      "traduccion": "A la vuelta del campamento, [font italic=true]no[font italic=false] tengo ganas de encontrar frente a la entrada una montaña de cajas de comida a domicilio, apiladas en un equilibrio precario."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "49",
+      "original": "...Well, there's Fuji-nee. She'll probably come check on Saber if she's home alone.[lr]",
+      "traduccion": "...Bueno, queda Fuji-nee. Seguramente irá a ver cómo está Saber si la dejan sola en casa.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "50",
+      "original": "I don't have to worry about burglars, at least... But we've already gotten off on the wrong foot.",
+      "traduccion": "Al menos no tengo que preocuparme por los ladrones... Pero ya empezamos con el pie izquierdo."
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "51",
+      "original": "\"Good morning.\"[lr]",
+      "traduccion": "\"Buenos días\".[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "52",
+      "original": "I greet Mr. Kuzuki on the way to the green room.[lr]",
+      "traduccion": "Saludo al profesor Kuzuki camino al camerino.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "53",
+      "original": "\"Good morning.\"[lr]",
+      "traduccion": "\"Buenos días\".[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "54",
+      "original": "\"Oh. Welcome, young Emiya.\"[lr]",
+      "traduccion": "\"Ah. Bienvenido, joven Emiya\".[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "55",
+      "original": "Caster beams at me from around Kuzuki's shoulder.",
+      "traduccion": "Caster me dedica una sonrisa por encima del hombro de Kuzuki."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "56",
+      "original": "...On second glance, her eyes aren't smiling.[lr]",
+      "traduccion": "...Me fijo mejor. Sus ojos no sonríen.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "57",
+      "original": "She's looking at me like a trespasser, or a cockroach.[lr]",
+      "traduccion": "Me mira como si fuera un intruso, o una cucaracha.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "58",
+      "original": "Maybe she thinks we're spoiling her weekend with Mr. Kuzuki.",
+      "traduccion": "Quizá cree que le estamos arruinando el fin de semana con el profesor Kuzuki."
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "59",
+      "original": "\"You should hurry. Several others are already here.\"[lr]",
+      "traduccion": "\"Deberías darte prisa. Ya llegaron varios\".[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "60",
+      "original": "\"Yes, sir. Thank you for hosting us.\"[lr]",
+      "traduccion": "\"Sí, profesor. Gracias por recibirnos\".[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "61",
+      "original": "\"Mm.\"[lr]",
+      "traduccion": "\"Mmm\".[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "62",
+      "original": "\"Are you going out today, Souichirou?\"",
+      "traduccion": "\"¿Vas a salir hoy, Souichirou?\""
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "63",
+      "original": "\"No, I don't have any business outside.[lr]",
+      "traduccion": "\"No, no tengo ningún asunto fuera.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "64",
+      "original": "Reikan did invite me for a round of Go, though.\"[lr]",
+      "traduccion": "Aunque Reikan me invitó a jugar una partida de go\".[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "65",
+      "original": "\"I see...\"[lr]",
+      "traduccion": "\"Ya veo...\".[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "66",
+      "original": "\"What is it?\"[lr]",
+      "traduccion": "\"¿Qué pasa?\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "67",
+      "original": "\"I was hoping to stock up for the winter, but it would involve a lot of shopping...\"[lr]",
+      "traduccion": "\"Quería abastecerme para el invierno, pero tendría que hacer muchas compras...\".[lr]"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "sha256_origen": "3cb9851f2eb008b07f0b81356f08744d91045eeb672193b38f3c88884da1b8a8",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0gc1p9qiss75kdsjtu9i1ghb1u.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41464",
+      "original": "\"Illyasviel's swimsuit.[br]What is this restlessness I can't quite explain?\"",
+      "traduccion": "\"El traje de baño de Illyasviel.[br]¿Qué es esta inquietud que no sé explicar?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41465",
+      "original": "\"Between 'criminal' and 'crime,' we need to reexamine which of these is more sin or punishment.\"",
+      "traduccion": "\"Entre «criminal» y «crimen», hay que reconsiderar cuál de los dos es el pecado y cuál es el castigo.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41466",
+      "original": "\"No, we don't.\"",
+      "traduccion": "\"No hace falta.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41467",
+      "original": "\"...Now.[lr]",
+      "traduccion": "\"...Bien.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41468",
+      "original": "I have a message from the higher-ups for all you big brothers whom Illyasviel loves more than having three meals a day.\"",
+      "traduccion": "Tengo un mensaje de los de arriba para todos los hermanos mayores a quienes Illyasviel quiere más que a sus tres comidas diarias.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "41469",
+      "original": "\"'Her only new outfit [wm canskip=0][wm canskip=0][wvs][sestop time=700 nowait=1][lr]",
+      "traduccion": "\"«En realidad,[wm canskip=0][wm canskip=0][wvs][sestop time=700 nowait=1][lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "41470",
+      "original": "is the [wm canskip=0][wm canskip=0][wvs][sestop time=700 nowait=1][lr]",
+      "traduccion": "su único[wm canskip=0][wm canskip=0][wvs][sestop time=700 nowait=1][lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "41471",
+      "original": "swimsuit, [wm canskip=0][wm canskip=0][wvs][sestop time=700 nowait=1]",
+      "traduccion": "atuendo nuevo[wm canskip=0][wm canskip=0][wvs][sestop time=700 nowait=1]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "41472",
+      "original": "actually. [wm canskip=0][wm canskip=0][lr]",
+      "traduccion": "es el traje de baño.[wm canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "41473",
+      "original": "                                                     Sorry.'\"[cacheimage storage=アーチャー神主01g(遠),凛巫女服01b(遠)][wvs][wait canskip=0 time=800][se storage=se098.wav][movefg textoff=0 opacity=0 left=-333 top=0 time=150 accel=0 storage=アーチャー神主01g(遠)][movefg textoff=0 opacity=0 left=832 top=127 time=150 accel=0 storage=凛巫女服01b(遠)][lr]",
+      "traduccion": "                                                     Lo sentimos».\"[cacheimage storage=アーチャー神主01g(遠),凛巫女服01b(遠)][wvs][wait canskip=0 time=800][se storage=se098.wav][movefg textoff=0 opacity=0 left=-333 top=0 time=150 accel=0 storage=アーチャー神主01g(遠)][movefg textoff=0 opacity=0 left=832 top=127 time=150 accel=0 storage=凛巫女服01b(遠)][lr]"
+    }
+  ]
+}

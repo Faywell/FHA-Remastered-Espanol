@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "421c26f2e27daab949c4407ae41b3e7c4abc41cf830e1484cbd6b73c95354b98",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6ki04e3j14a1llprjatdc9sqm6.epk",
+  "entradas": [
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "4472",
+      "original": "It must be nice being up high...being tall...",
+      "traduccion": "Debe de ser agradable estar en lo alto... ser alto..."
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "4473",
+      "original": "\"...Wait, yoo-hoo?\"[lr]",
+      "traduccion": "\"...Espera, ¿holaaa?\"[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "4474",
+      "original": "Wait, I'm at no age to be saying that.[lr]",
+      "traduccion": "A ver, que ya no tengo edad para decir eso.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "4475",
+      "original": "\"No, that was...\"",
+      "traduccion": "\"No, eso fue...\""
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "4476",
+      "original": "\"Yoo-hooooooo!\"[rf][lr]",
+      "traduccion": "\"¡Holaaaaaaaa!\"[rf][lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "4477",
+      "original": "\"Wha...ngh!\"[lr]",
+      "traduccion": "\"Qué... ¡Nngh!\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "4478",
+      "original": "Illya!?[lr]",
+      "traduccion": "¡¿Illya?![lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "4479",
+      "original": "Is she jumping down from there!? It's too dangerous...!",
+      "traduccion": "¡¿Va a saltar desde ahí?! ¡Es demasiado peligroso...!"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "4480",
+      "original": "\"Whooooa...\"[rf][lr]",
+      "traduccion": "\"Uuuuy...\"[rf][lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "4481",
+      "original": "Jumping [arrowright] falling.[lr]",
+      "traduccion": "Saltar [arrowright]es caer.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "4482",
+      "original": "Even Illya isn't immune from this common law of physics.",
+      "traduccion": "Ni siquiera Illya se libra de esa ley básica de la física."
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "4483",
+      "original": "\"Biiiiiiig...\"[rf][lr]",
+      "traduccion": "\"Hermaaaaa...\"[rf][lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "4484",
+      "original": "\"...Ngh!\"[lr]",
+      "traduccion": "\"...¡Nngh!\"[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "4485",
+      "original": "But...[lr]",
+      "traduccion": "Pero...[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "4486",
+      "original": "Why is this land-dweller trying to fly?[lr]",
+      "traduccion": "¿Por qué intenta volar alguien que vive en tierra?[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "4487",
+      "original": "Maybe she actually likes falling more than flying.",
+      "traduccion": "Quizá en realidad le guste más caer que volar."
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "4488",
+      "original": "\"Broooooooooo[wvl][shock vmax=10 time=2000 count=45]theeeeerrrrrrrrr!!!\"",
+      "traduccion": "\"¡Maaaaayooooo[wvl][shock vmax=10 time=2000 count=45]ooooooor!\""
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "4489",
+      "original": "\"Ngh, made it!\"[lr]",
+      "traduccion": "\"¡Nngh, la atrapé!\"[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "4490",
+      "original": "I firmly catch Illya, who was swan diving through the air with a perfect gymnast's posture![lr]",
+      "traduccion": "¡Sujeto con firmeza a Illya, que se lanzó por los aires con la postura impecable de una gimnasta![lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "4491",
+      "original": "But...[lr]",
+      "traduccion": "Pero...[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "4492",
+      "original": "\"Whooooaaaa[wvl][se storage=se079.wav][line len=2]!!!\"[wvs][se storage=se422.wav][lr]",
+      "traduccion": "\"¡Uuuuuuy[wvl][se storage=se079.wav][line len=2]!\"[wvs][se storage=se422.wav][lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "4493",
+      "original": "[se storage=se067.wav]There's no exhausting [se storage=se075.wav]her [se storage=se079.wav]sheer enthusiasm.[se storage=se422.wav][lr]",
+      "traduccion": "[se storage=se067.wav]No hay forma de agotar [se storage=se075.wav]ese [se storage=se079.wav]entusiasmo suyo.[se storage=se422.wav][lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "4494",
+      "original": "[se storage=se073.wav]I roll on [se storage=se205.wav]the [se storage=se206.wav]ground [se storage=se153.wav]while[se storage=se140.wav] shielding her with my body!\"[se storage=se072.wav]",
+      "traduccion": "[se storage=se073.wav]Ruedo por [se storage=se205.wav]el [se storage=se206.wav]suelo [se storage=se153.wav]mientras[se storage=se140.wav] la protejo con mi cuerpo.[se storage=se072.wav]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "4495",
+      "original": "\"Ah, are you okay, Shirou?\"[lr]",
+      "traduccion": "\"Ah, ¿estás bien, Shirou?\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "4496",
+      "original": "\"Ow ow, [wvl][se storage=se045.wav]that was too much even for a prank...\"[lr]",
+      "traduccion": "\"Ay, ay, [wvl][se storage=se045.wav]eso fue demasiado hasta para una broma...\"[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "4497",
+      "original": "Illya seems fine.[lr]",
+      "traduccion": "Illya parece estar bien.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "4498",
+      "original": "I'm bruised all over, though.",
+      "traduccion": "Yo, en cambio, tengo moretones por todo el cuerpo."
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "4499",
+      "original": "\"Honestly, there are mountains of junk over here, so it's dangerous. You'll hurt yourself if they collapse.\"[lr]",
+      "traduccion": "\"En serio, aquí hay montañas de chatarra y es peligroso. Si se vienen abajo, te vas a lastimar.\"[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "4500",
+      "original": "That's why I wish I was taller.[lr]",
+      "traduccion": "Por esto me gustaría ser más alto.[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "4501",
+      "original": "If I was, I could've caught her no problem.",
+      "traduccion": "Si lo fuera, la habría atrapado sin problemas."
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "4502",
+      "original": "\"Ahaha, you're such a worrywart, Shirou.[lr]",
+      "traduccion": "\"Ja, ja, ja, te preocupas demasiado, Shirou.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "4503",
+      "original": "Wait, ahhh!?\"[lr]",
+      "traduccion": "Espera, ¡¿aaah?!\"[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "4505",
+      "original": "I freeze, as if caught on something.[lr]",
+      "traduccion": "Me quedo inmóvil, como si me hubiera enganchado en algo.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "4506",
+      "original": "When I turn around...[lr]",
+      "traduccion": "Cuando me doy la vuelta...[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "4507",
+      "original": "The bicycle Rider was pushing is on the ground.",
+      "traduccion": "La bicicleta que empujaba Rider está en el suelo."
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "4508",
+      "original": "\"...?\"[lr]",
+      "traduccion": "\"...¿?\"[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "4509",
+      "original": "Rider's standing stock-still, her arms still outstretched where she was holding the handlebars.[lr]",
+      "traduccion": "Rider está completamente inmóvil, todavía con los brazos extendidos como si sujetara el manubrio.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "4510",
+      "original": "\"Rider?\"",
+      "traduccion": "\"¿Rider?\""
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "4511",
+      "original": "She hasn't even noticed that she dropped the bike.[lr]",
+      "traduccion": "Ni siquiera se ha dado cuenta de que soltó la bicicleta.[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "4512",
+      "original": "When I try to see what's going on with her, I notice that her eyes are unfocused and distant behind the Mystic Eye Killers.",
+      "traduccion": "Cuando intento averiguar qué le pasa, noto que detrás de los Mystic Eye Killers tiene la mirada perdida, sin enfocar."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "4513",
+      "original": "\"Rider, what's wrong?\"[lr]",
+      "traduccion": "\"Rider, ¿qué pasa?\"[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "4514",
+      "original": "\"Yes, Sister!\"[lr]",
+      "traduccion": "\"¡Sí, hermana!\"[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "4517",
+      "original": ".........[wait canskip=0 time=800]Am I her sister now?",
+      "traduccion": ".........[wait canskip=0 time=800]¿Ahora soy su hermana?"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "4518",
+      "original": "Thinking back, Rider has always been somewhat reserved around me, like she's keeping me at arms' length.[lr]",
+      "traduccion": "Ahora que lo pienso, Rider siempre ha sido algo reservada conmigo, como si mantuviera cierta distancia.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "4519",
+      "original": "I don't find her attitude to be problematic, though I did wonder how she was able to maintain that kind of distance out in public... But now I'm her big sister?[lr]",
+      "traduccion": "No me molesta su actitud, aunque sí me preguntaba cómo conseguía mantener esa distancia hasta en público... ¿Pero ahora soy su hermana mayor?[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "4520",
+      "original": "[large]Of course not.[rf]",
+      "traduccion": "[large]Claro que no.[rf]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "4521",
+      "original": "\"N-never [cacheimage storage=ライダー私服01e(遠)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=ライダー私服01e(遠)]mind, [cacheimage storage=ライダー私服04f(遠)][wvl][chgfg textoff=0 time=300 storage=ライダー私服04f(遠)]Shirou.[lr]",
+      "traduccion": "\"N-No [cacheimage storage=ライダー私服01e(遠)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=ライダー私服01e(遠)]importa, [cacheimage storage=ライダー私服04f(遠)][wvl][chgfg textoff=0 time=300 storage=ライダー私服04f(遠)]Shirou.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "4522",
+      "original": "Please, pretend you didn't hear that.\"[lr]",
+      "traduccion": "Por favor, haz como que no oíste eso.\"[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "4523",
+      "original": "Rider looks around awkwardly.[lr]",
+      "traduccion": "Rider mira a su alrededor, incómoda.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "4524",
+      "original": "She's behaving very suspiciously.",
+      "traduccion": "Está actuando de forma muy sospechosa."
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "4525",
+      "original": "\"R-right, I wanted you to take a look at my bicycle.[lr]",
+      "traduccion": "\"S-Sí, quería que le echaras un vistazo a mi bicicleta.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "4526",
+      "original": "It's loose somewhere, and it's like unsteady like this even when I push it by hand.[lr]",
+      "traduccion": "Hay algo suelto y se tambalea así incluso cuando la empujo con las manos.[lr]"
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "sha256_origen": "c1aaccfbf3fd090805cea5bcc835a68dc619336237a76824ba3e74e6183b2e4c",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2p3kqd7jp84hli8gboc9unme2n.epk",
+  "entradas": [
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "18642",
+      "original": "\"Uh... You mean I can't tell you what I see?\"[lr]",
+      "traduccion": "\"Eh... ¿Quieres decir que no puedo contarte lo que vea?\"[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "18643",
+      "original": "\"Yes. No matter what happens, do not describe what you see down there. Simply report whether it was dangerous or not.\"[lr]",
+      "traduccion": "\"Así es. Pase lo que pase, no describas nada de lo que veas allí abajo. Solo dime si era peligroso.\"[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "18645",
+      "original": "At this point, my feelings toward her are progressing from exasperation to sympathy.",
+      "traduccion": "A estas alturas, la exasperación que me causa empieza a convertirse en compasión."
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "18646",
+      "original": "\"As you wish. Wait here, Sella. I'll check out the cellar.\"[lr]",
+      "traduccion": "\"Como quieras. Espera aquí, Sella. Yo revisaré la bodega.\"[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "18647",
+      "original": "\"Thank you. Master Emiya, [cacheimage storage=セラ02d(近)][wvl][chgfg textoff=0 mono=1 color=0xBB404040 time=300 storage=セラ02d(近)]please remember to be discreet. [cacheimage storage=セラ01a(近)][wvl][chgfg textoff=0 mono=1 color=0xBB404040 time=300 storage=セラ01a(近)]Silence is golden.\"[lr]",
+      "traduccion": "\"Gracias. Master Emiya, [cacheimage storage=セラ02d(近)][wvl][chgfg textoff=0 mono=1 color=0xBB404040 time=300 storage=セラ02d(近)]recuerda ser discreto, por favor. [cacheimage storage=セラ01a(近)][wvl][chgfg textoff=0 mono=1 color=0xBB404040 time=300 storage=セラ01a(近)]El silencio es oro.\"[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "18648",
+      "original": "That's not exactly what that saying means, but she gets her desperation across.",
+      "traduccion": "El dicho no significa exactamente eso, pero me queda claro lo desesperada que está."
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "18649",
+      "original": "I leave Sella and proceed to the bottom of the stairs.[lr]",
+      "traduccion": "Dejo a Sella y sigo hasta el pie de la escalera.[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "18650",
+      "original": "\"The door is...here.\"[lr]",
+      "traduccion": "\"La puerta está... aquí.\"[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "18651",
+      "original": "I feel around and locate the wooden door.[lr]",
+      "traduccion": "Palpo a mi alrededor hasta encontrar la puerta de madera.[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "18652",
+      "original": "Now I just need to go inside.[lr]",
+      "traduccion": "Ahora solo me falta entrar.[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "18653",
+      "original": "\"...What am I getting cold feet for? Can't learn magecraft if I'm afraid of a ghost or two.\"[lr]",
+      "traduccion": "\"...¿Por qué me acobardo? No puedo aprender hechicería si me dan miedo un par de fantasmas.\"[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "18654",
+      "original": "I repeat the pep talk I gave myself earlier and push the door open.",
+      "traduccion": "Me repito las palabras de ánimo de antes y empujo la puerta."
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "18655",
+      "original": "..............................................................................................................................................................................[wait canskip=0 time=1000]All clear, for now.[lr]",
+      "traduccion": "..............................................................................................................................................................................[wait canskip=0 time=1000]Todo despejado, por ahora.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "18656",
+      "original": "There isn't a speck of dust to be seen.[lr]",
+      "traduccion": "No se ve ni una mota de polvo.[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "18657",
+      "original": "They must keep this place clean.[lr]",
+      "traduccion": "Deben de mantener limpio el lugar.[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "18658",
+      "original": "I can't see the whole room without any light, but I do see what appear to be densely packed wine barrels.",
+      "traduccion": "Sin luz no alcanzo a ver toda la habitación, pero distingo lo que parecen ser barriles de vino apretujados unos contra otros."
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "18659",
+      "original": "\"...Huh. I expected to smell alcohol...\"[lr]",
+      "traduccion": "\"...Qué raro. Pensé que olería a alcohol...\"[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "18660",
+      "original": "I gingerly step into the room.[lr]",
+      "traduccion": "Entro con cautela.[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "18661",
+      "original": "Focusing my senses, I search the darkness.[lr]",
+      "traduccion": "Agudizo los sentidos y tanteo la oscuridad.[lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "18662",
+      "original": "...Nothing weird so far.[lr]",
+      "traduccion": "...Por ahora, nada raro.[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "18663",
+      "original": "I would expect to spot a ghost or two in this environment, but I don't sense any spiritual abnormalities.[lr]",
+      "traduccion": "En un sitio así esperaría encontrar algún fantasma, pero no percibo ninguna anomalía espiritual.[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "18664",
+      "original": "This just looks like a regular, if slightly eerie, wine cellar.",
+      "traduccion": "Parece una bodega normal, aunque un poco siniestra."
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "18665",
+      "original": "\"...Urgh. I told her it was just a normal wine cellarrreeek...\"[lr]",
+      "traduccion": "\"...Uf. Le dije que era una bodega normaaaal... ¡Iiiiih!\"[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "18666",
+      "original": "Something's here.[lr]",
+      "traduccion": "Hay algo aquí.[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "18667",
+      "original": "Something unreal is lurking in the darkness.[lr]",
+      "traduccion": "Algo irreal acecha en la oscuridad.[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "18668",
+      "original": "Every hair on my body stands on end.[lr]",
+      "traduccion": "Se me eriza todo el vello del cuerpo.[lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "18669",
+      "original": "This isn't some puny ghost. Whatever's in front of me, it's a fanged monster capable of murderous brutality[line len=2][lr]",
+      "traduccion": "Esto no es un fantasmita. Sea lo que sea, es un monstruo con colmillos capaz de matar con una brutalidad espantosa[line len=2][lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "18670",
+      "original": "\"I-i-i-i-i-i-it's here!!!\"",
+      "traduccion": "\"¡¡¡A-a-a-a-a-a-ahí está!!!\""
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "18671",
+      "original": "\"Sella, Sella, Sella! [wvl][se storage=se344.wav]Illya was right, there's something down here!\"[lr]",
+      "traduccion": "\"¡Sella, Sella, Sella! [wvl][se storage=se344.wav]¡Illya tenía razón! ¡Hay algo aquí abajo!\"[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "18672",
+      "original": "\"W-w-why are you running this way, Master Emiya!? Th-that isn't what you promised! I don't need a detailed description! [wvl][se storage=se206.wav]Be a man and fight it to death!\"",
+      "traduccion": "\"¡¿P-p-por qué corres hacia aquí, Master Emiya?! ¡N-no fue eso lo que prometiste! ¡No necesito una descripción detallada! [wvl][se storage=se206.wav]¡Sé hombre y pelea con eso hasta la muerte!\""
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "18673",
+      "original": "\"That's crazy! You should've seen that thing! It was downright evil, like a freshly severed head of a dragon with feet! [wvl][se storage=se044.wav]No way in hell I'm facing that down in the dark!\"[lr]",
+      "traduccion": "\"¡Eso es una locura! ¡Tendrías que haber visto esa cosa! ¡Era puro mal, como la cabeza recién cortada de un dragón, pero con patas! [wvl][se storage=se044.wav]¡Ni loco me enfrento a eso en la oscuridad!\"[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "18674",
+      "original": "\"What nonsense! Its mouth takes up a third of its body?[wvl][se storage=se045.wav] No such creature exists!\"",
+      "traduccion": "\"¡Qué tontería! ¿La boca le ocupa un tercio del cuerpo?[wvl][se storage=se045.wav] ¡No existe ningún animal así!\""
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "18675",
+      "original": "\"There's plenty! All right, I'll take you to the zoo next time! You can look at all the sharks and alligators you want!\"[lr]",
+      "traduccion": "\"¡Hay muchos! Bueno, la próxima vez te llevo al zoológico. ¡Podrás ver todos los tiburones y caimanes que quieras!\"[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "18676",
+      "original": "\"Kyaaaah! No, don't come any closer! The g-ghost is chasing you!\"",
+      "traduccion": "\"¡Aaaah! ¡No te acerques más! ¡Te persigue el f-fantasma!\""
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "18677",
+      "original": "Time to retreat to the surface.[lr]",
+      "traduccion": "Es hora de retirarnos a la superficie.[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "18678",
+      "original": "Sella's clinging to my left arm, but my willpower will carry us back up there at max speed.",
+      "traduccion": "Sella se aferra a mi brazo izquierdo, pero la fuerza de mi voluntad nos va a llevar arriba a toda velocidad."
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "18679",
+      "original": "\"Eeek, it's coming![lr]",
+      "traduccion": "\"¡Aaaah, ahí viene![lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "18680",
+      "original": "Sella, where to now?! Sella!\"[lr]",
+      "traduccion": "Sella, ¡¿adónde vamos?! ¡Sella!\"[lr]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "18681",
+      "original": "\"The second floor...is off limits, we mustn't endanger my mistress![lr]",
+      "traduccion": "\"Al segundo piso... no podemos ir. ¡No debemos poner en peligro a mi señora![lr]"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "18682",
+      "original": "Outside, Master Emiya! We can limit our casualties outside!\"",
+      "traduccion": "¡Afuera, Master Emiya! ¡Afuera podemos limitar las bajas!\""
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "18683",
+      "original": "\"I'd like to know which 'casualties' you mean exactly, but I'm not going to ask right now! [wvl][se storage=se101.wav][dash textoff=0 mx=730 opacity=255 layer=base irot=-0.0 cx=18 imag=2 time=300 cy=427 mag=2 my=0 storage=iアインツロビー(fd)-(紫) rot=-0.0 accel=-3]Okay, outside we go!\"[lr]",
+      "traduccion": "\"Quisiera saber a qué «bajas» te refieres, ¡pero no voy a preguntar ahora! [wvl][se storage=se101.wav][dash textoff=0 mx=730 opacity=255 layer=base irot=-0.0 cx=18 imag=2 time=300 cy=427 mag=2 my=0 storage=iアインツロビー(fd)-(紫) rot=-0.0 accel=-3]¡Está bien, vamos afuera!\"[lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "18684",
+      "original": "\"[font italic=true]Not that way![font italic=false] That way is the courtyard, a roadblock, a cul-de-sac! If we go there, it's a dead end!!!\"",
+      "traduccion": "\"[font italic=true]¡Por ahí no![font italic=false] ¡Es el patio, una vía cerrada, un callejón sin salida! ¡¡¡Si vamos por ahí, quedaremos atrapados!!!\""
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "18685",
+      "original": "Her warning is too late.[lr]",
+      "traduccion": "Su advertencia llega demasiado tarde.[lr]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "18686",
+      "original": "We run into the courtyard, and the monster from the wine cellar[lr]",
+      "traduccion": "Entramos corriendo en el patio y el monstruo de la bodega[lr]"
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "18687",
+      "original": "blocks our exit with its massive body.",
+      "traduccion": "nos bloquea la salida con su cuerpo enorme."
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "18688",
+      "original": "\"We're finished...\"[lr]",
+      "traduccion": "\"Estamos acabados...\"[lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "18689",
+      "original": "\"Ahh... I was a fool to rely on a human...\"[lr]",
+      "traduccion": "\"Ah... Qué tonta fui al confiar en un humano...\"[lr]"
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "18690",
+      "original": "We both fall to our knees.[lr]",
+      "traduccion": "Los dos caemos de rodillas.[lr]"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "18691",
+      "original": "...Heavy iron creaks on the ground.[lr]",
+      "traduccion": "...El hierro pesado chirría contra el suelo.[lr]"
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "18692",
+      "original": "Resigned to our fate, we turn to face the monster behind us...[lr]",
+      "traduccion": "Resignados a nuestro destino, nos damos la vuelta para enfrentar al monstruo que tenemos detrás...[lr]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "18693",
+      "original": "\"What a surprise. Shirou and Sella, are you friends?\"[lr]",
+      "traduccion": "\"Qué sorpresa. Shirou, Sella, ¿son amigos?\"[lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "18694",
+      "original": "...and all three of us stare at each other.",
+      "traduccion": "...y los tres nos quedamos mirando."
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "18695",
+      "original": "\"Leysritt...? Are you the one who Master Emiya saw in the wine cellar...?\"[lr]",
+      "traduccion": "\"¿Leysritt...? ¿Tú eres a quien vio Master Emiya en la bodega...?\"[lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "18696",
+      "original": "\"...? I was just standing guard at the wine cellar.[lr]",
+      "traduccion": "\"¿...? Solo estaba vigilando la bodega.[lr]"
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "18697",
+      "original": "Someone was in there, so I chased them all the way here.\"",
+      "traduccion": "Había alguien dentro, así que lo perseguí hasta aquí.\""
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "18698",
+      "original": "\"...I see. Do you have anything to say for yourself, Master Emiya?\"[lr]",
+      "traduccion": "\"...Ya veo. ¿Tienes algo que decir en tu defensa, Master Emiya?\"[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "18699",
+      "original": "\"...No, ma'am. The truth is as you see it.\"[lr]",
+      "traduccion": "\"...No, señora. La verdad es la que tienes delante.\"[lr]"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "18700",
+      "original": "There's no need to explain.[lr]",
+      "traduccion": "No hay nada que explicar.[lr]"
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "18701",
+      "original": "The shadow I saw in the wine cellar was Leys, and she chased me out because she mistook me for a thief.",
+      "traduccion": "La sombra que vi en la bodega era Leys. Me persiguió porque me confundió con un ladrón."
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "18702",
+      "original": "\"...? You went into the wine cellar, Shirou?\"[lr]",
+      "traduccion": "\"¿...? ¿Entraste en la bodega, Shirou?\"[lr]"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "18703",
+      "original": "\"Yeah. I was curious about the ghost story today, so I went to check it out... I'm ashamed to say I thought you were the ghost, and I ran away.\"[lr]",
+      "traduccion": "\"Sí. Me dio curiosidad lo del fantasma del que hablamos hoy y fui a ver... Me da vergüenza decirlo, pero creí que tú eras el fantasma y salí corriendo.\"[lr]"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "18704",
+      "original": "\"...Oh. What about you, Sella? Why are you with Shirou?\"",
+      "traduccion": "\"...Ah. ¿Y tú, Sella? ¿Por qué estás con Shirou?\""
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "18705",
+      "original": "\"Huh? W-well, I...\"[lr]",
+      "traduccion": "\"¿Eh? B-bueno, yo...\"[lr]"
+    }
+  ]
+}

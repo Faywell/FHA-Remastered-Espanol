@@ -1,0 +1,161 @@
+{
+  "sha256_origen": "9950879194877be17131171fe6cf816d0e11a795e561daa06cd973684db5eff1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7gab2u3cjhe0lr2bkorp2423ho.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42471",
+      "original": "\"T-Tohsaka!? Fancy running into you here.\"",
+      "traduccion": "\"¿¡T-Tohsaka!? Qué casualidad encontrarte aquí.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42472",
+      "original": "\"You said it. By the way, Emiya. What are you hiding behind you?\"",
+      "traduccion": "\"Ya lo creo. Por cierto, Emiya, ¿qué escondes detrás?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42473",
+      "original": "\"Oh, uh, nothing...[wait canskip=0 time=300][l][hffacechg chara=士郎 face=怒 layer=0 time=200][hfchance layer=0][say storage=HRIN3_SHI_0030 _name=士郎] Waah!\"",
+      "traduccion": "\"Ah, eh, nada...[wait canskip=0 time=300][l][hffacechg chara=士郎 face=怒 layer=0 time=200][hfchance layer=0][say storage=HRIN3_SHI_0030 _name=士郎] ¡Aaah!\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42474",
+      "original": "\"Look, Rin. It's a letter about the same place you're headed to.\"",
+      "traduccion": "\"Mira, Rin. Es una carta sobre el mismo lugar al que vas.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42475",
+      "original": "\"Archer! When did you get behind me... And why didn't Saber notice[line len=2]\"",
+      "traduccion": "\"¡Archer! ¿Cuándo te pusiste detrás de mí...? ¿Y por qué Saber no se dio cuenta[line len=2]\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42476",
+      "original": "\"Munch munch munch...[lr]",
+      "traduccion": "\"Ñam, ñam, ñam...[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42477",
+      "original": "This doner kebab is quite delectable, Archer.\"",
+      "traduccion": "Este döner kebab está delicioso, Archer.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42478",
+      "original": "\"As you can see, she doesn't miss a beat.\"",
+      "traduccion": "\"Como ves, no se le escapa nada.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42479",
+      "original": "\"That makes sense. You're my apprentice, so they would've sent you a letter, too.\"",
+      "traduccion": "\"Tiene sentido. Como eres mi aprendiz, también te habrán mandado una carta.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42480",
+      "original": "\"I don't think that's the only reason.\"",
+      "traduccion": "\"No creo que sea solo por eso.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42481",
+      "original": "\"What was that?\"",
+      "traduccion": "\"¿Qué dijiste?\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42482",
+      "original": "\"Oh, nothing... At any rate, there's no way out for you two.\"",
+      "traduccion": "\"Ah, nada... En fin, ustedes dos no tienen escapatoria.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42483",
+      "original": "\"But why? If we're headed to the same place, we don't need to fight[line len=2]\"",
+      "traduccion": "\"Pero ¿por qué? Si vamos al mismo lugar, no hace falta pelear[line len=2]\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42484",
+      "original": "\"Then why did you conceal the letter? You know that such naïve thinking will never win you happiness.\"",
+      "traduccion": "\"¿Entonces por qué escondiste la carta? Sabes que con tanta ingenuidad jamás alcanzarás la felicidad.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42485",
+      "original": "\"No, um, I just had a hunch that it would be really bad if Tohsaka found out.\"",
+      "traduccion": "\"No, eh, solo tuve el presentimiento de que si Tohsaka se enteraba iba a ser un desastre.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42486",
+      "original": "\"...Funny you should say that, Shirou.\"",
+      "traduccion": "\"...Curioso que lo digas tú, Shirou.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42487",
+      "original": "\"Oh, um! I didn't mean anything by it[line len=2]\"",
+      "traduccion": "\"¡Ah, eh! No quise decir nada con eso[line len=2]\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42488",
+      "original": "\"It's okay, you don't have to make excuses. I have a feeling you just got wrapped up in this, but... [hffacechg chara=凛 face=怒 time=200][hfstamp layer=0]Let's get serious, Archer.\"",
+      "traduccion": "\"Está bien, no te excuses. Me da la impresión de que te arrastraron a todo esto, pero... [hffacechg chara=凛 face=怒 time=200][hfstamp layer=0]Pongámonos serios, Archer.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42489",
+      "original": "\"Understood.[lr]",
+      "traduccion": "\"Entendido.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42490",
+      "original": "This is the best outcome I could hope for, Master.\"",
+      "traduccion": "Es el mejor desenlace que podía esperar, Master.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42491",
+      "original": "\"Kuh! Looks like we gotta do this.[l][hfchance layer=0][say storage=HRIN3_SHI_0100 _name=士郎] Saber!\"",
+      "traduccion": "\"¡Tsk! Parece que toca pelear.[l][hfchance layer=0][say storage=HRIN3_SHI_0100 _name=士郎] ¡Saber!\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42492",
+      "original": "\"Om nom, gulp. [wait canskip=0 time=500][l][hffacechg chara=セイバー face=驚 layer=1 time=200][hfchance layer=1][say storage=HRIN3_SAV_0040 _name=セイバー]Yes. [wait canskip=0 time=500][l][hffacechg chara=セイバー face=怒 layer=1 time=200][hfchance layer=1][say storage=HRIN3_SAV_0050 _name=セイバー]I won't hold back, no matter who stands in our way!\"",
+      "traduccion": "\"Ñam, glup. [wait canskip=0 time=500][l][hffacechg chara=セイバー face=驚 layer=1 time=200][hfchance layer=1][say storage=HRIN3_SAV_0040 _name=セイバー]Sí. [wait canskip=0 time=500][l][hffacechg chara=セイバー face=怒 layer=1 time=200][hfchance layer=1][say storage=HRIN3_SAV_0050 _name=セイバー]¡No me contendré ante nadie que se interponga!\""
+    }
+  ]
+}

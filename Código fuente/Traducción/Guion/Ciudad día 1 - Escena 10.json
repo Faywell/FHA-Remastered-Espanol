@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "1efa1b563aa689d83162d47f5262395f3d521e106e170b8d9cf7b2c9ff18dbd8",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1c5n2odjm3nf3cg3h9abnpct88.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "11941",
+      "original": "There's no one at the chapel.[lr]",
+      "traduccion": "No hay nadie en la capilla.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "11942",
+      "original": "Kirei Kotomine, the head priest, passed away... Well, it was treated as a disappearance to the general public and a succeeding priest came. But that priest also returned to their country, so the church is under a lockdown.",
+      "traduccion": "El sacerdote a cargo, Kirei Kotomine, falleció... Bueno, se le dio por desaparecido ante el público y llegó otro sacerdote para sustituirlo. Pero ese sacerdote también regresó a su país, así que la iglesia está cerrada."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "11943",
+      "original": "\"...All right.\"[lr]",
+      "traduccion": "\"...Bien.\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "11944",
+      "original": "I sit on the bench and rest my body.[lr]",
+      "traduccion": "Me siento en un banco a descansar.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "11945",
+      "original": "When I'm by myself like this, a lot of piled up questions start to arise.",
+      "traduccion": "Ahora que estoy a solas, empiezan a aflorar todas las preguntas que he ido acumulando."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "11946",
+      "original": "There's several things I have to think about.[lr]",
+      "traduccion": "Tengo varias cosas en las que pensar.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "11947",
+      "original": "Within those things, what I have to prioritize most right now is...[lr]",
+      "traduccion": "De todas ellas, lo más urgente ahora es...[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "11948",
+      "original": "\"It's what you're forgetting, right?\"[wdash canskip=0][lr]",
+      "traduccion": "\"Lo que se te está olvidando, ¿verdad?\"[wdash canskip=0][lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "11949",
+      "original": "The golden-haired boy standing at the altar says.",
+      "traduccion": "Lo dice el chico de cabello dorado que está de pie junto al altar."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "11950",
+      "original": "\"You...\"[lr]",
+      "traduccion": "\"Tú...\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "11951",
+      "original": "\"Hello. You were frowning, so I came to help.\"[lr]",
+      "traduccion": "\"Hola. Tenías el ceño fruncido, así que vine a ayudarte.\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "11952",
+      "original": "He slowly walks towards me.[lr]",
+      "traduccion": "Camina despacio hacia mí.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "11953",
+      "original": "He closely resembles the priest that was once at this altar.[sestop time=1000 nowait=true][lr]",
+      "traduccion": "Se parece mucho al sacerdote que solía estar en este altar.[sestop time=1000 nowait=true][lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "11954",
+      "original": "He guesses my worries accurately and exposes the truth that I don't even want to know.",
+      "traduccion": "Adivina con precisión qué me preocupa y pone al descubierto la verdad que ni siquiera quiero conocer."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "11955",
+      "original": "\"I'm forgetting something, huh? Do you know?\"[lr]",
+      "traduccion": "\"¿Se me está olvidando algo? ¿Tú lo sabes?\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "11956",
+      "original": "\"I do. Saber and Sakura must also be wondering why you are slacking off.\"[lr]",
+      "traduccion": "\"Sí. Saber y Sakura también deben de preguntarse por qué te has descuidado tanto.\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "11957",
+      "original": "Slacking off...?[lr]",
+      "traduccion": "¿Me he descuidado...?[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "11958",
+      "original": "Well it's not like I'm enthusiastically trying to pursue the truth, but I feel like slacking off has a different meaning...",
+      "traduccion": "Bueno, tampoco es que esté esforzándome por descubrir la verdad, pero me parece que se refiere a otra cosa..."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "11959",
+      "original": "\"What do you mean by 'slacking off'?\"[lr]",
+      "traduccion": "\"¿Qué quieres decir con que me he descuidado?\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "11960",
+      "original": "\"It's your daily routine. You're not using your magecraft at all. Have you trained in the shed at all since we've gotten into this situation?\"",
+      "traduccion": "\"Tu rutina diaria. No usas para nada tu hechicería. ¿Has entrenado siquiera una vez en el cobertizo desde que empezó todo esto?\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "11961",
+      "original": "\"No, that's just...\"[lr]",
+      "traduccion": "\"No, es que...\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "11962",
+      "original": "Because I didn't know how to use it, or I didn't have the opportunity to try it out.[lr]",
+      "traduccion": "Porque no sabía cómo usarla o porque no tuve oportunidad de probarla.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "11963",
+      "original": "Hearing him say that makes me think back and wonder if that was really the case.",
+      "traduccion": "Ahora que lo menciona, repaso lo ocurrido y me pregunto si de verdad fue así."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "11964",
+      "original": "\"That is what's important. The fact that you don't try it because you don't have the opportunity in itself is weird for someone who trains as much as you do.\"[lr]",
+      "traduccion": "\"Eso es lo importante. Para alguien que entrena tanto como tú, es raro que ni siquiera lo intentes porque no se presenta la ocasión.\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "11965",
+      "original": "\"...Mrgh. I see, you're right.\"",
+      "traduccion": "\"...Mmm. Ya veo. Tienes razón.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "11966",
+      "original": "Just as the boy says, the fact that Shirou Emiya isn't training is weird in itself.[lr]",
+      "traduccion": "Tal como dice el chico, ya es raro de por sí que Shirou Emiya no esté entrenando.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "11967",
+      "original": "So that's what the abnormality is.[lr]",
+      "traduccion": "Eso es lo anormal.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "11968",
+      "original": "The problem is why I forgot about such a basic routine.[lr]",
+      "traduccion": "La cuestión es por qué olvidé algo tan básico de mi rutina.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "11969",
+      "original": "If there was something like an enemy... Is that abnormality itself the magecraft that the enemy cast?",
+      "traduccion": "Si de verdad hay un enemigo... ¿Será esta anomalía obra de su hechicería?"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "11970",
+      "original": "\"I forgot about magecraft training itself... So does that mean I'm not able to use Strengthening anymore?\"[lr]",
+      "traduccion": "\"Hasta olvidé entrenar mi hechicería... Entonces, ¿ya no puedo usar Strengthening?\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "11971",
+      "original": "\"You will always be able to. You just forgot your skill and just weren't using it.[lr]",
+      "traduccion": "\"Siempre podrás hacerlo. Simplemente olvidaste tu habilidad y dejaste de usarla.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "11972",
+      "original": "Humans can generally manage with what they know, but they can't step into unknown territory. They don't know, so they can't do it.\"",
+      "traduccion": "La gente suele arreglárselas con lo que conoce, pero no se atreve a pisar terreno desconocido. Si no sabe hacerlo, no puede hacerlo.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "11973",
+      "original": "\"[fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=2000 top=0 time=100 storage=i土蔵内(fd)-(深夜)]Oh, [cacheimage storage=white,08魔力回路c,b15,a05b(ぼやけ)][wvl][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=3000 top=0 time=100 storage=08魔力回路c][line len=1][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=4000 top=0 time=100 storage=b15][line len=1][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=5000 top=0 time=100 storage=a05b(ぼやけ)][line len=1][cacheimage storage=white,19瞑想時の剣,i言峰教会礼拝堂][wvl][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=6000 top=0 time=100 storage=19瞑想時の剣]ah.\"[fadein textoff=0 time=100 storage=i言峰教会礼拝堂][lr]",
+      "traduccion": "\"[fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=2000 top=0 time=100 storage=i土蔵内(fd)-(深夜)]Oh, [cacheimage storage=white,08魔力回路c,b15,a05b(ぼやけ)][wvl][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=3000 top=0 time=100 storage=08魔力回路c][line len=1][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=4000 top=0 time=100 storage=b15][line len=1][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=5000 top=0 time=100 storage=a05b(ぼやけ)][line len=1][cacheimage storage=white,19瞑想時の剣,i言峰教会礼拝堂][wvl][fadein textoff=0 time=100 storage=white][fg textoff=0 left=0 index=6000 top=0 time=100 storage=19瞑想時の剣]ah.\"[fadein textoff=0 time=100 storage=i言峰教会礼拝堂][lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "11974",
+      "original": "The gears start turning.[lr]",
+      "traduccion": "Los engranajes empiezan a girar.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "11975",
+      "original": "The function that just existed and wasn't working slowly starts moving.",
+      "traduccion": "El mecanismo que seguía ahí, inmóvil, empieza a funcionar lentamente."
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "11976",
+      "original": "\"That's right. I haven't lost my Magic Circuits. If I feel like it, then I can fight back.\"[lr]",
+      "traduccion": "\"Es verdad. No he perdido mis Magic Circuits. Si me lo propongo, puedo defenderme.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "11977",
+      "original": "The option of fighting is what I had forgotten about.[lr]",
+      "traduccion": "Había olvidado que podía luchar.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "11978",
+      "original": "The training that only the mage known as Shirou Emiya has and others can't copy or don't know about.",
+      "traduccion": "El entrenamiento que solo tiene el mago llamado Shirou Emiya y que los demás no pueden imitar o ni siquiera conocen."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "11979",
+      "original": "\"Yes. But trying it out without using it once would be suicidal. Please do not forget to practice it at your usual spot.\"[lr]",
+      "traduccion": "\"Sí. Pero sería un suicidio ponerlo a prueba sin haberlo usado ni una vez. Recuerda practicar en tu lugar de siempre.\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "11980",
+      "original": "He must've said what he wanted to say.[sestop time=6000 nowait=1][lr]",
+      "traduccion": "Ya debe de haber dicho lo que quería.[sestop time=6000 nowait=1][lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "11981",
+      "original": "The boy steps away from the altar just like the priest.",
+      "traduccion": "El chico se aparta del altar igual que lo hacía el sacerdote."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "11982",
+      "original": "\"...Thanks for the advice.[lr]",
+      "traduccion": "\"...Gracias por el consejo.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "11983",
+      "original": "But is that okay? You were told not to meddle much, right?\"",
+      "traduccion": "Pero ¿está bien que hagas esto? Te dijeron que no te metieras demasiado, ¿verdad?\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "11984",
+      "original": "\"Mm, not really. I will probably get in trouble. She's scary when she's mad.[lr]",
+      "traduccion": "\"Mmm, la verdad, no. Probablemente me meta en problemas. Da miedo cuando se enfada.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "11985",
+      "original": "Before, she would make me cranky out of spite, but now she would simply ignore me. It's pretty tough. Porca miseria.\"",
+      "traduccion": "Antes se empeñaba en ponerme de mal humor por despecho. Ahora se limita a ignorarme. Es bastante duro. Porca miseria.\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "11986",
+      "original": "\"Huh?? Porca what??\"[lr]",
+      "traduccion": "\"¿Eh? ¿Porca qué?\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "11987",
+      "original": "\"It's slang. She wasn't raised properly.\"[lr]",
+      "traduccion": "\"Es una expresión callejera. No la educaron bien.\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "11988",
+      "original": "He's not making any sense.[lr]",
+      "traduccion": "No entiendo lo que me está diciendo.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "11989",
+      "original": "The Goldy went up the stairs, his gestures still gloomy.",
+      "traduccion": "El chico dorado sube las escaleras sin perder su aire sombrío."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "11990",
+      "original": "\"...Well, I moved a step forward, so it's fine.\"[lr]",
+      "traduccion": "\"...Bueno, ya di un paso adelante. Con eso basta.\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "11991",
+      "original": "The fundamental thing that I had forgotten.[lr]",
+      "traduccion": "Lo fundamental que había olvidado.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "11992",
+      "original": "I remembered the only weapon, no, the fact that Shirou Emiya had a weapon.[lr]",
+      "traduccion": "Recordé mi única arma. Mejor dicho, recordé que Shirou Emiya tenía un arma.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "11993",
+      "original": "I'll try reenacting my daily routine during my free time.",
+      "traduccion": "En cuanto tenga tiempo libre, intentaré retomar mi rutina."
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "911951",
+      "original": "\"Hello. You were frowning, so I came to help.\"[r]",
+      "traduccion": "\"Hola. Tenías el ceño fruncido, así que vine a ayudarte.\"[r]"
+    }
+  ]
+}

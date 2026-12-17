@@ -1,0 +1,420 @@
+{
+  "sha256_origen": "42ac1670b243903c5f71cab38697c2729358cc696c565075aa8638ff1e711368",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/586ldftof5k5h6cautus69g81s.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "43743",
+      "original": "\"And with that,[lr]",
+      "traduccion": "\"Y con eso,[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "43744",
+      "original": "our heroines, Gym Shorts and Taiga, have defeated the three ogres plaguing the Emiya residence.\"",
+      "traduccion": "nuestras heroínas, Pantalón de Gimnasia y Taiga, han derrotado a las tres ogresas que asolaban la residencia Emiya.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "43745",
+      "original": "\"There are three Servants left.\"",
+      "traduccion": "\"Quedan tres Servants.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "43746",
+      "original": "\"To defeat Assassin, Lancer, and Berserker, Loli Gym Shorts must hurry to the peak of Ryudou Temple and take down the Young Wife.\"",
+      "traduccion": "\"Para derrotar a Assassin, Lancer y Berserker, la Loli del Pantalón de Gimnasia debe apresurarse a llegar a la cima del templo Ryudou y vencer a la Joven Esposa.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "43747",
+      "original": "\"Hurry, Gym Shorts. Save your friends laid low by the assassin's bullets![lr]",
+      "traduccion": "\"¡De prisa, Pantalón de Gimnasia! ¡Salva a tus amigos abatidos por las balas del asesino![lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "43748",
+      "original": "There are three hours left until sunset![lr]",
+      "traduccion": "¡Quedan tres horas para que se ponga el sol![lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "43749",
+      "original": "[hffacechg chara=ぞうけん face=哀 layer=1 time=200]I only have three hours left to live...\"",
+      "traduccion": "[hffacechg chara=ぞうけん face=哀 layer=1 time=200]Solo me quedan tres horas de vida...\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "43750",
+      "original": "\"...Hey, Illya. There's an old guy in the woods next to us labeled 'Muttering Saint[whitestar]Arrow.' Is he a friend of yours?\"[nolr][p]",
+      "traduccion": "\"...Oye, Illya. Hay un viejo en el bosque junto a nosotras que tiene el rótulo «Santo Murmurante[whitestar]Flecha». ¿Es amigo tuyo?\"[nolr][p]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "43751",
+      "original": "\"Nope, I've never heard of someone like that in my whole life.\"",
+      "traduccion": "\"No, jamás he oído hablar de alguien así.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "43752",
+      "original": "\"Anyway, the next temple is in sight! Don't get sloppy now, Taiga!\"",
+      "traduccion": "\"¡En fin, el próximo templo está a la vista! ¡No bajes la guardia ahora, Taiga!\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "43753",
+      "original": "\"You can count on me, Gym Shorts. However it is, I'll whack 'em to smithereens with this Tiger Bamboo Sword.\"",
+      "traduccion": "\"Cuenta conmigo, Pantalón de Gimnasia. Pase lo que pase, los haré pedazos con esta Tiger Bamboo Sword.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "43754",
+      "original": "\"Fuuushshshshshsh (note: laughter).[lr]",
+      "traduccion": "\"Fuuushshshshshsh (nota: risa).[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "43755",
+      "original": "If push comes to shove, I'll awaken my seventh sense!\"",
+      "traduccion": "Si las cosas se ponen feas, ¡despertaré mi séptimo sentido!\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "43756",
+      "original": "\"Heh, that's pretty reassuring coming from an enemy![l][br][hffacechg chara=ブルマイリヤ face=喜2 layer=1 time=200][hfwww layer=1][say storage=HSTR5_BIR_0040 _name=ブルマイリヤ]Okay, let's keep up that rhythm and beat up another lovey-dovey couple!\"",
+      "traduccion": "\"Je, ¡qué tranquilizador, viniendo de una enemiga![l][br][hffacechg chara=ブルマイリヤ face=喜2 layer=1 time=200][hfwww layer=1][say storage=HSTR5_BIR_0040 _name=ブルマイリヤ]Bien, sigamos a este ritmo y démosle una paliza a otra pareja empalagosa.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "43757",
+      "original": "\"A moment, girl. And the feral beast.\"",
+      "traduccion": "\"Un momento, niña. Y bestia salvaje.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "43758",
+      "original": "\"Wh-[wait canskip=0 time=300][l][hffacechg chara=藤ねえ face=真剣 layer=1 time=200][hfchance layer=1][say storage=HSTR5_TIG_0060 _name=藤ねえ]who the heck are you!?\"",
+      "traduccion": "\"¡¿Q-[wait canskip=0 time=300][l][hffacechg chara=藤ねえ face=真剣 layer=1 time=200][hfchance layer=1][say storage=HSTR5_TIG_0060 _name=藤ねえ]quién demonios eres?!\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "43759",
+      "original": "\"Don't tell me...\"[nolr][p]",
+      "traduccion": "\"No me digas...\"[nolr][p]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "43760",
+      "original": "\"Sasaki Gorillo!!!\"",
+      "traduccion": "\"¡¡¡Sasaki Gorila!!!\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "43761",
+      "original": "\"That's a Sasaki Typollo!\"[nolr][p]",
+      "traduccion": "\"¡Pero si es Sasaki Gorrila!\"[nolr][p]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "43762",
+      "original": "\"...You're sure running on full throttle today.[lr]",
+      "traduccion": "\"...Hoy vienen a toda máquina.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "43763",
+      "original": "Whatever. Strange one, this gate is not meant for a single woman like you to pass through.\"",
+      "traduccion": "En fin. Mujer extraña, esta entrada no está hecha para que pase por ella una soltera como tú.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "43764",
+      "original": "\"If you have time for such amusements, consider making time for a marriage interview.\"",
+      "traduccion": "\"Si tienes tiempo para semejantes diversiones, considera reservar un rato para una cita matrimonial.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "43765",
+      "original": "\"Gah, that got me right where it hurts...!\"",
+      "traduccion": "\"Uf, ¡eso me dio justo donde duele...!\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "43766",
+      "original": "\"That was better left unsaid! Now one of us has to die!\"[nolr]",
+      "traduccion": "\"¡Eso te lo podías haber callado! ¡Ahora uno de los dos tiene que morir!\"[nolr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "43767",
+      "original": "\"H-hold on, Taiga! Don't be hasty![lr]",
+      "traduccion": "\"¡E-espera, Taiga! ¡No te precipites![lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "43768",
+      "original": "[nolr]Everyone knows that one of the mysterious rules in shonen manga is that whoever moves first loses!!!\"",
+      "traduccion": "[nolr]¡Todo el mundo sabe que una de las reglas misteriosas del manga shonen es que quien se mueve primero pierde!\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "43769",
+      "original": "\"Souichirou... Your tea is ready.\"[nolr]",
+      "traduccion": "\"Souichirou... El té está listo.\"[nolr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "43770",
+      "original": "\"... (nods slightly)\"",
+      "traduccion": "\"... (Asiente levemente).\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "43771",
+      "original": "\"...Is it still not to your taste after all? I roasted it the way Issei showed me...\"",
+      "traduccion": "\"...¿Sigue sin gustarte, después de todo? Lo tosté como me enseñó Issei...\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "43772",
+      "original": "\"...Your tea's flavor is unique to you. It is incomparable to anything else.\"",
+      "traduccion": "\"...El sabor de tu té es solo tuyo. No se puede comparar con ningún otro.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "43773",
+      "original": "\"But...if I had to state my personal preference, I do enjoy this heat.\"",
+      "traduccion": "\"Pero, si tuviera que hablar de mis preferencias, me agrada este calor.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "43775",
+      "original": "\"(This! This is what I've wanted! Thank you, great Buddha! I despise the gods, but I love you!)\"",
+      "traduccion": "\"(¡Esto! ¡Esto era lo que quería! ¡Gracias, gran Buda! ¡Desprecio a los dioses, pero a ti te amo!)\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "43776",
+      "original": "\"U-keh-keh-keh-keh. Then give me your offerings![lr]",
+      "traduccion": "\"U-je, je, je, je. ¡Entonces dame tus ofrendas![lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "43777",
+      "original": "For now, I'll have you convert that happiness to Japanese yen and serve me a pork bowl with egg on top!\"",
+      "traduccion": "¡Por ahora, convierte esa felicidad en yenes y sírveme un tazón de cerdo con huevo encima!\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "43778",
+      "original": "\"That's so cheap!\"[nolr][p]",
+      "traduccion": "\"¡Qué mezquina!\"[nolr][p]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "43779",
+      "original": "\"I mean, what's the meaning of this!?\"[nolr]",
+      "traduccion": "\"Quiero decir, ¡¿qué significa todo esto?!\"[nolr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "43780",
+      "original": "\"A-ha-ha. Sorry, Caster. I screwed up.\"[nolr]",
+      "traduccion": "\"Ja, ja, ja. Perdona, Caster. Metí la pata.\"[nolr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "43781",
+      "original": "\"Dammit, Sasakiiii!\"[nolr]",
+      "traduccion": "\"¡Maldito Sasakiiii!\"[nolr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "43782",
+      "original": "\"Ahhh, the tea and (failed) chestnut cake, dashed! Just like my brother!\"",
+      "traduccion": "\"¡Aaaah, el té y el pastel de castañas (fallido), por los suelos! ¡Igual que mi hermano!\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "43784",
+      "original": "\"Ahh, it's all over Souichirou! I mean, Souichirou is smothered in tea and...cake...[wait time=600][wvs][skip_next_tag][br]",
+      "traduccion": "\"¡Ah, Souichirou quedó cubierto! Digo, Souichirou está empapado de té y... pastel...[wait time=600][wvs][skip_next_tag][br]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "43785",
+      "original": "...[hfsigh layer=1]oh.\"",
+      "traduccion": "...[hfsigh layer=1]Ah.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "43786",
+      "original": "\"...Why is she blushing?\"",
+      "traduccion": "\"...¿Por qué se sonroja?\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "43787",
+      "original": "\"Mrgh. The yen exchange rate goes up again![lr]",
+      "traduccion": "\"Mmm. ¡Vuelve a subir la cotización del yen![lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "43788",
+      "original": "[se storage=se197.wav]Hold it, pointy-ears. I won't stand for a lunch that costs more than 500 yen!\"",
+      "traduccion": "[se storage=se197.wav]Un momento, orejas puntiagudas. ¡No pienso aceptar un almuerzo que cueste más de 500 yenes!\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "43789",
+      "original": "\"What is all this commotion? Well, if it isn't the Holy Grail and the useless teacher.\"",
+      "traduccion": "\"¿A qué viene este alboroto? Vaya, si son el Holy Grail y la profesora inútil.\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "43790",
+      "original": "\"I don't remember inviting you here.\"",
+      "traduccion": "\"No recuerdo haberlas invitado.\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "43791",
+      "original": "\"We invited ourselves.\"",
+      "traduccion": "\"Nos invitamos solas.\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "43792",
+      "original": "\"...But anyway, [l][hfwww layer=1][say storage=HSTR5_TIG_0180 _name=藤ねえ]what are you doing, Caster?\"",
+      "traduccion": "\"...Pero, a todo esto, [l][hfwww layer=1][say storage=HSTR5_TIG_0180 _name=藤ねえ]¿qué haces, Caster?\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "43793",
+      "original": "\"The Holy Grail War's started, you know.[lr]",
+      "traduccion": "\"Ya empezó la Holy Grail War, ¿sabes?[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "43794",
+      "original": "Shouldn't you be scheming and manipulating behind the scenes like you always do?\"",
+      "traduccion": "¿No deberías estar tramando cosas y moviendo los hilos entre bastidores como siempre?\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "43795",
+      "original": "\"It's not as if I enjoy doing that.\"",
+      "traduccion": "\"No es que lo disfrute.\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "43796",
+      "original": "\"I've graduated from stealing and tricking people.\"",
+      "traduccion": "\"Ya pasé la etapa de robar y engañar a la gente.\""
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "43797",
+      "original": "\"I've found my happiness right here. Why should I push myself?\"",
+      "traduccion": "\"He encontrado la felicidad justo aquí. ¿Para qué esforzarme más?\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "43798",
+      "original": "\"Besides, I'm not suited to the Holy Grail War. If you want this star, you can have it.\"",
+      "traduccion": "\"Además, no estoy hecha para la Holy Grail War. Si quieren esta estrella, se la pueden quedar.\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "43799",
+      "original": "\"Huh.\"",
+      "traduccion": "\"Vaya.\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "43800",
+      "original": "\"...What is it, Assassin? I do not appreciate such a face.\"",
+      "traduccion": "\"...¿Qué pasa, Assassin? No me hace gracia esa cara.\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "43801",
+      "original": "\"Oh, I just found your anguish so pitiable I couldn't help but smile.\"",
+      "traduccion": "\"Oh, tu angustia me dio tanta lástima que no pude evitar sonreír.\""
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "43802",
+      "original": "\"A personality cultivated over many years can be quite stubborn. The ego is the enemy of eternity, after all.\"",
+      "traduccion": "\"Una personalidad cultivada durante muchos años puede ser bastante terca. Al fin y al cabo, el ego es el enemigo de la eternidad.\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "43803",
+      "original": "\"...Haha, it isn't easy to change one's personality after 2X years.\"",
+      "traduccion": "\"...Ja, ja. No es fácil cambiar de personalidad después de veintitantos años.\""
+    }
+  ]
+}

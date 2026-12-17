@@ -1,0 +1,476 @@
+{
+  "sha256_origen": "29815a5e903887377da775d3e31f84e97b2019fa46e9937516fe2a984709620f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0g7qt3eu439os3l9hrdnlbhrft.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "2075",
+      "original": "\"Senpai? Do you have a moment?\"[lr]",
+      "traduccion": "\"¿Senpai? ¿Tienes un momento?\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "2076",
+      "original": "I hear Sakura's voice as I'm resting in my room.[lr]",
+      "traduccion": "Oigo la voz de Sakura mientras descanso en mi cuarto.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "2077",
+      "original": "\"Come in,\" [movefg opacity=255 time=400 pos=r accel=0 storage=桜私服01a(中) textoff=0]I answer. Sakura peeks inside.[wm canskip=0]",
+      "traduccion": "\"Adelante\", [movefg opacity=255 time=400 pos=r accel=0 storage=桜私服01a(中) textoff=0]respondo. Sakura se asoma.[wm canskip=0]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "2078",
+      "original": "\"Huh? Did I forget to hang up the laundry?\"[lr]",
+      "traduccion": "\"¿Eh? ¿Olvidé tender la ropa?\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "2079",
+      "original": "\"No, it's not that... [cacheimage storage=桜私服07c(中)][wvl canskip=false time=300][chgfg storage=桜私服07c(中) time=300 textoff=0]What do you want to have for dinner tonight?\"[lr]",
+      "traduccion": "\"No, no es eso... [cacheimage storage=桜私服07c(中)][wvl canskip=false time=300][chgfg storage=桜私服07c(中) time=300 textoff=0]¿Qué quieres cenar esta noche?\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "2080",
+      "original": "\"Eh? Oh, is it that time already?\"",
+      "traduccion": "\"¿Eh? Ah, ¿ya es hora?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "2081",
+      "original": "I jump to my feet.[lr]",
+      "traduccion": "Me pongo de pie de un salto.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "2082",
+      "original": "We have to feed a lot of people on the weekends, so we'd better start prepping or we won't have enough time.",
+      "traduccion": "Los fines de semana hay mucha gente a la mesa. Si no empezamos a preparar la cena ya, no nos alcanzará el tiempo."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "2083",
+      "original": "\"Was it your turn to make dinner today?\"[lr]",
+      "traduccion": "\"¿Te tocaba preparar la cena hoy?\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "2084",
+      "original": "\"Yes, so if you have any requests... [cacheimage storage=桜私服10g(中)][wvl canskip=false time=500][chgfg storage=桜私服10g(中) time=300 textoff=0]Oh, but I should ask Saber and Ms. Fujimura, too.\"[lr]",
+      "traduccion": "\"Sí, así que, si se te antoja algo... [cacheimage storage=桜私服10g(中)][wvl canskip=false time=500][chgfg storage=桜私服10g(中) time=300 textoff=0]Ah, pero también debería preguntarles a Saber y a la señorita Fujimura\".[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "2085",
+      "original": "\"Okay, I'll help.\"[lr]",
+      "traduccion": "\"Bien, te ayudaré\".[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "2086",
+      "original": "I was starting to feel too lazy just sitting around, anyway.[lr]",
+      "traduccion": "De todas formas, ya me empezaba a dar pereza estar aquí sentado.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "2087",
+      "original": "It would be more worthwhile to spend my time helping Sakura.",
+      "traduccion": "Preferiría aprovechar el tiempo ayudando a Sakura."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "2088",
+      "original": "\"Um, but you're supposed to be resting...\"[lr]",
+      "traduccion": "\"Eh, pero se supone que estás descansando...\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "2089",
+      "original": "\"I got plenty of rest.[lr]",
+      "traduccion": "\"Ya descansé de sobra.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "2090",
+      "original": "...Hmm. Well, you're good enough that you don't need help anymore, so I might not have anything to do.\"",
+      "traduccion": "...Mmm. Bueno, cocinas tan bien que ya no necesitas ayuda. Quizá ni siquiera me toque hacer nada\"."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "2091",
+      "original": "\"Th-that's not true! I haven't mastered everything you have to teach me!\"[lr]",
+      "traduccion": "\"¡E-eso no es cierto! ¡Aún no domino todo lo que puedes enseñarme!\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "2092",
+      "original": "\"Glad to hear that.[lr]",
+      "traduccion": "\"Me alegra oír eso.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "2093",
+      "original": "Well, let's have a good time cooking.\"[lr]",
+      "traduccion": "Bueno, vamos a divertirnos cocinando\".[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "2094",
+      "original": "\"Senpai...that smile isn't fair...\"[lr]",
+      "traduccion": "\"Senpai... No es justo que sonrías así...\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "2095",
+      "original": "\"Hm?\"",
+      "traduccion": "\"¿Mmm?\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "2096",
+      "original": "\"N-never mind! Okay! [cacheimage storage=桜私服09a(中)][wvl canskip=false time=200][chgfg storage=桜私服09a(中) time=300 textoff=0]Then please help me however you can!\"",
+      "traduccion": "\"¡O-olvídalo! ¡Bien! [cacheimage storage=桜私服09a(中)][wvl canskip=false time=200][chgfg storage=桜私服09a(中) time=300 textoff=0]¡Entonces ayúdame con lo que puedas!\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "2097",
+      "original": "\"Huh? This cardboard box...\"[lr]",
+      "traduccion": "\"¿Eh? Esta caja de cartón...\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "2098",
+      "original": "Sakura notices something and stops.[lr]",
+      "traduccion": "Sakura nota algo y se detiene.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "2099",
+      "original": "...Oh, the autumn fruit that Fuji-nee brought over.",
+      "traduccion": "...Ah, la fruta de otoño que trajo Fuji-nee."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "2100",
+      "original": "\"There's two boxes of persimmons inside. We'll have to eat them all together again.\"[lr]",
+      "traduccion": "\"Ahí hay dos cajas de caquis. Otra vez nos va a tocar acabarlos entre todos\".[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "2101",
+      "original": "\"Are they a gift from Ms. Fujimura? I appreciate that, but... [cacheimage storage=桜私服08l(中)][wvl canskip=false time=400][se storage=se503.wav][chgfg storage=桜私服08l(中) time=300 textoff=0]Wow.\"",
+      "traduccion": "\"¿Es un regalo de la señorita Fujimura? Se lo agradezco, pero... [cacheimage storage=桜私服08l(中)][wvl canskip=false time=400][se storage=se503.wav][chgfg storage=桜私服08l(中) time=300 textoff=0]Vaya\"."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "2102",
+      "original": "\"There's so many... Is this all of them?\"[lr]",
+      "traduccion": "\"Hay muchísimos... ¿Estos son todos?\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "2103",
+      "original": "\"Apparently, she has even more at home.\"",
+      "traduccion": "\"Por lo visto, tiene todavía más en su casa\"."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "2104",
+      "original": "\"If they were apples, we could quickly finish them all up by using them to make pies and stuff... What can we do with persimmons?\"",
+      "traduccion": "\"Si fueran manzanas, podríamos acabarlas enseguida con tartas y cosas así... ¿Qué podemos hacer con caquis?\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "2105",
+      "original": "Hmm... [chgfg time=300 storage=桜私服08l(中) textoff=0]I might as well.[lr]",
+      "traduccion": "Mmm... [chgfg time=300 storage=桜私服08l(中) textoff=0]Podría intentarlo.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "2106",
+      "original": "I start to pull the persimmons out of the box. They're big enough, so it should be okay.",
+      "traduccion": "Empiezo a sacar los caquis de la caja. Son bastante grandes, así que deberían servir."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "2107",
+      "original": "\"Sakura. Let's use these to cook today.\"[lr]",
+      "traduccion": "\"Sakura. Hoy vamos a cocinar con estos\".[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "2108",
+      "original": "\"These...? You mean [cacheimage storage=桜私服14c(中)][wvl canskip=false time=400][chgfg storage=桜私服14c(中) time=300 textoff=0]the persimmons!?\"",
+      "traduccion": "\"¿Con estos...? ¡¿Te refieres a [cacheimage storage=桜私服14c(中)][wvl canskip=false time=400][chgfg storage=桜私服14c(中) time=300 textoff=0]los caquis?!\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "2109",
+      "original": "\"Yeah. They're just as versatile as apples. You can use them in salads, for one. [cacheimage storage=桜私服09b(中)][wvl][chgfg time=300 storage=桜私服09b(中) textoff=0]So we'll use these today.\"[lr]",
+      "traduccion": "\"Sí. Son tan versátiles como las manzanas. Puedes ponerlos en ensaladas, por ejemplo. [cacheimage storage=桜私服09b(中)][wvl][chgfg time=300 storage=桜私服09b(中) textoff=0]Así que hoy vamos a usarlos\".[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "2110",
+      "original": "It's my first time trying it, but it's about time I explored new menus. I pray to the gods of cooking for guidance.",
+      "traduccion": "Es la primera vez que lo intento, pero ya era hora de probar algún menú nuevo. Les pido a los dioses de la cocina que me guíen."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "2111",
+      "original": "\"That sounds interesting.\"[lr]",
+      "traduccion": "\"Suena interesante\".[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "2112",
+      "original": "\"Pick a bunch of the firm ones to cook with...[cacheimage storage=桜私服07c(中)][wvl][chgfg time=300 storage=桜私服07c(中) textoff=0]and we'll save the softer ones for dessert.\"",
+      "traduccion": "\"Elige varios de los más firmes para cocinar...[cacheimage storage=桜私服07c(中)][wvl][chgfg time=300 storage=桜私服07c(中) textoff=0]y dejamos los más blandos para el postre\"."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "2113",
+      "original": "\"Got it!\"",
+      "traduccion": "\"¡Entendido!\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "2114",
+      "original": "Sakura uses her skirt as a basket to hold the persimmons.[lr]",
+      "traduccion": "Sakura recoge los caquis en su falda como si fuera una canasta.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "2115",
+      "original": "...It's such a feminine gesture.[lr]",
+      "traduccion": "...Es un gesto tan femenino.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "2116",
+      "original": "I'm slightly jealous of the persimmons that get to lie on her skirt like that.",
+      "traduccion": "Me dan un poco de envidia esos caquis recostados en su falda."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "2117",
+      "original": "\"Senpai, what will the menu be?\"[lr]",
+      "traduccion": "\"Senpai, ¿cuál será el menú?\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "2118",
+      "original": "Sakura asks me as she begins to wash the rice.[lr]",
+      "traduccion": "Sakura me pregunta mientras empieza a lavar el arroz.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "2119",
+      "original": "I suggested using the persimmons, but now I'm just standing with my arms folded in front of a mountain of fruit on the cutting board.[lr]",
+      "traduccion": "Yo propuse usar los caquis, pero ahora estoy de brazos cruzados frente a una montaña de fruta sobre la tabla de cortar.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "2120",
+      "original": "\"...Now that I think about it, there aren't as many persimmon recipes as I hoped.\"",
+      "traduccion": "\"...Ahora que lo pienso, no hay tantas recetas con caquis como esperaba\"."
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "2121",
+      "original": "\"Should we start with a salad, then? We do have daikon.\"[lr]",
+      "traduccion": "\"¿Empezamos por una ensalada? Tenemos daikon\".[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "2122",
+      "original": "\"If we have daikon and persimmons, we could make namasu... But it's not good to decide on the side dish first.\"[lr]",
+      "traduccion": "\"Con daikon y caquis podemos hacer namasu... Pero mejor no elegir primero la guarnición\".[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "2123",
+      "original": "[chgfg time=300 storage=桜私服07c(中) textoff=0]I stare at the persimmons, but no ideas come to mind.",
+      "traduccion": "[chgfg time=300 storage=桜私服07c(中) textoff=0]Miro los caquis fijamente, pero no se me ocurre nada."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "2124",
+      "original": "I give up and root around in the refrigerator for any useful ingredients.[lr]",
+      "traduccion": "Me rindo y rebusco en el refrigerador algún ingrediente que nos sirva.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "2125",
+      "original": "When I'm standing in front of a bunch of different ingredients, I start to match them up in my head.",
+      "traduccion": "Cuando tengo varios ingredientes delante, empiezo a combinarlos en mi cabeza."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "2126",
+      "original": "\"This and this... [wvl][se storage=se250.wav]We could use this, too.\"[lr]",
+      "traduccion": "\"Esto y esto... [wvl][se storage=se250.wav]También podríamos usar esto\".[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "2127",
+      "original": "\"Bacon? [cacheimage storage=桜私服08g(中)][wvl canskip=false time=400][chgfg storage=桜私服08g(中) time=300 textoff=0]Do you want to wrap and fry them? Like we do with asparagus or potatoes?\"[lr]",
+      "traduccion": "\"¿Tocino? [cacheimage storage=桜私服08g(中)][wvl canskip=false time=400][chgfg storage=桜私服08g(中) time=300 textoff=0]¿Quieres envolver los caquis y freírlos? ¿Como hacemos con los espárragos o las papas?\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "2128",
+      "original": "I'm impressed that Sakura immediately knew what I was thinking, but she didn't pick up on the dumpling wrappers and cheese.",
+      "traduccion": "Me impresiona que Sakura supiera enseguida lo que tenía en mente, aunque no se fijó en las láminas para empanadillas ni en el queso."
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "2129",
+      "original": "\"We'll wrap and deep-fry these. Fry the persimmons together with evenly cut cheese using the dumpling wrappers.\"[lr]",
+      "traduccion": "\"Estos los vamos a envolver y freír en abundante aceite. Con las láminas armamos empanadillas de caqui y queso cortado en trozos parejos\".[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "2130",
+      "original": "\"I see. Are we seasoning only with salt?\"[lr]",
+      "traduccion": "\"Entiendo. ¿Sazonamos solo con sal?\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "2131",
+      "original": "\"Yeah, they both have their own sweetness, so I don't want to smother that with soy sauce.\"[lr]",
+      "traduccion": "\"Sí. Los dos tienen su propio dulzor y no quiero taparlo con salsa de soja\".[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "2132",
+      "original": "[chgfg time=300 storage=桜私服08l(中) textoff=0]Still, they're both quite simple dishes.[lr]",
+      "traduccion": "[chgfg time=300 storage=桜私服08l(中) textoff=0]Aun así, los dos son platos bastante sencillos.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "2133",
+      "original": "Neither of them can really count as a main dish.",
+      "traduccion": "Ninguno cuenta realmente como plato principal."
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "2134",
+      "original": "\"You're amazing, Senpai. I never would have thought of that.[lr]",
+      "traduccion": "\"Eres increíble, Senpai. Nunca se me habría ocurrido eso.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "2135",
+      "original": "Then, tonight's menu will be...\"[lr]",
+      "traduccion": "Entonces, el menú de esta noche será...\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "2136",
+      "original": "\"Persimmon salad or vegetable mix, fried persimmon dumplings, persimmons wrapped in bacon...\"",
+      "traduccion": "\"Ensalada de caqui o verduras con caqui, empanadillas fritas de caqui y caquis envueltos en tocino...\""
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "2137",
+      "original": "\"Hmm...\"[lr]",
+      "traduccion": "\"Mmm...\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "2138",
+      "original": "Sakura seems to find it lacking.[lr]",
+      "traduccion": "A Sakura parece faltarle algo.[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "2139",
+      "original": "I know what she's thinking. Our dinner table doesn't feel quite complete.",
+      "traduccion": "Sé en qué está pensando. Da la impresión de que la cena sigue incompleta."
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "2140",
+      "original": "\"We can't use persimmons in miso soup... [cacheimage storage=桜私服08h(中)][wvl canskip=false time=300][chgfg storage=桜私服08h(中) time=300 textoff=0]Oh, what if we mix persimmons into the rice to make mazesushi?\"[lr]",
+      "traduccion": "\"No podemos poner caquis en la sopa de miso... [cacheimage storage=桜私服08h(中)][wvl canskip=false time=300][chgfg storage=桜私服08h(中) time=300 textoff=0]Ah, ¿y si los mezclamos con el arroz para hacer mazesushi?\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "2141",
+      "original": "\"That could work, but we're still missing a main course.[lr]",
+      "traduccion": "\"Podría funcionar, pero todavía nos falta el plato principal.[lr]"
+    }
+  ]
+}

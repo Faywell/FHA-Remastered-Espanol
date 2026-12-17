@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4000,
+      "columna": "string",
+      "id": "321858",
+      "original": "Went away.",
+      "traduccion": "Se fue."
+    },
+    {
+      "linea": 4001,
+      "columna": "string",
+      "id": "321859",
+      "original": "...No fair.",
+      "traduccion": "...Eso no es justo."
+    },
+    {
+      "linea": 4002,
+      "columna": "string",
+      "id": "321860",
+      "original": "Can't get it anymore?",
+      "traduccion": "¿Ya no puedo tomarla?"
+    },
+    {
+      "linea": 4003,
+      "columna": "string",
+      "id": "321861",
+      "original": "Keep going?",
+      "traduccion": "¿Sigo?"
+    },
+    {
+      "linea": 4004,
+      "columna": "string",
+      "id": "321862",
+      "original": "Can't go back now.",
+      "traduccion": "Ya no hay vuelta atrás."
+    },
+    {
+      "linea": 4005,
+      "columna": "string",
+      "id": "321863",
+      "original": "Ahhh...",
+      "traduccion": "Aaah..."
+    },
+    {
+      "linea": 4007,
+      "columna": "string",
+      "id": "321865",
+      "original": "You okay?",
+      "traduccion": "¿Estás bien?"
+    },
+    {
+      "linea": 4008,
+      "columna": "string",
+      "id": "321866",
+      "original": "...Fatal.",
+      "traduccion": "...Fatal."
+    },
+    {
+      "linea": 4009,
+      "columna": "string",
+      "id": "321867",
+      "original": "...You gonna?",
+      "traduccion": "...¿Lo vas a hacer?"
+    },
+    {
+      "linea": 4010,
+      "columna": "string",
+      "id": "321868",
+      "original": "Okay.",
+      "traduccion": "Bien."
+    },
+    {
+      "linea": 4012,
+      "columna": "string",
+      "id": "321870",
+      "original": "Um, still?",
+      "traduccion": "Eh, ¿todavía?"
+    },
+    {
+      "linea": 4013,
+      "columna": "string",
+      "id": "321871",
+      "original": "I'll take the point, then.",
+      "traduccion": "Entonces me quedo con el punto."
+    },
+    {
+      "linea": 4014,
+      "columna": "string",
+      "id": "321872",
+      "original": "...That's a lot.",
+      "traduccion": "...Es mucho."
+    },
+    {
+      "linea": 4015,
+      "columna": "string",
+      "id": "321873",
+      "original": "W-wow...",
+      "traduccion": "V-vaya..."
+    },
+    {
+      "linea": 4016,
+      "columna": "string",
+      "id": "321874",
+      "original": "Ahh!?",
+      "traduccion": "¡¿Aaah?!"
+    },
+    {
+      "linea": 4017,
+      "columna": "string",
+      "id": "321875",
+      "original": "Agh...",
+      "traduccion": "Ah..."
+    },
+    {
+      "linea": 4018,
+      "columna": "string",
+      "id": "321876",
+      "original": "Dad!",
+      "traduccion": "¡Papá!"
+    },
+    {
+      "linea": 4019,
+      "columna": "string",
+      "id": "321877",
+      "original": "Yeah, I'll do my best!",
+      "traduccion": "¡Sí, haré todo lo que pueda!"
+    },
+    {
+      "linea": 4020,
+      "columna": "string",
+      "id": "321878",
+      "original": "...A doll?",
+      "traduccion": "...¿Una muñeca?"
+    },
+    {
+      "linea": 4021,
+      "columna": "string",
+      "id": "321879",
+      "original": "Eheh, I'm actually kinda good at hanafuda.",
+      "traduccion": "Je, je. La verdad es que se me da bastante bien el Hanafuda."
+    },
+    {
+      "linea": 4022,
+      "columna": "string",
+      "id": "321880",
+      "original": "Will you play a match with me?",
+      "traduccion": "¿Juegas una partida conmigo?"
+    },
+    {
+      "linea": 4023,
+      "columna": "string",
+      "id": "321881",
+      "original": "We can get some points, Maki!",
+      "traduccion": "¡Podemos ganar puntos, Maki!"
+    },
+    {
+      "linea": 4024,
+      "columna": "string",
+      "id": "321882",
+      "original": "We've got a hand, Kane!",
+      "traduccion": "¡Tenemos una jugada, Kane!"
+    },
+    {
+      "linea": 4025,
+      "columna": "string",
+      "id": "321883",
+      "original": "I have three cards, so I'm going to put them together, okay?",
+      "traduccion": "Tengo tres cartas, así que voy a combinarlas, ¿sí?"
+    },
+    {
+      "linea": 4026,
+      "columna": "string",
+      "id": "321884",
+      "original": "Wow, I did it!",
+      "traduccion": "¡Vaya, lo logré!"
+    },
+    {
+      "linea": 4027,
+      "columna": "string",
+      "id": "321885",
+      "original": "S-sorry about this.",
+      "traduccion": "P-perdón por esto."
+    },
+    {
+      "linea": 4028,
+      "columna": "string",
+      "id": "321886",
+      "original": "That's amazing, Maki, Kane!",
+      "traduccion": "¡Es increíble, Maki, Kane!"
+    },
+    {
+      "linea": 4029,
+      "columna": "string",
+      "id": "321887",
+      "original": "I'll keep this up.",
+      "traduccion": "Seguiré así."
+    },
+    {
+      "linea": 4030,
+      "columna": "string",
+      "id": "321888",
+      "original": "Mm... Haaah...",
+      "traduccion": "Mmm... Aaah..."
+    },
+    {
+      "linea": 4031,
+      "columna": "string",
+      "id": "321889",
+      "original": "Sorry...",
+      "traduccion": "Perdón..."
+    },
+    {
+      "linea": 4032,
+      "columna": "string",
+      "id": "321890",
+      "original": "H-huh? What?",
+      "traduccion": "¿E-eh? ¿Qué?"
+    },
+    {
+      "linea": 4033,
+      "columna": "string",
+      "id": "321891",
+      "original": "I won't give up!",
+      "traduccion": "¡No me rendiré!"
+    },
+    {
+      "linea": 4034,
+      "columna": "string",
+      "id": "321892",
+      "original": "I'll do my best next time.",
+      "traduccion": "La próxima vez haré todo lo que pueda."
+    },
+    {
+      "linea": 4035,
+      "columna": "string",
+      "id": "321893",
+      "original": "Gotta keep my chin up.",
+      "traduccion": "Tengo que mantener el ánimo."
+    },
+    {
+      "linea": 4036,
+      "columna": "string",
+      "id": "321894",
+      "original": "Aw, man.",
+      "traduccion": "Ay, no."
+    },
+    {
+      "linea": 4037,
+      "columna": "string",
+      "id": "321895",
+      "original": "That was kind of a waste...",
+      "traduccion": "Fue un poco desperdicio..."
+    },
+    {
+      "linea": 4038,
+      "columna": "string",
+      "id": "321896",
+      "original": "Eh?",
+      "traduccion": "¿Eh?"
+    },
+    {
+      "linea": 4039,
+      "columna": "string",
+      "id": "321897",
+      "original": "I just saw something incredible!",
+      "traduccion": "¡Acabo de ver algo increíble!"
+    },
+    {
+      "linea": 4040,
+      "columna": "string",
+      "id": "321898",
+      "original": "I wanted this one.",
+      "traduccion": "Quería esta."
+    },
+    {
+      "linea": 4041,
+      "columna": "string",
+      "id": "321899",
+      "original": "Can I win...!?",
+      "traduccion": "¡¿Podré ganar...?!"
+    },
+    {
+      "linea": 4042,
+      "columna": "string",
+      "id": "321900",
+      "original": "Ahhh!",
+      "traduccion": "¡Aaah!"
+    },
+    {
+      "linea": 4043,
+      "columna": "string",
+      "id": "321901",
+      "original": "I wanted that...",
+      "traduccion": "Yo quería esa..."
+    },
+    {
+      "linea": 4044,
+      "columna": "string",
+      "id": "321902",
+      "original": "Am I helping?",
+      "traduccion": "¿Estoy ayudando?"
+    },
+    {
+      "linea": 4045,
+      "columna": "string",
+      "id": "321903",
+      "original": "Go ahead.",
+      "traduccion": "Adelante."
+    },
+    {
+      "linea": 4046,
+      "columna": "string",
+      "id": "321904",
+      "original": "Hmm, guess it has to be that way.",
+      "traduccion": "Mmm, supongo que tendrá que ser así."
+    },
+    {
+      "linea": 4048,
+      "columna": "string",
+      "id": "321906",
+      "original": "Y-yes! I'll try!",
+      "traduccion": "¡S-sí! ¡Lo intentaré!"
+    },
+    {
+      "linea": 4049,
+      "columna": "string",
+      "id": "321907",
+      "original": "I-it's here, Kane!",
+      "traduccion": "¡A-aquí está, Kane!"
+    },
+    {
+      "linea": 4050,
+      "columna": "string",
+      "id": "321908",
+      "original": "It went away...",
+      "traduccion": "Se fue..."
+    },
+    {
+      "linea": 4051,
+      "columna": "string",
+      "id": "321909",
+      "original": "Ah... U-um...",
+      "traduccion": "Ah... E-eh..."
+    },
+    {
+      "linea": 4053,
+      "columna": "string",
+      "id": "321911",
+      "original": "I'll keep going.",
+      "traduccion": "Seguiré jugando."
+    },
+    {
+      "linea": 4054,
+      "columna": "string",
+      "id": "321912",
+      "original": "I-it wasn't skill?",
+      "traduccion": "¿N-no fue por habilidad?"
+    }
+  ]
+}

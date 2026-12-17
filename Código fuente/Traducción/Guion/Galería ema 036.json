@@ -1,0 +1,42 @@
+{
+  "sha256_origen": "5e3723369b5988555e68003256a8d821b1d60835f65791a440007fb95770b971",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2odc44feoacai15hliuoo4rogr.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41662",
+      "original": "\"Character artist's cartoon series, #2[humming]\"",
+      "traduccion": "\"Serie de caricaturas del ilustrador, n.º 2[humming]\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41663",
+      "original": "\"They're wonderfully adorable, but I don't know about adding in a character from an unrelated game.\"",
+      "traduccion": "\"Son una ternura, pero no sé si queda bien meter un personaje de otro juego que no tiene nada que ver.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41664",
+      "original": "\"...Are you talking about Caster?\"",
+      "traduccion": "\"...¿Hablas de Caster?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41665",
+      "original": "\"Huh? ...Caster!?[cacheimage storage=セイバー巫女服01c(中)][wvl canskip=0 time=400][chgfg time=300 storage=セイバー巫女服01c(中)] I-I apologize.[br]She looks like such a little girl here...\"",
+      "traduccion": "\"¿Eh? ¿¡Caster!?[cacheimage storage=セイバー巫女服01c(中)][wvl canskip=0 time=400][chgfg time=300 storage=セイバー巫女服01c(中)] D-disculpa.[br]Aquí parece una niñita...\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41666",
+      "original": "\"The King of Knights didn't forget to drive the nail into the coffin.\"",
+      "traduccion": "\"El Rey de los Caballeros no olvidó ponerle el último clavo al ataúd.\""
+    }
+  ]
+}

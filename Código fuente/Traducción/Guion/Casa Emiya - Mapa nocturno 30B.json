@@ -1,0 +1,511 @@
+{
+  "sha256_origen": "a2dad5dc3c26bee45fdbccdb0e48e59c5fefa767934de31791b92ef539d6de1c",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5knkbk3mojgc50o4nq5jcsspab.epk",
+  "entradas": [
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "29401",
+      "original": "What are you doing...?\"[lr]",
+      "traduccion": "¿Qué estás haciendo...?\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "29402",
+      "original": "The hunched figure startles, caught while sipping _____.[lr]",
+      "traduccion": "La figura encorvada se sobresalta cuando la descubren bebiendo _____.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "29403",
+      "original": "...[wait canskip=0 time=500][se storage=se028 nowait=1][fadein textoff=0 time=200 storage=red][clfg][dash textoff=0 page=back mx=0 opacity=255 layer=base irot=-0.0 cx=348 imag=1.3 time=100 cy=682 mag=1.3 my=0 storage=o形の無い島(暗黒)-(真紅) rot=-0.0 accel=0][fg left=-100 index=3000 top=400 storage=シネスコw1000b][fg left=-100 index=2000 top=-300 storage=シネスコw1000a][fg opacity=0 left=0 index=1000 top=0 storage=red2][transex textoff=0 time=400]She doesn't want to remember.[lr]",
+      "traduccion": "...[wait canskip=0 time=500][se storage=se028 nowait=1][fadein textoff=0 time=200 storage=red][clfg][dash textoff=0 page=back mx=0 opacity=255 layer=base irot=-0.0 cx=348 imag=1.3 time=100 cy=682 mag=1.3 my=0 storage=o形の無い島(暗黒)-(真紅) rot=-0.0 accel=0][fg left=-100 index=3000 top=400 storage=シネスコw1000b][fg left=-100 index=2000 top=-300 storage=シネスコw1000a][fg opacity=0 left=0 index=1000 top=0 storage=red2][transex textoff=0 time=400]No quiere recordarlo.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "29404",
+      "original": "Those days...[lr]",
+      "traduccion": "Aquellos días...[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "29405",
+      "original": "Her sister's eyes were always bright and joyful, but they turned white with fear...",
+      "traduccion": "Los ojos de su hermana siempre brillaban de alegría, pero aquella vez se le quedaron blancos de miedo..."
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "29406",
+      "original": "...She continues the feast in the name of \"investigation.\"[lr]",
+      "traduccion": "...Prosigue el festín en nombre de la «investigación».[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "29407",
+      "original": "Her body grows more used to the task each time she repeats it.[lr]",
+      "traduccion": "Su cuerpo se acostumbra a la tarea cada vez que la repite.[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "29408",
+      "original": "She's on an endless crescendo now.[lr]",
+      "traduccion": "Ahora está en un crescendo interminable.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "29409",
+      "original": "The monsters are stronger than humans, but still a far cry from being able to keep up with her. They're just right for her to crush.[lr]",
+      "traduccion": "Los monstruos son más fuertes que los humanos, pero están muy lejos de poder seguirle el ritmo. Son justo lo que necesita para aplastarlos.[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "29410",
+      "original": "She feels a sensation of shifting into the next gear.[lr]",
+      "traduccion": "Tiene la sensación de estar pasando a la siguiente marcha.[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "29411",
+      "original": "From low to mid, and mid to high.[lr]",
+      "traduccion": "De baja a media, de media a alta.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "29412",
+      "original": "If there's a problem, it's that there's no limit to how high her gears can go.[lr]",
+      "traduccion": "Si hay un problema, es que sus marchas no tienen límite.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "29413",
+      "original": "Her body, her outer shell, will become unable to withstand the ever-increasing RPM.",
+      "traduccion": "Su cuerpo, su envoltura externa, dejará de soportar un régimen de revoluciones cada vez mayor."
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "29414",
+      "original": "Why is she so immersed in her task?[lr]",
+      "traduccion": "¿Por qué está tan absorta en su tarea?[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "29415",
+      "original": "She thinks she must have ended up uncharacteristically prioritizing work because her enemies are weak, and the environment is ideal.[lr]",
+      "traduccion": "Piensa que ha debido de priorizar el trabajo, algo impropio de ella, porque los enemigos son débiles y el entorno es ideal.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "29416",
+      "original": "After all, the town is uninhabited.[lr]",
+      "traduccion": "Al fin y al cabo, la ciudad está deshabitada.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "29417",
+      "original": "The residents disappear at midnight.[lr]",
+      "traduccion": "Sus habitantes desaparecen a medianoche.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "29418",
+      "original": "Did the monsters kill them all, or did they never exist to begin with?[lr]",
+      "traduccion": "¿Los mataron a todos los monstruos o nunca existieron?[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "29419",
+      "original": "It must be the latter.[lr]",
+      "traduccion": "Debe de ser lo segundo.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "29420",
+      "original": "The monsters attack humans, but she's never seen them killing a human.",
+      "traduccion": "Los monstruos atacan a los humanos, pero nunca los ha visto matar a ninguno."
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "29421",
+      "original": "                  ...They only lay hands on those like themselves.[lr]",
+      "traduccion": "                  ...Solo ponen las manos encima a los de su propia especie.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "29422",
+      "original": "                  They only show any interest, any hatred, for monsters like them.[rf]",
+      "traduccion": "                  Solo sienten interés, o siquiera odio, por monstruos como ellos.[rf]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "29423",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "\"...¿Eh?\"[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "29424",
+      "original": "That's why she was taken by surprise.[lr]",
+      "traduccion": "Por eso la tomó por sorpresa.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "29425",
+      "original": "She assumed that there would be no humans left once the monsters were out at night.[lr]",
+      "traduccion": "Daba por hecho que no quedaría ningún humano una vez que los monstruos salieran de noche.[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "29426",
+      "original": "So, when she saw a girl in the park...[lr]",
+      "traduccion": "Así que, cuando vio a una chica en el parque...[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "29427",
+      "original": "                            (even though she knew with a glance it was human)[rf][lr]",
+      "traduccion": "                            (aunque supo con solo mirarla que era humana)[rf][lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "29428",
+      "original": "...she didn't hesitate to impale it.",
+      "traduccion": "...no dudó en atravesarla."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "29429",
+      "original": "\"......Hah.\"[lr]",
+      "traduccion": "\"......Ja\".[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "29430",
+      "original": "Her confusion and regret immediately faded.[lr]",
+      "traduccion": "La confusión y el remordimiento se le pasaron enseguida.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "29431",
+      "original": "This town was always devoid of life.[lr]",
+      "traduccion": "Esta ciudad siempre estuvo desprovista de vida.[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "29432",
+      "original": "A human just happened to wander into it.[lr]",
+      "traduccion": "Una humana se había desviado hasta allí por casualidad.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "29433",
+      "original": "The monsters would've gotten it, even if she didn't.[lr]",
+      "traduccion": "Los monstruos la habrían alcanzado si ella no lo hubiera hecho.[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "29434",
+      "original": "So it's okay.[lr]",
+      "traduccion": "Así que no pasa nada.[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "29435",
+      "original": "She sighs, acknowledging that she committed a trivial, meaningless error.",
+      "traduccion": "Suspira y reconoce que cometió un error trivial, sin importancia."
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "29436",
+      "original": "\"...It's not okay.[lr]",
+      "traduccion": "\"...Sí que pasa.[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "29437",
+      "original": "No matter what sort of creature you are and what this situation is, [l][say storage=emimp30_kar_0002 name=カレン]you killed a human being.\"[lr]",
+      "traduccion": "Seas la criatura que seas y pase lo que pase aquí, [l][say storage=emimp30_kar_0002 name=カレン]mataste a un ser humano\".[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "29438",
+      "original": "The girl should be dead, but her mouth announces the sin in a singing voice.",
+      "traduccion": "La chica debería estar muerta, pero su boca enuncia el pecado con voz cantarina."
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "29440",
+      "original": "She stands up.[lr]",
+      "traduccion": "Se pone de pie.[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "29441",
+      "original": "Her wounds don't close. She twitches and throbs.",
+      "traduccion": "Sus heridas no se cierran. Se estremece y palpita."
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "29443",
+      "original": "The words are trapped in her throat.[lr]",
+      "traduccion": "Las palabras se le quedan atrapadas en la garganta.[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "29444",
+      "original": "She craves oxygen.[lr]",
+      "traduccion": "Necesita aire.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "29445",
+      "original": "The sight alone makes her dizzy.[lr]",
+      "traduccion": "La sola visión hace que le dé vueltas la cabeza.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "29446",
+      "original": "Ahh, how fragrant! That red, delicious essence of life that I could never find no matter how many of those monsters I killed after searching high and low!",
+      "traduccion": "¡Ah, qué fragancia! ¡Esa deliciosa esencia roja de la vida que nunca pude encontrar, por más que matara monstruos y buscara por todas partes!"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "29447",
+      "original": "\"...You can't take it anymore, I see. If it's unbearable, then do as you please.[lr]",
+      "traduccion": "\"...Ya veo que no aguantas más. Si es insoportable, haz lo que quieras.[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "29448",
+      "original": "After all...you came straight at me, a human, because [font italic=true]that's what you always wanted to do[font italic=false], right?\"[lr]",
+      "traduccion": "Al fin y al cabo... viniste directo hacia mí, una humana, porque [font italic=true]es lo que siempre quisiste hacer[font italic=false], ¿cierto?\"[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "29449",
+      "original": "The voice carves into her chest.[lr]",
+      "traduccion": "La voz le abre el pecho.[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "29450",
+      "original": "...Yes. The monsters are still milling around.[lr]",
+      "traduccion": "...Sí. Los monstruos aún dan vueltas a su alrededor.[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "29451",
+      "original": "But she ignored her targets and threw her daggers at the girl instead.",
+      "traduccion": "Pero ignoró a sus presas y le lanzó las dagas a la chica."
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "29453",
+      "original": "She shakes her head no.[lr]",
+      "traduccion": "Niega con la cabeza.[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "29454",
+      "original": "Her hair writhes like a snake in pain.[lr]",
+      "traduccion": "Su cabello se retuerce como una serpiente herida.[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "29455",
+      "original": "Desperately, she denies it as an accident,[lr]",
+      "traduccion": "Desesperada, se excusa diciendo que fue un accidente[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "29456",
+      "original": "insisting that she has a different role.",
+      "traduccion": "e insiste en que su papel es otro."
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "29457",
+      "original": "\"A different role... You want to uncover the truth behind all this?[lr]",
+      "traduccion": "\"Otro papel... ¿Quieres descubrir la verdad detrás de todo esto?[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "29458",
+      "original": "What a bold-faced lie. You don't care at all about what's happening to this town.\"[lr]",
+      "traduccion": "Qué mentira tan descarada. No te importa en absoluto lo que le pase a esta ciudad\".[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "29459",
+      "original": "Her words open up her chest cavity, exposing her heart to the outside air.[lr]",
+      "traduccion": "Sus palabras le abren la caja torácica y le dejan el corazón expuesto al aire.[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "29460",
+      "original": "...Yes. She doesn't care about keeping the peace in the town.[lr]",
+      "traduccion": "...Sí. A ella no le importa mantener la paz en la ciudad.[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "29461",
+      "original": "This was all for her Master...",
+      "traduccion": "Todo esto era por su Master..."
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "29462",
+      "original": "\"My, what a loyal Servant.[lr]",
+      "traduccion": "\"Vaya, qué Servant tan leal.[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "29463",
+      "original": "But is this [font italic=true]really[font italic=false] for her? I wonder...\"[lr]",
+      "traduccion": "Pero ¿[font italic=true]de verdad[font italic=false] lo haces por ella? Quién sabe...\".[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "29465",
+      "original": "The air is toxic. The girl approaches her, step by step.[lr]",
+      "traduccion": "El aire es tóxico. La chica se le acerca paso a paso.[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "29466",
+      "original": "Not with her feet, but with words.[lr]",
+      "traduccion": "No con los pies, sino con las palabras.[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "29467",
+      "original": "Her space isn't being invaded, but her heart is.[lr]",
+      "traduccion": "No está invadiendo su espacio, sino su corazón.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "29468",
+      "original": "The objective now is to hit her crumbling body with the final stake.",
+      "traduccion": "Ahora el objetivo es clavar la última estaca en ese cuerpo que se desmorona."
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "29469",
+      "original": "\"...You must be exhausted after doing this for so many days.[lr]",
+      "traduccion": "\"...Debes de estar agotada después de hacer esto tantos días.[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "29470",
+      "original": "I'll let you rest now. I'm starting to get tired of watching it, to be honest.\"[lr]",
+      "traduccion": "Ya puedes descansar. Para ser sincera, yo también me estoy cansando de verlo\".[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "29471",
+      "original": "She throws the dagger at the girl's mouth.[lr]",
+      "traduccion": "Le lanza la daga a la boca.[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "29472",
+      "original": "Her aim is perfect. The stake skewers the girl's head in a spray of blood and mangled tongue.[lr]",
+      "traduccion": "El tiro es perfecto. La estaca atraviesa la cabeza de la chica en una salpicadura de sangre y lengua destrozada.[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "29473",
+      "original": "And yet...",
+      "traduccion": "Y aun así..."
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "29474",
+      "original": "\"Just admit it, Medusa.[lr]",
+      "traduccion": "\"Admítelo de una vez, Medusa.[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "29475",
+      "original": "...You resent them.\"[lr]",
+      "traduccion": "...Les guardas rencor\".[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "29476",
+      "original": "(You resent humans.)[rf][lr]",
+      "traduccion": "(Les guardas rencor a los humanos.)[rf][lr]"
+    }
+  ]
+}

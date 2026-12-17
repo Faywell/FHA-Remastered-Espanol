@@ -1,0 +1,42 @@
+{
+  "sha256_origen": "59ad93a3258740747989280b2566cf12c44a227b17b94fa01dc13665f2a39985",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/770rqi63auilm2sg3c3gi5plli.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41383",
+      "original": "\"These are extra variations for Archer's new standing illustration.\"",
+      "traduccion": "\"Estas son variantes adicionales de la nueva ilustración de Archer de pie.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41384",
+      "original": "\"By the time we added his personal clothes (right), production was mostly finished.\"",
+      "traduccion": "\"Cuando añadimos su ropa de calle (derecha), el juego ya estaba prácticamente terminado.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41385",
+      "original": "\"I'm fond of sleeveless (center), too.\"",
+      "traduccion": "\"A mí también me gusta el diseño sin mangas (centro).\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41386",
+      "original": "\"Hmm, yeah.[br]The character artist says, 'intimidated by the way he just walks around town not caring what people think, we made it in a rush.'\"",
+      "traduccion": "\"Mmm, sí.[br]El ilustrador de personajes dice: «Nos intimidaba que anduviera por la ciudad sin importarle el qué dirán, así que lo dibujamos a toda prisa».\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41387",
+      "original": "\"Well, [wvl canskip=0 time=400][font italic=true]I[font italic=false] like it!\"",
+      "traduccion": "\"¡Pues a [wvl canskip=0 time=400][font italic=true]mí[font italic=false] me gusta!\""
+    }
+  ]
+}

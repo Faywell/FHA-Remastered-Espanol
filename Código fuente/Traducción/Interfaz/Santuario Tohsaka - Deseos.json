@@ -1,0 +1,434 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1051,
+      "columna": "string",
+      "id": "110005",
+      "original": "Very",
+      "traduccion": "Muy"
+    },
+    {
+      "linea": 1052,
+      "columna": "string",
+      "id": "110006",
+      "original": "Moderately",
+      "traduccion": "Bastante"
+    },
+    {
+      "linea": 1053,
+      "columna": "string",
+      "id": "110007",
+      "original": "Not",
+      "traduccion": "Nada"
+    },
+    {
+      "linea": 1054,
+      "columna": "string",
+      "id": "110008",
+      "original": "Lucky",
+      "traduccion": "Con suerte"
+    },
+    {
+      "linea": 1055,
+      "columna": "string",
+      "id": "110009",
+      "original": "Unlucky",
+      "traduccion": "Sin suerte"
+    },
+    {
+      "linea": 1056,
+      "columna": "string",
+      "id": "110010",
+      "original": "Slightly Lucky",
+      "traduccion": "Un poco de suerte"
+    },
+    {
+      "linea": 1057,
+      "columna": "string",
+      "id": "110011",
+      "original": "Very Lucky",
+      "traduccion": "Mucha suerte"
+    },
+    {
+      "linea": 1058,
+      "columna": "string",
+      "id": "110012",
+      "original": "Very Unlucky",
+      "traduccion": "Muy mala suerte"
+    },
+    {
+      "linea": 1059,
+      "columna": "string",
+      "id": "110013",
+      "original": "Lucky",
+      "traduccion": "Con suerte"
+    },
+    {
+      "linea": 1060,
+      "columna": "string",
+      "id": "110014",
+      "original": "Not Lucky",
+      "traduccion": "Sin suerte"
+    },
+    {
+      "linea": 1061,
+      "columna": "string",
+      "id": "110015",
+      "original": "Money",
+      "traduccion": "Dinero"
+    },
+    {
+      "linea": 1062,
+      "columna": "string",
+      "id": "110016",
+      "original": "Troubles",
+      "traduccion": "Problemas"
+    },
+    {
+      "linea": 1063,
+      "columna": "string",
+      "id": "110017",
+      "original": "Romance",
+      "traduccion": "Amor"
+    },
+    {
+      "linea": 1064,
+      "columna": "string",
+      "id": "110018",
+      "original": "Lucky",
+      "traduccion": "Con suerte"
+    },
+    {
+      "linea": 1065,
+      "columna": "string",
+      "id": "110019",
+      "original": "Very Lucky",
+      "traduccion": "Mucha suerte"
+    },
+    {
+      "linea": 1066,
+      "columna": "string",
+      "id": "110020",
+      "original": "Very Unlucky",
+      "traduccion": "Muy mala suerte"
+    },
+    {
+      "linea": 1067,
+      "columna": "string",
+      "id": "110021",
+      "original": "Fortune",
+      "traduccion": "Fortuna"
+    },
+    {
+      "linea": 1068,
+      "columna": "string",
+      "id": "120001",
+      "original": "Buy ema charms",
+      "traduccion": "Comprar amuletos ema"
+    },
+    {
+      "linea": 1069,
+      "columna": "string",
+      "id": "120002",
+      "original": "Buy ema charms",
+      "traduccion": "Comprar amuletos ema"
+    },
+    {
+      "linea": 1070,
+      "columna": "string",
+      "id": "120003",
+      "original": "Buy ema charms",
+      "traduccion": "Comprar amuletos ema"
+    },
+    {
+      "linea": 1071,
+      "columna": "string",
+      "id": "120004",
+      "original": "Buy ema charms",
+      "traduccion": "Comprar amuletos ema"
+    },
+    {
+      "linea": 1072,
+      "columna": "string",
+      "id": "120005",
+      "original": "Buy ema charms",
+      "traduccion": "Comprar amuletos ema"
+    },
+    {
+      "linea": 1073,
+      "columna": "string",
+      "id": "120006",
+      "original": "Done",
+      "traduccion": "Listo"
+    },
+    {
+      "linea": 1074,
+      "columna": "string",
+      "id": "120007",
+      "original": "Done",
+      "traduccion": "Listo"
+    },
+    {
+      "linea": 1075,
+      "columna": "string",
+      "id": "120008",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 1095,
+      "columna": "string",
+      "id": "140001",
+      "original": "Draw a fortune.",
+      "traduccion": "Sacar una fortuna."
+    },
+    {
+      "linea": 1096,
+      "columna": "string",
+      "id": "140002",
+      "original": "Buy an ema charm.",
+      "traduccion": "Comprar un amuleto ema."
+    },
+    {
+      "linea": 1097,
+      "columna": "string",
+      "id": "140003",
+      "original": "Hear an explanation of how this works.",
+      "traduccion": "Escuchar cómo funciona."
+    },
+    {
+      "linea": 1098,
+      "columna": "string",
+      "id": "140004",
+      "original": "Go back.",
+      "traduccion": "Volver."
+    },
+    {
+      "linea": 1099,
+      "columna": "string",
+      "id": "140005",
+      "original": "Price: <price> yen",
+      "traduccion": "Precio: <price> yenes"
+    },
+    {
+      "linea": 1100,
+      "columna": "string",
+      "id": "140006",
+      "original": "Purchased",
+      "traduccion": "Comprado"
+    },
+    {
+      "linea": 1101,
+      "columna": "string",
+      "id": "140007",
+      "original": "Go back one.",
+      "traduccion": "Retroceder uno."
+    },
+    {
+      "linea": 1102,
+      "columna": "string",
+      "id": "150001",
+      "original": "Wish: Of course",
+      "traduccion": "Deseo: por supuesto"
+    },
+    {
+      "linea": 1103,
+      "columna": "string",
+      "id": "150002",
+      "original": "Wish: Absolutely",
+      "traduccion": "Deseo: sin duda"
+    },
+    {
+      "linea": 1104,
+      "columna": "string",
+      "id": "150003",
+      "original": "Wish: Won't come true",
+      "traduccion": "Deseo: no se cumplirá"
+    },
+    {
+      "linea": 1105,
+      "columna": "string",
+      "id": "150004",
+      "original": "Wish: Carelessness is the enemy",
+      "traduccion": "Deseo: el descuido es tu enemigo"
+    },
+    {
+      "linea": 1106,
+      "columna": "string",
+      "id": "150005",
+      "original": "Wish: Be cautious",
+      "traduccion": "Deseo: sé prudente"
+    },
+    {
+      "linea": 1107,
+      "columna": "string",
+      "id": "150006",
+      "original": "Wish: Don't rely on others",
+      "traduccion": "Deseo: no dependas de otros"
+    },
+    {
+      "linea": 1108,
+      "columna": "string",
+      "id": "150007",
+      "original": "Wish: Asking too much",
+      "traduccion": "Deseo: pides demasiado"
+    },
+    {
+      "linea": 1109,
+      "columna": "string",
+      "id": "150008",
+      "original": "Wish: Stay focused",
+      "traduccion": "Deseo: no pierdas el enfoque"
+    },
+    {
+      "linea": 1110,
+      "columna": "string",
+      "id": "150009",
+      "original": "Wish: Don't be hasty",
+      "traduccion": "Deseo: no te precipites"
+    },
+    {
+      "linea": 1111,
+      "columna": "string",
+      "id": "150010",
+      "original": "Wish: Enjoy each day",
+      "traduccion": "Deseo: disfruta cada día"
+    },
+    {
+      "linea": 1112,
+      "columna": "string",
+      "id": "150011",
+      "original": "Wish: Won't be easy on your own",
+      "traduccion": "Deseo: no será fácil por tu cuenta"
+    },
+    {
+      "linea": 1113,
+      "columna": "string",
+      "id": "150012",
+      "original": "Wish: With help",
+      "traduccion": "Deseo: con ayuda"
+    },
+    {
+      "linea": 1114,
+      "columna": "string",
+      "id": "150013",
+      "original": "Wish: Don't chase two birds",
+      "traduccion": "Deseo: no persigas dos pájaros"
+    },
+    {
+      "linea": 1115,
+      "columna": "string",
+      "id": "150014",
+      "original": "Wish: As you desire",
+      "traduccion": "Deseo: tal como lo quieres"
+    },
+    {
+      "linea": 1116,
+      "columna": "string",
+      "id": "150015",
+      "original": "Wish: Depends on your effort",
+      "traduccion": "Deseo: depende de tu esfuerzo"
+    },
+    {
+      "linea": 1117,
+      "columna": "string",
+      "id": "150016",
+      "original": "Wish: If you're patient",
+      "traduccion": "Deseo: si tienes paciencia"
+    },
+    {
+      "linea": 1118,
+      "columna": "string",
+      "id": "150017",
+      "original": "Wish: Give up",
+      "traduccion": "Deseo: date por vencido"
+    },
+    {
+      "linea": 1119,
+      "columna": "string",
+      "id": "150018",
+      "original": "Wish: Not for yourself",
+      "traduccion": "Deseo: no para ti"
+    },
+    {
+      "linea": 1120,
+      "columna": "string",
+      "id": "150019",
+      "original": "Wish: Aiming too high is misfortune",
+      "traduccion": "Deseo: apuntar demasiado alto trae desgracias"
+    },
+    {
+      "linea": 1121,
+      "columna": "string",
+      "id": "150020",
+      "original": "Wish: It'll kind of happen",
+      "traduccion": "Deseo: se cumplirá más o menos"
+    },
+    {
+      "linea": 1122,
+      "columna": "string",
+      "id": "150021",
+      "original": "Wish: There's a ray of hope",
+      "traduccion": "Deseo: hay un rayo de esperanza"
+    },
+    {
+      "linea": 1123,
+      "columna": "string",
+      "id": "150022",
+      "original": "Wish: It's good to hope",
+      "traduccion": "Deseo: es bueno tener esperanza"
+    },
+    {
+      "linea": 1124,
+      "columna": "string",
+      "id": "150023",
+      "original": "Wish: Life is about desire",
+      "traduccion": "Deseo: la vida se mueve por el deseo"
+    },
+    {
+      "linea": 1125,
+      "columna": "string",
+      "id": "150024",
+      "original": "Wish: Wait and hope!",
+      "traduccion": "Deseo: ¡espera y ten esperanza!"
+    },
+    {
+      "linea": 1126,
+      "columna": "string",
+      "id": "150025",
+      "original": "Wish: Hard to agree with that",
+      "traduccion": "Deseo: cuesta estar de acuerdo"
+    },
+    {
+      "linea": 1127,
+      "columna": "string",
+      "id": "150026",
+      "original": "Wish: Stop trying so hard",
+      "traduccion": "Deseo: no te esfuerces tanto"
+    },
+    {
+      "linea": 1128,
+      "columna": "string",
+      "id": "150027",
+      "original": "Wish: A heart-y flab",
+      "traduccion": "Deseo: un corazón blandito"
+    },
+    {
+      "linea": 1129,
+      "columna": "string",
+      "id": "150028",
+      "original": "Fate: Good",
+      "traduccion": "Destino: bueno"
+    },
+    {
+      "linea": 1130,
+      "columna": "string",
+      "id": "150029",
+      "original": "Fate: So-so",
+      "traduccion": "Destino: más o menos"
+    }
+  ]
+}

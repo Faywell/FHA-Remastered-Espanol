@@ -1,0 +1,399 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4111,
+      "columna": "string",
+      "id": "321969",
+      "original": "Please, Rider!",
+      "traduccion": "¡Por favor, Rider!"
+    },
+    {
+      "linea": 4112,
+      "columna": "string",
+      "id": "321970",
+      "original": "Rider!",
+      "traduccion": "¡Rider!"
+    },
+    {
+      "linea": 4113,
+      "columna": "string",
+      "id": "321971",
+      "original": "U-um... Rider!",
+      "traduccion": "¡E-eh... Rider!"
+    },
+    {
+      "linea": 4114,
+      "columna": "string",
+      "id": "321972",
+      "original": "What should I make for dinner tonight?",
+      "traduccion": "¿Qué preparo para cenar esta noche?"
+    },
+    {
+      "linea": 4115,
+      "columna": "string",
+      "id": "321973",
+      "original": "I think we're winning, Rider![humming]",
+      "traduccion": "¡Creo que vamos ganando, Rider![humming]"
+    },
+    {
+      "linea": 4116,
+      "columna": "string",
+      "id": "321974",
+      "original": "I'm bored...",
+      "traduccion": "Me aburro..."
+    },
+    {
+      "linea": 4117,
+      "columna": "string",
+      "id": "321975",
+      "original": "Seconds, please!",
+      "traduccion": "¡Otra porción, por favor!"
+    },
+    {
+      "linea": 4118,
+      "columna": "string",
+      "id": "321976",
+      "original": "I'll take that!",
+      "traduccion": "¡Me llevo eso!"
+    },
+    {
+      "linea": 4119,
+      "columna": "string",
+      "id": "321977",
+      "original": "Thank you for the meal.",
+      "traduccion": "Gracias por la comida."
+    },
+    {
+      "linea": 4120,
+      "columna": "string",
+      "id": "321978",
+      "original": "Ugh.",
+      "traduccion": "Uf."
+    },
+    {
+      "linea": 4121,
+      "columna": "string",
+      "id": "321979",
+      "original": "This is nothing!",
+      "traduccion": "¡Esto no es nada!"
+    },
+    {
+      "linea": 4122,
+      "columna": "string",
+      "id": "321980",
+      "original": "Argh, I made a blunder!",
+      "traduccion": "¡Argh, cometí un error garrafal!"
+    },
+    {
+      "linea": 4123,
+      "columna": "string",
+      "id": "321981",
+      "original": "No need to hold back.",
+      "traduccion": "Puedes darlo todo."
+    },
+    {
+      "linea": 4124,
+      "columna": "string",
+      "id": "321982",
+      "original": "If we're going to play, then I'll go at my full strength.",
+      "traduccion": "Si vamos a jugar, lo haré con todas mis fuerzas."
+    },
+    {
+      "linea": 4125,
+      "columna": "string",
+      "id": "321983",
+      "original": "Let's go, Shirou.",
+      "traduccion": "Vamos, Shirou."
+    },
+    {
+      "linea": 4126,
+      "columna": "string",
+      "id": "321984",
+      "original": "Oh, is that all you have?",
+      "traduccion": "Ah, ¿eso es todo lo que tienes?"
+    },
+    {
+      "linea": 4127,
+      "columna": "string",
+      "id": "321985",
+      "original": "I have it.",
+      "traduccion": "Ya lo tengo."
+    },
+    {
+      "linea": 4128,
+      "columna": "string",
+      "id": "321986",
+      "original": "I will assemble these three cards.",
+      "traduccion": "Combinaré estas tres cartas."
+    },
+    {
+      "linea": 4129,
+      "columna": "string",
+      "id": "321987",
+      "original": "Hehehe. I don't have to hold back.",
+      "traduccion": "Je, je, je. No tengo por qué contenerme."
+    },
+    {
+      "linea": 4130,
+      "columna": "string",
+      "id": "321988",
+      "original": "If you're going to surrender, now would be the time.",
+      "traduccion": "Si vas a rendirte, este es el momento."
+    },
+    {
+      "linea": 4131,
+      "columna": "string",
+      "id": "321989",
+      "original": "I'm replenishing my fighting strength.",
+      "traduccion": "Estoy reponiendo mis fuerzas para la batalla."
+    },
+    {
+      "linea": 4132,
+      "columna": "string",
+      "id": "321990",
+      "original": "Here I go...!",
+      "traduccion": "¡Allá voy...!"
+    },
+    {
+      "linea": 4133,
+      "columna": "string",
+      "id": "321991",
+      "original": "There's more to victory than numbers.",
+      "traduccion": "La victoria depende de algo más que los números."
+    },
+    {
+      "linea": 4134,
+      "columna": "string",
+      "id": "321992",
+      "original": "This is hardly...!",
+      "traduccion": "¡Esto apenas...!"
+    },
+    {
+      "linea": 4135,
+      "columna": "string",
+      "id": "321993",
+      "original": "Mrgh. No spoils of war?",
+      "traduccion": "Mmm. ¿Sin botín de guerra?"
+    },
+    {
+      "linea": 4136,
+      "columna": "string",
+      "id": "321994",
+      "original": "The indignity...",
+      "traduccion": "Qué humillación..."
+    },
+    {
+      "linea": 4137,
+      "columna": "string",
+      "id": "321995",
+      "original": "Shirou, I'm hungry...",
+      "traduccion": "Shirou, tengo hambre..."
+    },
+    {
+      "linea": 4138,
+      "columna": "string",
+      "id": "321996",
+      "original": "It appears I was hasty...",
+      "traduccion": "Parece que me precipité..."
+    },
+    {
+      "linea": 4139,
+      "columna": "string",
+      "id": "321997",
+      "original": "I can take it next time.",
+      "traduccion": "Puedo llevármela la próxima vez."
+    },
+    {
+      "linea": 4140,
+      "columna": "string",
+      "id": "321998",
+      "original": "Unusual things do occur.",
+      "traduccion": "A veces ocurren cosas insólitas."
+    },
+    {
+      "linea": 4141,
+      "columna": "string",
+      "id": "321999",
+      "original": "I shall claim it!",
+      "traduccion": "¡La reclamaré!"
+    },
+    {
+      "linea": 4142,
+      "columna": "string",
+      "id": "322000",
+      "original": "No need for restraint! I'll take it.",
+      "traduccion": "¡No hay por qué contenerse! Me la llevo."
+    },
+    {
+      "linea": 4143,
+      "columna": "string",
+      "id": "322001",
+      "original": "We've been overtaken!",
+      "traduccion": "¡Nos han superado!"
+    },
+    {
+      "linea": 4144,
+      "columna": "string",
+      "id": "322002",
+      "original": "I was too slow, Shirou.",
+      "traduccion": "Fui demasiado lenta, Shirou."
+    },
+    {
+      "linea": 4145,
+      "columna": "string",
+      "id": "322003",
+      "original": "It appears I did you a favor.",
+      "traduccion": "Parece que te hice un favor."
+    },
+    {
+      "linea": 4146,
+      "columna": "string",
+      "id": "322004",
+      "original": "...Very well, then.",
+      "traduccion": "...Muy bien, entonces."
+    },
+    {
+      "linea": 4147,
+      "columna": "string",
+      "id": "322005",
+      "original": "...I don't particularly mind.",
+      "traduccion": "...No me importa demasiado."
+    },
+    {
+      "linea": 4148,
+      "columna": "string",
+      "id": "322006",
+      "original": "So it was there...",
+      "traduccion": "Así que estaba ahí..."
+    },
+    {
+      "linea": 4149,
+      "columna": "string",
+      "id": "322007",
+      "original": "Rrgh, how could this happen?",
+      "traduccion": "Grr, ¿cómo pudo suceder?"
+    },
+    {
+      "linea": 4150,
+      "columna": "string",
+      "id": "322008",
+      "original": "You hid your cards well.",
+      "traduccion": "Escondiste bien tus cartas."
+    },
+    {
+      "linea": 4151,
+      "columna": "string",
+      "id": "322009",
+      "original": "If you dispute this, then draw your sword.",
+      "traduccion": "Si no estás de acuerdo, desenvaina la espada."
+    },
+    {
+      "linea": 4152,
+      "columna": "string",
+      "id": "322010",
+      "original": "Victory is ours, Shirou.",
+      "traduccion": "La victoria es nuestra, Shirou."
+    },
+    {
+      "linea": 4153,
+      "columna": "string",
+      "id": "322011",
+      "original": "The match is decided.",
+      "traduccion": "La partida está decidida."
+    },
+    {
+      "linea": 4154,
+      "columna": "string",
+      "id": "322012",
+      "original": "Argh, my error.",
+      "traduccion": "Argh, fue mi error."
+    },
+    {
+      "linea": 4155,
+      "columna": "string",
+      "id": "322013",
+      "original": "The cards don't seem to be in my favor.",
+      "traduccion": "Las cartas no parecen estar de mi lado."
+    },
+    {
+      "linea": 4156,
+      "columna": "string",
+      "id": "322014",
+      "original": "You intend to fight? Very well!",
+      "traduccion": "¿Pretendes luchar? ¡Muy bien!"
+    },
+    {
+      "linea": 4157,
+      "columna": "string",
+      "id": "322015",
+      "original": "Argh, you're confident...",
+      "traduccion": "Argh, qué confianza tienes..."
+    },
+    {
+      "linea": 4158,
+      "columna": "string",
+      "id": "322016",
+      "original": "Overconfidence can be fatal!",
+      "traduccion": "¡El exceso de confianza puede ser fatal!"
+    },
+    {
+      "linea": 4159,
+      "columna": "string",
+      "id": "322017",
+      "original": "Shirou, I am using my Noble Phantasm!",
+      "traduccion": "¡Shirou, voy a usar mi Noble Phantasm!"
+    },
+    {
+      "linea": 4160,
+      "columna": "string",
+      "id": "322018",
+      "original": "Yes, Shirou!",
+      "traduccion": "¡Sí, Shirou!"
+    },
+    {
+      "linea": 4161,
+      "columna": "string",
+      "id": "322019",
+      "original": "...What is for supper tonight?",
+      "traduccion": "...¿Qué hay para cenar esta noche?"
+    },
+    {
+      "linea": 4162,
+      "columna": "string",
+      "id": "322020",
+      "original": "S-starvation tactics!?",
+      "traduccion": "¡¿T-tácticas de hacerme pasar hambre?!"
+    },
+    {
+      "linea": 4163,
+      "columna": "string",
+      "id": "322021",
+      "original": "This is no challenge...",
+      "traduccion": "Esto no supone ningún desafío..."
+    },
+    {
+      "linea": 4164,
+      "columna": "string",
+      "id": "322022",
+      "original": "...I am ashamed of this feeble hand.",
+      "traduccion": "...Me avergüenza tener una mano tan floja."
+    },
+    {
+      "linea": 4165,
+      "columna": "string",
+      "id": "322023",
+      "original": "...I suppose I'll make the best of it.",
+      "traduccion": "...Supongo que le sacaré el mayor partido posible."
+    },
+    {
+      "linea": 4166,
+      "columna": "string",
+      "id": "322024",
+      "original": "...I wish you would've let us end it here.",
+      "traduccion": "...Ojalá nos hubieras dejado terminar aquí."
+    }
+  ]
+}

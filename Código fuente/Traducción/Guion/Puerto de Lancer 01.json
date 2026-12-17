@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "a3927be1f7db8f6c8c33e61f9d7744e7b99d617e1ae270cee50b82e1d2af4a50",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/40qst4pekahvoj1113ogp87lrb.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "21718",
+      "original": "There is a familiar face at the port.[lr]",
+      "traduccion": "Veo una cara conocida en el puerto.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "21719",
+      "original": "While Lancer can show up anywhere, he's actually a regular with his hobbies in the afternoon like this.[lr]",
+      "traduccion": "Lancer puede aparecer en cualquier parte, pero por las tardes suele venir aquí a entretenerse con sus aficiones.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "21720",
+      "original": "[font italic=true]Now, how should I call out to him?[font italic=false]",
+      "traduccion": "[font italic=true]Bien, ¿cómo lo saludo?[font italic=false]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "921718",
+      "original": "There is a familiar face at the port.[r]",
+      "traduccion": "Veo una cara conocida en el puerto.[r]"
+    }
+  ]
+}

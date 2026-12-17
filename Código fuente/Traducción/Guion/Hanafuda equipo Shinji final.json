@@ -1,0 +1,77 @@
+{
+  "sha256_origen": "4c5cea819e759eca57fd0c7780ecf9f6ab61d6226f7fb076b3fc3fa8e9d3626b",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6r0q81g7iev406nkismipk9pja.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42706",
+      "original": "\"You did it, Shinji. I always knew you had it in you.[wait canskip=0 time=800][l][say storage=HSINE_SHI_0020 _name=士郎] Hold me!\"",
+      "traduccion": "\"Lo lograste, Shinji. Siempre supe que podías hacerlo.[wait canskip=0 time=800][l][say storage=HSINE_SHI_0020 _name=士郎] ¡Abrázame!\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42707",
+      "original": "\"I hate to admit it, but you win.[wait canskip=0 time=800][l][say storage=HSINE_RIN_0020 _name=凛] Hold me!\"",
+      "traduccion": "\"Odio admitirlo, pero ganaste.[wait canskip=0 time=800][l][say storage=HSINE_RIN_0020 _name=凛] ¡Abrázame!\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42708",
+      "original": "\"You truly are a legendary hero, Big Brother...! I'm so happy! [wait canskip=0 time=800]Hold me!\"",
+      "traduccion": "\"¡De verdad eres un héroe legendario, hermano mayor...! ¡Qué felicidad! [wait canskip=0 time=800]¡Abrázame!\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42709",
+      "original": "\"You're the greatest mage in the world! [wait canskip=0 time=800]Hold me!\"",
+      "traduccion": "\"¡Eres el mejor mago del mundo! [wait canskip=0 time=800]¡Abrázame!\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42710",
+      "original": "\"Yes, yes. Well done, Shinji. [wait canskip=0 time=800][l][say storage=HSINE_RAD_0020 _name=ライダー]Hold me!\"",
+      "traduccion": "\"Sí, sí. Bien hecho, Shinji. [wait canskip=0 time=800][l][say storage=HSINE_RAD_0020 _name=ライダー]¡Abrázame!\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42711",
+      "original": "\"Mm, why don't you just die? [wait canskip=0 time=800][l][say storage=HSINE_IRI_0020 _name=イリヤ]Hold me!\"",
+      "traduccion": "\"Mmm, ¿por qué no te mueres de una vez? [wait canskip=0 time=800][l][say storage=HSINE_IRI_0020 _name=イリヤ]¡Abrázame!\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42712",
+      "original": "\"Oh... OOOOOOOHHHHH! [wait canskip=0 time=300]My [wait canskip=0 time=300]wish [wait canskip=0 time=300]came [wait canskip=0 time=300]true[wait canskip=0 time=300]!!!\"",
+      "traduccion": "\"Ah... ¡¡¡OOOOOOHHHHH!!! [wait canskip=0 time=300]¡Se [wait canskip=0 time=300]cumplió [wait canskip=0 time=300]mi [wait canskip=0 time=300]deseo[wait canskip=0 time=300]!\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42713",
+      "original": "\"Did you see that, Tohsaka, Emiya!? That is what it means to be a true genius!\"",
+      "traduccion": "\"¿¡Vieron eso, Tohsaka, Emiya!? ¡Así es un verdadero genio!\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42714",
+      "original": "\"If this is a dream, I never wanna wake up!\"",
+      "traduccion": "\"¡Si es un sueño, no quiero despertar jamás!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42716",
+      "original": "\"BAD END\"[rf]",
+      "traduccion": "\"FINAL MALO\"[rf]"
+    }
+  ]
+}

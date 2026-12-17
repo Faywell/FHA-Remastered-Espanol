@@ -1,0 +1,42 @@
+{
+  "sha256_origen": "e0ffb367f43d8d185d521b11d76d6041b6cca90c4bd912b78efea4940745720f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1mmfntstd1m3gtoco2f9457eqb.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41354",
+      "original": "\"L-[wvl canskip=0 time=400]let's run![wvl canskip=0 time=200][br]They do say to keep out of harm's way.\"",
+      "traduccion": "\"¡C-[wvl canskip=0 time=400]corramos![wvl canskip=0 time=200][br]Dicen que más vale evitar el peligro.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41355",
+      "original": "\"Just how lies become truth if you stick to them, any misfortune is as good as gone so long as you are able to outrun it.\"",
+      "traduccion": "\"Igual que una mentira se convierte en verdad si no cedes, la mala suerte es como si no existiera si corres lo bastante rápido para dejarla atrás.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41356",
+      "original": "\"Your form is beautiful when you keep running without looking back.\"",
+      "traduccion": "\"Es admirable cómo corres sin mirar atrás.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41357",
+      "original": "\"...I get that you're trying to cheer me up, but...[br]Does that mean it's better than standing still?\" ",
+      "traduccion": "\"...Sé que intentas animarme, pero...[br]¿Eso quiere decir que es mejor que quedarse quieta?\" "
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41358",
+      "original": "\"Y-[wvl canskip=0 time=600]yes?[wvl canskip=0 time=400][br]As expected from you, Rin.\"",
+      "traduccion": "\"¿S-[wvl canskip=0 time=600]sí?[wvl canskip=0 time=400][br]Muy propio de ti, Rin.\""
+    }
+  ]
+}

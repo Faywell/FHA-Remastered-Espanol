@@ -1,0 +1,567 @@
+{
+  "sha256_origen": "74489a46cd036effca6543be980cf9d31580a766917ed0eb60a1df7227960b74",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/228p63us5mt0ib64rlcbdj9mbg.epk",
+  "entradas": [
+    {
+      "linea": 298,
+      "columna": "text",
+      "id": "40817",
+      "original": "\"...Too bad.\"[lr]",
+      "traduccion": "\"...Qué lástima\".[lr]"
+    },
+    {
+      "linea": 299,
+      "columna": "text",
+      "id": "40818",
+      "original": "\"You like ladylike girls, don't you?\"",
+      "traduccion": "\"A ti te gustan las chicas muy femeninas, ¿no?\""
+    },
+    {
+      "linea": 300,
+      "columna": "text",
+      "id": "40819",
+      "original": "...Tohsaka's sharp remark jabs my unprotected sides.[lr]",
+      "traduccion": "...El comentario mordaz de Tohsaka me agarra con la guardia baja.[lr]"
+    },
+    {
+      "linea": 301,
+      "columna": "text",
+      "id": "40820",
+      "original": "[chgfg time=300 storage=凛パジャマ_髪下ろし02m頬(中) textoff=0]As expected of her; even if she looks weaker, Tohsaka is still Tohsaka. ",
+      "traduccion": "[chgfg time=300 storage=凛パジャマ_髪下ろし02m頬(中) textoff=0]Es de esperarse. Aunque parezca más débil, Tohsaka sigue siendo Tohsaka. "
+    },
+    {
+      "linea": 302,
+      "columna": "text",
+      "id": "40821",
+      "original": "\"You're soft when it comes to those kinds of girly girls like Sakura or Illya. [cacheimage storage=凛パジャマ_髪下ろし02h頬(中)][wvl][chgfg time=300 storage=凛パジャマ_髪下ろし02h頬(中) textoff=0]Is it your paternal instinct?\"[lr]",
+      "traduccion": "\"Te ablandas con las chicas así, como Sakura o Illya. [cacheimage storage=凛パジャマ_髪下ろし02h頬(中)][wvl][chgfg time=300 storage=凛パジャマ_髪下ろし02h頬(中) textoff=0]¿Será tu instinto paternal?\"[lr]"
+    },
+    {
+      "linea": 303,
+      "columna": "text",
+      "id": "40822",
+      "original": "\"...That's normal. But, I prefer the usual you over the you right now.\"",
+      "traduccion": "\"...Es normal. Pero me gustas más como eres siempre que como estás ahora\"."
+    },
+    {
+      "linea": 304,
+      "columna": "text",
+      "id": "40823",
+      "original": "I honestly tell her what's on my mind.[lr]",
+      "traduccion": "Le digo con sinceridad lo que pienso.[lr]"
+    },
+    {
+      "linea": 305,
+      "columna": "text",
+      "id": "40824",
+      "original": "Ladylike...but more than that, I can't be happy about someone being sick.[lr]",
+      "traduccion": "Femenina... Bueno, ante todo, no puedo alegrarme de que alguien esté enfermo.[lr]"
+    },
+    {
+      "linea": 306,
+      "columna": "text",
+      "id": "40825",
+      "original": "Even if she gets better and pushes me around, I would be happy if that was a healthy Tohsaka.",
+      "traduccion": "Aunque se recupere y empiece a darme órdenes, me alegraría de que Tohsaka volviera a estar bien."
+    },
+    {
+      "linea": 307,
+      "columna": "text",
+      "id": "40826",
+      "original": "\"Hmm, so you're satisfied with that, Emiya.\"[lr]",
+      "traduccion": "\"Mmm, así que eso te basta, Emiya\".[lr]"
+    },
+    {
+      "linea": 308,
+      "columna": "text",
+      "id": "40827",
+      "original": "Tohsaka is looking over at me with her face slightly flushed still.[lr]",
+      "traduccion": "Tohsaka me mira con la cara todavía algo sonrojada.[lr]"
+    },
+    {
+      "linea": 309,
+      "columna": "text",
+      "id": "40828",
+      "original": "I was enjoying the gentle aroma of herb tea in my mouth in the silent room.",
+      "traduccion": "En la habitación silenciosa saboreo el aroma suave de la infusión."
+    },
+    {
+      "linea": 310,
+      "columna": "text",
+      "id": "40829",
+      "original": "\"...I see, then I need to get better tomorrow and hang out with you again.\"[lr]",
+      "traduccion": "\"...Ya veo. Entonces tengo que recuperarme para mañana y volver a salir contigo\".[lr]"
+    },
+    {
+      "linea": 311,
+      "columna": "text",
+      "id": "40830",
+      "original": "\"Well, if you're fine with me.[lr]",
+      "traduccion": "\"Bueno, si te parece bien salir conmigo.[lr]"
+    },
+    {
+      "linea": 312,
+      "columna": "text",
+      "id": "40831",
+      "original": "...Don't worry me like today, though. It's bad for my heart.\"",
+      "traduccion": "...Eso sí, no me preocupes como hoy. No le hace bien a mi corazón\"."
+    },
+    {
+      "linea": 313,
+      "columna": "text",
+      "id": "40832",
+      "original": "\"Yeah, I owe you one again now...[cacheimage storage=凛パジャマ_髪下ろし02b頬(中)][wvl][chgfg time=300 storage=凛パジャマ_髪下ろし02b頬(中) textoff=0]that's not good, I have to use my favors wisely.\"",
+      "traduccion": "\"Sí, con esto ya te debo otra...[cacheimage storage=凛パジャマ_髪下ろし02b頬(中)][wvl][chgfg time=300 storage=凛パジャマ_髪下ろし02b頬(中) textoff=0]Qué mal. Tengo que administrar mejor mis favores\"."
+    },
+    {
+      "linea": 314,
+      "columna": "text",
+      "id": "40833",
+      "original": "[clfg time=300 pos=all]Time continues to pass as we both sip on our tea. This sure makes me sleepy... I feel like Tohsaka's herbs are oddly strong...",
+      "traduccion": "[clfg time=300 pos=all]El tiempo sigue pasando mientras los dos tomamos el té a sorbos. Sí que da sueño... Me parece que las hierbas de Tohsaka son extrañamente fuertes..."
+    },
+    {
+      "linea": 315,
+      "columna": "text",
+      "id": "40834",
+      "original": "\"Ahh... Emiya, thanks...a lot for today.\"[lr]",
+      "traduccion": "\"Ah... Emiya, muchas... gracias por hoy\".[lr]"
+    },
+    {
+      "linea": 316,
+      "columna": "text",
+      "id": "40835",
+      "original": "\"Don't worry. I won't force you to pay me back.[lr]",
+      "traduccion": "\"No te preocupes. No te voy a exigir que me devuelvas el favor.[lr]"
+    },
+    {
+      "linea": 317,
+      "columna": "text",
+      "id": "40836",
+      "original": "...You're gonna rest, right?\"[lr]",
+      "traduccion": "...Vas a descansar, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 318,
+      "columna": "text",
+      "id": "40837",
+      "original": "\"Yeah.\"",
+      "traduccion": "\"Sí\"."
+    },
+    {
+      "linea": 319,
+      "columna": "text",
+      "id": "40838",
+      "original": "[clfg time=300 textoff=0 rule=シャッター左から pos=all][se storage=se288.wav]I stand up and put a blanket over Tohsaka.[lr]",
+      "traduccion": "[clfg time=300 textoff=0 rule=シャッター左から pos=all][se storage=se288.wav]Me levanto y cubro a Tohsaka con una manta.[lr]"
+    },
+    {
+      "linea": 320,
+      "columna": "text",
+      "id": "40839",
+      "original": "Tohsaka's side profile looks over here.[lr]",
+      "traduccion": "Tohsaka me mira de lado.[lr]"
+    },
+    {
+      "linea": 321,
+      "columna": "text",
+      "id": "40840",
+      "original": "At a glance, I feel like Tohsaka's eyes have a downcast look.",
+      "traduccion": "Por un momento, me parece que baja la mirada con tristeza."
+    },
+    {
+      "linea": 322,
+      "columna": "text",
+      "id": "40841",
+      "original": "\"...What's wrong, Tohsaka?\"[lr]",
+      "traduccion": "\"...¿Qué pasa, Tohsaka?\"[lr]"
+    },
+    {
+      "linea": 323,
+      "columna": "text",
+      "id": "40842",
+      "original": "\"Well... I asked you to do a lot of things today, but[fadein time=400 storage=fd26 textoff=0 cleardash=1]...this is my last request.\"[wdash canskip=0]",
+      "traduccion": "\"Bueno... Hoy ya te pedí muchas cosas, pero[fadein time=400 storage=fd26 textoff=0 cleardash=1]...tengo una última petición\".[wdash canskip=0]"
+    },
+    {
+      "linea": 324,
+      "columna": "text",
+      "id": "40843",
+      "original": "My heart beats fast from her words.[lr]",
+      "traduccion": "Se me acelera el corazón al oírla.[lr]"
+    },
+    {
+      "linea": 325,
+      "columna": "text",
+      "id": "40844",
+      "original": "Tohsaka whispers, blushing on the bed.",
+      "traduccion": "Tohsaka susurra desde la cama, sonrojada."
+    },
+    {
+      "linea": 326,
+      "columna": "text",
+      "id": "40845",
+      "original": "\"...Well, I'll do anything if it's your last.\"[lr]",
+      "traduccion": "\"...Bueno, si es la última, haré lo que quieras\".[lr]"
+    },
+    {
+      "linea": 327,
+      "columna": "text",
+      "id": "40846",
+      "original": "\"Then...give me a good night kiss.\"[wsplinemove canskip=0]",
+      "traduccion": "\"Entonces... dame un beso de buenas noches\".[wsplinemove canskip=0]"
+    },
+    {
+      "linea": 328,
+      "columna": "text",
+      "id": "40847",
+      "original": "Oh, so it's that.[lr]",
+      "traduccion": "Ah, era eso.[lr]"
+    },
+    {
+      "linea": 329,
+      "columna": "text",
+      "id": "40848",
+      "original": "A good night kiss is one where you lightly kiss the cheek or forehead. I would listen to anything[line len=2]wait, me...kissing Tohsaka...?",
+      "traduccion": "Un beso de buenas noches es un beso suave en la mejilla o en la frente. Le haría caso en cualquier cosa[line len=2]espera, ¿yo... besando a Tohsaka...?"
+    },
+    {
+      "linea": 330,
+      "columna": "text",
+      "id": "40849",
+      "original": "\"Well... Are you sure?\"[lr]",
+      "traduccion": "\"Bueno... ¿Estás segura?\"[lr]"
+    },
+    {
+      "linea": 331,
+      "columna": "text",
+      "id": "40850",
+      "original": "\"I mean... I might have kissed you before, but you haven't kissed me yet.\"[lr]",
+      "traduccion": "\"Es que... Puede que yo te haya besado antes, pero tú todavía no me has besado\".[lr]"
+    },
+    {
+      "linea": 332,
+      "columna": "text",
+      "id": "40851",
+      "original": "\"...Well, that's true.\"",
+      "traduccion": "\"...Bueno, es verdad\"."
+    },
+    {
+      "linea": 333,
+      "columna": "text",
+      "id": "40852",
+      "original": "When Tohsaka kisses me, it often feels like a surprise attack or an assault. That's why me kissing her is rare... My heart is pounding so much it hurts.",
+      "traduccion": "Cuando Tohsaka me besa, suele sentirse como un ataque por sorpresa o una emboscada. Por eso casi nunca la beso yo... El corazón me late tan fuerte que me duele."
+    },
+    {
+      "linea": 334,
+      "columna": "text",
+      "id": "40853",
+      "original": "It doesn't make me more nervous than magecraft.[lr]",
+      "traduccion": "No es como si esto me pusiera más nervioso que la hechicería.[lr]"
+    },
+    {
+      "linea": 335,
+      "columna": "text",
+      "id": "40854",
+      "original": "It's not like I would die even if I messed up... Well, it's not like I'll mess up.[lr]",
+      "traduccion": "No me voy a morir aunque lo haga mal... Bueno, tampoco lo voy a hacer mal.[lr]"
+    },
+    {
+      "linea": 336,
+      "columna": "text",
+      "id": "40855",
+      "original": "But if I kiss Tohsaka, then I feel like I might die.",
+      "traduccion": "Pero siento que si beso a Tohsaka, igual me muero."
+    },
+    {
+      "linea": 337,
+      "columna": "text",
+      "id": "40856",
+      "original": "\"...Fine... Here I come.\"[lr]",
+      "traduccion": "\"...Bien... Allá voy\".[lr]"
+    },
+    {
+      "linea": 338,
+      "columna": "text",
+      "id": "40857",
+      "original": "I can't help but stiffen up.[lr]",
+      "traduccion": "No puedo evitar tensarme.[lr]"
+    },
+    {
+      "linea": 339,
+      "columna": "text",
+      "id": "40858",
+      "original": "I get weirdly nervous and can't move my body smoothly.",
+      "traduccion": "Me pongo extrañamente nervioso y no consigo moverme con soltura."
+    },
+    {
+      "linea": 340,
+      "columna": "text",
+      "id": "40859",
+      "original": "At this point, I should just close my eyes...and touch Tohsaka somewhere with my lips.[lr]",
+      "traduccion": "A estas alturas, solo debería cerrar los ojos... y rozar a Tohsaka en alguna parte con los labios.[lr]"
+    },
+    {
+      "linea": 341,
+      "columna": "text",
+      "id": "40860",
+      "original": "Even if I kiss her on the lips.",
+      "traduccion": "Aunque la bese en los labios."
+    },
+    {
+      "linea": 343,
+      "columna": "text",
+      "id": "40862",
+      "original": "I open my eyes slightly in the dark.[lr]",
+      "traduccion": "Entreabro los ojos en la oscuridad.[lr]"
+    },
+    {
+      "linea": 344,
+      "columna": "text",
+      "id": "40863",
+      "original": "I bring my lips close to Tohsaka's face, so nervous that I'm about to suffocate.",
+      "traduccion": "Acerco los labios a su rostro. Estoy tan nervioso que casi me ahogo."
+    },
+    {
+      "linea": 345,
+      "columna": "text",
+      "id": "40864",
+      "original": "\"Mm...\"[lr]",
+      "traduccion": "\"Mmm...\".[lr]"
+    },
+    {
+      "linea": 346,
+      "columna": "text",
+      "id": "40865",
+      "original": "I come into contact with soft and slightly sweaty skin.[lr]",
+      "traduccion": "Rozo su piel suave, ligeramente húmeda de sudor.[lr]"
+    },
+    {
+      "linea": 347,
+      "columna": "text",
+      "id": "40866",
+      "original": "I pull away from her right away. I won't be able to handle it if I continue kissing Tohsaka.",
+      "traduccion": "Me aparto enseguida. Si sigo besando a Tohsaka no voy a poder soportarlo."
+    },
+    {
+      "linea": 348,
+      "columna": "text",
+      "id": "40867",
+      "original": "\"...I did it, Tohsaka.\"[lr]",
+      "traduccion": "\"...Ya está, Tohsaka\".[lr]"
+    },
+    {
+      "linea": 349,
+      "columna": "text",
+      "id": "40868",
+      "original": "\"...That was a 65.\"[wm canskip=0][lr]",
+      "traduccion": "\"...Te doy un sesenta y cinco\".[wm canskip=0][lr]"
+    },
+    {
+      "linea": 350,
+      "columna": "text",
+      "id": "40869",
+      "original": "[font italic=true]What!?[font italic=false][lr]",
+      "traduccion": "[font italic=true]¿¡Qué!?[font italic=false][lr]"
+    },
+    {
+      "linea": 351,
+      "columna": "text",
+      "id": "40870",
+      "original": "Tohsaka, who lifts her face up, gives me a super strict score.",
+      "traduccion": "Tohsaka levanta la cara y me pone una nota severísima."
+    },
+    {
+      "linea": 352,
+      "columna": "text",
+      "id": "40871",
+      "original": "\"You can't have your eyes closed, I was wondering where you were going to kiss me at first.[lr]",
+      "traduccion": "\"No puedes hacerlo con los ojos cerrados. Al principio me preguntaba dónde ibas a besarme.[lr]"
+    },
+    {
+      "linea": 353,
+      "columna": "text",
+      "id": "40872",
+      "original": "And if you bring your face so close to mine like that, it'll make me anxious.\"",
+      "traduccion": "Y si acercas tanto la cara a la mía, me vas a poner nerviosa\"."
+    },
+    {
+      "linea": 354,
+      "columna": "text",
+      "id": "40873",
+      "original": "\"You're also shaking too.\"[lr]",
+      "traduccion": "\"Tú también estás temblando\".[lr]"
+    },
+    {
+      "linea": 355,
+      "columna": "text",
+      "id": "40874",
+      "original": "\"...Maybe. It was the first time.\"",
+      "traduccion": "\"...Quizá. Fue la primera vez\"."
+    },
+    {
+      "linea": 356,
+      "columna": "text",
+      "id": "40875",
+      "original": "...That meant it was the first time that I kissed her.[lr]",
+      "traduccion": "...Quería decir que fue la primera vez que la besé yo.[lr]"
+    },
+    {
+      "linea": 357,
+      "columna": "text",
+      "id": "40876",
+      "original": "I hold back my urge to rub my lips with my fingers. I feel like the taste of Tohsaka is still left on my lips.",
+      "traduccion": "Me aguanto las ganas de pasarme los dedos por los labios. Siento que todavía me queda el sabor de Tohsaka."
+    },
+    {
+      "linea": 358,
+      "columna": "text",
+      "id": "40877",
+      "original": "\"...C'mon, you're completely better now. All that worry was for nothing.\"[lr]",
+      "traduccion": "\"...Vaya, ya estás como nueva. Me preocupé por nada\".[lr]"
+    },
+    {
+      "linea": 359,
+      "columna": "text",
+      "id": "40878",
+      "original": "\"It seems like teasing you was a bit of a boost... [fadein time=400 storage=fd26b textoff=0]Good night, Emiya.[lr]",
+      "traduccion": "\"Parece que molestarte me dio un poco de energía... [fadein time=400 storage=fd26b textoff=0]Buenas noches, Emiya.[lr]"
+    },
+    {
+      "linea": 360,
+      "columna": "text",
+      "id": "40879",
+      "original": "Try aiming for a higher score next time.\"",
+      "traduccion": "La próxima vez intenta sacar una nota más alta\"."
+    },
+    {
+      "linea": 361,
+      "columna": "text",
+      "id": "40880",
+      "original": "She laughs at me while lying down.[lr]",
+      "traduccion": "Se ríe de mí mientras se acuesta.[lr]"
+    },
+    {
+      "linea": 362,
+      "columna": "text",
+      "id": "40881",
+      "original": "...Well, you know.[lr]",
+      "traduccion": "...Bueno, ya saben.[lr]"
+    },
+    {
+      "linea": 363,
+      "columna": "text",
+      "id": "40882",
+      "original": "This is why I can't beat Tohsaka.",
+      "traduccion": "Por eso no puedo ganarle a Tohsaka."
+    },
+    {
+      "linea": 364,
+      "columna": "text",
+      "id": "40883",
+      "original": "\"All right, I'll come back again after I do the dishes.\"[lr]",
+      "traduccion": "\"Bien, volveré cuando termine de lavar los platos\".[lr]"
+    },
+    {
+      "linea": 365,
+      "columna": "text",
+      "id": "40884",
+      "original": "\"I'll rest until the evening, so you can go home. You don't have to force yourself to stay.\"[lr]",
+      "traduccion": "\"Descansaré hasta la tarde, así que puedes irte a casa. No tienes que quedarte por obligación\".[lr]"
+    },
+    {
+      "linea": 366,
+      "columna": "text",
+      "id": "40885",
+      "original": "\"No. If it's inconvenient, I'll call Saber or Sakura over in the evening.\"",
+      "traduccion": "\"No. Si te resulta incómodo, por la tarde llamaré a Saber o a Sakura\"."
+    },
+    {
+      "linea": 367,
+      "columna": "text",
+      "id": "40886",
+      "original": "Tohsaka says it's fine.[lr]",
+      "traduccion": "Tohsaka dice que está bien.[lr]"
+    },
+    {
+      "linea": 368,
+      "columna": "text",
+      "id": "40887",
+      "original": "Based on her current state, there's no doubt she'll get better once she rests.[lr]",
+      "traduccion": "Por cómo está ahora, seguro que se recupera una vez que descanse.[lr]"
+    },
+    {
+      "linea": 369,
+      "columna": "text",
+      "id": "40888",
+      "original": "While Tohsaka is dozing off, I add,",
+      "traduccion": "Mientras Tohsaka se está quedando dormida, añado:"
+    },
+    {
+      "linea": 370,
+      "columna": "text",
+      "id": "40889",
+      "original": "\"...That kiss doesn't count towards who owes who.\"[lr]",
+      "traduccion": "\"...Ese beso no cuenta para ver quién le debe a quién\".[lr]"
+    },
+    {
+      "linea": 371,
+      "columna": "text",
+      "id": "40890",
+      "original": "\"It's fine, you helped me a lot today since I had sick person privileges[fadein time=400 storage=fd26d textoff=0][line len=2]Next time.\"",
+      "traduccion": "\"Está bien. Hoy me ayudaste mucho porque tenía privilegios de enferma[fadein time=400 storage=fd26d textoff=0][line len=2]La próxima vez\"."
+    },
+    {
+      "linea": 372,
+      "columna": "text",
+      "id": "40891",
+      "original": "Tohsaka's breathing goes quiet.[lr]",
+      "traduccion": "Tohsaka empieza a respirar en silencio.[lr]"
+    },
+    {
+      "linea": 373,
+      "columna": "text",
+      "id": "40892",
+      "original": "She went to sleep...or maybe she's pretending to sleep to put me at ease. I stand up, look back at Tohsaka, and head to the kitchen.",
+      "traduccion": "Se durmió... o quizá finge dormir para tranquilizarme. Me levanto, le echo una última mirada y voy a la cocina."
+    },
+    {
+      "linea": 374,
+      "columna": "text",
+      "id": "40893",
+      "original": "I ended up staying in Tohsaka's living room until the evening.[lr]",
+      "traduccion": "Al final me quedé en la sala de Tohsaka hasta el atardecer.[lr]"
+    },
+    {
+      "linea": 375,
+      "columna": "text",
+      "id": "40894",
+      "original": "I left a note saying to call me if anything happens.",
+      "traduccion": "Dejé una nota diciéndole que me llamara si le pasaba algo."
+    },
+    {
+      "linea": 376,
+      "columna": "text",
+      "id": "40895",
+      "original": "\"Good night, Tohsaka. See you tomorrow[line len=2]or even tonight.\"[lr]",
+      "traduccion": "\"Buenas noches, Tohsaka. Hasta mañana[line len=2]o hasta esta noche\".[lr]"
+    },
+    {
+      "linea": 377,
+      "columna": "text",
+      "id": "40896",
+      "original": "I say to Tohsaka and leave her house.[lr]",
+      "traduccion": "Se lo digo a Tohsaka y salgo de su casa.[lr]"
+    },
+    {
+      "linea": 378,
+      "columna": "text",
+      "id": "40897",
+      "original": "I hope next time will be a normal date without any accidents like this.",
+      "traduccion": "Espero que la próxima vez sea una cita normal, sin contratiempos como este."
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "sha256_origen": "baac408eb066c9811a06f9d6644ab44ea8dd624b952d6b198f4adcc6a21674f7",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/71l2gsndklaujft2ina4sjtj13.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "43874",
+      "original": "\"This forest sure runs deep. Is Berserker around?\"",
+      "traduccion": "\"Este bosque sí que es profundo. ¿Berserker anda cerca?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "43875",
+      "original": "\"...He's definitely close. I can sense him.\"",
+      "traduccion": "\"...Está cerca, seguro. Puedo sentirlo.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "43876",
+      "original": "\"Really? Then I guess we'll just keep heading in a straight line.\"",
+      "traduccion": "\"¿En serio? Entonces supongo que seguiremos en línea recta.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "43877",
+      "original": "\"I haven't mentioned it yet, but I'm not very confident in my sense of direction...[wvs][hffacechg chara=藤ねえ face=うーん2 layer=1 left=7 top=397 time=200][se storage=se025.wav][hfchance layer=1][hfquake layer=message1 time=800 wait=0 hmax=5 vmax=15][say storage=HSTR6_TIG_0040 _name=藤ねえ]ow!\"",
+      "traduccion": "\"No lo había dicho, pero no confío mucho en mi sentido de la orientación...[wvs][hffacechg chara=藤ねえ face=うーん2 layer=1 left=7 top=397 time=200][se storage=se025.wav][hfchance layer=1][hfquake layer=message1 time=800 wait=0 hmax=5 vmax=15][say storage=HSTR6_TIG_0040 _name=藤ねえ] ¡Ay!\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "43878",
+      "original": "\"That hurt... [l][hfwww layer=1][say storage=HSTR6_TIG_0070 _name=藤ねえ]What the heck? Who planted this tree in the middle of the path? It's obstructing traf[line len=2]\"",
+      "traduccion": "\"Eso dolió... [l][hfwww layer=1][say storage=HSTR6_TIG_0070 _name=藤ねえ]¿Qué demonios? ¿Quién plantó este árbol en medio del camino? Está obstruyendo el trán[line len=2]\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "43881",
+      "original": "\"Macho! His muscle aura is macho enough to wither all the trees within half an acre!\"",
+      "traduccion": "\"¡Qué macho! ¡El aura de sus músculos es tan varonil que marchita todos los árboles en dos mil metros cuadrados!\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "43883",
+      "original": "\"I-i-i-is this the Einzberns' loli Master I've heard so much about!?\"",
+      "traduccion": "\"¡¿E-e-e-esta es la Master loli de los Einzbern de la que tanto he oído hablar?!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "43884",
+      "original": "\"Obviously not, you moron![lr]",
+      "traduccion": "\"¡Obviamente no, idiota![lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "43885",
+      "original": "Goodness, you've still got pudding for brains even after becoming a Servant.\"",
+      "traduccion": "Dios, hasta después de convertirte en Servant sigues teniendo pudín por cerebro.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "43886",
+      "original": "\"Huh? Illya, why'd you suddenly change clothes? [l][hffeelgood layer=1][say storage=HSTR6_TIG_0130 _name=藤ねえ]What happened to your old-fashioned P.E. outfit?\"",
+      "traduccion": "\"¿Eh? Illya, ¿por qué te cambiaste de ropa de repente? [l][hffeelgood layer=1][say storage=HSTR6_TIG_0130 _name=藤ねえ]¿Qué le pasó a tu uniforme anticuado de educación física?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "43887",
+      "original": "\"Strike, [hfchance layer=0]dummy! Look carefully! I'm over here! [hfchance layer=0]She's a fake.\"",
+      "traduccion": "\"¡Fallaste, [hfchance layer=0]boba! ¡Mira bien! ¡Estoy aquí! [hfchance layer=0]Ella es falsa.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "43888",
+      "original": "\"Now, stop hiding behind Taiga and come out, you loser with nowhere to go.\"",
+      "traduccion": "\"Ahora sal de detrás de Taiga, perdedora sin un lugar adonde ir.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "43890",
+      "original": "\"Oh, Illya.[lr]",
+      "traduccion": "\"Ah, Illya.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "43891",
+      "original": "[hffeelgood layer=1]Um. What's going on? Why are there two of you?\"",
+      "traduccion": "[hffeelgood layer=1]Eh. ¿Qué pasa? ¿Por qué hay dos de ti?\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "43892",
+      "original": "\"Actually, who's that human fortress who's been standing there, stiff as a tree?\"",
+      "traduccion": "\"Y a todo esto, ¿quién es esa fortaleza humana que lleva ahí parada, tiesa como un árbol?\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "43894",
+      "original": "\"Urgh. I can tell he's on a whole different level from anyone else we've faced.\"",
+      "traduccion": "\"Uf. Se nota que está a otro nivel que cualquiera a quien hayamos enfrentado.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "43895",
+      "original": "\"Are you telling me we pulled the guy who doesn't have a sprite in the original game?\"",
+      "traduccion": "\"¿Me estás diciendo que nos tocó el tipo que no tiene sprite en el juego original?\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "43896",
+      "original": "\"That's right. I'm the real Illyasviel von Einzbern.\"",
+      "traduccion": "\"Así es. Soy la verdadera Illyasviel von Einzbern.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "43898",
+      "original": "\"And this is my Servant, Berserker.\"",
+      "traduccion": "\"Y este es mi Servant, Berserker.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "43899",
+      "original": "\"Unlike a certain duo just coasting on their popularity, [l][hfchance layer=0][say storage=HSTR6_IRI_0110 _name=イリヤ]we're the actual strongest team.\"",
+      "traduccion": "\"A diferencia de cierto dúo que vive de su popularidad, [l][hfchance layer=0][say storage=HSTR6_IRI_0110 _name=イリヤ]nosotros sí somos el equipo más fuerte.\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "43900",
+      "original": "\"The real Illya? So...from the way this is going[fadebgm time=200 volume=40][seloop storage=se253 nowait=true][line len=3][wvl canskip=0 time=3300][nolr]",
+      "traduccion": "\"¿La verdadera Illya? Entonces... por cómo va esto[fadebgm time=200 volume=40][seloop storage=se253 nowait=true][line len=3][wvl canskip=0 time=3300][nolr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "43901",
+      "original": "Are you one of those identical twin characters that are so popular lately?\"",
+      "traduccion": "¿Eres uno de esos personajes de gemelas idénticas que están tan de moda?\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "43902",
+      "original": "\"...That was weak, even for you, Taiga.\"",
+      "traduccion": "\"...Muy flojo, hasta para ti, Taiga.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "43903",
+      "original": "\"It is what it is. If my imposter can become a Servant, then no wonder she'd get a bottom-barrel Servant.\"",
+      "traduccion": "\"Las cosas son como son. Si mi impostora puede convertirse en Servant, no me sorprende que le toque una Servant de lo más bajo.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "43904",
+      "original": "\"Hmm, was making silly comebacks one of my Servant skills?\"",
+      "traduccion": "\"Mmm, ¿responder con tonterías era una de mis habilidades de Servant?\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "43905",
+      "original": "\"Anyway, who cares?[l][hfchance layer=1][say storage=HSTR6_TIG_0240 _name=藤ねえ] Okay, so you're the more serious business version of Illya!\"[hffacechg chara=イリヤ face=楽 layer=0 time=200]",
+      "traduccion": "\"En fin, ¿a quién le importa?[l][hfchance layer=1][say storage=HSTR6_TIG_0240 _name=藤ねえ] Bien, ¡tú eres la versión de Illya que se toma todo más en serio!\"[hffacechg chara=イリヤ face=楽 layer=0 time=200]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "43906",
+      "original": "\"What do you mean my Illya is an imposter? Is she someone disguised as Illya?\"",
+      "traduccion": "\"¿Cómo que mi Illya es una impostora? ¿Hay alguien disfrazado de Illya?\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "43907",
+      "original": "\"It's not a disguise. I'm the real Illya. I just...came from a different environment, I guess...\"",
+      "traduccion": "\"No estoy disfrazada. Soy la verdadera Illya. Solo que... vengo de otras circunstancias, supongo...\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "43908",
+      "original": "\"She's saying that she got summoned from another world, Taiga. Unlike Heroic Spirits who have transcended timelines, she's an outsider from a completely different world.\"",
+      "traduccion": "\"Dice que la invocaron desde otro mundo, Taiga. Los Heroic Spirits han trascendido sus líneas temporales. Ella es una intrusa de un mundo completamente distinto.\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "43909",
+      "original": "\"Isn't that right, imposter? I'd be the fake if I traveled to your world, but you're in mine.\"",
+      "traduccion": "\"¿No es así, impostora? Si yo fuera a tu mundo, la falsa sería yo. Pero tú estás en el mío.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "43910",
+      "original": "\"Sorry, but you were chased out of your own world and don't belong here. Just disappear like the fake you are.\"",
+      "traduccion": "\"Perdona, pero te echaron de tu propio mundo y aquí no perteneces. Desaparece como la impostora que eres.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "43911",
+      "original": "\"Wait, what!? Hold on, Illya is Illya but she's gonna kill Illya?\"",
+      "traduccion": "\"¡¿Qué?! Un momento. Illya es Illya, ¿pero va a matar a Illya?\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "43912",
+      "original": "\"...That's right. If this world has two Illyas, it'll eventually split in two.\"",
+      "traduccion": "\"...Así es. Si en este mundo hay dos Illyas, tarde o temprano se partirá en dos.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "43913",
+      "original": "\"You know as well as I do what's more important if a version of oneself from another universe shows up.\"",
+      "traduccion": "\"Tú sabes tan bien como yo qué debe tener prioridad si aparece una versión tuya de otro universo.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "43914",
+      "original": "\"...You'd prioritize yourself, first.[lr]",
+      "traduccion": "\"...Te darías prioridad a ti misma.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "43915",
+      "original": "In order for me to keep being me, I wouldn't tolerate the presence of any other selves...\"",
+      "traduccion": "Para seguir siendo yo, no toleraría la presencia de ningún otro yo...\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "43916",
+      "original": "\"Yeah. The Illya of this world has no choice but to kill an intruder like me..\"",
+      "traduccion": "\"Sí. A la Illya de este mundo no le queda otra que matar a una intrusa como yo.\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "43917",
+      "original": "\"...I'm glad to hear that. [l][hffacechg chara=イリヤ face=楽 layer=0 time=200][say storage=HSTR6_IRI_0210 _name=イリヤ]Even in another world, it sounds like I'm still someone who respects logic.\"",
+      "traduccion": "\"...Me alegra oírlo. [l][hffacechg chara=イリヤ face=楽 layer=0 time=200][say storage=HSTR6_IRI_0210 _name=イリヤ]Hasta en otro mundo parece que sigo siendo alguien que respeta la lógica.\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "43918",
+      "original": "\"I won't ask what you've experienced or how you left your world.\"",
+      "traduccion": "\"No te preguntaré qué has vivido ni cómo saliste de tu mundo.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "43919",
+      "original": "\"But to protect this reality, you need to disappear, Illyasviel.\"",
+      "traduccion": "\"Pero, para proteger esta realidad, tienes que desaparecer, Illyasviel.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "43920",
+      "original": "\"...(sigh) I thought I could keep up the facade, but it turned out I'm a Master in this world, too.\"",
+      "traduccion": "\"...(Suspira). Creí que podría mantener la fachada, pero resultó que también soy una Master en este mundo.\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "43921",
+      "original": "\"Sorry, Taiga. This is the end of the line for me. Give up on the Grail.\"",
+      "traduccion": "\"Perdona, Taiga. Aquí termina mi camino. Renuncia al Grail.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "43922",
+      "original": "\"...All right. Do it, Berserker.\"",
+      "traduccion": "\"...Muy bien. Hazlo, Berserker.\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "43924",
+      "original": "\"T-[l][hfchance layer=1][say storage=HSTR6_BIR_0100 _name=ブルマイリヤ]Taiga!?\"[nolr][p]",
+      "traduccion": "\"¡¿T-[l][hfchance layer=1][say storage=HSTR6_BIR_0100 _name=ブルマイリヤ]Taiga?!\"[nolr][p]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "43925",
+      "original": "\"Hmm. Doesn't that sound off to you? [l][hffacechg chara=藤ねえ face=うーん2 layer=1 time=200][say storage=HSTR6_TIG_0290 _name=藤ねえ]Even if Illya kills you, it's only supposed to happen once we lose.\"",
+      "traduccion": "\"Mmm. ¿No te suena raro? [l][hffacechg chara=藤ねえ face=うーん2 layer=1 time=200][say storage=HSTR6_TIG_0290 _name=藤ねえ]Aunque Illya vaya a matarte, se supone que eso solo pasará cuando perdamos.\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "43926",
+      "original": "\"This contest isn't over yet.\"[nolr][p]",
+      "traduccion": "\"Este duelo aún no ha terminado.\"[nolr][p]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "43927",
+      "original": "\"B-[wait canskip=0 time=200][wvs][hfangry layer=0][say storage=HSTR6_IRI_0270 _name=イリヤ]but I've been saying this whole time that your Illya is fake!\"",
+      "traduccion": "\"¡P-[wait canskip=0 time=200][wvs][hfangry layer=0][say storage=HSTR6_IRI_0270 _name=イリヤ]pero llevo todo este rato diciendo que tu Illya es falsa!\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "43928",
+      "original": "\"She won't be able to stay long no matter what happens, and she isn't the Illya you know!\"",
+      "traduccion": "\"¡Pase lo que pase, no podrá quedarse mucho tiempo y no es la Illya que conoces!\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "43929",
+      "original": "[hfchance layer=0]\"Or are you okay with serving a fake Master?\"",
+      "traduccion": "[hfchance layer=0]\"¿O te parece bien servir a una Master falsa?\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "43931",
+      "original": "\"I'm not okay with it! I'm not interested in knock-offs!\"",
+      "traduccion": "\"¡No me parece bien! ¡No me interesan las imitaciones!\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "43933",
+      "original": "\"Right? So settle down and[line len=2]\"",
+      "traduccion": "\"¿Verdad? Entonces cálmate y[line len=2]\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "43934",
+      "original": "\"But that's not the issue here! [l][hfchance layer=0][say storage=HSTR6_TIG_0340 _name=藤ねえ]To be honest, I don't care who's real or fake!\"",
+      "traduccion": "\"¡Pero ese no es el problema! [l][hfchance layer=0][say storage=HSTR6_TIG_0340 _name=藤ねえ]¡La verdad, me da igual quién sea real o falsa!\""
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "43935",
+      "original": "[hffacechg chara=藤ねえ face=まったく layer=0 time=200]\"To begin with, you've just been spouting a bunch of stuff at me I barely understand!\"",
+      "traduccion": "[hffacechg chara=藤ねえ face=まったく layer=0 time=200]\"¡Para empezar, llevas un buen rato soltándome cosas que apenas entiendo!\""
+    }
+  ]
+}

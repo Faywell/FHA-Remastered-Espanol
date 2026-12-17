@@ -1,0 +1,399 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 3887,
+      "columna": "string",
+      "id": "321745",
+      "original": "You've got me chomping at the bit.",
+      "traduccion": "Me tienes con unas ganas tremendas de seguir."
+    },
+    {
+      "linea": 3888,
+      "columna": "string",
+      "id": "321746",
+      "original": "Let's keep going, then.",
+      "traduccion": "Sigamos, pues."
+    },
+    {
+      "linea": 3889,
+      "columna": "string",
+      "id": "321747",
+      "original": "Tsk. Now you've gone and done it.",
+      "traduccion": "Bah. Ahora sí que te la ganaste."
+    },
+    {
+      "linea": 3890,
+      "columna": "string",
+      "id": "321748",
+      "original": "Pretty cagey of you!",
+      "traduccion": "¡Qué astuto de tu parte!"
+    },
+    {
+      "linea": 3891,
+      "columna": "string",
+      "id": "321749",
+      "original": "Damn, you're taking that one?",
+      "traduccion": "Rayos, ¿te llevas esa?"
+    },
+    {
+      "linea": 3892,
+      "columna": "string",
+      "id": "321750",
+      "original": "Never asked you to do that!",
+      "traduccion": "¡Nunca te pedí que hicieras eso!"
+    },
+    {
+      "linea": 3893,
+      "columna": "string",
+      "id": "321751",
+      "original": "You'd steal my prey!?",
+      "traduccion": "¡¿Te atreves a robarme mi presa?!"
+    },
+    {
+      "linea": 3894,
+      "columna": "string",
+      "id": "321752",
+      "original": "All right, then let's GO!",
+      "traduccion": "¡Bien, pues VAMOS!"
+    },
+    {
+      "linea": 3895,
+      "columna": "string",
+      "id": "321753",
+      "original": "I'll take that!",
+      "traduccion": "¡Me llevo eso!"
+    },
+    {
+      "linea": 3896,
+      "columna": "string",
+      "id": "321754",
+      "original": "Ugh. Bugger this.",
+      "traduccion": "Uf. Al diablo con esto."
+    },
+    {
+      "linea": 3897,
+      "columna": "string",
+      "id": "321755",
+      "original": "Tsk. It was over there?",
+      "traduccion": "Bah. ¿Estaba ahí?"
+    },
+    {
+      "linea": 3898,
+      "columna": "string",
+      "id": "321756",
+      "original": "This ain't over, you know.",
+      "traduccion": "Esto todavía no se acaba, ¿sabes?"
+    },
+    {
+      "linea": 3899,
+      "columna": "string",
+      "id": "321757",
+      "original": "Well, aren't you feeling just grand!",
+      "traduccion": "¡Vaya, qué bien te sientes!"
+    },
+    {
+      "linea": 3900,
+      "columna": "string",
+      "id": "321758",
+      "original": "Gotta keep things interesting.",
+      "traduccion": "Hay que mantener las cosas interesantes."
+    },
+    {
+      "linea": 3901,
+      "columna": "string",
+      "id": "321759",
+      "original": "Shite. This ain't over.",
+      "traduccion": "Mierda. Esto no se ha acabado."
+    },
+    {
+      "linea": 3902,
+      "columna": "string",
+      "id": "321760",
+      "original": "You've gotta be kidding me!",
+      "traduccion": "¡Estarás bromeando!"
+    },
+    {
+      "linea": 3903,
+      "columna": "string",
+      "id": "321761",
+      "original": "Gah, this just isn't my day.",
+      "traduccion": "Bah, hoy no es mi día."
+    },
+    {
+      "linea": 3904,
+      "columna": "string",
+      "id": "321762",
+      "original": "Heh, fine.",
+      "traduccion": "Je, está bien."
+    },
+    {
+      "linea": 3905,
+      "columna": "string",
+      "id": "321763",
+      "original": "You're not going to give up yet, are you!?",
+      "traduccion": "¡¿No te vas a rendir todavía, verdad?!"
+    },
+    {
+      "linea": 3906,
+      "columna": "string",
+      "id": "321764",
+      "original": "Heh, don't hold a grudge even after you die!",
+      "traduccion": "Je, ¡no me guardes rencor ni después de muerto!"
+    },
+    {
+      "linea": 3907,
+      "columna": "string",
+      "id": "321765",
+      "original": "Taste my spear!",
+      "traduccion": "¡Prueba mi lanza!"
+    },
+    {
+      "linea": 3908,
+      "columna": "string",
+      "id": "321766",
+      "original": "Why are you giving me orders!?",
+      "traduccion": "¡¿Por qué me das órdenes?!"
+    },
+    {
+      "linea": 3909,
+      "columna": "string",
+      "id": "321767",
+      "original": "Hurry up!",
+      "traduccion": "¡Date prisa!"
+    },
+    {
+      "linea": 3910,
+      "columna": "string",
+      "id": "321768",
+      "original": "I'm bored. Time to have myself a pint.",
+      "traduccion": "Me aburro. Es hora de tomarme una cerveza."
+    },
+    {
+      "linea": 3911,
+      "columna": "string",
+      "id": "321769",
+      "original": "Don't blame me for whatever happens.",
+      "traduccion": "No me culpes por lo que pase."
+    },
+    {
+      "linea": 3912,
+      "columna": "string",
+      "id": "321770",
+      "original": "What's going through that head of yours?",
+      "traduccion": "¿Qué te pasa por esa cabeza?"
+    },
+    {
+      "linea": 3913,
+      "columna": "string",
+      "id": "321771",
+      "original": "Okay, easy.",
+      "traduccion": "Bien, con calma."
+    },
+    {
+      "linea": 3914,
+      "columna": "string",
+      "id": "321772",
+      "original": "I'd better quit while I'm ahead.",
+      "traduccion": "Será mejor que me retire ahora que voy ganando."
+    },
+    {
+      "linea": 3915,
+      "columna": "string",
+      "id": "321773",
+      "original": "Okay, get ready for this!",
+      "traduccion": "¡Bien, prepárate para esto!"
+    },
+    {
+      "linea": 3916,
+      "columna": "string",
+      "id": "321774",
+      "original": "Hmph!",
+      "traduccion": "¡Hum!"
+    },
+    {
+      "linea": 3917,
+      "columna": "string",
+      "id": "321775",
+      "original": "...Not bad.",
+      "traduccion": "...Nada mal."
+    },
+    {
+      "linea": 3918,
+      "columna": "string",
+      "id": "321776",
+      "original": "Ah. You'd better watch out!",
+      "traduccion": "Ah. ¡Más vale que tengas cuidado!"
+    },
+    {
+      "linea": 3919,
+      "columna": "string",
+      "id": "321777",
+      "original": "I won't lose a fight.",
+      "traduccion": "No perderé una pelea."
+    },
+    {
+      "linea": 3920,
+      "columna": "string",
+      "id": "321778",
+      "original": "Huh, you really want to do this.",
+      "traduccion": "Vaya, de verdad quieres hacerlo."
+    },
+    {
+      "linea": 3921,
+      "columna": "string",
+      "id": "321779",
+      "original": "That ended sooner than I thought.",
+      "traduccion": "Terminó antes de lo que esperaba."
+    },
+    {
+      "linea": 3922,
+      "columna": "string",
+      "id": "321780",
+      "original": "And that's the end.",
+      "traduccion": "Y se acabó."
+    },
+    {
+      "linea": 3923,
+      "columna": "string",
+      "id": "321781",
+      "original": "I'm going to put them together.",
+      "traduccion": "Voy a juntarlas."
+    },
+    {
+      "linea": 3924,
+      "columna": "string",
+      "id": "321782",
+      "original": "Luck is a part of skill.",
+      "traduccion": "La suerte también es parte de la habilidad."
+    },
+    {
+      "linea": 3925,
+      "columna": "string",
+      "id": "321783",
+      "original": "I'll take that.",
+      "traduccion": "Me llevo esa."
+    },
+    {
+      "linea": 3926,
+      "columna": "string",
+      "id": "321784",
+      "original": "One card for me![humming]",
+      "traduccion": "¡Una carta para mí![humming]"
+    },
+    {
+      "linea": 3927,
+      "columna": "string",
+      "id": "321785",
+      "original": "This is going well![humming]",
+      "traduccion": "¡Esto va bien![humming]"
+    },
+    {
+      "linea": 3928,
+      "columna": "string",
+      "id": "321786",
+      "original": "Well, taking it doesn't mean you'll win.",
+      "traduccion": "Bueno, quedarte con ella no te garantiza la victoria."
+    },
+    {
+      "linea": 3929,
+      "columna": "string",
+      "id": "321787",
+      "original": "Oh, crap...",
+      "traduccion": "Ay, rayos..."
+    },
+    {
+      "linea": 3930,
+      "columna": "string",
+      "id": "321788",
+      "original": "Ugh, I'm so annoyed!",
+      "traduccion": "¡Uf, qué rabia!"
+    },
+    {
+      "linea": 3931,
+      "columna": "string",
+      "id": "321789",
+      "original": "Teehee![whitestar] Oopsie!",
+      "traduccion": "¡Ji, ji![whitestar] ¡Uy!"
+    },
+    {
+      "linea": 3932,
+      "columna": "string",
+      "id": "321790",
+      "original": "Ah, that's no good.",
+      "traduccion": "Ah, eso no está bien."
+    },
+    {
+      "linea": 3933,
+      "columna": "string",
+      "id": "321791",
+      "original": "...How humiliating.",
+      "traduccion": "...Qué humillación."
+    },
+    {
+      "linea": 3934,
+      "columna": "string",
+      "id": "321792",
+      "original": "...Okay, on to the next one?",
+      "traduccion": "...Bueno, ¿vamos a la siguiente?"
+    },
+    {
+      "linea": 3935,
+      "columna": "string",
+      "id": "321793",
+      "original": "Oh?",
+      "traduccion": "¿Ah?"
+    },
+    {
+      "linea": 3936,
+      "columna": "string",
+      "id": "321794",
+      "original": "Early bird gets the worm, in this case.",
+      "traduccion": "Esta vez sí que al que madruga Dios lo ayuda."
+    },
+    {
+      "linea": 3937,
+      "columna": "string",
+      "id": "321795",
+      "original": "I'll take what I can.",
+      "traduccion": "Me quedaré con lo que pueda."
+    },
+    {
+      "linea": 3938,
+      "columna": "string",
+      "id": "321796",
+      "original": "...Need to give thanks where it's due.",
+      "traduccion": "...Hay que dar las gracias cuando corresponde."
+    },
+    {
+      "linea": 3939,
+      "columna": "string",
+      "id": "321797",
+      "original": "Huh... So that's what you're doing.",
+      "traduccion": "Mmm... Así que eso estás haciendo."
+    },
+    {
+      "linea": 3940,
+      "columna": "string",
+      "id": "321798",
+      "original": "Uh oh.",
+      "traduccion": "Uy."
+    },
+    {
+      "linea": 3941,
+      "columna": "string",
+      "id": "321799",
+      "original": "Huh, you're taking that?",
+      "traduccion": "Vaya, ¿te llevas esa?"
+    },
+    {
+      "linea": 3942,
+      "columna": "string",
+      "id": "321800",
+      "original": "N-now hold it!",
+      "traduccion": "¡U-un momento!"
+    }
+  ]
+}

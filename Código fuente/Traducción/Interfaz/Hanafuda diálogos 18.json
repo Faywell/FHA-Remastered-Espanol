@@ -1,0 +1,497 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5939,
+      "columna": "string",
+      "id": "325454",
+      "original": "まだまだ",
+      "traduccion": "Aún queda más."
+    },
+    {
+      "linea": 5940,
+      "columna": "string",
+      "id": "325455",
+      "original": "余は楽しい！",
+      "traduccion": "¡Yo me estoy divirtiendo!"
+    },
+    {
+      "linea": 5941,
+      "columna": "string",
+      "id": "325457",
+      "original": "ぐぬぬ……",
+      "traduccion": "Grr..."
+    },
+    {
+      "linea": 5942,
+      "columna": "string",
+      "id": "325458",
+      "original": "あいたたたたたた！",
+      "traduccion": "¡Ay, ay, ay, ay, ay!"
+    },
+    {
+      "linea": 5943,
+      "columna": "string",
+      "id": "325459",
+      "original": "簡単ね",
+      "traduccion": "Qué fácil."
+    },
+    {
+      "linea": 5944,
+      "columna": "string",
+      "id": "325460",
+      "original": "くっ",
+      "traduccion": "Tsk."
+    },
+    {
+      "linea": 5945,
+      "columna": "string",
+      "id": "325500",
+      "original": "では、はじめましょう",
+      "traduccion": "Bien, empecemos."
+    },
+    {
+      "linea": 5946,
+      "columna": "string",
+      "id": "325501",
+      "original": "恨みっこなしという事で",
+      "traduccion": "Sin rencores, ¿de acuerdo?"
+    },
+    {
+      "linea": 5947,
+      "columna": "string",
+      "id": "325502",
+      "original": "ま、気長にな",
+      "traduccion": "Bueno, con paciencia."
+    },
+    {
+      "linea": 5948,
+      "columna": "string",
+      "id": "325503",
+      "original": "天の恵みに",
+      "traduccion": "Por la gracia del cielo."
+    },
+    {
+      "linea": 5949,
+      "columna": "string",
+      "id": "325504",
+      "original": "準備完了です",
+      "traduccion": "Todo listo."
+    },
+    {
+      "linea": 5950,
+      "columna": "string",
+      "id": "325505",
+      "original": "さて、どうしたもんかね",
+      "traduccion": "Bueno, ¿qué hacemos ahora?"
+    },
+    {
+      "linea": 5951,
+      "columna": "string",
+      "id": "325506",
+      "original": "まとめておきなさい、ランサー",
+      "traduccion": "Júntalas, Lancer."
+    },
+    {
+      "linea": 5952,
+      "columna": "string",
+      "id": "325507",
+      "original": "ハイハイ、仰せの通りね",
+      "traduccion": "Sí, sí, como ordenes."
+    },
+    {
+      "linea": 5953,
+      "columna": "string",
+      "id": "325508",
+      "original": "アーチャー",
+      "traduccion": "Archer."
+    },
+    {
+      "linea": 5954,
+      "columna": "string",
+      "id": "325509",
+      "original": "はいはい、まとめますよー♪",
+      "traduccion": "Sí, sí, ya las junto♪"
+    },
+    {
+      "linea": 5955,
+      "columna": "string",
+      "id": "325510",
+      "original": "………………",
+      "traduccion": "..."
+    },
+    {
+      "linea": 5956,
+      "columna": "string",
+      "id": "325511",
+      "original": "あ、増えました",
+      "traduccion": "Ah, hay más."
+    },
+    {
+      "linea": 5957,
+      "columna": "string",
+      "id": "325512",
+      "original": "行きがけの駄賃、もらっとくぜ",
+      "traduccion": "De paso, me llevo la propina."
+    },
+    {
+      "linea": 5958,
+      "columna": "string",
+      "id": "325513",
+      "original": "ごめんなさい、いただきます",
+      "traduccion": "Con permiso, me la llevo."
+    },
+    {
+      "linea": 5959,
+      "columna": "string",
+      "id": "325514",
+      "original": "よっと",
+      "traduccion": "Listo."
+    },
+    {
+      "linea": 5960,
+      "columna": "string",
+      "id": "325515",
+      "original": "ほっと",
+      "traduccion": "Eso es."
+    },
+    {
+      "linea": 5961,
+      "columna": "string",
+      "id": "325516",
+      "original": "……ツモ",
+      "traduccion": "...Tsumo."
+    },
+    {
+      "linea": 5962,
+      "columna": "string",
+      "id": "325517",
+      "original": "………………",
+      "traduccion": "..."
+    },
+    {
+      "linea": 5963,
+      "columna": "string",
+      "id": "325518",
+      "original": "チ、外したか",
+      "traduccion": "Tsk, ¿fallé?"
+    },
+    {
+      "linea": 5964,
+      "columna": "string",
+      "id": "325519",
+      "original": "ちょっと悲しいです",
+      "traduccion": "Me entristece un poquito."
+    },
+    {
+      "linea": 5965,
+      "columna": "string",
+      "id": "325520",
+      "original": "この体たらく、誰のせいかしらね？",
+      "traduccion": "¿De quién será la culpa de que estemos jugando tan mal?"
+    },
+    {
+      "linea": 5966,
+      "columna": "string",
+      "id": "325521",
+      "original": "はい、間違いなくランサーさんです",
+      "traduccion": "Sí, sin duda es culpa de Lancer-san."
+    },
+    {
+      "linea": 5967,
+      "columna": "string",
+      "id": "325522",
+      "original": "………………",
+      "traduccion": "..."
+    },
+    {
+      "linea": 5968,
+      "columna": "string",
+      "id": "325523",
+      "original": "ふふ、いっそ気持ちがいいわ",
+      "traduccion": "Je, je, hasta da gusto."
+    },
+    {
+      "linea": 5969,
+      "columna": "string",
+      "id": "325524",
+      "original": "……困ったものね、うちの狗にも",
+      "traduccion": "...Qué voy a hacer con este perro nuestro."
+    },
+    {
+      "linea": 5970,
+      "columna": "string",
+      "id": "325525",
+      "original": "そんな風に言っちゃ悪いですよー",
+      "traduccion": "Ay, no deberías hablarle así."
+    },
+    {
+      "linea": 5971,
+      "columna": "string",
+      "id": "325526",
+      "original": "いや、お前も含まれてるだろ",
+      "traduccion": "También está hablando de ti, ¿sabes?"
+    },
+    {
+      "linea": 5972,
+      "columna": "string",
+      "id": "325527",
+      "original": "ちっ、勝負所を間違えちまったか",
+      "traduccion": "Tsk, parece que elegí el momento equivocado."
+    },
+    {
+      "linea": 5973,
+      "columna": "string",
+      "id": "325528",
+      "original": "欲張りは嫌われますよ",
+      "traduccion": "A nadie le gustan los codiciosos."
+    },
+    {
+      "linea": 5974,
+      "columna": "string",
+      "id": "325529",
+      "original": "こんな恥をかくなんて……",
+      "traduccion": "Tener que pasar semejante vergüenza..."
+    },
+    {
+      "linea": 5975,
+      "columna": "string",
+      "id": "325530",
+      "original": "二人とも、教会裏にいらっしゃい？",
+      "traduccion": "¿Pueden venir los dos detrás de la iglesia?"
+    },
+    {
+      "linea": 5976,
+      "columna": "string",
+      "id": "325531",
+      "original": "…………",
+      "traduccion": "..."
+    },
+    {
+      "linea": 5977,
+      "columna": "string",
+      "id": "325532",
+      "original": "…………",
+      "traduccion": "..."
+    },
+    {
+      "linea": 5978,
+      "columna": "string",
+      "id": "325533",
+      "original": "あら、これは",
+      "traduccion": "Vaya, esto es..."
+    },
+    {
+      "linea": 5979,
+      "columna": "string",
+      "id": "325534",
+      "original": "うん、こんなもんでしょう",
+      "traduccion": "Sí, con esto basta."
+    },
+    {
+      "linea": 5980,
+      "columna": "string",
+      "id": "325535",
+      "original": "珍しい事もあるのですね",
+      "traduccion": "Así que también pasan cosas raras."
+    },
+    {
+      "linea": 5981,
+      "columna": "string",
+      "id": "325536",
+      "original": "では、おしまいにしましょうか",
+      "traduccion": "Bien, ¿ponemos fin a esto?"
+    },
+    {
+      "linea": 5982,
+      "columna": "string",
+      "id": "325537",
+      "original": "悪いな、隙だらけだ",
+      "traduccion": "Perdón, dejaste aberturas por todas partes."
+    },
+    {
+      "linea": 5983,
+      "columna": "string",
+      "id": "325538",
+      "original": "油断してるからですよ～♪",
+      "traduccion": "Es por bajar la guardia~♪"
+    },
+    {
+      "linea": 5984,
+      "columna": "string",
+      "id": "325539",
+      "original": "……ドラ……",
+      "traduccion": "...Dora..."
+    },
+    {
+      "linea": 5985,
+      "columna": "string",
+      "id": "325540",
+      "original": "……取られましたか……",
+      "traduccion": "...Así que se la llevaron..."
+    },
+    {
+      "linea": 5986,
+      "columna": "string",
+      "id": "325541",
+      "original": "ち、遅れたか",
+      "traduccion": "Tsk, llegué tarde."
+    },
+    {
+      "linea": 5987,
+      "columna": "string",
+      "id": "325542",
+      "original": "……まあ、いいですけど。",
+      "traduccion": "...Bueno, está bien."
+    },
+    {
+      "linea": 5988,
+      "columna": "string",
+      "id": "325543",
+      "original": "なんて手クセの悪い……",
+      "traduccion": "Qué manos tan largas..."
+    },
+    {
+      "linea": 5989,
+      "columna": "string",
+      "id": "325544",
+      "original": "お、やるねぇ",
+      "traduccion": "Oh, sabes jugar."
+    },
+    {
+      "linea": 5990,
+      "columna": "string",
+      "id": "325545",
+      "original": "あ……とられちゃった",
+      "traduccion": "Ah... Se la llevaron."
+    },
+    {
+      "linea": 5991,
+      "columna": "string",
+      "id": "325546",
+      "original": "貴方、死んでみる？",
+      "traduccion": "¿Quieres probar a morirte?"
+    },
+    {
+      "linea": 5992,
+      "columna": "string",
+      "id": "325547",
+      "original": "と、そりゃマズいな",
+      "traduccion": "E-eso no pinta bien."
+    },
+    {
+      "linea": 5993,
+      "columna": "string",
+      "id": "325548",
+      "original": "そういう事する人、嫌いです",
+      "traduccion": "No me cae bien la gente que hace esas cosas."
+    },
+    {
+      "linea": 5994,
+      "columna": "string",
+      "id": "325549",
+      "original": "主の思し召しです",
+      "traduccion": "Es la voluntad del Señor."
+    },
+    {
+      "linea": 5995,
+      "columna": "string",
+      "id": "325550",
+      "original": "……ぬるいな。",
+      "traduccion": "...Qué flojo."
+    },
+    {
+      "linea": 5996,
+      "columna": "string",
+      "id": "325551",
+      "original": "それ、いただきですよー♪",
+      "traduccion": "Me la quedo♪"
+    },
+    {
+      "linea": 5997,
+      "columna": "string",
+      "id": "325552",
+      "original": "いい酒だったのにねぇ",
+      "traduccion": "Era un buen sake..."
+    },
+    {
+      "linea": 5998,
+      "columna": "string",
+      "id": "325553",
+      "original": "せっかくのワインが……！",
+      "traduccion": "Y eso que era un vino tan bueno... ¡Ah!"
+    },
+    {
+      "linea": 5999,
+      "columna": "string",
+      "id": "325554",
+      "original": "……ほっ、助かったぁ……",
+      "traduccion": "...Uf, qué alivio..."
+    },
+    {
+      "linea": 6000,
+      "columna": "string",
+      "id": "325555",
+      "original": "我慢強いんですね",
+      "traduccion": "Qué resistencia tienes."
+    },
+    {
+      "linea": 6001,
+      "columna": "string",
+      "id": "325556",
+      "original": "そっちの持ち札かよ",
+      "traduccion": "Así que la tenías tú."
+    },
+    {
+      "linea": 6002,
+      "columna": "string",
+      "id": "325557",
+      "original": "お持ちですか？",
+      "traduccion": "¿La tienes?"
+    },
+    {
+      "linea": 6003,
+      "columna": "string",
+      "id": "325558",
+      "original": "日々の糧に、感謝を",
+      "traduccion": "Gracias por el pan de cada día."
+    },
+    {
+      "linea": 6004,
+      "columna": "string",
+      "id": "325559",
+      "original": "よい労働を",
+      "traduccion": "Que tengas una buena jornada de trabajo."
+    },
+    {
+      "linea": 6005,
+      "columna": "string",
+      "id": "325560",
+      "original": "イッポン、ってところかね？",
+      "traduccion": "¿Podríamos llamarlo Ippon?"
+    },
+    {
+      "linea": 6006,
+      "columna": "string",
+      "id": "325561",
+      "original": "じゃ、次いきましょう",
+      "traduccion": "Bueno, vamos a la siguiente."
+    },
+    {
+      "linea": 6007,
+      "columna": "string",
+      "id": "325562",
+      "original": "主よ、彼らの慢心をお許しください",
+      "traduccion": "Señor, perdona su arrogancia."
+    },
+    {
+      "linea": 6008,
+      "columna": "string",
+      "id": "325563",
+      "original": "おう、じゃんじゃん来い！",
+      "traduccion": "¡Sí, vengan todos!"
+    }
+  ]
+}

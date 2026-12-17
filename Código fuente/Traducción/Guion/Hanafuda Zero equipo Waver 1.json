@@ -1,0 +1,210 @@
+{
+  "sha256_origen": "56b26b636dce52cc32c75e6b8b4c5109126e41d5595385ea37bba56756732749",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5uj9plba38rpg579vns9161k0c.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44950",
+      "original": "\"WHAAAT!?\"",
+      "traduccion": "\"¿¡QUÉÉÉÉ!?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44951",
+      "original": "\"Whoa! W-what's going on!? Are we under attack!?\"",
+      "traduccion": "\"¡Vaya! ¿¡Q-qué pasa!? ¿¡Nos están atacando!?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44952",
+      "original": "\"Look at this flyer, boy!\"",
+      "traduccion": "\"¡Mira este folleto, muchacho!\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "44953",
+      "original": "\"Um, let me see... All units of [font italic=true]Admirable Tactics Side Story: Shine Noir High School White Paper[font italic=false] are already sold out in stores...\"",
+      "traduccion": "\"Eh, a ver... Ya se agotaron en las tiendas todas las copias de [font italic=true]Admirable Tactics Side Story: Shine Noir High School White Paper[font italic=false]...\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "44954",
+      "original": "\"...I think I'm going to regret asking, but what's the big deal?\"",
+      "traduccion": "\"...Creo que me voy a arrepentir de preguntar. ¿Cuál es el problema?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "44955",
+      "original": "\"It is the biggest of deals! Tell me, boy[line len=2]why didn't you preorder this before you summoned me!?\"",
+      "traduccion": "\"¡Es el peor problema de todos! Dime, muchacho,[line len=2] ¿¡por qué no reservaste el juego antes de invocarme!?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "44956",
+      "original": "\"Don't be absurd! How was I supposed to know that a Servant would care about video games!?\"",
+      "traduccion": "\"¡No digas tonterías! ¿¡Cómo iba a saber que a un Servant le interesarían los videojuegos!?\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "44957",
+      "original": "\"You are a mage!\"",
+      "traduccion": "\"¡Eres un mago!\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "44958",
+      "original": "\"Even a Magician wouldn't be able to tell what you're thinking!\"",
+      "traduccion": "\"¡Ni un Magician podría adivinar lo que piensas!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "44959",
+      "original": "\"Nnrgh... What should I do... Perhaps I'll take Gordius Wheel on a visit to the game developer...\"",
+      "traduccion": "\"Urgh... ¿Qué hago...? Quizá debería ir con Gordius Wheel a visitar a los desarrolladores...\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "44960",
+      "original": "(Oh god, he's actually considering it.)",
+      "traduccion": "(Ay, Dios, de verdad se lo está planteando)."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "44961",
+      "original": "\"Um, hey. I saw this next to the flyer.\"",
+      "traduccion": "\"Eh, oye. Vi esto junto al folleto.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "44962",
+      "original": "\"What now?[wvl canskip=false time=100] Hmm...[wvl canskip=false time=100] 'Have you heard of the onsen that grants any wish? Visit the greatest and oldest hot spot in Fuyuki...'\"",
+      "traduccion": "\"¿Y ahora qué?[wvl canskip=false time=100] Mmm...[wvl canskip=false time=100] «¿Has oído hablar del onsen que concede cualquier deseo? Visita las aguas termales más grandes y antiguas de Fuyuki...»\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "44963",
+      "original": "\"Wait, what!?\"",
+      "traduccion": "\"Un momento, ¿¡qué!?\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "44964",
+      "original": "\"'But only the first visiting group's wish will come true. Be prepared should you visit us.'[wvl canskip=false time=200] ...I see.\"",
+      "traduccion": "\"«Pero solo se cumplirá el deseo del primer grupo que nos visite. Si viene, que venga preparado».[wvl canskip=false time=200] ...Entiendo.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "44965",
+      "original": "(It sounds unbelievably shady. What is this, some Tohsaka ploy?)",
+      "traduccion": "(Suena increíblemente turbio. ¿Es una trampa de los Tohsaka?)"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "44966",
+      "original": "(Or maybe it's the Einzberns...)",
+      "traduccion": "(O quizá de los Einzbern...)"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "44967",
+      "original": "(We still don't have the full lay of the land in Fuyuki. If they're luring us into their territory... No no no, wait!)",
+      "traduccion": "(Todavía no conocemos Fuyuki del todo. Si quieren atraernos a su territorio... ¡No, no, no, un momento!)"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "44968",
+      "original": "(Nobody would be stupid enough to fall for a trap like this!)",
+      "traduccion": "(¡Nadie sería tan tonto como para caer en una trampa así!)"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "44969",
+      "original": "\"...Hey, what are we doing outside!?\"",
+      "traduccion": "\"...Oye, ¿¡qué hacemos aquí afuera!?\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "44970",
+      "original": "\"Finally noticed, did you? You were spacing out, so I threw you onto Gordius Wheel.\"",
+      "traduccion": "\"¿Al fin te diste cuenta? Como andabas en las nubes, te subí a Gordius Wheel.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "44971",
+      "original": "\"I'm asking why I'm out here with you!\"",
+      "traduccion": "\"¡Te estoy preguntando por qué estoy aquí afuera contigo!\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "44972",
+      "original": "\"Isn't it obvious? We are going to visit this wish-granting onsen to change the past.\"",
+      "traduccion": "\"¿No es obvio? Vamos a visitar ese onsen que concede deseos para cambiar el pasado.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "44973",
+      "original": "\"...Huh?\"",
+      "traduccion": "\"...¿Eh?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "44974",
+      "original": "\"We simply need to change history so that you did in fact preorder the new Admirable Tactics game!\"",
+      "traduccion": "\"¡Solo tenemos que cambiar la historia para que sí hayas reservado el nuevo Admirable Tactics!\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "44975",
+      "original": "\"I could just buy it normally, but changing the past is more my style.\"",
+      "traduccion": "\"Podría comprarlo por las buenas, pero cambiar el pasado va más con mi estilo.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "44976",
+      "original": "\"That's the stupidest wish I've ever heard! And you're walking into an obvious trap!\"",
+      "traduccion": "\"¡Es el deseo más tonto que he oído en mi vida! ¡Y vas directo a una trampa obvia!\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "44977",
+      "original": "\"Even so, let us be away, boy!\"",
+      "traduccion": "\"Aun así, ¡pongámonos en marcha, muchacho!\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "44978",
+      "original": "\"Ahh ha ha! That's right, [font italic=true]this[font italic=false] guy would be stupid enough to fall for it! I wanna go home!\"",
+      "traduccion": "\"¡Ja, ja, ja! ¡Claro, [font italic=true]este[font italic=false] sí que sería tan tonto como para caer! ¡Quiero irme a casa!\""
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "sha256_origen": "b04a5bd7e193b14fbe6d535c90576167cef516c3a7d26ffd12123935465d40af",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1jknb92cln8d21bhiig1irs1p0.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42047",
+      "original": "\"Thou hast finally arrived.[lr]",
+      "traduccion": "\"Por fin has llegado.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42048",
+      "original": "Bearer of the Holy Grail, foolish yet beautiful, devoted to thy wish.\"",
+      "traduccion": "Portadora del Holy Grail, necia y hermosa, entregada a tu deseo.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42049",
+      "original": "\"Wha... Y-you're alive, Kirei!?\"",
+      "traduccion": "\"¿Qué...? ¿¡E-estás vivo, Kirei!?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42050",
+      "original": "\"Oh? Your profile did look familiar. So it's you.\"",
+      "traduccion": "\"¿Ah, sí? Tu perfil me resultaba familiar. Así que eras tú.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42051",
+      "original": "\"There's no reason to be surprised.[lr]",
+      "traduccion": "\"No hay motivo para sorprenderse.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42052",
+      "original": "We're both dead people. A trivial exception every now and then is nothing to be hung up about.\"",
+      "traduccion": "Los dos estamos muertos. Una pequeña excepción de vez en cuando no merece tanta atención.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42053",
+      "original": "\"Uh... [hfwww layer=1]E-even I'm still alive too, yeah! I knew you were too sturdy to die!\"",
+      "traduccion": "\"Eh... [hfwww layer=1]¡S-sí, hasta yo sigo viva! ¡Sabía que eras demasiado duro para morir!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42056",
+      "original": "\"That's right. It wouldn't make sense for you to retire without putting up a fight.\"",
+      "traduccion": "\"Claro. No tendría sentido que te retiraras sin dar pelea.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42057",
+      "original": "\"I'm sure you were just observing, waiting for the dust to settle.[lr]",
+      "traduccion": "\"Seguro que solo observabas y esperabas a que se calmara todo.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42058",
+      "original": "Truly, you're meticulous to a fault.\"",
+      "traduccion": "De verdad, eres meticuloso hasta el exceso.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42060",
+      "original": "\"But you can't hide anymore. If you're alive, then that should calm Caren down, and more importantly...\"",
+      "traduccion": "\"Pero ya no puedes seguir escondido. Si estás vivo, Caren debería calmarse y, lo que es más importante...\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42062",
+      "original": "\"...Kirei? Why aren't you saying anything?[lr]",
+      "traduccion": "\"...¿Kirei? ¿Por qué no dices nada?[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42063",
+      "original": "Have I said something wrong...?\"",
+      "traduccion": "¿Dije algo malo...?\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42064",
+      "original": "\"No, I was just chewing upon the strange irony of fate.\"",
+      "traduccion": "\"No. Estaba pensando en la extraña ironía del destino.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42065",
+      "original": "\"So...have you come to take revenge on me, Bazett Fraga McRemitz? I believe that's the relationship we have.\"",
+      "traduccion": "\"Entonces... ¿viniste a vengarte de mí, Bazett Fraga McRemitz? Creo que esa es la relación que tenemos.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42066",
+      "original": "\"Huh...? [wait canskip=0 time=300]No, I... I... [wait canskip=0 time=200]Revenge? [wait canskip=0 time=200]What do you...\"",
+      "traduccion": "\"¿Eh...? [wait canskip=0 time=300]No, yo... Yo... [wait canskip=0 time=200]¿Vengarme? [wait canskip=0 time=200]¿De qué...?\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42067",
+      "original": "\"Then why have you come?[lr]",
+      "traduccion": "\"Entonces ¿por qué viniste?[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42068",
+      "original": "I can think of no other reason.\"",
+      "traduccion": "No se me ocurre otro motivo.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "42069",
+      "original": "\"Th-there is one![lr]",
+      "traduccion": "\"¡S-sí lo hay![lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "42070",
+      "original": "I'm here to visit an onsen to have my wish granted!\"",
+      "traduccion": "¡Vine a un onsen para que me concedan un deseo!\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "42071",
+      "original": "\"Ah, so that's it.[lr]",
+      "traduccion": "\"Ah, conque era eso.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "42072",
+      "original": "Well, you're in the right place. I'm the one who passed out those flyers.\"",
+      "traduccion": "Bueno, estás en el sitio indicado. Yo repartí esos folletos.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "42073",
+      "original": "\"Eh?\"",
+      "traduccion": "\"¿Eh?\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "42074",
+      "original": "\"You...made this flyer?\"",
+      "traduccion": "\"¿Tú... hiciste este folleto?\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "42075",
+      "original": "\"Yes, and?[lr]",
+      "traduccion": "\"Sí, ¿y qué?[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "42076",
+      "original": "Did you find some portion of it difficult to understand?\"",
+      "traduccion": "¿Hubo alguna parte que te costara entender?\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "42078",
+      "original": "\"I've come to this onsen to have my wish granted.\"",
+      "traduccion": "\"He venido a este onsen para que me concedan mi deseo.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "42079",
+      "original": "\"I see. A wish, you say.[lr]",
+      "traduccion": "\"Entiendo. ¿Un deseo, dices?[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "42080",
+      "original": "I didn't think you were the type of person who lived so simply.\"",
+      "traduccion": "No creí que fueras de las personas que viven con tanta sencillez.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "42081",
+      "original": "\"...! W-well, even I have a wish or...two...\"",
+      "traduccion": "\"¡...! B-bueno, hasta yo tengo uno o... dos deseos...\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "42082",
+      "original": "\"That is good.[lr]",
+      "traduccion": "\"Eso es bueno.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "42083",
+      "original": "So you've matured enough to wish for your own sake.\"",
+      "traduccion": "Así que has madurado lo suficiente para desear algo para ti.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "42084",
+      "original": "\"However, you seem to have regressed back to your former state upon arriving here.\"",
+      "traduccion": "\"Sin embargo, al llegar aquí parece que volviste a ser la de antes.\""
+    }
+  ]
+}

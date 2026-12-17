@@ -1,0 +1,224 @@
+{
+  "sha256_origen": "73f2510d4f60c3a801d054625cabe104d0a4c264282ca05c67fd38be737ba479",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3d1rgsi9hfpjilloh50fvma4vd.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42579",
+      "original": "\"Wait, Shirou Emiya.\"",
+      "traduccion": "\"Espera, Shirou Emiya.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42580",
+      "original": "\"Kotomine!? What are you doing here?\"",
+      "traduccion": "\"¿¡Kotomine!? ¿Qué haces aquí?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42581",
+      "original": "\"I too am a son of man. What is so strange about my bringing Servants with me to this onsen?\"",
+      "traduccion": "\"Yo también soy humano. ¿Qué tiene de extraño que traiga a mis Servants a este onsen?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42582",
+      "original": "\"...Um, everything.\"",
+      "traduccion": "\"...Eh, todo.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42583",
+      "original": "\"Shirou, we don't have time to deal with him. Let's hurry.\"",
+      "traduccion": "\"Shirou, no tenemos tiempo para lidiar con él. Apresurémonos.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42584",
+      "original": "\"Did you not hear me? I told you to wait. I never said you could pass.\"",
+      "traduccion": "\"¿No me oíste? Te dije que esperaras. Jamás dije que pudieras pasar.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42585",
+      "original": "\"Why is everyone trying to stop us!? I just want to go eat onsen eggs with Saber!\"",
+      "traduccion": "\"¿¡Por qué todos intentan detenernos!? ¡Solo quiero ir a comer huevos de onsen con Saber!\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42586",
+      "original": "\"Ha ha ha.[lr]",
+      "traduccion": "\"Ja, ja, ja.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42587",
+      "original": "The reason is extremely simple. Because I enjoy obstructing you.\"",
+      "traduccion": "El motivo es sumamente sencillo. Porque disfruto poniéndote obstáculos.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42588",
+      "original": "\"He's rotten to the core.\"",
+      "traduccion": "\"Está podrido hasta la médula.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42589",
+      "original": "\"I'm glad you understand.[lr]",
+      "traduccion": "\"Me alegra que lo entiendas.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42590",
+      "original": "Now, lose yourself in the pits of disappointment!\"",
+      "traduccion": "Ahora, ¡piérdete en el abismo de la decepción!\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42591",
+      "original": "\"You...[wvs][wait canskip=0 time=200][hfchance layer=1][say storage=HSHI6_SHI_0050 _name=士郎]you rotten priest!\"",
+      "traduccion": "\"Tú...[wvs][wait canskip=0 time=200][hfchance layer=1][say storage=HSHI6_SHI_0050 _name=士郎] ¡cura maldito!\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42592",
+      "original": "\"Ha ha ha. Thank you, truly.\"",
+      "traduccion": "\"Ja, ja, ja. Muchas gracias, de verdad.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42593",
+      "original": "\"It's a rare opportunity to see Kiritsugu's son and the King of Knights give up on their dreams and lose hope. I shall enjoy this like the finest wine.\"",
+      "traduccion": "\"Es rara la oportunidad de ver al hijo de Kiritsugu y al Rey de los Caballeros renunciar a sus sueños y perder la esperanza. Lo voy a saborear como al mejor vino.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42594",
+      "original": "\"That's not what we discussed, Kotomine.\"",
+      "traduccion": "\"Eso no es lo que hablamos, Kotomine.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42595",
+      "original": "\"Gilgamesh!\"",
+      "traduccion": "\"¡Gilgamesh!\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42596",
+      "original": "\"Hm. Be at ease, young man. Your wish will not go to waste.\"",
+      "traduccion": "\"Mmm. Tranquilo, muchacho. Tu deseo no se desperdiciará.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42597",
+      "original": "\"What's that supposed to mean?\"",
+      "traduccion": "\"¿Qué se supone que significa eso?\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42598",
+      "original": "\"You still don't get it, mongrel? I'm taking Saber with me, and then I'll treat her to the best onsen eggs this world has ever seen.\"",
+      "traduccion": "\"¿Todavía no entiendes, mestizo? Me voy a llevar a Saber y la invitaré a comer los mejores huevos de onsen que haya visto este mundo.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42599",
+      "original": "\"Wha...\"",
+      "traduccion": "\"Qué...\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42600",
+      "original": "\"That's how this ends, mongrel. I'll lead her to the pleasure you weren't able to give her. Now be a good dog and get lost.\"",
+      "traduccion": "\"Así acaba esto, mestizo. Voy a darle el placer que tú no pudiste darle. Ahora sé buen perro y lárgate.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "42602",
+      "original": "\"You heard him. Saber will get what she desires, whether you win or lose. I don't know whether it's what [font italic=true]you[font italic=false] wanted, though.\"",
+      "traduccion": "\"Ya lo oíste. Saber conseguirá lo que desea, ganes o pierdas. Aunque no sé si eso era lo que querías [font italic=true]tú[font italic=false].\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "42603",
+      "original": "\"...Hey. The lad came all this way. At least let him eat some eggs.\"",
+      "traduccion": "\"...Oye, el muchacho vino desde muy lejos. Deja que coma unos huevos por lo menos.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "42604",
+      "original": "\"Shut your mouth, Lancer, before I feed you Kotomine's mapo tofu again.\"",
+      "traduccion": "\"Cierra la boca, Lancer, antes de que vuelva a darte el mapo tofu de Kotomine.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "42605",
+      "original": "\"...Well, you heard him. Nothing personal.\"",
+      "traduccion": "\"...Bueno, ya lo oíste. Nada personal.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "42606",
+      "original": "\"...R-right.\"",
+      "traduccion": "\"...C-claro.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "42607",
+      "original": "\"Shirou, we have no reason to take this challenge.\"",
+      "traduccion": "\"Shirou, no tenemos motivo para aceptar este desafío.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "42608",
+      "original": "\"Oh, have you already admitted defeat, Saber?\"",
+      "traduccion": "\"Ah, ¿ya te diste por vencida, Saber?\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "42610",
+      "original": "\"We can't talk this out with them, Saber. We have to do this!\"",
+      "traduccion": "\"No podemos arreglarlo hablando con ellos, Saber. ¡Tenemos que hacerlo!\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "42611",
+      "original": "\"It looks like you're right!\"",
+      "traduccion": "\"¡Parece que tienes razón!\""
+    }
+  ]
+}

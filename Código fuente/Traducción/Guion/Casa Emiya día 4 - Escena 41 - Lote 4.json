@@ -1,0 +1,189 @@
+{
+  "sha256_origen": "c8e47c0db4427d8cd7cd3b2b7ad1512836b5b31abae22d0640dfeedf19fa8cfd",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/10vasogs1b64puhqe74bo3vbao.epk",
+  "entradas": [
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "6062",
+      "original": "\"Okay. ...By the way, what's this thing wrapped in purple cloth over here? Garbage?\"",
+      "traduccion": "\"Está bien. ...Por cierto, ¿qué es esto envuelto en tela morada? ¿Basura?\""
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "6063",
+      "original": "...Caster's turned her robe inside-out and is using it to hide herself, if you can call it that.[lr]",
+      "traduccion": "...Caster se ha puesto la túnica del revés y está usándola para esconderse, si a eso se le puede llamar esconderse.[lr]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "6064",
+      "original": "Tohsaka pokes the purple Caster wrap with her foot.[se storage=se042.wav][lr]",
+      "traduccion": "Tohsaka toca el bulto morado de Caster con la punta del pie.[se storage=se042.wav][lr]"
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "6065",
+      "original": "Caster doesn't so much as twitch. A ninja couldn't have done it better.",
+      "traduccion": "Caster no se mueve ni un milímetro. Ni un ninja lo habría hecho mejor."
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "6066",
+      "original": "\"A-[wvl][shock vmax=20 time=300 count=-3]actually, let's hear what you had to say![lr]",
+      "traduccion": "\"¡B-[wvl][shock vmax=20 time=300 count=-3]bueno, mejor cuéntanos qué querías decir![lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "6067",
+      "original": "I'll do anything you ask. You can even treat me like garbage!\"[lr]",
+      "traduccion": "Haré lo que me pidas. ¡Hasta puedes tratarme como basura!\"[lr]"
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "6068",
+      "original": "\"What's all this about garbage? I just wanted to borrow Saber for a while, but it doesn't look like I can.\"",
+      "traduccion": "\"¿Y a qué viene tanto hablar de basura? Solo quería llevarme a Saber un rato, pero parece que no se puede.\""
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "6069",
+      "original": "\"Yes, I cannot step away from my station. I am duty-bound to guard this post.\"[lr]",
+      "traduccion": "\"Así es, no puedo abandonar mi puesto. El deber me obliga a protegerlo.\"[lr]"
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "6070",
+      "original": "\"And here I was going to ask you to taste test some souvenirs.\"",
+      "traduccion": "\"Y yo que iba a pedirte que probaras unos dulces que traje de recuerdo.\""
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "6071",
+      "original": "\"Well, Shirou, good luck with the stew.\"[lr]",
+      "traduccion": "\"Bien, Shirou, buena suerte con el guiso.\"[lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "6072",
+      "original": "\"Talk about a fast change of heart!\"",
+      "traduccion": "\"¡Vaya cambio de opinión tan rápido!\""
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "6073",
+      "original": "Saber and I trade a wordless glance.[lr]",
+      "traduccion": "Saber y yo intercambiamos una mirada sin decir palabra.[lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "6074",
+      "original": "   I will keep Rin away from here, for the time being.[lr]",
+      "traduccion": "   Mantendré a Rin lejos de aquí por el momento.[lr]"
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "6075",
+      "original": "  Oh, okay. That's what you meant... All right, thanks.[lr]",
+      "traduccion": "  Ah, bien. A eso te referías... De acuerdo, gracias.[lr]"
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "6076",
+      "original": "   Yes. And add extra meat, please.[lr]",
+      "traduccion": "   Sí. Y agrega más carne, por favor.[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "6077",
+      "original": "   Roger that. I'll make the portion twenty percent bigger than usual.[rf][lr]",
+      "traduccion": "   Entendido. Haré la porción un veinte por ciento más grande de lo habitual.[rf][lr]"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "6078",
+      "original": "Eye contact established. Transmission complete.",
+      "traduccion": "Contacto visual establecido. Transmisión completa."
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "6079",
+      "original": "\"Okay. Come to my room, then.\"[lr]",
+      "traduccion": "\"Muy bien. Ven a mi cuarto, entonces.\"[lr]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "6080",
+      "original": "Tohsaka and Saber leave the kitchen together. I watch them go.[lr]",
+      "traduccion": "Tohsaka y Saber salen juntas de la cocina. Las veo marcharse.[lr]"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "6081",
+      "original": "\"...You can come out now, Caster.\"",
+      "traduccion": "\"...Ya puedes salir, Caster.\""
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "6082",
+      "original": "\"A garbage bag... I've been called a witch and a demoness before, but a garbage bag...?\"[lr]",
+      "traduccion": "\"Una bolsa de basura... Me han llamado bruja y demonio antes, pero ¿una bolsa de basura...?\"[lr]"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "6083",
+      "original": "I can hear her weeping.[lr]",
+      "traduccion": "La oigo llorar.[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "6084",
+      "original": "Hmm...[lr]",
+      "traduccion": "Mmm...[lr]"
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "6085",
+      "original": "I knew this house was enemy territory for Caster, but I didn't think she'd have this rough a time.[lr]",
+      "traduccion": "Ya sabía que esta casa era territorio enemigo para Caster, pero no creía que lo fuera a pasar tan mal.[lr]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "6086",
+      "original": "Somehow, I sense our future lessons aren't going to be easy...",
+      "traduccion": "Algo me dice que las próximas clases no van a ser nada fáciles..."
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "905992",
+      "original": "\"It seems you have quite a sophisticated palate, thanks to the boy.\"[r]",
+      "traduccion": "\"Parece que tienes un paladar bastante refinado gracias al muchacho.\"[r]"
+    }
+  ]
+}

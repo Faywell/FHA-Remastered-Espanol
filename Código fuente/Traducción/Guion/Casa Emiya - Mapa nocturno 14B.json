@@ -1,0 +1,581 @@
+{
+  "sha256_origen": "3827ed8ffe9ac58185c74fcfc6e9e53b89ceeac0f9c95ff4c5bf598a51f10a7b",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/51q9u587sbi6u1tdk3e325rhf7.epk",
+  "entradas": [
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "26925",
+      "original": "\"That's why the strangeness doesn't feel strange.[lr]",
+      "traduccion": "\"Por eso no se siente raro, aunque lo sea.[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "26926",
+      "original": "I'm sure that even if someone who shouldn't exist exists, we can't tell exactly who that is during this situation...during these four days alone.[lr]",
+      "traduccion": "Aunque exista alguien que no debería existir, seguro que no podemos decir exactamente quién es en esta situación... durante estos cuatro días.[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "26927",
+      "original": "That's why it isn't strange at all that everyone is here.[lr]",
+      "traduccion": "Por eso no tiene nada de raro que todos estén aquí.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "26928",
+      "original": "It would be even stranger if they weren't. After all, this is the [font italic=true]outcome of someone reenacting the Holy Grail War[font italic=false] that has happened before.\"",
+      "traduccion": "Sería más raro que no estuvieran. Al fin y al cabo, este es el [font italic=true]resultado de que alguien esté recreando una Holy Grail War[font italic=false] que ya ocurrió\"."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "26929",
+      "original": "\"Huh? Someone is reenacting the Holy Grail War... I think I knew that already.[lr]",
+      "traduccion": "\"¿Eh? Alguien está recreando la Holy Grail War... Creo que ya lo sabía.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "26930",
+      "original": "The person who wants the Holy Grail is trying to start another war for it, right?\"",
+      "traduccion": "La persona que quiere el Holy Grail intenta empezar otra guerra para conseguirlo, ¿verdad?\""
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "26931",
+      "original": "\"That's restarting. I'm talking about re-creating what happened.[lr]",
+      "traduccion": "\"Eso sería reiniciarla. Yo hablo de recrear lo que pasó.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "26932",
+      "original": "...Look. If you wanted to restart the war, you wouldn't want the fallen Servants to still be here, right? But they're all in this town.\"",
+      "traduccion": "...Mira. Si quisieras reiniciar la guerra, no querrías que siguieran aquí los Servants caídos, ¿verdad? Pero todos están en la ciudad\"."
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "26933",
+      "original": "\"It bugs me that I even came to this conclusion, but whoever this is, they only want to reenact the Holy Grail War. They want to keep the war itself going forever.[lr]",
+      "traduccion": "\"Me fastidia haber llegado a esta conclusión, pero quien sea que esté detrás de esto solo quiere recrear la Holy Grail War. Quiere que la guerra dure para siempre.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "26934",
+      "original": "To do that, these four days contain all of the possible events that could happen.[lr]",
+      "traduccion": "Para conseguirlo, estos cuatro días contienen todos los sucesos que podrían llegar a ocurrir.[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "26935",
+      "original": "Like they're trying to keep it fresh, so that they can enjoy it every time.\"",
+      "traduccion": "Como si quisiera que cada vez fuera distinta para poder disfrutarla\"."
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "26936",
+      "original": "Ahh, that's why...[lr]",
+      "traduccion": "Ah, conque por eso...[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "26937",
+      "original": "                             Now, [hearttonecombo]let the Holy Grail War go on[line len=2][rf][lr]",
+      "traduccion": "                             Ahora, [hearttonecombo]que continúe la Holy Grail War[line len=2][rf][lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "26938",
+      "original": "Did I say that...?",
+      "traduccion": "¿Yo dije eso...?"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "26939",
+      "original": "\"...Hang on. The town goes back to the way it was after four days, right? Why do I know what's going to happen?[lr]",
+      "traduccion": "\"...Espera. La ciudad vuelve a ser como antes al cabo de cuatro días, ¿cierto? ¿Por qué sé lo que va a pasar?[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "26940",
+      "original": "It's like I'm the only person who goes back to day one.\"",
+      "traduccion": "Es como si yo fuera el único que vuelve al primer día\"."
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "26941",
+      "original": "\"If you were just 'going back,' then you'd still have your memories. You're probably seeing scenes of yourself. Um, I might draw it like this.\"",
+      "traduccion": "\"Si simplemente volvieras atrás, conservarías tus recuerdos. Probablemente estás viendo escenas de ti mismo. A ver, lo dibujaría así\"."
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "26942",
+      "original": "\"These aren't parallel worlds. All of the possibilities during these four days are of equal value, so this is what you're like now.[lr]",
+      "traduccion": "\"Estos no son mundos paralelos. Todas las posibilidades de estos cuatro días tienen el mismo valor, así que ahora estás así.[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "26943",
+      "original": "Let's assume that there are infinite mirror versions of the sprinter Shirou Emiya, running the exact same course, each of them moving at different times... Does that make sense?\"",
+      "traduccion": "Imagina que hay infinitos reflejos del velocista Shirou Emiya, todos corriendo por la misma pista, cada uno en un momento distinto... ¿Se entiende?\""
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "26944",
+      "original": "\"Um, I played a video game in London, and it's like one of those.[lr]",
+      "traduccion": "\"A ver, jugué un videojuego en Londres y es algo parecido.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "26945",
+      "original": "A shoot 'em up, I think it's called? You have three airplanes, and you have to start over if one gets destroyed.[lr]",
+      "traduccion": "Creo que se llama shoot 'em up. Tienes tres aviones y, si te destruyen uno, tienes que empezar de nuevo.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "26946",
+      "original": "You can't keep the perspective of the same plane, but you're looking down from the player's third-person point of view, so it's still continuous.\"",
+      "traduccion": "No conservas el punto de vista del mismo avión, pero tú, como jugador, sigues viendo todo desde arriba en tercera persona, así que hay continuidad\"."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "26947",
+      "original": "\"This is the same thing. As long as you have your own plane, you can start over from the beginning even if you die. You get another shot at the exact same course, in a completely identical plane with completely identical abilities.[lr]",
+      "traduccion": "\"Aquí pasa lo mismo. Mientras te quede un avión propio, puedes volver a empezar aunque mueras. Tienes otra oportunidad de recorrer exactamente la misma pista, en un avión idéntico y con las mismas capacidades.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "26948",
+      "original": "That perfectly describes what you are right now.\"",
+      "traduccion": "Eso describe a la perfección tu situación actual\"."
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "26950",
+      "original": "Tohsaka's metaphor is quite humiliating, but I get what she's trying to say.[lr]",
+      "traduccion": "La comparación de Tohsaka es bastante humillante, pero entiendo lo que quiere decir.[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "26951",
+      "original": "When she said I was watching \"from the side\" earlier, she must have meant that I, Sprinter C, caught a glimpse of Sprinter B ahead of me.",
+      "traduccion": "Cuando dijo que miraba desde fuera, se refería a que yo, el corredor C, alcancé a ver al corredor B delante de mí."
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "26952",
+      "original": "That's why I somehow know the fates of the other sprinters.[lr]",
+      "traduccion": "Por eso sé, de alguna manera, lo que les pasa a los demás corredores.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "26953",
+      "original": "They're experiences I haven't had, but they're being parallelized so that I go, \"Aah, Sprinter A got killed by the boss,\" I think...?",
+      "traduccion": "Son experiencias que no he vivido, pero ocurren en paralelo y pienso: \"Ah, el jefe mató al corredor A\". ¿Algo así...?"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "26954",
+      "original": "\"Hmm... I didn't get all of that, but I'll accept it for consistency's sake. Then, will I eventually get past the fourth day if I just be patient?\"",
+      "traduccion": "\"Mmm... No entendí todo, pero acepto que tiene sentido. Entonces, si tengo paciencia, ¿algún día pasaré del cuarto día?\""
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "26955",
+      "original": "\"I don't think there is any version of you that hasn't. The fifth day will come, even if you aren't alive to see it.[lr]",
+      "traduccion": "\"Creo que todas tus versiones lo han hecho. El quinto día llegará aunque no estés vivo para verlo.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "26956",
+      "original": "Sakura and I aren't having dreams like you, so it's clear that the entire town isn't repeating the loop.[lr]",
+      "traduccion": "Sakura y yo no tenemos sueños como los tuyos, así que es evidente que la ciudad entera no está atrapada en un ciclo.[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "26957",
+      "original": "But, maybe...you alone are special, and you're [font italic=true]guaranteed to die on the fourth day[font italic=false] if you don't do something about this Holy Grail War.\"",
+      "traduccion": "Pero quizá... tú seas el único caso especial y [font italic=true]estés condenado a morir el cuarto día[font italic=false] si no haces algo con esta Holy Grail War\"."
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "26958",
+      "original": "How ominous.[lr]",
+      "traduccion": "Qué inquietante.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "26959",
+      "original": "What terrifies me even more is that I can't deny it might be true.",
+      "traduccion": "Me aterra aún más tener que admitir que quizá sea verdad."
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "26960",
+      "original": "\"...Haah. Now I understand why I know all these weird things.[lr]",
+      "traduccion": "\"...Aah. Ahora entiendo por qué sé todas esas cosas raras.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "26961",
+      "original": "But how is the Holy Grail War getting recreated? Is the person that wants the Holy Grail capable of acts that are similar to True Magic?[lr]",
+      "traduccion": "Pero ¿cómo están recreando la Holy Grail War? ¿Quien quiere el Holy Grail es capaz de hacer algo parecido a True Magic?[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "26962",
+      "original": "...You'd think they'd be powerful enough to grant their own wish without needing the Holy Grail, then.\"",
+      "traduccion": "...En ese caso, debería tener poder suficiente para cumplir su propio deseo sin el Holy Grail\"."
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "26963",
+      "original": "\"Come on, I told you that they already achieved their goal.[lr]",
+      "traduccion": "\"Vamos, ya te dije que quien hizo esto ya consiguió lo que quería.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "26964",
+      "original": "They aren't recreating the Holy Grail War because they want the Grail.[lr]",
+      "traduccion": "No está recreando la Holy Grail War para obtener el Grial.[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "26965",
+      "original": "They just want the deathmatch to happen again.[lr]",
+      "traduccion": "Lo único que quiere es que el combate a muerte vuelva a suceder.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "26966",
+      "original": "In other words...\"[lr]",
+      "traduccion": "En otras palabras...\".[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "26968",
+      "original": "I see. I got it backwards.",
+      "traduccion": "Ya veo. Lo entendí todo al revés."
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "26969",
+      "original": "\"...That's their wish.[lr]",
+      "traduccion": "\"...Ese es su deseo.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "26970",
+      "original": "If they already have the Holy Grail, and they used it to grant their wish to recreate the war...\"",
+      "traduccion": "Si ya tiene el Holy Grail y lo usó para cumplir su deseo de recrear la guerra...\"."
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "26971",
+      "original": "\"Exactly. If this is happening because of someone's wish, then we can't solve it unless we defeat the bearer of the Holy Grail.[lr]",
+      "traduccion": "\"Exacto. Si todo esto ocurre por el deseo de alguien, solo podremos resolverlo si derrotamos a quien tiene el Holy Grail.[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "26972",
+      "original": "The most obvious suspect would be someone who didn't exist during the previous Holy Grail War.\"[lr]",
+      "traduccion": "El sospechoso más evidente sería alguien que no existía en la Holy Grail War anterior\".[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "26973",
+      "original": "It's such a simple conclusion.[lr]",
+      "traduccion": "Es una conclusión muy sencilla.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "26974",
+      "original": "Any new characters on the stage would be suspicious thanks to their very presence.",
+      "traduccion": "Cualquier personaje nuevo sería sospechoso por el solo hecho de estar en escena."
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "26975",
+      "original": "\"I wasn't here until I came back from England, but we can rule me out since I'm originally from here.[lr]",
+      "traduccion": "\"Yo no estaba hasta que volví de Inglaterra, pero puedes descartarme porque soy de aquí.[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "26976",
+      "original": "If there's someone here who wasn't half a year ago, they'd be the source of this mess.\"",
+      "traduccion": "Si ahora hay alguien que no estaba hace medio año, esa persona sería la responsable de todo esto\"."
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "26977",
+      "original": "\"...[lr]",
+      "traduccion": "\"...[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "26978",
+      "original": "Hey, Tohsaka. I think I know someone who fits the bill. But she always seems to be dying every time I meet her.[lr]",
+      "traduccion": "Oye, Tohsaka. Creo que conozco a alguien que encaja. Pero cada vez que me encuentro con ella, parece estar a punto de morir.[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "26979",
+      "original": "...Is there a solution to that?\"",
+      "traduccion": "...¿Hay alguna solución?\""
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "26980",
+      "original": "\"...I'm getting tired of these absurd questions.[lr]",
+      "traduccion": "\"...Ya me estoy cansando de estas preguntas absurdas.[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "26981",
+      "original": "Um, if she gets killed even if you meet her, then maybe you aren't encountering her in the right way.\"",
+      "traduccion": "Bueno, si la matan aunque te encuentres con ella, quizá no la estés encontrando como deberías\"."
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "26982",
+      "original": "\"If you know the most correct encounter, the very first time you met her, then try to recreate those conditions yourself. You're capable of that.\"[lr]",
+      "traduccion": "\"Si sabes cómo fue el encuentro más acertado, la primera vez que la conociste, intenta recrear tú mismo esas condiciones. Puedes hacerlo\".[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "26983",
+      "original": "This is all theoretical, of course. Tohsaka makes sure I understand this.",
+      "traduccion": "Todo esto es teórico, claro. Tohsaka se asegura de que lo entienda."
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "26984",
+      "original": "But...I see now.[lr]",
+      "traduccion": "Pero... ahora lo veo.[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "26985",
+      "original": "I should be able to meet that girl in a different place.[lr]",
+      "traduccion": "Debería poder encontrarme con esa chica en otro sitio.[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "26986",
+      "original": "Back then, I'm sure it was...[lr]",
+      "traduccion": "Esa vez, estoy seguro de que fue...[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "26987",
+      "original": "At Ryudou Temple. Tohsaka was there, with the track & field and kyudo clubs...",
+      "traduccion": "En el templo Ryudou. Tohsaka estaba allí con los clubes de atletismo y kyudo..."
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "26988",
+      "original": "\"...That helps.[lr]",
+      "traduccion": "\"...Eso me ayuda.[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "26989",
+      "original": "Anyway, I have a clear goal in mind now.\"[lr]",
+      "traduccion": "En cualquier caso, ahora tengo una meta clara\".[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "26990",
+      "original": "\"I'm honored to be of assistance.[lr]",
+      "traduccion": "\"Me alegra poder ayudarte.[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "26991",
+      "original": "So what's your next move, Emiya? Are you going to look for whoever has the Holy Grail?\"[lr]",
+      "traduccion": "Entonces, ¿qué vas a hacer ahora, Emiya? ¿Buscarás a quien tiene el Holy Grail?\"[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "26992",
+      "original": "\"Well, within reason.[lr]",
+      "traduccion": "\"Bueno, dentro de lo razonable.[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "26993",
+      "original": "It isn't doing me any harm for now, and I'll start over after the fourth day, right? I'll just check it out at my own pace.\"",
+      "traduccion": "Por ahora esto no me hace daño, y volveré a empezar después del cuarto día, ¿cierto? Lo investigaré a mi ritmo\"."
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "26994",
+      "original": "I get up and thank her for her time.[lr]",
+      "traduccion": "Me levanto y le agradezco por dedicarme tiempo.[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "26995",
+      "original": "This conversation went on longer than I expected.",
+      "traduccion": "Esta conversación duró más de lo que esperaba."
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "26996",
+      "original": "\"...Goodness.[lr]",
+      "traduccion": "\"...En fin.[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "26997",
+      "original": "I can't say for sure since I'm not having those dreams, but I came up with that answer after seriously thinking about what you told me.\"",
+      "traduccion": "No puedo decirlo con certeza porque no tengo esos sueños, pero llegué a esa respuesta después de pensar en serio en lo que me contaste\"."
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "26998",
+      "original": "\"If I'm being honest, I wish you'd invite me out to the local swimming pool if you have time to entertain such silly fantasies.[lr]",
+      "traduccion": "\"Si te soy sincera, preferiría que me invitaras a la piscina si tienes tiempo para tantas fantasías absurdas.[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "26999",
+      "original": "I might have a thing or two to say if you take advantage of me too much.\"",
+      "traduccion": "Como te aproveches mucho de mí, quizá tenga un par de cosas que decirte\"."
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "27000",
+      "original": "Rin Tohsaka ends with a frightening warning and an equally frightening smile.[lr]",
+      "traduccion": "Rin Tohsaka termina con una advertencia aterradora y una sonrisa igual de aterradora.[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "27001",
+      "original": "...The pool. The pool, huh? Okay.[lr]",
+      "traduccion": "...La piscina. Así que la piscina, ¿eh? De acuerdo.[lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "27002",
+      "original": "I'll return the favor in the near future, so I hope she'll be patient with me.[clfg textoff=0 pos=all rule=シャッター左から time=400]",
+      "traduccion": "Pronto le devolveré el favor, así que espero que tenga paciencia conmigo.[clfg textoff=0 pos=all rule=シャッター左から time=400]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "27003",
+      "original": "\"Thanks for all that. See you tomorrow, Tohsaka.\"[lr]",
+      "traduccion": "\"Gracias por todo. Hasta mañana, Tohsaka\".[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "27004",
+      "original": "I leave the guestroom.[lr]",
+      "traduccion": "Salgo del cuarto de invitados.[lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "27005",
+      "original": "Tohsaka doesn't reply right away. She sighs quietly.[lr]",
+      "traduccion": "Tohsaka no responde enseguida. Suspira en voz baja.[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "27006",
+      "original": "\"Hey. [wvl canskip=false time=800]Isn't it nice that everyone's here?\"[lr]",
+      "traduccion": "\"Oye. [wvl canskip=false time=800]¿No te alegra que estén todos aquí?\"[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "27007",
+      "original": "With an ephemeral smile, she echoes my thoughts.",
+      "traduccion": "Con una sonrisa fugaz, dice en voz alta lo que yo pienso."
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "926922",
+      "original": "\"...You know it, don't you? If the war really picked up where we left off, then we would be missing people.\"[r]",
+      "traduccion": "\"...Lo sabes, ¿verdad? Si la guerra de verdad hubiera continuado donde la dejamos, faltaría gente\".[r]"
+    }
+  ]
+}

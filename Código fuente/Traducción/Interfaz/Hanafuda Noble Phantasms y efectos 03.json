@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 6605,
+      "columna": "string",
+      "id": "323570",
+      "original": "消費弾数",
+      "traduccion": "Munición consumida"
+    },
+    {
+      "linea": 6606,
+      "columna": "string",
+      "id": "323571",
+      "original": "『[hougu]』を使用しますか？\t  [desc]\t [消費MP: [mp1] / 現在MP: [mp2]]",
+      "traduccion": "¿Usar «[hougu]»?\t  [desc]\t [Costo en MP: [mp1] / MP actuales: [mp2]]"
+    },
+    {
+      "linea": 6607,
+      "columna": "string",
+      "id": "323572",
+      "original": "『[hougu]』を使用しますか？\t  [desc]\t [消費弾数: [mp1] / 現在弾数: [mp2]]",
+      "traduccion": "¿Usar «[hougu]»?\t  [desc]\t [Munición consumida: [mp1] / Munición actual: [mp2]]"
+    },
+    {
+      "linea": 6608,
+      "columna": "string",
+      "id": "323573",
+      "original": "消費WP",
+      "traduccion": "Costo en WP"
+    }
+  ]
+}

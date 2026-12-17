@@ -1,0 +1,56 @@
+{
+  "sha256_origen": "d8bd4785e67cf8aa165d67e354e0cbedee3dfe046ca0f726b92f0903acd82eef",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/727ttqav3hv7on0ra2vvnc7ocr.epk",
+  "entradas": [
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "10177",
+      "original": "\"Understood. Then, excuse me, I'll be collecting her lunch box as well.\"",
+      "traduccion": "\"Entendido. Con permiso, entonces. Voy a recoger también su lonchera\"."
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "10178",
+      "original": "[clfg textoff=0 rule=シャッター左から pos=all time=300]As if by magic, Rider crosses the roof in an instant.[lr]",
+      "traduccion": "[clfg textoff=0 rule=シャッター左から pos=all time=300]Como por arte de magia, Rider cruza la azotea en un instante.[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "10179",
+      "original": "[line len=3]As I was admiring her hair and ribbon fluttering in the wind, she looks back as she opens the door.",
+      "traduccion": "[line len=3]Mientras admiro su cabello y su cinta ondeando al viento, ella mira hacia atrás al abrir la puerta."
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "10180",
+      "original": "\"I appreciate your consideration, Shirou.\"[lr]",
+      "traduccion": "\"Agradezco tu consideración, Shirou\".[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "10181",
+      "original": "\"Sure. I'm happy to do this anytime.\"[lr]",
+      "traduccion": "\"Claro. Cuando quieras\".[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "10182",
+      "original": "Now...[clfg textoff=0 rule=シャッター左から pos=all time=400] I should go back to class.",
+      "traduccion": "Bueno...[clfg textoff=0 rule=シャッター左から pos=all time=400] Será mejor que vuelva a clase."
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "910146",
+      "original": "\"Stay right there and protect my lunch, Rider!\"[r]",
+      "traduccion": "\"¡Quédate ahí y protege mi almuerzo, Rider!\"[r]"
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "sha256_origen": "7efc0522929f6d70eea04622cbd7e5500ffda91b060681eda74b29aeb0566810",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7gih4bshg078fqg1cckt8262f6.epk",
+  "entradas": [
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "37375",
+      "original": "Now, what to do...",
+      "traduccion": "Bien, ¿qué hago ahora...?"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "37376",
+      "original": "Our bus is set to arrive ten minutes after the previous one Tohsaka and the others rode.[lr]",
+      "traduccion": "Nuestro autobús llegará diez minutos después del que tomaron Tohsaka y las demás.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "37377",
+      "original": "I'm quite worried about what will happen by the time we get there.[lr]",
+      "traduccion": "Me preocupa lo que pueda pasar antes de que lleguemos.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "37378",
+      "original": "I can't help but be curious about Mitsuzuri's brother, too. What exactly does he know...?",
+      "traduccion": "Tampoco puedo evitar la curiosidad por el hermano de Mitsuzuri. ¿Qué sabe exactamente...?"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "37379",
+      "original": "\"Here it is... I hope nobody ends up being late.\"",
+      "traduccion": "\"Ahí viene... Espero que nadie llegue tarde.\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "37380",
+      "original": "\"You sound like you're having a hard time, too.\"",
+      "traduccion": "\"Tú también pareces estar pasando un mal rato.\""
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "37381",
+      "original": "[se storage=se058.wav]I try to get on the bus.[rep tops=0 storages=003-バス停 time=300 lefts=600 rule=シャッター左から bg=o交差点(秋)-(昼) indexes=2000 textoff=0][lr]",
+      "traduccion": "[se storage=se058.wav]Me dispongo a subir al autobús.[rep tops=0 storages=003-バス停 time=300 lefts=600 rule=シャッター左から bg=o交差点(秋)-(昼) indexes=2000 textoff=0][lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "37382",
+      "original": "I hear hasty footsteps from behind. I turn and see[line len=3][fg index=1000 time=400 rule=シャッター左から pos=r storage=氷室制服01d(中) textoff=0][sestop time=400 storage=se058.wav]",
+      "traduccion": "Oigo pasos apresurados detrás de mí. Me vuelvo y veo[line len=3][fg index=1000 time=400 rule=シャッター左から pos=r storage=氷室制服01d(中) textoff=0][sestop time=400 storage=se058.wav]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "37383",
+      "original": "\"We can still make it, Sakura!\"",
+      "traduccion": "\"¡Todavía llegamos, Sakura!\""
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "37384",
+      "original": "\"J-just hold on a second, Rider.\"",
+      "traduccion": "\"E-espera un segundo, Rider.\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "37385",
+      "original": "\"C-Captain Matou!\"",
+      "traduccion": "\"¡C-capitana Matou!\""
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "37386",
+      "original": "Minori's voice wavers.[lr]",
+      "traduccion": "La voz de Minori vacila.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "37387",
+      "original": "A long-haired, wide-eyed beauty is running this way. Her beauty is no less than Lady Saber's[line len=2]no, she clearly surpasses her in mature feminine beauty.[lr]",
+      "traduccion": "Una belleza de cabello largo y ojos grandes corre hacia aquí. Es tan hermosa como Lady Saber[line len=2]no, la supera claramente en esa belleza de mujer adulta.[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "37388",
+      "original": "She's wearing glasses and somewhat plain clothes, but her face more than makes up for it. Terrifyingly so.",
+      "traduccion": "Lleva gafas y ropa algo sencilla, pero su rostro lo compensa con creces. De un modo hasta intimidante."
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "37389",
+      "original": "I freeze when her gaze sweeps over me. What a mysterious feeling.[lr]",
+      "traduccion": "Me quedo inmóvil cuando me barre con la mirada. Qué sensación tan extraña.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "37390",
+      "original": "Rider? Didn't Ryudou and Ms. Fujimura mention that name?",
+      "traduccion": "¿Rider? ¿No habían mencionado ese nombre Ryudou y la profesora Fujimura?"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "37391",
+      "original": "She's pulling the second-year Sakura Matou along behind her.[lr]",
+      "traduccion": "Lleva a rastras a Sakura Matou, la alumna de segundo.[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "37392",
+      "original": "Lady Matou spots me[line len=2]no, she's looking at Minori and breaks into a broad smile.",
+      "traduccion": "Lady Matou me ve[line len=2]no, está mirando a Minori, y se le dibuja una gran sonrisa."
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "37393",
+      "original": "\"Ah, Minori!\"",
+      "traduccion": "\"¡Ah, Minori!\""
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "37394",
+      "original": "\"It's all right. You're just in time, Captain.\"",
+      "traduccion": "\"No se preocupe, capitana. Llegó justo a tiempo.\""
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "37395",
+      "original": "\"Thank you, Minori.\"",
+      "traduccion": "\"Gracias, Minori.\""
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "37396",
+      "original": "Lady Rider and Mitsuzuri's brother hold the door open for Lady Matou to enter.",
+      "traduccion": "Lady Rider y el hermano de Mitsuzuri sujetan la puerta para que suba Lady Matou."
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "37397",
+      "original": "Minori is particularly enthusiastic about it.[lr]",
+      "traduccion": "Minori lo hace con especial entusiasmo.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "37398",
+      "original": "This is... [chgfg time=300 storage=氷室制服02a(中) textoff=0]I remember now. Mitsuzuri's brother has a crush on Lady Matou, I believe.[lr]",
+      "traduccion": "Esto es... [chgfg time=300 storage=氷室制服02a(中) textoff=0]Ya me acuerdo. Si no me equivoco, el hermano de Mitsuzuri está enamorado de Lady Matou.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "37399",
+      "original": "Now I understand his negative reaction to hearing Emiya's name.[lr]",
+      "traduccion": "Ahora entiendo su mala reacción al oír el nombre de Emiya.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "37400",
+      "original": "[chgfg time=300 storage=氷室制服02c(中) textoff=0][line len=3]How interesting.[lr]",
+      "traduccion": "[chgfg time=300 storage=氷室制服02c(中) textoff=0][line len=3]Qué interesante.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "37401",
+      "original": "I sense that I've acquired another important piece of the puzzle.",
+      "traduccion": "Tengo la sensación de haber encontrado otra pieza importante del rompecabezas."
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "37402",
+      "original": "\"Aha...\"",
+      "traduccion": "\"Ajá...\""
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "37403",
+      "original": "I find myself grinning.[lr]",
+      "traduccion": "Me descubro sonriendo.[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "37404",
+      "original": "But I can't just stand here grinning and miss the bus. [clfg time=300 rule=シャッター左から storage=氷室制服01e(中) textoff=0]I get on, following after Mitsuzuri's brother.[lr]",
+      "traduccion": "Pero no puedo quedarme aquí sonriendo y perder el autobús. [clfg time=300 rule=シャッター左から storage=氷室制服01e(中) textoff=0]Subo detrás del hermano de Mitsuzuri.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "37405",
+      "original": "A giggle slips out while I'm facing his back.",
+      "traduccion": "Se me escapa una risita mientras le miro la espalda."
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "37406",
+      "original": "\"W-what, Himuro-senpai?\"",
+      "traduccion": "\"¿Q-qué pasa, Himuro-senpai?\""
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "37407",
+      "original": "\"No...nothing... Hehehe...\"",
+      "traduccion": "\"No... Nada... Je, je, je...\""
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "37408",
+      "original": "During the bus ride, my guess turns into conviction.[lr]",
+      "traduccion": "Durante el viaje en autobús, mi suposición se convierte en certeza.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "37409",
+      "original": "[fg opacity=180 index=1000 time=300 pos=rc storage=三法01d頬(近) textoff=0]Lady Matou addresses her club junior a few times, and he's clearly conscious of her. He tries to hide it, but it's futile.",
+      "traduccion": "[fg opacity=180 index=1000 time=300 pos=rc storage=三法01d頬(近) textoff=0]Lady Matou le habla unas cuantas veces a su compañero menor del club y él está pendiente de cada palabra. Intenta disimularlo, en vano."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "37410",
+      "original": "It's enough to make me question how Lady Matou hasn't noticed.[lr]",
+      "traduccion": "Hasta me pregunto cómo es que Lady Matou no se ha dado cuenta.[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "37411",
+      "original": "Her innocent remarks, her \"Thanks Minori, you are a lifesaver,\" send Minori through alternating throes of joy and anxiety.",
+      "traduccion": "Sus comentarios inocentes, como «Gracias, Minori, me salvaste», lo hacen pasar de la alegría a la ansiedad y de vuelta otra vez."
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "37412",
+      "original": "Budding romance. This kid's got potential, I'm sure of that.",
+      "traduccion": "Un romance incipiente. Este chico tiene potencial, de eso estoy segura."
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "37413",
+      "original": "\"...This is what makes it so interesting.\"",
+      "traduccion": "\"...Eso es lo que lo hace tan interesante.\""
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "37414",
+      "original": "I mutter to myself. The beautiful Lady Rider stands next to me.[lr]",
+      "traduccion": "Lo murmuro para mí. La hermosa Lady Rider está a mi lado.[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "37415",
+      "original": "For some reason, while we both watch Lady Matou and Mitsuzuri's brother, we've become less wary of each other... Is it because we look similar? Nah, can't be.",
+      "traduccion": "Por alguna razón, mientras las dos observamos a Lady Matou y al hermano de Mitsuzuri, hemos bajado la guardia entre nosotras... ¿Será porque nos parecemos? No, imposible."
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "37416",
+      "original": "The sight seems to make her uneasy.[lr]",
+      "traduccion": "La escena parece inquietarla.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "37417",
+      "original": "I'm curious about Lady Rider's relationship with Lady Matou. Is she a live-in tutor? She has a vibe of an attendant to me, like a lady-in-waiting or a secretary.",
+      "traduccion": "Me intriga qué relación tiene Lady Rider con Lady Matou. ¿Será una tutora que vive con ella? Me da la impresión de ser una asistente, como una dama de compañía o una secretaria."
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "37418",
+      "original": "\"Is this interesting to you, Kane?\"",
+      "traduccion": "\"¿Esto te parece interesante, Kane?\""
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "37419",
+      "original": "\"You know my name...[lr]",
+      "traduccion": "\"Sabes mi nombre...[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "37420",
+      "original": "Isn't it, though? I can't help but feel that way, watching Mitsuzuri's little brother.\"",
+      "traduccion": "¿No te parece interesante? A mí me resulta imposible no encontrarlo interesante cuando miro al hermano de Mitsuzuri.\""
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "37421",
+      "original": "\"I'm worried about Sakura. I can tell Minori isn't a bad person, though.\"",
+      "traduccion": "\"Me preocupa Sakura. Aunque se nota que Minori no es mala persona.\""
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "37422",
+      "original": "She's beautiful indeed, but I sense a lack of confidence from her speech.[lr]",
+      "traduccion": "Es hermosa, desde luego, pero en su voz percibo falta de confianza.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "37423",
+      "original": "[chgfg time=300 storage=ライダー私服01e(中) textoff=0]In fact, you might even think I'm older from the way she acts. I don't know her age, but I would say it's somewhere between twenty and thirty years old.",
+      "traduccion": "[chgfg time=300 storage=ライダー私服01e(中) textoff=0]De hecho, por su actitud cualquiera pensaría que yo soy mayor. No sé cuántos años tiene, pero diría que entre veinte y treinta."
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "37424",
+      "original": "\"They're quite heartwarming, to me.\"",
+      "traduccion": "\"A mí me parece una escena muy tierna.\""
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "37425",
+      "original": "\"Are they...?\"",
+      "traduccion": "\"¿Tú crees...?\""
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "37426",
+      "original": "Mitsuzuri's brother and Lady Matou walk a few paces in front of us.[lr]",
+      "traduccion": "El hermano de Mitsuzuri y Lady Matou caminan unos pasos por delante.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "37427",
+      "original": "I strain my ears to hear them.",
+      "traduccion": "Aguzo el oído para escucharlos."
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "37428",
+      "original": "\"You're going to be in the rookie division of the fall tournament, right?\"",
+      "traduccion": "\"Vas a participar en la categoría de novatos del torneo de otoño, ¿verdad?\""
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "37429",
+      "original": "\"Yes. I'll do my best for the club and the seniors.\"",
+      "traduccion": "\"Sí. Haré todo lo que pueda por el club y por los compañeros mayores.\""
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "37430",
+      "original": "\"Minori, you were quick to be the first one to step up. You really are your sister's brother.\"",
+      "traduccion": "\"Minori, fuiste el primero en ofrecerte. Sí que eres hermano de tu hermana.\""
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "37431",
+      "original": "\"N-no, you flatter me. I'm not nearly as good as you or my sister. Where are you headed today, anyway?\"",
+      "traduccion": "\"N-no, usted me halaga. No soy ni de lejos tan bueno como usted o mi hermana. A todo esto, ¿adónde va hoy?\""
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "37432",
+      "original": "\"I'm going shopping with Rider. What about you?\"",
+      "traduccion": "\"Voy de compras con Rider. ¿Y tú?\""
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "37433",
+      "original": "\"I, uh... I'm just going to hang around, [cacheimage storage=三法01d頬(近)][wvl][chgfg time=300 storage=三法01d頬(近) textoff=0]um...\"",
+      "traduccion": "\"Yo, eh... Solo voy a dar una vuelta, [cacheimage storage=三法01d頬(近)][wvl][chgfg time=300 storage=三法01d頬(近) textoff=0]eh...\""
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "37434",
+      "original": "He's trying so hard. I want to encourage him to ask her out.",
+      "traduccion": "Se está esforzando tanto que me dan ganas de animarlo a que la invite a salir."
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "37435",
+      "original": "...Hold on, Kane Himuro. Stop mixing business and pleasure. You're forgetting all about Tohsaka and Emiya.[lr]",
+      "traduccion": "...Espera, Kane Himuro. Deja de mezclar el deber con el placer. Te estás olvidando por completo de Tohsaka y Emiya.[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "37436",
+      "original": "While it pains me to leave these two behind...I have my own matters to pursue.",
+      "traduccion": "Aunque me duele dejar atrás a estos dos, tengo asuntos propios que atender."
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "37437",
+      "original": "\"...Oh right, Mitsuzuri's brother. Hey.\"",
+      "traduccion": "\"...Ah, cierto. Hermano de Mitsuzuri, oye.\""
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "37438",
+      "original": "\"What is it, Himuro-senpai?\"",
+      "traduccion": "\"¿Qué pasa, Himuro-senpai?\""
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "37439",
+      "original": "Minori looks a little annoyed, like I just interrupted a tender moment.[lr]",
+      "traduccion": "Minori se ve algo molesto, como si acabara de interrumpir un momento tierno.[lr]"
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "sha256_origen": "95fa72d98088b245080f6f37720ee709d1a435e26269f9c5423280f70a5c1b55",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5j3ou22omt3bc63lua4dcf5rj4.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "13949",
+      "original": "A day goes by.[lr]",
+      "traduccion": "Pasa un día.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "13950",
+      "original": "It was only an hour or so for us, but the sun has gone around once.",
+      "traduccion": "Para nosotros solo ha sido una hora más o menos, pero el sol ya dio una vuelta completa."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "13951",
+      "original": "\"...Hey. I'm a little tired.\"[lr]",
+      "traduccion": "\"...Oye. Estoy un poco cansada.\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "13952",
+      "original": "\"...Yeah. I'm a little tired, too.\"[lr]",
+      "traduccion": "\"...Sí. Yo también estoy un poco cansado.\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "13953",
+      "original": "We talk without making eye contact.[lr]",
+      "traduccion": "Hablamos sin mirarnos a los ojos.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "13954",
+      "original": "There's an oppressive feeling from being trapped in the box, but my embarrassment of being super close to Tohsaka is more overpowering.",
+      "traduccion": "Estar atrapado en la caja resulta agobiante, pero me puede más la vergüenza de tener a Tohsaka tan cerca."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "13957",
+      "original": "Um, I feel like I want to stay like this forever, but being confined isn't good for my mind and body.[lr]",
+      "traduccion": "Eh, me gustaría quedarme así para siempre, pero estar encerrado no le hace bien ni a mi cuerpo ni a mi cabeza.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "13958",
+      "original": "We need to seriously find a way out soon[line len=3]",
+      "traduccion": "Ya tenemos que ponernos en serio a buscar una salida[line len=3]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "13959",
+      "original": "\"[line len=3]Yeah. We can't stay like this forever.[lr]",
+      "traduccion": "\"[line len=3]Sí. No podemos quedarnos así para siempre.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "13960",
+      "original": "We need to act on our own instead of waiting for help.\"[lr]",
+      "traduccion": "Tenemos que actuar por nuestra cuenta y dejar de esperar que alguien nos ayude.\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "13961",
+      "original": "\"...Tohsaka.\"[lr]",
+      "traduccion": "\"...Tohsaka.\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "13962",
+      "original": "Tohsaka was faster to rise to action than my determination.[lr]",
+      "traduccion": "Tohsaka se pone en marcha antes de que yo termine de armarme de valor.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "13963",
+      "original": "I don't know what her motive is, but she seems to be more fired up than me.",
+      "traduccion": "No sé qué la motiva, pero parece más decidida que yo."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "13964",
+      "original": "\"Look, it's a box full of mysteries, but one thing that's for certain is that the lid and the outside are physically connected. This is a simple yet absolute law.[lr]",
+      "traduccion": "\"Mira, esta caja está llena de misterios, pero de algo podemos estar seguros. La tapa está físicamente unida al exterior. Es una regla sencilla e innegable.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "13965",
+      "original": "Then[line len=3]\"[lr]",
+      "traduccion": "Entonces[line len=3]\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "13966",
+      "original": "\"...You're saying we should use brute force before thinking too hard, huh?[lr]",
+      "traduccion": "\"...Dices que probemos con fuerza bruta antes de darle más vueltas, ¿eh?[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "13967",
+      "original": "Yeah, we should just push the lid open together since the lid is right above us.\"",
+      "traduccion": "Sí, empujemos juntos la tapa. La tenemos justo encima.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "13968",
+      "original": "We act immediately once that's decided.[lr]",
+      "traduccion": "En cuanto lo decidimos, nos ponemos a ello.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "13969",
+      "original": "Like checking the elasticity of a cushion, [se storage=se041.wav]I put my hand against the inner lid.",
+      "traduccion": "Como si comprobara la elasticidad de un cojín, [se storage=se041.wav]apoyo la mano contra la tapa por dentro."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "13970",
+      "original": "\"One, two...\"[lr]",
+      "traduccion": "\"Una, dos...\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "13971",
+      "original": "\"Three!\"[rf]",
+      "traduccion": "\"¡Tres!\"[rf]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "13972",
+      "original": "We try to extend our bodies[line len=3]and[line len=3][lr]",
+      "traduccion": "Intentamos estirar el cuerpo[line len=3]y[line len=3][lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "13973",
+      "original": "Dammit, it's not budging...!",
+      "traduccion": "¡Maldición, ni se mueve...!"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "13974",
+      "original": "\"...As expected of my grandmaster's treasure box.\"[lr]",
+      "traduccion": "\"...Era de esperar del cofre de mi gran maestro.\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "13975",
+      "original": "\"Don't be impressed, Tohsaka[line len=3]oh yeah!\"[lr]",
+      "traduccion": "\"No te quedes admirándolo, Tohsaka[line len=3]¡Ah, ya sé!\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "13976",
+      "original": "I grab the cane from earlier.[lr]",
+      "traduccion": "Agarro el bastón de antes.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "13977",
+      "original": "If I shove this into the small opening of the lid and use it as a lever to push up[line len=3]",
+      "traduccion": "Si lo meto en la pequeña abertura de la tapa y hago palanca para levantarla[line len=3]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "13978",
+      "original": "\"...Forget about the cane, Shirou.\"[lr]",
+      "traduccion": "\"...Olvídate del bastón, Shirou.\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "13979",
+      "original": "\"Oof... Then!\"",
+      "traduccion": "\"Uf... ¡Entonces!\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "13980",
+      "original": "I flip upside [se storage=se288.wav]down in the treasure box.[lr]",
+      "traduccion": "Me pongo cabeza [se storage=se288.wav]abajo dentro del cofre.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "13981",
+      "original": "If using my arms doesn't work, then using my legs will give three times more power, and using my back will give five times more power![lr]",
+      "traduccion": "Si con los brazos no funciona, ¡con las piernas tendré el triple de fuerza! ¡Y con la espalda, cinco veces más![lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "13982",
+      "original": "If that doesn't work, then I'll Strengthen my legs and double the power![lr]",
+      "traduccion": "¡Y si eso tampoco funciona, usaré Strengthening en las piernas para duplicar la fuerza![lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "13983",
+      "original": "But, before that...",
+      "traduccion": "Pero antes..."
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "13984",
+      "original": "\"W-Where are you touching, what are you, ah!\"[lr]",
+      "traduccion": "\"¿D-Dónde estás tocando? ¿Qué haces? ¡Ah!\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "13985",
+      "original": "An absurd attack is added.[lr]",
+      "traduccion": "Y encima me llevo un ataque desmedido.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "13986",
+      "original": "When I tried to change my position, [se storage=se226.wav]my arm touched Tohsaka's chest,[se volume=50 storage=se163.wav] my head touched her thigh,[lr]",
+      "traduccion": "Cuando intenté cambiar de posición, [se storage=se226.wav]le rocé el pecho a Tohsaka con el brazo[se volume=50 storage=se163.wav] y el muslo con la cabeza.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "13987",
+      "original": "and just from getting into a position like I'm peeking from below, ouch!",
+      "traduccion": "Y solo por quedar en una postura en la que parece que estoy espiando desde abajo... ¡Ay!"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "13988",
+      "original": "\"Tohsaka, lift up your legs too[line len=3]\"[wvs][se storage=se528.wav][lr]",
+      "traduccion": "\"Tohsaka, levanta tú también las piernas[line len=3]\"[wvs][se storage=se528.wav][lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "13989",
+      "original": "\"AS IF!!![lr]",
+      "traduccion": "\"¡¡¡NI LO SUEÑES!!![lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "13990",
+      "original": "[se storage=se122.wav]What, you pervert! [wvl][se storage=se230.wav]Blockhead! [wvl][se storage=se229.wav]Scarecrow![wvl][se storage=se265.wav] Stupid apron!\"",
+      "traduccion": "[se storage=se122.wav]¡Pero qué pervertido! [wvl][se storage=se230.wav]¡Cabeza hueca! [wvl][se storage=se229.wav]¡Espantapájaros![wvl][se storage=se265.wav] ¡Delantal idiota!\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "13991",
+      "original": "The latter half turns into [se storage=se149.wav]swearing that doesn't make any sense.[se storage=se123.wav][lr]",
+      "traduccion": "Al final, [se storage=se149.wav]los insultos ya ni tienen sentido.[se storage=se123.wav][lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "13992",
+      "original": "Guh, her attacks [se storage=se151.wav]are becoming more and more accurate, and I start tasting iron [se storage=se528.wav]in the back of my nose like she's aiming for a KO...!",
+      "traduccion": "Uf, cada vez [se storage=se151.wav]atina mejor con los golpes y empiezo a sentir sabor a hierro [se storage=se528.wav]en lo profundo de la nariz, como si quisiera dejarme fuera de combate..."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "13993",
+      "original": "\"Got it, so stop, I said I'll stop so stop!\"[lr]",
+      "traduccion": "\"¡Entendido, para! ¡Dije que voy a parar, así que para tú también!\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "13994",
+      "original": "[se storage=se065.wav]I go back to my original position. [se volume=50 storage=se075.wav][lr]",
+      "traduccion": "[se storage=se065.wav]Vuelvo a mi posición original. [se volume=50 storage=se075.wav][lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "13995",
+      "original": "[se storage=se205.wav]If I'm going to keep getting punched by Tohsaka like this, [se storage=se231.wav]I feel like the only thing that'll be escaping is my spirit from my body.",
+      "traduccion": "[se storage=se205.wav]Si Tohsaka sigue golpeándome así, [se storage=se231.wav]tengo la sensación de que lo único que va a escapar será el alma de mi cuerpo."
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "13996",
+      "original": "Tohsaka starts to breathe heavily like a cat.[lr]",
+      "traduccion": "Tohsaka empieza a respirar con fuerza, como una gata.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "13997",
+      "original": "...I'm troubled. Even her breathing starts to feel hot when I'm next to her.",
+      "traduccion": "...Esto es un problema. Aquí tan cerca, hasta su respiración empieza a sentirse caliente."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "13998",
+      "original": "\"...You used all that chaos as a chance to feel me up.\"[lr]",
+      "traduccion": "\"...Aprovechaste el alboroto para manosearme.\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "13999",
+      "original": "\"I didn't have any ill intentions, so forgive me... Tohsaka, are these your glasses?\"[lr]",
+      "traduccion": "\"No lo hice con mala intención, perdóname... Tohsaka, ¿estos anteojos son tuyos?\"[lr]"
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "sha256_origen": "7791100839f17ffbda974c53a2201f188d19a7df0f604a722b2346fce5b6a2e1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/statictext.epk",
+  "entradas": [
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "358",
+      "original": "Go to sleep resenting Sella",
+      "traduccion": "Ir a dormir guardándole rencor a Sella"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "359",
+      "original": "Do my best...?",
+      "traduccion": "¿Hacer lo que pueda...?"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "372",
+      "original": "Oh yeah, I'll go to the ruins",
+      "traduccion": "Ah, sí, iré a las ruinas"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "524",
+      "original": "Sleep over",
+      "traduccion": "Quedarme a dormir"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "525",
+      "original": "Go home",
+      "traduccion": "Volver a casa"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "381",
+      "original": "Speak as the Cup of Heaven",
+      "traduccion": "Hablar como la Copa del Cielo"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "393",
+      "original": "What should we talk about...?",
+      "traduccion": "¿De qué deberíamos hablar...?"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "1",
+      "original": "午後・教会から",
+      "traduccion": "Por la tarde, desde la iglesia"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "13",
+      "original": "街マップ・港・午後から",
+      "traduccion": "Mapa de la ciudad: desde el puerto, por la tarde"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "22",
+      "original": "What a Warrior Knows",
+      "traduccion": "Lo que sabe un guerrero"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "23",
+      "original": "That Past is Already...",
+      "traduccion": "Ese pasado ya es..."
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "24",
+      "original": "Horn (Silent)",
+      "traduccion": "Cuerno (silencioso)"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "25",
+      "original": "Horn (Certain)",
+      "traduccion": "Cuerno (certero)"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "26",
+      "original": "Lancer's Heaven I",
+      "traduccion": "El cielo de Lancer I"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "27",
+      "original": "Lancer's Heaven II",
+      "traduccion": "El cielo de Lancer II"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "28",
+      "original": "Lancer's Heaven III",
+      "traduccion": "El cielo de Lancer III"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "29",
+      "original": "Festival Day",
+      "traduccion": "Día del festival"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "30",
+      "original": "That Night: Scary Stories",
+      "traduccion": "Aquella noche: historias de terror"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "33",
+      "original": "One Night at Kageyama",
+      "traduccion": "Una noche en Kageyama"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "34",
+      "original": "Return",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "35",
+      "original": "To the Night Town (Patrol)",
+      "traduccion": "A la ciudad de noche (patrulla)"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "36",
+      "original": "Resplendent Moon, Distant Night",
+      "traduccion": "Luna resplandeciente, noche distante"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "38",
+      "original": "All Clear (1)",
+      "traduccion": "Zona despejada (1)"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "39",
+      "original": "All Clear (2)",
+      "traduccion": "Zona despejada (2)"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "40",
+      "original": "All Clear (3)",
+      "traduccion": "Zona despejada (3)"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "41",
+      "original": "Sage's Return",
+      "traduccion": "El regreso del sabio"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "42",
+      "original": "End of Four Nights",
+      "traduccion": "El fin de las cuatro noches"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "43",
+      "original": "Dead Bridge (I)",
+      "traduccion": "Puente muerto (I)"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "44",
+      "original": "Silver Thread",
+      "traduccion": "Hilo de plata"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "45",
+      "original": "Haunted Mansion",
+      "traduccion": "Mansión embrujada"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "46",
+      "original": "His Shore",
+      "traduccion": "Su orilla"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "48",
+      "original": "Appreciating an Execution",
+      "traduccion": "Cómo apreciar una ejecución"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "51",
+      "original": "To the Night Town (Battle)",
+      "traduccion": "A la ciudad de noche (combate)"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "37",
+      "original": "Defender of the Mountain Gate",
+      "traduccion": "Defensor de la puerta de la montaña"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "54",
+      "original": "All Clear (I)",
+      "traduccion": "Zona despejada (I)"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "55",
+      "original": "All Clear (II)",
+      "traduccion": "Zona despejada (II)"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "56",
+      "original": "All Clear (III)",
+      "traduccion": "Zona despejada (III)"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "57",
+      "original": "Sage's Return",
+      "traduccion": "El regreso del sabio"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "58",
+      "original": "Events of the Haunted Night",
+      "traduccion": "Sucesos de la noche embrujada"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "59",
+      "original": "Dead Bridge (II)",
+      "traduccion": "Puente muerto (II)"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "60",
+      "original": "Peaceful Shinto",
+      "traduccion": "Shinto en calma"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "61",
+      "original": "His Shore",
+      "traduccion": "Su orilla"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "63",
+      "original": "Confrontation",
+      "traduccion": "Enfrentamiento"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "64",
+      "original": "Final Battle",
+      "traduccion": "Batalla final"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "52",
+      "original": "The Student Council President is Safe and Sound.",
+      "traduccion": "El presidente del consejo estudiantil está sano y salvo."
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "66",
+      "original": "Rider and Sandwich",
+      "traduccion": "Rider y un sándwich"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "53",
+      "original": "Sakura and the Handmade Lunch",
+      "traduccion": "Sakura y el almuerzo casero"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "68",
+      "original": "アルバイト。今日は、",
+      "traduccion": "Trabajo de medio tiempo. Hoy..."
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "69",
+      "original": "Illya Strikes Back!",
+      "traduccion": "¡Illya contraataca!"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "99",
+      "original": "Life Coaching",
+      "traduccion": "Lecciones de vida"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "71",
+      "original": "Sisters' Lunch",
+      "traduccion": "El almuerzo de las hermanas"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "75",
+      "original": "Light of the Way Home",
+      "traduccion": "La luz del camino a casa"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "76",
+      "original": "Rampaging Cat and Tiger Family",
+      "traduccion": "Gato desbocado y familia de tigres"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "77",
+      "original": "Delivery Caster",
+      "traduccion": "Caster a domicilio"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "78",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "79",
+      "original": "Why Don't We Hold a Training Camp?",
+      "traduccion": "¿Y si organizamos un campamento de entrenamiento?"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "80",
+      "original": "Kyudo Club's Big Problem",
+      "traduccion": "El gran problema del club de kyudo"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "81",
+      "original": "Fuji-nee Teaching Form",
+      "traduccion": "El estilo de enseñanza de Fuji-nee"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "82",
+      "original": "Rin and Mitsuzuri's School Scenery",
+      "traduccion": "Rin y Mitsuzuri en la escuela"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "83",
+      "original": "Let's Go Eat Lunch!",
+      "traduccion": "¡Vamos a almorzar!"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "84",
+      "original": "Magic Crest's Heat",
+      "traduccion": "El calor del Magic Crest"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "88",
+      "original": "Loitering on Streets",
+      "traduccion": "Deambulando por las calles"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "89",
+      "original": "Getting Ready for the School Festival",
+      "traduccion": "Preparativos para el festival escolar"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "90",
+      "original": "放課後。誰と帰る？",
+      "traduccion": "Después de clases. ¿Con quién regreso?"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "91",
+      "original": "約束はない。一人で。",
+      "traduccion": "No quedé con nadie. Volveré por mi cuenta."
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "100",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "93",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "94",
+      "original": "Makidera and Rin's Pendant",
+      "traduccion": "Makidera y el colgante de Rin"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "95",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "96",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "97",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "98",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "107",
+      "original": "Suspicious Duo",
+      "traduccion": "Dúo sospechoso"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "101",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "102",
+      "original": "Kyudo Club's Daily Life",
+      "traduccion": "El día a día del club de kyudo"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "105",
+      "original": "放課後。誰と帰る？",
+      "traduccion": "Después de clases. ¿Con quién regreso?"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "106",
+      "original": "約束はない。一人で。",
+      "traduccion": "No quedé con nadie. Volveré por mi cuenta."
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "108",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "109",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    }
+  ]
+}

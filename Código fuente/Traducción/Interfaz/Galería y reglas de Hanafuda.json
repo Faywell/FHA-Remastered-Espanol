@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 679,
+      "columna": "string",
+      "id": "1000852",
+      "original": "Japunika Assassination Manual",
+      "traduccion": "Manual de asesinato Japunika"
+    },
+    {
+      "linea": 680,
+      "columna": "string",
+      "id": "1000855",
+      "original": "Review / Revenge",
+      "traduccion": "Repaso / Venganza"
+    },
+    {
+      "linea": 682,
+      "columna": "string",
+      "id": "1000869",
+      "original": "October 8",
+      "traduccion": "8 de octubre"
+    },
+    {
+      "linea": 683,
+      "columna": "string",
+      "id": "1000870",
+      "original": "October 9",
+      "traduccion": "9 de octubre"
+    },
+    {
+      "linea": 684,
+      "columna": "string",
+      "id": "1000871",
+      "original": "October 10",
+      "traduccion": "10 de octubre"
+    },
+    {
+      "linea": 685,
+      "columna": "string",
+      "id": "1000872",
+      "original": "October 11",
+      "traduccion": "11 de octubre"
+    },
+    {
+      "linea": 688,
+      "columna": "string",
+      "id": "1000875",
+      "original": "Einzbern Castle",
+      "traduccion": "Castillo Einzbern"
+    },
+    {
+      "linea": 689,
+      "columna": "string",
+      "id": "1000876",
+      "original": "Other",
+      "traduccion": "Otras"
+    },
+    {
+      "linea": 690,
+      "columna": "string",
+      "id": "1000878",
+      "original": "Emiya Residence",
+      "traduccion": "Casa de los Emiya"
+    },
+    {
+      "linea": 691,
+      "columna": "string",
+      "id": "1000879",
+      "original": "Fuyuki City",
+      "traduccion": "Ciudad de Fuyuki"
+    },
+    {
+      "linea": 692,
+      "columna": "string",
+      "id": "1000880",
+      "original": "School",
+      "traduccion": "Escuela"
+    },
+    {
+      "linea": 693,
+      "columna": "string",
+      "id": "1000882",
+      "original": "Special Story",
+      "traduccion": "Historia especial"
+    },
+    {
+      "linea": 694,
+      "columna": "string",
+      "id": "1000883",
+      "original": "Side Story",
+      "traduccion": "Historia secundaria"
+    },
+    {
+      "linea": 695,
+      "columna": "string",
+      "id": "1000884",
+      "original": "Main Story",
+      "traduccion": "Historia principal"
+    },
+    {
+      "linea": 696,
+      "columna": "string",
+      "id": "1000885",
+      "original": "Nighttime Holy Grail War",
+      "traduccion": "Holy Grail War nocturna"
+    },
+    {
+      "linea": 697,
+      "columna": "string",
+      "id": "1000886",
+      "original": "Night",
+      "traduccion": "Noche"
+    },
+    {
+      "linea": 698,
+      "columna": "string",
+      "id": "1000887",
+      "original": "Ryudou Temple",
+      "traduccion": "Templo Ryudou"
+    },
+    {
+      "linea": 699,
+      "columna": "string",
+      "id": "1000892",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 703,
+      "columna": "string",
+      "id": "1000927",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 704,
+      "columna": "string",
+      "id": "1000932",
+      "original": "Gallery",
+      "traduccion": "Galería"
+    },
+    {
+      "linea": 705,
+      "columna": "string",
+      "id": "1000933",
+      "original": "Movie",
+      "traduccion": "Videos"
+    },
+    {
+      "linea": 706,
+      "columna": "string",
+      "id": "1000934",
+      "original": "Music",
+      "traduccion": "Música"
+    },
+    {
+      "linea": 707,
+      "columna": "string",
+      "id": "1000936",
+      "original": "Scene",
+      "traduccion": "Escenas"
+    },
+    {
+      "linea": 708,
+      "columna": "string",
+      "id": "1000955",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 709,
+      "columna": "string",
+      "id": "1001070",
+      "original": "Kyaah♥",
+      "traduccion": "¡Aah!♥"
+    },
+    {
+      "linea": 710,
+      "columna": "string",
+      "id": "1001071",
+      "original": "Team\tLand Fishing Star Series\tSaint Reborn and Her Merry Band",
+      "traduccion": "Equipo\tLand Fishing Star Series\tSaint Reborn and Her Merry Band"
+    },
+    {
+      "linea": 711,
+      "columna": "string",
+      "id": "1001072",
+      "original": "Team\tSeal Designation: Iron Arm Breaker",
+      "traduccion": "Equipo\tSeal Designation: Iron Arm Breaker"
+    },
+    {
+      "linea": 712,
+      "columna": "string",
+      "id": "1001073",
+      "original": "Team\tMy Seaweed\tOne-Man Big Show 2006",
+      "traduccion": "Equipo\tMy Seaweed\tOne-Man Big Show 2006"
+    },
+    {
+      "linea": 713,
+      "columna": "string",
+      "id": "1001074",
+      "original": "Team\tGrandpa and Cardiac Arrest\tHalitosis Senior, Bug Death King",
+      "traduccion": "Equipo\tGrandpa and Cardiac Arrest\tHalitosis Senior, Bug Death King"
+    },
+    {
+      "linea": 718,
+      "columna": "string",
+      "id": "1001079",
+      "original": "Gilgamesh (Small)",
+      "traduccion": "Gilgamesh (pequeño)"
+    },
+    {
+      "linea": 722,
+      "columna": "string",
+      "id": "1001083",
+      "original": "MP cost: ",
+      "traduccion": "Costo de MP: "
+    },
+    {
+      "linea": 723,
+      "columna": "string",
+      "id": "1001084",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Puede usarse al inicio de tu turno."
+    },
+    {
+      "linea": 724,
+      "columna": "string",
+      "id": "1001085",
+      "original": "When calling the match on the same turn this is used, adds the Unlimited Raise/Dead hand, worth points equivalent to the number of Kasu cards.",
+      "traduccion": "Si declaras el cierre en el mismo turno en que la usas, obtienes la mano Unlimited Raise/Dead, que vale tantos puntos como cartas Kasu."
+    },
+    {
+      "linea": 726,
+      "columna": "string",
+      "id": "1001087",
+      "original": "MP cost: ",
+      "traduccion": "Costo de MP: "
+    },
+    {
+      "linea": 727,
+      "columna": "string",
+      "id": "1001088",
+      "original": "Activates automatically during the opponent's round.",
+      "traduccion": "Se activa automáticamente durante el turno del oponente."
+    },
+    {
+      "linea": 728,
+      "columna": "string",
+      "id": "1001089",
+      "original": "Deals the damage you receive to the opponent.\t(Can only be used once per game)",
+      "traduccion": "Inflige al oponente el daño que recibes.\t(Solo puede usarse una vez por partida)"
+    },
+    {
+      "linea": 730,
+      "columna": "string",
+      "id": "1001091",
+      "original": "MP cost: ",
+      "traduccion": "Costo de MP: "
+    },
+    {
+      "linea": 731,
+      "columna": "string",
+      "id": "1001092",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Puede usarse al inicio de tu turno."
+    },
+    {
+      "linea": 732,
+      "columna": "string",
+      "id": "1001093",
+      "original": "Unconditionally creates the Gáe Bolg hand,\tworth 1–2 damage for each enemy player.",
+      "traduccion": "Forma sin condiciones la mano Gáe Bolg,\tque inflige entre 1 y 2 puntos de daño a cada oponente."
+    },
+    {
+      "linea": 734,
+      "columna": "string",
+      "id": "1001095",
+      "original": "MP cost: ",
+      "traduccion": "Costo de MP: "
+    },
+    {
+      "linea": 735,
+      "columna": "string",
+      "id": "1001096",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Puede usarse al inicio de tu turno."
+    },
+    {
+      "linea": 736,
+      "columna": "string",
+      "id": "1001097",
+      "original": "Steals a random (3–8) amount of MP from one of the enemy Servants.\tIf the enemy lacks this amount of MP, they take the difference in damage.",
+      "traduccion": "Roba una cantidad aleatoria de MP, entre 3 y 8, a uno de los Servants enemigos.\tSi el enemigo tiene menos MP, recibe la diferencia como daño."
+    },
+    {
+      "linea": 738,
+      "columna": "string",
+      "id": "1001099",
+      "original": "MP cost: ",
+      "traduccion": "Costo de MP: "
+    },
+    {
+      "linea": 739,
+      "columna": "string",
+      "id": "1001100",
+      "original": "Can be used at the start of your turn.",
+      "traduccion": "Puede usarse al inicio de tu turno."
+    },
+    {
+      "linea": 740,
+      "columna": "string",
+      "id": "1001101",
+      "original": "Allows you to see 2–3 cards in the opponent's hand, or 4–5 cards in the deck.",
+      "traduccion": "Te permite ver entre 2 y 3 cartas de la mano del oponente o entre 4 y 5 cartas del mazo."
+    },
+    {
+      "linea": 742,
+      "columna": "string",
+      "id": "1001103",
+      "original": "MP cost: ",
+      "traduccion": "Costo de MP: "
+    },
+    {
+      "linea": 743,
+      "columna": "string",
+      "id": "1001104",
+      "original": "Activates automatically during the opponent's round.",
+      "traduccion": "Se activa automáticamente durante el turno del oponente."
+    },
+    {
+      "linea": 744,
+      "columna": "string",
+      "id": "1001105",
+      "original": "Nullifies the opponent's attempt to call the match with their Noble Phantasm, and plays the Fragarach hand.",
+      "traduccion": "Anula el intento del oponente de cerrar la partida con su Noble Phantasm y juega la mano Fragarach."
+    },
+    {
+      "linea": 746,
+      "columna": "string",
+      "id": "1001107",
+      "original": "WP cost: ",
+      "traduccion": "Costo de WP: "
+    },
+    {
+      "linea": 747,
+      "columna": "string",
+      "id": "1001108",
+      "original": "Condition: 5 or fewer points remaining\tUsable at the start of your turn",
+      "traduccion": "Condición: quedan 5 puntos o menos.\tPuede usarse al inicio de tu turno."
+    },
+    {
+      "linea": 748,
+      "columna": "string",
+      "id": "1001109",
+      "original": "An illusory world which can only be reached with genuine, abyss-deep love and appreciation for the sea.\t\t\t*This spell indiscriminately targets everyone, due to the inexperienced caster's lack of control.\t*When the Bounded Field can no longer be maintained and is dispelled, the caster returns to the status before it was activated, for some reason.\t*There are 2 other Noble Phantasms, but they currently cannot be used.",
+      "traduccion": "Un mundo ilusorio al que solo se llega con un amor sincero y profundo por el mar.\t\t\t*El hechizo afecta a todos por igual porque quien lo lanza aún no sabe controlarlo.\t*Por alguna razón, cuando el Bounded Field ya no puede mantenerse y se disipa, quien lo lanzó vuelve al estado en que estaba antes de activarlo.\t*Hay otros 2 Noble Phantasms, pero por ahora no pueden usarse."
+    },
+    {
+      "linea": 750,
+      "columna": "string",
+      "id": "1001111",
+      "original": "MP cost: ",
+      "traduccion": "Costo de MP: "
+    },
+    {
+      "linea": 751,
+      "columna": "string",
+      "id": "1001112",
+      "original": "Activates automatically at the start of the match.",
+      "traduccion": "Se activa automáticamente al inicio de la partida."
+    },
+    {
+      "linea": 752,
+      "columna": "string",
+      "id": "1001113",
+      "original": "Disables the Noble Phantasm of one opposing male player.",
+      "traduccion": "Desactiva el Noble Phantasm de uno de los oponentes varones."
+    }
+  ]
+}

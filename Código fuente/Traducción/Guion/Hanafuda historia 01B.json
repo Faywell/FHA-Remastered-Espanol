@@ -1,0 +1,441 @@
+{
+  "sha256_origen": "74d29d86bcccc110c789de7a25db081f5ba6ed057aca053fa1ca04bb1dd22cf3",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2i0tlhfdg1a8ctpih59h3582mn.epk",
+  "entradas": [
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "43290",
+      "original": "\"I one-hundred percent believe that you [font italic=true]are[font italic=false] a Servant.\"",
+      "traduccion": "\"Creo al cien por ciento que [font italic=true]sí eres[font italic=false] una Servant.\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "43291",
+      "original": "\"But I don't know what you can do, yet.[lr]",
+      "traduccion": "\"Pero todavía no sé de qué eres capaz.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "43292",
+      "original": "I'll trust you once I know what abilities my Heroic Spirit has.\"",
+      "traduccion": "Confiaré en ti cuando sepa qué habilidades tiene mi Heroic Spirit.\""
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "43293",
+      "original": "\"Do you really not remember anything? Not even your name?\"",
+      "traduccion": "\"¿De verdad no recuerdas nada? ¿Ni siquiera tu nombre?\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "43294",
+      "original": "\"That's pretty unbelievable... Usually people say that to gloss over something they don't want to explain.\"",
+      "traduccion": "\"Cuesta mucho creerlo... La gente suele decir eso para encubrir algo que no quiere explicar.\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "43295",
+      "original": "\"Oof. You've got an ice-cold eye for observation.\"",
+      "traduccion": "\"Uf. Tienes un ojo despiadado para observar.\""
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "43296",
+      "original": "\"But...[l][hfchance layer=1][say storage=HSTR1_TIG_0340 _name=藤ねえ]but I really don't know! I'd like to know what class I am, too!\"",
+      "traduccion": "\"Pero...[l][hfchance layer=1][say storage=HSTR1_TIG_0340 _name=藤ねえ]¡pero de verdad no lo sé! ¡A mí también me gustaría saber de qué clase soy!\""
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "43297",
+      "original": "\"Huh, so you don't even know which Servant you are. ...Hehe, how interesting. I'm looking forward to seeing you figure it out.\"",
+      "traduccion": "\"Ah, ni siquiera sabes qué Servant eres. ...Je, je, qué interesante. Tengo ganas de verte averiguarlo.\""
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "43298",
+      "original": "\"You know? Then tell me.[lr]",
+      "traduccion": "\"¿Tú lo sabes? Entonces dímelo.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "43299",
+      "original": "[hffacechg chara=藤ねえ face=まったく2 layer=1 time=200][hfsigh layer=1]It doesn't really matter what class I am, but knowing it would make me feel better.\"",
+      "traduccion": "[hffacechg chara=藤ねえ face=まったく2 layer=1 time=200][hfsigh layer=1]En realidad no importa de qué clase soy, pero me sentiría mejor si lo supiera.\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "43300",
+      "original": "\"Nope! Everything has to follow equivalent exchange.[lr]",
+      "traduccion": "\"¡Nada de eso! Todo tiene que ajustarse al intercambio equivalente.[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "43301",
+      "original": "[hffacechg chara=ブルマイリヤ face=ふっ time=200][hfstamp layer=0]I'll tell you once you tell me what you're hiding. I'll tell your very flesh and blood.\"",
+      "traduccion": "[hffacechg chara=ブルマイリヤ face=ふっ time=200][hfstamp layer=0]Te lo diré cuando me cuentes lo que escondes. Se lo diré a tu propia carne y sangre.\""
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "43302",
+      "original": "\"Kuh! Those devilish charms won't work on me, you little hellion!\"",
+      "traduccion": "\"¡Tsk! ¡Ese encanto diabólico no va a funcionar conmigo, diablilla!\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "43303",
+      "original": "\"I-I'm not hiding anything, really![lr]",
+      "traduccion": "\"¡N-no estoy escondiendo nada, de verdad![lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "43304",
+      "original": "I remember my True Name, but I'm keeping it secret because I totally plan to betray you!\"",
+      "traduccion": "Recuerdo mi True Name, pero lo mantengo en secreto porque pienso traicionarte en cuanto pueda.\""
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "43306",
+      "original": "\"Oh [wvs][hfchance layer=1][say storage=HSTR1_TIG_0430 _name=藤ねえ]crap, I said the quiet part out loud!\"",
+      "traduccion": "\"Ay, [wvs][hfchance layer=1][say storage=HSTR1_TIG_0430 _name=藤ねえ]rayos, ¡dije en voz alta lo que tenía que callarme!\""
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "43307",
+      "original": "\"But being too honest to keep secrets is a tiny virtue, too, so my Master can rest easy![heart]\"",
+      "traduccion": "\"Aunque ser demasiado honesta para guardar un secreto también es una pequeña virtud, ¡así que mi Master puede estar tranquila![heart]\""
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "43308",
+      "original": "\"...You really are an honest Servant.\"",
+      "traduccion": "\"...De verdad que eres una Servant honesta.\""
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "43309",
+      "original": "\"All right, I'll make sure to reserve one Command Spell. My last order will be to make you run around a tree for the rest of your life.[humming]\"",
+      "traduccion": "\"Bien, me aseguraré de reservar un Command Spell. Mi última orden será que corras alrededor de un árbol el resto de tu vida.[humming]\""
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "43310",
+      "original": "\"Eek![whitestar] That's just like my Master to respond to dark jokes with more dark humor. So reassuring.\"",
+      "traduccion": "\"¡Iiiiih![whitestar] Tan propio de mi Master responder a los chistes macabros con más humor negro. Qué tranquilizador.\""
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "43311",
+      "original": "\"Gahhh, I'll make you use all of them up if it's the last thing I do.\"",
+      "traduccion": "\"¡Aaah, haré que los gastes todos, aunque sea lo último que haga!\""
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "43312",
+      "original": "\"...Go ahead. That's what it means to be Master and Servant, anyway.\"",
+      "traduccion": "\"...Adelante. Al fin y al cabo, eso significa ser Master y Servant.\""
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "43313",
+      "original": "\"Still, if I don't know your name, I won't know what to call you, never mind come up with strategies. Do you at least remember the fighting style you're good at, or anything like that?\"",
+      "traduccion": "\"Aun así, si no sé tu nombre no sabré cómo llamarte, y mucho menos podré idear estrategias. ¿Al menos recuerdas qué estilo de combate se te da bien, o algo así?\""
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "43314",
+      "original": "\"Hmm. If I had to say, it's Tora.[lr]",
+      "traduccion": "\"Mmm. Si tuviera que decirlo, sería Tora.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "43315",
+      "original": "Yeah, you can call me the Tora Servant!\"",
+      "traduccion": "Sí, ¡puedes llamarme la Servant Tora!\""
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "43316",
+      "original": "\"Tora? Oh, like a tiger? I'll just call you Taiga, then.\"",
+      "traduccion": "\"¿Tora? Ah, ¿como un tigre? Entonces te llamaré Taiga.\""
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "43317",
+      "original": "\"Gah! Why are you switching to Japanese!?[lr]",
+      "traduccion": "\"¡Uf! ¡¿Por qué te pasas al japonés?![lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "43318",
+      "original": "You're German, so at least say 'der tiger' like a German would!\"",
+      "traduccion": "¡Eres alemana, así que al menos di «der Tiger» como lo diría una alemana!\""
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "43319",
+      "original": "\"Taiga's shorter and sweeter. Remember what I said about the small ruling the big?\"",
+      "traduccion": "\"Taiga es más corto y más lindo. ¿Recuerdas lo que dije de que lo pequeño mande sobre lo grande?\""
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "43320",
+      "original": "\"Let's go, Taiga. First, we need to report to the church as agreed.\"",
+      "traduccion": "\"Vamos, Taiga. Primero tenemos que presentarnos en la iglesia, como acordamos.\""
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "43321",
+      "original": "\"Waaaaah![lr]",
+      "traduccion": "\"¡Buaaaah![lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "43322",
+      "original": "Don't call me Taiga!!!\"[nolr][p]",
+      "traduccion": "¡¡¡No me llames Taiga!!!\"[nolr][p]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "43323",
+      "original": "\"I see.[lr]",
+      "traduccion": "\"Ya veo.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "43324",
+      "original": "So we just need to beat the other six teams?\"",
+      "traduccion": "Entonces solo tenemos que derrotar a los otros seis equipos.\""
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "43325",
+      "original": "\"Yeah. The other Masters each have stars, so we need to defeat them and take the stars for ourselves.\"",
+      "traduccion": "\"Sí. Cada uno de los otros Masters tiene estrellas, así que tenemos que derrotarlos y quedarnos con ellas.\""
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "43326",
+      "original": "\"The Holy Grail will appear to the team who has all seven stars and grant our wish.\"",
+      "traduccion": "\"El Holy Grail se le aparecerá al equipo que reúna las siete estrellas y concederá nuestro deseo.\""
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "43327",
+      "original": "\"I-[l][hfchance layer=1][say storage=HSTR1_TIG_0570 _name=藤ねえ]incredible... So you mean if we get the Holy Grail, it won't be a pipe dream to get our own routes!?\"",
+      "traduccion": "\"I-[l][hfchance layer=1][say storage=HSTR1_TIG_0570 _name=藤ねえ]increíble... ¡¿Quieres decir que, si conseguimos el Holy Grail, tener nuestras propias rutas ya no será un sueño imposible?!\""
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "43328",
+      "original": "\"Of course! You can be a school heroine, a murder mystery heroine, or even a world domination heroine! It's all in the palm of your hand!\"",
+      "traduccion": "\"¡Por supuesto! ¡Puedes ser la heroína de una historia escolar, de un misterio de asesinato o hasta de la conquista del mundo! ¡Todo está al alcance de tu mano!\""
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "43329",
+      "original": "\"...Heh. Sounds like our wishes align, Taiga. I'm sure we weren't each other's first choice, but why don't we work toward a shared goal for now?\"",
+      "traduccion": "\"...Je. Parece que nuestros deseos coinciden, Taiga. Seguro que ninguna era la primera opción de la otra, pero ¿por qué no trabajamos juntas por un objetivo común?\""
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "43330",
+      "original": "\"We'll be of one mind and body until we get the Holy Grail. No lie in that!\"",
+      "traduccion": "\"¡Seremos una sola en cuerpo y mente hasta que consigamos el Holy Grail! ¡Y eso es verdad!\""
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "43331",
+      "original": "\"Hehehe. Just until we get the Holy Grail, that is!\"",
+      "traduccion": "\"Je, je, je. ¡Solo hasta que consigamos el Holy Grail!\""
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "43332",
+      "original": "\"Yes, of course. There's only one Holy Grail, after all.\"[nolr][p]",
+      "traduccion": "\"Sí, por supuesto. Al fin y al cabo, solo hay un Holy Grail.\"[nolr][p]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "43333",
+      "original": "\"All right, let's do this! [l][hfchance layer=1][say storage=HSTR1_TIG_0620 _name=藤ねえ]The goal: a utopia just for us!\"",
+      "traduccion": "\"¡Muy bien, vamos con todo! [l][hfchance layer=1][say storage=HSTR1_TIG_0620 _name=藤ねえ]¡El objetivo es una utopía solo para nosotras!\""
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "43334",
+      "original": "\"No arguments from me! [hfchance layer=0][lr]",
+      "traduccion": "\"¡No tengo nada que objetar! [hfchance layer=0][lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "43335",
+      "original": "We'll clear out anyone who gets in our way!\"",
+      "traduccion": "¡Quitaremos del camino a cualquiera que se interponga!\""
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "43338",
+      "original": "\"Anyway, Taiga and I will be entering as a team.\"",
+      "traduccion": "\"En fin, Taiga y yo vamos a participar como equipo.\""
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "43339",
+      "original": "\"We have Command Spells and a Servant, so surely there isn't a problem.\"",
+      "traduccion": "\"Tenemos Command Spells y una Servant, así que no debería haber problema.\""
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "43340",
+      "original": "\"...It is not my place to say.[lr]",
+      "traduccion": "\"...No me corresponde decidirlo.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "43341",
+      "original": "The Servants are already gathered, and there are always exceptions to every rule.\"",
+      "traduccion": "Los Servants ya están reunidos, y en toda regla hay excepciones.\""
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "43342",
+      "original": "\"Very well. If you seek the Holy Grail, then use your wish to devour the others' wishes.\"",
+      "traduccion": "\"Muy bien. Si buscan el Holy Grail, usen su deseo para devorar los deseos de los demás.\""
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "43343",
+      "original": "\"Huh? Have our wish eat the others?[lr]",
+      "traduccion": "\"¿Eh? ¿Que nuestro deseo se coma a los demás?[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "43344",
+      "original": "Um, I thought you're supposed to beat up other people in a Holy Grail War. Whatcha talkin' bout, Shaggy?\"",
+      "traduccion": "Eh, creí que en una Holy Grail War se trataba de darle una paliza a la gente. ¿De qué hablas, Shaggy?\""
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "43345",
+      "original": "\"Is that a new speech tic?[lr]",
+      "traduccion": "\"¿Es una nueva muletilla?[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "43346",
+      "original": "Shaggy... It's not to my taste, but it might suit you.\"",
+      "traduccion": "Shaggy... No es de mi gusto, pero a ti podría quedarte bien.\""
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "43347",
+      "original": "\"It isn't a tic, Shaggy.\"",
+      "traduccion": "\"No es una muletilla, Shaggy.\""
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "43348",
+      "original": "\"Taiga, Kotomine is telling us to be as selfish as we want and have our way with the others.\"",
+      "traduccion": "\"Taiga, Kotomine nos dice que seamos tan egoístas como queramos y que hagamos con los demás lo que nos dé la gana.\""
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "43349",
+      "original": "\"Really? Huh.[lr]",
+      "traduccion": "\"¿En serio? Vaya.[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "43350",
+      "original": "Anyway, Illya, why's Shaggy making that face?\"",
+      "traduccion": "Y a todo esto, Illya, ¿por qué pone esa cara Shaggy?\""
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "43351",
+      "original": "\"It's like something unlucky happened to him.[lr]",
+      "traduccion": "\"Parece que le pasó algo de mala suerte.[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "43352",
+      "original": "Like he dropped his wallet, or didn't get to show up in the main story at all.\"",
+      "traduccion": "Como perder la billetera o ni siquiera llegar a salir en la historia principal.\""
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "43354",
+      "original": "\"Shh! Don't say that, Taiga. You shouldn't talk about people like that in front of them.\"",
+      "traduccion": "\"¡Shh! No digas eso, Taiga. No se habla así de alguien delante de esa persona.\""
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "43355",
+      "original": "\"That's just Kotomine's resting face. He's always gloomy. You can tell from a glance that he's the mastermind. His mullet always gets all shaggy no matter what product he uses on it.\"",
+      "traduccion": "\"Así es la cara de Kotomine. Siempre anda sombrío. Basta verlo para saber quién mueve los hilos. Use el producto que use, el mullet siempre le queda desgreñado.\""
+    }
+  ]
+}

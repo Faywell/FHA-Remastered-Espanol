@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "fd5a90332303fb201ad254a51be7bb28816a65379e97fa61efe7ff65dd1f6264",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0pvqrlnf0an9aj0a27pmc5sdds.epk",
+  "entradas": [
+    {
+      "linea": 603,
+      "columna": "text",
+      "id": "16881",
+      "original": "\"'You wouldn't know since you like anyone and are liked by anyone.' 'No one has told you that they don't think anything of you, right? You must not be able to imagine anyone avoiding you.' ...She said.\"",
+      "traduccion": "\"'Usted no lo entendería. Le cae bien todo el mundo y a todo el mundo le cae bien. Nadie le ha dicho que no siente nada por usted, ¿verdad? Seguro ni se imagina lo que es que alguien la evite'. ...Eso me dijo.\""
+    },
+    {
+      "linea": 604,
+      "columna": "text",
+      "id": "16882",
+      "original": "\"I am confident that I can like people regardless of gender. [cacheimage storage=藤01f(中)][wvl canskip=0 time=200][chgfg textoff=0 time=300 storage=藤01f(中)]But what she wanted to say was obviously not that...\"",
+      "traduccion": "\"Sé que puedo sentir aprecio por las personas, sean del género que sean. [cacheimage storage=藤01f(中)][wvl canskip=0 time=200][chgfg textoff=0 time=300 storage=藤01f(中)]Pero es obvio que ella no hablaba de eso...\""
+    },
+    {
+      "linea": 605,
+      "columna": "text",
+      "id": "16883",
+      "original": "\"It's either he likes her, or he hates her. Or she's out of the question.[lr]",
+      "traduccion": "\"O le gusta, o no la soporta, o ni se la plantea.[lr]"
+    },
+    {
+      "linea": 606,
+      "columna": "text",
+      "id": "16884",
+      "original": "There's no in-between. She must've wanted a clear decision.\"",
+      "traduccion": "No hay término medio. Ella quería una respuesta clara.\""
+    },
+    {
+      "linea": 607,
+      "columna": "text",
+      "id": "16885",
+      "original": "\"Well, to be honest, yes.[lr]",
+      "traduccion": "\"Bueno, para ser franca, sí.[lr]"
+    },
+    {
+      "linea": 608,
+      "columna": "text",
+      "id": "16886",
+      "original": "There's no such talk like that around me.[lr]",
+      "traduccion": "En mi entorno no se habla de esas cosas.[lr]"
+    },
+    {
+      "linea": 609,
+      "columna": "text",
+      "id": "16887",
+      "original": "I may be the furthest person from those kinds of things in all of Fuyuki City, no, maybe all of Western Japan.\"[lr]",
+      "traduccion": "Quizá sea la persona más alejada de esos asuntos en toda Fuyuki. No, quizá en todo el oeste de Japón.\"[lr]"
+    },
+    {
+      "linea": 610,
+      "columna": "text",
+      "id": "16888",
+      "original": "[font italic=true]N-No, that's... not...[font italic=false]",
+      "traduccion": "[font italic=true]N-no, eso... no...[font italic=false]"
+    },
+    {
+      "linea": 611,
+      "columna": "text",
+      "id": "16889",
+      "original": "\"I cannot guarantee that I will be of help.\"[lr]",
+      "traduccion": "\"No le puedo garantizar que vaya a servirle de ayuda.\"[lr]"
+    },
+    {
+      "linea": 612,
+      "columna": "text",
+      "id": "16890",
+      "original": "\"That's it.[lr]",
+      "traduccion": "\"Justo por eso.[lr]"
+    },
+    {
+      "linea": 613,
+      "columna": "text",
+      "id": "16891",
+      "original": "There are other teachers who have a lot of experience in romance, but with all due respect, it's in the past for them. When thinking of whether or not they can relate when I ask them for advice, [cacheimage storage=藤08e(中)][wvl][chgfg textoff=0 time=300 storage=藤08e(中)]I'm a bit... um, worried.\"",
+      "traduccion": "Hay otros profesores con mucha experiencia amorosa, pero, con todo respeto, ya les queda lejos. Si pienso en si me entenderían al pedirles consejo, [cacheimage storage=藤08e(中)][wvl][chgfg textoff=0 time=300 storage=藤08e(中)]me da un poco de... bueno, de miedo.\""
+    },
+    {
+      "linea": 614,
+      "columna": "text",
+      "id": "16892",
+      "original": "She must've not wanted them to think that it's a worry that time can solve.[lr]",
+      "traduccion": "Seguro que no quería que lo tomaran como una preocupación que el tiempo acaba resolviendo.[lr]"
+    },
+    {
+      "linea": 615,
+      "columna": "text",
+      "id": "16893",
+      "original": "Maybe the student that asked Fuji-nee for help might've felt the same way.[lr]",
+      "traduccion": "Tal vez la estudiante que le pidió consejo a Fuji-nee se sentía igual.[lr]"
+    },
+    {
+      "linea": 616,
+      "columna": "text",
+      "id": "16894",
+      "original": "I think they can have more confidence in themselves...",
+      "traduccion": "Creo que podrían confiar un poco más en sí mismas..."
+    },
+    {
+      "linea": 617,
+      "columna": "text",
+      "id": "16895",
+      "original": "\"You have just gotten married.[lr]",
+      "traduccion": "\"Usted se acaba de casar.[lr]"
+    },
+    {
+      "linea": 618,
+      "columna": "text",
+      "id": "16896",
+      "original": "In other words, I should mean nothing to you.\"[lr]",
+      "traduccion": "En otras palabras, yo no debería significar nada para usted.\"[lr]"
+    },
+    {
+      "linea": 619,
+      "columna": "text",
+      "id": "16897",
+      "original": "Caster nods strongly.[lr]",
+      "traduccion": "Caster asiente con energía.[lr]"
+    },
+    {
+      "linea": 620,
+      "columna": "text",
+      "id": "16898",
+      "original": "Lancer also nods along with her.[lr]",
+      "traduccion": "Lancer asiente con ella.[lr]"
+    },
+    {
+      "linea": 621,
+      "columna": "text",
+      "id": "16899",
+      "original": "Thanks to that, he still has two nostrils.",
+      "traduccion": "Gracias a eso, todavía tiene dos orificios en la nariz."
+    },
+    {
+      "linea": 622,
+      "columna": "text",
+      "id": "16900",
+      "original": "\"That is why today...[lr]",
+      "traduccion": "\"Por eso, hoy...[lr]"
+    },
+    {
+      "linea": 623,
+      "columna": "text",
+      "id": "16901",
+      "original": "I was hoping you can talk about how you have no interest in me as a woman and not a teacher.\"[lr]",
+      "traduccion": "Esperaba que pudiera decirme por qué no le intereso como mujer, aparte de que seamos colegas.\"[lr]"
+    },
+    {
+      "linea": 625,
+      "columna": "text",
+      "id": "16903",
+      "original": "\"I am well aware that I am asking for too much.[lr]",
+      "traduccion": "\"Sé muy bien que le estoy pidiendo demasiado.[lr]"
+    },
+    {
+      "linea": 626,
+      "columna": "text",
+      "id": "16904",
+      "original": "But, you were the only one that I thought would take this seriously.[lr]",
+      "traduccion": "Pero usted era el único que pensé que se lo tomaría en serio.[lr]"
+    },
+    {
+      "linea": 627,
+      "columna": "text",
+      "id": "16905",
+      "original": "Oh, see, I was thinking there's all kinds of reasons as to why someone might not think anything about a person!\"",
+      "traduccion": "¡Ah, mire! Se me ocurrió que hay todo tipo de razones para que alguien no sienta nada por una persona.\""
+    },
+    {
+      "linea": 628,
+      "columna": "text",
+      "id": "16906",
+      "original": "\"Like she's rough, her fashion sense is not woman-like and unsophisticated, she eats too much, she sleeps right after eating, she's a tiger, or so on.\"",
+      "traduccion": "\"Como que es brusca, se viste sin gusto ni feminidad, come demasiado, se duerme nada más comer, es una tigresa o cosas así.\""
+    },
+    {
+      "linea": 629,
+      "columna": "text",
+      "id": "16907",
+      "original": "\"Ahh, I'm sorry.[lr]",
+      "traduccion": "\"Ah, lo siento.[lr]"
+    },
+    {
+      "linea": 630,
+      "columna": "text",
+      "id": "16908",
+      "original": "I'm just rambling endlessly on my own, aren't I? Shall we drink some tea?\"[lr]",
+      "traduccion": "Aquí estoy hablando y hablando yo sola, ¿verdad? ¿Tomamos un poco de té?\"[lr]"
+    },
+    {
+      "linea": 631,
+      "columna": "text",
+      "id": "16909",
+      "original": "\"Yes.\"[lr]",
+      "traduccion": "\"Sí.\"[lr]"
+    },
+    {
+      "linea": 632,
+      "columna": "text",
+      "id": "16910",
+      "original": "That's just because Mr. Kuzuki doesn't talk at all[line len=3]but anyway...[lr]",
+      "traduccion": "Es que el señor Kuzuki no habla nada[line len=3]pero, en fin...[lr]"
+    },
+    {
+      "linea": 633,
+      "columna": "text",
+      "id": "16911",
+      "original": "This is difficult.",
+      "traduccion": "Esto es difícil."
+    },
+    {
+      "linea": 634,
+      "columna": "text",
+      "id": "16912",
+      "original": "Fuji-nee signals to the waitress and orders another tea with a weird name.[lr]",
+      "traduccion": "Fuji-nee le hace una seña a la camarera y pide otro té de nombre raro.[lr]"
+    },
+    {
+      "linea": 635,
+      "columna": "text",
+      "id": "16913",
+      "original": "When I shift my focus back to in front of me, Caster, whose doubts were all cleared up, has an expression as refreshed as a fine autumn day.[lr]",
+      "traduccion": "Cuando vuelvo a mirar al frente, Caster tiene una expresión tan despejada como un día de otoño. Ya se le aclararon todas las dudas.[lr]"
+    },
+    {
+      "linea": 636,
+      "columna": "text",
+      "id": "16914",
+      "original": "Lancer seems to be thinking through Fuji-nee's confusing question, as he has a solemn expression on his face.",
+      "traduccion": "Lancer, en cambio, está muy serio. Parece estar dándole vueltas a esa pregunta tan enredada de Fuji-nee."
+    },
+    {
+      "linea": 637,
+      "columna": "text",
+      "id": "16915",
+      "original": "\"Oh, Souichirou.[lr]",
+      "traduccion": "\"Ay, Souichirou.[lr]"
+    },
+    {
+      "linea": 638,
+      "columna": "text",
+      "id": "16916",
+      "original": "He could've at least said something if a colleague was asking for his advice. I could keep a secret. But, how kind of him to look out for his coworker.\" [lr]",
+      "traduccion": "Si una colega le pedía consejo, podría haber dicho algo. Yo sé guardar un secreto. En fin, qué amable de su parte preocuparse por su compañera de trabajo.\" [lr]"
+    },
+    {
+      "linea": 639,
+      "columna": "text",
+      "id": "16917",
+      "original": "\"Hmm, I don't know about that.\"[lr]",
+      "traduccion": "\"Mmm, no sé yo.\"[lr]"
+    },
+    {
+      "linea": 640,
+      "columna": "text",
+      "id": "16918",
+      "original": "\"...What?[lr]",
+      "traduccion": "\"...¿Qué?[lr]"
+    },
+    {
+      "linea": 641,
+      "columna": "text",
+      "id": "16919",
+      "original": "If you're trying to sell laundry poles, then no thank you.\"",
+      "traduccion": "Si estás vendiendo tendederos, no me interesan.\""
+    },
+    {
+      "linea": 642,
+      "columna": "text",
+      "id": "16920",
+      "original": "\"Bamboo, bamboo poles for sale~[humming][lr]",
+      "traduccion": "\"¡Bambú, vendo cañas de bambú~![humming][lr]"
+    },
+    {
+      "linea": 643,
+      "columna": "text",
+      "id": "16921",
+      "original": "Tsk, don't hang your smelly loincloth on my spear!\"",
+      "traduccion": "Bah, ¡no cuelgues ese taparrabos apestoso de mi lanza!\""
+    },
+    {
+      "linea": 644,
+      "columna": "text",
+      "id": "16922",
+      "original": "\"We don't know just yet if she's only asking for advice.\"[lr]",
+      "traduccion": "\"Todavía no sabemos si solo le pide consejo.\"[lr]"
+    },
+    {
+      "linea": 645,
+      "columna": "text",
+      "id": "16923",
+      "original": "\"Are you saying there could be more trouble?\"[lr]",
+      "traduccion": "\"¿Dices que aún puede haber problemas?\"[lr]"
+    },
+    {
+      "linea": 646,
+      "columna": "text",
+      "id": "16924",
+      "original": "\"We don't know. I have no clue.[lr]",
+      "traduccion": "\"No lo sabemos. Yo no tengo ni idea.[lr]"
+    },
+    {
+      "linea": 647,
+      "columna": "text",
+      "id": "16925",
+      "original": "They're talking heart-to-heart. We never know how things will turn out...\"",
+      "traduccion": "Están hablando de corazón a corazón. Nunca se sabe cómo pueden acabar esas cosas...\""
+    },
+    {
+      "linea": 648,
+      "columna": "text",
+      "id": "16926",
+      "original": "\"...Heh.[lr]",
+      "traduccion": "\"...Je.[lr]"
+    },
+    {
+      "linea": 649,
+      "columna": "text",
+      "id": "16927",
+      "original": "You're just stirring my uneasiness, aren't you? Aren't you just trying to say that you told me so in hindsight?\"[lr]",
+      "traduccion": "Solo quieres inquietarme, ¿verdad? ¿No lo haces para poder decirme después que ya me lo advertiste?\"[lr]"
+    },
+    {
+      "linea": 650,
+      "columna": "text",
+      "id": "16928",
+      "original": "\"Hahaha. Heheheh.\"",
+      "traduccion": "\"Ja, ja, ja. Je, je, je.\""
+    },
+    {
+      "linea": 651,
+      "columna": "text",
+      "id": "16929",
+      "original": "\"Haha...\"[lr]",
+      "traduccion": "\"Ja, ja...\"[lr]"
+    },
+    {
+      "linea": 652,
+      "columna": "text",
+      "id": "16930",
+      "original": "Anyway.[lr]",
+      "traduccion": "En fin.[lr]"
+    },
+    {
+      "linea": 653,
+      "columna": "text",
+      "id": "16931",
+      "original": "There aren't many men who can clearly answer a question like Fuji-nee's.",
+      "traduccion": "No hay muchos hombres capaces de contestar con claridad una pregunta como la de Fuji-nee."
+    },
+    {
+      "linea": 654,
+      "columna": "text",
+      "id": "16932",
+      "original": "Anyone would hold back, unless they had bad intentions to start with.[lr]",
+      "traduccion": "Cualquiera se mediría, a menos que ya tuviera malas intenciones.[lr]"
+    },
+    {
+      "linea": 655,
+      "columna": "text",
+      "id": "16933",
+      "original": "First of all, you wouldn't normally think about why you're not considering the person next to you as a romantic interest in the first place.[lr]",
+      "traduccion": "Para empezar, normalmente uno ni se pregunta por qué no ve con interés romántico a la persona que tiene al lado.[lr]"
+    },
+    {
+      "linea": 656,
+      "columna": "text",
+      "id": "16934",
+      "original": "That's not something you're conscious about in the first place.[lr]",
+      "traduccion": "Es algo que ni siquiera suele pasarle por la cabeza.[lr]"
+    },
+    {
+      "linea": 657,
+      "columna": "text",
+      "id": "16935",
+      "original": "Whoever asked Fuji-nee for advice is also asking too much of her. Geez.",
+      "traduccion": "Quien le pidió consejo a Fuji-nee también le está pidiendo demasiado. Caray."
+    },
+    {
+      "linea": 658,
+      "columna": "text",
+      "id": "16936",
+      "original": "If someone were to be able to answer...[lr]",
+      "traduccion": "Si alguien fuera capaz de responder...[lr]"
+    }
+  ]
+}

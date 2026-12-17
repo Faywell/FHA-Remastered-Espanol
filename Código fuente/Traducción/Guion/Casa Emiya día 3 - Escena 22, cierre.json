@@ -1,0 +1,252 @@
+{
+  "sha256_origen": "421c26f2e27daab949c4407ae41b3e7c4abc41cf830e1484cbd6b73c95354b98",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6ki04e3j14a1llprjatdc9sqm6.epk",
+  "entradas": [
+    {
+      "linea": 445,
+      "columna": "text",
+      "id": "4859",
+      "original": "I tilt my head, confused.[lr]",
+      "traduccion": "Inclino la cabeza, desconcertado.[lr]"
+    },
+    {
+      "linea": 446,
+      "columna": "text",
+      "id": "4860",
+      "original": "\"I saw you and Rider go into the shed, so I sneakily followed you, and... [cacheimage storage=イリヤ06d(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=イリヤ06d(中)]Huh?\"[lr]",
+      "traduccion": "\"Vi que tú y Rider entraban al cobertizo, así que los seguí a escondidas y... [cacheimage storage=イリヤ06d(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=イリヤ06d(中)]¿Eh?\"[lr]"
+    },
+    {
+      "linea": 447,
+      "columna": "text",
+      "id": "4861",
+      "original": "Illya tilts her head too.[lr]",
+      "traduccion": "Illya también inclina la cabeza.[lr]"
+    },
+    {
+      "linea": 449,
+      "columna": "text",
+      "id": "4863",
+      "original": "Rider is frowning.",
+      "traduccion": "Rider frunce el ceño."
+    },
+    {
+      "linea": 450,
+      "columna": "text",
+      "id": "4864",
+      "original": "\"What's wrong, Rider? Do you have a headache?[lr]",
+      "traduccion": "\"¿Qué pasa, Rider? ¿Te duele la cabeza?[lr]"
+    },
+    {
+      "linea": 451,
+      "columna": "text",
+      "id": "4865",
+      "original": "Actually, do you remember what we were even doing?\"[lr]",
+      "traduccion": "Es más, ¿te acuerdas de lo que estábamos haciendo?\"[lr]"
+    },
+    {
+      "linea": 452,
+      "columna": "text",
+      "id": "4866",
+      "original": "\"...Huh? N-no, not really.[lr]",
+      "traduccion": "\"...¿Eh? N-No, la verdad.[lr]"
+    },
+    {
+      "linea": 453,
+      "columna": "text",
+      "id": "4867",
+      "original": "...I just remember you saying that you wish you were a little taller.\"",
+      "traduccion": "...Solo recuerdo que dijiste que te gustaría ser un poco más alto.\""
+    },
+    {
+      "linea": 454,
+      "columna": "text",
+      "id": "4868",
+      "original": "\"Ah.\"[lr]",
+      "traduccion": "\"Ah.\"[lr]"
+    },
+    {
+      "linea": 455,
+      "columna": "text",
+      "id": "4869",
+      "original": "I pound my palm in realization.[lr]",
+      "traduccion": "Doy un golpe en la palma al caer en la cuenta.[lr]"
+    },
+    {
+      "linea": 456,
+      "columna": "text",
+      "id": "4870",
+      "original": "That's right, I was just saying that.[lr]",
+      "traduccion": "Es cierto, eso era lo que estaba diciendo.[lr]"
+    },
+    {
+      "linea": 457,
+      "columna": "text",
+      "id": "4871",
+      "original": "But...[lr]",
+      "traduccion": "Pero...[lr]"
+    },
+    {
+      "linea": 458,
+      "columna": "text",
+      "id": "4872",
+      "original": "Why is Bicycle No.2 on the ground by Rider's feet?",
+      "traduccion": "¿Por qué está la bicicleta número 2 en el suelo, junto a los pies de Rider?"
+    },
+    {
+      "linea": 459,
+      "columna": "text",
+      "id": "4873",
+      "original": "\"Rider. Um, about No.2 there...\"[lr]",
+      "traduccion": "\"Rider. Eh, sobre la número 2...\"[lr]"
+    },
+    {
+      "linea": 460,
+      "columna": "text",
+      "id": "4874",
+      "original": "\"Who knows? I have no idea why it's there.[lr]",
+      "traduccion": "\"¿Quién sabe? No tengo idea de por qué está ahí.[lr]"
+    },
+    {
+      "linea": 461,
+      "columna": "text",
+      "id": "4875",
+      "original": "...[font italic=true]Isn't that right, Shirou?[font italic=false]\"[lr]",
+      "traduccion": "...[font italic=true]¿Verdad, Shirou?[font italic=false]\"[lr]"
+    },
+    {
+      "linea": 462,
+      "columna": "text",
+      "id": "4876",
+      "original": "\"Uh... R-right, you were just stopping by. The bike, um...\"[lr]",
+      "traduccion": "\"Eh... S-Sí, solo pasabas por aquí. La bicicleta, eh...\"[lr]"
+    },
+    {
+      "linea": 463,
+      "columna": "text",
+      "id": "4877",
+      "original": "I'm still feeling a little hazy, but when I look into Rider's eyes, I can't think of any other explanation.",
+      "traduccion": "Aún tengo la cabeza un poco nublada, pero cuando miro a Rider a los ojos no se me ocurre ninguna otra explicación."
+    },
+    {
+      "linea": 464,
+      "columna": "text",
+      "id": "4878",
+      "original": "\"Yes. You must have brought it here to repair.[lr]",
+      "traduccion": "\"Sí. Debes de haberla traído para arreglarla.[lr]"
+    },
+    {
+      "linea": 465,
+      "columna": "text",
+      "id": "4879",
+      "original": "...I didn't ask you to, but if you're going to perform maintenance on it, I'd like to ask you to strengthen the pedal rotation and the frame. There is no problem with the tires.\"",
+      "traduccion": "...No te lo pedí, pero, ya que vas a hacerle el mantenimiento, quisiera que reforzaras el mecanismo de los pedales y el cuadro. Los neumáticos están bien.\""
+    },
+    {
+      "linea": 466,
+      "columna": "text",
+      "id": "4880",
+      "original": "\"Now, I will take my leave.[lr]",
+      "traduccion": "\"Ahora me retiro.[lr]"
+    },
+    {
+      "linea": 467,
+      "columna": "text",
+      "id": "4881",
+      "original": "Also, Illyasviel. I'm glad to see you in high spirits, but a young girl should not be climbing on high places.[lr]",
+      "traduccion": "Y, por cierto, Illyasviel, me alegra que estés tan animada, pero una jovencita no debería trepar a sitios altos.[lr]"
+    },
+    {
+      "linea": 468,
+      "columna": "text",
+      "id": "4882",
+      "original": "...It doesn't suit you, so be sure not to take any more swan dives from the second floor of the shed, even by accident.\"[lr]",
+      "traduccion": "...No es propio de ti, así que procura no volver a lanzarte de cabeza desde el segundo piso del cobertizo, ni por accidente.\"[lr]"
+    },
+    {
+      "linea": 469,
+      "columna": "text",
+      "id": "4883",
+      "original": "\"Huh? You're being weird, Rider. I wouldn't do that even if you asked me to.\"",
+      "traduccion": "\"¿Eh? Qué rara estás, Rider. No haría eso ni aunque me lo pidieras.\""
+    },
+    {
+      "linea": 470,
+      "columna": "text",
+      "id": "4884",
+      "original": "\"All the better, then. I'm glad you're such a clever girl.[lr]",
+      "traduccion": "\"Tanto mejor, entonces. Me alegra que seas una niña tan sensata.[lr]"
+    },
+    {
+      "linea": 471,
+      "columna": "text",
+      "id": "4885",
+      "original": "I'll see you at dinner, then.\"[lr]",
+      "traduccion": "Nos vemos en la cena.\"[lr]"
+    },
+    {
+      "linea": 472,
+      "columna": "text",
+      "id": "4886",
+      "original": "Rider gives us a mature smile and leaves the shed.[lr]",
+      "traduccion": "Rider nos dedica una sonrisa de mujer adulta y sale del cobertizo.[lr]"
+    },
+    {
+      "linea": 473,
+      "columna": "text",
+      "id": "4887",
+      "original": "I'm rather taken with the handsome figure she strikes from behind, and stare as she walks away...",
+      "traduccion": "Me cautiva un poco la elegancia de su figura de espaldas y me quedo mirándola mientras se aleja..."
+    },
+    {
+      "linea": 474,
+      "columna": "text",
+      "id": "4888",
+      "original": "\"...Ngh! ...!\"[lr]",
+      "traduccion": "\"...¡Nngh! ...!\"[lr]"
+    },
+    {
+      "linea": 475,
+      "columna": "text",
+      "id": "4889",
+      "original": "But then, the handsome woman bumps her head and goes down on her knees.",
+      "traduccion": "Pero entonces la mujer elegante se golpea la cabeza y cae de rodillas."
+    },
+    {
+      "linea": 476,
+      "columna": "text",
+      "id": "4890",
+      "original": "\"R-Rider?\"[lr]",
+      "traduccion": "\"¿R-Rider?\"[lr]"
+    },
+    {
+      "linea": 477,
+      "columna": "text",
+      "id": "4891",
+      "original": "\"Don't worry about me. And Shirou, it isn't that great being tall.\"[lr]",
+      "traduccion": "\"No te preocupes por mí. Y, Shirou, ser alta tampoco es gran cosa.\"[lr]"
+    },
+    {
+      "linea": 478,
+      "columna": "text",
+      "id": "4892",
+      "original": "Rider unsteadily disappears into the courtyard.[lr]",
+      "traduccion": "Rider desaparece tambaleándose por el patio.[lr]"
+    },
+    {
+      "linea": 479,
+      "columna": "text",
+      "id": "4893",
+      "original": "I see.[lr]",
+      "traduccion": "Ya veo.[lr]"
+    },
+    {
+      "linea": 480,
+      "columna": "text",
+      "id": "4894",
+      "original": "Being tall isn't easy, huh...",
+      "traduccion": "No es fácil ser alta, ¿eh?..."
+    }
+  ]
+}

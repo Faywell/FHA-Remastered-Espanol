@@ -1,0 +1,546 @@
+{
+  "sha256_origen": "50f52d7304aa86c9291d5cd89fe01ed8a95135385af6b64dd8948b10bc77eeb9",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3ltttnfqcp5ur2k2b23smmcaql.epk",
+  "entradas": [
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "24729",
+      "original": "walked down his long corridor to the front door.",
+      "traduccion": "recorrió su largo pasillo hasta la puerta de entrada."
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "24730",
+      "original": "\"Who's there?\" he asked over the intercom.[lr]",
+      "traduccion": "\"¿Quién es?\", preguntó por el intercomunicador.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "24731",
+      "original": "There was no answer.[lr]",
+      "traduccion": "No hubo respuesta.[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "24732",
+      "original": "The sound was so quiet. Once Mr. A arrived at his front door, [textoff][noise opacity=160][se volume=100 storage=se637.wav][wait canskip=0 time=2000][stopnoise][texton]",
+      "traduccion": "El ruido era muy suave. Cuando el señor A llegó a la puerta, [textoff][noise opacity=160][se volume=100 storage=se637.wav][wait canskip=0 time=2000][stopnoise][texton]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "24733",
+      "original": "he checked the peephole.[lr]",
+      "traduccion": "miró por la mirilla.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "24734",
+      "original": "Through the round, distorted field of view, he couldn't see anyone at the entrance.[lr]",
+      "traduccion": "A través de aquel círculo que deformaba la imagen, no vio a nadie en el vestíbulo.[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "24735",
+      "original": "But there were some red spots on the beige floor[line len=2]",
+      "traduccion": "Pero había algunas manchas rojas en el piso beige[line len=2]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "24736",
+      "original": "His eardrums were about to burst. There was no one at the entrance. [quake vmax=8 hmax=5 time=1500][se volume=100 storage=se637.wav]The noise wouldn't stop. [condoff target=all][noise_back][rep force=1 textoff=0 fliplr=0 tops=0 storages=fk026覗き窓 time=400 flipud=0 lefts=0 bg=fk027マンション内装c indexes=3000]Mr. A's eyeball approached the peephole again. There could have been someone there, but he was at the wrong angle to see them. [quake vmax=8 hmax=5 time=1500][se volume=100 storage=se637.wav]The noise wouldn't stop. It was right below the peephole. Something just out of view...[lr]",
+      "traduccion": "Estaban a punto de reventarle los tímpanos. No había nadie en el vestíbulo. [quake vmax=8 hmax=5 time=1500][se volume=100 storage=se637.wav]El ruido no cesaba. [condoff target=all][noise_back][rep force=1 textoff=0 fliplr=0 tops=0 storages=fk026覗き窓 time=400 flipud=0 lefts=0 bg=fk027マンション内装c indexes=3000]El señor A volvió a pegar el ojo a la mirilla. Podía haber alguien allí, fuera de su ángulo de visión. [quake vmax=8 hmax=5 time=1500][se volume=100 storage=se637.wav]El ruido no cesaba. Era justo debajo de la mirilla. Algo apenas fuera de su vista...[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "24737",
+      "original": "Something wearing red was stuck to the door...[quake vmax=8 hmax=5 time=1500][se volume=100 storage=se637.wav]",
+      "traduccion": "Algo vestido de rojo estaba pegado a la puerta...[quake vmax=8 hmax=5 time=1500][se volume=100 storage=se637.wav]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "24738",
+      "original": "He ran back down the long corridor.[lr]",
+      "traduccion": "Corrió de vuelta por el largo pasillo.[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "24739",
+      "original": "The clock read 2:00 AM.",
+      "traduccion": "El reloj marcaba las dos de la madrugada."
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "24740",
+      "original": "This had become a nightly visit.[lr]",
+      "traduccion": "Aquello se convirtió en una visita nocturna.[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "24741",
+      "original": "The sound came every night.[lr]",
+      "traduccion": "El ruido volvía todas las noches.[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "24742",
+      "original": "Mr. A refused to open the door.[lr]",
+      "traduccion": "El señor A se negaba a abrir la puerta.[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "24743",
+      "original": "The sound came tonight, too.[lr]",
+      "traduccion": "Aquella noche volvió a oírlo.[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "24744",
+      "original": "It was quiet enough to dismiss as his imagination,[lr]",
+      "traduccion": "Era tan suave que podía atribuirlo a su imaginación,[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "24745",
+      "original": "but it was also sharp and agonizing, like a knife in his brain.",
+      "traduccion": "pero también tan agudo y doloroso como un cuchillo clavado en el cerebro."
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "24746",
+      "original": "Day by day, Mr. A's mind was driven into a corner.[lr]",
+      "traduccion": "Día tras día, el señor A se sentía cada vez más acorralado.[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "24747",
+      "original": "Fall ended.[lr]",
+      "traduccion": "Terminó el otoño.[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "24748",
+      "original": "He started to hear the sound at any time of day.[se volume=50 storage=se637.wav][lr]",
+      "traduccion": "Empezó a oír el ruido a cualquier hora del día.[se volume=50 storage=se637.wav][lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "24749",
+      "original": "One night, he made up his mind.[lr]",
+      "traduccion": "Una noche se decidió.[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "24750",
+      "original": "He would see who was at the door.",
+      "traduccion": "Iba a ver quién estaba en la puerta."
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "24751",
+      "original": "He walked down the long corridor.[lr]",
+      "traduccion": "Recorrió el largo pasillo.[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "24752",
+      "original": "A bit of light filtered through the frosted glass of the door.[lr]",
+      "traduccion": "Un poco de luz se filtraba por el vidrio esmerilado de la puerta.[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "24753",
+      "original": "Crossing the long, unlit corridor,[lr]",
+      "traduccion": "Cruzó el largo pasillo a oscuras[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "24754",
+      "original": "he pushed the door open.",
+      "traduccion": "y empujó la puerta para abrirla."
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "24755",
+      "original": "There was nobody there.[lr]",
+      "traduccion": "No había nadie.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "24756",
+      "original": "He couldn't hear the ear-grating, skull-pounding knock.[lr]",
+      "traduccion": "Ya no oía los golpes que le taladraban los oídos y le retumbaban en el cráneo.[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "24757",
+      "original": "Of course. There's no way that would happen. There was never a noise or red hood to begin with.[lr]",
+      "traduccion": "Claro. Algo así no podía pasar. Nunca había habido ruido ni capucha roja.[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "24759",
+      "original": "His laugh was tinged with relief.[lr]",
+      "traduccion": "Se le notaba el alivio en la risa.[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "24760",
+      "original": "His chilled body quickly regained its warmth.",
+      "traduccion": "Su cuerpo helado no tardó en recuperar el calor."
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "24761",
+      "original": "He was just hearing things.[lr]",
+      "traduccion": "Lo había imaginado todo.[lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "24762",
+      "original": "That incident must have bothered him a lot more than he realized.[lr]",
+      "traduccion": "Lo que había pasado debió de afectarlo mucho más de lo que pensaba.[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "24763",
+      "original": "He'd started to feel guilty and deluded himself into feeling responsible.[lr]",
+      "traduccion": "Empezó a sentirse culpable y acabó convenciéndose de que era responsable.[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "24764",
+      "original": "That wouldn't happen anymore.[lr]",
+      "traduccion": "Ya no volvería a pasarle.[lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "24765",
+      "original": "Everything was over, now that he'd opened the door.",
+      "traduccion": "Había abierto la puerta y, con eso, todo había terminado."
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "24766",
+      "original": "Phew.[lr]",
+      "traduccion": "Uf.[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "24767",
+      "original": "He wiped the sweat from his forehead and closed the door.[lr]",
+      "traduccion": "Se secó el sudor de la frente y cerró la puerta.[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "24768",
+      "original": "As he turned the lock, he looked up.[lr]",
+      "traduccion": "Mientras echaba la llave, levantó la vista.[lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "24769",
+      "original": "In front of him,[lr]",
+      "traduccion": "Frente a él,[lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "24770",
+      "original": "in the long, dark corridor [se volume=30 storage=se637.wav]he liked so much...",
+      "traduccion": "en el largo y oscuro pasillo [se volume=30 storage=se637.wav]que tanto le gustaba..."
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "24771",
+      "original": "His pupils widened.[lr]",
+      "traduccion": "Se le dilataron las pupilas.[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "24772",
+      "original": "In the middle of the corridor, there was something.[lr]",
+      "traduccion": "Había algo en medio del pasillo.[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "24773",
+      "original": "                                 A familiar-looking dead body,[lr]",
+      "traduccion": "                                 Un cadáver de aspecto familiar,[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "24774",
+      "original": "wearing a red hood,",
+      "traduccion": "con una capucha roja,"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "24775",
+      "original": "seemed to be pleading for something.[lr]",
+      "traduccion": "parecía suplicarle algo.[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "24776",
+      "original": "Mr. A was sure, without knowing why, that he'd die if he listened.[lr]",
+      "traduccion": "Sin saber por qué, el señor A estaba seguro de que moriría si le prestaba atención.[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "24777",
+      "original": "The dark lips opened,[lr]",
+      "traduccion": "Los labios oscuros se abrieron,[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "24778",
+      "original": "like a watermelon split by a knife.[lr]",
+      "traduccion": "como una sandía cortada con un cuchillo.[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "24779",
+      "original": "With bloody lips, Little Red Riding Hood asked,",
+      "traduccion": "Con los labios ensangrentados, Caperucita Roja le preguntó:"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "24780",
+      "original": "[delay speed=10]                                              \"[delay speed=180]Mister, [wait canskip=0 time=800]push the...\"[wvs][delay speed=user][wait time=800][r]",
+      "traduccion": "[delay speed=10]                                              \"[delay speed=180]Señor, ¿me aprieta [wait canskip=0 time=800]el...?\"[wvs][delay speed=user][wait time=800][r]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "24781",
+      "original": "\"Punch punch punch punch![rf][lr]",
+      "traduccion": "\"¡Pum, pum, pum, pum![rf][lr]"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "24782",
+      "original": "What the heck, that was so lame! And why'd you have to make it so dramatic? Honestly! Too many details, Mitsuzuri! You put too much effort into the acting! And the story's too long![lr]",
+      "traduccion": "¡Qué rayos, estuvo malísimo! ¿Y por qué tanto drama? ¡En serio! ¡Demasiados detalles, Mitsuzuri! ¡Te esforzaste demasiado con la actuación! ¡Y el cuento es larguísimo![lr]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "24783",
+      "original": "What's wrong with this Mr. A, anyway!? If things get that bad, just move! Move out, bro...!\"[wvs][clfg textoff=0 time=100 storage=082_マッキーパンチ]",
+      "traduccion": "Y además, ¡¿qué le pasa a ese señor A?! Si la cosa se pone tan fea, ¡múdate! ¡Vete de ahí, amigo...!\"[wvs][clfg textoff=0 time=100 storage=082_マッキーパンチ]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "24784",
+      "original": "October 11th, shortly after noon, in the Ryudou Temple training camp room.[lr]",
+      "traduccion": "11 de octubre, poco después del mediodía, en la sala del campamento del templo Ryudou.[lr]"
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "24785",
+      "original": "Makidera's strange voice pierces the autumn evening.",
+      "traduccion": "La extraña voz de Makidera atraviesa la tarde otoñal."
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "24786",
+      "original": "\"If it were that easy, everyone would move.[lr]",
+      "traduccion": "\"Si fuera tan fácil, todos se mudarían.[lr]"
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "24787",
+      "original": "How many years have you been saying you're going to run away?[lr]",
+      "traduccion": "¿Cuántos años llevas diciendo que vas a escaparte de tu casa?[lr]"
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "24788",
+      "original": "People always choose familiarity over the unknown.[lr]",
+      "traduccion": "La gente siempre prefiere lo conocido a lo desconocido.[lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "24789",
+      "original": "If everyone moved over a little ghost, this island would be uninhabited.\"",
+      "traduccion": "Si todos se mudaran por un fantasmita, no quedaría nadie en esta isla\"."
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "24790",
+      "original": "\"Hm, that's quite profound. Ghost stories really are something we'll always be attached to, even if we try not to be.[lr]",
+      "traduccion": "\"Mmm, qué profundo. Las historias de fantasmas son algo a lo que siempre estaremos apegados, por más que intentemos evitarlo.[lr]"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "24791",
+      "original": "By the way, Makino-G. How fares the drink-pouring geisha in your long hallway?\"",
+      "traduccion": "Por cierto, Makino-G. ¿Cómo está la geisha que sirve bebidas en tu largo pasillo?\""
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "24792",
+      "original": "\"She doesn't exist! We don't have anyone that fancy in our house! [cacheimage storage=蒔寺私服04b(中)][wvl][chgfg textoff=0 pos=c time=300 storage=蒔寺私服04b(中)]We also don't get any water dropping in the halls at night when it isn't raining, okay!? And none of my ancestors were Setouchi pirates!\"[lr]",
+      "traduccion": "\"¡No existe! ¡En mi casa no hay nadie tan elegante! [cacheimage storage=蒔寺私服04b(中)][wvl][chgfg textoff=0 pos=c time=300 storage=蒔寺私服04b(中)]¡Y tampoco gotea agua en los pasillos de noche cuando no llueve! ¡Y ninguno de mis antepasados era un pirata de Setouchi!\"[lr]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "24793",
+      "original": "\"Ah-ha, right, I just remembered your house is pretty old, Makidera. What, did the hallway story hit a nerve? Is this one of your weaknesses?\"",
+      "traduccion": "\"Ajá, es cierto. Acabo de recordar que tu casa es bastante antigua, Makidera. ¿Qué pasa? ¿La historia del pasillo te tocó un nervio? ¿Es uno de tus puntos débiles?\""
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "24794",
+      "original": "\"Shut up! I'm not afraid of hallways! Besides, [font italic=true]I[font italic=false] want to move to a new fancy apartment![lr]",
+      "traduccion": "\"¡Cállate! ¡No les tengo miedo a los pasillos! Además, ¡[font italic=true]yo[font italic=false] quiero mudarme a un departamento moderno y elegante![lr]"
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "24795",
+      "original": "...Wait, what do you mean, 'hit a nerve'? Is that a new chakra?\"",
+      "traduccion": "...Espera, ¿qué quieres decir con eso de ‘tocarte un nervio’? ¿Es otro chakra?\""
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "24796",
+      "original": "\"...How do you know what a chakra is but not 'hit a nerve'?[lr]",
+      "traduccion": "\"...¿Cómo es que sabes lo que es un chakra y nunca has oído eso de tocar un nervio?[lr]"
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "24797",
+      "original": "You might've heard of the 'demon gate' in superstition. The demon gate is also an idiom for a weakness, ergo when Mitsuzuri said 'hit a nerve,'[cacheimage storage=一成私服03b(中)][wvl][chgfg textoff=0 time=200 storage=一成私服03b(中)] she meant that...\"",
+      "traduccion": "Tal vez hayas oído hablar de la ‘puerta del demonio’ en las supersticiones. También es una forma de referirse a un punto débil, así que, cuando Mitsuzuri dijo que te tocó un nervio,[cacheimage storage=一成私服03b(中)][wvl][chgfg textoff=0 time=200 storage=一成私服03b(中)] se refería a que...\""
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "24798",
+      "original": "Issei Ryudou.[lr]",
+      "traduccion": "Issei Ryudou.[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "24799",
+      "original": "Issei is the son of the temple's head monk and the student council president at school.[lr]",
+      "traduccion": "Issei es hijo del monje que dirige el templo y presidente del consejo estudiantil.[lr]"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "24800",
+      "original": "His job made him the chaperone of this club training camp, and he's been glancing this way.",
+      "traduccion": "Por su cargo le toca supervisar el campamento de los clubes y lleva un rato mirando hacia aquí."
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "24801",
+      "original": "\"Huh. You sure know your stuff, temple boy.[lr]",
+      "traduccion": "\"Vaya. Sí que sabes de estas cosas, chico del templo.[lr]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "24802",
+      "original": "But no thanks. What I want to ask about is more cosmic stuff. Ghost stories and the like are just barking up the wrong tree.\"",
+      "traduccion": "Pero no, gracias. Lo que yo quiero saber tiene más que ver con el cosmos. Las historias de fantasmas van por otro lado\"."
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "24803",
+      "original": "\"Y'know, something more realistic, like a meteorite falling on Tohsaka's house during the Edo period, or a secret giant cave under Fuyuki.\"",
+      "traduccion": "\"Ya saben, algo más realista. Como que un meteorito cayó sobre la casa de los Tohsaka en el período Edo, o que bajo Fuyuki hay una cueva gigantesca y secreta\"."
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "24804",
+      "original": "\"I thought that story was realistic enough.[lr]",
+      "traduccion": "\"A mí me pareció bastante realista.[lr]"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "24805",
+      "original": "In the true crime version of that story, was the true culprit Mr. A all along, and he hid the girl's body in his hallway's walls...or something like that?\"",
+      "traduccion": "En la versión policial de esa historia, ¿el señor A era el verdadero culpable y escondió el cadáver de la niña en las paredes de su pasillo... o algo así?\""
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "24806",
+      "original": "\"Um... Kane, I think that misses the point of a ghost story.\"",
+      "traduccion": "\"Eh... Kane, creo que esa no es la idea de una historia de fantasmas\"."
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "sha256_origen": "cec63945741c3d24bdccb0ff1fba15f29f80806e7302fb83ef5109e590074db9",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2dov5us8sk21tifihtjtcsadij.epk",
+  "entradas": [
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "19610",
+      "original": "I'm alone. I'll check out my guestroom.[lr]",
+      "traduccion": "Estoy solo. Voy a revisar mi habitación de invitado.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "19611",
+      "original": "It wouldn't be too bad if I was [font italic=true]only[font italic=false] locked in here... But I know Sella wouldn't be satisfied with that.",
+      "traduccion": "No sería tan grave si [font italic=true]solo[font italic=false] me hubiera encerrado aquí... Pero sé que Sella no se conformaría con eso."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "19612",
+      "original": "\"...No traps, I hope.\"[lr]",
+      "traduccion": "\"...Espero que no haya trampas.\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "19613",
+      "original": "Like a ceiling drop trap, floor spikes, [wait canskip=0 time=400][dash textoff=0 mx=0 opacity=200 layer=base irot=-0.0 cx=762 imag=1.7 time=8000 cy=582 mag=1.7 my=-272 storage=iアインツ監禁部屋(寝袋b)-(深夜) rot=-0.0 accel=0]walls that close in, or water that floods the room...[lr]",
+      "traduccion": "Como un techo que se desploma, púas en el piso, [wait canskip=0 time=400][dash textoff=0 mx=0 opacity=200 layer=base irot=-0.0 cx=762 imag=1.7 time=8000 cy=582 mag=1.7 my=-272 storage=iアインツ監禁部屋(寝袋b)-(深夜) rot=-0.0 accel=0]paredes que se cierran o agua que inunda la habitación...[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "19614",
+      "original": "\"...Okay. I'm safe.\"[lr]",
+      "traduccion": "\"...Bien. Estoy a salvo.\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "19615",
+      "original": "I reassure myself after examining every square centimeter of the room.",
+      "traduccion": "Me tranquilizo después de inspeccionar cada centímetro cuadrado de la habitación."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "19616",
+      "original": "\"Looks like Sella isn't [font italic=true]that[font italic=false] evil.[lr]",
+      "traduccion": "\"Parece que Sella no es [font italic=true]tan[font italic=false] malvada.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "19617",
+      "original": "...Good. I'm tired, so I'll...\"[lr]",
+      "traduccion": "...Bien. Tengo sueño, así que voy a...\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "19618",
+      "original": "Go to sleep.[lr]",
+      "traduccion": "Dormir.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "19619",
+      "original": "Humans can sleep when they desperately want to.",
+      "traduccion": "Cuando uno tiene ganas desesperadas de dormir, puede hacerlo."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "19620",
+      "original": "\"Shirou? Are you in here?\"[lr]",
+      "traduccion": "\"¿Shirou? ¿Estás ahí?\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "19622",
+      "original": "I get up to greet my sudden guest.[lr]",
+      "traduccion": "Me levanto para recibir a mi invitada inesperada.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "19623",
+      "original": "Illya opens the door and comes in.[lr]",
+      "traduccion": "Illya abre la puerta y entra.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "19624",
+      "original": "She takes one look at the room.",
+      "traduccion": "Le basta un vistazo a la habitación."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "19625",
+      "original": "\"What are you doing in a storage room?[lr]",
+      "traduccion": "\"¿Qué haces en un depósito?[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "19626",
+      "original": "Do you feel comfortable sleeping in places like sheds and warehouses?\"",
+      "traduccion": "¿Te sientes cómodo durmiendo en cobertizos y bodegas?\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "19627",
+      "original": "\"No. This is my bedroom.\"[lr]",
+      "traduccion": "\"No. Este es mi dormitorio.\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "19628",
+      "original": "I desperately bite back a yawn.[lr]",
+      "traduccion": "Me esfuerzo por contener un bostezo.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "19630",
+      "original": "Ooh, she looks shocked.",
+      "traduccion": "Uy, parece horrorizada."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "19631",
+      "original": "\"There are so many guestrooms downstairs.[lr]",
+      "traduccion": "\"Hay tantas habitaciones de invitados abajo.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "19632",
+      "original": "Did you choose this room because you were trying not to impose on us?\"[lr]",
+      "traduccion": "¿Elegiste esta para no causarnos molestias?\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "19633",
+      "original": "\"No. Sella said, 'this is your room, Master Emiya,' and didn't give me a choice.\"",
+      "traduccion": "\"No. Sella dijo «Esta es tu habitación, Master Emiya» y no me dio a elegir.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "19634",
+      "original": "\"Eh? [cacheimage storage=イリヤ08g(中)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=イリヤ08g(中)]...Oh, what is she thinking!?[lr]",
+      "traduccion": "\"¿Eh? [cacheimage storage=イリヤ08g(中)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=イリヤ08g(中)]...Ah, ¡¿en qué está pensando?![lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "19635",
+      "original": "How could she make you sleep in a storage room!?\"",
+      "traduccion": "¡¿Cómo pudo mandarte a dormir en un depósito?!\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "19636",
+      "original": "\"I know, right? There's a bed, though. That's probably a concession on her part.\"[lr]",
+      "traduccion": "\"¿Verdad? Aunque hay una cama. Probablemente fue una concesión de su parte.\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "19637",
+      "original": "I can just imagine her saying, \"you mustn't, Mistress. Only a doghouse is fit for a starved mutt who might bite your hand at any moment. But since we do not even have such proper lodging, I offered this bare room,\" hahaha.",
+      "traduccion": "Hasta me la imagino diciendo: «No debe, señora. Un perro callejero hambriento que podría morderle la mano en cualquier momento solo merece una caseta. Pero como ni siquiera tenemos un alojamiento tan digno, le ofrecí este cuarto vacío». Ja, ja, ja."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "19638",
+      "original": "\"Ugh, this is so embarrassing.[lr]",
+      "traduccion": "\"Uf, qué vergüenza.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "19639",
+      "original": "...Shirou, don't sleep here.\"[lr]",
+      "traduccion": "...Shirou, no duermas aquí.\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "19640",
+      "original": "Illya grabs my hand and pulls me along in righteous indignation.[lr]",
+      "traduccion": "Illya me toma de la mano y tira de mí con toda la indignación del mundo.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "19641",
+      "original": "But...",
+      "traduccion": "Pero..."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "19642",
+      "original": "\"You mustn't, Mistress.\"[lr]",
+      "traduccion": "\"No debe, señora.\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "19643",
+      "original": "The shady maid appears without a sound.[lr]",
+      "traduccion": "La siniestra sirvienta aparece sin hacer ruido.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "19644",
+      "original": "I wonder if the maids can pop out of thin air at will anywhere in the castle.[lr]",
+      "traduccion": "Me pregunto si las criadas pueden materializarse cuando quieran en cualquier rincón del castillo.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "19645",
+      "original": "Just because she's wearing white doesn't mean she isn't shady.",
+      "traduccion": "Que vaya de blanco no la hace menos siniestra."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "19646",
+      "original": "\"Sella!\"[lr]",
+      "traduccion": "\"¡Sella!\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "19647",
+      "original": "\"Your kindness is wasted on this commoner of unknown lineage. I initially planned to put him in a doghouse, but I even went to the trouble of furnishing this storage room with a sleeping bag.[lr]",
+      "traduccion": "\"Su bondad se desperdicia en este plebeyo de linaje desconocido. Al principio pensaba instalarlo en una caseta de perro, pero hasta me tomé la molestia de poner un saco de dormir en este depósito.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "19648",
+      "original": "I believe that is more than enough Einzbern hospitality for him already.\"[lr]",
+      "traduccion": "Considero que ya le hemos brindado más que suficiente hospitalidad de los Einzbern.\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "19649",
+      "original": "\"...Heh.\"[lr]",
+      "traduccion": "\"...Je.\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "19650",
+      "original": "Aw, shucks. My powers of prediction are so good they're making me sad.",
+      "traduccion": "Qué pena. Acerté tan bien que hasta me entristece."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "19651",
+      "original": "\"Sella. Prepare a guestroom downstairs at once.\"[lr]",
+      "traduccion": "\"Sella. Prepara enseguida una habitación para invitados abajo.\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "19652",
+      "original": "\"Mistress[line len=2]\"[lr]",
+      "traduccion": "\"Señora[line len=2]\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "19653",
+      "original": "\"I will not allow Shirou to sleep in a place like this. He is my guest.\"[lr]",
+      "traduccion": "\"No voy a permitir que Shirou duerma en un lugar como este. Es mi invitado.\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "19654",
+      "original": "\"But our patriarch has forbidden outsiders from staying in this[line len=2]\"",
+      "traduccion": "\"Pero nuestro patriarca ha prohibido que los extraños se queden en este[line len=2]\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "19655",
+      "original": "Oh no. Sella and Illya are getting into an argument.[lr]",
+      "traduccion": "Ay, no. Sella e Illya están a punto de discutir.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "19656",
+      "original": "\"Uh, guys?\"[lr]",
+      "traduccion": "\"Eh, ¿chicas?\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "19657",
+      "original": "I clear my throat to get their attention.",
+      "traduccion": "Me aclaro la garganta para llamar su atención."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "19658",
+      "original": "\"I'm okay with this.\"[lr]",
+      "traduccion": "\"Por mí, está bien.\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "19659",
+      "original": "\"Shirou?\"[lr]",
+      "traduccion": "\"¿Shirou?\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "19660",
+      "original": "\"There's a roof over my head, a window, and the sleeping bag doesn't have any holes in it. It's good enough for a single night. I'd say it's a far sight better than sleeping in the forest ruins.\"",
+      "traduccion": "\"Hay un techo sobre mi cabeza, una ventana y un saco sin agujeros. Para una noche es más que suficiente. Diría que está mucho mejor que dormir en las ruinas del bosque.\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "19661",
+      "original": "\"...I am impressed by your discerning eye, Master Emiya.\"[lr]",
+      "traduccion": "\"...Me impresiona tu criterio, Master Emiya.\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "19662",
+      "original": "Sella nods gracefully.[lr]",
+      "traduccion": "Sella inclina la cabeza con elegancia.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "19663",
+      "original": "...I can't tell if she's being sarcastic or not.",
+      "traduccion": "...No sé si lo dice con sarcasmo."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "19664",
+      "original": "\"So I'll sleep here tonight. You served me a fancy dinner, so I won't complain.\"[lr]",
+      "traduccion": "\"Así que dormiré aquí esta noche. Me sirvieron una cena de lujo. No me voy a quejar.\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "19665",
+      "original": "\"Really, Shirou...?\"[lr]",
+      "traduccion": "\"¿De verdad, Shirou...?\"[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "19666",
+      "original": "\"Your understanding is a relief, Master Emiya.[lr]",
+      "traduccion": "\"Me alivia tu comprensión, Master Emiya.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "19667",
+      "original": "Mistress, it is time to douse the lights. Let us return to your chambers.\"",
+      "traduccion": "Señora, es hora de apagar las luces. Volvamos a sus aposentos.\""
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "19668",
+      "original": "\"Yeah. See ya, Illya.\"[lr]",
+      "traduccion": "\"Sí. Hasta luego, Illya.\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "19669",
+      "original": "\"Okay. Bye.\"[lr]",
+      "traduccion": "\"Está bien. Adiós.\"[lr]"
+    }
+  ]
+}

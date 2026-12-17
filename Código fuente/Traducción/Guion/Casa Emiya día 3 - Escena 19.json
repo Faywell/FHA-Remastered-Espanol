@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "1cddbd4d954d9961ae8e20d14863bcbe0f90665db35b37af7724d696492542e0",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7i1svjagd53p521mbd8ba51mkl.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "4340",
+      "original": "\"Huh...\"[lr]",
+      "traduccion": "\"Vaya...\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "4341",
+      "original": "The hanger I usually keep my school uniform on only holds my trousers.[lr]",
+      "traduccion": "En la percha donde suelo dejar el uniforme de la escuela solo está el pantalón.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "4342",
+      "original": "\"I...haven't sent it out for dry cleaning.\"[lr]",
+      "traduccion": "\"No... lo mandé a la tintorería.\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "4343",
+      "original": "I don't want to worry about it during the Monday morning rush, so I'll look for it now.",
+      "traduccion": "No quiero preocuparme por esto con las prisas del lunes por la mañana, así que voy a buscarlo ahora."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "4344",
+      "original": "\"Hmm...\"[lr]",
+      "traduccion": "\"Mmm...\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "4345",
+      "original": "I didn't leave it around here, either...",
+      "traduccion": "Tampoco lo dejé por aquí..."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "4346",
+      "original": "I definitely didn't take it off and toss it upon coming home.[lr]",
+      "traduccion": "Seguro que no me lo quité y lo tiré al llegar a casa.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "4347",
+      "original": "Sakura would have hung it up for me if I did.[lr]",
+      "traduccion": "Sakura lo habría colgado si lo hubiera hecho.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "4348",
+      "original": "\"Oh, right. I should ask Sakura.\"",
+      "traduccion": "\"Ah, cierto. Debería preguntarle a Sakura.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "4349",
+      "original": "\"Saku[line len=2]\"[lr]",
+      "traduccion": "\"Saku[line len=2]\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "4350",
+      "original": "...Huh, the door is slightly ajar.[lr]",
+      "traduccion": "...¿Eh? La puerta está entreabierta.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "4351",
+      "original": "Without thinking, I peek at what's happening inside...",
+      "traduccion": "Sin pensarlo, me asomo a ver qué pasa dentro..."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "4353",
+      "original": "...I feel my cheeks flush.[lr]",
+      "traduccion": "...Se me calientan las mejillas.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "4354",
+      "original": "Sakura is tenderly hugging my school uniform.[lr]",
+      "traduccion": "Sakura está abrazando con ternura mi uniforme escolar.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "4355",
+      "original": "\"Sakura...\"[lr]",
+      "traduccion": "\"Sakura...\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "4356",
+      "original": "\"S-Senpai!\"[lr]",
+      "traduccion": "\"¡S-Senpai!\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "4357",
+      "original": "[se storage=se044.wav][movefg opacity=0 left=638 top=54 time=400 accel=2 storage=桜私服12b頬(中) textoff=0]She yelps like a cornered animal.[se storage=se073.wav][wm canskip=0][chgfg time=100 storage=桜私服03d頬(遠) pos=lc textoff=0]",
+      "traduccion": "[se storage=se044.wav][movefg opacity=0 left=638 top=54 time=400 accel=2 storage=桜私服12b頬(中) textoff=0]Suelta un chillido como un animal acorralado.[se storage=se073.wav][wm canskip=0][chgfg time=100 storage=桜私服03d頬(遠) pos=lc textoff=0]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "4358",
+      "original": "[se storage=se321.wav][movefg opacity=255 left=-1080 top=0 time=2000 accel=2 layer=1 textoff=0][movefg opacity=255 left=1080 top=0 time=2000 accel=2 layer=2 textoff=0][line len=3]When I slowly open the door, Sakura has retreated to the top of her bed, blushing furiously.[wm canskip=0][wm canskip=0][lr]",
+      "traduccion": "[se storage=se321.wav][movefg opacity=255 left=-1080 top=0 time=2000 accel=2 layer=1 textoff=0][movefg opacity=255 left=1080 top=0 time=2000 accel=2 layer=2 textoff=0][line len=3]Cuando abro despacio la puerta, Sakura ya se ha refugiado en su cama, roja como un tomate.[wm canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "4359",
+      "original": "C'mon, you don't need to run away like that.",
+      "traduccion": "Vamos, tampoco tienes que salir huyendo así."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "4360",
+      "original": "\"What am I, a cockroach?\"[lr]",
+      "traduccion": "\"¿Qué soy, una cucaracha?\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "4361",
+      "original": "\"Y-you just scared me... [cacheimage storage=桜私服03e(遠)][wvl canskip=false time=300][chgfg time=300 storage=桜私服03e(遠) textoff=0]Ah, ahaha.\"",
+      "traduccion": "\"E-Es que me asustaste... [cacheimage storage=桜私服03e(遠)][wvl canskip=false time=300][chgfg time=300 storage=桜私服03e(遠) textoff=0]Ah, ja, ja, ja.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "4362",
+      "original": "Sakura gives me a forced belly laugh.[lr]",
+      "traduccion": "Sakura suelta una carcajada forzada.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "4363",
+      "original": "I can hardly blame her. If our positions were reversed, I might've run off to the shed and locked the door.[lr]",
+      "traduccion": "No puedo culparla. En su lugar, quizá habría corrido al cobertizo y cerrado con llave.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "4364",
+      "original": "But anyway...[lr]",
+      "traduccion": "Pero, en fin...[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "4365",
+      "original": "\"Uh, I was looking for my uniform jacket. Did you happen to have it?\"",
+      "traduccion": "\"Eh, estaba buscando la chaqueta del uniforme. ¿La tienes tú, por casualidad?\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "4366",
+      "original": "\"Y-yes. It was missing a button, so I sewed it back on.\"[lr]",
+      "traduccion": "\"S-Sí. Le faltaba un botón y lo volví a coser.\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "4367",
+      "original": "...So that was why.[lr]",
+      "traduccion": "...Así que era eso.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "4368",
+      "original": "[clfg time=300 rule=シャッター左から pos=all textoff=0]The inner button of my jacket fell off a while ago and I'd been keeping it in a pocket with the intention of fixing it, but I completely forgot...[fg index=1000 time=300 rule=シャッター左から pos=c storage=桜私服03d(中) textoff=0]",
+      "traduccion": "[clfg time=300 rule=シャッター左から pos=all textoff=0]El botón interior de la chaqueta se cayó hace tiempo y lo guardé en un bolsillo para arreglarlo. Pero se me olvidó por completo...[fg index=1000 time=300 rule=シャッター左から pos=c storage=桜私服03d(中) textoff=0]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "4369",
+      "original": "\"Wow... You actually noticed?\"[lr]",
+      "traduccion": "\"Vaya... ¿De verdad te diste cuenta?\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "4370",
+      "original": "It would have been more obvious on a gakuran-style uniform with metal buttons, but I'm surprised she noticed it on Homurahara's blander uniform.",
+      "traduccion": "Habría sido más evidente en un gakuran con botones de metal. Me sorprende que lo notara en el uniforme más discreto de Homurahara."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "4371",
+      "original": "\"Yes. I caught a glimpse of your shirt under the jacket on Friday.\"[lr]",
+      "traduccion": "\"Sí. El viernes se te veía un poco la camisa debajo de la chaqueta.\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "4372",
+      "original": "\"Even I forgot about it.\"[lr]",
+      "traduccion": "\"Hasta a mí se me había olvidado.\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "4373",
+      "original": "[chgfg time=300 storage=桜私服07c(中) textoff=0]Sakura's always been thoughtful, but this was surprisingly considerate of her.[lr]",
+      "traduccion": "[chgfg time=300 storage=桜私服07c(中) textoff=0]Sakura siempre ha sido atenta, pero esta vez me sorprendió lo considerada que fue.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "4374",
+      "original": "\"Thanks, Sakura. I owe you one.\"",
+      "traduccion": "\"Gracias, Sakura. Te debo una.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "4375",
+      "original": "\"Ah... Please wait, Senpai.\"[lr]",
+      "traduccion": "\"Ah... Espera un momento, por favor, Senpai.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "4376",
+      "original": "[chgfg time=300 storage=桜私服10g(中) textoff=0]Sakura takes the jacket from my hands.[lr]",
+      "traduccion": "[chgfg time=300 storage=桜私服10g(中) textoff=0]Sakura toma la chaqueta de mis manos.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "4377",
+      "original": "\"I'll iron it and bring it back to your room. Would you like me to iron the pants, too?\"[lr]",
+      "traduccion": "\"Voy a plancharla y te la llevo a tu cuarto. ¿Quieres que también planche el pantalón?\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "4378",
+      "original": "\"Wow... You'd do all that for me?\"",
+      "traduccion": "\"Vaya... ¿Harías todo eso por mí?\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "4379",
+      "original": "[chgfg time=300 storage=桜私服06a(中) textoff=0]I feel greatly indebted to her.[lr]",
+      "traduccion": "[chgfg time=300 storage=桜私服06a(中) textoff=0]Siento que le debo mucho.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "4380",
+      "original": "\"Okay, I'll bring the pants by.[lr]",
+      "traduccion": "\"Bien, te traeré el pantalón.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "4381",
+      "original": "But isn't it a lot of work not just washing but ironing them too?\"",
+      "traduccion": "¿Pero no da mucho trabajo lavarlo y encima plancharlo?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "4382",
+      "original": "[chgfg time=300 storage=桜私服04a(中) textoff=0]Sakura looks puzzled, as if I just stated the obvious.[lr]",
+      "traduccion": "[chgfg time=300 storage=桜私服04a(中) textoff=0]Sakura se extraña, como si acabara de decir algo obvio.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "4383",
+      "original": "I mean, she's ironing it. When I iron shirts, it's so boring I space out and enter a different world.",
+      "traduccion": "Es que va a plancharlo. A mí me aburre tanto planchar camisas que me distraigo y termino en otro mundo."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "4384",
+      "original": "\"Hmm, but I already do it for Saber and Nee-san. It isn't much more time to add yours.\"[lr]",
+      "traduccion": "\"Mmm, pero ya lo hago por Saber y Nee-san. Lo tuyo apenas añade tiempo.\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "4385",
+      "original": "\"True... Men's clothes aren't as much work.\"",
+      "traduccion": "\"Cierto... La ropa de hombre da menos trabajo.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "4386",
+      "original": "[chgfg storage=桜私服07c(中) time=300 textoff=0]Laundry isn't one of my assigned chores, for various reasons. All the more so with this many women around.[lr]",
+      "traduccion": "[chgfg storage=桜私服07c(中) time=300 textoff=0]Por varios motivos, la ropa sucia no está entre las tareas que me corresponden. Y menos con tantas mujeres en la casa.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "4387",
+      "original": "...They're very sensitive about leaving things in the laundry room, too.",
+      "traduccion": "...También son muy cuidadosas con lo que dejan en el lavadero."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "4388",
+      "original": "\"Sakura, if it's too much work to do everyone's laundry, ask Saber or Rider to help.\"[lr]",
+      "traduccion": "\"Sakura, si lavar la ropa de todos te da demasiado trabajo, pídele ayuda a Saber o a Rider.\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "4389",
+      "original": "\"I do. Rider's already been helping.\"[lr]",
+      "traduccion": "\"Ya lo hago. Rider me está ayudando.\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "4390",
+      "original": "\"Then what about Saber?\"",
+      "traduccion": "\"Entonces, ¿y Saber?\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "4391",
+      "original": "\"You know how methodical Saber is. [cacheimage storage=桜私服03e(中)][wvl canskip=false time=200][chgfg storage=桜私服03e(中) time=200 textoff=0]She might become totally absorbed in it.\"[lr]",
+      "traduccion": "\"Ya sabes lo metódica que es Saber. [cacheimage storage=桜私服03e(中)][wvl canskip=false time=200][chgfg storage=桜私服03e(中) time=200 textoff=0]Podría obsesionarse con eso.\"[lr]"
+    }
+  ]
+}

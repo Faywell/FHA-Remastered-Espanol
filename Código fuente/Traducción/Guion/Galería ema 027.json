@@ -1,0 +1,42 @@
+{
+  "sha256_origen": "dcda122ef70b244b5c77bb52d3ba26b3628261aa5a1a0b3074eed5e900240072",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/32ovahv8e4js2drpuvpr44haia.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41606",
+      "original": "\"'Rin (left) and Sakura (right) show up dressed as Edelfelts, early in the story. There are a lot of characters in dresses this time, and we ran out of ideas.' [line len=2]Character Artist\"",
+      "traduccion": "\"«Rin (izquierda) y Sakura (derecha) aparecen vestidas de Edelfelt al comienzo de la historia. Esta vez hay muchos personajes con vestido y se nos acabaron las ideas». [line len=2]El ilustrador de personajes.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41607",
+      "original": "\"Yeah, this one.[br]They gave us such luxurious, romantic outfits. It made me a little teary-eyed.\"",
+      "traduccion": "\"Ah, sí, esta.[br]Nos dieron unos atuendos tan lujosos y románticos que casi se me saltan las lágrimas.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41608",
+      "original": "\"I'm pleased to hear that.[br]You probably still don't fully understand what happened in that scene, do you?\"",
+      "traduccion": "\"Me alegra oírlo.[br]Seguramente todavía no acabas de entender lo que pasó en esa escena, ¿verdad?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41609",
+      "original": "\"Women have as many faces as they do dresses.\"[wm canskip=0][wm canskip=0]",
+      "traduccion": "\"Las mujeres tienen tantas caras como vestidos.\"[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41610",
+      "original": "\"...As long as that's good enough for you.\"",
+      "traduccion": "\"...Mientras a ti te baste.\""
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "sha256_origen": "ed832ae768c42feaef2729ca9f9328d64f1a9442aa757922e464190b8d09a82e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5rji9r85i7h7a26qad1l01ivbi.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "31421",
+      "original": "...There's still time.[lr]",
+      "traduccion": "...Todavía hay tiempo.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "31422",
+      "original": "   Should I turn back?",
+      "traduccion": "   ¿Debería dar media vuelta?"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "31423",
+      "original": "There's no point in coming here.[rf][lr]",
+      "traduccion": "No tiene sentido venir aquí.[rf][lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "31424",
+      "original": "I never knew about this house.[rf][lr]",
+      "traduccion": "Nunca supe nada de esta casa.[rf][lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "31425",
+      "original": "I never had any occasion to.[rf][lr]",
+      "traduccion": "Nunca tuve ocasión de conocerla.[rf][lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "31426",
+      "original": "[move textoff=0 time=100 path=(0,0,255)(0,0,255)(0,0,0) storage=black accel=0][move textoff=0 time=100 path=(208,-11,255)(208,-11,255)(208,-11,0) storage=バゼット02a(遠) accel=0]I just...[wm canskip=0][wm canskip=0][rf][lr]",
+      "traduccion": "[move textoff=0 time=100 path=(0,0,255)(0,0,255)(0,0,0) storage=black accel=0][move textoff=0 time=100 path=(208,-11,255)(208,-11,255)(208,-11,0) storage=バゼット02a(遠) accel=0]Solo...[wm canskip=0][wm canskip=0][rf][lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "31427",
+      "original": "[move textoff=0 time=100 path=(0,0,200)(0,0,200)(0,0,0) storage=t01アンリナイフ accel=0]I think I've heard about it, somewhere...[wm canskip=0][rf]",
+      "traduccion": "[move textoff=0 time=100 path=(0,0,200)(0,0,200)(0,0,0) storage=t01アンリナイフ accel=0]Creo que oí hablar de ella en alguna parte...[wm canskip=0][rf]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "31428",
+      "original": "\"Ngh...\"[lr]",
+      "traduccion": "\"Ngh...\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "31429",
+      "original": "I have the strangest feeling, like a movie I saw before going to bed is being played out in my dreams.[lr]",
+      "traduccion": "Me invade una sensación extraña, como si estuviera soñando con una película que vi antes de acostarme.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "31430",
+      "original": "Naturally, it's as if the source material has been tastefully adapted into a remake to fit modern tastes.[lr]",
+      "traduccion": "Claro que la obra original parece haber sido adaptada con buen gusto al público de hoy en una nueva versión.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "31431",
+      "original": "But if there's one scene that completely mirrors its inspiration...[lr]",
+      "traduccion": "Pero, si hay una escena idéntica a la que la inspiró...[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "31432",
+      "original": "It's those two, in the mansion at night.[rf][lr]",
+      "traduccion": "Es la de esos dos, de noche, en la mansión.[rf][lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "31433",
+      "original": "Right now, I'm trying to enter a movie, a dream.",
+      "traduccion": "Ahora mismo intento entrar en una película, en un sueño."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "31434",
+      "original": "I feel a chill and break into a jog.[lr]",
+      "traduccion": "Un escalofrío me recorre el cuerpo y echo a trotar.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "31435",
+      "original": "There's no turning back now.[lr]",
+      "traduccion": "Ya no hay vuelta atrás.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "31436",
+      "original": "I need to be sure.[lr]",
+      "traduccion": "Tengo que asegurarme.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "31437",
+      "original": "Whatever happens inside, whatever awaits me, it's the center of the wrongness permeating the town.",
+      "traduccion": "Pase lo que pase ahí dentro, me espere lo que me espere, este es el centro de la anomalía que impregna la ciudad."
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "31438",
+      "original": "I enter a large chamber on the second floor.[lr]",
+      "traduccion": "Entro en una sala amplia del segundo piso.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "31439",
+      "original": "I've seen this sight many times.[lr]",
+      "traduccion": "He visto esto muchas veces.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "31440",
+      "original": "It's...[rf][lr]",
+      "traduccion": "Es...[rf][lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "31441",
+      "original": "\"...Wait, what?\"[lr]",
+      "traduccion": "\"...Un momento, ¿qué?\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "31442",
+      "original": "Nobody's here. Was anyone ever here?",
+      "traduccion": "No hay nadie. ¿Alguna vez hubo alguien?"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "31443",
+      "original": "There's no woman sleeping on the sofa.[lr]",
+      "traduccion": "No hay ninguna mujer durmiendo en el sofá.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "31444",
+      "original": "No grumbling, rotting man on the chair.[lr]",
+      "traduccion": "Ni un hombre en descomposición que refunfuñe en el sillón.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "31445",
+      "original": "Of course not.[lr]",
+      "traduccion": "Claro que no.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "31446",
+      "original": "The empty parlor tells me that this house is abandoned.[lr]",
+      "traduccion": "La sala vacía me dice que esta casa está abandonada.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "31447",
+      "original": "\"So it's just...\"[lr]",
+      "traduccion": "\"Así que solo fue...\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "31448",
+      "original": "Those two don't exist.[lr]",
+      "traduccion": "Esos dos no existen.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "31449",
+      "original": "That story was just a dream, a fiction, a fairy tale.",
+      "traduccion": "Esa historia no fue más que un sueño, una ficción, un cuento de hadas."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "31450",
+      "original": "\"I should head back. I came out a little too far.\"[lr]",
+      "traduccion": "\"Debería volver a casa. Me alejé un poco de más.\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "31451",
+      "original": "I leave the haunted mansion.[lr]",
+      "traduccion": "Salgo de la mansión embrujada.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "31452",
+      "original": "...Just to be safe, I inspect the second-story windows. They seem fine. I wonder why I even bothered, before starting down the road home.",
+      "traduccion": "...Por si acaso, reviso las ventanas del segundo piso. Parecen estar bien. Antes de emprender el camino a casa, me pregunto para qué me tomé la molestia."
+    }
+  ]
+}

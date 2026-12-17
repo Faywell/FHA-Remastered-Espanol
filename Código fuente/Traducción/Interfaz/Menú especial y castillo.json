@@ -1,0 +1,363 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 408,
+      "columna": "string",
+      "id": "84003",
+      "original": "Yard",
+      "traduccion": "Patio"
+    },
+    {
+      "linea": 409,
+      "columna": "string",
+      "id": "84004",
+      "original": "Forest ruins",
+      "traduccion": "Ruinas del bosque"
+    },
+    {
+      "linea": 410,
+      "columna": "string",
+      "id": "84005",
+      "original": "Einzbern Castle",
+      "traduccion": "Castillo Einzbern"
+    },
+    {
+      "linea": 411,
+      "columna": "string",
+      "id": "84006",
+      "original": "Return to Title",
+      "traduccion": "Volver al título"
+    },
+    {
+      "linea": 412,
+      "columna": "string",
+      "id": "84007",
+      "original": "Return to Title",
+      "traduccion": "Volver al título"
+    },
+    {
+      "linea": 413,
+      "columna": "string",
+      "id": "89001",
+      "original": "Yard",
+      "traduccion": "Patio"
+    },
+    {
+      "linea": 414,
+      "columna": "string",
+      "id": "90001",
+      "original": "SPECIAL",
+      "traduccion": "ESPECIAL"
+    },
+    {
+      "linea": 415,
+      "columna": "string",
+      "id": "90002",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 416,
+      "columna": "string",
+      "id": "205001",
+      "original": "You opened a treasure chest.\t...But all you found inside was a paper slip.",
+      "traduccion": "Abriste un cofre del tesoro.\t…Pero dentro solo había un papelito."
+    },
+    {
+      "linea": 417,
+      "columna": "string",
+      "id": "205002",
+      "original": "［<ITEM>］\tadded to collection",
+      "traduccion": "［<ITEM>］\tse añadió a la colección"
+    },
+    {
+      "linea": 418,
+      "columna": "string",
+      "id": "205101",
+      "original": "Watch your timing!",
+      "traduccion": "¡Calcula bien el momento!"
+    },
+    {
+      "linea": 419,
+      "columna": "string",
+      "id": "205102",
+      "original": "Go carefully!",
+      "traduccion": "¡Avanza con cuidado!"
+    },
+    {
+      "linea": 420,
+      "columna": "string",
+      "id": "205103",
+      "original": "Don't rush!",
+      "traduccion": "¡No te apresures!"
+    },
+    {
+      "linea": 421,
+      "columna": "string",
+      "id": "205104",
+      "original": "Rest to heal up!",
+      "traduccion": "¡Descansa para recuperarte!"
+    },
+    {
+      "linea": 422,
+      "columna": "string",
+      "id": "205105",
+      "original": "Take a break!",
+      "traduccion": "¡Tómate un descanso!"
+    },
+    {
+      "linea": 423,
+      "columna": "string",
+      "id": "205106",
+      "original": "Rest or you'll fall!",
+      "traduccion": "¡Descansa o caerás!"
+    },
+    {
+      "linea": 424,
+      "columna": "string",
+      "id": "205107",
+      "original": "Chow down!",
+      "traduccion": "¡A comer!"
+    },
+    {
+      "linea": 425,
+      "columna": "string",
+      "id": "205108",
+      "original": "Eat! Eat it all!",
+      "traduccion": "¡Come! ¡Cómetelo todo!"
+    },
+    {
+      "linea": 426,
+      "columna": "string",
+      "id": "205109",
+      "original": "Hurry and eat!",
+      "traduccion": "¡Date prisa y come!"
+    },
+    {
+      "linea": 427,
+      "columna": "string",
+      "id": "205201",
+      "original": "Well met, my champions!",
+      "traduccion": "¡Qué gusto verlos, campeones!"
+    },
+    {
+      "linea": 428,
+      "columna": "string",
+      "id": "205202",
+      "original": "We are about to assault the winter castle.\tBut watch your step!",
+      "traduccion": "Estamos por asaltar el castillo invernal.\t¡Pero cuidado por dónde pisan!"
+    },
+    {
+      "linea": 429,
+      "columna": "string",
+      "id": "205203",
+      "original": "Many trials await you, but I'm confident\tyou'll overcome them! Just stare at photos\tof your loved ones as you go!",
+      "traduccion": "Les esperan muchas pruebas, pero confío\ten que las superarán. ¡Miren fotos de sus\tseres queridos mientras avanzan!"
+    },
+    {
+      "linea": 430,
+      "columna": "string",
+      "id": "205204",
+      "original": "Remember to avoid sinister foreshadowing, like saying your tour of duty ends in 3 days. I want you Masters and Servants to become one! Become LEGENDS!",
+      "traduccion": "Eviten los augurios siniestros, como decir que les quedan tres días de servicio. ¡Quiero que ustedes, Masters y Servants, se unan como uno solo! ¡Conviértanse en LEYENDAS!"
+    },
+    {
+      "linea": 431,
+      "columna": "string",
+      "id": "205205",
+      "original": "And would you believe this?\tThat devilish disciple of mine has raised a cheeky flag of rebellion against her master!",
+      "traduccion": "Y, ¿pueden creerlo?\t¡Esa discípula endiablada mía tuvo el descaro de alzarse contra su maestra!"
+    },
+    {
+      "linea": 432,
+      "columna": "string",
+      "id": "205206",
+      "original": "She thinks she can just take the heroine status for herself! Simply put, y'all are in a pinch, too. These peaceful days are about to go down the drain.",
+      "traduccion": "¡Cree que puede quedarse con el papel de heroína! En pocas palabras, ustedes también están en apuros. Estos días de paz se van a ir por el desagüe."
+    },
+    {
+      "linea": 433,
+      "columna": "string",
+      "id": "205207",
+      "original": "That's right. You lot aren't taking\tthis seriously at all! Now I know how\tthat little runt of the Holy Grail feels!",
+      "traduccion": "¡Así es! ¡No se toman esto\ten serio en lo más mínimo! ¡Ahora sé\tcómo se siente esa mocosa del Holy Grail!"
+    },
+    {
+      "linea": 434,
+      "columna": "string",
+      "id": "205208",
+      "original": "...Everyone's got moments when even words threaten your position, right? Yeah, that's what it's like right now...",
+      "traduccion": "…A todos nos llega un momento en que hasta las palabras amenazan nuestro puesto, ¿verdad? Pues sí, así están las cosas ahora…"
+    },
+    {
+      "linea": 435,
+      "columna": "string",
+      "id": "205209",
+      "original": "But for now, I am TAIGA! That means no mercy,\ttough love from bow to stern!\tLet that sink into your soul as you mash those buttons!",
+      "traduccion": "¡Pero por ahora soy TAIGA! Eso significa cero piedad,\t¡mano dura de proa a popa!\t¡Grábenselo en el alma mientras machacan esos botones!"
+    },
+    {
+      "linea": 436,
+      "columna": "string",
+      "id": "205210",
+      "original": "Fight well, troops!\tAnd show 'em what you got, one-shot writer!",
+      "traduccion": "¡Peleen bien, tropa!\t¡Y muéstrales de qué eres capaz, autor de la historia corta!"
+    },
+    {
+      "linea": 437,
+      "columna": "string",
+      "id": "205211",
+      "original": "Oh, and don't forget to read the tutorial.\tYou'll die if you just rely on luck. But your final chances are up to luck too, so throw yourself into it!",
+      "traduccion": "Ah, y no olviden leer el tutorial.\tSi se fían solo de la suerte, morirán. Pero al final también dependerán de ella, ¡así que láncense!"
+    },
+    {
+      "linea": 438,
+      "columna": "string",
+      "id": "205251",
+      "original": "Captain Fuji's radio is Mexican!",
+      "traduccion": "¡La radio de la capitana Fuji es mexicana!"
+    },
+    {
+      "linea": 440,
+      "columna": "string",
+      "id": "205253",
+      "original": "...That was a lie. I lied.",
+      "traduccion": "…Eso era mentira. Les mentí."
+    },
+    {
+      "linea": 441,
+      "columna": "string",
+      "id": "205254",
+      "original": "...Ahem.",
+      "traduccion": "…Ejem."
+    },
+    {
+      "linea": 442,
+      "columna": "string",
+      "id": "205255",
+      "original": "Good to see you've survived, my champions!",
+      "traduccion": "¡Me alegra que sigan vivos, campeones!"
+    },
+    {
+      "linea": 443,
+      "columna": "string",
+      "id": "205256",
+      "original": "That dreaded castle is right before our eyes!\tTake heart, and bring the fight to that silver girl!",
+      "traduccion": "¡Ahí enfrente está ese temible castillo!\t¡Ánimo! ¡Vayan a pelear con esa chica plateada!"
+    },
+    {
+      "linea": 444,
+      "columna": "string",
+      "id": "205257",
+      "original": "I also have a heartfelt message\tfor you, brave heroes.\tHear ye, hear ye!",
+      "traduccion": "También tengo un mensaje del corazón\tpara ustedes, valientes héroes.\t¡Escuchen, escuchen!"
+    },
+    {
+      "linea": 445,
+      "columna": "string",
+      "id": "205258",
+      "original": "Be nicer to each other!",
+      "traduccion": "¡Trátense mejor!"
+    },
+    {
+      "linea": 446,
+      "columna": "string",
+      "id": "205259",
+      "original": "I've seen the bloody feuding so far.\tAs your teacher...no, your captain,\tit makes me sad!",
+      "traduccion": "He visto la guerra a muerte que se traen.\tComo su maestra… no, como su capitana,\t¡esto me pone triste!"
+    },
+    {
+      "linea": 447,
+      "columna": "string",
+      "id": "205260",
+      "original": "Why can't you understand each other!?\tWhy the one-upsmanship!?\tIs Kinoko THAT self-indulgent!?",
+      "traduccion": "¡¿Por qué no se entienden?!\t¡¿Por qué quieren superarse unos a otros?!\t¡¿De verdad Kinoko se permite TANTOS caprichos?!"
+    },
+    {
+      "linea": 448,
+      "columna": "string",
+      "id": "205261",
+      "original": "You should be ashamed of yourselves. How will you win against her at this rate!? You all need to work together!\tSo yeah, that's my piece this time.",
+      "traduccion": "Debería darles vergüenza. ¡¿Cómo van a vencerla así?! ¡Tienen que trabajar juntos!\tY bueno, eso es todo por esta vez."
+    },
+    {
+      "linea": 449,
+      "columna": "string",
+      "id": "205262",
+      "original": "Now, combine your strength and shatter her frozen ambitions! You'll see friends fall, tragic struggles for life and death, surprise endings, and cuts to the commercials at the good parts!",
+      "traduccion": "¡Ahora unan sus fuerzas y hagan añicos sus ambiciones heladas! ¡Verán caer a amigos, luchas trágicas a vida o muerte, finales inesperados y cortes a comerciales justo en lo mejor!"
+    },
+    {
+      "linea": 450,
+      "columna": "string",
+      "id": "205263",
+      "original": "Be adventurous! In the end, you'll all chase\tsome flying thing at the shoreline, or something.",
+      "traduccion": "¡Sean aventureros! Al final todos perseguirán\talguna cosa voladora por la orilla, o algo así."
+    },
+    {
+      "linea": 451,
+      "columna": "string",
+      "id": "205264",
+      "original": "Now, into the breach once more, my champions!\tDon't hold back! BECOME THE LIGHT!",
+      "traduccion": "¡Una vez más a la carga, campeones!\t¡No se contengan! ¡CONVIÉRTANSE EN LA LUZ!"
+    },
+    {
+      "linea": 452,
+      "columna": "string",
+      "id": "205301",
+      "original": "QUESTION: ",
+      "traduccion": "PREGUNTA: "
+    },
+    {
+      "linea": 454,
+      "columna": "string",
+      "id": "1000001",
+      "original": "An extract is made from the middle.\tA tale begins here.",
+      "traduccion": "Un fragmento tomado de la mitad.\tAquí comienza una historia."
+    },
+    {
+      "linea": 464,
+      "columna": "string",
+      "id": "1000347",
+      "original": "Day 1",
+      "traduccion": "Día 1"
+    },
+    {
+      "linea": 465,
+      "columna": "string",
+      "id": "1000348",
+      "original": "Day 2",
+      "traduccion": "Día 2"
+    },
+    {
+      "linea": 466,
+      "columna": "string",
+      "id": "1000349",
+      "original": "Day 3",
+      "traduccion": "Día 3"
+    },
+    {
+      "linea": 467,
+      "columna": "string",
+      "id": "1000350",
+      "original": "Day 4",
+      "traduccion": "Día 4"
+    },
+    {
+      "linea": 468,
+      "columna": "string",
+      "id": "1000351",
+      "original": "Day 5",
+      "traduccion": "Día 5"
+    },
+    {
+      "linea": 475,
+      "columna": "string",
+      "id": "1000359",
+      "original": "Day 1",
+      "traduccion": "Día 1"
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 806,
+      "columna": "string",
+      "id": "1001171",
+      "original": "Don't use",
+      "traduccion": "No usar"
+    },
+    {
+      "linea": 812,
+      "columna": "string",
+      "id": "1001177",
+      "original": "*Money Bazett earned from arm wrestling: 6 million yen",
+      "traduccion": "*Dinero que ganó Bazett jugando a las vencidas: 6 millones de yenes"
+    },
+    {
+      "linea": 813,
+      "columna": "string",
+      "id": "1002000",
+      "original": "Prevent the opponent from making hands",
+      "traduccion": "Impide que el oponente forme manos"
+    },
+    {
+      "linea": 814,
+      "columna": "string",
+      "id": "1002001",
+      "original": "Focus on getting cards that make hands",
+      "traduccion": "Busca cartas que te permitan formar manos"
+    },
+    {
+      "linea": 815,
+      "columna": "string",
+      "id": "1002002",
+      "original": "Focus on making hands",
+      "traduccion": "Concéntrate en formar manos"
+    },
+    {
+      "linea": 816,
+      "columna": "string",
+      "id": "1002003",
+      "original": "Learn cards and hands",
+      "traduccion": "Aprende las cartas y las manos"
+    },
+    {
+      "linea": 834,
+      "columna": "string",
+      "id": "1002021",
+      "original": "PLAYER SELECT",
+      "traduccion": "SELECCIÓN DE JUGADOR"
+    },
+    {
+      "linea": 835,
+      "columna": "string",
+      "id": "1002022",
+      "original": "Team\tRunning with Stolen Wands\tMagical Girls' Night",
+      "traduccion": "Equipo\tRunning with Stolen Wands\tMagical Girls' Night"
+    },
+    {
+      "linea": 836,
+      "columna": "string",
+      "id": "1002023",
+      "original": "Team\tVeni, Vidi, Vici",
+      "traduccion": "Equipo\tVeni, Vidi, Vici"
+    },
+    {
+      "linea": 837,
+      "columna": "string",
+      "id": "1002024",
+      "original": "Team\tFiancée[humming] from the Clock Tower [whitestar]",
+      "traduccion": "Equipo\tFiancée[humming] from the Clock Tower [whitestar]"
+    },
+    {
+      "linea": 838,
+      "columna": "string",
+      "id": "1002025",
+      "original": "Team\tMagnificence from the Electronic Sea",
+      "traduccion": "Equipo\tMagnificence from the Electronic Sea"
+    },
+    {
+      "linea": 839,
+      "columna": "string",
+      "id": "1002026",
+      "original": "Team\tGreater Grail Brides",
+      "traduccion": "Equipo\tGreater Grail Brides"
+    },
+    {
+      "linea": 840,
+      "columna": "string",
+      "id": "1002027",
+      "original": "Team\tAyaka and her Three Knights",
+      "traduccion": "Equipo\tAyaka and her Three Knights"
+    },
+    {
+      "linea": 841,
+      "columna": "string",
+      "id": "1002028",
+      "original": "Team\tSummer of Matou, Summer of Anemia",
+      "traduccion": "Equipo\tSummer of Matou, Summer of Anemia"
+    },
+    {
+      "linea": 842,
+      "columna": "string",
+      "id": "1002029",
+      "original": "Team\tElegant Pleasure Club",
+      "traduccion": "Equipo\tElegant Pleasure Club"
+    },
+    {
+      "linea": 843,
+      "columna": "string",
+      "id": "1002030",
+      "original": "Team\tCowardly Victorious Husband",
+      "traduccion": "Equipo\tCowardly Victorious Husband"
+    },
+    {
+      "linea": 844,
+      "columna": "string",
+      "id": "1002031",
+      "original": "Team\tFullcarcass Alchemist",
+      "traduccion": "Equipo\tFullcarcass Alchemist"
+    },
+    {
+      "linea": 874,
+      "columna": "string",
+      "id": "1002062",
+      "original": "Options",
+      "traduccion": "Opciones"
+    },
+    {
+      "linea": 875,
+      "columna": "string",
+      "id": "1002063",
+      "original": "Story Mode",
+      "traduccion": "Modo historia"
+    },
+    {
+      "linea": 876,
+      "columna": "string",
+      "id": "1002064",
+      "original": "Rules Settings",
+      "traduccion": "Ajustes de las reglas"
+    },
+    {
+      "linea": 888,
+      "columna": "string",
+      "id": "1002187",
+      "original": "Deals 1–2 damage at the end of the round.",
+      "traduccion": "Inflige entre 1 y 2 puntos de daño al final de la ronda."
+    },
+    {
+      "linea": 889,
+      "columna": "string",
+      "id": "1002188",
+      "original": "Recreates the Golden Theater with magical energy. That's it.",
+      "traduccion": "Recrea el Golden Theater con energía mágica. Eso es todo."
+    },
+    {
+      "linea": 890,
+      "columna": "string",
+      "id": "1002189",
+      "original": "Deals 3 extra damage when calling the match on the same round,\tor when calling the match on the following round.",
+      "traduccion": "Inflige 3 puntos de daño adicionales si declaras el cierre en esta ronda,\to si lo declaras en la siguiente."
+    },
+    {
+      "linea": 891,
+      "columna": "string",
+      "id": "1002190",
+      "original": "Doubles the value of both players' hands.",
+      "traduccion": "Duplica el valor de las manos de ambos jugadores."
+    },
+    {
+      "linea": 892,
+      "columna": "string",
+      "id": "1002191",
+      "original": "M-my hair...",
+      "traduccion": "M-mi cabello…"
+    },
+    {
+      "linea": 893,
+      "columna": "string",
+      "id": "1002192",
+      "original": "When used while calling the match, deals 10 extra damage.",
+      "traduccion": "Si se usa al declarar el cierre, inflige 10 puntos de daño adicionales."
+    },
+    {
+      "linea": 894,
+      "columna": "string",
+      "id": "1002193",
+      "original": "Deals 3 extra damage when the \"Tsukimizake\" hand is completed.",
+      "traduccion": "Inflige 3 puntos de daño adicionales al completar la mano «Tsukimizake»."
+    },
+    {
+      "linea": 895,
+      "columna": "string",
+      "id": "1002194",
+      "original": "Doubles hand damage to the opponent.",
+      "traduccion": "Duplica el daño de la mano que recibe el oponente."
+    },
+    {
+      "linea": 896,
+      "columna": "string",
+      "id": "1002195",
+      "original": "Nullifies up to 4 damage.",
+      "traduccion": "Anula hasta 4 puntos de daño."
+    },
+    {
+      "linea": 897,
+      "columna": "string",
+      "id": "1002196",
+      "original": "Nullifies the Noble Phantasm of one opposing player.",
+      "traduccion": "Anula el Noble Phantasm de un oponente."
+    },
+    {
+      "linea": 898,
+      "columna": "string",
+      "id": "1002197",
+      "original": "Randomly steals an opponent's hand.",
+      "traduccion": "Roba al azar una mano del oponente."
+    },
+    {
+      "linea": 899,
+      "columna": "string",
+      "id": "1002198",
+      "original": "Randomly incinerates 1–3 cards in the opponent's hand.",
+      "traduccion": "Quema entre 1 y 3 cartas al azar de la mano del oponente."
+    },
+    {
+      "linea": 900,
+      "columna": "string",
+      "id": "1002199",
+      "original": "Completes a random hand.\t(Kariya takes 4 damage!)",
+      "traduccion": "Completa una mano al azar.\t(¡Kariya recibe 4 puntos de daño!)"
+    },
+    {
+      "linea": 901,
+      "columna": "string",
+      "id": "1002200",
+      "original": "Changes 1–2 Kasu cards in your hand into Ko cards.\t(Only activates when there are Ko cards of the same month in the deck)",
+      "traduccion": "Convierte entre 1 y 2 cartas Kasu de tu mano en cartas Ko.\t(Solo se activa si hay cartas Ko del mismo mes en el mazo)"
+    },
+    {
+      "linea": 902,
+      "columna": "string",
+      "id": "1002201",
+      "original": "Halves hand damage taken from the opponent.",
+      "traduccion": "Reduce a la mitad el daño que recibes de la mano del oponente."
+    },
+    {
+      "linea": 903,
+      "columna": "string",
+      "id": "1002202",
+      "original": "Prevents opponent from calling Koi-Koi on their turn.\t(Kariya takes 1 damage!)",
+      "traduccion": "Impide que el oponente declare Koi-Koi en su turno.\t(¡Kariya recibe 1 punto de daño!)"
+    },
+    {
+      "linea": 904,
+      "columna": "string",
+      "id": "1002203",
+      "original": "When you are losing, reduces the opponent's HP\tby half of the difference between your points, rounded up.",
+      "traduccion": "Si estás perdiendo, reduce los HP del oponente\ten la mitad de la diferencia entre sus puntos y los tuyos, redondeada hacia arriba."
+    },
+    {
+      "linea": 905,
+      "columna": "string",
+      "id": "1002204",
+      "original": "Forces the opponent to Koi-Koi when there is a female player on the opposing team.\t(Activation chance varies by character)",
+      "traduccion": "Obliga al oponente a declarar Koi-Koi si hay una mujer en su equipo.\t(La probabilidad de activación depende del personaje)"
+    },
+    {
+      "linea": 906,
+      "columna": "string",
+      "id": "1002205",
+      "original": "Nullifies up to 4 damage from the opponent.",
+      "traduccion": "Anula hasta 4 puntos de daño del oponente."
+    },
+    {
+      "linea": 907,
+      "columna": "string",
+      "id": "1002206",
+      "original": "When you play a hand containing the August Ko card \"Moon Over Meadow,\"\tdeal 3 extra damage.",
+      "traduccion": "Si juegas una mano que incluye la carta Ko de agosto «Moon Over Meadow»,\tinfliges 3 puntos de daño adicionales."
+    },
+    {
+      "linea": 908,
+      "columna": "string",
+      "id": "1002207",
+      "original": "Kariya recovers the damage taken from using Noble Phantasms.",
+      "traduccion": "Kariya recupera los puntos de daño recibidos al usar Noble Phantasms."
+    },
+    {
+      "linea": 909,
+      "columna": "string",
+      "id": "1002208",
+      "original": "Absorbs all of the opponent's MP.\t(Only usable at 3 or fewer points)",
+      "traduccion": "Absorbe todos los MP del oponente.\t(Solo puede usarse si quedan 3 puntos o menos)"
+    },
+    {
+      "linea": 910,
+      "columna": "string",
+      "id": "1002209",
+      "original": "Randomly destroys an opponent's hand.\t50% chance to also destroy your own hand.",
+      "traduccion": "Destruye al azar una mano del oponente.\tTiene un 50% de probabilidad de destruir también tu propia mano."
+    },
+    {
+      "linea": 911,
+      "columna": "string",
+      "id": "1002210",
+      "original": "When taking 3 or less damage, deals\tthe same damage to the opponent.",
+      "traduccion": "Si recibes 3 puntos de daño o menos,\tinflige la misma cantidad de daño al oponente."
+    },
+    {
+      "linea": 912,
+      "columna": "string",
+      "id": "1002211",
+      "original": "After activating the Noble Phantasm, halves damage taken\twhen the opponent calls the match during the next turn.",
+      "traduccion": "Tras activar el Noble Phantasm, reduce a la mitad el daño recibido\tsi el oponente declara el cierre en el turno siguiente."
+    },
+    {
+      "linea": 913,
+      "columna": "string",
+      "id": "1002212",
+      "original": "Noble Phantasm\tMP: 15   Usable when you call the match\tMP: 7    Usable at the start of your turn\tMP: 10   Usable when opponent calls the match",
+      "traduccion": "Noble Phantasm\tMP: 15   Puede usarse al declarar el cierre\tMP: 7    Puede usarse al inicio de tu turno\tMP: 10   Puede usarse cuando el oponente declara el cierre"
+    },
+    {
+      "linea": 914,
+      "columna": "string",
+      "id": "1002213",
+      "original": "Noble Phantasm\tMP: 8    Usable at the start of your turn\tMP: 12   Usable at the start of your turn",
+      "traduccion": "Noble Phantasm\tMP: 8    Puede usarse al inicio de tu turno\tMP: 12   Puede usarse al inicio de tu turno"
+    },
+    {
+      "linea": 915,
+      "columna": "string",
+      "id": "1002214",
+      "original": "Noble Phantasm\tMP: 12  Usable at the start of your turn\tMP: 8  Usable when the opponent calls the match\tMP: 15  Usable at the start of your turn\tMP: 0  Activates automatically during the opponent's round.",
+      "traduccion": "Noble Phantasm\tMP: 12  Puede usarse al inicio de tu turno\tMP: 8  Puede usarse cuando el oponente declara el cierre\tMP: 15  Puede usarse al inicio de tu turno\tMP: 0  Se activa automáticamente durante el turno del oponente."
+    },
+    {
+      "linea": 916,
+      "columna": "string",
+      "id": "1002215",
+      "original": "Noble Phantasm\tMP: 3    Usable at the start of your turn\tMP: 3    Usable when you call the match\tMP: 5    Usable at the start of your turn",
+      "traduccion": "Noble Phantasm\tMP: 3    Puede usarse al inicio de tu turno\tMP: 3    Puede usarse al declarar el cierre\tMP: 5    Puede usarse al inicio de tu turno"
+    },
+    {
+      "linea": 917,
+      "columna": "string",
+      "id": "1002216",
+      "original": "Noble Phantasm\tMP: 12   Usable at the start of your turn\tMP: 8    Usable at the start of your turn",
+      "traduccion": "Noble Phantasm\tMP: 12   Puede usarse al inicio de tu turno\tMP: 8    Puede usarse al inicio de tu turno"
+    },
+    {
+      "linea": 918,
+      "columna": "string",
+      "id": "1002217",
+      "original": "Noble Phantasm\tMP: 20   Usable when you call the match\tMP: 8    Usable only on the first turn\tMP: 6    Usable at the start of your turn",
+      "traduccion": "Noble Phantasm\tMP: 20   Puede usarse al declarar el cierre\tMP: 8    Solo puede usarse en el primer turno\tMP: 6    Puede usarse al inicio de tu turno"
+    },
+    {
+      "linea": 919,
+      "columna": "string",
+      "id": "1002218",
+      "original": "Noble Phantasm\tMP: 1    Usable at the start of your turn\tMP: 10   Usable at the start of your turn\tMP: ♥    Activates when Sakura feels like it",
+      "traduccion": "Noble Phantasm\tMP: 1    Puede usarse al inicio de tu turno\tMP: 10   Puede usarse al inicio de tu turno\tMP: ♥    Se activa cuando a Sakura le da la gana"
+    },
+    {
+      "linea": 920,
+      "columna": "string",
+      "id": "1002219",
+      "original": "Noble Phantasm\tMP: 5    Usable when the opponent calls the match\tMP: 10   Usable only on the first turn",
+      "traduccion": "Noble Phantasm\tMP: 5    Puede usarse cuando el oponente declara el cierre\tMP: 10   Solo puede usarse en el primer turno"
+    },
+    {
+      "linea": 921,
+      "columna": "string",
+      "id": "1002220",
+      "original": "Details",
+      "traduccion": "Detalles"
+    },
+    {
+      "linea": 922,
+      "columna": "string",
+      "id": "1002221",
+      "original": "Noble Phantasm\tMP: 1  Usable when you call the match\tMP: 8  Usable at the start of your turn",
+      "traduccion": "Noble Phantasm\tMP: 1  Puede usarse al declarar el cierre\tMP: 8  Puede usarse al inicio de tu turno"
+    },
+    {
+      "linea": 923,
+      "columna": "string",
+      "id": "1002222",
+      "original": "Noble Phantasm\tMP: 20   Usable at the start of your turn",
+      "traduccion": "Noble Phantasm\tMP: 20   Puede usarse al inicio de tu turno"
+    }
+  ]
+}

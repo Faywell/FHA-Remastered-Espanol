@@ -1,0 +1,21 @@
+{
+  "sha256_origen": "bd7cdcf5f01f00a4dc083feeb9d0f604653df87ea1eb5872ba991e3abcc728d0",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/47m9vfkiard6lo4c74lsr5q9f0.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44896",
+      "original": "\"Thanks for helping me, guys. I never could've won on my own...huh?\"",
+      "traduccion": "\"Gracias por ayudarme, chicos. Jamás habría ganado sola... ¿eh?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44897",
+      "original": "\"The onsen is our reward? Right after this? I guess we'll take it...but I sure have a bad feeling about this...\"",
+      "traduccion": "\"¿El onsen es nuestro premio? ¿Justo después de esto? Bueno, lo aceptaremos... aunque tengo un mal presentimiento...\""
+    }
+  ]
+}

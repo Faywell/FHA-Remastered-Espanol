@@ -1,0 +1,357 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1466,
+      "columna": "string",
+      "id": "150365",
+      "original": "Tools: Weapons and saddle are good",
+      "traduccion": "Objetos: Las armas y la silla de montar traen suerte"
+    },
+    {
+      "linea": 1467,
+      "columna": "string",
+      "id": "150366",
+      "original": "Tools: Pen and ink are good",
+      "traduccion": "Objetos: Buena suerte con la pluma y la tinta"
+    },
+    {
+      "linea": 1468,
+      "columna": "string",
+      "id": "150367",
+      "original": "Tools: Kotatsu heater is good",
+      "traduccion": "Objetos: Buena suerte con el kotatsu"
+    },
+    {
+      "linea": 1469,
+      "columna": "string",
+      "id": "150368",
+      "original": "Tools: Body weight scale, unlucky",
+      "traduccion": "Objetos: La báscula trae mala suerte"
+    },
+    {
+      "linea": 1470,
+      "columna": "string",
+      "id": "150369",
+      "original": "Tools: Cat pajamas, lucky",
+      "traduccion": "Objetos: Los pijamas de gato traen suerte"
+    },
+    {
+      "linea": 1471,
+      "columna": "string",
+      "id": "150370",
+      "original": "Tools: Pendant, lucky",
+      "traduccion": "Objetos: Los colgantes traen suerte"
+    },
+    {
+      "linea": 1472,
+      "columna": "string",
+      "id": "150371",
+      "original": "Tools: Glasses, very lucky",
+      "traduccion": "Objetos: Los anteojos traen mucha suerte"
+    },
+    {
+      "linea": 1473,
+      "columna": "string",
+      "id": "150372",
+      "original": "Tools: Left-handed glove, unlucky",
+      "traduccion": "Objetos: El guante izquierdo trae mala suerte"
+    },
+    {
+      "linea": 1474,
+      "columna": "string",
+      "id": "150373",
+      "original": "Tools: Epoxy putty",
+      "traduccion": "Objetos: Masilla epóxica"
+    },
+    {
+      "linea": 1475,
+      "columna": "string",
+      "id": "150374",
+      "original": "Tools: Stuffed animal",
+      "traduccion": "Objetos: Peluche"
+    },
+    {
+      "linea": 1476,
+      "columna": "string",
+      "id": "150375",
+      "original": "Tools: Collecting wind chimes is lucky",
+      "traduccion": "Objetos: Coleccionar campanillas de viento trae suerte"
+    },
+    {
+      "linea": 1477,
+      "columna": "string",
+      "id": "150376",
+      "original": "Tools: Imported bra",
+      "traduccion": "Objetos: Sostén importado"
+    },
+    {
+      "linea": 1478,
+      "columna": "string",
+      "id": "150377",
+      "original": "Tools: Gym shorts",
+      "traduccion": "Objetos: Pantalones cortos de gimnasia"
+    },
+    {
+      "linea": 1479,
+      "columna": "string",
+      "id": "150378",
+      "original": "Tools: Tiger bamboo sword",
+      "traduccion": "Objetos: Espada de bambú de tigre"
+    },
+    {
+      "linea": 1480,
+      "columna": "string",
+      "id": "150379",
+      "original": "Tools: Laundry pole",
+      "traduccion": "Objetos: Vara para tender ropa"
+    },
+    {
+      "linea": 1481,
+      "columna": "string",
+      "id": "150380",
+      "original": "Tools: Maid uniform, lucky",
+      "traduccion": "Objetos: El uniforme de sirvienta trae suerte"
+    },
+    {
+      "linea": 1482,
+      "columna": "string",
+      "id": "150381",
+      "original": "Tools: Full plate",
+      "traduccion": "Objetos: Armadura de placas"
+    },
+    {
+      "linea": 1483,
+      "columna": "string",
+      "id": "150382",
+      "original": "Tools: Thrown spear, unlucky",
+      "traduccion": "Objetos: La lanza arrojadiza trae mala suerte"
+    },
+    {
+      "linea": 1484,
+      "columna": "string",
+      "id": "150383",
+      "original": "Tools: Jewels JEWELS Jewels",
+      "traduccion": "Objetos: Joyas JOYAS Joyas"
+    },
+    {
+      "linea": 1485,
+      "columna": "string",
+      "id": "150384",
+      "original": "Lucky color: Refreshing blue",
+      "traduccion": "Color de la suerte: Azul refrescante"
+    },
+    {
+      "linea": 1486,
+      "columna": "string",
+      "id": "150385",
+      "original": "Lucky color: Vivid red",
+      "traduccion": "Color de la suerte: Rojo vivo"
+    },
+    {
+      "linea": 1487,
+      "columna": "string",
+      "id": "150386",
+      "original": "Lucky color: Exaggerated pink",
+      "traduccion": "Color de la suerte: Rosa exagerado"
+    },
+    {
+      "linea": 1488,
+      "columna": "string",
+      "id": "150387",
+      "original": "Lucky color: Premeditated silver",
+      "traduccion": "Color de la suerte: Plata premeditada"
+    },
+    {
+      "linea": 1489,
+      "columna": "string",
+      "id": "150388",
+      "original": "Lucky color: Tiger",
+      "traduccion": "Color de la suerte: Tigre"
+    },
+    {
+      "linea": 1490,
+      "columna": "string",
+      "id": "150389",
+      "original": "Lucky color: Restrained black",
+      "traduccion": "Color de la suerte: Negro discreto"
+    },
+    {
+      "linea": 1491,
+      "columna": "string",
+      "id": "150390",
+      "original": "Lucky color: Arrogant red",
+      "traduccion": "Color de la suerte: Rojo arrogante"
+    },
+    {
+      "linea": 1492,
+      "columna": "string",
+      "id": "150391",
+      "original": "Lucky color: Blunt blue",
+      "traduccion": "Color de la suerte: Azul franco"
+    },
+    {
+      "linea": 1493,
+      "columna": "string",
+      "id": "150392",
+      "original": "Lucky color: Madam purple",
+      "traduccion": "Color de la suerte: Morado de señora"
+    },
+    {
+      "linea": 1494,
+      "columna": "string",
+      "id": "150393",
+      "original": "Lucky color: Inhuman lead",
+      "traduccion": "Color de la suerte: Plomo inhumano"
+    },
+    {
+      "linea": 1495,
+      "columna": "string",
+      "id": "150394",
+      "original": "Lucky color: Unpleasant ultramarine",
+      "traduccion": "Color de la suerte: Ultramar desagradable"
+    },
+    {
+      "linea": 1496,
+      "columna": "string",
+      "id": "150395",
+      "original": "Lucky color: Mastermind black",
+      "traduccion": "Color de la suerte: Negro de estratega"
+    },
+    {
+      "linea": 1497,
+      "columna": "string",
+      "id": "150396",
+      "original": "Lucky color: Goldy",
+      "traduccion": "Color de la suerte: Doradito"
+    },
+    {
+      "linea": 1498,
+      "columna": "string",
+      "id": "150397",
+      "original": "Lucky color: Taciturn gray",
+      "traduccion": "Color de la suerte: Gris taciturno"
+    },
+    {
+      "linea": 1499,
+      "columna": "string",
+      "id": "150398",
+      "original": "Lucky color: Strong orange",
+      "traduccion": "Color de la suerte: Naranja intenso"
+    },
+    {
+      "linea": 1500,
+      "columna": "string",
+      "id": "150399",
+      "original": "Lucky color: Employed lack of color",
+      "traduccion": "Color de la suerte: Ausencia de color por motivos laborales"
+    },
+    {
+      "linea": 1501,
+      "columna": "string",
+      "id": "150400",
+      "original": "Finances: Situational improvement",
+      "traduccion": "Finanzas: La situación mejora"
+    },
+    {
+      "linea": 1502,
+      "columna": "string",
+      "id": "150401",
+      "original": "Finances: Wait for opportunity",
+      "traduccion": "Finanzas: Espera una oportunidad"
+    },
+    {
+      "linea": 1503,
+      "columna": "string",
+      "id": "150402",
+      "original": "Finances: Use it",
+      "traduccion": "Finanzas: Úsalo"
+    },
+    {
+      "linea": 1504,
+      "columna": "string",
+      "id": "150403",
+      "original": "Finances: Have a plan",
+      "traduccion": "Finanzas: Ten un plan"
+    },
+    {
+      "linea": 1505,
+      "columna": "string",
+      "id": "150404",
+      "original": "Finances: Give & take",
+      "traduccion": "Finanzas: Hay que dar y recibir"
+    },
+    {
+      "linea": 1506,
+      "columna": "string",
+      "id": "150405",
+      "original": "Finances: Don't yield to temptation",
+      "traduccion": "Finanzas: No cedas a la tentación"
+    },
+    {
+      "linea": 1507,
+      "columna": "string",
+      "id": "150406",
+      "original": "Finances: Tighten purse strings",
+      "traduccion": "Finanzas: Reduce tus gastos"
+    },
+    {
+      "linea": 1508,
+      "columna": "string",
+      "id": "150407",
+      "original": "Finances: Avoid large bills",
+      "traduccion": "Finanzas: Evita las facturas grandes"
+    },
+    {
+      "linea": 1509,
+      "columna": "string",
+      "id": "150408",
+      "original": "Finances: Won't make money",
+      "traduccion": "Finanzas: No habrá ganancias"
+    },
+    {
+      "linea": 1510,
+      "columna": "string",
+      "id": "150409",
+      "original": "Finances: Overcome malice",
+      "traduccion": "Finanzas: Vence la malicia"
+    },
+    {
+      "linea": 1511,
+      "columna": "string",
+      "id": "150410",
+      "original": "Finances: First shop will be lucky",
+      "traduccion": "Finanzas: La primera tienda te traerá suerte"
+    },
+    {
+      "linea": 1512,
+      "columna": "string",
+      "id": "150411",
+      "original": "Finances: Lucky rebrand",
+      "traduccion": "Finanzas: Cambiar de marca trae suerte"
+    },
+    {
+      "linea": 1513,
+      "columna": "string",
+      "id": "150412",
+      "original": "Finances: Pick good inventory",
+      "traduccion": "Finanzas: Elige bien la mercancía"
+    },
+    {
+      "linea": 1514,
+      "columna": "string",
+      "id": "150413",
+      "original": "Finances: Economy is effective",
+      "traduccion": "Finanzas: Ahorrar da resultados"
+    },
+    {
+      "linea": 1515,
+      "columna": "string",
+      "id": "150414",
+      "original": "Finances: No free lunch",
+      "traduccion": "Finanzas: Nada es gratis"
+    }
+  ]
+}

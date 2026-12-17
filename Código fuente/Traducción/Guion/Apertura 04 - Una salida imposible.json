@@ -1,0 +1,532 @@
+{
+  "sha256_origen": "82503cd56295022da16e2dfc45d3f3420c784af0e240c38c97f4280d021a8f4d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7tv4jcqdcngs3e99eoqkijtm9p.epk",
+  "entradas": [
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "23553",
+      "original": "Four days.[wt canskip=0][lr]",
+      "traduccion": "Cuatro días.[wt canskip=0][lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "23554",
+      "original": "Is it possible to defeat all the other Masters in four days?[lr]",
+      "traduccion": "¿Es posible derrotar a todos los demás Masters en cuatro días?[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "23555",
+      "original": "\"...It's impossible, no matter what I do.\"[lr]",
+      "traduccion": "«…Es imposible, haga lo que haga».[lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "23556",
+      "original": "I can't defeat all six of the other Masters.[current withback=false]",
+      "traduccion": "No puedo derrotar a los otros seis Masters.[current withback=false]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "23557",
+      "original": "This time, no, last time, the battle against Saber took everything we had.[lr]",
+      "traduccion": "Esta vez, no, la última vez, la batalla contra Saber nos exigió todo lo que teníamos.[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "23558",
+      "original": "Those last four days went as well as I could've hoped.[lr]",
+      "traduccion": "Esos cuatro días salieron tan bien como podía esperar.[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "23559",
+      "original": "It was the most optimal route I could think of, after repeating this loop countless times.[lr]",
+      "traduccion": "Era el mejor camino que se me había ocurrido tras repetir este bucle incontables veces.[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "23560",
+      "original": "And I still couldn't reach the Einzbern Master. No matter what I try, there's always still one enemy left.",
+      "traduccion": "Y aun así no llegué al Master de los Einzbern. Haga lo que haga, siempre queda un enemigo."
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "23561",
+      "original": "\"Then should I change my approach...? No, that definitely won't work.\"[lr]",
+      "traduccion": "«Entonces, ¿debo cambiar de estrategia…? No, eso no va a funcionar».[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "23562",
+      "original": "If I wait for the other Masters to eliminate each other, the four days will quickly run out. Brute force using everything at my disposal won't work either.[lr]",
+      "traduccion": "Si espero a que los demás Masters se eliminen entre sí, los cuatro días se acabarán enseguida. Tampoco funcionará atacar por la fuerza con todo lo que tengo a mi disposición.[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "23563",
+      "original": "To begin with, I only have three of the same Fragarach that I used against Saber available to me right now.[lr]",
+      "traduccion": "Para empezar, solo me quedan tres ejemplares del mismo Fragarach que usé contra Saber.[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "23564",
+      "original": "One for Einzbern. One for Saber.[lr]",
+      "traduccion": "Uno para los Einzbern. Otro para Saber.[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "23565",
+      "original": "Should I use the last one on a Servant who I can't separate from their Master? No way. I've never even gotten past the second day with that approach.",
+      "traduccion": "¿Debería usar el último contra un Servant al que no pueda separar de su Master? Ni hablar. Con esa estrategia nunca llegué más allá del segundo día."
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "23566",
+      "original": "Besides, the Masters aren't my only enemies.[lr]",
+      "traduccion": "Además, los Masters no son mis únicos enemigos.[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "23567",
+      "original": "I also have the unidentified hordes of familiars and the mystery mage controlling them to worry about.[lr]",
+      "traduccion": "También tengo que preocuparme por esas hordas de familiares desconocidos y por el mago misterioso que los controla.[lr]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "23568",
+      "original": "If, by some miracle, I win the Holy Grail, and I still need to defeat an eighth, unknown enemy who also covets it...",
+      "traduccion": "Si por algún milagro consigo el Holy Grail, y aun así tengo que derrotar a un octavo enemigo desconocido que también lo codicia…"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "23569",
+      "original": "\"I can't believe this... It's like...\"[lr]",
+      "traduccion": "«No puedo creerlo… Es como si…»[lr]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "23570",
+      "original": "Like I've been fighting all this time, just to keep the Holy Grail War going.[wm canskip=0][wm canskip=0][lr]",
+      "traduccion": "Como si todo este tiempo hubiera peleado solo para mantener viva la Holy Grail War.[wm canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "23571",
+      "original": "As long as I have this pact with Avenger, I can't proceed past the fourth day.[lr]",
+      "traduccion": "Mientras mantenga este pacto con Avenger, no puedo pasar del cuarto día.[lr]"
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "23572",
+      "original": "Then, I should just [noise opacity=140]sever[line len=3][noise_back][fadein textoff=0 time=100 storage=white]",
+      "traduccion": "Entonces, debería [noise opacity=140]romper[line len=3][noise_back][fadein textoff=0 time=100 storage=white]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "23573",
+      "original": "\"What's up, Master? Got something to say?\"[lr]",
+      "traduccion": "«¿Qué pasa, Master? ¿Quieres decir algo?»[lr]"
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "23574",
+      "original": "\"...No, [stopnoise]I was just feeling dizzy. I only just woke up again.\"[lr]",
+      "traduccion": "«…No, [stopnoise]solo me mareé un poco. Acabo de volver en mí».[lr]"
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "23575",
+      "original": "...No good. I can't do that.[lr]",
+      "traduccion": "…No. No puedo hacer eso.[lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "23576",
+      "original": "There's only one way to solve this.[lr]",
+      "traduccion": "Solo hay una manera de resolver esto.[lr]"
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "23577",
+      "original": "I have to win the Holy Grail War while I'm contracted with Avenger.[lr]",
+      "traduccion": "Tengo que ganar la Holy Grail War mientras siga vinculada a Avenger por el contrato.[lr]"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "23578",
+      "original": "I need to break the chains of these four days, even though I know it's impossible.",
+      "traduccion": "Debo romper las cadenas de estos cuatro días, aunque sé que es imposible."
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "23579",
+      "original": "\"No more questions, then? I was bracing myself for this to be way more intense.\"",
+      "traduccion": "«¿No hay más preguntas? Ya me había preparado para algo mucho más intenso»."
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "23580",
+      "original": "...The shadow is still smiling.[lr]",
+      "traduccion": "…La sombra sigue sonriendo.[lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "23581",
+      "original": "...It's offensive.[lr]",
+      "traduccion": "…Es insultante.[lr]"
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "23582",
+      "original": "Does this man even intend on trying?[lr]",
+      "traduccion": "¿Acaso este hombre piensa esforzarse?[lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "23583",
+      "original": "He's the one urging me to go outside, but he acts uninterested in the Holy Grail War, saying he just wants to kill enemies.[lr]",
+      "traduccion": "Él es quien insiste en que salga y, sin embargo, actúa como si no le interesara la Holy Grail War. Dice que solo quiere matar enemigos.[lr]"
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "23584",
+      "original": "Just going with the flow, without a clear goal.[lr]",
+      "traduccion": "Se deja llevar, sin un objetivo claro.[lr]"
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "23585",
+      "original": "He's participating in the war like a tourist, without a care for my worries.[lr]",
+      "traduccion": "Participa en la guerra como un turista, sin preocuparse en absoluto por lo que me inquieta.[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "23586",
+      "original": "Almost as if...he's enjoying this perpetual war.[wm canskip=0][wt canskip=0][current withback=false]",
+      "traduccion": "Casi como si… disfrutara de esta guerra sin fin.[wm canskip=0][wt canskip=0][current withback=false]"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "23587",
+      "original": "\"...That's right. You said that we should continue the Holy Grail War. You never mentioned starting or ending it, just continuing it, Aŋra Mainiiu.\"[lr]",
+      "traduccion": "«…Es cierto. Dijiste que debíamos continuar la Holy Grail War. Nunca hablaste de empezarla ni de terminarla. Solo de continuar, Aŋra Mainiiu».[lr]"
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "23588",
+      "original": "Avenger's ability is causing these four days to continue.[lr]",
+      "traduccion": "La habilidad de Avenger hace que estos cuatro días sigan repitiéndose.[lr]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "23589",
+      "original": "...Doesn't that mean he wanted this to happen?[lr]",
+      "traduccion": "…¿Eso no significa que él quería que ocurriera?[lr]"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "23590",
+      "original": "He's been repeating this loop because he wants to keep on killing...",
+      "traduccion": "Ha estado repitiendo este bucle porque quiere seguir matando…"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "23591",
+      "original": "\"...Avenger, I'll ask you one more time. We aren't trapped in this loop because you want it, are we? It's just a side effect of resurrecting your Master.\"",
+      "traduccion": "«…Avenger, te lo voy a preguntar una vez más. No estamos atrapados en este bucle porque tú quieras, ¿verdad? Solo es un efecto secundario de resucitar a tu Master»."
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "23592",
+      "original": "\"Yeah. I can't resurrect the dead on the spot they died. The only way is to go back and start over from the beginning.[lr]",
+      "traduccion": "«Sí. No puedo resucitar a los muertos en el lugar donde murieron. La única forma es retroceder y empezar desde el principio.[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "23593",
+      "original": "As long as you have a pact with me, Master, you won't die.[lr]",
+      "traduccion": "Mientras mantengas un pacto conmigo, Master, no morirás.[lr]"
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "23594",
+      "original": "I don't know why we're limited to only four days.[lr]",
+      "traduccion": "No sé por qué estamos limitados a cuatro días.[lr]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "23595",
+      "original": "...Oh yeah, the Einzbern Master manages the Holy Grail. She might have figured out what's going on.\"",
+      "traduccion": "…Ah, sí. El Master de los Einzbern administra el Holy Grail. Puede que ella haya averiguado qué pasa»."
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "23596",
+      "original": "Avenger... Aŋra Mainiiu isn't lying.[lr]",
+      "traduccion": "Avenger… Aŋra Mainiiu no está mintiendo.[lr]"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "23597",
+      "original": "I want to believe that, at least.",
+      "traduccion": "Al menos, quiero creerlo."
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "23598",
+      "original": "\"...Avenger. What's your wish for the Holy Grail? You said something strange last time, but...\"[lr]",
+      "traduccion": "«…Avenger, ¿qué deseo le pedirías al Holy Grail? La última vez dijiste algo extraño, pero…»[lr]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "23599",
+      "original": "[font italic=true]Did you really wish for this situation?[font italic=false] I stop myself from asking.[lr]",
+      "traduccion": "[font italic=true]¿De verdad deseaste que esto ocurriera?[font italic=false] Me contengo y no se lo pregunto.[lr]"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "23600",
+      "original": "...I can't say that yet.[lr]",
+      "traduccion": "…Todavía no puedo decirlo.[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "23601",
+      "original": "I don't have any proof yet, and once I do, I have a feeling we'll become enemies...",
+      "traduccion": "Aún no tengo pruebas, y algo me dice que cuando las tenga nos convertiremos en enemigos…"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "23602",
+      "original": "\"My wish hasn't changed... What about you, Master?[lr]",
+      "traduccion": "«Mi deseo no ha cambiado… ¿Y el tuyo, Master?[lr]"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "23603",
+      "original": "What are you going to wish for once you win the war? Actually, why did you even come to Fuyuki?\"[lr]",
+      "traduccion": "¿Qué vas a pedir cuando ganes la guerra? Es más, ¿por qué viniste a Fuyuki?»[lr]"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "23604",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "«¿Eh?»[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "23605",
+      "original": "The shadow isn't smiling anymore.[lr]",
+      "traduccion": "La sombra ya no sonríe.[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "23606",
+      "original": "Avenger stares into my eyes with a terribly grim expression from the shadows.",
+      "traduccion": "Desde las sombras, Avenger me mira a los ojos con una expresión terriblemente sombría."
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "23607",
+      "original": "\"Ah...[fadein textoff=0 nowait=1 time=100 storage=o言峰教会前-(夜)]no, [cacheimage storage=言峰04b(遠),i言峰教会礼拝堂-(曇),white][wvl][wt canskip=0][rep textoff=0 nowait=1 fliplr=0 storages=言峰04b(遠) time=100 flipud=0 poss=c bg=i言峰教会礼拝堂-(曇) indexes=1000]I...\"[wt canskip=0][fadein time=100 textoff=0 storage=white][lr]",
+      "traduccion": "«Ah…[fadein textoff=0 nowait=1 time=100 storage=o言峰教会前-(夜)] no, [cacheimage storage=言峰04b(遠),i言峰教会礼拝堂-(曇),white][wvl][wt canskip=0][rep textoff=0 nowait=1 fliplr=0 storages=言峰04b(遠) time=100 flipud=0 poss=c bg=i言峰教会礼拝堂-(曇) indexes=1000]yo…»[wt canskip=0][fadein time=100 textoff=0 storage=white][lr]"
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "23608",
+      "original": "...What was it, again?[lr]",
+      "traduccion": "…¿Qué era, ya?[lr]"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "23609",
+      "original": "The wish. My wish.[lr]",
+      "traduccion": "El deseo. Mi deseo.[lr]"
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "23610",
+      "original": "I don't have one. My only desire is to win the Holy Grail War and obtain the Holy Grail.",
+      "traduccion": "No tengo ninguno. Lo único que quiero es ganar la Holy Grail War y conseguir el Holy Grail."
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "23611",
+      "original": "\"No, [cacheimage storage=言峰04b(遠),i言峰教会礼拝堂-(曇),white][wvl][wt canskip=0][rep textoff=0 nowait=1 fliplr=0 storages=言峰04b(遠) time=100 flipud=0 poss=c bg=i言峰教会礼拝堂-(曇) indexes=1000]but...\"[wt canskip=0][fadein time=100 textoff=0 storage=white][lr]",
+      "traduccion": "«No, [cacheimage storage=言峰04b(遠),i言峰教会礼拝堂-(曇),white][wvl][wt canskip=0][rep textoff=0 nowait=1 fliplr=0 storages=言峰04b(遠) time=100 flipud=0 poss=c bg=i言峰教会礼拝堂-(曇) indexes=1000]pero…»[wt canskip=0][fadein time=100 textoff=0 storage=white][lr]"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "23612",
+      "original": "I start to deny it, but I feel dizzy.[lr]",
+      "traduccion": "Empiezo a negarlo, pero me mareo.[lr]"
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "23613",
+      "original": "There was something... Something I wanted to find more than the Holy Grail...",
+      "traduccion": "Había algo… Algo que quería encontrar más que el Holy Grail…"
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "23614",
+      "original": "\"Hey. What are you looking for?\"[lr]",
+      "traduccion": "«Oye. ¿Qué estás buscando?»[lr]"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "23615",
+      "original": "\"...I can't remember. I think my memories are still spotty.\"[lr]",
+      "traduccion": "«…No logro recordarlo. Creo que todavía tengo lagunas en la memoria».[lr]"
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "23616",
+      "original": "\"Are you sure? Maybe you never had them to begin with.\"[lr]",
+      "traduccion": "«¿Estás segura? Tal vez nunca tuviste esos recuerdos».[lr]"
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "23617",
+      "original": "\"Ngh...!\"[lr]",
+      "traduccion": "«¡Ngh…!»[lr]"
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "23618",
+      "original": "I glare at the shadow.[stopnoise][lr]",
+      "traduccion": "Miro a la sombra con rabia.[stopnoise][lr]"
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "23619",
+      "original": "...The blood finally returns to my numb legs. I can walk now.",
+      "traduccion": "…Por fin vuelve a circularme la sangre por las piernas entumecidas. Ya puedo caminar."
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "23620",
+      "original": "\"...Enough nonsense, Avenger.[lr]",
+      "traduccion": "«…Basta de tonterías, Avenger.[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "23621",
+      "original": "I'm going to treat you like the Servant you've always been.\"[lr]",
+      "traduccion": "Te trataré como al Servant que siempre has sido».[lr]"
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "23622",
+      "original": "\"That's too bad. Just when I thought we were finally getting to know each other, I'm back to being the prime suspect.\"[lr]",
+      "traduccion": "«Qué lástima. Justo cuando creía que al fin nos conocíamos mejor, vuelvo a ser el principal sospechoso».[lr]"
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "23623",
+      "original": "\"If you don't like it, then... No, I need to be the one to take this more seriously.[lr]",
+      "traduccion": "«Si no te gusta, entonces… No. Soy yo quien tiene que tomarse esto más en serio.[lr]"
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "23624",
+      "original": "Change of plans, Avenger. Starting tonight, we're going to find out why your ability is only limited to four days, to win the Holy Grail War.\"",
+      "traduccion": "Cambio de planes, Avenger. A partir de esta noche averiguaremos por qué tu habilidad se limita a cuatro días, para poder ganar la Holy Grail War»."
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "23625",
+      "original": "If I can't win in four days...[lr]",
+      "traduccion": "Si no puedo ganar en cuatro días…[lr]"
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "23626",
+      "original": "I need to figure out why that's all the time I have.",
+      "traduccion": "Tengo que averiguar por qué solo dispongo de ese tiempo."
+    },
+    {
+      "linea": 224,
+      "columna": "text",
+      "id": "23627",
+      "original": "\"Makes sense. You're back in your groove, Master.[lr]",
+      "traduccion": "«Tiene sentido. Ya vuelves a ser tú misma, Master.[lr]"
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "sha256_origen": "7791100839f17ffbda974c53a2201f188d19a7df0f604a722b2346fce5b6a2e1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/statictext.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "3",
+      "original": "It's the first time.",
+      "traduccion": "Es la primera vez."
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "4",
+      "original": "It's the second time.",
+      "traduccion": "Es la segunda vez."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "5",
+      "original": "It's the third time.",
+      "traduccion": "Es la tercera vez."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "6",
+      "original": "It's the fourth time.",
+      "traduccion": "Es la cuarta vez."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "7",
+      "original": "...It's the last time.",
+      "traduccion": "...Es la última vez."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "15",
+      "original": "About the Holy Grail War",
+      "traduccion": "Sobre la Holy Grail War"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "16",
+      "original": "Any regrets about the past?",
+      "traduccion": "¿Te arrepientes de algo del pasado?"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "17",
+      "original": "Request cooperation",
+      "traduccion": "Pedir ayuda"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "18",
+      "original": "Request cooperation",
+      "traduccion": "Pedir ayuda"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "19",
+      "original": "...What is he doing?",
+      "traduccion": "...¿Qué estará haciendo?"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "20",
+      "original": "...What is he doing?",
+      "traduccion": "...¿Qué estará haciendo?"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "21",
+      "original": "...What is he doing?",
+      "traduccion": "...¿Qué estará haciendo?"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "31",
+      "original": "Go after the girl.",
+      "traduccion": "Seguir a la chica."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "32",
+      "original": "Don't go after the girl.",
+      "traduccion": "No seguir a la chica."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "67",
+      "original": "I worked hard today.",
+      "traduccion": "Hoy trabajé mucho."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "70",
+      "original": "I'll work overtime today.",
+      "traduccion": "Hoy haré horas extra."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "92",
+      "original": "After an uneventful day, it was time to go home.",
+      "traduccion": "Tras un día sin novedades, era hora de volver a casa."
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "207",
+      "original": "With Saber",
+      "traduccion": "Con Saber"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "208",
+      "original": "With Sakura",
+      "traduccion": "Con Sakura"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "209",
+      "original": "With Tohsaka",
+      "traduccion": "Con Tohsaka"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "210",
+      "original": "With Illya",
+      "traduccion": "Con Illya"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "211",
+      "original": "Don't go",
+      "traduccion": "No ir"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "213",
+      "original": "Go to the school",
+      "traduccion": "Ir a la escuela"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "214",
+      "original": "Go to the pool",
+      "traduccion": "Ir a la piscina"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "215",
+      "original": "Pursue other plans",
+      "traduccion": "Hacer otros planes"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "218",
+      "original": "Go to the pool",
+      "traduccion": "Ir a la piscina"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "219",
+      "original": "Go shopping",
+      "traduccion": "Ir de compras"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "220",
+      "original": "Pursue other plans",
+      "traduccion": "Hacer otros planes"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "231",
+      "original": "Go to Shinto",
+      "traduccion": "Ir a Shinto"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "232",
+      "original": "Go to the pool",
+      "traduccion": "Ir a la piscina"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "233",
+      "original": "Pursue other plans",
+      "traduccion": "Hacer otros planes"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "235",
+      "original": "Suddenly, the phone rings!",
+      "traduccion": "¡De repente suena el teléfono!"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "236",
+      "original": "...Come to think of it...",
+      "traduccion": "...Ahora que lo pienso..."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "237",
+      "original": "Pursue other plans",
+      "traduccion": "Hacer otros planes"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "239",
+      "original": "With someone",
+      "traduccion": "Con alguien"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "240",
+      "original": "By myself",
+      "traduccion": "Por mi cuenta"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "165",
+      "original": "Go somewhere else.",
+      "traduccion": "Ir a otro sitio."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "166",
+      "original": "Go to school.",
+      "traduccion": "Ir a la escuela."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "245",
+      "original": "...I'll go after all.",
+      "traduccion": "...Al final sí iré."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "246",
+      "original": "...I won't go after all.",
+      "traduccion": "...Al final no iré."
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "281",
+      "original": "Sometimes, life calls for white lies",
+      "traduccion": "A veces hace falta una mentira piadosa"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "282",
+      "original": "A strategist is always ready for the worst",
+      "traduccion": "Un estratega siempre se prepara para lo peor"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "305",
+      "original": "About the Holy Grail War",
+      "traduccion": "Sobre la Holy Grail War"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "315",
+      "original": "After dinner is...",
+      "traduccion": "Después de cenar..."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "316",
+      "original": "Daily routine",
+      "traduccion": "Rutina diaria"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "427",
+      "original": "That's right, the letter...",
+      "traduccion": "Cierto, la carta..."
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "428",
+      "original": "...I feel like there was something to talk about?",
+      "traduccion": "...¿No había algo de lo que teníamos que hablar?"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "431",
+      "original": "Consult Tohsaka",
+      "traduccion": "Consultar a Tohsaka"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "432",
+      "original": "Ask about London",
+      "traduccion": "Preguntar por Londres"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "322",
+      "original": "...Should I go check up on her?",
+      "traduccion": "...¿Debería ir a ver cómo está?"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "325",
+      "original": "...Wait, she went to go take a bath first.",
+      "traduccion": "...Un momento, se fue a bañar primero."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "434",
+      "original": "About the Holy Grail War",
+      "traduccion": "Sobre la Holy Grail War"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "435",
+      "original": "Check up on her",
+      "traduccion": "Ir a ver cómo está"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "436",
+      "original": "I don't have any business. I'll take a bath.",
+      "traduccion": "No tengo nada que hacer. Me daré un baño."
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "439",
+      "original": "\"Sister Crisis\"",
+      "traduccion": "\"Crisis entre hermanas\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "440",
+      "original": "(...Oh, I have a feeling someone's here...)",
+      "traduccion": "(...Ah, presiento que hay alguien aquí...)"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "441",
+      "original": "...Who's taking a bath right now?",
+      "traduccion": "...¿Quién se está bañando?"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "326",
+      "original": "I'll rest.",
+      "traduccion": "Voy a descansar."
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "467",
+      "original": "By myself.",
+      "traduccion": "Por mi cuenta."
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "468",
+      "original": "With Saber.",
+      "traduccion": "Con Saber."
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "479",
+      "original": "By myself.",
+      "traduccion": "Por mi cuenta."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "480",
+      "original": "With Saber.",
+      "traduccion": "Con Saber."
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "481",
+      "original": "To the Black Grail.",
+      "traduccion": "Al Black Grail."
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "482",
+      "original": "To the Black Grail.",
+      "traduccion": "Al Black Grail."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "484",
+      "original": "There should be a training camp.",
+      "traduccion": "Debería haber un campamento de entrenamiento."
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "485",
+      "original": "...I don't have any set plans.",
+      "traduccion": "...No tengo planes concretos."
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "493",
+      "original": "Spend time at the Emiya house.",
+      "traduccion": "Pasar tiempo en la residencia Emiya."
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "494",
+      "original": "Go to sleep for today.",
+      "traduccion": "Acostarme por hoy."
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "495",
+      "original": "Go investigate the town at night.",
+      "traduccion": "Investigar la ciudad de noche."
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "517",
+      "original": "I'll leave it to her",
+      "traduccion": "Se lo dejaré a ella"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "518",
+      "original": "Beginner Episode",
+      "traduccion": "Episodio para principiantes"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "519",
+      "original": "Intermediate Episode",
+      "traduccion": "Episodio intermedio"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "347",
+      "original": "I'll obediently go to sleep",
+      "traduccion": "Haré caso y me iré a dormir"
+    }
+  ]
+}

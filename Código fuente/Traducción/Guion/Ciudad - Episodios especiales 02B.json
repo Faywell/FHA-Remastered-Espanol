@@ -1,0 +1,581 @@
+{
+  "sha256_origen": "6fbc109f5ffc0556fc797f1180c05de45afaf2cd10c2628f66672a8191d62250",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1d8t58fa10afv0ci87ogfqs1u5.epk",
+  "entradas": [
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "37893",
+      "original": "\"I didn't say[line len=2]wait, I did. So...\"",
+      "traduccion": "\"Yo no dije[line len=2]espera, sí lo dije. Entonces...\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "37894",
+      "original": "I'm going to the pool with Sakura.[lr]",
+      "traduccion": "Voy a ir a la piscina con Sakura.[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "37895",
+      "original": "Then that will be a genuine date with Sakura, huh...[lr]",
+      "traduccion": "Así que será una auténtica cita con Sakura, ¿eh...?[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "37896",
+      "original": "I'm suddenly way too aware of how my face is heating up, and I think Sakura's the same.",
+      "traduccion": "De golpe noto que me arde la cara, y creo que a Sakura le pasa lo mismo."
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "37897",
+      "original": "\"Uh... S-Senpai... Please go easy on me.\"[lr]",
+      "traduccion": "\"Eh... S-Senpai... No seas muy duro conmigo, por favor\".[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "37898",
+      "original": "\"...Yeah. So, you're fine with our plan for today?\"",
+      "traduccion": "\"...Sí. Entonces, ¿te parece bien el plan de hoy?\""
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "37899",
+      "original": "\"Yes. Oh, I'm going to get ready now, so can you please wait for a bit?\"[lr]",
+      "traduccion": "\"Sí. Ah, me voy a preparar. ¿Puedes esperarme un momento?\"[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "37900",
+      "original": "Of course, Sakura can't get ready in five minutes like me.",
+      "traduccion": "Claro, Sakura no puede prepararse en cinco minutos como yo."
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "37901",
+      "original": "\"Well then, Sakura. I'll finish my usual chores.\"[lr]",
+      "traduccion": "\"Muy bien, Sakura. Yo terminaré las tareas de siempre\".[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "37902",
+      "original": "\"Sorry Rider, [cacheimage storage=桜私服02c(遠)][wvl][chgfg storage=桜私服02c(遠) pos=r time=300 textoff=0]we're always going out having fun...\"[lr]",
+      "traduccion": "\"Perdón, Rider. [cacheimage storage=桜私服02c(遠)][wvl][chgfg storage=桜私服02c(遠) pos=r time=300 textoff=0]Siempre nos vamos a divertir por ahí...\".[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "37903",
+      "original": "\"There is no need to worry, please take your time. I will do something about lunch.\"",
+      "traduccion": "\"No te preocupes. Tómate tu tiempo. Yo me encargaré del almuerzo\"."
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "37904",
+      "original": "Rider assuages apologetic Sakura like a big sister.[lr]",
+      "traduccion": "Rider tranquiliza a Sakura como una hermana mayor mientras ella se disculpa.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "37905",
+      "original": "So as to leave Sakura to get ready, Rider and I make our way out...",
+      "traduccion": "Rider y yo salimos para dejar que Sakura se prepare..."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "37906",
+      "original": "\"Sorry for the inconvenience.\"[lr]",
+      "traduccion": "\"Perdón por las molestias\".[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "37907",
+      "original": "\"No, that is my job.\"[lr]",
+      "traduccion": "\"No, es mi trabajo\".[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "37908",
+      "original": "\"...Thanks for saying so, anyway. I wish we could've gone together.\"[lr]",
+      "traduccion": "\"...Gracias de todos modos. Ojalá hubiéramos podido ir juntos\".[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "37909",
+      "original": "\"...Shirou, are you disappointed that you cannot go with me?[lr]",
+      "traduccion": "\"...Shirou, ¿te decepciona que no pueda ir contigo?[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "37910",
+      "original": "I do not think that there is anything particularly enjoyable to look at, but[line len=2][cacheimage storage=ライダー私服04a(中)][wvl canskip=0 time=400][chgfg time=300 storage=ライダー私服04a(中) textoff=0]oh, Saber?\"",
+      "traduccion": "No creo que haya nada especialmente agradable que ver, pero[line len=2][cacheimage storage=ライダー私服04a(中)][wvl canskip=0 time=400][chgfg time=300 storage=ライダー私服04a(中) textoff=0]ah, ¿Saber?\""
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "37911",
+      "original": "\"What is wrong, Shirou?\"[lr]",
+      "traduccion": "\"¿Qué ocurre, Shirou?\"[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "37912",
+      "original": "\"Saber. I'm going to go somewhere with Sakura[line len=2]\"",
+      "traduccion": "\"Saber. Voy a salir con Sakura a[line len=2]\""
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "37913",
+      "original": "\"Yes, Sakura and Shirou are going to spend time just by themselves, so we extras have to figure out what to do about lunch together.\"",
+      "traduccion": "\"Sí. Sakura y Shirou pasarán un rato a solas, así que a nosotras, las extras, nos toca resolver juntas lo del almuerzo\"."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "37914",
+      "original": "   [font italic=true]Huh?[font italic=false][lr]",
+      "traduccion": "   [font italic=true]¿Eh?[font italic=false][lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "37915",
+      "original": "[chgfg time=300 storage=セイバー私服06b腕b(中),ライダー私服01b(中) pos=l,r textoff=0]Rider hits us with that curve ball.[lr]",
+      "traduccion": "[chgfg time=300 storage=セイバー私服06b腕b(中),ライダー私服01b(中) pos=l,r textoff=0]Rider nos toma por sorpresa con eso.[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "37916",
+      "original": "We're both gobsmacked.",
+      "traduccion": "Los dos nos quedamos sin palabras."
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "37917",
+      "original": "\"Wha... Rider, what do you mean by extras!?\"[lr]",
+      "traduccion": "\"¿Qué...? ¿¡A qué te refieres con eso de 'extras', Rider!?\"[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "37918",
+      "original": "\"It's self-explanatory. Isn't it good for Servants, who are often neglected by their Masters, to occasionally warm each other up with friendship and intimacy?\"[wm canskip=0][wm canskip=0]",
+      "traduccion": "\"Se explica solo. ¿No es bueno que los Servants, a quienes sus Masters suelen descuidar, se den un poco de calor con su amistad e intimidad de vez en cuando?\"[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "37919",
+      "original": "[chgfg time=200 storage=ライダー私服01c(中) textoff=0][move time=400 path=(21,2,255)(36,11,255)(-56,2,255)(-43,12,255)(-131,2,255)(-113,13,255)(-211,2,255)(-193,13,255) storage=ライダー私服01c(中) accel=0 textoff=0][wait canskip=false time=70][move time=400 path=(236,71,255)(252,82,255)(151,71,255)(169,85,255)(74,71,255)(93,82,255)(-5,71,255)(5,82,255) storage=セイバー私服01c(中) accel=0 textoff=0]Rider pulls Saber's arm vigorously.[lr]",
+      "traduccion": "[chgfg time=200 storage=ライダー私服01c(中) textoff=0][move time=400 path=(21,2,255)(36,11,255)(-56,2,255)(-43,12,255)(-131,2,255)(-113,13,255)(-211,2,255)(-193,13,255) storage=ライダー私服01c(中) accel=0 textoff=0][wait canskip=false time=70][move time=400 path=(236,71,255)(252,82,255)(151,71,255)(169,85,255)(74,71,255)(93,82,255)(-5,71,255)(5,82,255) storage=セイバー私服01c(中) accel=0 textoff=0]Rider tira con fuerza del brazo de Saber.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "37920",
+      "original": "...Is she trying to pull Saber away so that we won't be bothered...?[wm canskip=0][wm canskip=0]",
+      "traduccion": "...¿Estará intentando llevarse a Saber para que no nos moleste...?[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "37921",
+      "original": "\"What do you mean? Explain yourself, Rider!\"[lr]",
+      "traduccion": "\"¿Qué quieres decir? ¡Explícate, Rider!\"[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "37922",
+      "original": "\"Do not say such insensitive things, Saber.[lr]",
+      "traduccion": "\"No digas cosas tan insensibles, Saber.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "37923",
+      "original": "Our sorrow will deepen, and from the pain of licking each other's wounds, love may begin to blossom.\"",
+      "traduccion": "Nuestra tristeza se hará más honda, y del dolor de lamernos las heridas podría empezar a florecer el amor\"."
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "37924",
+      "original": "\"That's as impossible as getting along with the King of Heroes.[lr]",
+      "traduccion": "\"Eso es tan imposible como llevarme bien con el Rey de los Héroes.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "37925",
+      "original": "I beg your pardon, but while snakes and dragons share similarities, they are not the same.\"",
+      "traduccion": "Perdona, pero aunque las serpientes y los dragones tengan cosas en común, no son lo mismo\"."
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "37926",
+      "original": "\"You don't know that. They are both reptilian, and I believe that love can even form from such trivial misunderstandings.[lr]",
+      "traduccion": "\"Eso no lo sabes. Ambos son reptiles, y creo que el amor puede surgir incluso de malentendidos tan triviales.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "37927",
+      "original": "Well, for us, it will perhaps emerge at the end of a battle to the death.\"",
+      "traduccion": "Bueno, en nuestro caso quizá surja después de una lucha a muerte\"."
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "37928",
+      "original": "[movefg opacity=255 left=240 top=2 time=1000 both=1 accel=-2 storage=ライダー私服01c(中) textoff=0][chgfg time=300 storage=セイバー私服06b腕b(中) textoff=0]Rider's getting carried away.[lr]",
+      "traduccion": "[movefg opacity=255 left=240 top=2 time=1000 both=1 accel=-2 storage=ライダー私服01c(中) textoff=0][chgfg time=300 storage=セイバー私服06b腕b(中) textoff=0]A Rider se le está yendo la mano.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "37929",
+      "original": "Could it be that she's taking out her frustrations on Saber? For not being able to come with us?[wm canskip=0]",
+      "traduccion": "¿Estará desquitándose con Saber por no poder venir con nosotros?[wm canskip=0]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "37930",
+      "original": "\"Shirou! Please say something to Rider!\"[lr]",
+      "traduccion": "\"¡Shirou! ¡Dile algo a Rider, por favor!\"[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "37931",
+      "original": "\"...Try to get along and don't break anything even if you fight. Discuss what to do about lunch between yourselves and get delivery or something.\"",
+      "traduccion": "\"...Traten de llevarse bien y, aunque peleen, no rompan nada. Pónganse de acuerdo sobre el almuerzo y pidan comida o algo así\"."
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "37932",
+      "original": "\"Understood. [cacheimage storage=ライダー私服01c(中)][wvl canskip=false time=300][chgfg time=300 storage=ライダー私服01c(中) textoff=0][move time=250 textoff=0 path=(150,2,255)(162,6,255)(35,2,255)(48,10,255)(-75,2,255)(-54,11,255)(-176,2,255)(-160,12,255)(-286,4,0) storage=ライダー私服01c(中) accel=0][wait canskip=false time=70][move time=250 textoff=0 path=(294,73,255)(309,86,255)(194,73,255)(207,85,255)(77,73,255)(94,86,255)(-26,73,255)(-18,81,255)(-122,73,255)(-106,81,255)(-267,73,0) storage=セイバー私服09b(中) accel=0]Then Saber, as kin of those with scales, why don't we spend the day locked in ardent, spine-tingling discomfort with one another? Heheheheheh.\"",
+      "traduccion": "\"Entendido. [cacheimage storage=ライダー私服01c(中)][wvl canskip=false time=300][chgfg time=300 storage=ライダー私服01c(中) textoff=0][move time=250 textoff=0 path=(150,2,255)(162,6,255)(35,2,255)(48,10,255)(-75,2,255)(-54,11,255)(-176,2,255)(-160,12,255)(-286,4,0) storage=ライダー私服01c(中) accel=0][wait canskip=false time=70][move time=250 textoff=0 path=(294,73,255)(309,86,255)(194,73,255)(207,85,255)(77,73,255)(94,86,255)(-26,73,255)(-18,81,255)(-122,73,255)(-106,81,255)(-267,73,0) storage=セイバー私服09b(中) accel=0]Entonces, Saber, como parientes de las criaturas con escamas, ¿qué tal si nos pasamos el día inmersas en una incomodidad ardiente que nos recorra la espalda? Je, je, je, je\"."
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "37933",
+      "original": "\"Senpai? What happened to Rider?\"[lr]",
+      "traduccion": "\"¿Senpai? ¿Qué le pasó a Rider?\"[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "37934",
+      "original": "Sakura must've snuck up on me while I was too busy parsing what was going on.",
+      "traduccion": "Sakura se me debe de haber acercado sin hacer ruido mientras yo intentaba entender lo que estaba pasando."
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "37935",
+      "original": "\"Oh, are you ready already? You were faster than I thought.\"[lr]",
+      "traduccion": "\"Ah, ¿ya estás lista? Tardaste menos de lo que pensaba\".[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "37936",
+      "original": "\"Yes, I figured this may happen, so I prepared ahead of time.\"",
+      "traduccion": "\"Sí. Imaginé que podía pasar, así que dejé todo listo de antemano\"."
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "37937",
+      "original": "[chgfg time=300 storage=桜私服07c(中) textoff=0]As expected. I suppose she was really looking forward to this.[lr]",
+      "traduccion": "[chgfg time=300 storage=桜私服07c(中) textoff=0]Como era de esperar. Supongo que tenía muchas ganas.[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "37938",
+      "original": "On the other hand, Sakura and I gaze towards the end of the hallway where Rider disappeared to.[lr]",
+      "traduccion": "Por otro lado, Sakura y yo miramos hacia el final del pasillo, por donde desapareció Rider.[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "37939",
+      "original": "[chgfg time=300 storage=桜私服08a(中) textoff=0]We both seem to not be sure what to say about those two.",
+      "traduccion": "[chgfg time=300 storage=桜私服08a(中) textoff=0]Ninguno de los dos parece saber qué decir de esas dos."
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "37940",
+      "original": "\"...I wonder if Rider felt lonely after all.\"[lr]",
+      "traduccion": "\"...Me pregunto si, después de todo, Rider se sentía sola\".[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "37941",
+      "original": "\"I think that's a little different.[lr]",
+      "traduccion": "\"Creo que es otra cosa.[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "37942",
+      "original": "My guess is she was using it as the perfect excuse to bully Saber a bit.\"",
+      "traduccion": "Diría que era la excusa perfecta para molestar un poco a Saber\"."
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "37943",
+      "original": "\"...I hope so.[lr]",
+      "traduccion": "\"...Eso espero.[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "37944",
+      "original": "I wonder if they're okay for lunch. Should I make them something?\"[lr]",
+      "traduccion": "Me pregunto si se arreglarán con el almuerzo. ¿Les preparo algo?\"[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "37945",
+      "original": "\"No, I think it's fine. I'm looking forward to hearing what they ate together later.\"",
+      "traduccion": "\"No, creo que estarán bien. Tengo ganas de que luego me cuenten qué comieron juntas\"."
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "37946",
+      "original": "[chgfg time=300 storage=桜私服07b(中) textoff=0]I'm interested in what kind of lunch that incompatible pair would have.[lr]",
+      "traduccion": "[chgfg time=300 storage=桜私服07b(中) textoff=0]Tengo curiosidad por ver qué almuerzo pueden compartir esas dos, tan incompatibles.[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "37947",
+      "original": "Neither of them cook, so going out to go eat somewhere is probably the most they can do.",
+      "traduccion": "Ninguna cocina, así que probablemente lo único que podrán hacer sea salir a comer."
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "37948",
+      "original": "\"All right, why don't get going?\"[lr]",
+      "traduccion": "\"Bien, ¿nos vamos?\"[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "37949",
+      "original": "\"Yes, I'm excited, Senpai!\"[lr]",
+      "traduccion": "\"¡Sí! ¡Tengo muchas ganas, Senpai!\"[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "37950",
+      "original": "\"We're heading out... Hey, we'll be back by the evening.\"[lr]",
+      "traduccion": "\"Ya nos vamos... Oigan, volvemos al anochecer\".[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "37951",
+      "original": "I call out to them, but I wonder if they can hear me. It bothers me that there's no response.",
+      "traduccion": "Les aviso en voz alta, pero me pregunto si me oyen. Me inquieta que no respondan."
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "37952",
+      "original": "\"I-I'm a bit worried. Should we go see how those two are doing one last time?\"[lr]",
+      "traduccion": "\"E-estoy un poco preocupada. ¿Vamos a ver cómo están una última vez?\"[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "37953",
+      "original": "\"I mean... They're probably doing well.\"",
+      "traduccion": "\"Bueno... Seguramente están bien\"."
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "37954",
+      "original": "We arrive in Shinto.[lr]",
+      "traduccion": "Llegamos a Shinto.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "37955",
+      "original": "If we walk ten more minutes, we'll arrive at Waku Waku Zabuun.",
+      "traduccion": "Diez minutos más a pie y estaremos en Waku Waku Zabuun."
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "37956",
+      "original": "\"We should've come more often if it's so close.\"[lr]",
+      "traduccion": "\"Si queda tan cerca, deberíamos haber venido más a menudo\".[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "37957",
+      "original": "\"Yeah... But, how do I put it?\"",
+      "traduccion": "\"Sí... Pero, ¿cómo lo digo?\""
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "37958",
+      "original": "I don't feel like I can be entirely happy about it.[lr]",
+      "traduccion": "No siento que pueda alegrarme del todo.[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "37959",
+      "original": "Is it even profitable to make such a place in an isolated town like this? I feel like there's a lot going on behind-the-scenes I'd love to know.[lr]",
+      "traduccion": "¿De verdad es rentable construir algo así en una ciudad tan apartada? Seguro que pasan muchas cosas entre bastidores que me encantaría conocer.[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "37960",
+      "original": "I think it'd be too much for some rich company's hobby, but if that is the case, then I would offer my condolences.[lr]",
+      "traduccion": "Es demasiado hasta para un capricho de una empresa con dinero. Si de verdad es eso, les doy el pésame.[lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "37961",
+      "original": "Well, their naming sense is great.",
+      "traduccion": "Bueno, se les da bien poner nombres."
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "37962",
+      "original": "\"Really?\"[lr]",
+      "traduccion": "\"¿En serio?\"[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "37963",
+      "original": "\"Huh? Ah, well, you'll see why they say 'seeing is believing.'\"[lr]",
+      "traduccion": "\"¿Eh? Ah, bueno, ya verás por qué dicen que hay que ver para creer\".[lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "37964",
+      "original": "...But, I'm sure Sakura in a swimsuit would be the same.[lr]",
+      "traduccion": "...Aunque seguro que con Sakura en traje de baño pasará lo mismo.[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "37965",
+      "original": "Even Rider sang her praises. That destructive power must be as overwhelming as you'd expect[line len=2]",
+      "traduccion": "Hasta Rider la llenó de elogios. Seguro que ese poder destructivo es tan abrumador como parece[line len=2]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "37966",
+      "original": "\"Oh? Senpai, it's not over here?\"[lr]",
+      "traduccion": "\"Oh, ¿Senpai? ¿No es por aquí?\"[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "37967",
+      "original": "\"...Yeah, sorry, I was spacing out.\"[lr]",
+      "traduccion": "\"...Sí, perdón, estaba distraído\".[lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "37968",
+      "original": "\"Hm...?\"",
+      "traduccion": "\"¿Mmm...?\""
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "37969",
+      "original": "I almost take the wrong path.[lr]",
+      "traduccion": "Casi me voy por el camino equivocado.[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "37970",
+      "original": "...How pathetic. What am I getting this embarrassed for? We're just on a date...in swimsuits.[lr]",
+      "traduccion": "...Qué patético. ¿Por qué me da tanta vergüenza? Solo estamos en una cita... en traje de baño.[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "37971",
+      "original": "We're living together all the time, and standing at the kitchen together for over two years! It's just like taking a bath together[line len=2]a bath!?[lr]",
+      "traduccion": "¡Vivimos juntos y llevamos más de dos años cocinando uno al lado del otro! Es como bañarnos juntos[line len=2]¿¡Bañarnos!?[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "37973",
+      "original": "I really dug my own hole with that.",
+      "traduccion": "Con esa idea yo solo me cavé mi propia tumba."
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "37974",
+      "original": "\"Senpai, you'll be going back that way.\"[lr]",
+      "traduccion": "\"Senpai, por ahí vuelves por donde venimos\".[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "37975",
+      "original": "\"...I know. This way, right? This way.\"[lr]",
+      "traduccion": "\"...Lo sé. Es por aquí, ¿verdad? Por aquí\".[lr]"
+    }
+  ]
+}

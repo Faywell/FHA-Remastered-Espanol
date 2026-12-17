@@ -1,0 +1,504 @@
+{
+  "sha256_origen": "4e4a1290912725b838dcee753bd4c93cfc648329a2fe019cf2f8a656d7951357",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/34rtqpt7hju5a0i3brraq8jjob.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "43462",
+      "original": "\"Care for seconds, Saber?[lr]",
+      "traduccion": "\"¿Quieres repetir, Saber?[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "43463",
+      "original": "We still have half of the rice left, so I was thinking about frying up the leftovers.\"",
+      "traduccion": "Todavía queda la mitad del arroz. Pensaba saltear lo que sobró.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "43464",
+      "original": "\"If there are leftovers, then I will have some.\"",
+      "traduccion": "\"Si sobró, comeré un poco más.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "43465",
+      "original": "[hffacechg chara=セイバー face=喜 layer=1 time=200]\"I must say, though...today's hamburger steak was exquisitely braised.\"",
+      "traduccion": "[hffacechg chara=セイバー face=喜 layer=1 time=200]\"Aunque debo decir que la hamburguesa de hoy quedó exquisita, cocinada a fuego lento.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "43466",
+      "original": "\"I might tire of it if you were to cook it into fried rice. Om nom nom.\"",
+      "traduccion": "\"Quizá me canse de ella si la haces con arroz frito. Ñam, ñam.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "43467",
+      "original": "\"But I'm going to eat it too. We'll go through it faster than you think.\"",
+      "traduccion": "\"Pero yo también voy a comer. Lo acabaremos antes de lo que crees.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "43468",
+      "original": "\"Come on, make some room on the table. I made lettuce fried rice that should refresh your palate.\"",
+      "traduccion": "\"Vamos, haz sitio en la mesa. Preparé arroz frito con lechuga. Te refrescará el paladar.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "43469",
+      "original": "\"Ooh! This is...such a bright dish.[lr]",
+      "traduccion": "\"¡Oh! Esto es... un plato tan vivo.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "43470",
+      "original": "The glistening white fried rice harmonizes nicely with the verdant green vegetables.\"",
+      "traduccion": "El arroz frito blanco y reluciente armoniza muy bien con el verde de las verduras.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "43471",
+      "original": "\"I think I could, om nom, have another two bowls, nom nom, not just one.\"",
+      "traduccion": "\"Creo que podría, ñam, comerme dos tazones más, ñam, ñam. Uno solo no basta.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "43472",
+      "original": "\"Yeah? Then eat up. I'll clean up when you're done, and then we can go to the dojo.\"",
+      "traduccion": "\"¿Ah, sí? Pues come. Cuando termines, limpio todo y luego podemos ir al dojo.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "43473",
+      "original": "\"You know, I got a phone call from the church saying that the Holy Grail War started.\"",
+      "traduccion": "\"¿Sabes? Llamaron de la iglesia para decir que empezó la Holy Grail War.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "43474",
+      "original": "\"The Holy Grail War...? Come to think of it, I found this[l][fg textoff=0 left=327 index=1000 top=227 time=400 storage=星a][say storage=HSTR2_SAV_0080 _name=セイバー] in the mail this morning.\"",
+      "traduccion": "\"¿La Holy Grail War...? Ahora que lo mencionas, encontré esto[l][fg textoff=0 left=327 index=1000 top=227 time=400 storage=星a][say storage=HSTR2_SAV_0080 _name=セイバー] en el correo esta mañana.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "43475",
+      "original": "\"What's that? A patchy crystal ball...?\"",
+      "traduccion": "\"¿Qué es eso? ¿Una bola de cristal con manchas...?\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "43476",
+      "original": "\"It looks like a zebra pattern, but it may be some kind of holy relic. I believe this may be what the Masters are competing for.\"",
+      "traduccion": "\"Parece tener rayas de cebra, pero quizá sea alguna clase de reliquia sagrada. Creo que puede ser lo que se disputan los Masters.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "43477",
+      "original": "\"...This is getting hairy again. Maybe I'll take it back to Kotomine. I'll tell him not to sign us up for a war we didn't even ask for.\"",
+      "traduccion": "\"...Esto se está poniendo feo otra vez. Quizá se lo devuelva a Kotomine. Le diré que no nos inscriba en una guerra que ni siquiera pedimos.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "43478",
+      "original": "\"Mmph!? Th-that's not true, Shirou.[lr]",
+      "traduccion": "\"¡¿Mmm?! N-no es así, Shirou.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "43479",
+      "original": "[hffacechg chara=セイバー face=哀2 layer=1 time=200][hfsigh layer=1]I've thought this for a while, but you really have no selfish desires.\"",
+      "traduccion": "[hffacechg chara=セイバー face=哀2 layer=1 time=200][hfsigh layer=1]Llevo un tiempo pensando en esto, pero de verdad no tienes deseos egoístas.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "43480",
+      "original": "\"Perhaps that is one of your virtues, but surely you won't be punished for wishing for better things.\"",
+      "traduccion": "\"Quizá sea una de tus virtudes, pero seguro que no te castigarán por desear algo mejor.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "43481",
+      "original": "\"Huh? Wh-what do you mean, Saber?[lr]",
+      "traduccion": "\"¿Eh? ¿Q-qué quieres decir, Saber?[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "43482",
+      "original": "I'm not giving you any more seconds if you keep glaring like that.\"",
+      "traduccion": "Si sigues mirándome así, no te sirvo otra porción.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "43483",
+      "original": "\"That's not what I'm talking about!\"",
+      "traduccion": "\"¡No estoy hablando de eso!\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "43484",
+      "original": "\"Shirou, I'm saying that you should have a tangible wish or a concrete goal like any other human being!\"",
+      "traduccion": "\"¡Digo que deberías tener un deseo tangible o un objetivo concreto, como cualquier ser humano, Shirou!\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "43485",
+      "original": "\"It's only right that my Master has ambitions of some kind!\"",
+      "traduccion": "\"¡Lo normal es que mi Master tenga alguna clase de ambición!\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "43486",
+      "original": "\"Mrgh. It's not very persuasive when you say that while clutching a pair of chopsticks, but I'll hear you out.[lr]",
+      "traduccion": "\"Mmm. Suena poco convincente cuando lo dices agarrada a los palillos, pero te escucho.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "43487",
+      "original": "[hffacechg chara=士郎 face=呆 layer=0 time=200]What kind of goals did you have in mind?\"",
+      "traduccion": "[hffacechg chara=士郎 face=呆 layer=0 time=200]¿Qué clase de objetivos tenías en mente?\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "43488",
+      "original": "\"I... Well, it goes without saying.[lr]",
+      "traduccion": "\"Yo... Bueno, es evidente.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "43489",
+      "original": "Right now, your only hobby and purpose in life is cooking.\"",
+      "traduccion": "Ahora mismo tu único pasatiempo y tu razón de vivir es cocinar.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "43490",
+      "original": "\"(...Oh, is that how it seems to you, Saber?)\"",
+      "traduccion": "\"(...Ah, ¿así lo ves tú, Saber?)\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "43491",
+      "original": "\"So there's only one thing you need wish for!\"",
+      "traduccion": "\"¡Entonces solo hay una cosa que debes desear!\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "43492",
+      "original": "\"You should obtain the ideal space in which to exercise your culinary endeavors, so that you can polish your skills even further!\"",
+      "traduccion": "\"¡Deberías conseguir el espacio ideal para dedicarte a la cocina y perfeccionar aún más tus habilidades!\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "43493",
+      "original": "\"In other words, you should create a specialized establishment where you can cook whenever you want.\"",
+      "traduccion": "\"En otras palabras, deberías abrir un establecimiento especializado donde puedas cocinar cuando quieras.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "43494",
+      "original": "\"I will do whatever it takes to help you accomplish that goal, and gladly assume the role of product manager upon its completion!\"",
+      "traduccion": "\"¡Haré cuanto haga falta para ayudarte a cumplir ese objetivo y, cuando lo logres, asumiré con gusto el control de calidad!\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "43495",
+      "original": "\"So...you're telling me to use the power of the Holy Grail to open my own restaurant?\"",
+      "traduccion": "\"Entonces... ¿quieres que use el poder del Holy Grail para abrir mi propio restaurante?\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "43496",
+      "original": "\"(Absolutely straight-faced) Yes. I believe it is a worthwhile goal that merges profit and (my) interest.[lr]",
+      "traduccion": "\"(Con absoluta seriedad). Sí. Creo que es un objetivo que vale la pena. Combina los beneficios con el interés (el mío).[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "43497",
+      "original": "[hffacechg chara=セイバー face=驚 layer=1 time=200]Or does that not please you, Shirou?\"",
+      "traduccion": "[hffacechg chara=セイバー face=驚 layer=1 time=200]¿O no te agrada, Shirou?\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "43498",
+      "original": "\"Hmm. If I had a restaurant, I could make a living doing what I already enjoy as a hobby.\"",
+      "traduccion": "\"Mmm. Si tuviera un restaurante, podría ganarme la vida haciendo algo que ya disfruto como pasatiempo.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "43499",
+      "original": "\"I'm not against cooking, but I also don't necessarily want to do it 24/7.\"",
+      "traduccion": "\"No tengo nada contra cocinar, pero tampoco quiero hacerlo a todas horas.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "43500",
+      "original": "\"Besides, it means I wouldn't be able to cook the things you like to eat.\"",
+      "traduccion": "\"Además, eso significaría que no podría cocinar las cosas que te gustan.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "43501",
+      "original": "\"It's not that I love cooking itself. I just like making you happy, Saber.\"",
+      "traduccion": "\"Lo que más me gusta es hacerte feliz, Saber. Cocinar solo es la manera de hacerlo.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "43502",
+      "original": "\"Mmm. Th-that's equally true of me, [l][hffacechg chara=セイバー face=哀2 layer=1 time=200][say storage=HSTR2_SAV_0280 _name=セイバー]but as it stands, I'm the only one benefiting from this arrangement.\"",
+      "traduccion": "\"Mmm. P-para mí es igual, [l][hffacechg chara=セイバー face=哀2 layer=1 time=200][say storage=HSTR2_SAV_0280 _name=セイバー]pero, tal como están las cosas, soy la única que se beneficia de este arreglo.\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "43503",
+      "original": "\"You deserve something in return. Haven't you ever thought that you could open your own workshop, with your considerable skills?\"",
+      "traduccion": "\"Mereces algo a cambio. ¿Nunca has pensado en abrir un taller propio, con la destreza que tienes?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "43504",
+      "original": "\"I'm already doing that. I only have one regular customer, but she's plenty.\"",
+      "traduccion": "\"Ya lo hago. Solo tengo una clienta habitual, pero con ella me basta.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "43505",
+      "original": "\"And she's not just any guest, but a [font italic=true]king[font italic=false]. I couldn't ask someone better to grace the dining table.\"",
+      "traduccion": "\"Y es toda una [font italic=true]soberana[font italic=false], toda una invitada de honor. No podría pedir a nadie mejor para que honrara mi mesa.\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "43507",
+      "original": "\"...This was foolish of me. We don't need a wish that only a miracle can grant.\"",
+      "traduccion": "\"...Qué tonta fui. No necesitamos un deseo que solo pueda conceder un milagro.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "43508",
+      "original": "[se storage=se396.wav][move textoff=0 spread=1 mx=407 magnify=1.1 time=80 my=351 path=(378,329,100,1.2)(363,367,255,1.3)(420,364,255,1.4)(398,302,255,1.5)(504,362,255,1.6)(300,387,255,1.7)(440,379,255,1.8)(374,413,255,1.9)(406,440,255,2) storage=藤道場03b(遠) accel=0][nolr]\"Being the only one to taste your food is the greatest luxury I could[line len=2]\"[p]",
+      "traduccion": "[se storage=se396.wav][move textoff=0 spread=1 mx=407 magnify=1.1 time=80 my=351 path=(378,329,100,1.2)(363,367,255,1.3)(420,364,255,1.4)(398,302,255,1.5)(504,362,255,1.6)(300,387,255,1.7)(440,379,255,1.8)(374,413,255,1.9)(406,440,255,2) storage=藤道場03b(遠) accel=0][nolr]\"Ser la única que prueba tu comida es el mayor lujo que podría[line len=2]\"[p]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "43509",
+      "original": "\"GWAAAAHHH![lr]",
+      "traduccion": "\"¡GUAAAAH![lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "43510",
+      "original": "That just makes it a king's restaurant!\"[nolr]",
+      "traduccion": "¡Eso solo lo convierte en el restaurante de un rey!\"[nolr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "43511",
+      "original": "\"It's giving me diabetes, diiiie![lr]",
+      "traduccion": "\"¡De tanta miel me va a dar diabetes, mueree![lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "43512",
+      "original": "[nolr]This is too embarrassing to watch anymore!\"[wm canskip=0][fg opacity=0 left=71 index=5000 top=558 time=100 storage=hf_ブルマイリヤ-怒][fg opacity=0 left=0 index=500 top=0 time=100 storage=m02タイガーぱんちb][p]",
+      "traduccion": "[nolr]¡Me da demasiada vergüenza seguir mirando esto!\"[wm canskip=0][fg opacity=0 left=71 index=5000 top=558 time=100 storage=hf_ブルマイリヤ-怒][fg opacity=0 left=0 index=500 top=0 time=100 storage=m02タイガーぱんちb][p]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "43513",
+      "original": "\"Same here! Whaddya mean you don't have a wish!? Shirou, you hack!\"[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0]",
+      "traduccion": "\"¡A mí también! ¡¿Cómo que no tienes ningún deseo?! ¡Shirou, eres un fraude!\"[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "43514",
+      "original": "\"Right now, you're no different than a zookeeper feeding a caged lion!\"",
+      "traduccion": "\"¡Ahora mismo eres como un cuidador de zoológico dándole de comer a un león enjaulado!\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "43515",
+      "original": "\"Hurry up and realize that your Servant is taking advantage of you!\"[wm canskip=0]",
+      "traduccion": "\"¡Date cuenta de una vez de que tu Servant se está aprovechando de ti!\"[wm canskip=0]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "43516",
+      "original": "\"...? What's going on, Taiga? Illyasviel? And aren't you cold in that strange attire?\"",
+      "traduccion": "\"...¿Eh? ¿Qué pasa, Taiga? ¿Illyasviel? ¿Y no tienen frío vestidas de esa manera tan rara?\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "43517",
+      "original": "\"No! I am not the slightly feisty, steamy teacher [skip_next_tag][br]",
+      "traduccion": "\"¡No! ¡Yo no soy la profesora un poco arisca y ardiente [skip_next_tag][br]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "43518",
+      "original": "you know as Fuji-nee!\"",
+      "traduccion": "a la que conoces como Fuji-nee!\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "43519",
+      "original": "\"You and I are irreconcilable enemies in the Holy Grail War!\"",
+      "traduccion": "\"¡Tú y yo somos enemigos irreconciliables en la Holy Grail War!\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "43520",
+      "original": "\"S-steamy? It has a somewhat appetizing ring to it. [wait canskip=0 time=300][l][hffacechg chara=セイバー face=怒 layer=0 time=200][say storage=HSTR2_SAV_0360 _name=セイバー]What is this 'steamy' she speaks of, Shirou!?\"",
+      "traduccion": "\"¿A-ardiente? Suena algo apetitoso. [wait canskip=0 time=300][l][hffacechg chara=セイバー face=怒 layer=0 time=200][say storage=HSTR2_SAV_0360 _name=セイバー]¡¿Qué es eso de «ardiente», Shirou?!\""
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "43521",
+      "original": "\"Something she doesn't have, I guess.\"",
+      "traduccion": "\"Supongo que algo que ella no tiene.\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "43522",
+      "original": "\"Another no! Fuji-nee no longer exists! We are Tiger & Gym Shorts! [wm][l][hfchance layer=1][say storage=HSTR2_TIG_0080 _name=藤ねえ]Starved beasts out to devour the world's obliviously mushy couples!\"",
+      "traduccion": "\"¡Y otra vez no! ¡Fuji-nee ya no existe! ¡Somos el Tigre y el Pantalón de Gimnasia! [wm][l][hfchance layer=1][say storage=HSTR2_TIG_0080 _name=藤ねえ]¡Bestias hambrientas que salen a devorar a las parejas empalagosas que no se enteran de nada!\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "43523",
+      "original": "\"Oh, and by the way, 'steamy' is like a dark furikake seasoning you sprinkle over white rice to signal that it's lunchtime.\"",
+      "traduccion": "\"Ah, por cierto, «ardiente» es como un condimento furikake oscuro que espolvoreas sobre el arroz blanco para anunciar la hora del almuerzo.\""
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "43524",
+      "original": "\"...No matter how sketchy you're acting today, it's obviously you, Fuji-nee.\"",
+      "traduccion": "\"...Por muy raro que te estés portando hoy, es obvio que eres tú, Fuji-nee.\""
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "43525",
+      "original": "\"Yes. They are Taiga and Illyasviel wearing strange clothes.\"",
+      "traduccion": "\"Sí. Son Taiga e Illyasviel con ropa extraña.\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "43526",
+      "original": "\"Speaking of which, I haven't seen you lately. Have you been traveling?\"",
+      "traduccion": "\"A propósito, hace tiempo que no te veo. ¿Estuviste de viaje?\""
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "43527",
+      "original": "\"Not in the slightest! Darn it, seeing you act like business as usual is actually a weight off my back! [seloop time=2000 storage=se347.wav]Now it's time to destroy the Earth!\"",
+      "traduccion": "\"¡Para nada! ¡Rayos, verte actuar como si nada me quita un peso de encima! [seloop time=2000 storage=se347.wav]¡Ahora es hora de destruir la Tierra!\""
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "43528",
+      "original": "\"No way... Could this be...!?\"",
+      "traduccion": "\"No puede ser... ¡¿Será esto...?!\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "43529",
+      "original": "\"!?!? Shirou, something's wrong!\"",
+      "traduccion": "\"¡¿Qué?! ¡Shirou, algo anda mal!\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "43530",
+      "original": "\"The fried rice, that delicious lettuce fried rice you made, is transforming into a bizarre card!\"",
+      "traduccion": "\"¡El arroz frito, ese arroz frito con lechuga tan delicioso que preparaste, se está convirtiendo en una carta extraña!\""
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "43531",
+      "original": "\"Ugh. This is bad, Saber.[lr]",
+      "traduccion": "\"Uf. Esto va mal, Saber.[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "43532",
+      "original": "[hffacechg chara=士郎 face=悩 layer=0 time=200]This Fuji-nee and Illya might not be the Fuji-nee and Illya we know!\"",
+      "traduccion": "[hffacechg chara=士郎 face=悩 layer=0 time=200]¡Puede que esta Fuji-nee y esta Illya no sean la Fuji-nee y la Illya que conocemos!\""
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "43533",
+      "original": "\"That's what I've been saying! How are you so slow on the uptake?\"[nolr][p]",
+      "traduccion": "\"¡Es lo que llevo diciendo todo el tiempo! ¿Cómo puedes tardar tanto en entenderlo?\"[nolr][p]"
+    }
+  ]
+}

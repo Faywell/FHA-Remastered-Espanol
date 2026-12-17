@@ -1,0 +1,21 @@
+{
+  "sha256_origen": "c63ad9b70a099fa39da6058f6b9f73fac9ef233d5eaf53201ac0552c129c0752",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7huj0fgrsa3fam4d0ol4ppdqqp.epk",
+  "entradas": [
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "44510",
+      "original": "\"Now, let's practice what you've learned in a real match.\"",
+      "traduccion": "\"Ahora pongamos en práctica lo aprendido en una partida de verdad.\""
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "44511",
+      "original": "\"Yeah.\"",
+      "traduccion": "\"Sí.\""
+    }
+  ]
+}

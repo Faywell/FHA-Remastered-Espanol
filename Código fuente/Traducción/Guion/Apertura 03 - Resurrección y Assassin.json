@@ -1,0 +1,462 @@
+{
+  "sha256_origen": "05b6e18b1889fae0d3bde19ee4a2cd2e371fdf3fa0e85d286eddfe3782ff3c3d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3sm4a9irhb2u6bd92d2jd3s0rs.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "22925",
+      "original": "I wonder how many resurrections this makes.[lr]",
+      "traduccion": "Me pregunto cuántas veces he resucitado ya.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "22926",
+      "original": "I hear voices.[lr]",
+      "traduccion": "Oigo voces.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "22927",
+      "original": "It's a grudge directed at me. Me, drowning in death repeatedly only to be spit back out.[lr]",
+      "traduccion": "Es rencor dirigido contra mí. Contra mí, que me ahogo una y otra vez en la muerte solo para que vuelva a escupirme.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "22928",
+      "original": "They can't escape death, so they call it unfair that I can.",
+      "traduccion": "Como ellos no pueden escapar de la muerte, dicen que es injusto que yo sí pueda."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "22929",
+      "original": "My whole body hurts. It hurts so bad I can't breathe. The voices attack and blame me. [wait canskip=false time=1000]DIE. [wait canskip=false time=600]GIVE UP. [wait canskip=false time=600]SERVES YOU RIGHT. [wait canskip=false time=600]CAN'T SEE. [wait canskip=false time=600]They become stronger each time I hear them. [wait canskip=false time=1500]I want to die. [wait canskip=false time=600]I can't take this. [wait canskip=false time=600]HIDEOUS. [wait canskip=false time=600]DISGUSTING. [wait canskip=false time=600]CAN'T SEE ANYMORE. [wait canskip=false time=600]i wAnT TO DiE. [wait canskip=false time=600]I don't want to hear this. [wait canskip=false time=1000]I don't want to come back to life, if this is how heavy it feels.",
+      "traduccion": "Me duele todo el cuerpo. Me duele tanto que no puedo respirar. Las voces me atacan y me culpan. [wait canskip=false time=1000]MUERE. [wait canskip=false time=600]RÍNDETE. [wait canskip=false time=600]TE LO MERECES. [wait canskip=false time=600]NO VEO. [wait canskip=false time=600]Cobran fuerza cada vez que las oigo. [wait canskip=false time=1500]Quiero morir. [wait canskip=false time=600]No puedo soportarlo. [wait canskip=false time=600]HORRIBLE. [wait canskip=false time=600]ASQUEROSO. [wait canskip=false time=600]YA NO VEO NADA. [wait canskip=false time=600]qUIeRO MoRiR. [wait canskip=false time=600]No quiero oír esto. [wait canskip=false time=1000]No quiero volver a la vida, si va a pesarme tanto."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "22930",
+      "original": "But I'm used to even that, now.",
+      "traduccion": "Pero ya me he acostumbrado hasta a eso."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "22931",
+      "original": "DIE.[nolr][br][rf][wait canskip=0 time=500]",
+      "traduccion": "MUERE.[nolr][br][rf][wait canskip=0 time=500]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "22932",
+      "original": "                                       Hurry up and kill me.[lr]",
+      "traduccion": "                                       Date prisa y mátame.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "22933",
+      "original": "THAt'S THE sPiRIT.[nolr][br][rf][wait canskip=0 time=500]",
+      "traduccion": "AsÍ Me GUsTa.[nolr][br][rf][wait canskip=0 time=500]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "22934",
+      "original": "                                       Just enjoy what you like.[lr]",
+      "traduccion": "                                       Disfruta de lo que te gusta.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "22935",
+      "original": "rEpeNt.[nolr][br][rf][wait canskip=0 time=500]",
+      "traduccion": "aRRePiÉnTeTe.[nolr][br][rf][wait canskip=0 time=500]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "22936",
+      "original": "                                       Yes, I've already done that a number of times.[lr]",
+      "traduccion": "                                       Sí, ya lo he hecho unas cuantas veces.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "22937",
+      "original": "IT'S YOUR FAULT.[nolr][br][rf][wait canskip=0 time=500]",
+      "traduccion": "ES CULPA TUYA.[nolr][br][rf][wait canskip=0 time=500]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "22938",
+      "original": "                                       Yes, it's all someone's fault.[lr]",
+      "traduccion": "                                       Sí, siempre es culpa de alguien.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "22939",
+      "original": "HOW FiLThY.[nolr][br][rf][wait canskip=0 time=500]",
+      "traduccion": "QUÉ rEPuGnAnTe.[nolr][br][rf][wait canskip=0 time=500]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "22940",
+      "original": "                                       I'm not trying to put on a show.",
+      "traduccion": "                                       No intento montar un espectáculo."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "22941",
+      "original": "yOU're NOT HuMAn.[nolr][br][rf][wait canskip=0 time=500]",
+      "traduccion": "nO EReS HuMAnO.[nolr][br][rf][wait canskip=0 time=500]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "22942",
+      "original": "                                       ...This mirror is foggy.[lr]",
+      "traduccion": "                                       …Este espejo está empañado.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "22943",
+      "original": "yOu DEmon.[nolr][br][rf][wait canskip=0 time=500]",
+      "traduccion": "mALdiTo DEmONiO.[nolr][br][rf][wait canskip=0 time=500]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "22944",
+      "original": "                                  Yeah... I'm not behaving like a human.",
+      "traduccion": "                                  Sí… No me estoy comportando como un humano."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "22945",
+      "original": "I pass a multitude of voices and begin to breathe again.[lr]",
+      "traduccion": "Dejo atrás una multitud de voces y empiezo a respirar otra vez.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "22946",
+      "original": "...The next part isn't too painful. It's comforting, even. As long as I escape from that prison, the rest of my resurrection is almost joyous.",
+      "traduccion": "…Lo que viene después no duele tanto. Hasta resulta reconfortante. Con tal de escapar de esa prisión, el resto de la resurrección es casi un placer."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "22947",
+      "original": "Prison. Yes, that would be an accurate term for it.[lr]",
+      "traduccion": "Prisión. Sí, esa sería la palabra adecuada.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "22948",
+      "original": "Slander. Abuse. Contempt.[lr]",
+      "traduccion": "Calumnias. Abusos. Desprecio.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "22949",
+      "original": "Rights robbed. Dignity deprived. Liberty lost.[lr]",
+      "traduccion": "Derechos arrebatados. Dignidad pisoteada. Libertad perdida.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "22950",
+      "original": "Surely basically everybody has heard that the afterlife is made up of such ideas.[lr]",
+      "traduccion": "Seguro que casi todo el mundo ha oído que el más allá se compone de cosas así.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "22951",
+      "original": "Perpetual suffering.[lr]",
+      "traduccion": "Sufrimiento perpetuo.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "22952",
+      "original": "Buddhism calls it the Avici hell.",
+      "traduccion": "El budismo lo llama el infierno Avici."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "22953",
+      "original": "...But the place I occupied was subtly different.[lr]",
+      "traduccion": "…Pero el lugar en que estuve era ligeramente distinto.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "22954",
+      "original": "It wasn't only suffering;[lr]",
+      "traduccion": "No era solo sufrimiento.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "22955",
+      "original": "it was eternally empty.[lr]",
+      "traduccion": "Estaba eternamente vacío.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "22956",
+      "original": "Human hands can't reach either place, nor is there any point to doing so.[lr]",
+      "traduccion": "Las manos humanas no pueden alcanzar ninguno de esos lugares. Y tampoco tendría sentido intentarlo.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "22957",
+      "original": "That's why it's suffering.[lr]",
+      "traduccion": "Por eso es sufrimiento.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "22958",
+      "original": "When humans wish for and obtain something they can't handle, they'll never be able to get rid of it...",
+      "traduccion": "Cuando los humanos desean y consiguen algo que no pueden manejar, jamás podrán librarse de ello…"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "22959",
+      "original": "\"...Ngh...\"[lr]",
+      "traduccion": "«…Ngh…»[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "22960",
+      "original": "I rise from the sofa.[lr]",
+      "traduccion": "Me levanto del sofá.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "22961",
+      "original": "Fighting down the despondency of resurrection that I've experienced several times now, I make sure my left arm still works.",
+      "traduccion": "Domino el abatimiento de resucitar, que ya he sentido varias veces, y me aseguro de que el brazo izquierdo todavía me funcione."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "22962",
+      "original": "\"Hey. You're awake, Master.\"",
+      "traduccion": "«Hola. Ya despertaste, Master»."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "22963",
+      "original": "...My Servant gives me his canned greeting.[lr]",
+      "traduccion": "…Mi Servant me saluda como siempre.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "22964",
+      "original": "He's seated facing away from me. It looks like he's playing with a puzzle again. It's easy enough to be solved in a matter of minutes, but he seems to have taken a liking to it.[lr]",
+      "traduccion": "Está sentado de espaldas a mí. Parece que otra vez está jugando con el rompecabezas. Es tan sencillo que se puede resolver en unos minutos, pero parece que le ha tomado cariño.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "22965",
+      "original": "...That side of him is childish, I think.[lr]",
+      "traduccion": "…En ese aspecto es infantil, diría yo.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "22966",
+      "original": "If only his usual behavior reflected such innocence.",
+      "traduccion": "Ojalá su comportamiento habitual reflejara esa misma inocencia."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "22967",
+      "original": "\"...Just checking, but did I manage a mutual kill on Assassin?\"[lr]",
+      "traduccion": "«…Quiero comprobar una cosa. ¿Conseguí matar a Assassin antes de morir?»[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "22968",
+      "original": "\"No, he kicked your ass.[lr]",
+      "traduccion": "«No, te dio una paliza.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "22969",
+      "original": "You whiffed your right straight, and then that 'Fantastical Digibrain' Zabaniya blew your head off.[lr]",
+      "traduccion": "Fallaste el derechazo, y luego ese Zabaniya, “Fantastical Digibrain”, te voló la cabeza.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "22970",
+      "original": "You should've seen it! As your brain popped, the rest of your upper body went flying.[lr]",
+      "traduccion": "¡Tenías que verlo! Cuando te estalló el cerebro, el resto del torso salió volando.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "22971",
+      "original": "What a creative form of murder, turning brains into gunpowder to blow up the body. Why not just rip the brain out instead?\"",
+      "traduccion": "Qué forma tan creativa de matar: convertir el cerebro en pólvora para hacer estallar el cuerpo. ¿Por qué no arrancar el cerebro y ya?»"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "22972",
+      "original": "My Servant is in high spirits.[lr]",
+      "traduccion": "Mi Servant está de muy buen humor.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "22973",
+      "original": "\"...Ugh.\"[lr]",
+      "traduccion": "«…Uf».[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "22974",
+      "original": "I feel sick, imagining myself without my upper body.",
+      "traduccion": "Me da náuseas imaginarme sin la parte superior del cuerpo."
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "22975",
+      "original": "...I remember the fight against Assassin.[lr]",
+      "traduccion": "…Recuerdo el combate contra Assassin.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "22976",
+      "original": "I encountered Assassin's Master in the woods behind the school.[lr]",
+      "traduccion": "Me encontré con su Master en el bosque detrás de la escuela.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "22977",
+      "original": "The Master was the only enemy in sight, and we engaged them.",
+      "traduccion": "Era el único enemigo a la vista, así que nos enfrentamos."
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "22978",
+      "original": "The enemy Master was an expert puppet-user commanding several automata. The lethally-designed French dolls were troublesome, but I'm very familiar with how such puppets are made.[lr]",
+      "traduccion": "La persona que invocó a Assassin era experta en marionetas y dirigía varios autómatas. Las muñecas francesas, diseñadas para matar, eran un problema, pero conozco muy bien cómo se fabrican.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "22979",
+      "original": "I was already used to the chaotic battles with the monsters around town, and it was easy to close in on the puppeteer.[lr]",
+      "traduccion": "Ya estaba acostumbrada a las peleas caóticas contra los monstruos de la ciudad, así que me resultó fácil acercarme a quien manejaba las marionetas.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "22980",
+      "original": "   Unfortunately, one of the puppets was wearing a skull mask.",
+      "traduccion": "   Por desgracia, una de las marionetas llevaba una máscara con forma de calavera."
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "22981",
+      "original": "\"Don't tell me it's a Servant!?\"[lr]",
+      "traduccion": "«¡¿No me digas que es un Servant?!»[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "22982",
+      "original": "By the time I noticed, several poisoned needles had already struck me.[lr]",
+      "traduccion": "Cuando me di cuenta, varias agujas envenenadas ya me habían alcanzado.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "22983",
+      "original": "Assassin. This class chooses from a select pool of Heroic Spirits, whose abilities change with each Holy Grail War.[lr]",
+      "traduccion": "Assassin. Para esta clase se elige de entre un grupo selecto de Heroic Spirits, cuyas habilidades cambian con cada Holy Grail War.[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "22984",
+      "original": "Apparently, they belonged to the organization from which the very word \"assassin\" takes its name, hence the myriad collection of trained killers.[lr]",
+      "traduccion": "Al parecer, pertenecían a la organización de la que procede la palabra “asesino”. De ahí que haya tantos especialistas en matar.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "22985",
+      "original": "Assassin is a group, not an individual. This time, a short person no taller than an adult's hip was chosen.",
+      "traduccion": "Assassin es un grupo, no un individuo. Esta vez se eligió a una persona de baja estatura que apenas llegaba a la cadera de un adulto."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "22986",
+      "original": "...Perhaps that was its actual height in life, or perhaps some aspect of it was emphasized as a Servant.[lr]",
+      "traduccion": "…Quizá esa fuera su talla en vida, o quizá como Servant se exageró algún rasgo suyo.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "22987",
+      "original": "Assassin's stature wasn't that of a dwarf from children's bedtime stories, but the lithe form of a gymnast.[lr]",
+      "traduccion": "Assassin no tenía la figura de un enano de cuento infantil, sino la agilidad y el cuerpo flexible de un gimnasta.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "22988",
+      "original": "It was like watching a circus clown.[lr]",
+      "traduccion": "Era como ver a un payaso de circo.[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "22989",
+      "original": "While it may have been diminutive for a Heroic Spirit, that trait suited its class well.",
+      "traduccion": "Podía ser de estatura diminuta para un Heroic Spirit, pero ese rasgo le venía muy bien a su clase."
+    }
+  ]
+}

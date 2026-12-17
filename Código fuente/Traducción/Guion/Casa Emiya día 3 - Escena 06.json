@@ -1,0 +1,336 @@
+{
+  "sha256_origen": "134354fe83ab922877e80f84cdb4ce29159fbfbb481417c4af81a3652bb5e411",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/649bj1bdphs5f160f9f4gnq654.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "3709",
+      "original": "I head to Rider's room with a small paperback in hand.[lr]",
+      "traduccion": "Voy al cuarto de Rider con un pequeño libro de bolsillo en la mano.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "3710",
+      "original": "I finished reading this book I borrowed from her, so I'm going to return it and ask for something new.[lr]",
+      "traduccion": "Terminé el libro que me prestó, así que voy a devolvérselo y pedirle otro.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "3711",
+      "original": "\"Rider, I'm coming in.\"",
+      "traduccion": "\"Rider, voy a entrar.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "3713",
+      "original": "What's going on?[lr]",
+      "traduccion": "¿Qué está pasando?[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "3714",
+      "original": "Tohsaka is closely examining Rider's hair.[lr]",
+      "traduccion": "Tohsaka examina de cerca el cabello de Rider.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "3715",
+      "original": "Rider looks a tad flustered about it.[lr]",
+      "traduccion": "Rider parece un poco cohibida.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "3716",
+      "original": "The room also has a Secret Garden-esque atmosphere, for some reason.",
+      "traduccion": "Y, por algún motivo, la habitación tiene un aire a Secret Garden."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "3717",
+      "original": "\"Ah, Emiya. What's up? You're just standing there in the doorway.\"[lr]",
+      "traduccion": "\"Ah, Emiya. ¿Qué pasa? Te quedaste plantado en la puerta.\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "3718",
+      "original": "\"...Oh, I just came to return this book...... What are you doing?\"[lr]",
+      "traduccion": "\"...Ah, solo vine a devolver este libro...... ¿Qué están haciendo?\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "3719",
+      "original": "My voice comes out like a robot, disconnected from my disorganized thoughts.",
+      "traduccion": "La voz me sale como la de un robot, desconectada de mis pensamientos revueltos."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "3720",
+      "original": "\"Can't you tell? Rider's hair is pretty, so I just couldn't help myself.\"[lr]",
+      "traduccion": "\"¿No lo ves? Rider tiene un cabello precioso. No pude resistirme.\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "3722",
+      "original": "Yes...and what can't you help doing?",
+      "traduccion": "Sí... ¿a qué no pudiste resistirte?"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "3723",
+      "original": "\"You brought the book back, Shirou?[lr]",
+      "traduccion": "\"¿Ya me devolviste el libro, Shirou?[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "3724",
+      "original": "Please leave it over there. [cacheimage storage=凛私服05b(中)][wvl][chgfg time=300 storage=凛私服05b(中) textoff=0]I'll put it away soon.\"[lr]",
+      "traduccion": "Déjalo ahí, por favor. [cacheimage storage=凛私服05b(中)][wvl][chgfg time=300 storage=凛私服05b(中) textoff=0]Lo guardaré enseguida.\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "3725",
+      "original": "\"R-right. Um Rider. Does Tohsaka have dirt on you, or something?\"[lr]",
+      "traduccion": "\"S-Sí. Eh, Rider. ¿Tohsaka sabe algo que pueda usar contra ti o qué?\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "3726",
+      "original": "There's something subtly wrong with this picture, or maybe the viewer is just nervous.[lr]",
+      "traduccion": "Hay algo raro en esta escena. O quizá sea yo el que está nervioso al mirar.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "3727",
+      "original": "Rider doesn't exactly seem like a willing participant, either.",
+      "traduccion": "Rider tampoco parece participar con mucho entusiasmo."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "3728",
+      "original": "\"It isn't so shocking as that.[lr]",
+      "traduccion": "\"Tampoco es para tanto.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "3729",
+      "original": "Rin said she wanted to look at my hair, so I'm just letting her brush it out.\"[lr]",
+      "traduccion": "Rin dijo que quería examinar mi cabello, así que la estoy dejando peinarme.\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "3730",
+      "original": "\"O-oh. I'm jeal[line len=2]I mean, I'm just thinking it's unusual to see someone else touching your hair.[lr]",
+      "traduccion": "\"A-Ah. Qué envi[line len=2]digo, me parece raro ver que alguien más te toque el cabello.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "3731",
+      "original": "What about her hair makes you so curious, Tohsaka?\"",
+      "traduccion": "¿Qué te da tanta curiosidad de su cabello, Tohsaka?\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "3732",
+      "original": "Does it have something to do with magecraft?[lr]",
+      "traduccion": "¿Tendrá algo que ver con la hechicería?[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "3733",
+      "original": "Women's hair is supposed to have a lot of magical energy in it, so maybe she's trying out something she learned in London.",
+      "traduccion": "Se supone que el cabello de las mujeres contiene mucha energía mágica. Tal vez esté probando algo que aprendió en Londres."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "3734",
+      "original": "\"What? Well, look.\"[lr]",
+      "traduccion": "\"¿Qué? Bueno, mira.\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "3735",
+      "original": "She holds up a handful of hair, then another handful.[lr]",
+      "traduccion": "Levanta un mechón y luego otro.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "3736",
+      "original": "She's acting completely serious.[lr]",
+      "traduccion": "Se lo toma muy en serio.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "3737",
+      "original": "Examining a precious gem like only Rin Tohsaka would, but...",
+      "traduccion": "Parece que estuviera examinando una joya preciosa, como solo Rin Tohsaka sabría hacerlo, pero..."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "3738",
+      "original": "\"Why...doesn't she have any split ends?\"[lr]",
+      "traduccion": "\"¿Por qué... no tiene las puntas abiertas?\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "3740",
+      "original": "Seriously, what the heck are these two doing?",
+      "traduccion": "En serio, ¿qué demonios hacen estas dos?"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "3741",
+      "original": "\"Wow. You must be really bored.\"[lr]",
+      "traduccion": "\"Vaya. Sí que debes de estar aburrida.\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "3742",
+      "original": "\"W-well, look how pretty her hair stays all day, even though it's this long. It would make any woman curious.\"[lr]",
+      "traduccion": "\"B-Bueno, mira lo bonito que se le conserva el cabello todo el día, aunque sea tan largo. A cualquier mujer le daría curiosidad.\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "3743",
+      "original": "\"They say that at the beauty salon from time to time. That it's absurd I have no split ends with hair this long.[lr]",
+      "traduccion": "\"En la peluquería me lo dicen de vez en cuando. Les parece increíble que no tenga las puntas abiertas con el cabello tan largo.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "3744",
+      "original": "It seems that hair will always be a popular topic among women.\"",
+      "traduccion": "Parece que el cabello siempre será un tema popular entre las mujeres.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "3745",
+      "original": "Rider smiles quietly and gently.[lr]",
+      "traduccion": "Rider sonríe con discreción y dulzura.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "3746",
+      "original": "Split ends... I can't quite relate, but it does sound like a serious problem for girls.[lr]",
+      "traduccion": "Las puntas abiertas... No acabo de entenderlo, pero suena a un problema serio para las chicas.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "3747",
+      "original": "I hear that hair gets like that when it's damaged, and that it's a perpetual source of worry for long-haired girls.",
+      "traduccion": "He oído que el cabello se pone así cuando se daña y que es una preocupación constante para quienes lo tienen largo."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "3748",
+      "original": "\"...Should we look for your split ends next, Rin?\"[lr]",
+      "traduccion": "\"...¿Buscamos ahora las tuyas, Rin?\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "3749",
+      "original": "\"Huh? W-we don't have to do that.\"[lr]",
+      "traduccion": "\"¿Eh? N-No hace falta.\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "3750",
+      "original": "Tohsaka recoils at Rider's suggestion.",
+      "traduccion": "Tohsaka se echa atrás ante la sugerencia de Rider."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "3751",
+      "original": "\"You go to quite some lengths to treat your black hair, don't you? I'm quite envious of its silken texture.\"[lr]",
+      "traduccion": "\"Te esmeras mucho en cuidar tu cabello negro, ¿verdad? Envidio lo sedoso que es.\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "3752",
+      "original": "\"Oh... Y-you're making me blush...\"",
+      "traduccion": "\"Ah... M-Me estás haciendo sonrojar...\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "3753",
+      "original": "Rider takes a lock of Tohsaka's hair in her hand.[lr]",
+      "traduccion": "Rider toma un mechón del cabello de Tohsaka.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "3754",
+      "original": "...The Secret Garden gauge keeps rising.[lr]",
+      "traduccion": "...El medidor de Secret Garden no deja de subir.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "3755",
+      "original": "I've been trying not to say anything stupid, but this scene is starting to make me have inappropriate thoughts.",
+      "traduccion": "Llevo un rato intentando no decir ninguna tontería, pero esta escena empieza a hacerme pensar cosas indebidas."
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "3756",
+      "original": "\"Oh look, Rider. Someone's staring at us.\"[lr]",
+      "traduccion": "\"Ah, mira, Rider. Alguien se nos quedó mirando.\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "3757",
+      "original": "\"Uh.\"[lr]",
+      "traduccion": "\"Eh.\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "3758",
+      "original": "Oh crap, I was spellbound.[lr]",
+      "traduccion": "Maldición, me quedé embobado.[lr]"
+    }
+  ]
+}

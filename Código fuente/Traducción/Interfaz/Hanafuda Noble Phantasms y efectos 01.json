@@ -1,0 +1,483 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 6473,
+      "columna": "string",
+      "id": "323116",
+      "original": "エヌマ・エリシュ",
+      "traduccion": "Enuma Elish"
+    },
+    {
+      "linea": 6474,
+      "columna": "string",
+      "id": "323117",
+      "original": "メイド・ドラグーン",
+      "traduccion": "Maid Dragoon"
+    },
+    {
+      "linea": 6475,
+      "columna": "string",
+      "id": "323118",
+      "original": "グラス・オリジン",
+      "traduccion": "Glass Origin"
+    },
+    {
+      "linea": 6476,
+      "columna": "string",
+      "id": "323119",
+      "original": "ミス・フライング・ヴィクトリー",
+      "traduccion": "Miss Flying Victory"
+    },
+    {
+      "linea": 6477,
+      "columna": "string",
+      "id": "323120",
+      "original": "おおさまのギフト",
+      "traduccion": "El regalo del rey"
+    },
+    {
+      "linea": 6478,
+      "columna": "string",
+      "id": "323121",
+      "original": "グラス・ギヤマン",
+      "traduccion": "Glass Giyaman"
+    },
+    {
+      "linea": 6479,
+      "columna": "string",
+      "id": "323122",
+      "original": "約束された誤認の折檻",
+      "traduccion": "Castigo de la confusión prometida"
+    },
+    {
+      "linea": 6480,
+      "columna": "string",
+      "id": "323123",
+      "original": "蒔寺スレイヤーEX",
+      "traduccion": "Makidera Slayer EX"
+    },
+    {
+      "linea": 6481,
+      "columna": "string",
+      "id": "323124",
+      "original": "眼鏡くいっ",
+      "traduccion": "Ajuste de gafas"
+    },
+    {
+      "linea": 6482,
+      "columna": "string",
+      "id": "323125",
+      "original": "フラガ・ラック",
+      "traduccion": "Fragarach"
+    },
+    {
+      "linea": 6483,
+      "columna": "string",
+      "id": "323126",
+      "original": "ヴェルグ・アヴェスター",
+      "traduccion": "Verg Avesta"
+    },
+    {
+      "linea": 6484,
+      "columna": "string",
+      "id": "323127",
+      "original": "アンリミテッド・レイズ／デッド",
+      "traduccion": "Unlimited Raise/Dead"
+    },
+    {
+      "linea": 6485,
+      "columna": "string",
+      "id": "323128",
+      "original": "ザバーニーヤ",
+      "traduccion": "Zabaniya"
+    },
+    {
+      "linea": 6486,
+      "columna": "string",
+      "id": "323129",
+      "original": "ワカメ・パラダイス",
+      "traduccion": "Wakame Paradise"
+    },
+    {
+      "linea": 6487,
+      "columna": "string",
+      "id": "323130",
+      "original": "聖骸布",
+      "traduccion": "Holy Shroud"
+    },
+    {
+      "linea": 6488,
+      "columna": "string",
+      "id": "323131",
+      "original": "ゲイ・ボルク",
+      "traduccion": "Gáe Bolg"
+    },
+    {
+      "linea": 6489,
+      "columna": "string",
+      "id": "323132",
+      "original": "シャ・ナクバ・イルム",
+      "traduccion": "Sha Naqba Imuru"
+    },
+    {
+      "linea": 6490,
+      "columna": "string",
+      "id": "323201",
+      "original": "相手に自分の役札を見えなくする。\t(1ターン目のみ使用可能)",
+      "traduccion": "Oculta tus cartas capturadas al rival.\t(Solo en el primer turno)"
+    },
+    {
+      "linea": 6491,
+      "columna": "string",
+      "id": "323202",
+      "original": "使用ターンであがれば、ダメージが[excalibur_power]倍になる。",
+      "traduccion": "Si cierras en este turno, multiplicas el daño por [excalibur_power]."
+    },
+    {
+      "linea": 6492,
+      "columna": "string",
+      "id": "323203",
+      "original": "最大ダメージを、残りポイントの[avalon_power]分の1までに制限する。",
+      "traduccion": "Limita el daño máximo a una fracción de los puntos restantes: 1/[avalon_power]."
+    },
+    {
+      "linea": 6493,
+      "columna": "string",
+      "id": "323204",
+      "original": "相手の役札を奪う。",
+      "traduccion": "Roba una carta capturada al rival."
+    },
+    {
+      "linea": 6494,
+      "columna": "string",
+      "id": "323205",
+      "original": "役「赤短」であがれば、ダメージ+[broken_fantasm_point]ポイント。",
+      "traduccion": "Si cierras con Akatan, infliges [broken_fantasm_point] puntos de daño adicionales."
+    },
+    {
+      "linea": 6495,
+      "columna": "string",
+      "id": "323206",
+      "original": "[row_aias_life]ポイントまでのダメージを無効化する。",
+      "traduccion": "Anula hasta [row_aias_life] puntos de daño."
+    },
+    {
+      "linea": 6496,
+      "columna": "string",
+      "id": "323207",
+      "original": "山からタネ・タン・カスいずれかの種類の札を[unlimited_min]～[unlimited_max]枚得る。",
+      "traduccion": "Obtienes de [unlimited_min] a [unlimited_max] cartas del mazo, todas de un tipo: Tane, Tan o Kasu."
+    },
+    {
+      "linea": 6497,
+      "columna": "string",
+      "id": "323208",
+      "original": "自分が「こいこい」している間、1ターン毎に相手に1ポイントの\tダメージを与え、かつ自分のMPが1ポイント回復する。",
+      "traduccion": "Mientras sigas con Koi-Koi, infliges 1 punto de daño al rival por turno\ty recuperas 1 MP."
+    },
+    {
+      "linea": 6498,
+      "columna": "string",
+      "id": "323209",
+      "original": "相手を1ターン休みにする。",
+      "traduccion": "El rival pierde un turno."
+    },
+    {
+      "linea": 6499,
+      "columna": "string",
+      "id": "323210",
+      "original": "役「[berrehorn]」が出来る。",
+      "traduccion": "Forma la combinación «[berrehorn]»."
+    },
+    {
+      "linea": 6500,
+      "columna": "string",
+      "id": "323211",
+      "original": "役「カス」のポイントが2倍になる。",
+      "traduccion": "Duplica los puntos de la combinación Kasu."
+    },
+    {
+      "linea": 6501,
+      "columna": "string",
+      "id": "323212",
+      "original": "1/[rule_breaker_rate]の確率で、「負け」を「勝ち」に変える。\t(負けたときに消費MP分残っていれば発動)",
+      "traduccion": "Con una probabilidad de 1/[rule_breaker_rate], convierte una derrota en victoria.\t(Se activa si al perder quedan MP suficientes para pagar su costo)"
+    },
+    {
+      "linea": 6502,
+      "columna": "string",
+      "id": "323213",
+      "original": "[godhand_life]ポイントまで、ダメージを無効にする。",
+      "traduccion": "Anula hasta [godhand_life] puntos de daño."
+    },
+    {
+      "linea": 6503,
+      "columna": "string",
+      "id": "323214",
+      "original": "相手のみ、役「タネ」「猪鹿蝶」を無効にする。",
+      "traduccion": "Invalida las combinaciones Tane e Inoshikacho del rival."
+    },
+    {
+      "linea": 6504,
+      "columna": "string",
+      "id": "323215",
+      "original": "[gob_min]～[gob_max]枚のカス札をコウ札に変える。\t(同月でコウ札が山の中にあるときのみ)",
+      "traduccion": "Convierte de [gob_min] a [gob_max] cartas Kasu en cartas Ko.\t(Solo si quedan cartas Ko de los mismos meses en el mazo)"
+    },
+    {
+      "linea": 6505,
+      "columna": "string",
+      "id": "323216",
+      "original": "使用ターンであがれば、ダメージ+[enuma_elish_point]ポイント。",
+      "traduccion": "Si cierras en este turno, infliges [enuma_elish_point] puntos de daño adicionales."
+    },
+    {
+      "linea": 6506,
+      "columna": "string",
+      "id": "323217",
+      "original": "“勝負”をキャンセルさせる。",
+      "traduccion": "Obliga al rival a cancelar su cierre."
+    },
+    {
+      "linea": 6507,
+      "columna": "string",
+      "id": "323218",
+      "original": "後一枚で成立する役の中で、最も点数の高い役に必要な札を山から引ける。\t(山に含まれている場合のみ/なければ次点の役)",
+      "traduccion": "Roba la carta que completa la combinación de mayor puntuación entre las que están a una carta.\t(Si esa carta no está en el mazo, se intenta con la siguiente combinación)"
+    },
+    {
+      "linea": 6508,
+      "columna": "string",
+      "id": "323219",
+      "original": "役が成立する札を山札から引ける……かもしれない。",
+      "traduccion": "Puede que robes del mazo una carta que complete una combinación..."
+    },
+    {
+      "linea": 6509,
+      "columna": "string",
+      "id": "323220",
+      "original": "ランダムに持ち点を回復する。",
+      "traduccion": "Recuperas una cantidad aleatoria de puntos."
+    },
+    {
+      "linea": 6510,
+      "columna": "string",
+      "id": "323221",
+      "original": "相手の手札をランダムに[grass_giyaman_range]枚、透視できる。",
+      "traduccion": "Revelas al azar [grass_giyaman_range] cartas de la mano rival."
+    },
+    {
+      "linea": 6511,
+      "columna": "string",
+      "id": "323222",
+      "original": "役が成立する札を山札から引ける……かもしれない。",
+      "traduccion": "Puede que robes del mazo una carta que complete una combinación..."
+    },
+    {
+      "linea": 6512,
+      "columna": "string",
+      "id": "323223",
+      "original": "ランダムに持ち点を回復する。",
+      "traduccion": "Recuperas una cantidad aleatoria de puntos."
+    },
+    {
+      "linea": 6513,
+      "columna": "string",
+      "id": "323224",
+      "original": "相手の手札をランダムに[grass_giyaman_range]枚、透視できる。",
+      "traduccion": "Revelas al azar [grass_giyaman_range] cartas de la mano rival."
+    },
+    {
+      "linea": 6514,
+      "columna": "string",
+      "id": "323225",
+      "original": "対戦チームの、男性キャラ一人の宝具を無効にする。",
+      "traduccion": "Anula el Noble Phantasm de un personaje masculino del equipo rival."
+    },
+    {
+      "linea": 6515,
+      "columna": "string",
+      "id": "323226",
+      "original": "宝具を使った「勝負」を無効にして、役「[fraga_rack]」であがる。",
+      "traduccion": "Anula un cierre que use un Noble Phantasm y te permite cerrar con «[fraga_rack]»."
+    },
+    {
+      "linea": 6516,
+      "columna": "string",
+      "id": "323227",
+      "original": "自分が受けたダメージを相手にも与える。",
+      "traduccion": "Inflige al rival el mismo daño que recibiste."
+    },
+    {
+      "linea": 6517,
+      "columna": "string",
+      "id": "323228",
+      "original": "使用ターンあがれば、役「[unlimited_raise_dead]」(文数=カス札の枚数)が追加される。",
+      "traduccion": "Si cierras en este turno, añade «[unlimited_raise_dead]» y otorga tantos mon como cartas Kasu tengas."
+    },
+    {
+      "linea": 6518,
+      "columna": "string",
+      "id": "323229",
+      "original": "いずれかのサーヴァントにランダムなMPダメージを与える。\tMPがマイナスになったら、持ち点が減る。",
+      "traduccion": "Inflige una cantidad aleatoria de daño a los MP de un Servant.\tSi sus MP bajan de cero, pierde puntos."
+    },
+    {
+      "linea": 6519,
+      "columna": "string",
+      "id": "323230",
+      "original": "対戦チームの人数に応じた文数(一人当たり[geiborg2_min]〜[geiborg2_max]文)を持つ役「[geiborg2]」が出来る。",
+      "traduccion": "Forma una combinación de [geiborg2_min] a [geiborg2_max] mon por rival, llamada «[geiborg2]»."
+    },
+    {
+      "linea": 6520,
+      "columna": "string",
+      "id": "323231",
+      "original": "山札、もしくは相手の手札を見通す。",
+      "traduccion": "Revela el mazo o la mano del rival."
+    },
+    {
+      "linea": 6521,
+      "columna": "string",
+      "id": "323232",
+      "original": "眠れぬ夜の貴方に―――☆",
+      "traduccion": "Para ti, que no puedes dormir...☆"
+    },
+    {
+      "linea": 6522,
+      "columna": "string",
+      "id": "323151",
+      "original": "モータード・キュイラッシェ",
+      "traduccion": "Motored Cuirassier"
+    },
+    {
+      "linea": 6523,
+      "columna": "string",
+      "id": "323152",
+      "original": "隠密射撃",
+      "traduccion": "Disparo sigiloso"
+    },
+    {
+      "linea": 6524,
+      "columna": "string",
+      "id": "323153",
+      "original": "ヴィマーナ",
+      "traduccion": "Vimana"
+    },
+    {
+      "linea": 6525,
+      "columna": "string",
+      "id": "323154",
+      "original": "秘門八極拳",
+      "traduccion": "Bajiquan de la puerta secreta"
+    },
+    {
+      "linea": 6526,
+      "columna": "string",
+      "id": "323155",
+      "original": "ムシキング／Zero",
+      "traduccion": "Mushiking/Zero"
+    },
+    {
+      "linea": 6527,
+      "columna": "string",
+      "id": "323156",
+      "original": "ナイト・オブ・オーナー",
+      "traduccion": "Knight of Owner"
+    },
+    {
+      "linea": 6528,
+      "columna": "string",
+      "id": "323157",
+      "original": "頑張れおじさん",
+      "traduccion": "¡Ánimo, tío!"
+    },
+    {
+      "linea": 6529,
+      "columna": "string",
+      "id": "323158",
+      "original": "ゲイ・ジャルグ",
+      "traduccion": "Gáe Dearg"
+    },
+    {
+      "linea": 6530,
+      "columna": "string",
+      "id": "323159",
+      "original": "ゲイ・ボウ",
+      "traduccion": "Gáe Buidhe"
+    },
+    {
+      "linea": 6531,
+      "columna": "string",
+      "id": "323160",
+      "original": "ヤダマジイケメン",
+      "traduccion": "Uy, qué guapo de verdad"
+    },
+    {
+      "linea": 6532,
+      "columna": "string",
+      "id": "323161",
+      "original": "ヴォールメン・ハイドラグラム",
+      "traduccion": "Volumen Hydrargyrum"
+    },
+    {
+      "linea": 6533,
+      "columna": "string",
+      "id": "323162",
+      "original": "ヴィア・エクスプグナティオ",
+      "traduccion": "Via Expugnatio"
+    },
+    {
+      "linea": 6534,
+      "columna": "string",
+      "id": "323163",
+      "original": "アイオニオン・ヘタイロイ",
+      "traduccion": "Ionioi Hetairoi"
+    },
+    {
+      "linea": 6535,
+      "columna": "string",
+      "id": "323164",
+      "original": "プレラーティーズ・スペルブック",
+      "traduccion": "Prelati's Spellbook"
+    },
+    {
+      "linea": 6536,
+      "columna": "string",
+      "id": "323165",
+      "original": "アエストゥス・ドムス・アウレア",
+      "traduccion": "Aestus Domus Aurea"
+    },
+    {
+      "linea": 6537,
+      "columna": "string",
+      "id": "323166",
+      "original": "カラドボルグⅡ",
+      "traduccion": "Caladbolg II"
+    },
+    {
+      "linea": 6538,
+      "columna": "string",
+      "id": "323167",
+      "original": "崩呪・黒天洞",
+      "traduccion": "Curse: Fiery Heaven"
+    },
+    {
+      "linea": 6539,
+      "columna": "string",
+      "id": "323168",
+      "original": "エクスカリバー・プロト",
+      "traduccion": "Excalibur Proto"
+    },
+    {
+      "linea": 6540,
+      "columna": "string",
+      "id": "323169",
+      "original": "ゲイボルグ・オリジン",
+      "traduccion": "Gáe Bolg Origin"
+    }
+  ]
+}

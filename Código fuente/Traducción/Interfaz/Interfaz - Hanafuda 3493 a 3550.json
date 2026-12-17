@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 3493,
+      "columna": "string",
+      "id": "321350",
+      "original": "I'll kill you for that, okay?",
+      "traduccion": "Te mataré por eso, ¿entendido?"
+    },
+    {
+      "linea": 3494,
+      "columna": "string",
+      "id": "321351",
+      "original": "Looks like this won't be straightforward.",
+      "traduccion": "Parece que esto no será tan fácil."
+    },
+    {
+      "linea": 3495,
+      "columna": "string",
+      "id": "321352",
+      "original": "Hehe. You escaped with your life.",
+      "traduccion": "Je, je. Saliste con vida."
+    },
+    {
+      "linea": 3496,
+      "columna": "string",
+      "id": "321353",
+      "original": "How did I not notice?",
+      "traduccion": "¿Cómo no me di cuenta?"
+    },
+    {
+      "linea": 3497,
+      "columna": "string",
+      "id": "321354",
+      "original": "Did you see that, Souichirou?",
+      "traduccion": "¿Viste eso, Souichirou?"
+    },
+    {
+      "linea": 3498,
+      "columna": "string",
+      "id": "321355",
+      "original": "...I'm terribly sorry.",
+      "traduccion": "...Lo siento muchísimo."
+    },
+    {
+      "linea": 3499,
+      "columna": "string",
+      "id": "321356",
+      "original": "Assassin! Were you holding back?",
+      "traduccion": "¡Assassin! ¿Te estabas conteniendo?"
+    },
+    {
+      "linea": 3500,
+      "columna": "string",
+      "id": "321357",
+      "original": "Ugh... I won't let it end this way.",
+      "traduccion": "Uf... No dejaré que acabe así."
+    },
+    {
+      "linea": 3501,
+      "columna": "string",
+      "id": "321358",
+      "original": "Argh, one more move!",
+      "traduccion": "¡Argh, una jugada más!"
+    },
+    {
+      "linea": 3503,
+      "columna": "string",
+      "id": "321360",
+      "original": "Well, that was easy.",
+      "traduccion": "Vaya, qué fácil."
+    },
+    {
+      "linea": 3504,
+      "columna": "string",
+      "id": "321361",
+      "original": "Here I go, Souichirou.",
+      "traduccion": "Allá voy, Souichirou."
+    },
+    {
+      "linea": 3505,
+      "columna": "string",
+      "id": "321362",
+      "original": "Yes, Souichirou.",
+      "traduccion": "Sí, Souichirou."
+    },
+    {
+      "linea": 3506,
+      "columna": "string",
+      "id": "321363",
+      "original": "Go...",
+      "traduccion": "Adelante..."
+    },
+    {
+      "linea": 3507,
+      "columna": "string",
+      "id": "321364",
+      "original": "Um, Souichirou?",
+      "traduccion": "Eh, ¿Souichirou?"
+    },
+    {
+      "linea": 3508,
+      "columna": "string",
+      "id": "321365",
+      "original": "...No, never mind.",
+      "traduccion": "...No, olvídalo."
+    },
+    {
+      "linea": 3509,
+      "columna": "string",
+      "id": "321366",
+      "original": "Accept my charity!",
+      "traduccion": "¡Acepta mi caridad!"
+    },
+    {
+      "linea": 3510,
+      "columna": "string",
+      "id": "321367",
+      "original": "Too heavy a burden for you, mongrel?",
+      "traduccion": "¿Es demasiado peso para ti, mestizo?"
+    },
+    {
+      "linea": 3511,
+      "columna": "string",
+      "id": "321368",
+      "original": "Hahahahaha! What a joke! Try again!",
+      "traduccion": "¡Ja, ja, ja! ¡Qué chiste! ¡Inténtalo otra vez!"
+    },
+    {
+      "linea": 3512,
+      "columna": "string",
+      "id": "321369",
+      "original": "Next!",
+      "traduccion": "¡El siguiente!"
+    },
+    {
+      "linea": 3513,
+      "columna": "string",
+      "id": "321370",
+      "original": "Impudent!",
+      "traduccion": "¡Impertinente!"
+    },
+    {
+      "linea": 3514,
+      "columna": "string",
+      "id": "321371",
+      "original": "What do you think you're doing!?",
+      "traduccion": "¡¿Qué te crees que estás haciendo?!"
+    },
+    {
+      "linea": 3515,
+      "columna": "string",
+      "id": "321372",
+      "original": "Be grateful I'm even bothering with you.",
+      "traduccion": "Agradece que me tome la molestia de hacerte caso."
+    },
+    {
+      "linea": 3516,
+      "columna": "string",
+      "id": "321373",
+      "original": "I'll show you how different we are.",
+      "traduccion": "Te mostraré el abismo que hay entre nosotros."
+    },
+    {
+      "linea": 3517,
+      "columna": "string",
+      "id": "321374",
+      "original": "Why so surprised? It's obvious.",
+      "traduccion": "¿Por qué te sorprendes? Es obvio."
+    },
+    {
+      "linea": 3518,
+      "columna": "string",
+      "id": "321375",
+      "original": "I'll let you off this time.",
+      "traduccion": "Esta vez te dejaré ir."
+    },
+    {
+      "linea": 3519,
+      "columna": "string",
+      "id": "321376",
+      "original": "Don't be a hassle.",
+      "traduccion": "No me des trabajo."
+    },
+    {
+      "linea": 3520,
+      "columna": "string",
+      "id": "321377",
+      "original": "Why not admit defeat now?",
+      "traduccion": "¿Por qué no admites tu derrota de una vez?"
+    },
+    {
+      "linea": 3521,
+      "columna": "string",
+      "id": "321378",
+      "original": "You'll lose your share.",
+      "traduccion": "Perderás tu parte."
+    },
+    {
+      "linea": 3522,
+      "columna": "string",
+      "id": "321379",
+      "original": "Hmm. I have so much, I can't remember.",
+      "traduccion": "Mmm. Tengo tanto que ni me acuerdo."
+    },
+    {
+      "linea": 3523,
+      "columna": "string",
+      "id": "321380",
+      "original": "Business as usual. Just grin and bear it.",
+      "traduccion": "Nada nuevo. Sonríe y aguanta."
+    },
+    {
+      "linea": 3524,
+      "columna": "string",
+      "id": "321381",
+      "original": "Hurry up.",
+      "traduccion": "Date prisa."
+    },
+    {
+      "linea": 3525,
+      "columna": "string",
+      "id": "321382",
+      "original": "I'm bored, Kotomine.",
+      "traduccion": "Me aburro, Kotomine."
+    },
+    {
+      "linea": 3526,
+      "columna": "string",
+      "id": "321383",
+      "original": "Ha ha ha! Not bad, Lancer.",
+      "traduccion": "¡Ja, ja, ja! Nada mal, Lancer."
+    },
+    {
+      "linea": 3527,
+      "columna": "string",
+      "id": "321384",
+      "original": "Here's a little something I whipped up.",
+      "traduccion": "Aquí tienes algo que acabo de preparar."
+    },
+    {
+      "linea": 3528,
+      "columna": "string",
+      "id": "321385",
+      "original": "Hmph.",
+      "traduccion": "Hum."
+    },
+    {
+      "linea": 3529,
+      "columna": "string",
+      "id": "321386",
+      "original": "It's just a game.",
+      "traduccion": "Solo es un juego."
+    },
+    {
+      "linea": 3530,
+      "columna": "string",
+      "id": "321387",
+      "original": "What's the point if I don't win gloriously?",
+      "traduccion": "¿De qué sirve ganar si no lo hago con gloria?"
+    },
+    {
+      "linea": 3531,
+      "columna": "string",
+      "id": "321388",
+      "original": "Hm. I have a hand, Kotomine.",
+      "traduccion": "Mmm. Tengo una jugada, Kotomine."
+    },
+    {
+      "linea": 3532,
+      "columna": "string",
+      "id": "321389",
+      "original": "Precious items are meant for me.",
+      "traduccion": "Los objetos valiosos me corresponden."
+    },
+    {
+      "linea": 3533,
+      "columna": "string",
+      "id": "321390",
+      "original": "They're wasted on you.",
+      "traduccion": "En tus manos se desperdician."
+    },
+    {
+      "linea": 3534,
+      "columna": "string",
+      "id": "321391",
+      "original": "People who don't care about appearances shame themselves.",
+      "traduccion": "Quienes descuidan las apariencias se deshonran."
+    },
+    {
+      "linea": 3535,
+      "columna": "string",
+      "id": "321392",
+      "original": "So thievery is your true nature!",
+      "traduccion": "¡Así que en el fondo no eres más que un ladrón!"
+    },
+    {
+      "linea": 3536,
+      "columna": "string",
+      "id": "321393",
+      "original": "Why are you taking that?",
+      "traduccion": "¿Por qué te llevas eso?"
+    },
+    {
+      "linea": 3537,
+      "columna": "string",
+      "id": "321394",
+      "original": "Insolent. How dare you lay hands on a king's treasure.",
+      "traduccion": "Insolente. ¿Cómo te atreves a tocar el tesoro de un rey?"
+    },
+    {
+      "linea": 3538,
+      "columna": "string",
+      "id": "321395",
+      "original": "Take it. Consider it my royal charity.",
+      "traduccion": "Tómalo. Considéralo un acto de caridad real."
+    },
+    {
+      "linea": 3539,
+      "columna": "string",
+      "id": "321396",
+      "original": "What's that card doing over there?",
+      "traduccion": "¿Qué hace esa carta ahí?"
+    },
+    {
+      "linea": 3540,
+      "columna": "string",
+      "id": "321397",
+      "original": "Hmph. How dull.",
+      "traduccion": "Hum. Qué aburrido."
+    },
+    {
+      "linea": 3541,
+      "columna": "string",
+      "id": "321398",
+      "original": "You would deceive me!?",
+      "traduccion": "¡¿Osas engañarme?!"
+    },
+    {
+      "linea": 3542,
+      "columna": "string",
+      "id": "321399",
+      "original": "Oh, you're still going?",
+      "traduccion": "Ah, ¿sigues jugando?"
+    },
+    {
+      "linea": 3543,
+      "columna": "string",
+      "id": "321400",
+      "original": "Try all you want, but it's futile.",
+      "traduccion": "Inténtalo cuanto quieras. Es inútil."
+    },
+    {
+      "linea": 3544,
+      "columna": "string",
+      "id": "321401",
+      "original": "Hmph. Just a children's game.",
+      "traduccion": "Hum. Un simple juego de niños."
+    },
+    {
+      "linea": 3545,
+      "columna": "string",
+      "id": "321402",
+      "original": "Show some humility, mongrel.",
+      "traduccion": "Muestra un poco de humildad, mestizo."
+    },
+    {
+      "linea": 3546,
+      "columna": "string",
+      "id": "321403",
+      "original": "Are you trying to make me angry?",
+      "traduccion": "¿Intentas enfadarme?"
+    },
+    {
+      "linea": 3547,
+      "columna": "string",
+      "id": "321404",
+      "original": "You're fearless, I'll grant you that.",
+      "traduccion": "Te concedo que no te falta valor."
+    },
+    {
+      "linea": 3548,
+      "columna": "string",
+      "id": "321405",
+      "original": "Consider this an honor!",
+      "traduccion": "¡Considéralo un honor!"
+    },
+    {
+      "linea": 3549,
+      "columna": "string",
+      "id": "321406",
+      "original": "I'll show you how wealthy I am!",
+      "traduccion": "¡Te mostraré lo rico que soy!"
+    },
+    {
+      "linea": 3550,
+      "columna": "string",
+      "id": "321407",
+      "original": "Mwahahahahahahahahahaha!",
+      "traduccion": "¡Muajajajajajajajá!"
+    }
+  ]
+}

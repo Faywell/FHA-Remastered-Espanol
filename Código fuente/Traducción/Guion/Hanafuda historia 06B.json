@@ -1,0 +1,196 @@
+{
+  "sha256_origen": "baac408eb066c9811a06f9d6644ab44ea8dd624b952d6b198f4adcc6a21674f7",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/71l2gsndklaujft2ina4sjtj13.epk",
+  "entradas": [
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "43936",
+      "original": "\"Illya is Illya!\"",
+      "traduccion": "\"¡Illya es Illya!\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "43937",
+      "original": "\"Even if she isn't from here, she knew and summoned me.\"",
+      "traduccion": "\"Aunque no sea de aquí, me conocía y me invocó.\""
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "43938",
+      "original": "\"If that makes me her Servant, then I don't care!\"",
+      "traduccion": "\"¡Si eso me convierte en su Servant, me da igual lo demás!\""
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "43939",
+      "original": "\"Yeah, even if every single person in the world was Illya, it wouldn't really bother me!\"[p][nolr]",
+      "traduccion": "\"¡Sí, aunque todas y cada una de las personas del mundo fueran Illya, no me molestaría!\"[p][nolr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "43940",
+      "original": "\"Wha... [l][hfchance layer=0][say storage=HSTR6_BIR_0150 _name=ブルマイリヤ]Taiga, you're not making any sense! Why are you trying so hard to protect me!?\"[hffacechg chara=ブルマイリヤ face=うーん layer=1 time=200]",
+      "traduccion": "\"Qué... [l][hfchance layer=0][say storage=HSTR6_BIR_0150 _name=ブルマイリヤ]¡Taiga, no tiene sentido lo que dices! ¡¿Por qué te esfuerzas tanto en protegerme?!\"[hffacechg chara=ブルマイリヤ face=うーん layer=1 time=200]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "43941",
+      "original": "\"Because I'll disappear if I don't!\"",
+      "traduccion": "\"¡Porque si no lo hago voy a desaparecer!\""
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "43942",
+      "original": "\"Also, the other Illya is Illya, too!\"",
+      "traduccion": "\"¡Además, la otra Illya también es Illya!\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "43943",
+      "original": "\"If ours is fake, then we can just use the Holy Grail's power to make room for another one!\"",
+      "traduccion": "\"¡Si la nuestra es falsa, podemos usar el poder del Holy Grail para hacerle sitio a otra!\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "43944",
+      "original": "\"B-but... I can never beat the real Illya... We're going to lose, Taiga.\"",
+      "traduccion": "\"P-pero... Jamás podré vencer a la verdadera Illya... Vamos a perder, Taiga.\""
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "43945",
+      "original": "\"It's A-OK. Whom we're fighting doesn't matter to me!\"",
+      "traduccion": "\"¡Todo bien! ¡Me da igual a quién tengamos enfrente!\""
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "43946",
+      "original": "\"I wasn't born to live a boring, ordinary life, anyway! If you're fine with that, then stick with me!\"",
+      "traduccion": "\"¡Nací para algo más que una vida corriente y aburrida! ¡Si te parece bien, quédate conmigo!\""
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "43947",
+      "original": "[hffacechg chara=藤ねえ face=まったく layer=0 time=200]\"I'll make you live a life that nobody else would dare emulate!\"",
+      "traduccion": "[hffacechg chara=藤ねえ face=まったく layer=0 time=200]\"¡Voy a hacer que vivas una vida que nadie más se atrevería a imitar!\""
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "43948",
+      "original": "\"T-Taiga...! That sounds like some martial arts manga line, but are you sure about this...?\"",
+      "traduccion": "\"¡T-Taiga...! Eso suena a frase de un manga de artes marciales. ¿Pero estás segura...?\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "43949",
+      "original": "\"Yup! I actually prefer the gym shorts version of you!\"",
+      "traduccion": "\"¡Sí! ¡De hecho, prefiero tu versión en pantalón de gimnasia!\""
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "43950",
+      "original": "\"So much that I burn with hatred at the sheer moe power radiating from your exposed thighs!\"",
+      "traduccion": "\"¡Tanto que me arde el odio por todo ese poder moe que irradian tus muslos al descubierto!\""
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "43951",
+      "original": "\"...Haha. [l][hfwww layer=1][say storage=HSTR6_BIR_0200 _name=ブルマイリヤ]I'm amazed at how dumb you are![lr]",
+      "traduccion": "\"...Ja, ja. [l][hfwww layer=1][say storage=HSTR6_BIR_0200 _name=ブルマイリヤ]¡Me asombra lo tonta que eres![lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "43952",
+      "original": "But that got me right in the feels, Master! I'll become your disciple!\"",
+      "traduccion": "¡Pero eso me tocó el corazón, Master! ¡Me haré tu discípula!\""
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "43953",
+      "original": "\"You may be my Servant, but I'll always respect you as a mentor!\"",
+      "traduccion": "\"¡Serás mi Servant, pero siempre voy a respetarte como mentora!\""
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "43954",
+      "original": "\"Huh? Really? [l][hfchance layer=0][say storage=HSTR6_TIG_0500 _name=藤ねえ]Yay! Thanks, Illya! It's been years since I opened the Tiger Dojo, and I finally have a favorite student!\"",
+      "traduccion": "\"¿Eh? ¿En serio? [l][hfchance layer=0][say storage=HSTR6_TIG_0500 _name=藤ねえ]¡Bien! ¡Gracias, Illya! ¡Han pasado años desde que abrí el Tiger Dojo y por fin tengo una alumna favorita!\""
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "43956",
+      "original": "\"...[hfchance layer=0]Hey. What are you smiling for, Berserker?\"",
+      "traduccion": "\"...[hfchance layer=0]Oye, ¿de qué te ríes, Berserker?\""
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "43958",
+      "original": "\"...Hmph. Go ahead and say it, but you've got the wrong idea.\"",
+      "traduccion": "\"...Hum. Dilo si quieres, pero te haces una idea equivocada.\""
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "43959",
+      "original": "\"And you [hfchance layer=0]two dummies! Enough of this farce! If you're going to fight, then I'll take you on.\"",
+      "traduccion": "\"¡Y ustedes, [hfchance layer=0]par de tontas! ¡Basta de esta farsa! Si quieren pelear, yo las enfrentaré.\""
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "43960",
+      "original": "\"Let's see how well my imposter and her clown of a Servant can really fight!\"",
+      "traduccion": "\"¡Veamos cómo pelean de verdad mi impostora y su payasa de Servant!\""
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "43961",
+      "original": "\"H-here they come, Master! Are we good to go!?\"",
+      "traduccion": "\"¡A-ahí vienen, Master! ¡¿Estamos listas?!\""
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "43962",
+      "original": "\"Bring it! Let's do this, Illya![lr]",
+      "traduccion": "\"¡Adelante! ¡Vamos, Illya![lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "43963",
+      "original": "[hffacechg chara=藤ねえ face=怒 layer=1 time=200]We'll take this Illya down and reduce the number of heroines by one!\"",
+      "traduccion": "[hffacechg chara=藤ねえ face=怒 layer=1 time=200]¡Derrotaremos a esta Illya y reduciremos en uno el número de heroínas!\""
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "43964",
+      "original": "\"...Um, I don't think that number's going to change, no matter who wins.\"[nolr][p]",
+      "traduccion": "\"...Eh, gane quien gane, no creo que ese número vaya a cambiar.\"[nolr][p]"
+    }
+  ]
+}

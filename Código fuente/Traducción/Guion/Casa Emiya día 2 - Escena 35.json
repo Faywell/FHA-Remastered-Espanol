@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "1fcb520daf43b89aecd81463d6c6f02db8b85567f5e95d0c92ff6588be494c57",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4atc39p63lps49e5n0r7grfpcp.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "3309",
+      "original": "I go to the living room to start setting up for lunch, when to my surprise I find Saber in there, reading.",
+      "traduccion": "Voy a la sala para empezar a preparar todo para el almuerzo y, para mi sorpresa, encuentro a Saber leyendo."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "3311",
+      "original": "She doesn't seem to have noticed me, and is hunched over a desk with eyes wide, like a cat.[lr]",
+      "traduccion": "No parece haberse dado cuenta de que llegué. Está inclinada sobre la mesa, con los ojos bien abiertos, como un gato.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "3312",
+      "original": "I'm curious about the magazine, but I don't want to interrupt her, so I head straight towards the kitchen...",
+      "traduccion": "Me da curiosidad la revista, pero no quiero interrumpirla, así que voy directo a la cocina..."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "3313",
+      "original": "\"Shirou, you came at just the right time.\"[lr]",
+      "traduccion": "\"Shirou, llegaste justo a tiempo.\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "3314",
+      "original": "\"Hm? What do you need?\"[lr]",
+      "traduccion": "\"¿Mmm? ¿Qué necesitas?\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "3315",
+      "original": "I turn when she calls me. Saber's looking up from her book.[lr]",
+      "traduccion": "Me vuelvo cuando me llama. Saber levanta la vista de su lectura.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "3316",
+      "original": "She holds out a large magazine with a faded cover. It's an unexpected sight. I thought Saber would be reading something more serious-looking.",
+      "traduccion": "Me muestra una revista grande con la portada descolorida. No me lo esperaba. Creía que Saber estaría leyendo algo de aspecto más serio."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "3317",
+      "original": "\"Shirou, what does this 'foie gras' thing taste like?\"[lr]",
+      "traduccion": "\"Shirou, ¿a qué sabe eso que llaman 'foie gras'?\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "3318",
+      "original": "\"...Foie gras?\"",
+      "traduccion": "\"...¿Foie gras?\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "3319",
+      "original": "\"Yes. [cacheimage storage=セイバー私服13b(中)][wvl canskip=false time=400][chgfg time=300 storage=セイバー私服13b(中) textoff=0]Also, caviar, [wvl canskip=false time=400]truffles, [wvl canskip=false time=400]shark fin, [wvl canskip=false time=400]swallow's nest, [wvl canskip=false time=300]matsutake, splendid alfonsino, spiny lobster, Jinhua ham, Peking duck, helmeted Guineafowl, pufferfish, softshell turtle, wasanbon, Yubari melon, Matsusaka beef...\"[lr]",
+      "traduccion": "\"Sí. [cacheimage storage=セイバー私服13b(中)][wvl canskip=false time=400][chgfg time=300 storage=セイバー私服13b(中) textoff=0]Y también el caviar, [wvl canskip=false time=400]las trufas, [wvl canskip=false time=400]la aleta de tiburón, [wvl canskip=false time=400]el nido de golondrina, [wvl canskip=false time=300]el matsutake, el alfonsino, la langosta espinosa, el jamón de Jinhua, el pato laqueado de Pekín, la gallina de Guinea, el pez globo, la tortuga de caparazón blando, el wasanbon, el melón de Yubari, la carne de Matsusaka...\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "3320",
+      "original": "\"W-wait, Saber. What are you talking about?\"[lr]",
+      "traduccion": "\"E-Espera, Saber. ¿De qué estás hablando?\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "3321",
+      "original": "Saber looks so serious that I'm intimidated and lose track of the conversation.",
+      "traduccion": "Lo dice con tanta seriedad que me intimida y no consigo seguir la conversación."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "3322",
+      "original": "\"Why are you suddenly interested in these things?\"[lr]",
+      "traduccion": "\"¿Por qué te interesan de repente esas cosas?\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "3323",
+      "original": "\"Because of this.\"[lr]",
+      "traduccion": "\"Por esto.\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "3324",
+      "original": "I look at the cover of the magazine she's holding.[lr]",
+      "traduccion": "Miro la portada de la revista que tiene en las manos.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "3325",
+      "original": "[font italic=true]High-Class Ingredients to Try at Least Once[font italic=false]...?",
+      "traduccion": "[font italic=true]Ingredientes de lujo que debes probar al menos una vez[font italic=false]... ¿Eh?"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "3326",
+      "original": "\"What's this magazine?\"[lr]",
+      "traduccion": "\"¿Qué revista es esta?\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "3327",
+      "original": "I don't remember buying it. Even if I did buy it, I'd have no way to use it.[lr]",
+      "traduccion": "No recuerdo haberla comprado. Y, aunque lo hubiera hecho, no tendría cómo aprovecharla.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "3328",
+      "original": "Sakura has a bunch of cookbooks I wouldn't buy in her room, but this is more of a travel guide.",
+      "traduccion": "Sakura tiene en su cuarto varios libros de cocina que yo no compraría, pero esto parece más bien una guía de viajes."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "3329",
+      "original": "\"Taiga left it here earlier.\"[lr]",
+      "traduccion": "\"Taiga la dejó aquí hace un rato.\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "3330",
+      "original": "Ah, I see the hidden agenda now.",
+      "traduccion": "Ah, ya veo por dónde va la cosa."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "3331",
+      "original": "She probably thought that if she dropped the magazine in the living room, Sakura or I would be inspired to make matsutake mushrooms for dinner, or something.[lr]",
+      "traduccion": "Seguro pensó que, si dejaba la revista en la sala, a Sakura o a mí se nos ocurriría preparar matsutake para cenar o algo por el estilo.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "3332",
+      "original": "...And her plan's already halfway succeeded just by captivating Saber.[lr]",
+      "traduccion": "...Y con haber cautivado a Saber, ya tiene medio plan resuelto.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "3333",
+      "original": "\"...And you're curious about it?\"",
+      "traduccion": "\"...¿Y te pica la curiosidad?\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "3334",
+      "original": "\"Yes. It's full of ingredients that everyone ought to try at least once. They must all be delicious.\"[lr]",
+      "traduccion": "\"Sí. Está llena de ingredientes que todo el mundo debería probar por lo menos una vez. Todos deben de ser deliciosos.\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "3335",
+      "original": "Saber's fascinated by the expensive ingredients she's never seen before.[lr]",
+      "traduccion": "Saber está fascinada con esos ingredientes caros que nunca ha visto.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "3336",
+      "original": "They might be expensive for a normal person, but people of high status probably see these things on the dinner table often enough.",
+      "traduccion": "Tal vez sean caros para cualquiera, pero la gente de buena posición debe de verlos en su mesa con cierta frecuencia."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "3337",
+      "original": "\"Saber, you were a king who lived in a castle, right? You would've eaten expensive[line len=2]\"[lr]",
+      "traduccion": "\"Saber, tú eras un rey que vivía en un castillo, ¿verdad? Habrás comido cosas caras[line len=2]\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "3338",
+      "original": "Oh no. Don't say that. I just screwed up.[lr]",
+      "traduccion": "Uy, no debí decir eso. Metí la pata.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "3339",
+      "original": "Saber did live in a royal palace, but luxurious court cuisine and formal table manners didn't exist in her era.[lr]",
+      "traduccion": "Saber vivía en un palacio real, pero en su época no existían ni la cocina cortesana de lujo ni los modales formales en la mesa.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "3340",
+      "original": "Not to mention, it was the French who made that kind of fine dining famous...however many centuries later.",
+      "traduccion": "Y, para colmo, fueron los franceses quienes hicieron famosa esa clase de gastronomía... quién sabe cuántos siglos después."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "3341",
+      "original": "\"...Shirou, I believe I said it before. [l][say storage=emi0235_sav_0071 name=セイバー]The meals in my time [cacheimage storage=セイバー私服20b(中)][wvl][chgfg time=300 storage=セイバー私服20b(中) textoff=0]consisted of meat cooked on a spit and thrown onto the table, without even plates to eat on. We'd then use a knife to carve[line len=2]\"",
+      "traduccion": "\"...Shirou, creo que ya te lo dije. [l][say storage=emi0235_sav_0071 name=セイバー]En mi época [cacheimage storage=セイバー私服20b(中)][wvl][chgfg time=300 storage=セイバー私服20b(中) textoff=0]asaban un trozo de carne en un espetón y lo arrojaban a la mesa, sin siquiera servirlo en un plato. Luego usábamos un cuchillo para cortar[line len=2]\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "3342",
+      "original": "\"Sorry, Saber. [cacheimage storage=セイバー私服20a(中)][wvl][chgfg time=300 storage=セイバー私服20a(中) textoff=0]That was my fault...[l][say storage=emi0235_shi_0071 name=士郎]I was going to make it up to you by asking if there's anything in there you want to eat, but...\"[lr]",
+      "traduccion": "\"Perdón, Saber. [cacheimage storage=セイバー私服20a(中)][wvl][chgfg time=300 storage=セイバー私服20a(中) textoff=0]Fue culpa mía...[l][say storage=emi0235_shi_0071 name=士郎]Pensaba compensártelo preguntándote si te gustaría comer algo de lo que sale ahí, pero...\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "3343",
+      "original": "There's no way my pantry can accommodate a casual request to try anything from that magazine.",
+      "traduccion": "No hay manera de que pueda improvisar con lo que tengo en la despensa algo que salga en esa revista."
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "3344",
+      "original": "\"...If it's a single portion just for you, I might be able to make it work.\"[lr]",
+      "traduccion": "\"...Si es una sola porción para ti, quizá pueda arreglármelas.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "3345",
+      "original": "\"A single [wvl canskip=false time=600]portion?\"",
+      "traduccion": "\"¿Una sola [wvl canskip=false time=600]porción?\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "3346",
+      "original": "\"Yeah, but that's the best I can do.[lr]",
+      "traduccion": "\"Sí. Es lo máximo que puedo hacer.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "3347",
+      "original": "Also, if Tohsaka could stay off the jewels and chip in here instead, we might be able to take everyone to a fancy restaurant in Shinto, but...\"",
+      "traduccion": "También podríamos llevarlos a todos a un restaurante elegante de Shinto si Tohsaka dejara de gastar en joyas y aportara ese dinero, pero...\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "3348",
+      "original": "\"...With Rin I doubt that will ever happen.\"[lr]",
+      "traduccion": "\"...Dudo mucho que Rin haga algo así.\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "3349",
+      "original": "I completely agree.[lr]",
+      "traduccion": "Estoy completamente de acuerdo.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "3350",
+      "original": "It's not that I want to call her a cheapskate, a scrooge, or a miser from birth...but I just can't imagine Tohsaka ever being that generous with her money.",
+      "traduccion": "Tampoco quiero llamarla tacaña, avara o agarrada de nacimiento... pero no me imagino a Tohsaka siendo tan generosa con su dinero."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "3351",
+      "original": "\"Right? So I'd love to take you all to a bougie place like that, but until that happens, I need you to be patient with what I can make at home.\"",
+      "traduccion": "\"¿Verdad? Me encantaría llevarlos a todos a un lugar así, pero hasta que llegue ese día, les pido paciencia con lo que pueda preparar en casa.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "3352",
+      "original": "\"What are you talking about, Shirou? [cacheimage storage=セイバー私服05c(中)][wvl][chgfg time=300 storage=セイバー私服05c(中) textoff=0]I am very satisfied with my meals in this house. I've never once felt I needed to be patient or tolerant of your food.\"",
+      "traduccion": "\"¿De qué hablas, Shirou? [cacheimage storage=セイバー私服05c(中)][wvl][chgfg time=300 storage=セイバー私服05c(中) textoff=0]Estoy muy satisfecha con lo que como en esta casa. Nunca he tenido que aguantarme ni armarme de paciencia para comer lo que preparas.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "3353",
+      "original": "She says it with an earnest, pleasant smile.[lr]",
+      "traduccion": "Lo dice con una sonrisa sincera y amable.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "3354",
+      "original": "It motivates me to make today's lunch extra special.",
+      "traduccion": "Me entran ganas de preparar algo especial para el almuerzo de hoy."
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "3355",
+      "original": "\"That's why... I trust that one day, you will acquire those ingredients and serve us a luxurious meal at this dinner table.\"[lr]",
+      "traduccion": "\"Por eso... confío en que algún día conseguirás esos ingredientes y nos servirás una comida de lujo en esta misma mesa.\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "3356",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "\"...¿Eh?\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "3357",
+      "original": "\"I believe.\"",
+      "traduccion": "\"Yo confío.\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "3358",
+      "original": "B-believe in what?[lr]",
+      "traduccion": "¿C-Confías en qué?[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "3359",
+      "original": "Saber places wild expectations on me.[lr]",
+      "traduccion": "Saber se hace unas ilusiones tremendas conmigo.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "3360",
+      "original": "Then, she flips through the magazine and stops on the page she's looking for.",
+      "traduccion": "Luego hojea la revista hasta que encuentra la página que buscaba."
+    }
+  ]
+}

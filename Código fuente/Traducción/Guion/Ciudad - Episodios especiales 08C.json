@@ -1,0 +1,518 @@
+{
+  "sha256_origen": "461223c73e5e58d3da9260bc32ac57cd4192da116765ab3f4108e440890cd300",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/70vf9j985ueph9i6ibo1c38b9t.epk",
+  "entradas": [
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "40160",
+      "original": "\"Oh, well...\"[lr]",
+      "traduccion": "\"Ah, bueno...\".[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "40161",
+      "original": "Wow.[lr]",
+      "traduccion": "Vaya.[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "40162",
+      "original": "She just casually ignored her right now.",
+      "traduccion": "Acaba de ignorarla como si nada."
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "40163",
+      "original": "\"I came to take a tour of the school. Shirou is showing me around.\"[lr]",
+      "traduccion": "\"Vine de visita a la escuela. Shirou me está mostrando el lugar\".[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "40164",
+      "original": "\"Huh? Who is Shirou? ...[cacheimage storage=蒔寺制服01g(中)][wvl canskip=0 time=500][chgfg time=200 storage=蒔寺制服01g(中)]Could it be you, Yukicchi!?\"",
+      "traduccion": "\"¿Eh? ¿Quién es Shirou? ...[cacheimage storage=蒔寺制服01g(中)][wvl canskip=0 time=500][chgfg time=200 storage=蒔寺制服01g(中)]¿Acaso eres tú, Yukicchi!?\""
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "40165",
+      "original": "\"Wow. So are you going to possibly transfer here, Saber?\"[lr]",
+      "traduccion": "\"Vaya. Entonces, Saber, ¿puede que te cambies a esta escuela?\"[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "40166",
+      "original": "...How impressive.[lr]",
+      "traduccion": "...Qué impresionante.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "40167",
+      "original": "Saegusa has no malicious intent. I can only describe this as her having gotten instinctively accustomed to Makidera's comedic nature.",
+      "traduccion": "Saegusa no tiene mala intención. Debe de haberse acostumbrado por instinto a las payasadas de Makidera."
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "40168",
+      "original": "\"I'm joking...![lr]",
+      "traduccion": "\"¡Es un chiste...![lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "40169",
+      "original": "I'm sad, someone respond to me! I don't care if you call me a monkey, so give me attention!\"[lr]",
+      "traduccion": "¡Me siento sola, que alguien me conteste! ¡Me da igual que me llamen mono, pero háganme caso!\"[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "40170",
+      "original": "\"Oh. Maki, Emiya's first name is Shirou. You didn't know since you're in a different class, right?\"[lr]",
+      "traduccion": "\"Ah. Maki, el nombre de Emiya es Shirou. No lo sabías porque estás en otra clase, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "40171",
+      "original": "\"Wahh... You're so kind, Yukicchi...[lr]",
+      "traduccion": "\"Ay... Qué amable eres, Yukicchi...[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "40172",
+      "original": "But I refuse to remember Emiya's name.\"",
+      "traduccion": "Pero me niego a acordarme del nombre de Emiya\"."
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "40173",
+      "original": "\"...I apologize again. Makidera is a coward who just has to act like the bad guy.\"[lr]",
+      "traduccion": "\"...Otra vez, te pido disculpas. Makidera es una cobarde que necesita hacerse la mala\".[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "40174",
+      "original": "\"Excuse me!? Whose side are you on, [wvl][shock vmax=15 time=300 count=-3]Kane!?\"[lr]",
+      "traduccion": "\"¿¡Perdona!? ¿De qué lado estás, [wvl][shock vmax=15 time=300 count=-3]Kane?\"[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "40175",
+      "original": "\"I'm more on the side of whoever's quieter.[lr]",
+      "traduccion": "\"Más bien estoy del lado de quien haga menos ruido.[lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "40176",
+      "original": "Now. Saber, is it true that you are taking a tour in order to transfer?\"",
+      "traduccion": "Bien. Saber, ¿es verdad que vienes de visita para cambiarte a esta escuela?\""
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "40177",
+      "original": "\"No, that is not the reason why I came.[lr]",
+      "traduccion": "\"No, no vine por eso.[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "40178",
+      "original": "I just wanted to try going inside this school.\"[lr]",
+      "traduccion": "Solo quería conocer la escuela por dentro\".[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "40179",
+      "original": "\"Y-yeah. Fuji-n[line len=2]Ms. Fujimura said that those kinds of interactions are important.\"[lr]",
+      "traduccion": "\"S-sí. Fuji-n[line len=2]La profesora Fujimura dijo que ese tipo de encuentros son importantes\".[lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "40180",
+      "original": "\"Ms. Fujimura did? ...I see. She's in charge of English. I can see how she would get that idea.\"",
+      "traduccion": "\"¿Lo dijo la profesora Fujimura? ...Entiendo. Ella da inglés. Ya veo de dónde sacó la idea\"."
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "40181",
+      "original": "\"Huh? So what does that mean, Kane?\"[lr]",
+      "traduccion": "\"¿Eh? ¿Entonces qué quiere decir eso, Kane?\"[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "40182",
+      "original": "\"In simple terms, it means cultural exchange.[lr]",
+      "traduccion": "\"Dicho de manera sencilla, es un intercambio cultural.[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "40183",
+      "original": "She is most likely trying to have Saber, who grew up in a different living environment from us, learn about a different kind of life that she otherwise would not know[line len=2]\"[lr]",
+      "traduccion": "Lo más probable es que quiera que Saber, que creció en un entorno distinto al nuestro, conozca un modo de vida al que de otra forma no tendría acceso[line len=2]\"[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "40184",
+      "original": "\"Uh-huh.\"",
+      "traduccion": "\"Ajá\"."
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "40185",
+      "original": "\"I won't say who, but I believe the idea was to have someone lose their insecurity towards foreign languages by having them interact with foreigners.\"[lr]",
+      "traduccion": "\"No voy a decir quién, pero creo que la idea era que cierta persona perdiera la inseguridad con los idiomas al tratar con gente de otros países\".[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "40186",
+      "original": "\"Wow, way to go, Ms. Fujimura.[lr]",
+      "traduccion": "\"Vaya, qué bien, profesora Fujimura.[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "40187",
+      "original": "I thought she was just a cool hooligan!\"[lr]",
+      "traduccion": "¡Yo creía que solo era una gamberra simpática!\"[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "40188",
+      "original": "...Makidera must resonate with her as kindred spirits... ",
+      "traduccion": "...Makidera debe de sentir que son almas gemelas... "
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "40189",
+      "original": "\"I see, so Taiga was thinking that far ahead as an educator.\"[lr]",
+      "traduccion": "\"Ya veo. Así que Taiga había pensado tan a fondo en su papel de educadora\".[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "40190",
+      "original": "\"...Well, she is an actual teacher after all.\"[lr]",
+      "traduccion": "\"...Bueno, por algo es profesora\".[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "40191",
+      "original": "She may spend the vast majority of her life having fun, but she becomes a wise person when it's important.[lr]",
+      "traduccion": "Puede que se pase casi toda la vida divirtiéndose, pero cuando importa, demuestra que sabe lo que hace.[lr]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "40192",
+      "original": "The reason that the permission to visit got approved easily was also because Fuji-nee had taken action beforehand.",
+      "traduccion": "También conseguimos el permiso para la visita tan fácilmente porque Fuji-nee ya se había encargado de eso."
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "40193",
+      "original": "\"By the way, Emiya. What's that bag?\"[lr]",
+      "traduccion": "\"Por cierto, Emiya, ¿qué llevas en esa bolsa?\"[lr]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "40194",
+      "original": "\"This is the lunch Ms. Fujimura asked me about. I'm going to go deliver it to the range.\"[lr]",
+      "traduccion": "\"Es el almuerzo que me pidió la profesora Fujimura. Voy a llevarlo al campo de tiro\".[lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "40195",
+      "original": "\"Then you should hurry and deliver it. We'll drive away the male members hanging around over there.\"[lr]",
+      "traduccion": "\"Entonces deberías llevárselo enseguida. Nosotros quitaremos de en medio a los chicos que andan por ahí\".[lr]"
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "40196",
+      "original": "\"Yeah. They're ditching practice and just talking about stupid stuff. [cacheimage storage=蒔寺制服03b(中)][wvl][chgfg textoff=0 time=300 storage=蒔寺制服03b(中)]That's why they always lose in the preliminaries.\"",
+      "traduccion": "\"Sí. Se escaquean del entrenamiento para decir tonterías. [cacheimage storage=蒔寺制服03b(中)][wvl][chgfg textoff=0 time=300 storage=蒔寺制服03b(中)]Por eso siempre pierden en las preliminares\"."
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "40197",
+      "original": "\"Then we will excuse ourselves. Please take your time, Saber.\"[lr]",
+      "traduccion": "\"Entonces, con permiso. Disfruta la visita con calma, Saber\".[lr]"
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "40198",
+      "original": "\"Yes, Yukika. Please do not push yourself either.\"[lr]",
+      "traduccion": "\"Sí, Yukika. Tú tampoco te esfuerces de más\".[lr]"
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "40199",
+      "original": "She bows and follows after the other two... No, she goes to stop Makidera from bullying the guys.[lr]",
+      "traduccion": "Se inclina y sigue a las otras dos... No, va a impedir que Makidera abuse de los chicos.[lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "40200",
+      "original": "They are a trio with a miraculous balance.",
+      "traduccion": "Son un trío con un equilibrio milagroso."
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "40201",
+      "original": "\"All right then. Let's go deliver her lunch.\"[lr]",
+      "traduccion": "\"Bien. Vamos a llevarle el almuerzo\".[lr]"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "40202",
+      "original": "\"Yes. So the archery range first, correct?\"",
+      "traduccion": "\"Sí. Entonces primero vamos al campo de tiro con arco, ¿correcto?\""
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "40203",
+      "original": "Today's practice must be starting in the afternoon, as the dojo is empty.[lr]",
+      "traduccion": "La práctica de hoy debe de empezar por la tarde, porque el dojo está vacío.[lr]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "40204",
+      "original": "In the middle of the dojo where no general members have arrived yet, the collapsed tiger that was on the floor jumps up.",
+      "traduccion": "En medio del dojo, donde aún no ha llegado ningún miembro del club, la tigresa desplomada en el suelo se levanta de un salto."
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "40205",
+      "original": "\"You're late, Shirou! I got so tired of waiting that I thought I would turn into a rug.\"[lr]",
+      "traduccion": "\"¡Llegas tarde, Shirou! Me cansé tanto de esperar que pensé que me convertiría en una alfombra\".[lr]"
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "40206",
+      "original": "...She already did.[lr]",
+      "traduccion": "...Ya se había convertido.[lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "40207",
+      "original": "Fuji-nee had unmistakably turned into something like that.",
+      "traduccion": "Fuji-nee ya se había vuelto algo muy parecido."
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "40208",
+      "original": "\"Sorry for making you wait, but you're the one who ordered this much. Obviously, you would have to wait one or two hours.\"[lr]",
+      "traduccion": "\"Perdón por la espera, pero tú pediste toda esta comida. Claro que ibas a tener que esperar una hora o dos\".[lr]"
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "40209",
+      "original": "I put down, or more like stack, the lunch boxes that I brought.[lr]",
+      "traduccion": "Dejo las cajas del almuerzo. Más bien las apilo.[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "40210",
+      "original": "It's enough food for about six people.",
+      "traduccion": "Hay comida para unas seis personas."
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "40211",
+      "original": "\"Well done, well done. Good work, Shirou.[lr]",
+      "traduccion": "\"Bien hecho, bien hecho. Buen trabajo, Shirou.[lr]"
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "40212",
+      "original": "Hmm, this should be enough. Lunch for me, Sakura, Shirou, Saber, and Mitsuzuri.\"[lr]",
+      "traduccion": "Mmm, con esto debería bastar. Hay almuerzo para mí, Sakura, Shirou, Saber y Mitsuzuri\".[lr]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "40213",
+      "original": "\"Taiga, am I going to have lunch here, too?\"[lr]",
+      "traduccion": "\"Taiga, ¿yo también voy a almorzar aquí?\"[lr]"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "40214",
+      "original": "\"That's right. You came to tour the school, so you might as well do things that you usually can't do.\"",
+      "traduccion": "\"Claro. Viniste a conocer la escuela, así que aprovecha para hacer lo que normalmente no puedes\"."
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "40215",
+      "original": "\"However, I am an outsider[line len=2]\"[lr]",
+      "traduccion": "\"Sin embargo, soy de fuera[line len=2]\"[lr]"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "40216",
+      "original": "\"Don't worry about the small things.[lr]",
+      "traduccion": "\"No te preocupes por esas cosas.[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "40217",
+      "original": "You're a guest that came to visit, so you're not an outsider or anything. You're Shirou's guardian, I mean, family after all. If we had a class observation day, I would want you to come.\"",
+      "traduccion": "Viniste como invitada, así que no eres ninguna extraña. Además, eres la tutora de Shirou. Digo, su familia. Si tuviéramos un día de clases abiertas, me gustaría que vinieras\"."
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "40218",
+      "original": "\"Me being Shirou's relative?[lr]",
+      "traduccion": "\"¿Yo, familiar de Shirou?[lr]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "40219",
+      "original": "I suppose that is how it would be...\"[lr]",
+      "traduccion": "Supongo que entonces es así...\".[lr]"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "40220",
+      "original": "\"It's fine. Rider is usually with you, but she also goes somewhere else sometimes.[lr]",
+      "traduccion": "\"Está bien. Rider suele estar contigo, pero a veces también sale por su cuenta.[lr]"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "40221",
+      "original": "You're all alone when that happens, right? Sooo you need to do something like this every now and then.\"",
+      "traduccion": "Entonces te quedas sola, ¿verdad? Aaasí que te conviene hacer algo como esto de vez en cuando\"."
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "40223",
+      "original": "Thank you, I appreciate your consideration.[lr]",
+      "traduccion": "Gracias. Agradezco tu consideración.[lr]"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "40224",
+      "original": "Including the matter from earlier, you are even more dependable than usual today. I can hardly recognize you at school.\"[lr]",
+      "traduccion": "Entre esto y lo de antes, hoy eres incluso más confiable que de costumbre. Casi no te reconozco en la escuela\".[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "40225",
+      "original": "\"Yep, yep.\"[lr]",
+      "traduccion": "\"Sí, sí\".[lr]"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "40226",
+      "original": "I agree from the bottom of my heart behind Saber.",
+      "traduccion": "Detrás de Saber, le doy la razón de todo corazón."
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "40227",
+      "original": "\"Welcome, Senpai and Saber.\"[lr]",
+      "traduccion": "\"Bienvenidos, Senpai y Saber\".[lr]"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "40228",
+      "original": "\"Yo, thanks for coming. I heard you're treating us to lunch.\"[lr]",
+      "traduccion": "\"Hola, gracias por venir. Oí que nos invitas a almorzar\".[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "40229",
+      "original": "\"Excuse us. So, you two also have club practice today?\"",
+      "traduccion": "\"Con permiso. ¿Ustedes dos también tienen práctica del club hoy?\""
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "40230",
+      "original": "\"Yes, it's in the afternoon today. I was having a meeting about the cultural festival with Mitsuzuri-senpai in the morning.\"[lr]",
+      "traduccion": "\"Sí, hoy nos toca por la tarde. Esta mañana estuve hablando con Mitsuzuri-senpai sobre el festival cultural\".[lr]"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "40231",
+      "original": "\"Geez, we didn't decide on a single thing though.[lr]",
+      "traduccion": "\"Vaya, pero no decidimos ni una sola cosa.[lr]"
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "40232",
+      "original": "We're in trouble... The number of applications for food and drinks have exceeded the limit, and a lot of our members are too clumsy to perform for some reason.\"[lr]",
+      "traduccion": "Estamos en apuros... Ya hay más solicitudes para puestos de comida y bebida de las que permiten, y por alguna razón buena parte del club es demasiado torpe para actuar\".[lr]"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "40233",
+      "original": "\"I'm sorry... I'm probably the most clumsy one...\"",
+      "traduccion": "\"Lo siento... Probablemente yo sea la más torpe...\"."
+    }
+  ]
+}

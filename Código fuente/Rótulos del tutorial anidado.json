@@ -1,0 +1,511 @@
+[
+  {"nombre":"023_notice_us", "ancho":528, "alto":32, "letra":19, "estilo":"nota", "lote":"Calendario, sueños y notas.json", "id":"1000757"},
+  {"nombre":"090_釣notice01_us", "ancho":1432, "alto":48, "letra":24, "estilo":"nota", "lote":"Calendario, sueños y notas.json", "id":"1000786"},
+  {"nombre":"hf_prologuea_us", "ancho":392, "alto":62, "letra":31, "estilo":"prólogo", "lote":"Hanafuda - Reglas y ejemplo de Avalon.json", "id":"310003"},
+  {"nombre":"hf_prologueb_us", "ancho":1128, "alto":128, "letra":23, "estilo":"prólogo", "lote":"Hanafuda - Reglas y ejemplo de Avalon.json", "id":"310004"},
+  {"nombre":"hf_prologuec_us", "ancho":300, "alto":58, "letra":28, "estilo":"prólogo", "lote":"Hanafuda - Reglas y ejemplo de Avalon.json", "id":"310005"},
+  {"nombre":"hf_prologued_us", "ancho":1200, "alto":126, "letra":31, "estilo":"prólogo", "lote":"Hanafuda - Reglas y ejemplo de Avalon.json", "id":"310006"},
+  {"nombre":"hf_tutorial_役ができる札を優先して取ろう_us", "ancho":1376, "alto":120, "letra":55, "estilo":"encabezado", "lote":"Hanafuda - Jugadores y efectos.json", "id":"1002001"},
+  {"nombre":"hf_tutorial_役づくりの方針を持とう_us", "ancho":1172, "alto":122, "letra":54, "estilo":"encabezado", "lote":"Hanafuda - Jugadores y efectos.json", "id":"1002002"},
+  {"nombre":"hf_tutorial_役と札を覚えよう_us", "ancho":876, "alto":118, "letra":44, "estilo":"encabezado", "lote":"Hanafuda - Jugadores y efectos.json", "id":"1002003"},
+  {"nombre":"hf_tutorial_相手の役づくりを邪魔しよう_us", "ancho":1382, "alto":126, "letra":54, "estilo":"encabezado", "lote":"Hanafuda - Jugadores y efectos.json", "id":"1002000"}
+,
+ {
+  "nombre": "hf_tutorial_こいこい_us",
+  "archivo": "006",
+  "ancho": 1360,
+  "alto": 720,
+  "rotulos": [
+   [887, 315, 47, 24, "ptos.", 15, "#FDF5C6", "#79190D"],
+   [879, 392, 58, 25, "ptos.", 16, "#FDF5C6", "#79190D"],
+   [733, 534, 133, 23, "Fin de ronda", 18, "#FDF5C6", "#9F3C22"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_カス札_us",
+  "archivo": "007",
+  "ancho": 1000,
+  "alto": 702,
+  "rotulos": [
+   [409, 71, 174, 33, "Carta Kasu", 27, "#242131"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_コウ札_us",
+  "archivo": "008",
+  "ancho": 1230,
+  "alto": 504,
+  "rotulos": [
+   [544, 79, 139, 33, "Carta Ko", 27, "#242131"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_タイトル_us",
+  "archivo": "009",
+  "ancho": 1248,
+  "alto": 708,
+  "rotulos": [
+   [333, 92, 253, 53, "Modo historia", 37, "#1A1B3C", "#FFD145"],
+   [333, 165, 244, 53, "Combate libre", 37, "#1B1D44", "#FFD145"],
+   [333, 238, 180, 53, "Tutorial", 37, "#343392", "#FFD145"],
+   [333, 314, 129, 53, "Reglas", 37, "#332659", "#FFD145"],
+   [333, 386, 177, 53, "Opciones", 37, "#48428D", "#FFD145"],
+   [333, 552, 106, 53, "Salir", 37, "#28682A", "#FFD145"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_タネ札_us",
+  "archivo": "010",
+  "ancho": 906,
+  "alto": 678,
+  "rotulos": [
+   [363, 70, 174, 33, "Carta Tane", 27, "#242131"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_タン札_us",
+  "archivo": "011",
+  "ancho": 906,
+  "alto": 676,
+  "rotulos": [
+   [370, 70, 156, 33, "Carta Tan", 27, "#242131"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_プレイヤーターン2_us",
+  "archivo": "012",
+  "ancho": 1280,
+  "alto": 720,
+  "rotulos": [
+   [33, 389, 105, 25, "Ver manos", 19, "#8B2217"],
+   [160, 389, 103, 25, "Ver cartas", 19, "#8B2217"],
+   [284, 389, 103, 25, "Ajustes", 19, "#8B2217"],
+   [1058, 228, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [346, 680, 49, 21, "ptos.", 14, "#523327", "#FFD145"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_プレイヤーターン3_us",
+  "archivo": "013",
+  "ancho": 1588,
+  "alto": 720,
+  "rotulos": [
+   [33, 389, 105, 25, "Ver manos", 19, "#8B2217"],
+   [160, 389, 103, 25, "Ver cartas", 19, "#8B2217"],
+   [284, 389, 103, 25, "Ajustes", 19, "#8B2217"],
+   [1058, 228, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [346, 680, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [1394, 80, 151, 42, "Carta Ko", 30, "#242131"],
+   [1373, 377, 192, 42, "Carta Kasu", 30, "#242131"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_プレイヤーターン4_us",
+  "archivo": "014",
+  "ancho": 1280,
+  "alto": 720,
+  "rotulos": [
+   [33, 389, 105, 25, "Ver manos", 19, "#8B2217"],
+   [160, 389, 103, 25, "Ver cartas", 19, "#8B2217"],
+   [284, 389, 103, 25, "Ajustes", 19, "#8B2217"],
+   [1058, 228, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [346, 680, 49, 21, "ptos.", 14, "#523327", "#FFD145"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_プレイヤーターン5_us",
+  "archivo": "015",
+  "ancho": 1280,
+  "alto": 720,
+  "rotulos": [
+   [33, 389, 105, 25, "Ver manos", 19, "#8B2217"],
+   [160, 389, 103, 25, "Ver cartas", 19, "#8B2217"],
+   [284, 389, 103, 25, "Ajustes", 19, "#8B2217"],
+   [1058, 228, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [346, 680, 49, 21, "ptos.", 14, "#523327", "#FFD145"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_プレイヤーターン6_us",
+  "archivo": "016",
+  "ancho": 1588,
+  "alto": 720,
+  "rotulos": [
+   [33, 389, 105, 25, "Ver manos", 19, "#8B2217"],
+   [160, 389, 103, 25, "Ver cartas", 19, "#8B2217"],
+   [284, 389, 103, 25, "Ajustes", 19, "#8B2217"],
+   [1058, 228, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [346, 680, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [1367, 77, 221, 42, "Carta Tane", 30, "#242131"],
+   [1380, 374, 174, 42, "Carta Tan", 30, "#242131"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_プレイヤーターン7_us",
+  "archivo": "017",
+  "ancho": 1280,
+  "alto": 720,
+  "rotulos": [
+   [33, 389, 105, 25, "Ver manos", 19, "#8B2217"],
+   [160, 389, 103, 25, "Ver cartas", 19, "#8B2217"],
+   [284, 389, 103, 25, "Ajustes", 19, "#8B2217"],
+   [1058, 228, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [346, 680, 49, 21, "ptos.", 14, "#523327", "#FFD145"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_プレイヤーターン_us",
+  "archivo": "018",
+  "ancho": 1280,
+  "alto": 720,
+  "rotulos": [
+   [33, 389, 105, 25, "Ver manos", 19, "#8B2217"],
+   [160, 389, 103, 25, "Ver cartas", 19, "#8B2217"],
+   [284, 389, 103, 25, "Ajustes", 19, "#8B2217"],
+   [1058, 228, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [346, 680, 49, 21, "ptos.", 14, "#523327", "#FFD145"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_勝負ダイアログ2_us",
+  "archivo": "019",
+  "ancho": 1368,
+  "alto": 720,
+  "rotulos": [
+   [33, 389, 105, 25, "Ver manos", 19, "#8B2217"],
+   [160, 389, 103, 25, "Ver cartas", 19, "#8B2217"],
+   [284, 389, 103, 25, "Ajustes", 19, "#8B2217"],
+   [804, 315, 50, 24, "ptos.", 15, "#FDF5C6", "#79190D"],
+   [798, 393, 57, 24, "ptos.", 16, "#FDF5C6", "#79190D"],
+   [653, 534, 131, 23, "Fin de ronda", 18, "#FDF5C6", "#9F3C22"],
+   [1058, 228, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [346, 680, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [101, 474, 31, 21, "PM", 12, "#15192E", "#FFD145"],
+   [101, 509, 31, 21, "PM", 12, "#15192E", "#FFD145"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_勝負ダイアログ_us",
+  "archivo": "020",
+  "ancho": 1368,
+  "alto": 720,
+  "rotulos": [
+   [33, 389, 105, 25, "Ver manos", 19, "#8B2217"],
+   [160, 389, 103, 25, "Ver cartas", 19, "#8B2217"],
+   [284, 389, 103, 25, "Ajustes", 19, "#8B2217"],
+   [804, 315, 50, 24, "ptos.", 15, "#FDF5C6", "#79190D"],
+   [798, 393, 57, 24, "ptos.", 16, "#FDF5C6", "#79190D"],
+   [653, 534, 131, 23, "Fin de ronda", 18, "#FDF5C6", "#9F3C22"],
+   [423, 6, 456, 70, "¡Fin de ronda!", 53, "#24204F", "#FFD145"],
+   [1058, 228, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [346, 680, 49, 21, "ptos.", 14, "#523327", "#FFD145"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_宝具2_us",
+  "archivo": "021",
+  "ancho": 1232,
+  "alto": 688,
+  "rotulos": [
+   [1012, 218, 48, 20, "ptos.", 14, "#523327", "#FFD145"],
+   [83, 452, 48, 22, "MUN.", 12, "#1A1830", "#FFD145"],
+   [97, 485, 27, 21, "PM", 12, "#1A1830", "#FFD145"],
+   [1154, 48, 33, 20, "PM", 12, "#1A1830", "#FFD145"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_宝具_us",
+  "archivo": "022",
+  "ancho": 1232,
+  "alto": 688,
+  "rotulos": [
+   [1012, 218, 48, 20, "ptos.", 14, "#523327", "#FFD145"],
+   [332, 648, 48, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [83, 452, 48, 22, "MUN.", 12, "#1A1830", "#FFD145"],
+   [97, 485, 27, 21, "PM", 12, "#1A1830", "#FFD145"],
+   [1154, 48, 33, 20, "PM", 12, "#1A1830", "#FFD145"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_役一覧_us",
+  "archivo": "026",
+  "ancho": 1680,
+  "alto": 1016,
+  "rotulos": [
+   [270, 238, 493, 24, "Cuatro cartas Ko. Con Ame, es Ameshiko (7 ptos.).", 17, "#52C669", "#101A12"],
+   [270, 438, 349, 24, "Tres cartas Ko, sin contar Ame.", 17, "#52C669", "#101A12"],
+   [270, 826, 405, 25, "Suma 1 pto. por cada carta Tane adicional.", 17, "#52C669", "#101A12"],
+   [843, 66, 446, 25, "Suma 1 pto. por cada carta Tan adicional.", 17, "#52C669", "#101A12"],
+   [843, 267, 578, 24, "Cinco cartas Tane. Suma 1 pto. por cada carta Tane adicional.", 17, "#52C669", "#101A12"],
+   [842, 466, 570, 24, "Cinco cartas Tan. Suma 1 pto. por cada carta Tan adicional.", 17, "#52C669", "#101A12"],
+   [843, 664, 453, 25, "Suma 1 pto. por cada carta Tan adicional.", 17, "#52C669", "#101A12"],
+   [927, 866, 333, 22, "Diez cartas Kasu.", 17, "#52C669", "#101A12"],
+   [927, 890, 337, 22, "Suma 1 pto. por cada carta adicional.", 17, "#52C669", "#101A12"],
+   [966, 605, 220, 21, "Akatan y Aotan juntos", 17, "#52C669", "#101A12"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_役札表示_us",
+  "archivo": "027",
+  "ancho": 1588,
+  "alto": 720,
+  "rotulos": [
+   [33, 389, 105, 25, "Ver manos", 19, "#8B2217"],
+   [160, 389, 103, 25, "Ver cartas", 19, "#8B2217"],
+   [284, 389, 103, 25, "Ajustes", 19, "#8B2217"],
+   [1058, 228, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [346, 680, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [1380, 441, 185, 38, "Falta 1 carta", 26, "#BDD90A", "#151306"],
+   [1367, 575, 207, 38, "Mano completa", 26, "#B9D80C", "#151306"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_点数計算_us",
+  "archivo": "028",
+  "ancho": 1280,
+  "alto": 720,
+  "rotulos": [
+   [33, 389, 105, 25, "Ver manos", 19, "#8B2217"],
+   [160, 389, 103, 25, "Ver cartas", 19, "#8B2217"],
+   [284, 389, 103, 25, "Ajustes", 19, "#8B2217"],
+   [804, 315, 50, 24, "ptos.", 15, "#FDF5C6", "#79190D"],
+   [798, 391, 57, 27, "ptos.", 17, "#FDF5C6", "#79190D"],
+   [1058, 228, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [346, 680, 49, 21, "ptos.", 14, "#523327", "#FFD145"],
+   [101, 474, 31, 21, "PM", 12, "#15192E", "#FFD145"],
+   [101, 509, 31, 21, "PM", 12, "#15192E", "#FFD145"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_猪鹿蝶_us",
+  "archivo": "029",
+  "ancho": 752,
+  "alto": 568,
+  "rotulos": [
+   [30, 471, 174, 34, "Carta Tane", 27, "#242131"],
+   [284, 471, 174, 34, "Carta Tane", 27, "#242131"],
+   [540, 471, 174, 34, "Carta Tane", 27, "#242131"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_花見酒月見酒_us",
+  "archivo": "031",
+  "ancho": 1192,
+  "alto": 564,
+  "rotulos": [
+   [53, 467, 137, 35, "Carta Ko", 27, "#242131"],
+   [302, 467, 172, 35, "Carta Tane", 27, "#242131"],
+   [725, 467, 137, 35, "Carta Ko", 27, "#242131"],
+   [979, 467, 172, 35, "Carta Tane", 27, "#242131"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_親決め2_us",
+  "archivo": "032",
+  "ancho": 1900,
+  "alto": 720,
+  "rotulos": [
+   [804, 92, 296, 37, "Quién reparte", 30, "#191A3D", "#FFD145"],
+   [895, 562, 179, 32, "Elige una carta.", 24, "#244B24"],
+   [769, 598, 427, 25, "Reparte quien tenga la carta del mes más temprano.", 17, "#244B24"],
+   [675, 220, 55, 26, "Mayo", 19, "#741839"],
+   [1167, 219, 104, 26, "Noviembre", 18, "#741839"],
+   [116, 594, 65, 27, "Mayo", 22, "#242131"],
+   [1678, 591, 154, 29, "Noviembre", 23, "#242131"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_親決め_us",
+  "archivo": "033",
+  "ancho": 1280,
+  "alto": 720,
+  "rotulos": [
+   [492, 92, 296, 37, "Quién reparte", 30, "#191A3D", "#FFD145"],
+   [583, 562, 179, 32, "Elige una carta.", 24, "#244B24"],
+   [457, 598, 427, 25, "Reparte quien tenga la carta del mes más temprano.", 17, "#244B24"]
+  ]
+ },
+ {
+  "nombre": "hf_tutorial_赤短青短_us",
+  "archivo": "034",
+  "ancho": 1596,
+  "alto": 564,
+  "rotulos": [
+   [40, 458, 155, 36, "Carta Tan", 27, "#242131"],
+   [292, 458, 155, 36, "Carta Tan", 27, "#242131"],
+   [543, 458, 155, 36, "Carta Tan", 27, "#242131"],
+   [889, 458, 155, 36, "Carta Tan", 27, "#242131"],
+   [1140, 458, 155, 36, "Carta Tan", 27, "#242131"],
+   [1388, 458, 155, 36, "Carta Tan", 27, "#242131"]
+  ]
+ },
+  {"nombre":"かす_us", "archivo":"000", "coleccion":"tutorial alternativo", "ancho":766, "alto":592, "rotulos":[[87,539,582,46,"Suma un punto por cada carta",38,null,"#C4FA4D"]]},
+  {"nombre":"たね_us", "archivo":"003", "coleccion":"tutorial alternativo", "ancho":620, "alto":272, "rotulos":[[250,59,118,22,"Tane (1 pto.)",15,"#252125"]]},
+  {"nombre":"たん_us", "archivo":"004", "coleccion":"tutorial alternativo", "ancho":620, "alto":272, "rotulos":[[253,55,114,21,"Tan (1 pto.)",15,"#252125"]]},
+  {"nombre":"カス札_us", "archivo":"007", "coleccion":"tutorial alternativo", "ancho":246, "alto":478, "rotulos":[[50,75,146,25,"Carta Kasu",19,"#252125"]]},
+  {"nombre":"カス札一覧_us", "archivo":"008", "coleccion":"tutorial alternativo", "ancho":992, "alto":652, "rotulos":[[433,76,117,25,"Carta Kasu",19,"#252125"]]},
+  {"nombre":"コウ札_us", "archivo":"011", "coleccion":"tutorial alternativo", "ancho":244, "alto":478, "rotulos":[[57,75,127,25,"Carta Ko",19,"#252125"]]},
+  {"nombre":"コウ札一覧_us", "archivo":"012", "coleccion":"tutorial alternativo", "ancho":1196, "alto":498, "rotulos":[[550,89,102,25,"Carta Ko",19,"#252125"]]},
+  {"nombre":"タネ札_us", "archivo":"016", "coleccion":"tutorial alternativo", "ancho":246, "alto":478, "rotulos":[[47,78,150,25,"Carta Tane",19,"#252125"]]},
+  {"nombre":"タン札_us", "archivo":"018", "coleccion":"tutorial alternativo", "ancho":246, "alto":478, "rotulos":[[49,78,146,25,"Carta Tan",19,"#252125"]]},
+  {"nombre":"プレイヤーターン2_us", "archivo":"021", "coleccion":"tutorial alternativo", "ancho":848, "alto":636, "rotulos":[[20,335,69,21,"Ver manos",12,"#7D1B0F"],[104,335,70,21,"Ver cartas",12,"#7D1B0F"],[189,335,67,21,"Ajustes",12,"#7D1B0F"]]},
+  {"nombre":"プレイヤーターン3_us", "archivo":"022", "coleccion":"tutorial alternativo", "ancho":1142, "alto":636, "rotulos":[[20,335,69,21,"Ver manos",12,"#7D1B0F"],[104,335,70,21,"Ver cartas",12,"#7D1B0F"],[189,335,67,21,"Ajustes",12,"#7D1B0F"],[987,49,84,24,"Carta Ko",17,"#252125"],[978,323,102,22,"Carta Kasu",17,"#252125"]]},
+  {"nombre":"プレイヤーターン4_us", "archivo":"023", "coleccion":"tutorial alternativo", "ancho":848, "alto":636, "rotulos":[[20,335,69,21,"Ver manos",12,"#7D1B0F"],[104,335,70,21,"Ver cartas",12,"#7D1B0F"],[189,335,67,21,"Ajustes",12,"#7D1B0F"]]},
+  {"nombre":"プレイヤーターン5_us", "archivo":"024", "coleccion":"tutorial alternativo", "ancho":848, "alto":636, "rotulos":[[20,335,69,21,"Ver manos",12,"#7D1B0F"],[104,335,70,21,"Ver cartas",12,"#7D1B0F"],[189,335,67,21,"Ajustes",12,"#7D1B0F"]]},
+  {"nombre":"プレイヤーターン6_us", "archivo":"025", "coleccion":"tutorial alternativo", "ancho":1142, "alto":636, "rotulos":[[20,335,69,21,"Ver manos",12,"#7D1B0F"],[104,335,70,21,"Ver cartas",12,"#7D1B0F"],[189,335,67,21,"Ajustes",12,"#7D1B0F"],[975,50,107,24,"Carta Tane",17,"#252125"],[980,323,103,22,"Carta Tan",17,"#252125"]]},
+  {"nombre":"プレイヤーターン_us", "archivo":"026", "coleccion":"tutorial alternativo", "ancho":848, "alto":636, "rotulos":[[20,335,69,21,"Ver manos",12,"#7D1B0F"],[104,335,70,21,"Ver cartas",12,"#7D1B0F"],[189,335,67,21,"Ajustes",12,"#7D1B0F"]]},
+  {"nombre":"プレイヤーターン終了_us", "archivo":"027", "coleccion":"tutorial alternativo", "ancho":848, "alto":636, "rotulos":[[20,335,69,21,"Ver manos",12,"#7D1B0F"],[104,335,70,21,"Ver cartas",12,"#7D1B0F"],[189,335,67,21,"Ajustes",12,"#7D1B0F"]]},
+  {"nombre":"勝負_us", "archivo":"031", "coleccion":"tutorial alternativo", "ancho":684, "alto":684, "rotulos":[[38,79,364,56,"¡Fin de ronda!",48,null,"#FFC931"]]},
+  {"nombre":"山札配置_us", "archivo":"032", "coleccion":"tutorial alternativo", "ancho":848, "alto":636, "rotulos":[[20,335,69,21,"Ver manos",12,"#7D1B0F"],[104,335,70,21,"Ver cartas",12,"#7D1B0F"],[189,335,67,21,"Ajustes",12,"#7D1B0F"]]},
+  {"nombre":"役札表示_us", "archivo":"034", "coleccion":"tutorial alternativo", "ancho":1152, "alto":636, "rotulos":[[20,335,69,21,"Ver manos",12,"#7D1B0F"],[104,335,70,21,"Ver cartas",12,"#7D1B0F"],[189,335,67,21,"Ajustes",12,"#7D1B0F"],[950,270,130,23,"Falta 1 carta",18,"#3F842D"],[930,396,171,24,"Mano completa",18,"#389534"]]},
+  {"nombre":"役･札について_us", "archivo":"035", "coleccion":"tutorial alternativo", "ancho":300, "alto":50, "rotulos":[[0,4,300,43,"Manos y cartas",34,null,"#BAF748"]]},
+  {"nombre":"札配置2_us", "archivo":"043", "coleccion":"tutorial alternativo", "ancho":848, "alto":636, "rotulos":[[20,335,69,21,"Ver manos",12,"#7D1B0F"],[104,335,70,21,"Ver cartas",12,"#7D1B0F"],[189,335,67,21,"Ajustes",12,"#7D1B0F"]]},
+  {"nombre":"点数計算(攻撃)_us", "archivo":"053", "coleccion":"tutorial alternativo", "ancho":848, "alto":636, "rotulos":[[20,335,69,21,"Ver manos",12,"#7D1B0F"],[104,335,70,21,"Ver cartas",12,"#7D1B0F"],[189,335,67,21,"Ajustes",12,"#7D1B0F"]]},
+  {"nombre":"点数計算_us", "archivo":"054", "coleccion":"tutorial alternativo", "ancho":848, "alto":636, "rotulos":[[20,335,69,21,"Ver manos",12,"#7D1B0F"],[104,335,70,21,"Ver cartas",12,"#7D1B0F"],[189,335,67,21,"Ajustes",12,"#7D1B0F"]]},
+  {"nombre":"クイズ鬼不正解_us","archivo":"009","coleccion":"tutorial alternativo","ancho":2040,"alto":1200,"rotulos":[[845,109,334,56,"¡Incorrecto!",36,"#544000","#FFFFFF"]]},
+  {"nombre":"クイズ鬼正解_us","archivo":"010","coleccion":"tutorial alternativo","ancho":2040,"alto":1200,"rotulos":[[873,109,298,56,"¡Correcto!",36,"#071D46","#FFFFFF"]]},
+  {"nombre":"タイトルmini_us","archivo":"015","coleccion":"tutorial alternativo","ancho":848,"alto":636,"rotulos":[[190,144,254,29,"Modo Tiger&Shorts",23,"#206454","#FFD04A"],[190,241,177,30,"Modo normal",23,"#39763D","#FFD04A"],[190,291,149,31,"Combate libre",22,"#5D752A","#FFD04A"],[228,376,80,28,"Reglas",20,"#4C6116","#FFD04A"],[228,415,109,28,"Opciones",20,"#43591A","#FFD04A"],[229,452,64,32,"Salir",21,"#485D12","#FFD04A"]]},
+  {"nombre":"タネ札一覧_us","archivo":"017","coleccion":"tutorial alternativo","ancho":890,"alto":630,"rotulos":[[393,80,106,22,"Carta Tane",17,"#252125","#FFFFFF"]]},
+  {"nombre":"タン札一覧_us","archivo":"019","coleccion":"tutorial alternativo","ancho":890,"alto":636,"rotulos":[[398,80,95,22,"Carta Tan",17,"#252125","#FFFFFF"]]},
+  {"nombre":"プラス一文_us","archivo":"020","coleccion":"tutorial alternativo","ancho":532,"alto":526,"rotulos":[[412,43,63,22,"2 ptos.",17,"#252125","#FFFFFF"],[412,362,63,23,"2 ptos.",17,"#252125","#FFFFFF"]]},
+  {"minimo":8,"nombre":"ルール_us","archivo":"028","coleccion":"tutorial alternativo","ancho":1160,"alto":498,"rotulos":[[685,33,201,33,"Reglas de partida",24,"#123715","#FFD04A"],[490,87,502,17,"Permite combinar «Cherry and Curtain», «Grass with Moon» y «Chrysanthemum with Cup».",12,"#123715","#FFD04A"],[490,131,502,17,"Permite formar Tsukimizake o Hanamizake con «Ono-no-Toufuu with Frog».",12,"#123715","#FFD04A"],[490,175,502,17,"Cuenta como Shiko si incluye «Ono-no-Toufuu with Frog».",12,"#123715","#FFD04A"],[490,219,502,17,"Si el rival está en Koi-Koi, se duplican los puntos.",12,"#123715","#FFD04A"],[490,307,502,17,"«Chrysanthemum with Cup» y «Paulownia and Phoenix» también cuentan como Kasu.",12,"#123715","#FFD04A"],[490,351,502,17,"Puedes gastar PM para usar Noble Phantasms.",12,"#123715","#FFD04A"],[490,395,502,17,"Se duplican el máximo de PM y su recuperación.",12,"#123715","#FFD04A"],[580,242,211,22,"Se duplica con 7 ptos. o más",15,"#123715","#FFD04A"],[1007,82,40,20,"Sí",14,"#123715","#FFD04A"],[1053,82,48,20,"No",14,"#123715","#78AA78"],[1007,126,40,20,"Sí",14,"#123715","#FFD04A"],[1053,126,48,20,"No",14,"#123715","#78AA78"],[1007,170,40,20,"Sí",14,"#123715","#FFD04A"],[1053,170,48,20,"No",14,"#123715","#78AA78"],[1007,214,40,20,"Sí",14,"#123715","#78AA78"],[1053,214,48,20,"No",14,"#123715","#FFD04A"],[1007,258,40,20,"Sí",14,"#123715","#78AA78"],[1053,258,48,20,"No",14,"#123715","#FFD04A"],[1007,302,40,20,"Sí",14,"#123715","#FFD04A"],[1053,302,48,20,"No",14,"#123715","#78AA78"],[1007,346,40,20,"Sí",14,"#123715","#FFD04A"],[1053,346,48,20,"No",14,"#123715","#78AA78"],[1007,390,40,20,"Sí",14,"#123715","#78AA78"],[1053,390,48,20,"No",14,"#123715","#FFD04A"],[1069,418,54,24,"Cerrar",15,"#6DE763","#113616"]]},
+  {"minimo":8,"nombre":"役一覧mini_us","archivo":"033","coleccion":"tutorial alternativo","ancho":848,"alto":636,"rotulos":[[62,162,288,15,"Cuatro cartas Ko. Con Ame, es Ameshiko (7 ptos.).",11,"#52C669","#102916"],[62,276,195,16,"Tres cartas Ko, sin contar Ame.",11,"#52C669","#102916"],[62,497,224,17,"Suma 1 pto. por cada carta Tane adicional.",11,"#52C669","#102916"],[390,63,234,16,"Suma 1 pto. por cada carta Tan adicional.",11,"#52C669","#102916"],[390,177,331,16,"Cinco Tane. Suma 1 pto. por cada carta adicional.",11,"#52C669","#102916"],[390,291,323,16,"Cinco Tan. Suma 1 pto. por cada carta adicional.",11,"#52C669","#102916"],[390,405,234,16,"Suma 1 pto. por cada carta Tan adicional.",11,"#52C669","#102916"],[439,523,188,15,"Diez cartas Kasu.",11,"#52C669","#102916"],[439,537,187,15,"Suma 1 pto. por cada carta adicional.",11,"#52C669","#102916"],[460,371,127,14,"Akatan y Aotan juntos",11,"#52C669","#102916"]]},
+  {"nombre":"月見酒_us","archivo":"042","coleccion":"tutorial alternativo","ancho":364,"alto":418,"rotulos":[[36,352,86,22,"Carta Ko",17,"#252125","#FFFFFF"],[225,352,109,22,"Carta Tane",17,"#252125","#FFFFFF"]]},
+  {"nombre":"札配置_us","archivo":"044","coleccion":"tutorial alternativo","ancho":1138,"alto":636,"rotulos":[[107,335,68,21,"Ver manos",12,"#7D1B0F","#FFFFFF"],[191,335,68,21,"Ver cartas",12,"#7D1B0F","#FFFFFF"],[274,335,68,21,"Ajustes",12,"#7D1B0F","#FFFFFF"],[86,108,69,24,"Mazo",17,"#1D6F52","#FFFFFF"],[544,266,54,23,"Mesa",15,"#633025","#FFFFFF"],[977,253,160,25,"Cartas en mano",18,"#252125","#FFFFFF"]]},
+  {"nombre":"猪鹿蝶_us","archivo":"055","coleccion":"tutorial alternativo","ancho":566,"alto":418,"rotulos":[[29,352,100,22,"Carta Tane",17,"#252125","#FFFFFF"],[230,352,100,22,"Carta Tane",17,"#252125","#FFFFFF"],[433,352,100,22,"Carta Tane",17,"#252125","#FFFFFF"]]},
+  {"nombre":"花見酒_us","archivo":"056","coleccion":"tutorial alternativo","ancho":364,"alto":420,"rotulos":[[36,352,86,22,"Carta Ko",17,"#252125","#FFFFFF"],[225,352,109,22,"Carta Tane",17,"#252125","#FFFFFF"]]},
+  {"nombre":"親決め(めくり)_us","archivo":"057","coleccion":"tutorial alternativo","ancho":1434,"alto":646,"rotulos":[[602,130,243,34,"Quién reparte",23,"#215D44","#FFD04A"],[642,448,151,26,"Elige una carta.",18,"#4A6719","#FFFFFF"],[559,474,323,23,"Reparte quien saque la carta del mes más temprano.",13,"#47601A","#FFFFFF"],[526,213,45,22,"Mayo",12,"#681C16","#FFFFFF"],[860,211,68,22,"Noviembre",12,"#681C16","#FFFFFF"],[82,484,65,24,"Mayo",17,"#252125","#FFFFFF"],[1255,483,114,25,"Noviembre",18,"#252125","#FFFFFF"]]},
+  {"nombre":"親決め_us","archivo":"058","coleccion":"tutorial alternativo","ancho":848,"alto":636,"rotulos":[[308,130,243,34,"Quién reparte",23,"#215D44","#FFD04A"],[348,448,151,26,"Elige una carta.",18,"#4A6719","#FFFFFF"],[265,474,323,23,"Reparte quien saque la carta del mes más temprano.",13,"#47601A","#FFFFFF"]]},
+  {"nombre":"設定_us","archivo":"059","coleccion":"tutorial alternativo","ancho":1084,"alto":636,"rotulos":[[252,337,68,21,"Ver manos",12,"#7D1B0F","#FFFFFF"],[336,337,68,21,"Ver cartas",12,"#7D1B0F","#FFFFFF"],[419,337,68,21,"Ajustes",12,"#7D1B0F","#FFFFFF"],[85,274,116,29,"Ver manos",19,"#7D1B0F","#FFFFFF"],[85,333,116,29,"Ver cartas",19,"#7D1B0F","#FFFFFF"],[85,392,116,29,"Ajustes",19,"#7D1B0F","#FFFFFF"]]},
+  {"nombre":"赤短_us","archivo":"060","coleccion":"tutorial alternativo","ancho":526,"alto":418,"rotulos":[[35,352,89,24,"Carta Tan",17,"#252125","#FFFFFF"],[219,352,89,24,"Carta Tan",17,"#252125","#FFFFFF"],[398,352,89,24,"Carta Tan",17,"#252125","#FFFFFF"]]},
+  {"nombre":"青短_us","archivo":"061","coleccion":"tutorial alternativo","ancho":526,"alto":418,"rotulos":[[35,352,89,24,"Carta Tan",17,"#252125","#FFFFFF"],[219,352,89,24,"Carta Tan",17,"#252125","#FFFFFF"],[398,352,89,24,"Carta Tan",17,"#252125","#FFFFFF"]]},
+  {"nombre":"040_letter1_us","ancho":1202,"alto":60,"estilo":"subtitulo","filas":["Todo Shinto está a mi alcance. Quien intente entrar…"],"fuente":"Segoe UI","letra":45,"color":"#FFFFFF","borde":"#111111","grosor":3},
+  {"nombre":"040_letter2_us","ancho":998,"alto":60,"estilo":"subtitulo","filas":["Tú eres la excepción. Te dispararé entre los ojos…"],"fuente":"Segoe UI","letra":45,"color":"#FFFFFF","borde":"#111111","grosor":3},
+  {"nombre":"040_letter3_us","ancho":1146,"alto":204,"estilo":"subtitulo","filas":["Hablo en serio.","Si vuelve la Guerra del Santo Grial,","haré lo que sea para matarlos a los dos."],"fuente":"Segoe UI","letra":50,"color":"#FFFFFF","borde":"#111111","grosor":3},
+  {"nombre":"070_銀音色text2_us","ancho":806,"alto":64,"estilo":"subtitulo","filas":["Oigo una hermosa canción plateada."],"fuente":"Segoe UI","letra":45,"color":"#FFFFFF","borde":"#60585B","grosor":3},
+  {"nombre":"070_銀音色text_us","ancho":814,"alto":72,"estilo":"subtitulo","filas":["Oigo una hermosa canción plateada."],"fuente":"Segoe UI","letra":45,"color":"#FFFFFF","borde":"#ECE5AF","grosor":3},
+  {"grosor":1,"borde":"#111111","nombre":"074_アンリtext01_us","letra":28,"color":"#FFFFFF","ancho":542,"fuente":"Georgia","alto":60,"estilo":"subtitulo","filas":["…Maldito demonio…"]},
+  {"grosor":1,"borde":"#111111","nombre":"074_アンリtext02_us","letra":27,"color":"#FFFFFF","ancho":660,"fuente":"Georgia","alto":62,"estilo":"subtitulo","filas":["…Primero, los ojos…"]},
+  {"grosor":1,"borde":"#111111","nombre":"074_アンリtext03_us","letra":29,"color":"#FFFFFF","ancho":1046,"fuente":"Georgia","alto":58,"estilo":"subtitulo","filas":["…Oigan, déjenle el ojo izquierdo…"]},
+  {"grosor":1,"borde":"#111111","nombre":"074_アンリtext04_us","letra":29,"color":"#FFFFFF","ancho":1334,"fuente":"Georgia","alto":62,"estilo":"subtitulo","filas":["…Qué escándalo. Aplastémosle la garganta…"]},
+  {"grosor":1,"borde":"#111111","nombre":"074_アンリtext05_us","letra":30,"color":"#FFFFFF","ancho":1270,"fuente":"Georgia","alto":60,"estilo":"subtitulo","filas":["Sí, mientras respire."]},
+  {"nombre":"074_アンリtext07_us","ancho":564,"alto":120,"estilo":"subtitulo","filas":["Te mataré."],"fuente":"Georgia","letra":79,"color":"#FFFFFF","borde":"#111111","grosor":3},
+  {"nombre":"074_アンリtext08_us","ancho":442,"alto":116,"estilo":"subtitulo","filas":["¿Por qué?"],"fuente":"Georgia","letra":80,"color":"#FFFFFF","borde":"#111111","grosor":3},
+  {"nombre":"076_オルガンtext01_us","ancho":742,"alto":90,"estilo":"subtitulo","filas":["Un jardín cercado. Dedos entrelazados.","Sonidos de discordia."],"fuente":"Georgia","letra":34,"color":"#FFFFFF","borde":"#A7A78F","grosor":6},
+  {"nombre":"076_オルガンtext02_us","ancho":652,"alto":60,"estilo":"subtitulo","filas":["Un sueño amargo y un veneno pálido."],"fuente":"Georgia","letra":45,"color":"#FFFFFF","borde":"#A7A78F","grosor":6},
+  {"nombre":"076_オルガンtext03_us","ancho":606,"alto":60,"estilo":"subtitulo","filas":["A solas en una tierra intacta, contando el viento."],"fuente":"Georgia","letra":45,"color":"#FFFFFF","borde":"#A7A78F","grosor":6},
+  {"nombre":"076_オルガンtext04_us","ancho":826,"alto":62,"estilo":"subtitulo","filas":["Este cielo es hueco, terriblemente lejano y profundo."],"fuente":"Georgia","letra":45,"color":"#FFFFFF","borde":"#A7A78F","grosor":6},
+  {"nombre":"076_オルガンtext05_us","ancho":394,"alto":60,"estilo":"subtitulo","filas":["Un sueño exquisitamente dispuesto."],"fuente":"Georgia","letra":45,"color":"#FFFFFF","borde":"#A7A78F","grosor":6},
+  {"nombre":"076_オルガンtext06_us","ancho":570,"alto":60,"estilo":"subtitulo","filas":["Da vueltas y más vueltas para sepultar los días."],"fuente":"Georgia","letra":45,"color":"#FFFFFF","borde":"#A7A78F","grosor":6},
+  {"nombre":"076_オルガンtext07_us","ancho":810,"alto":90,"estilo":"subtitulo","filas":["Un abismo de sopor antes de dormir,","un santuario por construir."],"fuente":"Georgia","letra":34,"color":"#FFFFFF","borde":"#A7A78F","grosor":6},
+  {"nombre":"FK016台詞a _us","ancho":598,"alto":54,"estilo":"subtitulo","filas":["Presiona el botón, hermano mayor."],"fuente":"Georgia","letra":41,"color":"#FFFFFF","borde":"#111111","grosor":3},
+  {"nombre":"FK016台詞a_us","ancho":598,"alto":54,"estilo":"subtitulo","filas":["Presiona el botón, hermano mayor."],"fuente":"Georgia","letra":41,"color":"#FFFFFF","borde":"#111111","grosor":3},
+  {"nombre":"FK025台詞b_us","ancho":236,"alto":66,"estilo":"subtitulo","filas":["La noche","da miedo."],"fuente":"Georgia","letra":25,"color":"#FFFFFF","borde":"#111111","grosor":3},
+  {"nombre":"FK029台詞d_us","ancho":188,"alto":74,"estilo":"subtitulo","filas":["ábrelo"],"fuente":"Georgia","letra":55,"color":"#FF110A","borde":"#111111","grosor":0},
+  {"nombre":"jj_emabg夕_us","archivo":"156-fondo","coleccion":"santuario y transiciones","ancho":2040,"alto":1200,"contorno":{"color":"#6B270A","grosor":6},"rotulos":[[765,214,510,57,"Comprar tablillas ema",35,null,"#FFA316","sin borrar"]]},
+  {"nombre":"jj_emabg夜_us","archivo":"157-fondo","coleccion":"santuario y transiciones","ancho":2040,"alto":1200,"contorno":{"color":"#6B270A","grosor":6},"rotulos":[[765,214,510,57,"Comprar tablillas ema",35,null,"#FFA316","sin borrar"]]},
+  {"nombre":"jj_emabg早朝_us","archivo":"158-fondo","coleccion":"santuario y transiciones","ancho":2040,"alto":1200,"contorno":{"color":"#6B270A","grosor":6},"rotulos":[[765,214,510,57,"Comprar tablillas ema",35,null,"#FFA316","sin borrar"]]},
+  {"nombre":"jj_emabg昼_us","archivo":"159-fondo","coleccion":"santuario y transiciones","ancho":2040,"alto":1200,"contorno":{"color":"#6B270A","grosor":6},"rotulos":[[765,214,510,57,"Comprar tablillas ema",35,null,"#FFA316","sin borrar"]]},
+  {"nombre":"jj_emabg朝_us","archivo":"160-fondo","coleccion":"santuario y transiciones","ancho":2040,"alto":1200,"contorno":{"color":"#6B270A","grosor":6},"rotulos":[[765,214,510,57,"Comprar tablillas ema",35,null,"#FFA316","sin borrar"]]},
+  {"nombre":"jj_中_us","archivo":"162-fondo","coleccion":"santuario y transiciones","ancho":386,"alto":396,"contorno":{"color":"#7D2A04","grosor":4},"rotulos":[[45,320,296,59,"Moderada",32,null,"#FFAC15","sin borrar"]]},
+  {"nombre":"jj_凶_us","archivo":"163-fondo","coleccion":"santuario y transiciones","ancho":402,"alto":412,"contorno":{"color":"#7D2A04","grosor":4},"rotulos":[[45,320,312,59,"Sin suerte",32,null,"#FFAC15","sin borrar"]]},
+  {"nombre":"jj_吉_us","archivo":"164-fondo","coleccion":"santuario y transiciones","ancho":404,"alto":412,"contorno":{"color":"#7D2A04","grosor":4},"rotulos":[[45,320,314,59,"Suerte",32,null,"#FFAC15","sin borrar"]]},
+  {"nombre":"jj_大_us","archivo":"165-fondo","coleccion":"santuario y transiciones","ancho":392,"alto":392,"contorno":{"color":"#7D2A04","grosor":4},"rotulos":[[45,320,302,59,"Mucha",32,null,"#FFAC15","sin borrar"]]},
+  {"nombre":"jj_小_us","archivo":"166-fondo","coleccion":"santuario y transiciones","ancho":388,"alto":402,"contorno":{"color":"#7D2A04","grosor":4},"rotulos":[[45,320,298,59,"Poca",32,null,"#FFAC15","sin borrar"]]},
+  {"nombre":"jj_御神籤結果中吉_us","archivo":"167-fondo","coleccion":"santuario y transiciones","ancho":440,"alto":208,"contorno":{"color":"#FBF1D4","grosor":4},"rotulos":[[48,157,344,41,"Suerte moderada",32,null,"#7D4829","sin borrar"]]},
+  {"nombre":"jj_御神籤結果凶_us","archivo":"168-fondo","coleccion":"santuario y transiciones","ancho":440,"alto":208,"contorno":{"color":"#FBF1D4","grosor":4},"rotulos":[[48,157,344,41,"Sin suerte",32,null,"#7D4829","sin borrar"]]},
+  {"nombre":"jj_御神籤結果吉_us","archivo":"169-fondo","coleccion":"santuario y transiciones","ancho":440,"alto":208,"contorno":{"color":"#FBF1D4","grosor":4},"rotulos":[[48,157,344,41,"Con suerte",32,null,"#7D4829","sin borrar"]]},
+  {"nombre":"jj_御神籤結果大凶_us","archivo":"170-fondo","coleccion":"santuario y transiciones","ancho":440,"alto":208,"contorno":{"color":"#FBF1D4","grosor":4},"rotulos":[[48,157,344,41,"Muy mala suerte",32,null,"#7D4829","sin borrar"]]},
+  {"nombre":"jj_御神籤結果大吉_us","archivo":"171-fondo","coleccion":"santuario y transiciones","ancho":440,"alto":208,"contorno":{"color":"#FBF1D4","grosor":4},"rotulos":[[48,157,344,41,"Mucha suerte",32,null,"#7D4829","sin borrar"]]},
+  {"nombre":"jj_御神籤結果小吉_us","archivo":"172-fondo","coleccion":"santuario y transiciones","ancho":440,"alto":208,"contorno":{"color":"#FBF1D4","grosor":4},"rotulos":[[48,157,344,41,"Un poco de suerte",32,null,"#7D4829","sin borrar"]]},
+  {"nombre":"jj_御神籤結果末吉_us","archivo":"173-fondo","coleccion":"santuario y transiciones","ancho":440,"alto":208,"contorno":{"color":"#FBF1D4","grosor":4},"rotulos":[[48,157,344,41,"Algo de suerte",32,null,"#7D4829","sin borrar"]]},
+  {"nombre":"jj_末_us","archivo":"174-fondo","coleccion":"santuario y transiciones","ancho":404,"alto":406,"contorno":{"color":"#7D2A04","grosor":4},"rotulos":[[45,313,314,59,"Nada",32,null,"#FFAC15","sin borrar"]]},
+  {"nombre":"next01_us","archivo":"175","coleccion":"santuario y transiciones","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[1050,546,230,54,"Siguiente/",39,null,"#FFFFFF"],[1020,616,735,57,"2/ Heaven's Feel · Noche del reverso II",38,null,"#FFFFFF"]]},
+  {"nombre":"next02_us","archivo":"176","coleccion":"santuario y transiciones","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[1050,546,230,54,"Siguiente/",39,null,"#FFFFFF"]]},
+  {"nombre":"next03_us","archivo":"177","coleccion":"santuario y transiciones","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[1050,546,230,54,"Siguiente/",39,null,"#FFFFFF"]]},
+  {"nombre":"next04_us","archivo":"178","coleccion":"santuario y transiciones","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[1050,546,230,54,"Siguiente/",39,null,"#FFFFFF"]]},
+  {"nombre":"next05_us","archivo":"179","coleccion":"santuario y transiciones","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[1050,546,230,54,"Siguiente/",39,null,"#FFFFFF"]]},
+  {"nombre":"next06_us","archivo":"180","coleccion":"santuario y transiciones","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[1050,546,230,54,"Siguiente/",39,null,"#FFFFFF"]]},
+  {"nombre":"next07_us","archivo":"181","coleccion":"santuario y transiciones","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[1050,546,230,54,"Siguiente/",39,null,"#FFFFFF"]]},
+  {"nombre":"next08_us","archivo":"182","coleccion":"santuario y transiciones","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[1050,546,230,54,"Siguiente/",39,null,"#FFFFFF"]]},
+  {"nombre":"とらぶるについて_us","ancho":502,"alto":50,"estilo":"subtitulo","filas":["Diario de viaje de Tiger&Shorts"],"fuente":"Segoe UI Semibold","letra":28,"color":"#B7F54B","borde":"#000000","grosor":5},
+  {"nombre":"最後にタイトル_us","ancho":190,"alto":50,"estilo":"subtitulo","filas":["Por último…"],"fuente":"Segoe UI Semibold","letra":32,"color":"#B7F54B","borde":"#000000","grosor":5},
+  {"nombre":"088_キャスターtext03_us","ancho":614,"alto":84,"estilo":"subtitulo","filas":["«…Por favor, déjame volver a casa.»"],"fuente":"Georgia","letra":48,"color":"#FFFFFF","borde":"#262628","grosor":2},
+  {"nombre":"088_キャスターtext04_us","ancho":1358,"alto":84,"estilo":"subtitulo","filas":["«…Al final, quiero regresar a mi tierra natal.»"],"fuente":"Georgia","letra":48,"color":"#FFFFFF","borde":"#262628","grosor":2},
+  {"nombre":"088_キャスターtext05_us","ancho":378,"alto":84,"estilo":"subtitulo","filas":["…Quiero volver a casa."],"fuente":"Georgia","letra":48,"color":"#FFFFFF","borde":"#262628","grosor":2},
+  {"nombre":"088_キャスターtext06_us","ancho":1144,"alto":84,"estilo":"subtitulo","filas":["…Al final, quiero regresar a mi tierra natal."],"fuente":"Georgia","letra":48,"color":"#FFFFFF","borde":"#262628","grosor":2},
+  {"nombre":"093_イリヤテロップ_us","ancho":1336,"alto":70,"estilo":"subtitulo","filas":["Señorita Illyasviel, recién llegada de Alemania"],"fuente":"Segoe UI","letra":48,"color":"#FFFFFF","borde":"#262628","grosor":2},
+  {"nombre":"093_セイバテロップ_us","ancho":1010,"alto":68,"estilo":"subtitulo","filas":["Señorita Altria, recién llegada de Gran Bretaña"],"fuente":"Segoe UI","letra":48,"color":"#FFFFFF","borde":"#262628","grosor":2},
+  {"nombre":"093_桜テロップ_us","ancho":920,"alto":76,"estilo":"subtitulo","filas":["Señorita Sakura Matou, de Miyama"],"fuente":"Segoe UI","letra":48,"color":"#FFFFFF","borde":"#262628","grosor":2},
+  {"nombre":"097_ルヴィアtext01_us","ancho":626,"alto":54,"estilo":"subtitulo","filas":["※ Este montaje ha sido editado."],"fuente":"Segoe UI","letra":38,"color":"#FFFFFF","borde":"#262628","grosor":2},
+  {"nombre":"100_ミミックtext01_us","ancho":1166,"alto":56,"estilo":"subtitulo","filas":["…La chica encajó en la caja."],"fuente":"Georgia","letra":25,"color":"#FFFFFF","borde":"#262628","grosor":0},
+  {"nombre":"100_ミミックtext02_us","ancho":1220,"alto":56,"estilo":"subtitulo","filas":["…La chica se acomodó abatida en la caja."],"fuente":"Georgia","letra":25,"color":"#FFFFFF","borde":"#262628","grosor":0},
+  {"nombre":"107_バゼtext01_us","ancho":1076,"alto":86,"estilo":"subtitulo","filas":["Me pregunto cuánto tiempo llevo agachada."],"fuente":"Georgia","letra":48,"color":"#FFFFFF","borde":"#262628","grosor":2},
+  {"nombre":"107_バゼtext02_us","ancho":1076,"alto":86,"estilo":"subtitulo","filas":["Me pregunto cuánto tiempo llevo agachada."],"fuente":"Georgia","letra":48,"color":"#FFFFFF","borde":"#262628","grosor":2,"invertido_de":"107_バゼtext01_us"},
+  {"nombre":"107_バゼtext03_us","ancho":844,"alto":120,"estilo":"subtitulo","filas":["Terriblemente lejos y profundo.","Un paraíso radiante sin salida, como una cuna."],"fuente":"Georgia","letra":43,"color":"#FFFFFF","borde":"#262628","grosor":2},
+  {"nombre":"107_バゼtext04_us","ancho":844,"alto":120,"estilo":"subtitulo","filas":["Terriblemente lejos y profundo.","Un paraíso radiante sin salida, como una cuna."],"fuente":"Georgia","letra":43,"color":"#FFFFFF","borde":"#262628","grosor":2,"invertido_de":"107_バゼtext03_us"},
+  {"nombre":"118_ゴバッチネンa_us","ancho":2040,"alto":60,"estilo":"subtitulo","filas":["…Ha llegado la hora."],"fuente":"Georgia","letra":43,"color":"#FCF0C3","borde":"#262628","grosor":1},
+  {"nombre":"118_ゴバッチネンb_us","ancho":2040,"alto":60,"estilo":"subtitulo","filas":["Que empiece la guerra entre reyes por conquistar la Tierra…"],"fuente":"Georgia","letra":43,"color":"#FCF0C3","borde":"#262628","grosor":1},
+  {"nombre":"118_ゴバッチネンc_us","ancho":2040,"alto":60,"estilo":"subtitulo","filas":["Eres el más fuerte, héroe elegido, Gobatchinen…"],"fuente":"Georgia","letra":43,"color":"#FCF0C3","borde":"#262628","grosor":1},
+  {"nombre":"118_ゴバッチネンd_us","ancho":2040,"alto":60,"estilo":"subtitulo","filas":["Llegaste a la guarida del dragón de fuego Papaya, que planea derrocar el reino…"],"fuente":"Georgia","letra":43,"color":"#FCF0C3","borde":"#262628","grosor":1},
+  {"nombre":"118_ゴバッチネンe_us","ancho":1700,"alto":60,"estilo":"subtitulo","filas":["Pero la Maldición de la Secuela reinició tu nivel y borró todo tu equipo."],"fuente":"Georgia","letra":43,"color":"#FCF0C3","borde":"#262628","grosor":1},
+  {"nombre":"118_ゴバッチネンf_us","ancho":1700,"alto":60,"estilo":"subtitulo","filas":["Aun así, el destino no espera a nadie."],"fuente":"Georgia","letra":43,"color":"#FCF0C3","borde":"#262628","grosor":1},
+  {"nombre":"118_ゴバッチネンg_us","ancho":1700,"alto":60,"estilo":"subtitulo","filas":["Mientras te consume el dolor,"],"fuente":"Georgia","letra":43,"color":"#FCF0C3","borde":"#262628","grosor":1},
+  {"nombre":"118_ゴバッチネンh_us","ancho":1700,"alto":72,"estilo":"subtitulo","filas":["Aparece el señor goblin Peyung III, aunque ya lo derrotaste."],"fuente":"Georgia","letra":48,"color":"#FCF0C3","borde":"#262628","grosor":1},
+  {"nombre":"118_ゴバッチネンi_us","ancho":1700,"alto":64,"estilo":"subtitulo","filas":["Si quieres luchar, ve al 14. Si quieres volver, ve al 1A."],"fuente":"Georgia","letra":46,"color":"#FCF0C3","borde":"#262628","grosor":1},
+  {"nombre":"121_んん_us","ancho":1282,"alto":402,"estilo":"subtitulo","filas":["¿Mmm?"],"fuente":"Segoe UI Semibold","letra":258,"color":"#FFFFFF","borde":"#000000","grosor":10},
+  {"nombre":"136_冒頭05text01_us","ancho":844,"alto":72,"estilo":"subtitulo","filas":["Es un caldero mágico que concede deseos."],"fuente":"Georgia","letra":48,"color":"#FFFFFF","borde":"#262628","grosor":2},
+  {"nombre":"143_カレン06text01_us","ancho":986,"alto":64,"estilo":"subtitulo","filas":["El cielo es alto. La tierra es vasta. Canta a la vida."],"fuente":"Georgia","letra":46,"color":"#FFFFFF","borde":"#8A8B72","grosor":2},
+  {"nombre":"143_カレン06text02_us","ancho":508,"alto":64,"estilo":"subtitulo","filas":["Una oda jubilosa y resonante,"],"fuente":"Georgia","letra":46,"color":"#FFFFFF","borde":"#8A8B72","grosor":2},
+  {"nombre":"143_カレン06text03_us","ancho":558,"alto":62,"estilo":"subtitulo","filas":["y una melodía de oración y amor."],"fuente":"Georgia","letra":44,"color":"#FFFFFF","borde":"#8A8B72","grosor":2},
+  {"nombre":"143_カレン06text04_us","ancho":700,"alto":62,"estilo":"subtitulo","filas":["El mundo rebosa de belleza."],"fuente":"Georgia","letra":44,"color":"#FFFFFF","borde":"#8A8B72","grosor":2},
+  {"nombre":"143_カレン06text05_us","ancho":698,"alto":62,"estilo":"subtitulo","filas":["Los seres humanos rebosan belleza."],"fuente":"Georgia","letra":44,"color":"#FFFFFF","borde":"#8A8B72","grosor":2},
+  {"nombre":"143_カレン06text06_us","ancho":814,"alto":62,"estilo":"subtitulo","filas":["…Me parecieron hermosos…"],"fuente":"Georgia","letra":44,"color":"#FFFFFF","borde":"#8A8B72","grosor":2},
+  {"nombre":"143_天杯text01_us","ancho":1024,"alto":60,"estilo":"subtitulo","filas":["…ASÍ eS, REGReSA, REgRESA, REGRESA…"],"fuente":"Georgia","letra":43,"color":"#D90000","borde":"#262628","grosor":0},
+  {"nombre":"143_天杯text02_us","ancho":1024,"alto":58,"estilo":"subtitulo","filas":["…MáS, MáS, máS, Más…"],"fuente":"Georgia","letra":41,"color":"#D90000","borde":"#262628","grosor":0},
+  {"nombre":"143_天杯text03_us","ancho":928,"alto":62,"estilo":"subtitulo","filas":["…VeTe, NO Te VAYAS, QuéDATE…"],"fuente":"Georgia","letra":44,"color":"#D90000","borde":"#262628","grosor":0},
+  {"nombre":"143_天杯text04_us","ancho":1052,"alto":60,"estilo":"subtitulo","filas":["…nO No NO nO…!"],"fuente":"Georgia","letra":43,"color":"#D90000","borde":"#262628","grosor":0},
+  {"nombre":"143_天杯text05_us","ancho":880,"alto":62,"estilo":"subtitulo","filas":["…QuéDATE AQUÍ, paRA SIEMPRE"],"fuente":"Georgia","letra":44,"color":"#D90000","borde":"#262628","grosor":0},
+  {"nombre":"143_天杯text06_us","ancho":784,"alto":60,"estilo":"subtitulo","filas":["……Qué MEnTIRa TAn TERrIbLE"],"fuente":"Georgia","letra":43,"color":"#D90000","borde":"#262628","grosor":0},
+  {"nombre":"147_バゼtext01_us","ancho":850,"alto":50,"estilo":"subtitulo","filas":["…Estuvo al borde de la muerte durante mucho tiempo."],"fuente":"Georgia","letra":36,"color":"#161009","borde":"#262628","grosor":0},
+  {"compresion_sin_perdida":true,"nombre":"36凛の魔術講座_us","archivo":"129","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[383,97,156,57,"Día 1",37,"#010101","#FFFFFF"],[731,97,156,57,"Día 2",37,"#010101","#FFFFFF"],[1079,97,156,57,"Día 3",37,"#010101","#FFFFFF"],[1427,97,156,57,"Día 4",37,"#010101","#FFFFFF"],[1775,97,156,57,"Día 5",37,"#010101","#FFFFFF"]]},
+  {"compresion_sin_perdida":true,"nombre":"36凛の魔術講座b_us","archivo":"130","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[383,97,156,57,"Día 1",37,"#010101","#FFFFFF"],[731,97,156,57,"Día 2",37,"#010101","#FFFFFF"],[1079,97,156,57,"Día 3",37,"#010101","#FFFFFF"],[1427,97,156,57,"Día 4",37,"#010101","#FFFFFF"],[1775,97,156,57,"Día 5",37,"#010101","#FFFFFF"],[966,457,115,41,"Sabe",25,"#010101","#FFFFFF"]]},
+  {"compresion_sin_perdida":true,"nombre":"36凛の魔術講座c_us","archivo":"131","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[383,97,156,57,"Día 1",37,"#010101","#FFFFFF"],[731,97,156,57,"Día 2",37,"#010101","#FFFFFF"],[1079,97,156,57,"Día 3",37,"#010101","#FFFFFF"],[1427,97,156,57,"Día 4",37,"#010101","#FFFFFF"],[1775,97,156,57,"Día 5",37,"#010101","#FFFFFF"],[966,457,115,41,"Sabe",25,"#010101","#FFFFFF"],[1158,288,145,51,"Muerte",37,"#010101","#F90000"]]},
+  {"compresion_sin_perdida":true,"nombre":"36凛の魔術講座d_us","archivo":"132","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[383,97,156,57,"Día 1",37,"#010101","#FFFFFF"],[731,97,156,57,"Día 2",37,"#010101","#FFFFFF"],[1079,97,156,57,"Día 3",37,"#010101","#FFFFFF"],[1427,97,156,57,"Día 4",37,"#010101","#FFFFFF"],[1775,97,156,57,"Día 5",37,"#010101","#FFFFFF"],[1158,288,145,51,"Muerte",37,"#FCFCFC","#000000"],[482,960,1080,90,"Paralelización de todas las experiencias",54,"#FCFCFC","#000000"]]},
+  {"compresion_sin_perdida":true,"nombre":"36凛の魔術講座e_us","archivo":"133","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[500,67,1040,81,"Holy Grail War recreada",64,"#010101","#EC0606"],[1790,99,123,55,"Día 5",37,"#010101","#FFFFFF"],[1158,288,145,51,"Muerte",37,"#FF0202","#000000"],[482,960,1080,90,"Paralelización de todas las experiencias",54,"#BC0000","#000000"]]},
+  {"compresion_sin_perdida":true,"nombre":"@voice_01(object)_us","archivo":"134","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[100,539,1840,126,"«…AhORa, LlEgÓ La hOrA PROmeTiDa…»",39,null,"#C00000"]]},
+  {"compresion_sin_perdida":true,"nombre":"@voice_02(object)_us","archivo":"135","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[100,539,1840,126,"«…oDiO. ODIO oDIo OdIo…»",39,null,"#C00000"]]},
+  {"compresion_sin_perdida":true,"nombre":"@voice_03(object)_us","archivo":"136","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[100,539,1840,126,"«…TE EnCoNTRÉ. EsTa nOcHe, aHOra MIsmO…»",39,null,"#C00000"]]},
+  {"compresion_sin_perdida":true,"nombre":"@voice_04(object)_us","archivo":"137","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[100,539,1840,126,"…QuIErO ODIaR aÚN MÁs a eSaS sOMbRAs…",39,null,"#C00000"]]},
+  {"compresion_sin_perdida":true,"nombre":"@voice_05(object)_us","archivo":"138","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[100,539,1840,126,"«nO PeRDoNeS. no pErDoNeS. NO peRDoNEs. nO pERdOnEs».",39,null,"#C00000"]]},
+  {"compresion_sin_perdida":true,"nombre":"@voice_06(object)_us","archivo":"139","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[100,539,1840,126,"«…Pierde. Pierde. ¡tÚ TAmBiÉn pIeRdEs!»",39,null,"#C00000"]]},
+  {"compresion_sin_perdida":true,"nombre":"@voice_07(object)_us","archivo":"140","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[100,539,1840,126,"«¡aHOra… Mata, mata, mata, MATA…!»",39,null,"#C00000"]]},
+  {"compresion_sin_perdida":true,"nombre":"@voice_08(object)_us","archivo":"141","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[100,539,1840,126,"«…Odio, odio, ¡¿A QuiÉn OdIO…?!»",39,null,"#C00000"]]},
+  {"compresion_sin_perdida":true,"nombre":"冒頭導入部分_us","archivo":"029","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[506,522,1028,67,"Se toma un fragmento de la mitad.",50,"#FCFCFC","#000000"],[506,589,1028,67,"Aquí comienza una historia.",50,"#FCFCFC","#000000"]]},
+  {"nombre":"凛メモ字幕_us","archivo":"030","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Segoe UI","rotulos":[[459,988,1122,122," ",36,"#020202","#FFFFFF"],[467,997,1105,45,"Después de clases. Detrás del campo, en la arboleda. No me enfadé por lo de",34,null,"#FFFFFF",true],[474,1039,721,48,"esta mañana, así que ven. Si no vienes,",34,null,"#FFFFFF",true],[1159,1039,143,48,"te mato",34,null,"#FFFFFF",true,true],[1300,1039,267,48,"me iré a casa.",34,null,"#FFFFFF",true]]},
+  {"nombre":"exit_end_us","archivo":"155","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[1219,570,166,70,"SALIR.",41,"#030303","#FFFFFF"],[1472,570,251,70,"…reiniciar.",41,"#030303","#FFFFFF"]]},
+  {"nombre":"怨嗟02_us","ancho":2040,"alto":1200,"estilo":"efecto de texto","fuente":"Georgia","compresion_sin_perdida":true,"cursiva":true,"rotulos":[[469,158,191,80,"Muere",66,null,"#9C0603"],[1356,535,191,80,"Muere",66,null,"#9C0603"],[641,821,191,80,"Muere",66,null,"#9C0603"]]},
+  {"nombre":"怨嗟03_us","ancho":2040,"alto":1200,"estilo":"efecto de texto","fuente":"Georgia","compresion_sin_perdida":true,"cursiva":true,"rotulos":[[470,158,191,80,"Muere",66,null,"#9C0603"],[1076,247,191,80,"Muere",66,null,"#9C0603"],[1356,535,191,80,"Muere",66,null,"#9C0603"],[831,595,191,80,"Muere",66,null,"#9C0603"],[640,822,191,80,"Muere",66,null,"#9C0603"]]},
+  {"nombre":"怨嗟04_us","ancho":2040,"alto":1200,"estilo":"efecto de texto","fuente":"Georgia","compresion_sin_perdida":true,"cursiva":true,"rotulos":[[472,157,191,80,"Muere",66,null,"#9C0603"],[1076,248,191,80,"Muere",66,null,"#9C0603"],[696,442,191,80,"Muere",66,null,"#9C0603"],[1357,536,191,80,"Muere",66,null,"#9C0603"],[831,595,191,80,"Muere",66,null,"#9C0603"],[640,822,191,80,"Muere",66,null,"#9C0603"],[1317,953,191,80,"Muere",66,null,"#9C0603"]]},
+  {"nombre":"怨嗟05_us","ancho":2040,"alto":1200,"estilo":"efecto de texto","fuente":"Georgia","compresion_sin_perdida":true,"cursiva":true,"rotulos":[[1340,130,191,80,"Muere",66,null,"#9C0603"],[470,158,191,80,"Muere",66,null,"#9C0603"],[1076,248,191,80,"Muere",66,null,"#9C0603"],[696,442,191,80,"Muere",66,null,"#9C0603"],[1356,536,191,80,"Muere",66,null,"#9C0603"],[831,595,191,80,"Muere",66,null,"#9C0603"],[1043,773,191,80,"Muere",66,null,"#9C0603"],[640,821,191,80,"Muere",66,null,"#9C0603"],[1317,953,191,80,"Muere",66,null,"#9C0603"]]},
+  {"nombre":"怨嗟07_us","ancho":2040,"alto":1200,"estilo":"efecto de texto","fuente":"Georgia","compresion_sin_perdida":true,"cursiva":true,"rotulos":[[813,0,172,54,"Muere",37,null,"#9C0603"],[958,0,172,55,"Muere",38,null,"#9C0603"],[555,30,191,80,"Muere",50,null,"#9C0603"],[1205,50,191,80,"Muere",50,null,"#9C0603"],[1628,55,191,80,"Muere",50,null,"#9C0603"],[141,98,172,145,"Muere",50,null,"#9C0603"],[680,109,191,80,"Muere",50,null,"#9C0603"],[1103,113,191,80,"Muere",50,null,"#9C0603"],[326,115,172,70,"Muere",49,null,"#9C0603"],[1356,154,191,80,"Muere",50,null,"#9C0603"],[286,174,172,70,"Muere",49,null,"#9C0603"],[487,181,191,80,"Muere",50,null,"#9C0603"],[930,203,172,70,"Muere",49,null,"#9C0603"],[1766,224,191,80,"Muere",50,null,"#9C0603"],[733,186,172,142,"Muere",50,null,"#9C0603"],[878,259,172,70,"Muere",49,null,"#9C0603"],[1093,271,191,80,"Muere",50,null,"#9C0603"],[80,291,172,70,"Muere",49,null,"#9C0603"],[1315,291,172,129,"Muere",50,null,"#9C0603"],[489,336,191,80,"Muere",50,null,"#9C0603"],[913,340,191,80,"Muere",50,null,"#9C0603"],[252,353,191,80,"Muere",50,null,"#9C0603"],[1441,408,284,143,"Muere",50,null,"#9C0603"],[856,442,194,80,"Muere",50,null,"#9C0603"],[420,444,191,80,"Muere",50,null,"#9C0603"],[0,468,168,86,"Muere",50,null,"#9C0603"],[1734,468,172,90,"Muere",50,null,"#9C0603"],[1796,468,172,70,"Muere",49,null,"#9C0603"],[1065,475,191,80,"Muere",50,null,"#9C0603"],[76,485,172,118,"Muere",50,null,"#9C0603"],[664,466,191,123,"Muere",50,null,"#9C0603"],[1291,509,172,86,"Muere",50,null,"#9C0603"],[1362,526,172,159,"Muere",50,null,"#9C0603"],[221,534,172,70,"Muere",49,null,"#9C0603"],[539,534,172,86,"Muere",50,null,"#9C0603"],[1518,577,172,70,"Muere",49,null,"#9C0603"],[1711,583,172,125,"Muere",50,null,"#9C0603"],[1268,598,172,86,"Muere",50,null,"#9C0603"],[1868,600,172,70,"Muere",49,null,"#9C0603"],[847,619,191,80,"Muere",50,null,"#9C0603"],[1617,621,172,86,"Muere",50,null,"#9C0603"],[476,637,191,80,"Muere",50,null,"#9C0603"],[1092,680,172,141,"Muere",50,null,"#9C0603"],[341,685,172,70,"Muere",49,null,"#9C0603"],[724,694,191,80,"Muere",50,null,"#9C0603"],[1231,697,172,120,"Muere",50,null,"#9C0603"],[144,668,191,119,"Muere",50,null,"#9C0603"],[1933,746,107,86,"Muere",50,null,"#9C0603"],[1282,747,172,70,"Muere",49,null,"#9C0603"],[1400,752,191,80,"Muere",50,null,"#9C0603"],[348,761,191,80,"Muere",50,null,"#9C0603"],[612,790,191,80,"Muere",50,null,"#9C0603"],[888,793,172,86,"Muere",50,null,"#9C0603"],[1033,797,172,86,"Muere",50,null,"#9C0603"],[1206,814,172,70,"Muere",49,null,"#9C0603"],[0,819,187,80,"Muere",50,null,"#9C0603"],[1644,848,172,127,"Muere",50,null,"#9C0603"],[381,862,191,80,"Muere",50,null,"#9C0603"],[801,862,172,70,"Muere",49,null,"#9C0603"],[1806,865,172,70,"Muere",49,null,"#9C0603"],[1550,888,172,86,"Muere",50,null,"#9C0603"],[901,907,172,86,"Muere",50,null,"#9C0603"],[1024,924,172,108,"Muere",50,null,"#9C0603"],[204,927,191,80,"Muere",50,null,"#9C0603"],[1169,963,172,70,"Muere",49,null,"#9C0603"],[1333,977,191,80,"Muere",50,null,"#9C0603"],[1768,998,191,80,"Muere",50,null,"#9C0603"],[809,1015,191,80,"Muere",50,null,"#9C0603"],[420,1017,191,80,"Muere",50,null,"#9C0603"],[1625,1037,172,86,"Muere",50,null,"#9C0603"],[1075,1046,191,80,"Muere",50,null,"#9C0603"],[128,1068,191,80,"Muere",50,null,"#9C0603"],[536,1128,191,72,"Muere",50,null,"#9C0603"],[1271,1158,172,42,"Muere",28,null,"#9C0603"]]},
+  {"nombre":"17死の呪詛(呪)_us","ancho":2040,"alto":1200,"estilo":"efecto de texto","fuente":"Georgia","compresion_sin_perdida":true,"fondo":"#000000","cursiva":true,"rotulos":[[900,531,208,93,"Muere",75,null,"#970800"]]},
+  {"nombre":"17死の呪詛・全画面c_us","ancho":2040,"alto":1200,"estilo":"efecto de texto","fuente":"Georgia","compresion_sin_perdida":true,"fondo":"#000000","cursiva":false,"rotulos":[[1035,58,180,93,"Muere",75,null,"#FFFFFF"],[1342,149,180,93,"Muere",75,null,"#FFFFFF"],[172,158,180,93,"Muere",75,null,"#FFFFFF"],[565,236,180,93,"Muere",75,null,"#FFFFFF"],[1500,326,180,93,"Muere",75,null,"#FFFFFF"],[408,508,180,93,"Muere",75,null,"#FFFFFF"],[1186,508,180,93,"Muere",75,null,"#FFFFFF"],[1714,514,180,93,"Muere",75,null,"#FFFFFF"],[870,598,180,93,"Muere",75,null,"#FFFFFF"],[1186,601,180,93,"Muere",75,null,"#FFFFFF"],[174,633,180,93,"Muere",75,null,"#FFFFFF"],[1189,860,180,93,"Muere",75,null,"#FFFFFF"],[564,865,180,93,"Muere",75,null,"#FFFFFF"],[1499,868,180,93,"Muere",75,null,"#FFFFFF"],[409,955,180,93,"Muere",75,null,"#FFFFFF"]]},
+  {"nombre":"078_殺01_us","ancho":2040,"alto":1200,"estilo":"efecto de texto","fuente":"Georgia","compresion_sin_perdida":true,"fondo":"#510700","rotulos":[[0,0,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,52,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,104,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,156,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,208,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,260,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,312,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,364,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,416,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,468,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,520,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,572,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,624,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,676,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,728,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,780,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,832,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,884,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,936,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,988,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,1040,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,1092,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"],[0,1144,2040,52,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",25,null,"#590D0A"]]},
+  {"nombre":"078_殺02_us","ancho":2040,"alto":1200,"estilo":"efecto de texto","fuente":"Georgia","compresion_sin_perdida":true,"fondo":"#5F0800","rotulos":[[0,0,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,66,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,132,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,198,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,264,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,330,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,396,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,462,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,528,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,594,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,660,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,726,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,792,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,858,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,924,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,990,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,1056,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"],[0,1122,2040,66,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",30,null,"#841608"]]},
+  {"nombre":"078_殺03_us","ancho":2040,"alto":1200,"estilo":"efecto de texto","fuente":"Georgia","compresion_sin_perdida":true,"fondo":"#4A0300","rotulos":[[0,0,2040,100,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",42,null,"#A51208"],[0,100,2040,100,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",42,null,"#A51208"],[0,200,2040,100,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",42,null,"#A51208"],[0,300,2040,100,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",42,null,"#A51208"],[0,400,2040,100,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",42,null,"#A51208"],[0,500,2040,100,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",42,null,"#A51208"],[0,600,2040,100,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",42,null,"#A51208"],[0,700,2040,100,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",42,null,"#A51208"],[0,800,2040,100,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",42,null,"#A51208"],[0,900,2040,100,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",42,null,"#A51208"],[0,1000,2040,100,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",42,null,"#A51208"],[0,1100,2040,100,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",42,null,"#A51208"]]},
+  {"nombre":"078_殺04_us","ancho":2040,"alto":1200,"estilo":"efecto de texto","fuente":"Georgia","compresion_sin_perdida":true,"fondo":"#4A0300","rotulos":[[0,0,2040,171,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",70,null,"#EE1A0C"],[0,171,2040,171,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",70,null,"#EE1A0C"],[0,342,2040,171,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",70,null,"#EE1A0C"],[0,513,2040,171,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",70,null,"#EE1A0C"],[0,684,2040,171,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",70,null,"#EE1A0C"],[0,855,2040,171,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",70,null,"#EE1A0C"],[0,1026,2040,171,"Te mataré. Te mataré. Te mataré. Te mataré. Te mataré. Te mataré.",70,null,"#EE1A0C"]]},
+  {"nombre":"17死の呪詛・全画面d(呪)_us","ancho":2040,"alto":1200,"estilo":"efecto de texto","fuente":"Georgia","compresion_sin_perdida":true,"fondo":"#000000","rotulos":[[0,0,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"],[0,85,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"],[0,170,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"],[0,255,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"],[0,340,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"],[0,425,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"],[0,510,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"],[0,595,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"],[0,680,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"],[0,765,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"],[0,850,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"],[0,935,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"],[0,1020,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"],[0,1105,2040,85,"Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere Muere",55,null,"#E90006"]]},
+  {"nombre":"ジャプニカ暗殺帳(士郎版)_us","archivo":"013","coleccion":"escenas","ancho":810,"alto":1116,"fuente":"Segoe UI","rotulos":[[294,200,365,59,"Manual de asesinato",31,"#17272A","#FFFFFF"],[316,832,292,55,"Repaso / Venganza",30,"#342527","#FFFFFF"]]},
+  {"nombre":"ジャプニカ暗殺帳(慎二版)_us","archivo":"014","coleccion":"escenas","ancho":810,"alto":1116,"fuente":"Segoe UI","rotulos":[[294,200,365,59,"Manual de asesinato",31,"#17272A","#FFFFFF"],[316,832,292,55,"Repaso / Venganza",30,"#342527","#FFFFFF"]]},
+  {"nombre":"氷室恋愛探偵01_us","archivo":"046","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Segoe UI","rotulos":[[577,317,540,57,"Himuro, detective del amor",34,"#444831","#FFFFFF"],[700,916,284,66,"~Acto primero~",34,"#444831","#FFFFFF"]]},
+  {"nombre":"氷室恋愛探偵02_us","archivo":"048","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Segoe UI","rotulos":[[577,317,540,57,"Himuro, detective del amor",34,"#394F60","#FFFFFF"],[700,916,284,66,"~Acto segundo~",34,"#394F60","#FFFFFF"]]},
+  {"nombre":"氷室恋愛探偵03_us","archivo":"050","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Segoe UI","rotulos":[[577,317,540,57,"Himuro, detective del amor",34,"#67323E","#FFFFFF"],[700,916,284,66,"~Acto final~",34,"#67323E","#FFFFFF"]]},
+  {"nombre":"氷室恋愛探偵01end_us","archivo":"047","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Segoe UI","rotulos":[[1303,713,457,43,"Himuro, detective del amor",33,"#000000","#FFFFFF"],[1404,755,247,46,"Continuará",33,"#000000","#FFFFFF"]]},
+  {"nombre":"氷室恋愛探偵02end_us","archivo":"049","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Segoe UI","rotulos":[[1303,713,457,43,"Himuro, detective del amor",33,"#000000","#FFFFFF"],[1404,755,247,46,"Continuará",33,"#000000","#FFFFFF"]]},
+  {"nombre":"氷室恋愛探偵03end_us","archivo":"051","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Segoe UI","rotulos":[[776,475,493,54,"Himuro, detective del amor",33,"#000000","#FFFFFF"],[930,906,180,65,"Final",34,"#000000","#FFFFFF"]]},
+  {"nombre":"016_中華まん幟_us","archivo":"062","coleccion":"escenas","ancho":480,"alto":1196,"fuente":"Segoe UI","rotulos":[[2,1008,258,151,"Este año toca\ncomer bollos\nchinos de carne",26,"#462725","#FFFFFF"]]},
+  {"nombre":"FD_夜杯タイトル01_us","archivo":"142","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[1123,573,486,51,"1/ Heaven's Feel · Noche del reverso I",28,"#18294E","#FFFFFF"]]},
+  {"nombre":"FD_夜杯タイトル02_us","archivo":"143","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[1123,573,486,51,"2/ Heaven's Feel · Noche del reverso II",28,"#463F56","#FFFFFF"]]},
+  {"nombre":"bad_end_us","archivo":"154-limpio","coleccion":"escenas","ancho":2040,"alto":1200,"fuente":"Georgia","rotulos":[[1133,578,266,63,"FINAL MALO.",42,null,"#F82626",true],[1487,581,239,59,"…reiniciar.",39,null,"#F82626",true],[1282,643,376,42,"Fin de «Heaven's Feel 5».",31,null,"#FFFFFF",true],[1362,685,370,41,"Salir de «Heaven's Feel 5».",30,null,"#FFFFFF",true]]}
+]

@@ -1,0 +1,469 @@
+{
+  "sha256_origen": "98af27b087ae12e42d436bfe7fac4c34f54887d5df7c42f705ebd92dade864d7",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/73so2eondt6dqdi0kr848aeppi.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "38266",
+      "original": "...I had promised Rider that I would go somewhere with her.[lr]",
+      "traduccion": "...Le prometí a Rider que saldría con ella.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "38267",
+      "original": "The plan itself is to go buy clothes with Sakura, so I bet Rider won't like it.",
+      "traduccion": "El plan es ir a comprar ropa con Sakura, así que seguro que a Rider no le hará gracia."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "38268",
+      "original": "\"Rider, can I come in?\"[lr]",
+      "traduccion": "\"Rider, ¿puedo pasar?\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "38269",
+      "original": "\"Is it Shirou? Come in.\"[lr]",
+      "traduccion": "\"¿Eres tú, Shirou? Pasa\".[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "38270",
+      "original": "I listen to her usual cool reply and open the door.[lr]",
+      "traduccion": "Oigo su respuesta tranquila de siempre y abro la puerta.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "38271",
+      "original": "Rider is just resting in her room. It doesn't seem like she's doing anything in particular.[lr]",
+      "traduccion": "Rider descansa en su cuarto. No parece estar haciendo nada en particular.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "38272",
+      "original": "\"I'm glad. Rider, are you free today?\"",
+      "traduccion": "\"Qué bien. Rider, ¿estás libre hoy?\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "38273",
+      "original": "\"That is a difficult question. There is nothing in particular that I need to do, but...\"[lr]",
+      "traduccion": "\"Es una pregunta difícil. No tengo nada en particular que hacer, pero...\".[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "38274",
+      "original": "It must be her usual reading spree. Now's the perfect time to casually invite her out.",
+      "traduccion": "Debe de estar entregada a su lectura de siempre. Es el momento perfecto para invitarla a salir como si nada."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "38275",
+      "original": "\"Then, do you wanna go shopping with Sakura? Well, I'm gonna go too.\"[lr]",
+      "traduccion": "\"Entonces, ¿quieres ir de compras con Sakura? Bueno, yo también voy\".[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "38276",
+      "original": "\"...[wait canskip=false time=300][say storage=ctyex04_rad_0020 name=ライダー][chgfg time=200 storage=ライダー私服04a(中) textoff=0]You mean me too?\"",
+      "traduccion": "\"...[wait canskip=false time=300][say storage=ctyex04_rad_0020 name=ライダー][chgfg time=200 storage=ライダー私服04a(中) textoff=0]¿Te refieres también a mí?\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "38277",
+      "original": "She responds dubiously.[lr]",
+      "traduccion": "Responde con recelo.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "38278",
+      "original": "Well, fair, we don't all usually go out shopping together.",
+      "traduccion": "Con razón. No solemos ir todos juntos de compras."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "38279",
+      "original": "\"Yeah. You know, we planned a lot of things the other day.\"[lr]",
+      "traduccion": "\"Sí. Ya sabes, el otro día hicimos un montón de planes\".[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "38280",
+      "original": "\"Hm... Understood. Then it is up to Sakura's schedule. I'll go check with her. Can you go ahead and wait at the door?\"",
+      "traduccion": "\"Mmm... Entiendo. Entonces depende de los planes de Sakura. Voy a preguntarle. ¿Puedes esperarnos en la entrada?\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "38281",
+      "original": "Now more in her Servant mode, Rider gets up to go find her Master.[lr]",
+      "traduccion": "Rider se pone de pie para ir en busca de su Master, más en su papel de Servant.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "38282",
+      "original": "I do suppose women often have a lot to do to get ready, so I'll just go wait as suggested.",
+      "traduccion": "Supongo que las mujeres suelen tener mucho que preparar para salir, así que haré como me dice y voy a esperar."
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "38283",
+      "original": "Rider doesn't seem like her usual self.[lr]",
+      "traduccion": "Rider no parece la de siempre.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "38284",
+      "original": "I wonder if it's because she's skeptical about it after all... She didn't seem up to it until the very end.[lr]",
+      "traduccion": "Me pregunto si, después de todo, es porque no está muy convencida... Hasta el último momento parecía que no tenía ganas.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "38285",
+      "original": "Maybe I'm asking too much of her if she doesn't feel up to it.",
+      "traduccion": "Quizá le pido demasiado si no le apetece."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "38286",
+      "original": "...But, with Rider and Sakura, huh?[lr]",
+      "traduccion": "...Pero, con Rider y Sakura, ¿eh?[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "38287",
+      "original": "I wonder how it would look from an outsider's perspective.[lr]",
+      "traduccion": "Me pregunto qué impresión daríamos a alguien que nos viera desde fuera.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "38288",
+      "original": "Me, Sakura, and our guardian, Rider... I feel like that's the most appropriate... Well, hmm, what if...[seloop time=2500 storage=se046.wav]Sakura and Rider are friends, and I'm Sakura's older brother?",
+      "traduccion": "Sakura, yo y nuestra tutora Rider... Creo que es lo que más encaja... Bueno, a ver, ¿y si...[seloop time=2500 storage=se046.wav]Sakura y Rider son amigas y yo soy el hermano mayor de Sakura?"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "38289",
+      "original": "[seloop time=1000 storage=se317.wav]...Sakura is taking a while to get ready.[lr]",
+      "traduccion": "[seloop time=1000 storage=se317.wav]...Sakura está tardando en prepararse.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "38290",
+      "original": "[wait canskip=false time=1500][sestop time=400 nowait=true]The phone rang in the living room, but someone had gotten it before I could get up.",
+      "traduccion": "[wait canskip=false time=1500][sestop time=400 nowait=true]Sonó el teléfono en la sala, pero alguien contestó antes de que pudiera levantarme."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "38291",
+      "original": "\"...We should've just met up in Shinto.\"[lr]",
+      "traduccion": "\"...Debimos quedar directamente en Shinto\".[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "38292",
+      "original": "I take a seat by the entrance, and as I check the advertising leaflets from the morning newspaper that have fallen on the floor, I remember...",
+      "traduccion": "Me siento junto a la entrada y, mientras reviso los folletos del periódico de la mañana que cayeron al suelo, me acuerdo de..."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "38294",
+      "original": "Rider is standing right behind me.[lr]",
+      "traduccion": "Rider está justo detrás de mí.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "38295",
+      "original": "I jump back in surprise.",
+      "traduccion": "Doy un salto hacia atrás del susto."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "38296",
+      "original": "\"W-what happened, Rider?[lr]",
+      "traduccion": "\"¿Q-qué pasó, Rider?[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "38297",
+      "original": "Did you see some advertisement that caught your attention?\"[lr]",
+      "traduccion": "¿Viste algún anuncio que te llamara la atención?\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "38298",
+      "original": "\"...Um, this is hard to say, but Shirou...\"[lr]",
+      "traduccion": "\"...Eh, me cuesta decirlo, pero, Shirou...\".[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "38299",
+      "original": "She seems hesitant.[lr]",
+      "traduccion": "Parece dudar.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "38300",
+      "original": "I wonder if there was some kind of problem[line len=2]",
+      "traduccion": "Me pregunto si habrá surgido algún problema[line len=2]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "38301",
+      "original": "\"I'm sorry, Senpai!\"[lr]",
+      "traduccion": "\"¡Perdón, Senpai!\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "38302",
+      "original": "[movefg opacity=255 time=300 pos=r accel=-2 storage=桜制服05f(中) textoff=0][movefg opacity=0 left=562 top=132 time=300 accel=-2 storage=桜制服05f(遠) textoff=0]A flustered Sakura comes downstairs in her uniform.[sestop time=400 nowait=true][lr]",
+      "traduccion": "[movefg opacity=255 time=300 pos=r accel=-2 storage=桜制服05f(中) textoff=0][movefg opacity=0 left=562 top=132 time=300 accel=-2 storage=桜制服05f(遠) textoff=0]Sakura baja las escaleras con el uniforme puesto, muy agitada.[sestop time=400 nowait=true][lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "38303",
+      "original": "Hmm, I wonder if she's going to Shinto in her uniform. Well, it's not that strange, I think to myself as Sakura hurriedly goes for her shoes...[wm canskip=0][wm canskip=0]",
+      "traduccion": "Mmm, ¿irá a Shinto en uniforme? Bueno, tampoco es tan raro, pienso mientras Sakura va deprisa por sus zapatos...[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "38304",
+      "original": "\"Sakura, here is a shoehorn.\"[lr]",
+      "traduccion": "\"Sakura, aquí tienes un calzador\".[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "38305",
+      "original": "\"Thanks, Rider. Oh, sorry Senpai, something came up with the kyudo club, and I have to go to school right away... So[line len=2]\"[lr]",
+      "traduccion": "\"Gracias, Rider. Ah, perdón, Senpai. Surgió algo en el club de kyudo y tengo que ir a la escuela ahora mismo... Así que[line len=2]\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "38306",
+      "original": "\"Sakura cannot go shopping with us.\"",
+      "traduccion": "\"Sakura no puede ir de compras con nosotros\"."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "38307",
+      "original": "As Rider adds, Sakura uses that time to jump out the door. As she does so, she looks back over her shoulder one more time[line len=2]",
+      "traduccion": "Mientras Rider lo explica, Sakura aprovecha para salir disparada. Al hacerlo, nos mira una vez más por encima del hombro[line len=2]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "38308",
+      "original": "\"Senpai, please look after Rider for today![lr]",
+      "traduccion": "\"¡Senpai, por favor cuida de Rider hoy![lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "38309",
+      "original": "[chgfg time=300 storage=桜制服06a(遠) textoff=0]See you later!\"",
+      "traduccion": "[chgfg time=300 storage=桜制服06a(遠) textoff=0]¡Hasta luego!\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "38310",
+      "original": "\"Take care while you're out...\"[lr]",
+      "traduccion": "\"Ten cuidado por el camino...\".[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "38311",
+      "original": "\"I will!\"",
+      "traduccion": "\"¡Lo tendré!\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "38312",
+      "original": "[movefg opacity=0 time=300 pos=r accel=2 storage=桜制服09a(遠) textoff=0]And the rather flustered girl is gone.[wm canskip=0][lr]",
+      "traduccion": "[movefg opacity=0 time=300 pos=r accel=2 storage=桜制服09a(遠) textoff=0]Y la chica, toda agitada, se marcha.[wm canskip=0][lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "38313",
+      "original": "Sakura has become more energetic ever since she became the kyudo club captain.[lr]",
+      "traduccion": "Sakura tiene más energía desde que se convirtió en capitana del club de kyudo.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "38314",
+      "original": "Before, she would've been real disappointed about not being able to go. She's grown since then.[lr]",
+      "traduccion": "Antes se habría decepcionado mucho por no poder venir. Ha madurado desde entonces.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "38315",
+      "original": "Wait, more than that, what does she mean by please look after Rider...?",
+      "traduccion": "Un momento, antes que nada, ¿qué quiso decir con que cuide de Rider...?"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "38317",
+      "original": "\"So, she asked me to look after you, Rider.\"[lr]",
+      "traduccion": "\"Bueno, me pidió que cuide de ti, Rider\".[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "38318",
+      "original": "The silence is hard to bear.[lr]",
+      "traduccion": "El silencio se hace difícil de soportar.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "38319",
+      "original": "The original plan was to be with Sakura and Rider. But now, the key person is absent due to an urgent matter. It's not something I'm proud of, but I'm not good at handling sudden accidents like this you know.",
+      "traduccion": "El plan original era salir con Sakura y Rider. Pero surgió una urgencia y nos falta la pieza clave. No me enorgullece decirlo, pero estas cosas imprevistas no se me dan bien."
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "38320",
+      "original": "\"I offered to see Sakura off, but she told me to be with you and didn't listen.\"[lr]",
+      "traduccion": "\"Me ofrecí a acompañar a Sakura, pero me dijo que me quedara contigo y no quiso escucharme\".[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "38321",
+      "original": "\"I think that's better too.[lr]",
+      "traduccion": "\"Yo también creo que es mejor así.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "38322",
+      "original": "...Hmm, what should we do?\"",
+      "traduccion": "...Mmm, ¿qué hacemos?\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "38323",
+      "original": "...I'm at a loss.[lr]",
+      "traduccion": "...No sé qué hacer.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "38324",
+      "original": "We both stand at the entrance, unsure of what to do. Rider and I are by ourselves, and even if we were to go shopping or something, it's quite a different combination.[lr]",
+      "traduccion": "Los dos nos quedamos de pie en la entrada, sin saber qué hacer. Rider y yo estamos solos y, aunque saliéramos a comprar algo, la situación sería muy distinta.[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "38325",
+      "original": "This is on a completely different level from hanging out with Illya, or even Saber.[lr]",
+      "traduccion": "Esto está a otro nivel de salir con Illya o incluso con Saber.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "38326",
+      "original": "Even Rider is at a loss.",
+      "traduccion": "Hasta Rider se queda sin saber qué hacer."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "38327",
+      "original": "\"...What shall we do, Shirou?\"[lr]",
+      "traduccion": "\"...¿Qué hacemos, Shirou?\"[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "38328",
+      "original": "\"...I guess we could wait for another time.\"[lr]",
+      "traduccion": "\"...Supongo que podríamos dejarlo para otra ocasión\".[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "38329",
+      "original": "\"I believe that is better as well.\"",
+      "traduccion": "\"Yo también creo que sería mejor\"."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "38330",
+      "original": "\"However, since Sakura asked me to look after you, if I spent the day watching TV while eating rice crackers, it's pretty clear how disappointed she would be.\"[lr]",
+      "traduccion": "\"Pero, como Sakura me pidió que cuidara de ti, si me paso el día viendo la tele y comiendo galletas de arroz, está claro lo decepcionada que se pondría\".[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "38331",
+      "original": "\"That is[line len=2]\"",
+      "traduccion": "\"Eso es[line len=2]\""
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "38332",
+      "original": "\"Why won't you spend time with Rider, Senpai? You might as well take this opportunity to escort [wvl][shock vmax=20 time=400 count=-4]her around![lr]",
+      "traduccion": "\"¿Por qué no quieres pasar tiempo con Rider, Senpai? ¡Aprovecha la ocasión para [wvl][shock vmax=20 time=400 count=-4]acompañarla a pasear![lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "38333",
+      "original": "[chgfg time=300 storage=桜私服13e(近) textoff=0]Rider is also a girl, so she needs to let her hair down in Shinto once in a while. [cacheimage storage=桜私服04d(近)][wvl canskip=false time=300][chgfg time=300 storage=桜私服04d(近) textoff=0]Senpai, you're so considerate towards Saber, but you're cold to Rider... [cacheimage storage=桜私服15c(近)][wvl canskip=false time=200][chgfg time=300 storage=桜私服15c(近) textoff=0]Fine, fine, I guess I misjudged you. [cacheimage storage=桜私服13d(近)][wvl canskip=false time=300][chgfg time=300 storage=桜私服13d(近) textoff=0]Humph, good for nothing... I suppose Rider and I are just outcasts to you[wvl][shock vmax=20 time=400 count=-4]!\"",
+      "traduccion": "[chgfg time=300 storage=桜私服13e(近) textoff=0]Rider también es una chica. Necesita soltarse un poco en Shinto de vez en cuando. [cacheimage storage=桜私服04d(近)][wvl canskip=false time=300][chgfg time=300 storage=桜私服04d(近) textoff=0]Senpai, eres tan atento con Saber, pero con Rider eres frío... [cacheimage storage=桜私服15c(近)][wvl canskip=false time=200][chgfg time=300 storage=桜私服15c(近) textoff=0]Bien, bien, supongo que me equivoqué contigo. [cacheimage storage=桜私服13d(近)][wvl canskip=false time=300][chgfg time=300 storage=桜私服13d(近) textoff=0]Bah, no sirves para nada... Supongo que para ti Rider y yo somos unas marginadas[wvl][shock vmax=20 time=400 count=-4]!\""
+    }
+  ]
+}

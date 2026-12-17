@@ -1,0 +1,644 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4986,
+      "columna": "string",
+      "id": "324500",
+      "original": "Excellent.",
+      "traduccion": "Excelente."
+    },
+    {
+      "linea": 4987,
+      "columna": "string",
+      "id": "324501",
+      "original": "This is my true skill.",
+      "traduccion": "Esta es mi verdadera habilidad."
+    },
+    {
+      "linea": 4988,
+      "columna": "string",
+      "id": "324502",
+      "original": "An obvious result.",
+      "traduccion": "Un resultado evidente."
+    },
+    {
+      "linea": 4990,
+      "columna": "string",
+      "id": "324504",
+      "original": "So you've fallen this far...",
+      "traduccion": "Conque has caído tan bajo..."
+    },
+    {
+      "linea": 4991,
+      "columna": "string",
+      "id": "324505",
+      "original": "Scum.",
+      "traduccion": "Escoria."
+    },
+    {
+      "linea": 4992,
+      "columna": "string",
+      "id": "324506",
+      "original": "Die and learn your place.",
+      "traduccion": "Muere y aprende cuál es tu sitio."
+    },
+    {
+      "linea": 4993,
+      "columna": "string",
+      "id": "324507",
+      "original": "Fool. Your struggles are futile!",
+      "traduccion": "¡Necio! ¡Tus esfuerzos son inútiles!"
+    },
+    {
+      "linea": 4994,
+      "columna": "string",
+      "id": "324508",
+      "original": "Your death won't come easy.",
+      "traduccion": "Tu muerte no será fácil."
+    },
+    {
+      "linea": 4995,
+      "columna": "string",
+      "id": "324509",
+      "original": "It seems you know a thing or two about hanafuda.",
+      "traduccion": "Parece que sabes algo de Hanafuda."
+    },
+    {
+      "linea": 4996,
+      "columna": "string",
+      "id": "324510",
+      "original": "Intercept it, Lancer!",
+      "traduccion": "¡Intercéptala, Lancer!"
+    },
+    {
+      "linea": 4997,
+      "columna": "string",
+      "id": "324511",
+      "original": "This is a prime opportunity!",
+      "traduccion": "¡Es una oportunidad de oro!"
+    },
+    {
+      "linea": 4998,
+      "columna": "string",
+      "id": "324512",
+      "original": "Found you, little rat...",
+      "traduccion": "Te encontré, ratita..."
+    },
+    {
+      "linea": 4999,
+      "columna": "string",
+      "id": "324513",
+      "original": "Fool, you failed to finish me off.",
+      "traduccion": "Necio, no lograste acabar conmigo."
+    },
+    {
+      "linea": 5000,
+      "columna": "string",
+      "id": "324514",
+      "original": "I won't tolerate this, you trash.",
+      "traduccion": "Esto no lo toleraré, escoria."
+    },
+    {
+      "linea": 5001,
+      "columna": "string",
+      "id": "324515",
+      "original": "My victory is only natural. This is not a duel, but capital punishment.",
+      "traduccion": "Mi victoria es lo más natural. Esto es una ejecución, no un duelo."
+    },
+    {
+      "linea": 5002,
+      "columna": "string",
+      "id": "324516",
+      "original": "Heh. Fine. That's all for tonight.",
+      "traduccion": "Je. Está bien. Eso es todo por esta noche."
+    },
+    {
+      "linea": 5003,
+      "columna": "string",
+      "id": "324517",
+      "original": "Hehe. It's all thanks to you, Sola-Ui.",
+      "traduccion": "Je, je. Todo es gracias a ti, Sola-Ui."
+    },
+    {
+      "linea": 5004,
+      "columna": "string",
+      "id": "324518",
+      "original": "You made me bleed... Inconceivable!\tIt can't be true!",
+      "traduccion": "Me hiciste sangrar... ¡Inconcebible!\t¡No puede ser cierto!"
+    },
+    {
+      "linea": 5005,
+      "columna": "string",
+      "id": "324519",
+      "original": "What is happening... I-I...!",
+      "traduccion": "Qué está pasando... ¡Y-yo...!"
+    },
+    {
+      "linea": 5006,
+      "columna": "string",
+      "id": "324520",
+      "original": "What are you doing, Sola[line len=1]urgh!",
+      "traduccion": "¡Qué estás haciendo, Sola[line len=1]urgh!"
+    },
+    {
+      "linea": 5007,
+      "columna": "string",
+      "id": "324521",
+      "original": "Mwaha...ha... A fully warded fourteenth floor...countless traps...\tPart of the corridor itself is a different worldworldworldworldworld...",
+      "traduccion": "Muaja... ja... Un piso catorce protegido por completo... incontables trampas...\tParte del mismo pasillo es otro mundomundomundomundomundo..."
+    },
+    {
+      "linea": 5008,
+      "columna": "string",
+      "id": "324522",
+      "original": "What are you doing!?",
+      "traduccion": "¿¡Qué estás haciendo!?"
+    },
+    {
+      "linea": 5009,
+      "columna": "string",
+      "id": "324523",
+      "original": "Nnngh, damn you!",
+      "traduccion": "¡Urgh, maldito seas!"
+    },
+    {
+      "linea": 5010,
+      "columna": "string",
+      "id": "324524",
+      "original": "Argh, don't retreat so brazenly, Lancer!",
+      "traduccion": "¡Argh, no te retires con tanto descaro, Lancer!"
+    },
+    {
+      "linea": 5011,
+      "columna": "string",
+      "id": "324525",
+      "original": "Watch this.",
+      "traduccion": "Mira esto."
+    },
+    {
+      "linea": 5012,
+      "columna": "string",
+      "id": "324526",
+      "original": "I permit you to unleash your Noble Phantasm. Finish them quickly.",
+      "traduccion": "Te autorizo a desatar tu Noble Phantasm. Acaba con ellos pronto."
+    },
+    {
+      "linea": 5013,
+      "columna": "string",
+      "id": "324527",
+      "original": "Still not yet?",
+      "traduccion": "¿Todavía no?"
+    },
+    {
+      "linea": 5014,
+      "columna": "string",
+      "id": "324528",
+      "original": "Have a good taste of Kayneth El-Melloi's\tmagical workshop.",
+      "traduccion": "Prueba el poder del \ttaller mágico de Kayneth El-Melloi."
+    },
+    {
+      "linea": 5015,
+      "columna": "string",
+      "id": "324529",
+      "original": "Oh, it's tea time.",
+      "traduccion": "Ah, es la hora del té."
+    },
+    {
+      "linea": 5016,
+      "columna": "string",
+      "id": "324530",
+      "original": "Tsk... Hurry up and make your play!",
+      "traduccion": "Tsk... ¡Date prisa y haz tu jugada!"
+    },
+    {
+      "linea": 5017,
+      "columna": "string",
+      "id": "324531",
+      "original": "I don't mind. Wield your spears as you see fit!",
+      "traduccion": "Por mí está bien. ¡Blande tus lanzas como te parezca!"
+    },
+    {
+      "linea": 5018,
+      "columna": "string",
+      "id": "324532",
+      "original": "Let us settle this. Are you ready, Lancer?",
+      "traduccion": "Resolvamos esto. ¿Estás listo, Lancer?"
+    },
+    {
+      "linea": 5019,
+      "columna": "string",
+      "id": "324533",
+      "original": "I need only but fulfill my duty.",
+      "traduccion": "Solo tengo que cumplir mi deber."
+    },
+    {
+      "linea": 5020,
+      "columna": "string",
+      "id": "324534",
+      "original": "Master, we must not entertain idle thoughts on the battlefield.",
+      "traduccion": "Master, en el campo de batalla no debemos distraernos con pensamientos ociosos."
+    },
+    {
+      "linea": 5021,
+      "columna": "string",
+      "id": "324535",
+      "original": "...So what?",
+      "traduccion": "...¿Y qué?"
+    },
+    {
+      "linea": 5022,
+      "columna": "string",
+      "id": "324536",
+      "original": "Right now, Kiritsugu Emiya would...",
+      "traduccion": "En este momento, Kiritsugu Emiya..."
+    },
+    {
+      "linea": 5023,
+      "columna": "string",
+      "id": "324537",
+      "original": "What happens once these are assembled?",
+      "traduccion": "¿Qué pasa cuando se juntan estas cartas?"
+    },
+    {
+      "linea": 5024,
+      "columna": "string",
+      "id": "324538",
+      "original": "For something such as this...",
+      "traduccion": "Todo por algo así..."
+    },
+    {
+      "linea": 5025,
+      "columna": "string",
+      "id": "324539",
+      "original": "Is this what I seek?",
+      "traduccion": "¿Es esto lo que busco?"
+    },
+    {
+      "linea": 5026,
+      "columna": "string",
+      "id": "324540",
+      "original": "Is this what I've desired?",
+      "traduccion": "¿Era esto lo que deseaba?"
+    },
+    {
+      "linea": 5027,
+      "columna": "string",
+      "id": "324541",
+      "original": "...It always happens.",
+      "traduccion": "...Siempre pasa lo mismo."
+    },
+    {
+      "linea": 5028,
+      "columna": "string",
+      "id": "324542",
+      "original": "Is this destiny as well?",
+      "traduccion": "¿Esto también es el destino?"
+    },
+    {
+      "linea": 5029,
+      "columna": "string",
+      "id": "324543",
+      "original": "What I seek...is not here.",
+      "traduccion": "Lo que busco... no está aquí."
+    },
+    {
+      "linea": 5030,
+      "columna": "string",
+      "id": "324544",
+      "original": "There was nothing to be gained.",
+      "traduccion": "No había nada que ganar."
+    },
+    {
+      "linea": 5031,
+      "columna": "string",
+      "id": "324545",
+      "original": "...Ultimately, a vain effort.",
+      "traduccion": "...Al final, fue un esfuerzo inútil."
+    },
+    {
+      "linea": 5032,
+      "columna": "string",
+      "id": "324546",
+      "original": "You don't know when to give up...",
+      "traduccion": "No sabes cuándo rendirte..."
+    },
+    {
+      "linea": 5033,
+      "columna": "string",
+      "id": "324547",
+      "original": "Is this still not enough?",
+      "traduccion": "¿Todavía no basta?"
+    },
+    {
+      "linea": 5034,
+      "columna": "string",
+      "id": "324548",
+      "original": "There was no need to go this far...",
+      "traduccion": "No hacía falta llegar tan lejos..."
+    },
+    {
+      "linea": 5035,
+      "columna": "string",
+      "id": "324549",
+      "original": "This should be more than sufficient.",
+      "traduccion": "Con esto debería sobrar."
+    },
+    {
+      "linea": 5036,
+      "columna": "string",
+      "id": "324550",
+      "original": "If I had to choose...",
+      "traduccion": "Si tuviera que elegir..."
+    },
+    {
+      "linea": 5037,
+      "columna": "string",
+      "id": "324551",
+      "original": "There is no doubt.",
+      "traduccion": "No hay duda."
+    },
+    {
+      "linea": 5038,
+      "columna": "string",
+      "id": "324552",
+      "original": "You're giving me trouble...",
+      "traduccion": "Me estás complicando las cosas..."
+    },
+    {
+      "linea": 5039,
+      "columna": "string",
+      "id": "324553",
+      "original": "(My master is panicking... What is this feeling?)",
+      "traduccion": "(Mi Master está entrando en pánico... ¿Qué es esta sensación?)"
+    },
+    {
+      "linea": 5040,
+      "columna": "string",
+      "id": "324554",
+      "original": "I struggle to understand...",
+      "traduccion": "Me cuesta entenderlo..."
+    },
+    {
+      "linea": 5041,
+      "columna": "string",
+      "id": "324555",
+      "original": "Do you find value in such things?",
+      "traduccion": "¿Le encuentras algún valor a esas cosas?"
+    },
+    {
+      "linea": 5042,
+      "columna": "string",
+      "id": "324556",
+      "original": "In any case, it is not something I need...",
+      "traduccion": "En cualquier caso, no es algo que yo necesite..."
+    },
+    {
+      "linea": 5043,
+      "columna": "string",
+      "id": "324557",
+      "original": "Are you willing to part with that?",
+      "traduccion": "¿Estás dispuesto a desprenderte de eso?"
+    },
+    {
+      "linea": 5044,
+      "columna": "string",
+      "id": "324558",
+      "original": "I was hoping to wrap this up quickly...",
+      "traduccion": "Esperaba terminar esto pronto..."
+    },
+    {
+      "linea": 5045,
+      "columna": "string",
+      "id": "324559",
+      "original": "Is that what gives you pleasure?",
+      "traduccion": "¿Eso es lo que te da placer?"
+    },
+    {
+      "linea": 5046,
+      "columna": "string",
+      "id": "324560",
+      "original": "Why don't you give up already?",
+      "traduccion": "¿Por qué no te rindes de una vez?"
+    },
+    {
+      "linea": 5047,
+      "columna": "string",
+      "id": "324561",
+      "original": "Enough chatter, Archer.",
+      "traduccion": "Basta de charla, Archer."
+    },
+    {
+      "linea": 5048,
+      "columna": "string",
+      "id": "324562",
+      "original": "(Oh? Does it frustrate you so greatly, my master?)",
+      "traduccion": "(¿Ah, sí? ¿Tanto te frustra, Master?)"
+    },
+    {
+      "linea": 5049,
+      "columna": "string",
+      "id": "324563",
+      "original": "As I thought, there's nothing to be gained from this folly.",
+      "traduccion": "Como pensaba, no hay nada que ganar con esta necedad."
+    },
+    {
+      "linea": 5050,
+      "columna": "string",
+      "id": "324564",
+      "original": "Kiritsugu Emiya... He is the only man worth fighting.",
+      "traduccion": "Kiritsugu Emiya... Es el único hombre con quien vale la pena luchar."
+    },
+    {
+      "linea": 5051,
+      "columna": "string",
+      "id": "324565",
+      "original": "What is it you want so badly?",
+      "traduccion": "¿Qué deseas con tantas ganas?"
+    },
+    {
+      "linea": 5052,
+      "columna": "string",
+      "id": "324566",
+      "original": "How crude.",
+      "traduccion": "Qué vulgar."
+    },
+    {
+      "linea": 5053,
+      "columna": "string",
+      "id": "324567",
+      "original": "They say one mustn't pursue prey too relentlessly...",
+      "traduccion": "Dicen que no se debe perseguir a la presa con demasiado empeño..."
+    },
+    {
+      "linea": 5054,
+      "columna": "string",
+      "id": "324568",
+      "original": "An empty technique, without substance...",
+      "traduccion": "Una técnica vacía, sin sustancia..."
+    },
+    {
+      "linea": 5056,
+      "columna": "string",
+      "id": "324570",
+      "original": "It is not my place to censure lost lambs.",
+      "traduccion": "No me corresponde reprender a las ovejas descarriadas."
+    },
+    {
+      "linea": 5057,
+      "columna": "string",
+      "id": "324571",
+      "original": "The mere pursuit of answers is a hollow endeavor.",
+      "traduccion": "Buscar respuestas por el mero hecho de buscarlas es un empeño vacío."
+    },
+    {
+      "linea": 5058,
+      "columna": "string",
+      "id": "324572",
+      "original": "Do you laugh at fruitless struggles?",
+      "traduccion": "¿Te ríes de los esfuerzos inútiles?"
+    },
+    {
+      "linea": 5059,
+      "columna": "string",
+      "id": "324573",
+      "original": "Now, show me what you've got, adorable King of Knights.",
+      "traduccion": "Ahora, muéstrame lo que sabes hacer, adorable Rey de los Caballeros."
+    },
+    {
+      "linea": 5060,
+      "columna": "string",
+      "id": "324574",
+      "original": "Good, Iri. Keep drawing out the target...",
+      "traduccion": "Bien, Iri. Sigue atrayendo al objetivo..."
+    },
+    {
+      "linea": 5061,
+      "columna": "string",
+      "id": "324575",
+      "original": "All according to plan...",
+      "traduccion": "Todo según el plan..."
+    },
+    {
+      "linea": 5062,
+      "columna": "string",
+      "id": "324576",
+      "original": "Clear.",
+      "traduccion": "Despejado."
+    },
+    {
+      "linea": 5063,
+      "columna": "string",
+      "id": "324577",
+      "original": "Reloading.",
+      "traduccion": "Recargando."
+    },
+    {
+      "linea": 5064,
+      "columna": "string",
+      "id": "324578",
+      "original": "Got it.",
+      "traduccion": "Entendido."
+    },
+    {
+      "linea": 5065,
+      "columna": "string",
+      "id": "324579",
+      "original": "Impact.",
+      "traduccion": "Impacto."
+    },
+    {
+      "linea": 5066,
+      "columna": "string",
+      "id": "324580",
+      "original": "Good.",
+      "traduccion": "Bien."
+    },
+    {
+      "linea": 5068,
+      "columna": "string",
+      "id": "324582",
+      "original": "So it's come to this.",
+      "traduccion": "Así que hemos llegado a esto."
+    },
+    {
+      "linea": 5069,
+      "columna": "string",
+      "id": "324583",
+      "original": "A battle of attrition...",
+      "traduccion": "Una batalla de desgaste..."
+    },
+    {
+      "linea": 5070,
+      "columna": "string",
+      "id": "324584",
+      "original": "This is a test of endurance.",
+      "traduccion": "Es una prueba de resistencia."
+    },
+    {
+      "linea": 5071,
+      "columna": "string",
+      "id": "324585",
+      "original": "That lacked a conclusive finisher.",
+      "traduccion": "Faltó un golpe decisivo."
+    },
+    {
+      "linea": 5072,
+      "columna": "string",
+      "id": "324586",
+      "original": "What!?",
+      "traduccion": "¿¡Qué!?"
+    },
+    {
+      "linea": 5074,
+      "columna": "string",
+      "id": "324588",
+      "original": "So this can happen, too.",
+      "traduccion": "Así que esto también puede pasar."
+    },
+    {
+      "linea": 5075,
+      "columna": "string",
+      "id": "324589",
+      "original": "Proceeding apace.",
+      "traduccion": "Todo marcha a buen ritmo."
+    },
+    {
+      "linea": 5076,
+      "columna": "string",
+      "id": "324590",
+      "original": "No problem.",
+      "traduccion": "Sin problema."
+    },
+    {
+      "linea": 5077,
+      "columna": "string",
+      "id": "324591",
+      "original": "I screwed up?",
+      "traduccion": "¿Me equivoqué?"
+    },
+    {
+      "linea": 5078,
+      "columna": "string",
+      "id": "324592",
+      "original": "Should I reevaluate my strategy?",
+      "traduccion": "¿Debería replantearme la estrategia?"
+    },
+    {
+      "linea": 5079,
+      "columna": "string",
+      "id": "324593",
+      "original": "What are you scheming?",
+      "traduccion": "¿Qué tramas?"
+    },
+    {
+      "linea": 5080,
+      "columna": "string",
+      "id": "324594",
+      "original": "This one calls for caution.",
+      "traduccion": "En esta conviene andar con cuidado."
+    }
+  ]
+}

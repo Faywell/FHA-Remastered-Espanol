@@ -1,0 +1,357 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1751,
+      "columna": "string",
+      "id": "150650",
+      "original": "Romance: Accept the gift",
+      "traduccion": "Amor: Acepta el regalo"
+    },
+    {
+      "linea": 1752,
+      "columna": "string",
+      "id": "150651",
+      "original": "Romance: Watch what you say",
+      "traduccion": "Amor: Cuida lo que dices"
+    },
+    {
+      "linea": 1753,
+      "columna": "string",
+      "id": "150652",
+      "original": "Romance: Spending time together is healing",
+      "traduccion": "Amor: Pasar tiempo juntos hace bien"
+    },
+    {
+      "linea": 1754,
+      "columna": "string",
+      "id": "150653",
+      "original": "Romance: Don't be too controlling",
+      "traduccion": "Amor: No intentes controlarlo todo"
+    },
+    {
+      "linea": 1755,
+      "columna": "string",
+      "id": "150654",
+      "original": "Romance: Get food together, don't be weird",
+      "traduccion": "Amor: Salgan a comer y actúa con naturalidad"
+    },
+    {
+      "linea": 1756,
+      "columna": "string",
+      "id": "150655",
+      "original": "Romance: Be certain of true feelings",
+      "traduccion": "Amor: Aclara lo que de verdad sientes"
+    },
+    {
+      "linea": 1757,
+      "columna": "string",
+      "id": "150656",
+      "original": "Romance: Unrequited love will change",
+      "traduccion": "Amor: Tu amor dejará de ser imposible"
+    },
+    {
+      "linea": 1758,
+      "columna": "string",
+      "id": "150657",
+      "original": "Romance: Action before thought",
+      "traduccion": "Amor: Actúa antes de darle tantas vueltas"
+    },
+    {
+      "linea": 1759,
+      "columna": "string",
+      "id": "150658",
+      "original": "Romance: Stay composed",
+      "traduccion": "Amor: Mantén la compostura"
+    },
+    {
+      "linea": 1760,
+      "columna": "string",
+      "id": "150659",
+      "original": "Romance: Good luck at the movies",
+      "traduccion": "Amor: El cine trae suerte"
+    },
+    {
+      "linea": 1761,
+      "columna": "string",
+      "id": "150660",
+      "original": "Romance: You have a rival",
+      "traduccion": "Amor: Hay alguien que compite por su afecto"
+    },
+    {
+      "linea": 1762,
+      "columna": "string",
+      "id": "150661",
+      "original": "Romance: Give up",
+      "traduccion": "Amor: Ríndete"
+    },
+    {
+      "linea": 1763,
+      "columna": "string",
+      "id": "150662",
+      "original": "Romance: No prospects",
+      "traduccion": "Amor: Sin prospectos"
+    },
+    {
+      "linea": 1764,
+      "columna": "string",
+      "id": "150663",
+      "original": "Romance: Ill intent leads to ruin",
+      "traduccion": "Amor: Las malas intenciones llevan a la ruina"
+    },
+    {
+      "linea": 1765,
+      "columna": "string",
+      "id": "150664",
+      "original": "Romance: Beautiful romance will bloom",
+      "traduccion": "Amor: Florecerá un romance hermoso"
+    },
+    {
+      "linea": 1766,
+      "columna": "string",
+      "id": "150665",
+      "original": "Romance: Gift clothes for good luck",
+      "traduccion": "Amor: Regalar ropa trae suerte"
+    },
+    {
+      "linea": 1767,
+      "columna": "string",
+      "id": "150666",
+      "original": "Romance: Wait what no way",
+      "traduccion": "Amor: Espera, ¿qué? Imposible"
+    },
+    {
+      "linea": 1768,
+      "columna": "string",
+      "id": "150667",
+      "original": "Romance: Ahaha urr hurr hurr",
+      "traduccion": "Amor: Ja, ja, je, je, je"
+    },
+    {
+      "linea": 1769,
+      "columna": "string",
+      "id": "150668",
+      "original": "Romance: Hyooo!",
+      "traduccion": "Amor: ¡Fiuuu!"
+    },
+    {
+      "linea": 1770,
+      "columna": "string",
+      "id": "150669",
+      "original": "Romance: Love thyself[whitestar]",
+      "traduccion": "Amor: Ámate a ti mismo[whitestar]"
+    },
+    {
+      "linea": 1771,
+      "columna": "string",
+      "id": "150670",
+      "original": "Romance: Think again about the little sister",
+      "traduccion": "Amor: Piénsalo otra vez con la hermana menor"
+    },
+    {
+      "linea": 1772,
+      "columna": "string",
+      "id": "150671",
+      "original": "Romance: Foreshadowing",
+      "traduccion": "Amor: Algo está por suceder"
+    },
+    {
+      "linea": 1773,
+      "columna": "string",
+      "id": "150672",
+      "original": "Marriage: Fair",
+      "traduccion": "Matrimonio: Regular"
+    },
+    {
+      "linea": 1774,
+      "columna": "string",
+      "id": "150673",
+      "original": "Marriage: Troubled but blessed",
+      "traduccion": "Matrimonio: Complicaciones con final afortunado"
+    },
+    {
+      "linea": 1775,
+      "columna": "string",
+      "id": "150674",
+      "original": "Marriage: Lucky",
+      "traduccion": "Matrimonio: Buena suerte"
+    },
+    {
+      "linea": 1776,
+      "columna": "string",
+      "id": "150675",
+      "original": "Marriage: Difficult",
+      "traduccion": "Matrimonio: Difícil"
+    },
+    {
+      "linea": 1777,
+      "columna": "string",
+      "id": "150676",
+      "original": "Marriage: Take responsibility",
+      "traduccion": "Matrimonio: Asume tu responsabilidad"
+    },
+    {
+      "linea": 1778,
+      "columna": "string",
+      "id": "150677",
+      "original": "Marriage: Good match - start a new life",
+      "traduccion": "Matrimonio: Buena pareja, comienza una nueva vida"
+    },
+    {
+      "linea": 1779,
+      "columna": "string",
+      "id": "150678",
+      "original": "Marriage: Risk of infidelity",
+      "traduccion": "Matrimonio: Riesgo de infidelidad"
+    },
+    {
+      "linea": 1780,
+      "columna": "string",
+      "id": "150679",
+      "original": "Marriage: Proceed properly",
+      "traduccion": "Matrimonio: Procede como corresponde"
+    },
+    {
+      "linea": 1781,
+      "columna": "string",
+      "id": "150680",
+      "original": "Marriage: Chronic difficulty",
+      "traduccion": "Matrimonio: Dificultades persistentes"
+    },
+    {
+      "linea": 1782,
+      "columna": "string",
+      "id": "150681",
+      "original": "Marriage: Keep a low profile for good luck",
+      "traduccion": "Matrimonio: Mantener un perfil bajo trae suerte"
+    },
+    {
+      "linea": 1783,
+      "columna": "string",
+      "id": "150682",
+      "original": "Marriage: Ignore gender",
+      "traduccion": "Matrimonio: El género da igual"
+    },
+    {
+      "linea": 1784,
+      "columna": "string",
+      "id": "150683",
+      "original": "Proposal: Wait a while",
+      "traduccion": "Propuesta: Espera un tiempo"
+    },
+    {
+      "linea": 1785,
+      "columna": "string",
+      "id": "150684",
+      "original": "Proposal: Blessed by the god of fortune",
+      "traduccion": "Propuesta: Con la bendición del dios de la fortuna"
+    },
+    {
+      "linea": 1786,
+      "columna": "string",
+      "id": "150685",
+      "original": "Proposal: Lose when you hesitate",
+      "traduccion": "Propuesta: Si dudas, perderás"
+    },
+    {
+      "linea": 1787,
+      "columna": "string",
+      "id": "150686",
+      "original": "Proposal: Lucky - succeed with help",
+      "traduccion": "Propuesta: Buena suerte, lo lograrás con ayuda"
+    },
+    {
+      "linea": 1788,
+      "columna": "string",
+      "id": "150687",
+      "original": "Proposal: Commit and see it through",
+      "traduccion": "Propuesta: Da el paso y sigue hasta el final"
+    },
+    {
+      "linea": 1789,
+      "columna": "string",
+      "id": "150688",
+      "original": "Proposal: Cast aside doubts and connect",
+      "traduccion": "Propuesta: Deja atrás las dudas y acércate"
+    },
+    {
+      "linea": 1790,
+      "columna": "string",
+      "id": "150689",
+      "original": "Proposal: Time to pay the piper",
+      "traduccion": "Propuesta: Es hora de asumir las consecuencias"
+    },
+    {
+      "linea": 1791,
+      "columna": "string",
+      "id": "150690",
+      "original": "Proposal: Do it in person, don't let people gossip",
+      "traduccion": "Propuesta: Hazla en persona y evita los chismes"
+    },
+    {
+      "linea": 1792,
+      "columna": "string",
+      "id": "150691",
+      "original": "Proposal: Calculations will fail",
+      "traduccion": "Propuesta: La estrategia te fallará"
+    },
+    {
+      "linea": 1793,
+      "columna": "string",
+      "id": "150692",
+      "original": "Proposal: Reflect and ask parents",
+      "traduccion": "Propuesta: Reflexiona y consulta a tus padres"
+    },
+    {
+      "linea": 1794,
+      "columna": "string",
+      "id": "150693",
+      "original": "Proposal: Avoid annoying friends",
+      "traduccion": "Propuesta: Evita a los amigos molestos"
+    },
+    {
+      "linea": 1795,
+      "columna": "string",
+      "id": "150694",
+      "original": "Proposal: Someone you yearn for",
+      "traduccion": "Propuesta: Alguien a quien anhelas"
+    },
+    {
+      "linea": 1796,
+      "columna": "string",
+      "id": "150695",
+      "original": "Proposal: Choose a realistic partner",
+      "traduccion": "Propuesta: Elige una pareja con los pies en la tierra"
+    },
+    {
+      "linea": 1797,
+      "columna": "string",
+      "id": "150696",
+      "original": "Proposal: Don't get lost in vanity",
+      "traduccion": "Propuesta: No te dejes llevar por la vanidad"
+    },
+    {
+      "linea": 1798,
+      "columna": "string",
+      "id": "150697",
+      "original": "Proposal: Know thyself",
+      "traduccion": "Propuesta: Conócete a ti mismo"
+    },
+    {
+      "linea": 1799,
+      "columna": "string",
+      "id": "150698",
+      "original": "Proposal: Someone close by",
+      "traduccion": "Propuesta: Alguien cercano"
+    },
+    {
+      "linea": 1800,
+      "columna": "string",
+      "id": "150699",
+      "original": "Proposal: Will overcome misfortune",
+      "traduccion": "Propuesta: Superarás la adversidad"
+    }
+  ]
+}

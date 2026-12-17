@@ -1,0 +1,511 @@
+{
+  "sha256_origen": "ffb7fb7df5a619d0d2ea35c87177ed51a7f024390fe4873fc6fef9705db63163",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4uj0jd3no6u5l8rj8k08r73nol.epk",
+  "entradas": [
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "27485",
+      "original": "\"Massage my shoulders.\"[lr]",
+      "traduccion": "\"Dame un masaje en los hombros\".[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "27486",
+      "original": "\"...What?\"[lr]",
+      "traduccion": "\"...¿Qué?\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "27487",
+      "original": "\"My shoulders! Having them massaged feels great right after a bath.\"",
+      "traduccion": "\"¡En los hombros! Un masaje justo después del baño se siente de maravilla\"."
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "27488",
+      "original": "...She blew away my sweet expectations in a single strike,[lr]",
+      "traduccion": "...Destrozó mis dulces expectativas de un solo golpe,[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "27489",
+      "original": "like a baseball batted straight into the net at a batting cage.[se volume=40 storage=se139.wav]",
+      "traduccion": "como una pelota de béisbol bateada directo contra la red en una jaula de bateo.[se volume=40 storage=se139.wav]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "27490",
+      "original": "\"...Hey, you really are the only person I can ask to do this. I feel shy asking Saber or Sakura, and Rider's liable to crush my collarbone.\"[lr]",
+      "traduccion": "\"...Oye, en serio eres el único a quien se lo puedo pedir. Me da vergüenza pedírselo a Saber o a Sakura, y Rider podría aplastarme la clavícula\".[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "27491",
+      "original": "\"True. Guess it's gotta be me.\"",
+      "traduccion": "\"Es verdad. Supongo que me toca a mí\"."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "27492",
+      "original": "It's tragic how plausible that is.[lr]",
+      "traduccion": "Es trágico lo razonable que suena.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "27493",
+      "original": "Still, the thought that I'm the only one Tohsaka can ask for a massage after a bath...[lr]",
+      "traduccion": "Aun así, pensar que soy el único a quien Tohsaka puede pedirle un masaje después de bañarse...[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "27494",
+      "original": "...I can think of Servants who might be good at it, though.[lr]",
+      "traduccion": "...Aunque se me ocurren algunos Servants a quienes se les daría bien.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "27495",
+      "original": "But before that...",
+      "traduccion": "Pero antes..."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "27496",
+      "original": "\"Are your shoulders stiff, Tohsaka?\"[lr]",
+      "traduccion": "\"¿Tienes los hombros tensos, Tohsaka?\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "27497",
+      "original": "\"Yeah, my blood pressure normally isn't very high, so I have poor circulation. My body gets stiff easily.\"[lr]",
+      "traduccion": "\"Sí. Normalmente tengo la presión un poco baja, así que no tengo buena circulación. Se me tensan los músculos con facilidad\".[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "27498",
+      "original": "\"It's not like you carry enough weight to make your shoulders stiff...\"",
+      "traduccion": "\"Tampoco cargas con tanto peso como para que se te tensen los hombros...\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "27499",
+      "original": "...Or so I've heard. Could it be true?[lr]",
+      "traduccion": "...O eso he oído. ¿Será cierto?[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "27500",
+      "original": "As a male, it's outside the realm of my imagination, but I have a feeling someone like Sakura would be familiar with it.",
+      "traduccion": "Como hombre, ni siquiera me lo imagino, pero me da la impresión de que alguien como Sakura sabría de qué hablo."
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "27501",
+      "original": "\"What was that, Emiya?\"[lr]",
+      "traduccion": "\"¿Qué dijiste, Emiya?\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "27502",
+      "original": "\"Oh, I totally wasn't thinking about how Sakura looks like she might get stiff shoulders but you are questionable.\"[lr]",
+      "traduccion": "\"Oh, para nada estaba pensando que Sakura parece de las que se le tensarían los hombros, pero en tu caso tengo mis dudas\".[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "27503",
+      "original": "\"I'll just pretend I didn't hear that.\"",
+      "traduccion": "\"Haré como si no hubiera oído eso\"."
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "27504",
+      "original": "I almost stepped on a landmine.[lr]",
+      "traduccion": "Casi piso una mina.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "27505",
+      "original": "But now that I've avoided it, there's no escaping my new role as a masseur.",
+      "traduccion": "Pero ahora que salí de esa, no tengo escapatoria. Me toca hacer de masajista."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "27506",
+      "original": "\"You seem like you'd be good at this.\"[lr]",
+      "traduccion": "\"Parece que se te daría bien\".[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "27507",
+      "original": "\"Not to brag, but I've been trained by Fuji-nee, so I'm a little confident.\"[lr]",
+      "traduccion": "\"No quiero presumir, pero Fuji-nee me ha entrenado, así que tengo algo de confianza\".[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "27508",
+      "original": "\"Haha, she [font italic=true]would[font italic=false] ask you to.[cacheimage storage=凛私服01e(近)][wvl][chgfg time=300 storage=凛私服01e(近) textoff=0] I'm jealous.\"",
+      "traduccion": "\"Ja, ja. Ya [font italic=true]me imagino[font italic=false] que te lo pide.[cacheimage storage=凛私服01e(近)][wvl][chgfg time=300 storage=凛私服01e(近) textoff=0] Qué envidia\"."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "27509",
+      "original": "\"Really?\"[lr]",
+      "traduccion": "\"¿En serio?\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "27510",
+      "original": "\"Not of the massage, but the fact that she has someone she can ask whenever she wants.\"[lr]",
+      "traduccion": "\"Por el masaje no. Por tener a alguien a quien pedírselo siempre que quiera\".[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "27511",
+      "original": "\"Is that so... She's never given me a shoulder massage... Wait, I guess she has...\"",
+      "traduccion": "\"Ya veo... Nunca me ha dado un masaje en los hombros... Espera, creo que sí...\"."
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "27512",
+      "original": "[chgfg time=300 storage=凛私服05b(近) textoff=0]Sometimes she'll just come up to me and say, \"my my, Shirou. You are pretty stiff too...\" Ahh.",
+      "traduccion": "[chgfg time=300 storage=凛私服05b(近) textoff=0]A veces se acerca y me dice: \"Vaya, Shirou. Tú también estás bastante tenso...\". Ah."
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "27513",
+      "original": "\"...Somehow it would turn into a seitai experiment and end up being a seminar to develop new submission techniques...\"[lr]",
+      "traduccion": "\"...De algún modo, se convertía en un experimento de seitai y terminaba siendo un taller para desarrollar nuevas técnicas de sumisión...\".[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "27514",
+      "original": "\"I take it back. I'm not jealous of that at all.\"",
+      "traduccion": "\"Retiro lo dicho. Eso no me da nada de envidia\"."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "27515",
+      "original": "I think I just exposed another ridiculous fact about myself and Fuji-nee.[lr]",
+      "traduccion": "Creo que acabo de revelar otro detalle ridículo sobre Fuji-nee y yo.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "27516",
+      "original": "Even I think it's a mystery as to why she turns it into serious Newaza training between me and her, when she's a whole zodiac cycle older than me.",
+      "traduccion": "Ni siquiera yo entiendo por qué siempre lo convierte en un entrenamiento serio de Newaza entre los dos, cuando me lleva un ciclo entero del zodiaco."
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "27517",
+      "original": "\"...No joint locks and seitai, please. Just give me a normal massage.\"[lr]",
+      "traduccion": "\"...Nada de llaves ni de seitai, por favor. Solo dame un masaje normal\".[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "27518",
+      "original": "\"I won't ask for payment, so relax... Well then, Tohsaka...\"",
+      "traduccion": "\"No te voy a cobrar, así que relájate... Bien, Tohsaka...\"."
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "27519",
+      "original": "I stand behind her and grab her shoulders.[lr]",
+      "traduccion": "Me coloco detrás de ella y le tomo los hombros.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "27520",
+      "original": "...Wow, her hair gives off a nice scent...",
+      "traduccion": "...Vaya, qué bien huele su cabello..."
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "27521",
+      "original": "\"Shirou? Is something wrong?\"[lr]",
+      "traduccion": "\"¿Shirou? ¿Pasa algo?\"[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "27522",
+      "original": "\"...It's nothing. I'm just a little nervous. It's my first time.\"",
+      "traduccion": "\"...Nada. Solo estoy un poco nervioso. Es mi primera vez\"."
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "27523",
+      "original": "[clfg time=300 rule=シャッター左から pos=all textoff=0]I'm not nervous because it's my first time giving a shoulder massage.[lr]",
+      "traduccion": "[clfg time=300 rule=シャッター左から pos=all textoff=0]Y no me pone nervioso que sea la primera vez que doy un masaje en los hombros.[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "27524",
+      "original": "Tohsaka's shoulders and neck are slender. Ahh, it really reminds me that she's a girl.[lr]",
+      "traduccion": "Tohsaka tiene los hombros y el cuello delicados. Ah, cómo me recuerda que es una chica.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "27525",
+      "original": "...Calm down, man.[lr]",
+      "traduccion": "...Tranquilo.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "27526",
+      "original": "It's just a shoulder massage. A massage. Nothing more.",
+      "traduccion": "Es solo un masaje en los hombros. Un masaje. Nada más."
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "27527",
+      "original": "\"I'll kill you if you touch me anywhere weird.\"[lr]",
+      "traduccion": "\"Te mato si me tocas donde no debes\".[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "27528",
+      "original": "\"...Even if you're stiff there?\"[lr]",
+      "traduccion": "\"...¿Aunque tengas tensión ahí?\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "27529",
+      "original": "\"...Dummy.\"",
+      "traduccion": "\"...Tonto\"."
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "27530",
+      "original": "[clfg time=300 rule=シャッター左から pos=all textoff=0]That calms me down, actually.[lr]",
+      "traduccion": "[clfg time=300 rule=シャッター左から pos=all textoff=0]En realidad, eso me calma.[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "27531",
+      "original": "I wrap my hands around Tohsaka's shoulders, feeling for her stiffness with my fingers...",
+      "traduccion": "Pongo las manos sobre los hombros de Tohsaka y busco con los dedos dónde tiene tensión..."
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "27532",
+      "original": "\"Ah, Miss, you're very stiff here.\"[lr]",
+      "traduccion": "\"Ah, señorita, está muy tensa aquí\".[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "27533",
+      "original": "\"I know, right? I'm a hard-working woman.\"[lr]",
+      "traduccion": "\"¿Verdad que sí? Soy una mujer trabajadora\".[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "27534",
+      "original": "\"You must have it rough.\"[lr]",
+      "traduccion": "\"Debe de ser duro\".[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "27535",
+      "original": "\"My incompetent apprentice makes me worry.\"",
+      "traduccion": "\"Mi aprendiz incompetente me llena de preocupaciones\"."
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "27536",
+      "original": "So it's my fault?[lr]",
+      "traduccion": "¿Entonces es culpa mía?[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "27537",
+      "original": "...Is this shoulder massage her way of making me clean up my mess?",
+      "traduccion": "...¿Este masaje en los hombros es su manera de hacer que me encargue del desastre que causé?"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "27538",
+      "original": "\"I'm kidding. If my shoulders got stiff because of you, I'd be dead of vasocongestion by now.\"[lr]",
+      "traduccion": "\"Es broma. Si se me tensaran los hombros por tu culpa, ya habría muerto de congestión vascular\".[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "27539",
+      "original": "\"That's harsh. So you wouldn't get stiff shoulders if I was a little better?\"",
+      "traduccion": "\"Qué cruel. ¿Entonces no se te tensarían los hombros si yo fuera un poco mejor?\""
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "27540",
+      "original": "She groans in response to the massage.[lr]",
+      "traduccion": "Gime al sentir el masaje.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "27541",
+      "original": "When I knead the area under her collarbone, she squeals with delight.",
+      "traduccion": "Cuando masajeo la zona debajo de la clavícula, suelta un chillido de gusto."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "27542",
+      "original": "\"I wonder.[lr]",
+      "traduccion": "\"Quién sabe.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "27543",
+      "original": "Ahh, I'm glad I asked you for a massage, though. I haven't really had one before.\"[lr]",
+      "traduccion": "Ah, me alegra haberte pedido el masaje. Casi nunca me han dado uno\".[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "27544",
+      "original": "\"...I bet.\"",
+      "traduccion": "\"...Ya me imagino\"."
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "27545",
+      "original": "Tohsaka's lived alone for a long time, and she probably doesn't have anyone she can easily ask at school. Maybe Mitsuzuri.",
+      "traduccion": "Tohsaka lleva mucho tiempo viviendo sola y probablemente tampoco tiene en la escuela a nadie a quien pueda pedírselo con confianza. Quizá a Mitsuzuri."
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "27546",
+      "original": "\"I've never quite been able to relax enough to leave my back open to someone.[lr]",
+      "traduccion": "\"Nunca he logrado relajarme lo suficiente para darle la espalda a alguien.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "27547",
+      "original": "I guess paranoia is par for the course in our trade. It would actually be dangerous to get a massage.\"[lr]",
+      "traduccion": "Supongo que la paranoia es normal en nuestro oficio. Hasta dejar que me den un masaje sería peligroso\".[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "27548",
+      "original": "\"And you have appearances to keep up at school.[lr]",
+      "traduccion": "\"Y en la escuela tienes que guardar las apariencias.[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "27549",
+      "original": "You can't just go up to someone and ask, 'Would you be so kind as to massage my shoulders?'\"",
+      "traduccion": "No puedes acercarte a alguien y decirle: '¿Serías tan amable de darme un masaje en los hombros?'\"."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "27550",
+      "original": "\"...Hmm? So you still see me that way, Emiya.\"[lr]",
+      "traduccion": "\"...¿Mmm? Así que todavía me ves de esa forma, Emiya\".[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "27551",
+      "original": "\"Not me, but if you went around cracking your neck, you'd destroy all of the underclassmen's fantasies. I don't recommend it.\"",
+      "traduccion": "\"Yo no. Pero si te pasearas tronándote el cuello, destrozarías todas las fantasías de los alumnos de cursos inferiores. No te lo recomiendo\"."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "27552",
+      "original": "I use acupressure to start massaging from the nape of her neck and go upward.[lr]",
+      "traduccion": "Empiezo a masajearla con acupresión desde la nuca hacia arriba.[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "27553",
+      "original": "Hm... She's rather stiff here. It makes me consider buying some bath bombs that help relieve shoulder soreness.",
+      "traduccion": "Mmm... Aquí tiene bastante tensión. Me dan ganas de comprarle unas bombas de baño para aliviarle los hombros."
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "27554",
+      "original": "\"Ugggh... Mmm, haaah... That hits the spot.[lr]",
+      "traduccion": "\"Ufff... Mmm, aaah... Justo ahí.[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "27555",
+      "original": "This is enough to make me appreciate the fact you're here, you know.\"[lr]",
+      "traduccion": "Con esto ya me alegra que estés aquí, ¿sabes?\"[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "27556",
+      "original": "\"Good. Then I'll thoroughly massage you tonight until you collapse.\"[lr]",
+      "traduccion": "\"Bien. Entonces esta noche te daré un masaje a fondo hasta que no puedas más\".[lr]"
+    }
+  ]
+}

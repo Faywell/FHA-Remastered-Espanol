@@ -1,0 +1,182 @@
+{
+  "sha256_origen": "f14fd3b7d3f2cbc8731eec7c16149d8f3d1479a5c33b4c0d0f5b33353c2ac39e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/flaglist_data.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "1",
+      "original": "Find out what's happening on the night of the fourth day.",
+      "traduccion": "Averigua qué sucede la noche del cuarto día."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "5",
+      "original": "Ask the Servants about the Holy Grail War.\tThe Servant who does not appear speaks true on the bridge at night.\tAlso, take a sword with you on the night of the fourth day.",
+      "traduccion": "Pregunta a los Servants por la Holy Grail War.\tEl Servant que no aparece dice la verdad en el puente, por la noche.\tLleva también una espada la noche del cuarto día."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "6",
+      "original": "...You failed.\t...You're missing something.\tTry again to remember who you are.",
+      "traduccion": "...Has fallado.\t...Te falta algo.\tIntenta recordar quién eres."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "11",
+      "original": "It's the final night.\t...You can't meet here.\tFirst, you need to reach the night where you first saw her.",
+      "traduccion": "Es la última noche.\t...Aquí no pueden encontrarse.\tPrimero tienes que llegar a la noche en que la viste por primera vez."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "12",
+      "original": "The shed at night, and guidance from the church.\tWar will be declared in the backhills. Head to the bridge for the decisive battle.",
+      "traduccion": "El cobertizo de noche y la orientación de la iglesia.\tSe declarará la guerra en las colinas. Ve al puente para la batalla decisiva."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "16",
+      "original": "You can now use Strengthening and Projection magecraft.\tNow that you've regained your weapons, you just need to nail down your objective.\tThe enemy you must defeat awaits you in the wasteland of chirping cicadas.",
+      "traduccion": "Ya puedes usar Strengthening y Projection.\tAhora que recuperaste tus armas, solo te queda fijar tu objetivo.\tEl enemigo al que debes vencer espera en el páramo donde cantan las cigarras."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "17",
+      "original": "―――Go to Shinto at night.\tNo need to explain.\tPrepare as best you can and assault the bridge.",
+      "traduccion": "―――Ve a Shinto por la noche.\tNo hace falta explicarlo.\tPrepárate lo mejor que puedas y asalta el puente."
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "18",
+      "original": "You've breached the Dead Bridge.\tYou can now cross the bridge to patrol Shinto at night.",
+      "traduccion": "Lograste abrirte paso por el Puente muerto.\tYa puedes cruzar el puente para patrullar Shinto por la noche."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "19",
+      "original": "The second act begins.\tYou cannot defeat the true enemy until you unravel what's really happening.\tReach the events of the beginning and meet the girl who will be your guide.",
+      "traduccion": "Comienza el segundo acto.\tNo podrás derrotar al verdadero enemigo hasta averiguar qué está pasando.\tVuelve a los sucesos del comienzo y encuentra a la chica que te guiará."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "20",
+      "original": "There are no solutions without someone to explain them.\tInvestigate the Tohsaka residence and send a summons.",
+      "traduccion": "Si nadie explica las soluciones, no hay respuestas.\tInvestiga la residencia Tohsaka y envía un llamado."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "22",
+      "original": "You're sending a letter to Rin.\tSakura is writing the letter during your evening free time at the Emiya residence.",
+      "traduccion": "Estás enviando una carta a Rin.\tSakura escribe la carta durante tu tiempo libre nocturno en la residencia Emiya."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "23",
+      "original": "Like it or not, Sakura sent a letter to Rin...!\tIt's been mailed to her in London.",
+      "traduccion": "¡Te guste o no, Sakura le envió una carta a Rin...!\tSe la envió por correo a Londres."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "26",
+      "original": "Turn the starting key. \tThe kyudo club and the student council.",
+      "traduccion": "Gira la llave del comienzo. \tEl club de kyudo y el consejo estudiantil."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "28",
+      "original": "You've overcome a difficult problem.\tAt Rin's suggestion, you're considering a training camp.\tGet permission to hold it somewhere.",
+      "traduccion": "Has superado un problema difícil.\tPor sugerencia de Rin, te planteas organizar un campamento de entrenamiento.\tConsigue permiso para hacerlo en algún sitio."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "29",
+      "original": "Training camp approved! Now to meet up with everyone!\tOn the night of October 9th, you can choose to go to the training camp when you decide to sleep for the day.",
+      "traduccion": "¡Campamento de entrenamiento aprobado! ¡Hora de reunirnos!\tLa noche del 9 de octubre, puedes elegir ir al campamento de entrenamiento cuando decidas acostarte."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "30",
+      "original": "――The Morning Glow――\tThe church gate is open during the morning.\tBe careful not to let your shell crumble.",
+      "traduccion": "――El resplandor del alba――\tLa entrada de la iglesia está abierta por la mañana.\tProcura que no se desmorone tu envoltura."
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "35",
+      "original": "You have plans with Saber at school.\tA new Special Story is available.\tSpecial Stories can be selected from the house entrance during weekend mornings.",
+      "traduccion": "Quedaste con Saber en la escuela.\tHay una nueva Historia especial disponible.\tPuedes elegir las Historias especiales desde la entrada de la casa durante las mañanas del fin de semana."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "38",
+      "original": "Receive guidance from the church, and hear a story from the returnee.\tLearn the truth of the two houses, and blow your war horn at the port.\tNote: Bring half of yourself to school.",
+      "traduccion": "Escucha la orientación de la iglesia y el relato de quien regresó.\tDescubre la verdad de las dos casas y toca tu cuerno de guerra en el puerto.\tNota: Lleva la mitad de ti a la escuela."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "39",
+      "original": "You've received a final word of advice.\tYou can hear what Rin has to say during your evening free time at the Emiya residence.",
+      "traduccion": "Has recibido un último consejo.\tPuedes escuchar lo que tiene que decir Rin durante tu tiempo libre nocturno en la residencia Emiya."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "42",
+      "original": "You've acquired information on Edelfelt...!\tThe Twin Mansion (older sister) is now available on the afternoon Miyama map. ",
+      "traduccion": "¡Conseguiste información sobre los Edelfelt...!\tLa mansión gemela (hermana mayor) ya está disponible en el mapa de Miyama por la tarde. "
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "43",
+      "original": "...You acquired an earring.\t...You acquired her remains.\tGo to the docks and ask for help again.",
+      "traduccion": "...Conseguiste un pendiente.\t...Conseguiste sus restos.\tVe a los muelles y pide ayuda otra vez."
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "44",
+      "original": "―――Go to the church at night.\t...The conclusion draws near. \tBased on the pact with the spearman, you go to the battlefield.",
+      "traduccion": "―――Ve a la iglesia por la noche.\t...Se acerca el desenlace. \tEl pacto con el lancero te lleva al combate."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "45",
+      "original": "You've identified the remains.\tThe Cup of Heaven awaits you in the winter castle.\tGo and learn the truth.",
+      "traduccion": "Identificaste los restos.\tLa Copa del Cielo te espera en el castillo invernal.\tVe y descubre la verdad."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "46",
+      "original": "Go to Einzbern Castle.",
+      "traduccion": "Ve al castillo de los Einzbern."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "49",
+      "original": "...You've arrived.\tThe fourth night is finally ending.\tMake your final choice during your evening free time as you patrol the town.",
+      "traduccion": "...Has llegado.\tPor fin termina la cuarta noche.\tToma la decisión final durante tu tiempo libre nocturno, mientras patrullas la ciudad."
+    }
+  ]
+}

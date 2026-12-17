@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "82beb74d5c275c4784c7131fbd12972b01c413e5edac46b5d93ff46fd002cdff",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7t0pqsj5resakap392kiokli71.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41637",
+      "original": "\"Promo art #2.[lr]",
+      "traduccion": "\"Arte promocional n.º 2.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41638",
+      "original": "I'm curious about that tulip hat on the bottom right...\"",
+      "traduccion": "Me da curiosidad ese sombrero de tulipán de abajo a la derecha...\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41639",
+      "original": "\"You already know what it actually is.[br]Would you ever put that 'hat' on your head?\"",
+      "traduccion": "\"Ya sabes lo que es en realidad.[br]¿Alguna vez te pondrías ese «sombrero»?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41640",
+      "original": "\"Hard pass. I'd give it to someone who can wear it better.\"",
+      "traduccion": "\"Ni pensarlo. Se lo daría a quien lo pudiera lucir mejor.\""
+    }
+  ]
+}

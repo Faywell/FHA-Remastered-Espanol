@@ -1,0 +1,315 @@
+{
+  "sha256_origen": "bc1e99a3a8f85568cdef99bb3b6a78e43cb21385e6785553a71046512287d534",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6dqcshrvriv9p4pnbjr3bfjes0.epk",
+  "entradas": [
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "1159",
+      "original": "\"Wait, Saber. So you really can't eat octopus? I watched you eat it before.\"[lr]",
+      "traduccion": "\"Espera, Saber. ¿De verdad no puedes comer pulpo? Te he visto comerlo antes\".[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "1160",
+      "original": "\"I-I had no idea that this 'octopus' you speak of was that sea monster![lr]",
+      "traduccion": "\"¡N-no tenía idea de que ese ‘pulpo’ del que hablas era aquel monstruo marino![lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "1161",
+      "original": "...I can't believe I've actually been putting those undying-even-when-I-split-them-in-two dark gods from another realm into my mouth...!\"[lr]",
+      "traduccion": "...¡No puedo creer que me haya estado metiendo en la boca a esos dioses oscuros de otro mundo que ni partidos en dos se mueren...!\"[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "1162",
+      "original": "Another realm? Dark gods? That's just an exaggeration.",
+      "traduccion": "¿Otro mundo? ¿Dioses oscuros? Eso ya es exagerar."
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "1163",
+      "original": "\"What will you do, Shirou? Saber seems to be against this.\"[lr]",
+      "traduccion": "\"¿Qué vas a hacer, Shirou? Parece que Saber está en contra\".[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "1164",
+      "original": "\"Yeah[cacheimage storage=セイバー私服20a(中)][wvl][chgfg time=300 storage=セイバー私服20a(中) textoff=0]...\"[wm canskip=0][lr]",
+      "traduccion": "\"Sí[cacheimage storage=セイバー私服20a(中)][wvl][chgfg time=300 storage=セイバー私服20a(中) textoff=0]...\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "1165",
+      "original": "As if [chgfg time=200 storage=セイバー私服01c(中) textoff=0]it had come back to life after leaving the refrigerator, [retainhaze][movefg textoff=0 both=1 opacity=155 left=-244 top=-100 time=600 accel=0 storage=049_黒炎][chgfg time=200 storage=セイバー私服08c(中) textoff=0]the octopus begins to wrap its tentacles around my arm.[wm canskip=0]",
+      "traduccion": "Como si [chgfg time=200 storage=セイバー私服01c(中) textoff=0]hubiera vuelto a la vida al salir del refrigerador, [retainhaze][movefg textoff=0 both=1 opacity=155 left=-244 top=-100 time=600 accel=0 storage=049_黒炎][chgfg time=200 storage=セイバー私服08c(中) textoff=0]el pulpo empieza a enroscarme los tentáculos en el brazo.[wm canskip=0]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "1166",
+      "original": "\"A-and Rider, [cacheimage storage=ライダー私服01a(中)][wvl][wm canskip=0][stophaze][chgfg time=300 storage=ライダー私服01a(中) textoff=0]how can you bear to eat something like that!?\"[cacheimage storage=ライダー私服01a(中)][wvs][clfg textoff=0 time=100 storage=049_黒炎][lr]",
+      "traduccion": "\"Y-y tú, Rider, [cacheimage storage=ライダー私服01a(中)][wvl][wm canskip=0][stophaze][chgfg time=300 storage=ライダー私服01a(中) textoff=0]¡¿cómo puedes comer algo así?!\"[cacheimage storage=ライダー私服01a(中)][wvs][clfg textoff=0 time=100 storage=049_黒炎][lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "1167",
+      "original": "Her eyes seem to scream that she thought their shared continent must have engendered some kind of camaraderie.",
+      "traduccion": "Sus ojos parecen gritar que, por venir del mismo continente, esperaba encontrar algo de solidaridad."
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "1168",
+      "original": "\"I am not picky about eating sea creatures.[lr]",
+      "traduccion": "\"No soy exigente a la hora de comer animales marinos.[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "1169",
+      "original": "From my point of view, I have a similarly hard time believing that you can enjoy natto and salted plum.\"[lr]",
+      "traduccion": "A mí me cuesta igual de trabajo entender cómo puedes disfrutar del natto y las ciruelas en salmuera\".[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "1170",
+      "original": "Rider's eyes return the same sentiment, with the addition of an accusation of bad taste.",
+      "traduccion": "Los ojos de Rider devuelven el mismo mensaje, con un reproche adicional por su mal gusto."
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "1171",
+      "original": "...So she does admit to having foods she dislikes.[lr]",
+      "traduccion": "...Así que sí admite que hay cosas que no le gustan.[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "1172",
+      "original": "I've heard that foreigners who aren't used to natto and pickled plum tend to regard them poorly, and it seems that Rider is no exception.",
+      "traduccion": "He oído que a la gente de otros países que no está acostumbrada al natto y las ciruelas en salmuera no suelen gustarle. Parece que a Rider le pasa lo mismo."
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "1173",
+      "original": "\"...Hmph. They surprised me at first, but they are still delectable compared to the cheese or dried food we ate during war.\"[lr]",
+      "traduccion": "\"...Hum. Al principio me sorprendieron, pero son exquisitos al lado del queso o las provisiones secas que comíamos en la guerra\".[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "1174",
+      "original": "Ah, that makes sense. Fermented foods are no match for that I suppose.",
+      "traduccion": "Ah, tiene sentido. Supongo que la comida fermentada no se compara con eso."
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "1175",
+      "original": "While feeling impressed by Saber's life experience, [se storage=se420.wav][se storage=se419.wav][shock vmax=15 time=300 count=2]I peel the octopus off my hand and put it on the cutting board.[lr]",
+      "traduccion": "Impresionado por lo que le tocó vivir a Saber, [se storage=se420.wav][se storage=se419.wav][shock vmax=15 time=300 count=2]me despego el pulpo de la mano y lo pongo sobre la tabla de cortar.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "1176",
+      "original": "Neither Saber nor Rider are paying any attention to my actions anymore.",
+      "traduccion": "A estas alturas ni Saber ni Rider prestan atención a lo que hago."
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "1177",
+      "original": "\"And what about the way you drench your food in olive oil? It smothers all the qualities of the food.\"[lr]",
+      "traduccion": "\"¿Y esa costumbre tuya de bañar la comida en aceite de oliva? Así le tapas todas sus cualidades\".[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "1178",
+      "original": "[fg left=0 opacity=0 index=500 top=0 time=200 storage=black textoff=0][movefg opacity=80 left=0 top=0 time=800 accel=0 storage=black textoff=0]Ahh... Rider does frequently add olive oil to her food.[wm canskip=0]",
+      "traduccion": "[fg left=0 opacity=0 index=500 top=0 time=200 storage=black textoff=0][movefg opacity=80 left=0 top=0 time=800 accel=0 storage=black textoff=0]Ah... Rider sí le echa aceite de oliva a la comida con frecuencia.[wm canskip=0]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "1179",
+      "original": "\"I'm free to enjoy my meals the way I see fit.[lr]",
+      "traduccion": "\"Tengo derecho a disfrutar de la comida como me parezca.[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "1180",
+      "original": "To begin with, we are Servants. [cacheimage storage=ライダー私服01d(中)][wvl][chgfg time=300 storage=ライダー私服01d(中) textoff=0][movefg opacity=170 left=0 top=0 time=800 accel=0 storage=black textoff=0]It makes no sense to be so scrupulous about food when we don't even need to eat.[lr]",
+      "traduccion": "Para empezar, somos Servants. [cacheimage storage=ライダー私服01d(中)][wvl][chgfg time=300 storage=ライダー私服01d(中) textoff=0][movefg opacity=170 left=0 top=0 time=800 accel=0 storage=black textoff=0]No tiene sentido ponerse tan exigente con la comida cuando ni siquiera necesitamos comer.[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "1181",
+      "original": "Saber, I sometimes find your preferences to be rather shallow.\"[wm canskip=0][lr]",
+      "traduccion": "Saber, a veces tus gustos me parecen un tanto superficiales\".[wm canskip=0][lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "1182",
+      "original": "\"Oh? Are you saying dressing up as a store clerk, out of your desire to own a bicycle or a motorcycle, isn't shallow for a Servant then?\"",
+      "traduccion": "\"¿Ah, sí? ¿Y a un Servant no le queda superficial vestirse de dependienta solo porque quiere comprarse una bicicleta o una moto?\""
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "1183",
+      "original": "...!?[lr]",
+      "traduccion": "¡¿...?![lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "1184",
+      "original": "Man, I was so focused on cooking that I didn't realize what a debacle this is turning into![lr]",
+      "traduccion": "¡Vaya, estaba tan concentrado en cocinar que no vi el desastre que se está armando![lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "1185",
+      "original": "This is bad. I can see either my beloved house or this whole area being reduced to rubble if I don't do something fast...!",
+      "traduccion": "Esto va mal. Si no hago algo rápido, me van a reducir a escombros mi querida casa o el vecindario entero...!"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "1186",
+      "original": "\"Senpai, I'll help you make lunch.\"[lr]",
+      "traduccion": "\"Senpai, te voy a ayudar a preparar el almuerzo\".[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "1187",
+      "original": "\"Sakura...! Great timing![lr]",
+      "traduccion": "\"¡Sakura...! ¡Llegas justo a tiempo![lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "1188",
+      "original": "I-I'm good right now, but can you stop Saber and Rider?\"[lr]",
+      "traduccion": "P-por ahora me las arreglo. ¿Puedes detener a Saber y a Rider?\"[lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "1189",
+      "original": "\"Uh, okay...[seloop storage=se373.wav][wvl canskip=false time=400][sestop time=3000 nowait=1][clfg time=300 rule=シャッター左から pos=all textoff=0] Oh Rider, what are you doing with Saber now?[lr]",
+      "traduccion": "\"Eh, sí...[seloop storage=se373.wav][wvl canskip=false time=400][sestop time=3000 nowait=1][clfg time=300 rule=シャッター左から pos=all textoff=0] Ay, Rider, ¿qué haces ahora con Saber?[lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "1190",
+      "original": "...Don't tell me you're about to break the table over a petty argument like the other day?\"",
+      "traduccion": "...No me digas que están por romper la mesa por una tontería, como el otro día\"."
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "1191",
+      "original": "\"S-Sakura!?[lr]",
+      "traduccion": "\"¡¿S-Sakura?![lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "1192",
+      "original": "N-no, it's nothing serious.[lr]",
+      "traduccion": "N-no, no es nada serio.[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "1193",
+      "original": "Right, Saber? We were just discussing our culinary preferences[line len=2]\"[lr]",
+      "traduccion": "¿Verdad, Saber? Solo hablábamos de nuestros gustos culinarios[line len=2]\"[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "1194",
+      "original": "\"Y-yes, of course, Rider![lr]",
+      "traduccion": "\"¡S-sí, claro, Rider![lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "1195",
+      "original": "We were encouraging each other to try the unique flavors of Japan's dried foods!\"",
+      "traduccion": "¡Nos animábamos mutuamente a probar el sabor tan particular de las provisiones secas de Japón!\""
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "1196",
+      "original": "Their defense sure is slapdash.[lr]",
+      "traduccion": "Sí que se las arreglaron mal para defenderse.[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "1197",
+      "original": "\"...Maybe they'll learn a thing or two, at least.\"[lr]",
+      "traduccion": "\"...Al menos quizá aprendan algo\".[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "1198",
+      "original": "I thank Sakura as she starts lecturing them and begin cutting the ingredients.[lr]",
+      "traduccion": "Le doy las gracias a Sakura mientras empieza a regañarlas y me pongo a cortar los ingredientes.[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "1199",
+      "original": "I'll prepare some natto and dried fish too, just to make things fair.",
+      "traduccion": "También prepararé natto y pescado seco, para que sea justo."
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "1200",
+      "original": "Now...[lr]",
+      "traduccion": "Ahora bien...[lr]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "1201",
+      "original": "Why don't we make these two each face their weaknesses, as a mutual step towards improving their friendship?",
+      "traduccion": "¿Y si hago que las dos se enfrenten a sus debilidades para que se lleven un poco mejor?"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "901132",
+      "original": "\"Shirou, what is this?\"[r]",
+      "traduccion": "\"Shirou, ¿qué es esto?\"[r]"
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 2816,
+      "columna": "string",
+      "id": "308008",
+      "original": "6. Inoshikacho (5 pts)",
+      "traduccion": "6. Inoshikacho (5 ptos.)"
+    },
+    {
+      "linea": 2817,
+      "columna": "string",
+      "id": "308009",
+      "original": "Add 1 pt for each additional Tane card.",
+      "traduccion": "Suma 1 punto por cada carta Tane adicional."
+    },
+    {
+      "linea": 2818,
+      "columna": "string",
+      "id": "308010",
+      "original": "7. Akatan (5 pts)",
+      "traduccion": "7. Akatan (5 ptos.)"
+    },
+    {
+      "linea": 2819,
+      "columna": "string",
+      "id": "308011",
+      "original": "8. Aotan (5 pts)",
+      "traduccion": "8. Aotan (5 ptos.)"
+    },
+    {
+      "linea": 2820,
+      "columna": "string",
+      "id": "308012",
+      "original": "Add 1 pt for each additional Tan card",
+      "traduccion": "Suma 1 punto por cada carta Tan adicional"
+    },
+    {
+      "linea": 2821,
+      "columna": "string",
+      "id": "308013",
+      "original": "9. Tane (1 pt)",
+      "traduccion": "9. Tane (1 pto.)"
+    },
+    {
+      "linea": 2822,
+      "columna": "string",
+      "id": "308014",
+      "original": "Five Tane cards. Add 1 pt for each additional Tane card.",
+      "traduccion": "Cinco cartas Tane. Suma 1 punto por cada carta Tane adicional."
+    },
+    {
+      "linea": 2823,
+      "columna": "string",
+      "id": "308015",
+      "original": "10. Tan (1 pt)",
+      "traduccion": "10. Tan (1 pto.)"
+    },
+    {
+      "linea": 2824,
+      "columna": "string",
+      "id": "308016",
+      "original": "Five Tan cards. Add 1 pt for each additional Tan card.",
+      "traduccion": "Cinco cartas Tan. Suma 1 punto por cada carta Tan adicional."
+    },
+    {
+      "linea": 2825,
+      "columna": "string",
+      "id": "308017",
+      "original": "11. Duplicate Akatan/Aotan (10 pts)",
+      "traduccion": "11. Akatan/Aotan simultáneos (10 ptos.)"
+    },
+    {
+      "linea": 2826,
+      "columna": "string",
+      "id": "308018",
+      "original": "Add 1 pt for each additional Tan card",
+      "traduccion": "Suma 1 punto por cada carta Tan adicional"
+    },
+    {
+      "linea": 2827,
+      "columna": "string",
+      "id": "308019",
+      "original": "12. Kasu (1 pt)",
+      "traduccion": "12. Kasu (1 pto.)"
+    },
+    {
+      "linea": 2828,
+      "columna": "string",
+      "id": "308020",
+      "original": "Ten Kasu cards.",
+      "traduccion": "Diez cartas Kasu."
+    },
+    {
+      "linea": 2829,
+      "columna": "string",
+      "id": "308021",
+      "original": "Add 1 pt for each additional card    ×10",
+      "traduccion": "Suma 1 punto por cada carta adicional    ×10"
+    },
+    {
+      "linea": 2830,
+      "columna": "string",
+      "id": "308022",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 2831,
+      "columna": "string",
+      "id": "308023",
+      "original": "View cards",
+      "traduccion": "Ver cartas"
+    },
+    {
+      "linea": 2832,
+      "columna": "string",
+      "id": "308024",
+      "original": "View hands",
+      "traduccion": "Ver combinaciones"
+    },
+    {
+      "linea": 2833,
+      "columna": "string",
+      "id": "309001",
+      "original": "On",
+      "traduccion": "Sí"
+    },
+    {
+      "linea": 2834,
+      "columna": "string",
+      "id": "309002",
+      "original": "Off",
+      "traduccion": "No"
+    },
+    {
+      "linea": 2837,
+      "columna": "string",
+      "id": "309005",
+      "original": "(Can create a hand with \"Cherry and Curtain,\" \"Grass with Moon,\" and \"Chrysanthemum with Cup\")",
+      "traduccion": "(Se puede formar una combinación con «Cerezo y cortina», «Hierba con luna» y «Crisantemo con copa»)"
+    },
+    {
+      "linea": 2838,
+      "columna": "string",
+      "id": "309006",
+      "original": "Downpour",
+      "traduccion": "Aguacero"
+    },
+    {
+      "linea": 2839,
+      "columna": "string",
+      "id": "309007",
+      "original": "(Can create \"Tsukimizake\" or \"Hanamizake\" with \"Ono-no-Toufuu with Frog\")",
+      "traduccion": "(Se puede formar «Tsukimizake» o «Hanamizake» con «Ono-no-Toufuu con rana»)"
+    },
+    {
+      "linea": 2841,
+      "columna": "string",
+      "id": "309009",
+      "original": "(Counts as Shiko if \"Ono-no-Toufuu with Frog\" is included)",
+      "traduccion": "(Cuenta como Shiko si incluye «Ono-no-Toufuu con rana»)"
+    },
+    {
+      "linea": 2842,
+      "columna": "string",
+      "id": "309010",
+      "original": "Doubled during Koi-Koi",
+      "traduccion": "Se duplica durante el Koi-Koi"
+    },
+    {
+      "linea": 2843,
+      "columna": "string",
+      "id": "309011",
+      "original": "(If the opponent is in Koi-Koi, points are doubled)",
+      "traduccion": "(Si el rival está en Koi-Koi, los puntos se duplican)"
+    },
+    {
+      "linea": 2844,
+      "columna": "string",
+      "id": "309012",
+      "original": "Doubled at 7+ points",
+      "traduccion": "Se duplica a partir de 7 puntos"
+    },
+    {
+      "linea": 2845,
+      "columna": "string",
+      "id": "309013",
+      "original": "Two Hands",
+      "traduccion": "Doble combinación"
+    },
+    {
+      "linea": 2846,
+      "columna": "string",
+      "id": "309014",
+      "original": "(\"Chrysanthemum with Cup\" and \"Paulownia and Phoenix\" cards also count as Kasu cards)",
+      "traduccion": "(«Crisantemo con copa» y «Paulonia con fénix» también cuentan como cartas Kasu)"
+    },
+    {
+      "linea": 2847,
+      "columna": "string",
+      "id": "309015",
+      "original": "Using Noble Phantasms",
+      "traduccion": "Uso de Noble Phantasms"
+    },
+    {
+      "linea": 2848,
+      "columna": "string",
+      "id": "309016",
+      "original": "(MP can be spent to use powerful Noble Phantasms)",
+      "traduccion": "(Puedes gastar MP para usar poderosos Noble Phantasms)"
+    },
+    {
+      "linea": 2849,
+      "columna": "string",
+      "id": "309017",
+      "original": "Carnage Mode",
+      "traduccion": "Modo Carnage"
+    },
+    {
+      "linea": 2850,
+      "columna": "string",
+      "id": "309018",
+      "original": "(MP cap and recovery amount are doubled)",
+      "traduccion": "(El máximo de MP y la cantidad recuperada se duplican)"
+    },
+    {
+      "linea": 2851,
+      "columna": "string",
+      "id": "310001",
+      "original": "※It's really too bad.",
+      "traduccion": "※Es una verdadera lástima."
+    },
+    {
+      "linea": 2852,
+      "columna": "string",
+      "id": "310002",
+      "original": "※Whew Cobra: Means that they're about to do something bad.",
+      "traduccion": "※Uf, Cobra: significa que están a punto de hacer algo malo."
+    },
+    {
+      "linea": 2853,
+      "columna": "string",
+      "id": "310003",
+      "original": "   Heed my words.",
+      "traduccion": "   Escucha mis palabras."
+    },
+    {
+      "linea": 2854,
+      "columna": "string",
+      "id": "310004",
+      "original": "My will creates your body, and your sword creates my destiny.\tIf you heed the Grail's call and abide by this will and reason, then answer me!",
+      "traduccion": "Mi voluntad crea tu cuerpo, y tu espada forja mi destino.\tSi respondes al llamado del Grial y acatas esta voluntad y su razón, ¡respóndeme!"
+    },
+    {
+      "linea": 2855,
+      "columna": "string",
+      "id": "310005",
+      "original": "I hereby swear...\t",
+      "traduccion": "Por la presente juro...\t"
+    },
+    {
+      "linea": 2856,
+      "columna": "string",
+      "id": "310006",
+      "original": "You who guards the three words of power,\tcome forth from the circle of binding, Guardian of the Scales!",
+      "traduccion": "Tú que custodias las tres palabras de poder,\t¡sal del círculo que te ata, Guardian of the Scales!"
+    },
+    {
+      "linea": 2857,
+      "columna": "string",
+      "id": "310007",
+      "original": "Urrah!",
+      "traduccion": "¡Urrah!"
+    },
+    {
+      "linea": 2858,
+      "columna": "string",
+      "id": "310008",
+      "original": "Daah!",
+      "traduccion": "¡Daah!"
+    },
+    {
+      "linea": 2859,
+      "columna": "string",
+      "id": "310009",
+      "original": "Kah!",
+      "traduccion": "¡Kah!"
+    },
+    {
+      "linea": 2861,
+      "columna": "string",
+      "id": "311002",
+      "original": "MP cost: 15",
+      "traduccion": "Costo de MP: 15"
+    },
+    {
+      "linea": 2862,
+      "columna": "string",
+      "id": "311003",
+      "original": "Activates automatically during the opponent's round.",
+      "traduccion": "Se activa automáticamente durante el turno del rival."
+    },
+    {
+      "linea": 2863,
+      "columna": "string",
+      "id": "311004",
+      "original": "Reduces damage dealt by your opponent to half of your remaining points or less.",
+      "traduccion": "Reduce el daño que inflige el rival a la mitad de tus puntos restantes o menos."
+    },
+    {
+      "linea": 2864,
+      "columna": "string",
+      "id": "311005",
+      "original": "Example",
+      "traduccion": "Ejemplo"
+    },
+    {
+      "linea": 2865,
+      "columna": "string",
+      "id": "311006",
+      "original": "Opponent's damage points\t15 pts",
+      "traduccion": "Daño del rival\t15 ptos."
+    },
+    {
+      "linea": 2866,
+      "columna": "string",
+      "id": "311007",
+      "original": "Your remaining points    6 pts",
+      "traduccion": "Tus puntos restantes    6 ptos."
+    },
+    {
+      "linea": 2867,
+      "columna": "string",
+      "id": "311008",
+      "original": "No matter how high the\topponent's attack damage,\tforcibly reduce it to half of your remaining points or less\t(if your remaining score is 1, all damage is negated).",
+      "traduccion": "Por mucho daño que haga\tel ataque del rival,\tse reduce a la mitad de tus puntos restantes o menos\t(si te queda 1 punto, el daño se anula)."
+    },
+    {
+      "linea": 2868,
+      "columna": "string",
+      "id": "311009",
+      "original": "Total damage points    3 pts",
+      "traduccion": "Daño total    3 ptos."
+    },
+    {
+      "linea": 2870,
+      "columna": "string",
+      "id": "311011",
+      "original": "MP cost: 3",
+      "traduccion": "Costo de MP: 3"
+    }
+  ]
+}

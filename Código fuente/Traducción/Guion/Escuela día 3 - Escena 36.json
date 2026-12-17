@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "9d5e36afecd970ef780cb1ba22d22b4be1537ecc30c0b6375b814304296df64c",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/436bh182hmctta3b6hfnqdcs4l.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "9098",
+      "original": "It's the schoolyard in the afternoon.[lr]",
+      "traduccion": "Es por la tarde, en el patio de la escuela.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "9099",
+      "original": "It must be downtime, as there are no club activities going on.[lr]",
+      "traduccion": "Debe ser la hora de descanso, porque los clubes no tienen ninguna actividad.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "9100",
+      "original": "As I'm gazing at the quiet schoolyard, I feel like I see a familiar back from afar.[lr]",
+      "traduccion": "Mientras contemplo el patio en silencio, me parece reconocer a alguien de espaldas en la distancia.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "9101",
+      "original": "\"No... That's...\"",
+      "traduccion": "\"No... Es...\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "9102",
+      "original": "I catch up to them.[lr]",
+      "traduccion": "Me acerco hasta alcanzarla.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "9103",
+      "original": "\"Huh? No, it really is her.\"[lr]",
+      "traduccion": "\"¿Eh? Sí, de verdad es ella.\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "9104",
+      "original": "I thought I was seeing things, but it's Rider after all.",
+      "traduccion": "Creí que eran imaginaciones mías, pero sí, es Rider."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "9105",
+      "original": "\"Hey, Rider.\"[lr]",
+      "traduccion": "\"Hola, Rider.\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "9106",
+      "original": "\"...Oh, Shirou.\"[lr]",
+      "traduccion": "\"...Ah, Shirou.\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "9107",
+      "original": "[clfg textoff=0 pos=all time=300]I call after her and walk on the dry grass.[lr]",
+      "traduccion": "[clfg textoff=0 pos=all time=300]La llamo y camino sobre el pasto seco.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "9108",
+      "original": "My footsteps are noisy, so Rider probably would've noticed even if I had approached quietly.",
+      "traduccion": "Mis pasos hacen ruido, así que Rider seguramente me habría oído aunque me hubiera acercado con cuidado."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "9109",
+      "original": "\"It's rare for you to come to the school on a weekend.\"[lr]",
+      "traduccion": "\"Qué raro que vengas a la escuela un fin de semana.\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "9110",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "9111",
+      "original": "\"Do you have business with Sakura?\"[lr]",
+      "traduccion": "\"¿Tienes algo que hacer con Sakura?\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "9112",
+      "original": "When Rider comes to school, it often has to do with Sakura.[lr]",
+      "traduccion": "Cuando Rider viene a la escuela, casi siempre tiene que ver con Sakura.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "9113",
+      "original": "Rider has no business if it isn't about Sakura.",
+      "traduccion": "Si no es por Sakura, Rider no tiene nada que hacer aquí."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "9114",
+      "original": "\"Yes, however, I have already finished my business with Sakura. I was just waiting around here.\"[lr]",
+      "traduccion": "\"Sí, pero ya terminé lo que tenía que hacer con Sakura. Solo esperaba por aquí.\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "9115",
+      "original": "\"At such a lonesome place? Wouldn't you feel better out front?\"[lr]",
+      "traduccion": "\"¿En un lugar tan solitario? ¿No estarías más cómoda en la entrada?\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "9116",
+      "original": "\"It would cause Sakura trouble if I were loitering around the archery range or places that would attract people's attention.\"",
+      "traduccion": "\"Le causaría problemas a Sakura si anduviera por el campo de tiro o por otros lugares donde llamaría la atención.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "9117",
+      "original": "I see, so that's the reason.[lr]",
+      "traduccion": "Ya veo, conque es por eso.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "9118",
+      "original": "But... It's not good to be waiting for Sakura forever in a place like this.[lr]",
+      "traduccion": "Pero... tampoco es bueno que espere a Sakura indefinidamente en un lugar como este.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "9119",
+      "original": "It would be good if Rider could go inside the archery range, but... Hmm, I wonder if there's a way to get outsiders into the range...",
+      "traduccion": "Lo ideal sería que Rider pudiera entrar al campo de tiro, pero... Mmm, ¿habrá alguna forma de que entre alguien de fuera?"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "9120",
+      "original": "\"Oh, yeah. Do you want to try shooting a bow, Rider?\"[lr]",
+      "traduccion": "\"Ah, ya sé. ¿Te gustaría probar a disparar con arco, Rider?\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "9121",
+      "original": "\"Me? [cacheimage storage=ライダー私服04g(中)][wvl][chgfg storage=ライダー私服04g(中) time=300 textoff=0]I am not good with projectiles, but...\"",
+      "traduccion": "\"¿Yo? [cacheimage storage=ライダー私服04g(中)][wvl][chgfg storage=ライダー私服04g(中) time=300 textoff=0]No tengo mucha destreza con los proyectiles, pero...\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "9122",
+      "original": "Is it because her class is Rider?[lr]",
+      "traduccion": "¿Será porque su clase es Rider?[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "9123",
+      "original": "But depending on the hero, there are some who have a varied ability that corresponds to multiple classes.[lr]",
+      "traduccion": "Aunque, según el héroe, algunos tienen aptitudes tan variadas que encajan en más de una clase.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "9124",
+      "original": "I look at Rider up and down.[lr]",
+      "traduccion": "Miro a Rider de arriba abajo.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "9125",
+      "original": "She's strong and has a taste for martial arts, so I think it would be good to start kyudo.",
+      "traduccion": "Es fuerte y le gustan las artes marciales, así que creo que el kyudo le vendría bien."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "9126",
+      "original": "\"...You seem like you would have a good aptitude, and I would think that Sakura would be happy to teach you a lot of things. That way, it won't be weird for you to be at the archery range either.\"[lr]",
+      "traduccion": "\"...Parece que se te daría bien, y creo que a Sakura le encantaría enseñarte muchas cosas. Así tampoco sería raro verte en el campo de tiro.\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "9127",
+      "original": "[chgfg time=300 storage=ライダー私服01a(中)]Rider teaches Sakura magecraft, but it'd be nice for her to be the one being taught at times. It should be motivating for Sakura too.",
+      "traduccion": "[chgfg time=300 storage=ライダー私服01a(中)]Rider le enseña hechicería a Sakura, pero estaría bien que a veces fuera ella quien aprendiera. A Sakura también la motivaría."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "9128",
+      "original": "\"...Will you teach me then?\"[lr]",
+      "traduccion": "\"...¿Me enseñarás tú entonces?\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "9129",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "9130",
+      "original": "\"You're Sakura's teacher, right?[lr]",
+      "traduccion": "\"Tú le enseñaste a Sakura, ¿verdad?[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "9131",
+      "original": "The secret to improvement when learning the arts is to learn from the best.\"[lr]",
+      "traduccion": "El secreto para progresar en un arte es aprender de los mejores.\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "9132",
+      "original": "\"N-No, that's a bit troubling.\"",
+      "traduccion": "\"N-no, eso sería un poco complicado.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "9133",
+      "original": "A private lesson with Rider sounds tempting, but because it's so tempting, there's a problem.",
+      "traduccion": "Una clase particular con Rider suena tentadora, y precisamente por eso hay un problema."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "9134",
+      "original": "\"See, the captain of the kyudo club is Sakura, and she's pretty good at teaching. I can shoot arrows, but I'm bad at instructing[line len=3]\"[lr]",
+      "traduccion": "\"Mira, Sakura es la capitana del club de kyudo y se le da bien enseñar. Yo sé disparar, pero soy un desastre como instructor[line len=3]\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "9135",
+      "original": "\"Is that really the case?[lr]",
+      "traduccion": "\"¿De verdad?[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "9136",
+      "original": "You do lack words. However, it is thanks to you that Sakura was able to acquire the skills to make such wonderful food.\"",
+      "traduccion": "Sí que eres de pocas palabras. Sin embargo, gracias a ti Sakura aprendió a preparar comida tan maravillosa.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "9137",
+      "original": "\"I appreciate you saying that, but...you see, Sakura will also be happy if you start learning how to shoot a bow, and it's not good for me to intrude.\"",
+      "traduccion": "\"Te agradezco que digas eso, pero... a Sakura también le dará gusto que aprendas a disparar, y no me parece bien entrometerme.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "9138",
+      "original": "\"I see... [cacheimage storage=ライダー私服04g(中)][wvl canskip=0 time=800][chgfg storage=ライダー私服04g(中) time=300 textoff=0]Then, I shall discuss with Sakura next time.[lr]",
+      "traduccion": "\"Entiendo... [cacheimage storage=ライダー私服04g(中)][wvl canskip=0 time=800][chgfg storage=ライダー私服04g(中) time=300 textoff=0]Entonces lo hablaré con Sakura la próxima vez.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "9139",
+      "original": "Sakura told me to cook, but I think I am more cut out for the bow.\"",
+      "traduccion": "Sakura me dijo que aprendiera a cocinar, pero creo que el arco se me da mejor.\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "9140",
+      "original": "\"Oh. Um, it might be better to learn both at the same time...\"[lr]",
+      "traduccion": "\"Ah. Eh... quizá te convenga aprender las dos cosas a la vez...\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "9141",
+      "original": "\"No. I am not skillful enough to be able to improve at two things at once.[lr]",
+      "traduccion": "\"No. No tengo la habilidad necesaria para mejorar en dos cosas a la vez.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "9142",
+      "original": "I will tell Sakura that you said to learn the bow rather than cooking.\"",
+      "traduccion": "Le diré a Sakura que tú me recomendaste aprender a usar el arco en vez de cocinar.\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "9143",
+      "original": "\"Oof...\"[lr]",
+      "traduccion": "\"Uf...\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "9144",
+      "original": "...That was literally stirring up a hornet's nest... Oh well, I'll think of how to follow up on this later...[lr]",
+      "traduccion": "...Acabo de meterme en un buen lío... En fin, luego pensaré cómo arreglarlo...[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "9145",
+      "original": "\"Also, another way for you to be at Homurahara without it being weird is... How about becoming a transfer student?\"",
+      "traduccion": "\"Otra manera de que puedas estar en Homurahara sin que resulte raro sería... ¿Y si te inscribieras como alumna nueva?\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "9146",
+      "original": "\"...[wait canskip=0 time=800][chgfg storage=ライダー私服04e(中) time=300][say storage=sch0336_rad_0100 name=ライダー]No, I do not think that is realistic.[lr]",
+      "traduccion": "\"...[wait canskip=0 time=800][chgfg storage=ライダー私服04e(中) time=300][say storage=sch0336_rad_0100 name=ライダー]No, no creo que sea realista.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "9147",
+      "original": "Maybe if it were Saber, but I could not possibly look good in those uniforms.\"[lr]",
+      "traduccion": "Tal vez si fuera Saber, pero no hay manera de que a mí me quede bien ese uniforme.\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "9148",
+      "original": "That kind of dress-up would be fun too, but... Wait, hold on.[lr]",
+      "traduccion": "También sería divertido verla vestida así, pero... Un momento.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "9149",
+      "original": "The Homurahara uniforms aren't the only costumes here.",
+      "traduccion": "Los uniformes de Homurahara no son la única opción."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "9150",
+      "original": "\"That's right, Rider. You should become the school nurse.\"[lr]",
+      "traduccion": "\"Eso es, Rider. Deberías ser la enfermera de la escuela.\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "9151",
+      "original": "\"Pardon?\"[lr]",
+      "traduccion": "\"¿Perdón?\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "9152",
+      "original": "\"The nurse's office teacher. You'd look good in a white coat, Rider.\"",
+      "traduccion": "\"La encargada de la enfermería. Una bata blanca te quedaría bien, Rider.\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "9153",
+      "original": "If Rider became the school nurse...[lr]",
+      "traduccion": "Si Rider fuera la enfermera de la escuela...[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "9154",
+      "original": "I bet there would be a long line at the nurse's office. The boys would go insane if there was such a beautiful school nurse.[lr]",
+      "traduccion": "Seguro que se formaría una fila larguísima en la enfermería. Los chicos se volverían locos con una enfermera tan hermosa.[lr]"
+    }
+  ]
+}

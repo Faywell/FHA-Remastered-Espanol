@@ -1,0 +1,287 @@
+{
+  "sha256_origen": "686cf26f14ece7b18ce23dcd4b61f6051a03dc29e30a0bfb855d5f2e2710aebc",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/28efftgc8opkti8b8ndsrirhcl.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "22208",
+      "original": "The sky is clear.[lr]",
+      "traduccion": "El cielo está despejado.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "22209",
+      "original": "The strong sunlight numbs my sense of the seasons.[lr]",
+      "traduccion": "El sol pega tan fuerte que me hace olvidar en qué estación estamos.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "22210",
+      "original": "The sea breeze brushing against my cheeks feels good, and the cries of the black-tailed gulls ease my loneliness.[lr]",
+      "traduccion": "La brisa marina me acaricia las mejillas y los gritos de las gaviotas de cola negra me alivian la soledad.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "22211",
+      "original": "[se volume=50 storage=se544.wav]A perfect location that brings no complaints.[lr]",
+      "traduccion": "[se volume=50 storage=se544.wav]Un lugar perfecto. No hay de qué quejarse.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "22212",
+      "original": "Fuyuki's port would be a breath of fresh air for an old man who enjoys afternoon walks or an athlete training for a marathon. However...",
+      "traduccion": "El puerto de Fuyuki sería un soplo de aire fresco para un anciano que disfruta de sus paseos vespertinos o un atleta que se entrena para un maratón. Y, sin embargo..."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "22213",
+      "original": "Because of these two polar opposites, there is a hostile atmosphere...![lr]",
+      "traduccion": "¡Por culpa de estos dos polos opuestos, el ambiente es hostil...![lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "22214",
+      "original": "\"There's another person now...!?\"[lr]",
+      "traduccion": "\"¿¡Ahora hay alguien más...!?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "22215",
+      "original": "Behind Lancer...[lr]",
+      "traduccion": "Detrás de Lancer...[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "22216",
+      "original": "That man in brown, with a reliable back that shines, is without a doubt a new person with a lot of free time...![wm canskip=0]",
+      "traduccion": "¡Ese hombre de marrón, de espalda resplandeciente y confiable, es sin duda otro sujeto con demasiado tiempo libre...![wm canskip=0]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "22217",
+      "original": "\"Heh, the 16th yellowtail caught.[lr]",
+      "traduccion": "\"Je, la seriola número dieciséis.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "22218",
+      "original": "This is a good fishing port; I can catch fish in an interesting way. By the way, how many have you caught, man behind me?\"[lr]",
+      "traduccion": "Este sí que es un buen puerto. Puedo pescar de formas interesantes. Por cierto, ¿cuántos llevas, tú que estás detrás de mí?\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "22219",
+      "original": "\"Shut up, why do I have to answer you? You're loud, do it somewhere else.\"",
+      "traduccion": "\"Cállate. ¿Por qué tendría que responderte? Haces demasiado ruido. Vete a otro lado\"."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "22220",
+      "original": "\"Ha ha ha. You only have eight mackerels so far?[lr]",
+      "traduccion": "\"Ja, ja, ja. ¿Solo llevas ocho caballas?[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "22221",
+      "original": "That must be the most you can do with an outdated fishing style. [wvl][se storage=se608.wav]The 17th fish caaaught!\"[cacheimage storage=090_釣notice01][wvs][movefg textoff=0 opacity=255 left=45 top=290 time=500 accel=-2 storage=090_釣notice01][wm canskip=0]",
+      "traduccion": "Debe de ser lo máximo que puedes conseguir con una forma de pescar tan anticuada. [wvl][se storage=se608.wav]¡Y sacamos el pez número diecisieeete!\"[cacheimage storage=090_釣notice01][wvs][movefg textoff=0 opacity=255 left=45 top=290 time=500 accel=-2 storage=090_釣notice01][wm canskip=0]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "22222",
+      "original": "\"Shut up I said, you modern wannabe! The fish's gonna escape!\"",
+      "traduccion": "\"¡Te dije que te callaras, moderno de pacotilla! ¡Se me va a escapar el pez!\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "22223",
+      "original": "\"Heh. You've stooped low to blame your lack of ability on others, Lancer. If the nearby fish are running away, you can just switch to reel fishing.[lr]",
+      "traduccion": "\"Je. Qué bajo has caído, Lancer, culpando a otros por tu falta de habilidad. Si se te escapan los peces de cerca, cambia a la pesca con carrete.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "22224",
+      "original": "Most of all, I don't think that a caveman like you can understand anything about reel fishing but[line len=2]oh sorry, 18th caaaught!\"",
+      "traduccion": "Sobre todo, no espero que un cavernícola como tú entienda nada de pescar con carrete, pero[line len=2]ah, disculpa. ¡Y sacamos el dieciooocho!\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "22225",
+      "original": "The man in the red jacket cheers.[lr]",
+      "traduccion": "El hombre de la chaqueta roja celebra.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "22226",
+      "original": "[font italic=true]...That's weird.[font italic=false][lr]",
+      "traduccion": "[font italic=true]...Qué raro.[font italic=false][lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "22227",
+      "original": "[font italic=true]Was seeing adults acting like kids this hard to watch...?[font italic=false]",
+      "traduccion": "[font italic=true]¿Siempre fue tan incómodo ver a adultos comportarse como niños...?[font italic=false]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "22228",
+      "original": "\"...Wait, what is that?\"[lr]",
+      "traduccion": "\"...Espera, ¿qué es eso?\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "22229",
+      "original": "...I really want to look away even though it's about myself.[lr]",
+      "traduccion": "...Quiero mirar a otro lado, aunque en el fondo tenga que ver conmigo.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "22230",
+      "original": "His pants and jacket are decked out like Gyoshin, and his rod of bad taste is made of high quality 99% carbon, with no expense spared.[lr]",
+      "traduccion": "El pantalón y la chaqueta parecen sacados de Gyoshin. La caña, de pésimo gusto, es de fibra de carbono de alta calidad al 99 %. No escatimó en gastos.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "22231",
+      "original": "The reel is a crystallization of modern technology, with sixteen precision ball bearings and an electric-powered high-speed reeling system...!",
+      "traduccion": "¡El carrete es el resultado de lo mejor de la tecnología moderna, con dieciséis rodamientos de precisión y un sistema eléctrico para recoger el sedal a gran velocidad...!"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "22232",
+      "original": "\"...Lucky. That's the newest reel model...\"[lr]",
+      "traduccion": "\"...Qué suerte. Es el último modelo de carrete...\".[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "22233",
+      "original": "The man in red's reel is a masterpiece that is equal to or even surpasses Lancer's animal instinct.[lr]",
+      "traduccion": "El carrete del hombre de rojo es una obra maestra a la altura del instinto animal de Lancer, o incluso superior.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "22234",
+      "original": "If you input data into it, the reel will do the rest. It's so high-tech that it's hard to tell if he's coming to fish or if he's checking up on the machine's condition.",
+      "traduccion": "Le introduces los datos y el carrete hace el resto. Tiene tanta tecnología que no sé si vino a pescar o a comprobar cómo funciona la máquina."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "22235",
+      "original": "All the other types of options are cutting-edge, high-end products.[lr]",
+      "traduccion": "Todos los demás accesorios son de gama alta y de última generación.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "22236",
+      "original": "The price of that equipment sums up to 203,000 yen. Such extravagance.[lr]",
+      "traduccion": "El equipo cuesta en total 203.000 yenes. Qué derroche.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "22237",
+      "original": "By the way, it goes without saying that [font italic=true]all[font italic=false] of them are fakes made from Projection.",
+      "traduccion": "Por cierto, sobra decir que [font italic=true]todo[font italic=false] es falso y está hecho mediante Projection."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "22238",
+      "original": "\"Ha ha ha. At this rate, the match will be settled before dawn! I started with a light warm-up, but it seems there's no need to see how it goes.[lr]",
+      "traduccion": "\"Ja, ja, ja. ¡A este paso, el encuentro se decidirá antes del amanecer! Empecé con un calentamiento ligero, pero parece que no hace falta esperar a ver qué pasa.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "22239",
+      "original": "Hey Lancer, it doesn't matter if I catch all the fish at this port, right?\"",
+      "traduccion": "Oye, Lancer, ¿te importa si pesco todo lo que hay en este puerto?\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "22240",
+      "original": "\"Yeah, yeah, go ahead and do it if you can. If you're able to, I'll never call you Archer again.\"[lr]",
+      "traduccion": "\"Sí, sí, hazlo si puedes. Si lo consigues, no volveré a llamarte Archer\".[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "22241",
+      "original": "\"Well said, Lancer.[lr]",
+      "traduccion": "\"Bien dicho, Lancer.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "22242",
+      "original": "Heheh, to think that I would have a showdown with you like this...! Let us make it clear who is the strongest at the fishing harbor!\"",
+      "traduccion": "Je, je. ¡Quién iba a pensar que nos enfrentaríamos de esta manera...! ¡Veamos quién es el más fuerte de este puerto pesquero!\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "22243",
+      "original": "To the high-spirited Archer, Lancer says, \"I don't care. I wish you would go somewhere else.\"[lr]",
+      "traduccion": "Al entusiasmado Archer, Lancer le responde: \"Me da igual. Ojalá te fueras a otra parte\".[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "22244",
+      "original": "[font italic=true]...See, I told you so.[font italic=false][lr]",
+      "traduccion": "[font italic=true]...¿Ves? Te lo dije.[font italic=false][lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "22245",
+      "original": "Weird things come near you since you say weird things.",
+      "traduccion": "Te pasan cosas raras porque dices cosas raras."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "22246",
+      "original": "I sneakily leave the port, so that I don't interrupt them.[lr]",
+      "traduccion": "Me escabullo del puerto para no interrumpirlos.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "22247",
+      "original": "I pray that Archer's name doesn't change to Angler.",
+      "traduccion": "Rezo para que Archer no cambie de nombre a Angler."
+    }
+  ]
+}

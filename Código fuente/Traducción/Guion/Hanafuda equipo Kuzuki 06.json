@@ -1,0 +1,161 @@
+{
+  "sha256_origen": "3e35b88bd0c621994e29bb631a58861fca9e42ebed5c8edb27d931e551df8f68",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/78evcnri4hip13dt6voic7ga4m.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "43100",
+      "original": "\"I've found you, Caster. Are you prepared for the consequences?\"",
+      "traduccion": "\"Te encontré, Caster. ¿Estás preparada para las consecuencias?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "43101",
+      "original": "\"Actually, I don't care. I'm going to show you anyway.\"",
+      "traduccion": "\"En realidad, no importa. Te las mostraré de todos modos.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "43102",
+      "original": "\"Oh, she is indeed a bit more feisty than usual...\"",
+      "traduccion": "\"Ah, en efecto, está un poco más agresiva de lo habitual...\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "43103",
+      "original": "\"Ugh, we wasted too much time on Archer and the girl...\"",
+      "traduccion": "\"Uf, perdimos demasiado tiempo con Archer y la muchacha...\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "43104",
+      "original": "\"...Emiya. Can you tell us what happened?\"",
+      "traduccion": "\"...Emiya. ¿Puedes contarnos qué pasó?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "43105",
+      "original": "\"Y-yeah. Caster kidnapped me the other day...and because of that, Saber...\"",
+      "traduccion": "\"S-sí. Caster me secuestró el otro día... y por eso, Saber...\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "43106",
+      "original": "\"Hm. Our vixen ravished her, did she? How unrestrained for a married woman.\"",
+      "traduccion": "\"Mmm. ¿Así que nuestra zorra se abalanzó sobre ella? Qué poco recato para una mujer casada.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "43107",
+      "original": "\"Th-that's not what happened! [wait canskip=0 time=500][hffacechg chara=キャスター face=哀 layer=1 time=200]I just have all these cute outfits I've been saving up... [wait canskip=0 time=500][hffacechg chara=キャスター face=照 layer=1 time=200][hffeelgood layer=1]So I...\"",
+      "traduccion": "\"¡N-no fue eso! [wait canskip=0 time=500][hffacechg chara=キャスター face=哀 layer=1 time=200]Es que tenía todos esos vestidos lindos guardados... [wait canskip=0 time=500][hffacechg chara=キャスター face=照 layer=1 time=200][hffeelgood layer=1]Así que...\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "43108",
+      "original": "\"She took me hostage so Saber couldn't say no, and had the time of her life treating her like a dress-up doll...\"",
+      "traduccion": "\"Me tomó como rehén para que Saber no pudiera negarse y se la pasó de maravilla vistiéndola como a una muñeca...\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "43109",
+      "original": "\"There was nothing I could do at the time because you were holding Shirou captive. [l][wait canskip=0 time=300][hffacechg chara=セイバー face=怒 time=200][hfchance layer=0][say storage=HKUZ6_SAV_0040 _name=セイバー]But did you really think I would let this slight go unpunished?\"",
+      "traduccion": "\"En ese momento no podía hacer nada porque tenías a Shirou cautivo. [l][wait canskip=0 time=300][hffacechg chara=セイバー face=怒 time=200][hfchance layer=0][say storage=HKUZ6_SAV_0040 _name=セイバー]Pero ¿de verdad creíste que iba a dejar esta ofensa sin castigo?\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "43110",
+      "original": "\"W-what's the big deal!? You're so cute, it would've been a waste not to!\"",
+      "traduccion": "\"¿¡Y q-qué tiene de malo!? ¡Eres tan linda que habría sido un desperdicio dejar pasar la oportunidad!\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "43111",
+      "original": "\"Hm. I understand now. By the way, Emiya.\"",
+      "traduccion": "\"Mmm. Ahora entiendo. Por cierto, Emiya.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "43112",
+      "original": "\"W-what?\"",
+      "traduccion": "\"¿Q-qué?\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "43113",
+      "original": "\"Be honest with me. When you saw Saber being dressed up, how did that make you feel?\"",
+      "traduccion": "\"Sé sincero conmigo. ¿Qué sentiste al ver a Saber con todos esos vestidos?\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "43114",
+      "original": "\"The adorable, frilly dresses made me feel joy from the bottom of my heart. No doubt about that.\"",
+      "traduccion": "\"Los vestidos adorables llenos de volantes me alegraron el corazón. De eso no hay duda.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "43115",
+      "original": "\"...Shirou?\"",
+      "traduccion": "\"...¿Shirou?\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "43116",
+      "original": "\"Oh, uh, never mind! Yeah, Caster totally did you wrong there.\"",
+      "traduccion": "\"¡Ah, eh, olvídalo! Sí, Caster se portó fatal contigo.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "43117",
+      "original": "\"Hehe. I see. It looks like I'll have to lecture you overnight... Now it's your turn, Caster.\"",
+      "traduccion": "\"Je, je. Entiendo. Parece que tendré que darte un sermón toda la noche... Ahora es tu turno, Caster.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "43118",
+      "original": "\"...Honestly, this is the very definition of reaping what you sow.\"",
+      "traduccion": "\"...Sinceramente, esto es cosechar lo que uno siembra.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "43119",
+      "original": "\"...Very well. If you are coming at us, then I will not hold back.\"",
+      "traduccion": "\"...Muy bien. Si van a venir por nosotros, no me voy a contener.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "43120",
+      "original": "\"Oh, Souichirou, you're doing this for me...?\"",
+      "traduccion": "\"Ah, Souichirou, ¿lo haces por mí...?\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "43121",
+      "original": "\"I'm not so sure about that, Caster.\"",
+      "traduccion": "\"No estoy tan seguro, Caster.\""
+    }
+  ]
+}

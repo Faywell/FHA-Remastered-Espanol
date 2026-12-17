@@ -1,0 +1,399 @@
+{
+  "sha256_origen": "ef0202fcedc87655f7cc7239ce7020090c4a8ccc39276a12aebd37a25a809089",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6o260q36btpoa1j9r35i0j1tab.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "2222",
+      "original": "\"Saber, are you in there?\"[se storage=se252.wav][lr]",
+      "traduccion": "\"Saber, ¿estás ahí?\"[se storage=se252.wav][lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "2223",
+      "original": "I lightly knock, but there's no answer from the room.[lr]",
+      "traduccion": "Toco suavemente, pero nadie responde desde el cuarto.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "2224",
+      "original": "Saber's really sensitive about this sort of thing, so she must not be inside.[lr]",
+      "traduccion": "Saber está muy pendiente de estas cosas, así que seguro que no está dentro.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "2225",
+      "original": "I just saw her in the living room earlier, and I have some free time, so I thought we could train in the dojo...",
+      "traduccion": "Hace un rato la vi en la sala. Como tengo tiempo libre, pensé que podríamos entrenar en el dojo..."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "2226",
+      "original": "\"You're looking for Saber?\"[lr]",
+      "traduccion": "\"¿Estás buscando a Saber?\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "2227",
+      "original": "Rider suddenly shows up next to me.",
+      "traduccion": "Rider aparece de repente a mi lado."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "2228",
+      "original": "\"Yeah, have you seen her?\"[lr]",
+      "traduccion": "\"Sí, ¿la has visto?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "2229",
+      "original": "\"No, not so far.\"[lr]",
+      "traduccion": "\"No, por ahora no\".[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "2230",
+      "original": "\"Oh, that's okay.\"",
+      "traduccion": "\"Ah, no pasa nada\"."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "2231",
+      "original": "Now, where could she be... [se storage=se215.wav volume=50][shock vmax=10 hmax=10 time=800 count=2]As I turn to head back to the main building, I feel a tug on my arm.",
+      "traduccion": "A ver, ¿dónde estará...? [se storage=se215.wav volume=50][shock vmax=10 hmax=10 time=800 count=2]En cuanto me giro para volver al edificio principal, alguien me tira del brazo."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "2232",
+      "original": "\"By the way, Shirou. Do you have a moment?\"[lr]",
+      "traduccion": "\"Por cierto, Shirou, ¿tienes un momento?\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "2233",
+      "original": "\"Hm? What's up?\"[lr]",
+      "traduccion": "\"¿Mmm? ¿Qué pasa?\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "2234",
+      "original": "\"Well, lately, my bicycle hasn't been working well... The handlebars have been veering to the sides. It's quite a bother. I was hoping you could take a look at it if you have some time.\"",
+      "traduccion": "\"Bueno, últimamente mi bicicleta no funciona bien... El manubrio se desvía hacia los lados. Es bastante molesto. Esperaba que pudieras revisarla si tienes tiempo\"."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "2235",
+      "original": "Ah, I see.[lr]",
+      "traduccion": "Ah, ya veo.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "2236",
+      "original": "Actually, I've been slacking on the maintenance lately. A normal bicycle is too delicate for Rider to use.[lr]",
+      "traduccion": "La verdad, últimamente he descuidado el mantenimiento. Una bicicleta normal es demasiado delicada para Rider.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "2237",
+      "original": "Namely, Rider's personal city cycle[line len=2]a granny bike, in other words[line len=2]wasn't built to withstand Rider's stunt driving and drifting.",
+      "traduccion": "En concreto, su bicicleta de paseo[line len=2]o sea, una bici de abuela[line len=2]no se diseñó para aguantar las acrobacias y los derrapes de Rider."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "2238",
+      "original": "\"Okay. I'll take a look.\"[lr]",
+      "traduccion": "\"Bien. La revisaré\".[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "2239",
+      "original": "...I manage to avoid adding \"before it becomes unusable scrap metal.\"[lr]",
+      "traduccion": "...Logro contenerme y no añadir «antes de que no quede más que chatarra».[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "2240",
+      "original": "\"Thank you.\"",
+      "traduccion": "\"Gracias\"."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "2241",
+      "original": "I bow slightly [se storage=se188.wav]to be polite, [clfg time=400 rule=シャッター左から storage=ライダー私服01b(中) textoff=0]and enter the room next to Saber's.[lr]",
+      "traduccion": "Hago una pequeña reverencia [se storage=se188.wav]por cortesía [clfg time=400 rule=シャッター左から storage=ライダー私服01b(中) textoff=0]y entro en el cuarto de al lado del de Saber.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "2242",
+      "original": "Now, let's give the bike a quick once-over...",
+      "traduccion": "A ver, echemos un vistazo rápido a esa bicicleta..."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "2243",
+      "original": "\"...Whoa!\"",
+      "traduccion": "\"...¡Vaya!\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "2244",
+      "original": "It's all over by the time I regain my senses.[lr]",
+      "traduccion": "Cuando vuelvo en mí, ya he terminado.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "2245",
+      "original": "I'm greeted by the polished, shiny Bicycle No.2.[lr]",
+      "traduccion": "Me recibe la bicicleta número dos, pulida y reluciente.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "2246",
+      "original": "I was just expecting to straighten out the steering column and do some maintenance on the brakes and cables.",
+      "traduccion": "Solo pensaba enderezar la dirección y hacerles un poco de mantenimiento a los frenos y los cables."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "2247",
+      "original": "But instead...[lr]",
+      "traduccion": "Pero, en cambio...[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "2248",
+      "original": "I got carried away checking out various parts, thought to myself it would be faster to fix them properly instead of using shortcuts, and set myself to disassembling the bike down to every nut and bolt.",
+      "traduccion": "Me entusiasmé revisando las piezas. Pensé que sería más rápido arreglarlas bien desde el principio y acabé desarmando la bicicleta hasta la última tuerca."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "2249",
+      "original": "\"...Well, Rider should be happy that I went this far.\"[lr]",
+      "traduccion": "\"...Bueno, a Rider le alegrará que me haya tomado tanta molestia\".[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "2250",
+      "original": "I changed out the wear-prone parts for more durable ones, and was satisfied that this bike wouldn't need to be fixed again for a while... Well, a week, at least.",
+      "traduccion": "Cambié las piezas que más se desgastan por otras más resistentes. Quedé conforme con que la bicicleta no necesitaría otro arreglo por un tiempo... Bueno, al menos durante una semana."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "2251",
+      "original": "[se storage=se396.wav]Just as I head back to [movefg opacity=255 left=-446 top=34 time=450 accel=-2 storage=藤08e(中) textoff=0][wait canskip=false time=200][movefg opacity=255 time=600 pos=c accel=3 storage=藤01d(中) textoff=0][sestop time=100 nowait=true][seloop storage=se317.wav]shower off the sweat and grease, Fuji-nee comes running out of the living room.[wm canskip=0][wm canskip=0][wait canskip=false time=150][sestop time=0 nowait=true]",
+      "traduccion": "[se storage=se396.wav]Justo cuando regreso para [movefg opacity=255 left=-446 top=34 time=450 accel=-2 storage=藤08e(中) textoff=0][wait canskip=false time=200][movefg opacity=255 time=600 pos=c accel=3 storage=藤01d(中) textoff=0][sestop time=100 nowait=true][seloop storage=se317.wav]quitarme el sudor y la grasa con una ducha, Fuji-nee sale corriendo de la sala.[wm canskip=0][wm canskip=0][wait canskip=false time=150][sestop time=0 nowait=true]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "2252",
+      "original": "\"Fuji-nee, school isn't the only place you aren't supposed to run in the hallway!\"[lr]",
+      "traduccion": "\"¡Fuji-nee, la escuela no es el único lugar donde está prohibido correr por el pasillo!\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "2253",
+      "original": "\"Oh, sorry Shirou. We'll talk later!\"[lr]",
+      "traduccion": "\"Ay, perdón, Shirou. ¡Hablamos luego!\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "2254",
+      "original": "She runs off.",
+      "traduccion": "Se va corriendo."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "2255",
+      "original": "\"Ah, Senpai.\"[lr]",
+      "traduccion": "\"Ah, Senpai\".[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "2256",
+      "original": "Sakura arrives, panting for air. Unlike Fuji-nee, I rarely see her in such a rush. I'm not sure how to react.",
+      "traduccion": "Llega Sakura, jadeante. A diferencia de Fuji-nee, casi nunca la veo con tanta prisa. No sé cómo reaccionar."
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "2257",
+      "original": "\"What's going on?\"[lr]",
+      "traduccion": "\"¿Qué pasa?\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "2258",
+      "original": "\"Um, I was about to make some tea since Illya is visiting, but Ms. Fujimura started snacking on the tea snacks. She cleaned out the first cupboard, and the second cupboard, and even the biscuits in our emergency kit...!\"[lr]",
+      "traduccion": "\"Eh, iba a preparar té porque vino Illya, pero la señorita Fujimura empezó a comerse lo que íbamos a servir. Vació el primer armario, luego el segundo y hasta se comió las galletas de las provisiones de emergencia...!\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "2259",
+      "original": "No wonder they chased her out.",
+      "traduccion": "Con razón salieron a perseguirla."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "2260",
+      "original": "\"But there normally isn't this much of a commotion even when a hungry tiger descends on our human settlement...\"[lr]",
+      "traduccion": "\"Pero normalmente no se arma tanto alboroto ni cuando un tigre hambriento irrumpe en nuestro asentamiento humano...\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "2261",
+      "original": "[chgfg time=300 storage=桜私服02e(中) textoff=0 last=桜私服02d(中)]Normally, we'd just lecture Fuji-nee and demand reparations from her wallet before she can escape.",
+      "traduccion": "[chgfg time=300 storage=桜私服02e(中) textoff=0 last=桜私服02d(中)]En general, le daríamos un sermón a Fuji-nee y le exigiríamos una indemnización de su bolsillo antes de que pudiera escapar."
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "2262",
+      "original": "\"About that, she ate Saber's share too, and when Illya pointed that out, she started sweating and ran off to hide until things calm down...\"[lr]",
+      "traduccion": "\"Es que también se comió lo de Saber. Cuando Illya se lo señaló, empezó a sudar y salió corriendo a esconderse hasta que se calmaran las cosas...\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "2263",
+      "original": "\"Catch her as fast as you can. [l][say storage=emi0118_shi_0101 name=士郎]I'll go apologize to Illya.\"[lr]",
+      "traduccion": "\"Atrápala lo antes que puedas. [l][say storage=emi0118_shi_0101 name=士郎]Voy a disculparme con Illya\".[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "2264",
+      "original": "\"And then when I started telling Illya about the virtues of konpeito in the dried biscuits, she got a lot more upset than I expected.\"[lr]",
+      "traduccion": "\"Y luego empecé a hablarle a Illya de las virtudes del konpeito que viene con las galletas secas y se enojó mucho más de lo que esperaba\".[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "2265",
+      "original": "\"Well, those are emergency rations.\"",
+      "traduccion": "\"Bueno, son raciones de emergencia\"."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "2266",
+      "original": "\"Sakura, I found Taiga! She's climbing on the roof!\"[lr]",
+      "traduccion": "\"¡Sakura, encontré a Taiga! ¡Está trepando al techo!\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "2267",
+      "original": "I hear Illya's voice from the yard... The roof?",
+      "traduccion": "Oigo la voz de Illya desde el patio... ¿Al techo?"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "2268",
+      "original": "\"[move time=200 path=(292,72,255)(256,56,255)(250,67,255)(229,64,255) accel=-2 storage=桜私服05f(中) spline=1 textoff=0][say storage=emi0118_sak_0040 name=桜]Huh? Ah, I'm coming. [cacheimage storage=桜私服07d(中)][wm canskip=0][wvl canskip=false time=300][chgfg time=200 storage=桜私服07d(中) textoff=0 last=桜私服05f(中)]I'll see you later, Senpai... [cacheimage storage=桜私服14c(中)][wvl canskip=false time=200][chgfg time=200 storage=桜私服14c(中) textoff=0 last=桜私服07d(中)][cacheimage storage=桜私服14c(中)][wvl canskip=false time=300][movefg opacity=0 left=-35 top=54 time=300 accel=2 storage=桜私服14c(中) textoff=0 last=桜私服14c(中)]Wait, Rider! What are you doing with that rope!?\"[lr]",
+      "traduccion": "\"[move time=200 path=(292,72,255)(256,56,255)(250,67,255)(229,64,255) accel=-2 storage=桜私服05f(中) spline=1 textoff=0][say storage=emi0118_sak_0040 name=桜]¿Eh? Ah, ya voy. [cacheimage storage=桜私服07d(中)][wm canskip=0][wvl canskip=false time=300][chgfg time=200 storage=桜私服07d(中) textoff=0 last=桜私服05f(中)]Hasta luego, Senpai... [cacheimage storage=桜私服14c(中)][wvl canskip=false time=200][chgfg time=200 storage=桜私服14c(中) textoff=0 last=桜私服07d(中)][cacheimage storage=桜私服14c(中)][wvl canskip=false time=300][movefg opacity=0 left=-35 top=54 time=300 accel=2 storage=桜私服14c(中) textoff=0 last=桜私服14c(中)]¡Espera, Rider! ¡¿Qué haces con esa cuerda?!\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "2269",
+      "original": "Sakura throws on some sandals and goes into the backyard.[lr]",
+      "traduccion": "Sakura se pone unas sandalias a toda prisa y sale al patio trasero.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "2270",
+      "original": "Anyway, I'm afraid of what she's about to do, so I try to avoid looking at Rider.",
+      "traduccion": "En fin, me da miedo lo que Rider esté a punto de hacer, así que procuro no mirarla."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "2271",
+      "original": "\"Still, though...\"[lr]",
+      "traduccion": "\"Aunque...\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "2272",
+      "original": "It looks like they're hunting a wild animal.[lr]",
+      "traduccion": "Parece que estuvieran cazando un animal salvaje.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "2273",
+      "original": "Maybe I'd better help before this gets out of hand.",
+      "traduccion": "Tal vez debería ayudar antes de que esto se salga de control."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "2274",
+      "original": "Finally, Fuji-nee is taken into custody.[lr]",
+      "traduccion": "Por fin capturan a Fuji-nee.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "2275",
+      "original": "Illya and Sakura are scolding her in the living room.[lr]",
+      "traduccion": "Illya y Sakura la están regañando en la sala.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "2276",
+      "original": "For my part, I'm fixing the damage she caused to the roof.[lr]",
+      "traduccion": "Por mi parte, estoy reparando los daños que hizo en el techo.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "2277",
+      "original": "They say we're still due for a typhoon this year.",
+      "traduccion": "Dicen que todavía nos queda un tifón este año."
+    }
+  ]
+}

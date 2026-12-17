@@ -1,0 +1,56 @@
+{
+  "sha256_origen": "843b09c982f79f467661796159961b269faef65182be92a1b229175d2f0dd462",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3s26mif6nbecdobn4fbi3amr4t.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "19257",
+      "original": "\"Um... This is a pain, so I'll let you choose.\"[lr]",
+      "traduccion": "\"Eh... Qué fastidio. Te dejo elegir a ti.\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "19258",
+      "original": "\"Oh, really? Good boy. Way to show respect for your betters. Your big sis is happy to see it![lr]",
+      "traduccion": "\"Ah, ¿de verdad? Buen chico. Así se respeta a los mayores. ¡Tu hermana mayor está muy contenta de verlo![lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "19259",
+      "original": "Buuut...\"",
+      "traduccion": "Peeero...\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "19260",
+      "original": "\"Never let the enemy handle the quiz!\"[rf]",
+      "traduccion": "\"¡Nunca dejes que el enemigo maneje el concurso de preguntas!\"[rf]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "19261",
+      "original": "\"You noob! Do you think that's enough to outsmart the Quiz Fiend!?[lr]",
+      "traduccion": "\"¡Novato! ¡¿Crees que con eso vas a superar a la Demonio de las Preguntas?![lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "19262",
+      "original": "I'm going to put you through the hardest quiz now, you wimp!\"",
+      "traduccion": "¡Ahora vas a pasar por el concurso más difícil, cobarde!\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "19263",
+      "original": "\"Heh heh. Answer them all right, and you'll get one of my wonderful wallpapers!\"",
+      "traduccion": "\"¡Je, je! ¡Si aciertas todo, te llevarás uno de mis maravillosos fondos de pantalla!\""
+    }
+  ]
+}

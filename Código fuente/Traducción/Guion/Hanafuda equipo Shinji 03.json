@@ -1,0 +1,84 @@
+{
+  "sha256_origen": "7a6c26f927475a2badc7daeb518efce7a499f45169aaa563bc30737617e43412",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7pr4v345n3au28nouqh11p5vo6.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42662",
+      "original": "\"Woo-hoo![lr]",
+      "traduccion": "\"¡Yuju![lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42663",
+      "original": "Found my next mark!\"",
+      "traduccion": "¡Encontré a mi próximo objetivo!\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42664",
+      "original": "\"Sh-[wvs][wait canskip=0 time=200][hfchance layer=0][say storage=HSIN3_RIN_0020 _name=凛]Shinji!? Where'd you come from? [lr]",
+      "traduccion": "\"¿¡Sh-[wvs][wait canskip=0 time=200][hfchance layer=0][say storage=HSIN3_RIN_0020 _name=凛]Shinji!? ¿De dónde saliste? [lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42665",
+      "original": "I'm busy patrolling town right now. Can you save the small talk for later?\"",
+      "traduccion": "Ahora estoy patrullando la ciudad. ¿Puedes dejar la charla para después?\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42666",
+      "original": "\"Well, that doesn't sound very safe. What's going on, Tohsaka? Something happen on the streets?\"",
+      "traduccion": "\"Eso no suena muy seguro. ¿Qué está pasando, Tohsaka? ¿Pasó algo en las calles?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42667",
+      "original": "\"I'm not sure, either.[lr]",
+      "traduccion": "\"Tampoco lo sé con certeza.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42668",
+      "original": "...The clues point to someone abducting girls at random, though.\"",
+      "traduccion": "...Pero las pistas indican que alguien anda secuestrando chicas al azar.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42669",
+      "original": "\"Hahaha, that just means there's a [hfchance layer=1]gentleman on the loose, Tohsaka!\"",
+      "traduccion": "\"¡Ja, ja, ja! ¡Eso solo quiere decir que hay un [hfchance layer=1]caballero suelto, Tohsaka!\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42670",
+      "original": "\"Never mind that. Why don't we go to a hot spring together?\"",
+      "traduccion": "\"Olvida eso. ¿Por qué no vamos juntos a unas aguas termales?\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42671",
+      "original": "\"I've been randomly asking girls, but it's pretty much been a bust.\"",
+      "traduccion": "\"Les he preguntado a chicas al azar, pero casi todas me han rechazado.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42673",
+      "original": "\"It's you!!!\"",
+      "traduccion": "\"¡¡¡Eres tú!!!\""
+    }
+  ]
+}

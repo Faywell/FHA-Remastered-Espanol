@@ -1,0 +1,21 @@
+{
+  "sha256_origen": "1132749adebdc452b61cc48ca07c642c746162f06f1f77c84cc1501452b28046",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/72isnb7vpt1kco04r749lo7ce4.epk",
+  "entradas": [
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "8875",
+      "original": "Either Minori is unusual, or she seems that way from an underclassman's perspective. Either way, it might mean that Sakura is already an admirable senpai...",
+      "traduccion": "O Minori es un poco raro, o ella da esa impresión a alguien de un curso menor. Sea como sea, quizá Sakura ya sea una senpai admirable..."
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "908768",
+      "original": "\"Hey. You're Emiya-senpai from third year, right?\"[r]",
+      "traduccion": "\"Oye. Tú eres Emiya-senpai, de tercero, ¿verdad?\"[r]"
+    }
+  ]
+}

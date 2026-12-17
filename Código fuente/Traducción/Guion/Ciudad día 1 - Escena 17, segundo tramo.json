@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "6357f8e6a4f38196010dfd92914f338b5db09cb2d1603d7db450ac5edc3f7db1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/56sdivtk8g7955i8k0jntde0ce.epk",
+  "entradas": [
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "12306",
+      "original": "It's just under...\"[lr]",
+      "traduccion": "Solo es ropa inte...\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "12307",
+      "original": "I feel like Tohsaka's attack will come flying again if I say the rest.[lr]",
+      "traduccion": "Tengo la sensación de que me volverá a atacar si digo el resto.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "12308",
+      "original": "I'll only treat that area as forbidden territory.",
+      "traduccion": "Trataré esa zona como territorio prohibido."
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "12309",
+      "original": "\"...Why did you grab such a thing first?\"[lr]",
+      "traduccion": "\"...¿Por qué tenías que agarrar eso primero?\"[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "12310",
+      "original": "\"I was just grabbing it randomly.\"",
+      "traduccion": "\"Lo agarré al azar.\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "12311",
+      "original": "\"Fine, I'll make sure to put it away where you won't find it next time.[lr]",
+      "traduccion": "\"Bien, la próxima vez lo guardaré donde no puedas encontrarlo.[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "12312",
+      "original": "Ugh, washing this will be a lot of work too... Maybe I should've delivered it to your place after all.\"[lr]",
+      "traduccion": "Uf, lavar todo esto también me dará mucho trabajo... Tal vez sí debí mandarlo a tu casa.\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "12313",
+      "original": "Tohsaka says something so calm even though our laundry situation is pretty swamped, too.[lr]",
+      "traduccion": "Tohsaka lo dice con toda tranquilidad, aunque en casa también tenemos la ropa sucia hasta el cuello.[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "12314",
+      "original": "I might need to have Sakura or Rider put up with an extra one week's worth.",
+      "traduccion": "Quizá tenga que pedirle a Sakura o a Rider que se encargue de lavar una semana más de ropa."
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "12315",
+      "original": "\"Why didn't you do so?\"[lr]",
+      "traduccion": "\"¿Y por qué no lo hiciste?\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "12316",
+      "original": "\"I wonder why. I think I wanted to make a clear distinction between the beginning and end of the trip...that's just extra weight on my mind. [cacheimage storage=凛私服01e(中)][wvl][chgfg storage=凛私服01e(中) time=300 textoff=0]Just like one's way of life is a never-ending journey.\"",
+      "traduccion": "\"No sé. Creo que quería marcar bien el comienzo y el fin del viaje... Solo es una preocupación más. [cacheimage storage=凛私服01e(中)][wvl][chgfg storage=凛私服01e(中) time=300 textoff=0]Al fin y al cabo, nuestra forma de vivir es como un viaje sin fin.\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "12317",
+      "original": "So this mansion is her home base that she can't separate herself from.[lr]",
+      "traduccion": "Así que esta mansión es su hogar, del que no puede desvincularse.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "12318",
+      "original": "She's living at my place in the end, but her heart is here... When I realize that, I feel a different breath of air from this honorable mansion.[lr]",
+      "traduccion": "Por más que haya terminado viviendo en mi casa, su corazón sigue aquí... Al darme cuenta, percibo otro aire en esta venerable mansión.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "12319",
+      "original": "[chgfg time=300 storage=凛私服08d(中) textoff=0]Tohsaka stares at the mountain of stuff...",
+      "traduccion": "[chgfg time=300 storage=凛私服08d(中) textoff=0]Tohsaka mira fijamente la montaña de cosas..."
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "12320",
+      "original": "\"Actually, I'll clean it up by myself. If I punch you again, I'll get tired.\"[lr]",
+      "traduccion": "\"Ahora que lo pienso, ordenaré esto yo sola. Si vuelvo a darte un golpe, voy a cansarme.\"[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "12321",
+      "original": "\"...Sorry, I'll go pour some tea.\"[lr]",
+      "traduccion": "\"...Perdón. Iré a servir un poco de té.\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "12322",
+      "original": "\"Huh? It's fine, it'll cool down by the time I finish cleaning up and it'll go to waste.\"[lr]",
+      "traduccion": "\"¿Eh? No hace falta. Cuando termine de ordenar, ya estará frío y se habrá desperdiciado.\"[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "12323",
+      "original": "I guess that's true.[lr]",
+      "traduccion": "Supongo que tiene razón.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "12324",
+      "original": "It'll be weird for me to just be sipping tea while watching Tohsaka clean up.",
+      "traduccion": "Quedaría raro que yo me pusiera a tomar té mientras veo a Tohsaka ordenar."
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "12325",
+      "original": "\"Is there something for me to do? Like cleaning or making lunch?\"[lr]",
+      "traduccion": "\"¿Hay algo que pueda hacer? ¿Limpiar o preparar el almuerzo?\"[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "12326",
+      "original": "\"I'll call you over if there's something to do. For now...it'll take me a while too.\"[lr]",
+      "traduccion": "\"Te llamaré si necesito algo. Por ahora... también me va a llevar un rato.\"[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "12327",
+      "original": "...Then there's no reason for me to be staying at Tohsaka's place.[lr]",
+      "traduccion": "...Entonces no tengo por qué quedarme en casa de Tohsaka.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "12328",
+      "original": "It's fine, I can just come see how Tohsaka is doing again later.",
+      "traduccion": "No pasa nada. Luego puedo venir a ver cómo le va."
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "12329",
+      "original": "\"Then, I'll be excusing myself first. So there really isn't anything?\"[lr]",
+      "traduccion": "\"Entonces me voy. ¿Seguro que no necesitas nada?\"[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "12330",
+      "original": "\"You've become wary. I wonder who drilled that into you...\"[lr]",
+      "traduccion": "\"Te has vuelto precavido. Me pregunto quién te habrá enseñado a fuerza de insistir...\"[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "12331",
+      "original": "[chgfg time=300 storage=凛私服08d(中) textoff=0]I'm doubtful, but there's no one else other than Tohsaka who can train that into me. It makes me want to shrug.[lr]",
+      "traduccion": "[chgfg time=300 storage=凛私服08d(中) textoff=0]No sé qué decir, pero aparte de Tohsaka no hay nadie capaz de enseñarme eso. Solo me dan ganas de encogerme de hombros.[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "12332",
+      "original": "Then...",
+      "traduccion": "Entonces..."
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "12333",
+      "original": "\"Oh yeah, I forgot. Perfect timing.\"[lr]",
+      "traduccion": "\"Ah, cierto, se me olvidaba. Llegaste justo a tiempo.\"[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "12334",
+      "original": "\"...I knew it.[lr]",
+      "traduccion": "\"...Lo sabía.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "12335",
+      "original": "Yeah, I thought so.\"[lr]",
+      "traduccion": "Sí, me lo imaginaba.\"[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "12336",
+      "original": "[clfg rule=シャッター左から time=300 pos=all]...As I'm bracing myself wondering what kind of difficult task she's telling me to do, [se storage=se422.wav]Tohsaka rummages through her mountain of things looking for something.",
+      "traduccion": "[clfg rule=シャッター左から time=300 pos=all]...Me preparo, preguntándome qué tarea difícil me va a encargar, [se storage=se422.wav]mientras Tohsaka rebusca algo entre la montaña de cosas."
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "12337",
+      "original": "\"So, what?\"[lr]",
+      "traduccion": "\"Bueno, ¿qué?\"[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "12338",
+      "original": "\"There it is. [cacheimage storage=凛私服03c(中)][wvl canskip=false time=300][chgfg storage=凛私服03c(中) time=300 textoff=0]Here.\"[lr]",
+      "traduccion": "\"Aquí está. [cacheimage storage=凛私服03c(中)][wvl canskip=false time=300][chgfg storage=凛私服03c(中) time=300 textoff=0]Toma.\"[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "12340",
+      "original": "I'm troubled, holding the light paper bag that she handed me.[lr]",
+      "traduccion": "Sostengo la bolsa de papel liviana que me acaba de dar, sin saber qué hacer.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "12341",
+      "original": "I wonder what kind of job there is with this packaging that seems like it's from a high-end department store.",
+      "traduccion": "Me pregunto qué clase de encargo vendrá en un envoltorio que parece de una tienda de lujo."
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "12342",
+      "original": "\"You don't have to make that kind of face, it's my souvenir.\"[lr]",
+      "traduccion": "\"No pongas esa cara. Es un recuerdo de mi viaje.\"[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "12343",
+      "original": "\"...For me?[lr]",
+      "traduccion": "\"...¿Para mí?[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "12344",
+      "original": "Oh, y-yeah, thanks. See you.\"[lr]",
+      "traduccion": "Ah, s-sí, gracias. Nos vemos.\"[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "12345",
+      "original": "It makes me want to hold the paper bag and run away. I don't know how I'm supposed to thank her [chgfg time=300 storage=凛私服11e(中) textoff=0]with a surprise attack like that.[lr]",
+      "traduccion": "Me dan ganas de agarrar la bolsa de papel y salir corriendo. No sé cómo se supone que debo darle las gracias [chgfg time=300 storage=凛私服11e(中) textoff=0]por un ataque sorpresa así.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "12346",
+      "original": "[chgfg time=300 storage=凛私服12b(中) textoff=0]But, Tohsaka glares at me, trying to leave, in discontent.",
+      "traduccion": "[chgfg time=300 storage=凛私服12b(中) textoff=0]Pero Tohsaka me fulmina con la mirada cuando intento irme."
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "12347",
+      "original": "\"It's not like you're robbing me, so open it and check.\"[lr]",
+      "traduccion": "\"No me estás robando. Ábrelo y mira.\"[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "12348",
+      "original": "\"That kind of present-giving style like you're in a movie or TV show is[line len=2]Never mind, got it. I give up.\"[lr]",
+      "traduccion": "\"Eso de dar regalos como si estuvieras en una película o en una serie es[line len=2]Da igual, ya entendí. Me rindo.\"[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "12349",
+      "original": "[se storage=se595.wav][se storage=se200.wav][chgfg time=300 storage=凛私服12a頬(中) textoff=0]I need to make sure I don't rip it in a showy way but cut open the seal and check the inside.[sestop time=3500 nowait=1][lr]",
+      "traduccion": "[se storage=se595.wav][se storage=se200.wav][chgfg time=300 storage=凛私服12a頬(中) textoff=0]Tengo que abrir el sello con cuidado y mirar dentro, sin hacer un espectáculo rompiendo el envoltorio.[sestop time=3500 nowait=1][lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "12350",
+      "original": "[chgfg time=300 storage=凛私服12d頬(中) textoff=0]...A plaid scarf. It looks light to the point that I don't feel any weight, and it seems warm just from the looks of it.",
+      "traduccion": "[chgfg time=300 storage=凛私服12d頬(中) textoff=0]...Una bufanda a cuadros. Es tan ligera que casi no la siento en las manos y, con solo verla, parece abrigada."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "12351",
+      "original": "\"...Are you sure? Isn't it expensive?\"[lr]",
+      "traduccion": "\"...¿Estás segura? ¿No es cara?\"[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "12352",
+      "original": "\"What are you going to do knowing the price? It's fine, it's going to get cold over here too.\"[lr]",
+      "traduccion": "\"¿De qué te sirve saber el precio? No pasa nada. Aquí también va a hacer frío.\"[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "12353",
+      "original": "\"Yeah, it looks warm[line len=2]hm, isn't it kinda long?\"[lr]",
+      "traduccion": "\"Sí, parece abrigada[line len=2]mmm, ¿no es un poco larga?\"[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "12354",
+      "original": "I feel like it's about a size and a half too big.[lr]",
+      "traduccion": "Me parece como una talla y media más grande de lo normal.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "12355",
+      "original": "[chgfg time=300 storage=凛私服05b(中) textoff=0]But, I feel like I'd be able to change up how I wrap it with this length.",
+      "traduccion": "[chgfg time=300 storage=凛私服05b(中) textoff=0]Aunque, con este largo, seguramente podría ponérmela de distintas maneras."
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "12356",
+      "original": "\"I'm leaving it up to you on how you want to use it. Oh, why don't you warm Saber up?\"[lr]",
+      "traduccion": "\"Tú verás cómo la usas. Ah, ¿por qué no abrigas a Saber con ella?\"[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "12357",
+      "original": "\"Wha[line len=2]no, I wouldn't, this is what I got from you!\"[lr]",
+      "traduccion": "\"Qué[line len=2]¡no lo haría! ¡Tú me la regalaste a mí!\"[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "12358",
+      "original": "\"Okay, okay, I'll leave that up to you. Use it well.\"[lr]",
+      "traduccion": "\"Ya, ya. Te lo dejo a ti. Aprovéchala.\"[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "12359",
+      "original": "I shut my mouth, still gripping the scarf.[lr]",
+      "traduccion": "Cierro la boca, todavía con la bufanda bien agarrada.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "12360",
+      "original": "It's still too early to use this for Fuyuki's autumn.[lr]",
+      "traduccion": "Aún es pronto para usarla en el otoño de Fuyuki.[lr]"
+    }
+  ]
+}

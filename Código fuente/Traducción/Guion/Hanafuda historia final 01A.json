@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "92d6c37aed432bd718c8ae35e823ef170644e85f4d10fea35626e715e5b0175f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/51d2gshgsj9fob9qrdhpo25u6f.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44195",
+      "original": "\"The seven stars are together at last.[lr]",
+      "traduccion": "\"Por fin se han reunido las siete estrellas.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44196",
+      "original": "When the seven north stars are assembled, the seven sages shall revive the ancient sealed evil...\"",
+      "traduccion": "Cuando se reúnan las siete estrellas del norte, los siete sabios resucitarán al antiguo mal sellado...\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44197",
+      "original": "\"This tale ends on that tried-and-true note.[lr]",
+      "traduccion": "\"Así termina esta historia, con un clásico de toda la vida.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "44198",
+      "original": "[large]I care nothing for the Holy Grail.\"[rf]",
+      "traduccion": "[large]El Holy Grail me tiene sin cuidado.\"[rf]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "44199",
+      "original": "\"Now, offer up thy stars, Servant.[lr]",
+      "traduccion": "\"Ahora, ofréceme tus estrellas, Servant.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "44200",
+      "original": "Make a wish, Loli Gym Shorts.[lr]",
+      "traduccion": "Pide un deseo, Loli en pantalones de gimnasia.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "44201",
+      "original": "Thou art the victor, and the stars shall ordain thy destiny!\"",
+      "traduccion": "¡Tú has vencido, y las estrellas decretarán tu destino!\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "44202",
+      "original": "\"...That's more or less how it goes.\"[nolr][p]",
+      "traduccion": "\"...Más o menos va así.\"[nolr][p]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "44203",
+      "original": "\"It's time. Are you ready, Taiga?\"",
+      "traduccion": "\"Llegó la hora. ¿Estás lista, Taiga?\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "44204",
+      "original": "\"Of course.[lr]",
+      "traduccion": "\"Por supuesto.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "44205",
+      "original": "Hehehe, you swine pretending to be a god. What awful task should I give you, I wonder...!\"",
+      "traduccion": "Je, je, je. Cerdo que se cree un dios, ¿qué tarea espantosa podría encargarte...?\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "44206",
+      "original": "\"Ah. Just so you know, I'll be the one saying the wish. And if it can still grant another wish, then I'll yield it to you.\"",
+      "traduccion": "\"Ah. Para que lo sepas, yo voy a pedir el deseo. Si todavía puede conceder otro, te cedo el turno.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "44207",
+      "original": "\"Okay. Even if I don't get a turn, you and I have more or less the same wish.\"",
+      "traduccion": "\"Bien. Aunque no me toque, tú y yo queremos más o menos lo mismo.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "44208",
+      "original": "\"Your time in the limelight would be mine, too.\"",
+      "traduccion": "\"Si tú te llevas los aplausos, también serán para mí.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "44209",
+      "original": "\"Okay... Now, let the seven souls become one and return from whence they came! I am the victor! Grant my wish!\"[nolr][p]",
+      "traduccion": "\"Bien... ¡Que las siete almas se unan y regresen de donde vinieron! ¡Yo he vencido! ¡Concédeme mi deseo!\"[nolr][p]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "44210",
+      "original": "\"So you're the one who called for me!\"",
+      "traduccion": "\"¡Así que tú me llamaste!\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "44211",
+      "original": "\"Ahhhh! The one guy I didn't expect to show up at the end of the world!\"",
+      "traduccion": "\"¡Aaaah! ¡De todos los que podían aparecer al final del mundo, tenía que ser él!\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "44212",
+      "original": "\"Y-yeah. So...are you the Grail?\"",
+      "traduccion": "\"S-sí. Entonces... ¿tú eres el Grial?\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "44213",
+      "original": "\"I know not what that is. All I do is grant wishes.\"",
+      "traduccion": "\"Ignoro qué es eso. Yo solo concedo deseos.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "44214",
+      "original": "\"But know this: only one wish can be granted per century. Think well before you speak.\"",
+      "traduccion": "\"Pero sepan que solo se concede un deseo por siglo. Piensen bien antes de hablar.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "44215",
+      "original": "\"Mrgh. So that's how it works... Go ahead, Illya.\"",
+      "traduccion": "\"Mmm. Así funciona la cosa... Adelante, Illya.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "44216",
+      "original": "\"Okay. I know my...no, [font italic=true]our[font italic=false] wish. Holy Grail, let Taiga and I become the main characters!\"[nolr][p]",
+      "traduccion": "\"Bien. Ya sé cuál es mi... No, [font italic=true]nuestro[font italic=false] deseo. ¡Holy Grail, haz que Taiga y yo seamos las protagonistas!\"[nolr][p]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "44217",
+      "original": "\"LOVE MEEEEEEE!\"[rf][wm canskip=0][nolr]",
+      "traduccion": "\"¡QUIÉRANMEEEEEE!\"[rf][wm canskip=0][nolr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "44218",
+      "original": "[hfu][quad][hfl][quad][hfu]\"[hfl]\"[hfu]Huh[hfl]Huh[hfu]?[hfl]?[hfu]\"[hfl]\"[nolr][p]",
+      "traduccion": "[hfu][quad][hfl][quad][hfu]\"[hfl]\"[hfu]¿Qué[hfl]¿Qué[hfu]?[hfl]?[hfu]\"[hfl]\"[nolr][p]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "44219",
+      "original": "\"...Acknowledged. I shall grant thee a greater measure of fortune.\"",
+      "traduccion": "\"...Entendido. Les concederé una mayor fortuna.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "44221",
+      "original": "\"Awesome! [font color=0xdd2525]Color [rf][hfchance layer=0]is amazing! After all this time, I've finally evolved my threat level from monochrome to [font color=0xdd2525]2[rf][font color=0x25dd25]5[rf][font color=0x2525dd]6[rf] colors[hfchance layer=0]!\"[wm canskip=0]",
+      "traduccion": "\"¡Genial! ¡[font color=0xdd2525]El color [rf][hfchance layer=0]es increíble! ¡Después de tanto tiempo, por fin pasé de ser una amenaza monocromática a una de [font color=0xdd2525]2[rf][font color=0x25dd25]5[rf][font color=0x2525dd]6[rf] colores[hfchance layer=0]!\"[wm canskip=0]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "44222",
+      "original": "\"Ha, did you see that!? Now I'm on the same level as you regular characters!\"",
+      "traduccion": "\"¡Ja! ¿Vieron eso? ¡Ahora estoy al nivel de los personajes de verdad!\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "44223",
+      "original": "\"...I am glad thou approvest. Thus marketh the end of this century's wish.\"[nolr][p]",
+      "traduccion": "\"...Me alegra que les agrade. Así se da por cumplido el deseo de este siglo.\"[nolr][p]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "44224",
+      "original": "[hfu][hfl][hfu]\"[hfl]\"[hfu]S[hfl]S[hfu][line len=1][hfl][line len=1][hfu][line len=1][hfl][line len=1][hfu][line len=1][hfl][line len=1][large][hfu][large]s[hfl]sea[hfu]ea[hfl]w[hfu]we[hfl]ee[hfu]ed[hfl]d[hfu][line len=1][hfl][line len=1][hfu][line len=1][hfl][line len=1][hfu][line len=1][hfl][line len=1][hfu]![hfl]![hfu]!\"[rf][hfl]\"[rf]",
+      "traduccion": "[hfu][hfl][hfu]\"[hfl]\"[hfu]¡A[hfl]¡A[hfu][line len=1][hfl][line len=1][hfu][line len=1][hfl][line len=1][hfu][line len=1][hfl][line len=1][large][hfu][large]a[hfl]alg[hfu]lg[hfl]a[hfu]aa[hfl]a[hfu]as[hfl]s[hfu][line len=1][hfl][line len=1][hfu][line len=1][hfl][line len=1][hfu][line len=1][hfl][line len=1][hfu]![hfl]![hfu]!\"[rf][hfl]\"[rf]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "44225",
+      "original": "\"...Haaah. I'm starting to understand how Sakura feels.\"",
+      "traduccion": "\"...Ay. Empiezo a entender cómo se siente Sakura.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "44226",
+      "original": "\"That girl's way too patient. She's got too much endurance. And her exits are too corny.\"",
+      "traduccion": "\"Esa chica tiene demasiada paciencia. Aguanta demasiado. Y se despide de una forma demasiado cursi.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "44227",
+      "original": "\"Heh... Hehe, uhehehehehe!\"[nolr][p]",
+      "traduccion": "\"Je... ¡Je, je, ujejejeje!\"[nolr][p]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "44228",
+      "original": "\"Fine, then. If you want color so badly, I'll give you all the paint you could ask for! [wm][l][hfstamp layer=1][say storage=HSTRE1_BIR_0080 _name=ブルマイリヤ]Go, Taiga! Turn that seaweed into a [font color=0xff1111 bold=1]tomato[rf]!\"",
+      "traduccion": "\"Muy bien. ¡Si tantas ganas tienes de ver colores, te voy a dar toda la pintura que quieras! [wm][l][hfstamp layer=1][say storage=HSTRE1_BIR_0080 _name=ブルマイリヤ]¡Vamos, Taiga! ¡Convierte a esa alga en un [font color=0xff1111 bold=1]tomate[rf]!\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "44229",
+      "original": "\"[current withback=true][fg textoff=0 left=168 index=1000 top=572 time=300 storage=hf_notice3 nowait=1]Whew! Cobra!\"[nolr][stoptrans][p]",
+      "traduccion": "\"[current withback=true][fg textoff=0 left=168 index=1000 top=572 time=300 storage=hf_notice3 nowait=1]¡Uf! ¡Cobra!\"[nolr][stoptrans][p]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "44230",
+      "original": "\"Huh? What's this crazy-looking energy? And that lady with a sword zig-zagging at me?[lr]",
+      "traduccion": "\"¿Eh? ¿Qué es esa energía tan rara? ¿Y esa mujer que viene en zigzag con una espada?[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "44231",
+      "original": "Wow. She's like the Fujimura Flash.\"[nolr][p]",
+      "traduccion": "Vaya. Parece el Relámpago Fujimura.\"[nolr][p]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "44232",
+      "original": "\"Target obliterated. I'm sure the audience is thrilled with this one-sided massacre of unprecedented proportions, [l][hfchance layer=0][say storage=HSTRE1_TIG_0110 _name=藤ねえ]but for some reason, the victory feels hollow.\"",
+      "traduccion": "\"Objetivo aniquilado. Seguro que al público le encantó esta masacre sin precedentes en la que solo un bando dio golpes, [l][hfchance layer=0][say storage=HSTRE1_TIG_0110 _name=藤ねえ]pero por alguna razón la victoria me sabe a poco.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "44233",
+      "original": "\"Ahhh. So this is what it's like to profit from stepping on other people... Boo-hoo-hoo.\"",
+      "traduccion": "\"Aaah. Así que esto se siente al triunfar pisoteando a los demás... Buaaa.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "44234",
+      "original": "\"Oh, well. Something like that had to get in the way at the very end... I knew it wouldn't go that easily, but it still stings.\"",
+      "traduccion": "\"En fin. Algo tenía que salir mal justo al final... Sabía que no sería tan fácil, pero igual duele.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "44235",
+      "original": "\"Maybe there really isn't a place for me in this world after all.\"",
+      "traduccion": "\"Puede que, después de todo, no haya lugar para mí en este mundo.\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "44236",
+      "original": "\"Wait, you two. This outcome fails to reward thy efforts in this war.\"",
+      "traduccion": "\"Esperen las dos. Este desenlace no recompensa sus esfuerzos en esta guerra.\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "44237",
+      "original": "\"I can no longer grant a wish, but if thou hast any questions, I shall answer.\"",
+      "traduccion": "\"Ya no puedo conceder deseos, pero si tienen preguntas, las responderé.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "44238",
+      "original": "\"For real? [l][hffacechg chara=藤ねえ face=喜2 layer=1 time=200][hfwww layer=1][say storage=HSTRE1_TIG_0150 _name=藤ねえ]Then, question time! Is there any chance of us becoming heroines in the future?\"",
+      "traduccion": "\"¿En serio? [l][hffacechg chara=藤ねえ face=喜2 layer=1 time=200][hfwww layer=1][say storage=HSTRE1_TIG_0150 _name=藤ねえ]¡Entonces va mi pregunta! ¿Hay alguna posibilidad de que seamos heroínas en el futuro?\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "44239",
+      "original": "\"I know not. The scope of thy query is beyond my abilities.\"",
+      "traduccion": "\"Lo ignoro. Tu pregunta excede mis facultades.\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "44240",
+      "original": "\"Gah! I can't even get a yes or no answer!?\"",
+      "traduccion": "\"¡Argh! ¿Ni siquiera puedes decirme sí o no?\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "44241",
+      "original": "\"What about you, girl? Art thou still wracked by doubt?\"",
+      "traduccion": "\"¿Y tú, muchacha? ¿Aún te atormentan las dudas?\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "44242",
+      "original": "\"...Then, just one from me: is it okay for me to stay here? Or should I go back to the world ruled by maids?\"",
+      "traduccion": "\"...Entonces solo una pregunta. ¿Está bien que me quede aquí? ¿O debería volver al mundo gobernado por sirvientas?\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "44243",
+      "original": "\"Hold that thought! Didst thou just say something crazy!?\"",
+      "traduccion": "\"¡Un momento! ¿Acaso acabas de decir una locura?\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "44244",
+      "original": "\"...There is no problem for now. Thy presence will eventually become irreconcilable, but that lies in the future. When that happens, come find me again.\"",
+      "traduccion": "\"...Por ahora no hay problema. Llegará el día en que tu presencia sea insostenible, pero aún falta para eso. Cuando llegue, ven a buscarme de nuevo.\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "44246",
+      "original": "[nolr]\"Farewell. May we meet again in a hundred years.\"",
+      "traduccion": "[nolr]\"Adiós. Que volvamos a encontrarnos dentro de cien años.\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "44247",
+      "original": "\"It's gone...\"",
+      "traduccion": "\"Se fue...\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "44248",
+      "original": "\"...Well, [wvs][hfchance layer=0][say storage=HSTRE1_TIG_0210 _name=藤ねえ]that's that. My job here is done. The Holy Grail War's over, so I'm free again.\"[nolr][p]",
+      "traduccion": "\"...Bueno, [wvs][hfchance layer=0][say storage=HSTRE1_TIG_0210 _name=藤ねえ]eso es todo. Ya terminé mi trabajo aquí. La Holy Grail War acabó, así que vuelvo a ser libre.\"[nolr][p]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "44249",
+      "original": "\"Huh? I thought you were going to train me. Are you leaving?\"",
+      "traduccion": "\"¿Eh? Creí que ibas a entrenarme. ¿Ya te vas?\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "44250",
+      "original": "\"Hmm. The Servant rules say I have to disappear.\"",
+      "traduccion": "\"Mmm. Según las reglas de los Servants, me toca desaparecer.\""
+    }
+  ]
+}

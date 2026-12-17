@@ -1,0 +1,497 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4971,
+      "columna": "string",
+      "id": "324485",
+      "original": "なかなかだ",
+      "traduccion": "Nada mal."
+    },
+    {
+      "linea": 4972,
+      "columna": "string",
+      "id": "324486",
+      "original": "これは重畳",
+      "traduccion": "Esto es excelente."
+    },
+    {
+      "linea": 4973,
+      "columna": "string",
+      "id": "324487",
+      "original": "大丈夫だ。問題無い",
+      "traduccion": "Estoy bien. No hay problema."
+    },
+    {
+      "linea": 4974,
+      "columna": "string",
+      "id": "324488",
+      "original": "狭いな",
+      "traduccion": "Qué estrecho."
+    },
+    {
+      "linea": 4975,
+      "columna": "string",
+      "id": "324489",
+      "original": "[S c a l p !]斬",
+      "traduccion": "[S c a l p !]Corte"
+    },
+    {
+      "linea": 4976,
+      "columna": "string",
+      "id": "324490",
+      "original": "[i  r  e  ]追[:  s  a  ]跡[n  c  t]抹[  i  o  !]殺",
+      "traduccion": "[i  r  e  ]Ras[:  s  a  ]trea [n  c  t]eli[  i  o  !]mina"
+    },
+    {
+      "linea": 4977,
+      "columna": "string",
+      "id": "324491",
+      "original": "フハハハハ、愚か者め",
+      "traduccion": "¡Ja, ja, ja, ja! ¡Insensato!"
+    },
+    {
+      "linea": 4978,
+      "columna": "string",
+      "id": "324492",
+      "original": "もはや逃げられんぞ",
+      "traduccion": "Ya no puedes escapar."
+    },
+    {
+      "linea": 4979,
+      "columna": "string",
+      "id": "324493",
+      "original": "……ふん",
+      "traduccion": "...Hum."
+    },
+    {
+      "linea": 4980,
+      "columna": "string",
+      "id": "324494",
+      "original": "やれやれ",
+      "traduccion": "Por el amor de Dios."
+    },
+    {
+      "linea": 4981,
+      "columna": "string",
+      "id": "324495",
+      "original": "ランサー！",
+      "traduccion": "¡Lancer!"
+    },
+    {
+      "linea": 4982,
+      "columna": "string",
+      "id": "324496",
+      "original": "何をしているランサー",
+      "traduccion": "¿Qué haces, Lancer?"
+    },
+    {
+      "linea": 4983,
+      "columna": "string",
+      "id": "324497",
+      "original": "許してくれソラウ",
+      "traduccion": "Perdóname, Sola-Ui."
+    },
+    {
+      "linea": 4984,
+      "columna": "string",
+      "id": "324498",
+      "original": "これ以上勝負を長引かせるな",
+      "traduccion": "No alargues más la partida."
+    },
+    {
+      "linea": 4985,
+      "columna": "string",
+      "id": "324499",
+      "original": "じゃれ合いはここまでだランサー",
+      "traduccion": "Se acabaron los juegos, Lancer."
+    },
+    {
+      "linea": 4986,
+      "columna": "string",
+      "id": "324500",
+      "original": "素晴らしい",
+      "traduccion": "Espléndido."
+    },
+    {
+      "linea": 4987,
+      "columna": "string",
+      "id": "324501",
+      "original": "これが私の実力だ",
+      "traduccion": "De esto soy capaz."
+    },
+    {
+      "linea": 4988,
+      "columna": "string",
+      "id": "324502",
+      "original": "当然の結果だ",
+      "traduccion": "Era el resultado esperado."
+    },
+    {
+      "linea": 4989,
+      "columna": "string",
+      "id": "324503",
+      "original": "よかろう",
+      "traduccion": "Muy bien."
+    },
+    {
+      "linea": 4990,
+      "columna": "string",
+      "id": "324504",
+      "original": "そこまで堕ちたか…",
+      "traduccion": "Has caído muy bajo..."
+    },
+    {
+      "linea": 4991,
+      "columna": "string",
+      "id": "324505",
+      "original": "下衆めが",
+      "traduccion": "Escoria."
+    },
+    {
+      "linea": 4992,
+      "columna": "string",
+      "id": "324506",
+      "original": "死んで身の程を弁えろ",
+      "traduccion": "Muere y aprende cuál es tu lugar."
+    },
+    {
+      "linea": 4993,
+      "columna": "string",
+      "id": "324507",
+      "original": "馬鹿めが。無駄な足掻きだ！",
+      "traduccion": "¡Necio! ¡Es inútil resistirse!"
+    },
+    {
+      "linea": 4994,
+      "columna": "string",
+      "id": "324508",
+      "original": "もはや楽には殺さぬ",
+      "traduccion": "Ya no tendrás una muerte fácil."
+    },
+    {
+      "linea": 4995,
+      "columna": "string",
+      "id": "324509",
+      "original": "少しは花札の心得もあるわけか",
+      "traduccion": "Así que algo sabes de Hanafuda."
+    },
+    {
+      "linea": 4996,
+      "columna": "string",
+      "id": "324510",
+      "original": "迎え討てランサー！",
+      "traduccion": "¡Sal a enfrentarlos, Lancer!"
+    },
+    {
+      "linea": 4997,
+      "columna": "string",
+      "id": "324511",
+      "original": "今こそが好機であろう！",
+      "traduccion": "¡Esta es la ocasión perfecta!"
+    },
+    {
+      "linea": 4998,
+      "columna": "string",
+      "id": "324512",
+      "original": "見つけたぞネズミめが…",
+      "traduccion": "Te encontré, rata..."
+    },
+    {
+      "linea": 4999,
+      "columna": "string",
+      "id": "324513",
+      "original": "馬鹿め、仕留めそこねおって",
+      "traduccion": "Necio, dejaste que se te escapara."
+    },
+    {
+      "linea": 5000,
+      "columna": "string",
+      "id": "324514",
+      "original": "許さんぞクズめ",
+      "traduccion": "No te lo perdonaré, escoria."
+    },
+    {
+      "linea": 5001,
+      "columna": "string",
+      "id": "324515",
+      "original": "当然の勝利だ。これは決闘ではなく、誅罰なのだから",
+      "traduccion": "Mi victoria era lo esperado. Esto era un castigo, no un duelo."
+    },
+    {
+      "linea": 5002,
+      "columna": "string",
+      "id": "324516",
+      "original": "フッ、よかろう。今宵はここまでだ",
+      "traduccion": "Ja, muy bien. Por hoy terminamos."
+    },
+    {
+      "linea": 5003,
+      "columna": "string",
+      "id": "324517",
+      "original": "フフッ、きみのおかげだよソラウ",
+      "traduccion": "Je, je. Todo fue gracias a ti, Sola-Ui."
+    },
+    {
+      "linea": 5004,
+      "columna": "string",
+      "id": "324518",
+      "original": "私の血を流すなど…有り得ぬ！\t有っていいわけがないッ！",
+      "traduccion": "¿Derramar mi sangre...? ¡Imposible!\t¡Eso no puede pasar!"
+    },
+    {
+      "linea": 5005,
+      "columna": "string",
+      "id": "324519",
+      "original": "これは一体……わ、私は！",
+      "traduccion": "Qué demonios... ¡Y-yo...!"
+    },
+    {
+      "linea": 5006,
+      "columna": "string",
+      "id": "324520",
+      "original": "なにをするんだソラ……ウっっ…！",
+      "traduccion": "¡¿Qué estás haciendo, Sola... Ui...?!"
+    },
+    {
+      "linea": 5007,
+      "columna": "string",
+      "id": "324521",
+      "original": "フハ…ハ…結界二十四層…無数のトラップ…\t廊下の一部は異界カイカイカイカイカ",
+      "traduccion": "Ja... Ja... Veinticuatro capas de barreras... Trampas incontables...\tParte del corredor es otra dimen-sión-sión-sión-sión."
+    },
+    {
+      "linea": 5008,
+      "columna": "string",
+      "id": "324522",
+      "original": "なにをする！",
+      "traduccion": "¡¿Qué haces?!"
+    },
+    {
+      "linea": 5009,
+      "columna": "string",
+      "id": "324523",
+      "original": "ぬうぅぅ、おのれっ",
+      "traduccion": "¡Grr... Maldito!"
+    },
+    {
+      "linea": 5010,
+      "columna": "string",
+      "id": "324524",
+      "original": "ぐっ、おめおめ引き下がるでないぞランサー！",
+      "traduccion": "¡Ugh! ¡Ni se te ocurra retirarte con la cola entre las patas, Lancer!"
+    },
+    {
+      "linea": 5011,
+      "columna": "string",
+      "id": "324525",
+      "original": "見るがいい",
+      "traduccion": "Observa."
+    },
+    {
+      "linea": 5012,
+      "columna": "string",
+      "id": "324526",
+      "original": "宝具の開帳を許す。速やかに始末しろ",
+      "traduccion": "Te autorizo a desplegar tu Noble Phantasm. Acaba con ellos de inmediato."
+    },
+    {
+      "linea": 5013,
+      "columna": "string",
+      "id": "324527",
+      "original": "まだなのかね",
+      "traduccion": "¿Todavía no?"
+    },
+    {
+      "linea": 5014,
+      "columna": "string",
+      "id": "324528",
+      "original": "ケイネス・エルメロイの魔術工房、\tとっくりと堪能してもらおうではないか",
+      "traduccion": "El taller de hechicería de Kayneth El-Melloi.\tEspero que lo disfrutes a fondo."
+    },
+    {
+      "linea": 5015,
+      "columna": "string",
+      "id": "324529",
+      "original": "おや、お茶の時間だ",
+      "traduccion": "Vaya, es la hora del té."
+    },
+    {
+      "linea": 5016,
+      "columna": "string",
+      "id": "324530",
+      "original": "ッ……早くプレイしたまえ！",
+      "traduccion": "¡Tsk... Juega de una vez!"
+    },
+    {
+      "linea": 5017,
+      "columna": "string",
+      "id": "324531",
+      "original": "構わん。存分にその槍を振るうがいい！",
+      "traduccion": "¡Adelante! ¡Blande esa lanza a tu antojo!"
+    },
+    {
+      "linea": 5018,
+      "columna": "string",
+      "id": "324532",
+      "original": "雌雄を決しようではないか。準備はよいかランサー",
+      "traduccion": "Decidamos quién es el mejor. ¿Estás listo, Lancer?"
+    },
+    {
+      "linea": 5019,
+      "columna": "string",
+      "id": "324533",
+      "original": "今はただ、務めを果たすのみ",
+      "traduccion": "Ahora solo debo cumplir con mi deber."
+    },
+    {
+      "linea": 5020,
+      "columna": "string",
+      "id": "324534",
+      "original": "師よ、戦いの場に於いて雑念は禁物です",
+      "traduccion": "Maestro, en el campo de batalla no hay lugar para distracciones."
+    },
+    {
+      "linea": 5021,
+      "columna": "string",
+      "id": "324535",
+      "original": "……だからどうだというのだ？",
+      "traduccion": "...¿Y eso qué?"
+    },
+    {
+      "linea": 5022,
+      "columna": "string",
+      "id": "324536",
+      "original": "こうしている今も、衛宮切嗣は……",
+      "traduccion": "Incluso ahora, Kiritsugu Emiya..."
+    },
+    {
+      "linea": 5023,
+      "columna": "string",
+      "id": "324537",
+      "original": "整えたところで、どうなるというのだ？",
+      "traduccion": "¿Y de qué sirve reunirlas?"
+    },
+    {
+      "linea": 5024,
+      "columna": "string",
+      "id": "324538",
+      "original": "こんなもののために……",
+      "traduccion": "Por algo así..."
+    },
+    {
+      "linea": 5025,
+      "columna": "string",
+      "id": "324539",
+      "original": "求めるものは、これなのか？",
+      "traduccion": "¿Era esto lo que buscaba?"
+    },
+    {
+      "linea": 5026,
+      "columna": "string",
+      "id": "324540",
+      "original": "これを欲したというのか？　私は",
+      "traduccion": "¿Esto es lo que quería?"
+    },
+    {
+      "linea": 5027,
+      "columna": "string",
+      "id": "324541",
+      "original": "……いつものことだ",
+      "traduccion": "...Lo de siempre."
+    },
+    {
+      "linea": 5028,
+      "columna": "string",
+      "id": "324542",
+      "original": "これも運命か",
+      "traduccion": "¿Será también cosa del destino?"
+    },
+    {
+      "linea": 5029,
+      "columna": "string",
+      "id": "324543",
+      "original": "ここに、私の求めるものは……ない",
+      "traduccion": "Lo que busco... no está aquí."
+    },
+    {
+      "linea": 5030,
+      "columna": "string",
+      "id": "324544",
+      "original": "何ら得るところはなかったな",
+      "traduccion": "No conseguí nada."
+    },
+    {
+      "linea": 5031,
+      "columna": "string",
+      "id": "324545",
+      "original": "……所詮は、徒労だ",
+      "traduccion": "...A fin de cuentas, fue en vano."
+    },
+    {
+      "linea": 5032,
+      "columna": "string",
+      "id": "324546",
+      "original": "往生際の悪い……",
+      "traduccion": "Qué mal perder tienes..."
+    },
+    {
+      "linea": 5033,
+      "columna": "string",
+      "id": "324547",
+      "original": "これでもなお及ばぬというのか？",
+      "traduccion": "¿Ni siquiera esto es suficiente?"
+    },
+    {
+      "linea": 5034,
+      "columna": "string",
+      "id": "324548",
+      "original": "ここまでする必要もなかろうが……",
+      "traduccion": "No hacía falta llegar tan lejos..."
+    },
+    {
+      "linea": 5035,
+      "columna": "string",
+      "id": "324549",
+      "original": "充分すぎるところだな",
+      "traduccion": "Es más que suficiente."
+    },
+    {
+      "linea": 5036,
+      "columna": "string",
+      "id": "324550",
+      "original": "どちらかといえば……",
+      "traduccion": "Si tuviera que elegir..."
+    },
+    {
+      "linea": 5037,
+      "columna": "string",
+      "id": "324551",
+      "original": "迷うまでもない",
+      "traduccion": "No hay nada que pensar."
+    },
+    {
+      "linea": 5038,
+      "columna": "string",
+      "id": "324552",
+      "original": "手こずらせてくれる……",
+      "traduccion": "Sí que vas a darme trabajo..."
+    },
+    {
+      "linea": 5039,
+      "columna": "string",
+      "id": "324553",
+      "original": "（我が師が慌てている……何だ？　この感情は）",
+      "traduccion": "(Mi maestro se está impacientando... ¿Qué es este sentimiento?)"
+    },
+    {
+      "linea": 5040,
+      "columna": "string",
+      "id": "324554",
+      "original": "理解に苦しむところだが……",
+      "traduccion": "Me cuesta entenderlo..."
+    }
+  ]
+}

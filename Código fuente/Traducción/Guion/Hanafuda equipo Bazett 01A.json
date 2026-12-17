@@ -1,0 +1,315 @@
+{
+  "sha256_origen": "e29b774f221cfb2a95bd285abc161efa014003c41f0e922b7ccc3f5d60555d12",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1rop2b107a3jf9lht2vimv0k65.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41905",
+      "original": "\"Sup. How's the new workplace treating you, Master?[lr]",
+      "traduccion": "\"Hola. ¿Cómo te va en el nuevo trabajo, Master?[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41906",
+      "original": "Do you get to flirt with any cuties?\"",
+      "traduccion": "¿Hay alguien lindo con quien coquetear?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41907",
+      "original": "\"...Welcome.[lr]",
+      "traduccion": "\"...Bienvenido.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41908",
+      "original": "May I take your order...[seloop storage=se253 time=1500 nowait=1]\"[nolr]",
+      "traduccion": "¿Qué desea pedir...?[seloop storage=se253 time=1500 nowait=1]\"[nolr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41909",
+      "original": "\"...Whoa, check this place out.[lr]",
+      "traduccion": "\"...Vaya, mira nada más este lugar.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "41910",
+      "original": "Not a naked apron, but a naked skull.[lr]",
+      "traduccion": "En vez de un delantal sobre piel desnuda, una calavera al desnudo.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "41911",
+      "original": "Way to shatter a young man's dreams.\"",
+      "traduccion": "Así se le rompen los sueños a un joven.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "41912",
+      "original": "\"Thank you for the kind compliment, sir.[lr]",
+      "traduccion": "\"Gracias por el amable cumplido, señor.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "41913",
+      "original": "I must commend your taste for noticing me.\"",
+      "traduccion": "Tiene buen gusto al fijarse en mí.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "41914",
+      "original": "\"Well, you're the only waitress here.[lr]",
+      "traduccion": "\"Bueno, eres la única persona que atiende aquí.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "41915",
+      "original": "Anyway, Hassan, where's my Master?\"",
+      "traduccion": "En fin, Hassan, ¿dónde está mi Master?\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "41916",
+      "original": "\"Bazett was fired recently.[lr]",
+      "traduccion": "\"Acaban de despedir a Bazett.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "41917",
+      "original": "She turned the owner's German kitchen into 'The Poseidon Adventure' in three minutes flat.\"",
+      "traduccion": "Convirtió la cocina alemana del dueño en «La aventura del Poseidón» en tres minutos exactos.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "41918",
+      "original": "\"...She didn't even last half a day, huh?[lr]",
+      "traduccion": "\"...No duró ni medio día, ¿eh?[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "41919",
+      "original": "I guess she must've run off to the park. Looks like we've both got it rough, man. See ya around.\"[p][hfmsg2layer src=0 dest=2][nolr]",
+      "traduccion": "Seguro que se fue corriendo al parque. Parece que a los dos nos ha tocado difícil. Nos vemos.\"[p][hfmsg2layer src=0 dest=2][nolr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "41920",
+      "original": "\"It's all cool.[lr]",
+      "traduccion": "\"Todo bien.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "41921",
+      "original": "Please come again.\"[nolr]",
+      "traduccion": "Vuelva pronto.\"[nolr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "41922",
+      "original": "\"What was I even born for...\"",
+      "traduccion": "\"¿Para qué habré nacido...?\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "41923",
+      "original": "\"All I've done is strength training. I can't cook, clean, or even work as a waitress...\"",
+      "traduccion": "\"Solo me he dedicado a entrenar la fuerza. No sé cocinar, limpiar ni siquiera trabajar de camarera...\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "41924",
+      "original": "\"It's already been half a year since I arrived... [wm canskip=0][move textoff=0 time=60 path=(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255) storage=hf_600m accel=0]And I've only barely scraped by on my winnings from arm wrestling...\"[wm canskip=0]",
+      "traduccion": "\"Ya pasó medio año desde que llegué... [wm canskip=0][move textoff=0 time=60 path=(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255)(127,527,0)(127,527,255)(127,527,255) storage=hf_600m accel=0]Y apenas he sobrevivido con lo que gano en las vencidas...\"[wm canskip=0]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "41925",
+      "original": "\"Argh, I'm such a good-for-nothing deadbeat. No wonder Aŋra treats me like a man...\"",
+      "traduccion": "\"Uf, soy una inútil. Con razón Aŋra me trata como si fuera un hombre...\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "41926",
+      "original": "\"...Oh, maybe I should try cross-dressing[hfwww layer=0]... [se storage=se668.wav]Hehe, hehehe, I can be a host, even though I'm a woman, hehehehehehe...\"[wm canskip=0][clfg storage=hf_600m time=10][layopt layer=1 left=7 top=397]",
+      "traduccion": "\"...Ah, quizá debería vestirme de hombre[hfwww layer=0]... [se storage=se668.wav]Je, je, je. Aunque sea mujer, puedo trabajar de anfitrión. Jejejejejeje...\"[wm canskip=0][clfg storage=hf_600m time=10][layopt layer=1 left=7 top=397]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "41927",
+      "original": "\"All right, Miss. Stop punching public property while muttering concerning things. It's really tough cleaning up after you.\"",
+      "traduccion": "\"Muy bien, señorita. Deja de golpear el mobiliario público mientras murmuras cosas preocupantes. Me cuesta mucho arreglar lo que dejas a tu paso.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "41928",
+      "original": "\"A-Aŋra!?[lr]",
+      "traduccion": "\"¿¡A-Aŋra!?[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "41929",
+      "original": "Huh!? [wait canskip=0 time=400]W-when did[hfwww layer=0][se storage=se579.wav] this sign become L-shaped!?[se storage=se579.wav][hfsweat layer=0] H-[wait canskip=0 time=400]huh,[wait canskip=0 time=400] huh...[quake time=600 vmax=30 hmax=20][se storage=se163.wav]!?\"",
+      "traduccion": "¿Eh? ¿[wait canskip=0 time=400]C-cuándo[hfwww layer=0][se storage=se579.wav] se dobló este letrero en forma de L?[se storage=se579.wav][hfsweat layer=0] ¿Q-[wait canskip=0 time=400]qué[wait canskip=0 time=400], qué...[quake time=600 vmax=30 hmax=20][se storage=se163.wav]!?\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "41930",
+      "original": "\"And now you've panicked trying to fix it and torn it in two... Seriously, what kinda lady twists a metal sign apart by the pole...\"",
+      "traduccion": "\"Y ahora, con los nervios de intentar arreglarlo, lo partiste en dos... En serio, ¿qué clase de dama agarra un letrero de metal por el poste y lo retuerce hasta romperlo?\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "41931",
+      "original": "\"W-what are you doing here in the middle of the day?[lr]",
+      "traduccion": "\"¿Q-qué haces aquí a plena luz del día?[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "41932",
+      "original": "You should be sleeping in the house like you always do.\"",
+      "traduccion": "Deberías estar durmiendo en casa, como siempre.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "41933",
+      "original": "\"I was just so curious to see you at work. You said it would be fine as long as it was simple.\"",
+      "traduccion": "\"Tenía mucha curiosidad por verte trabajar. Dijiste que no habría problema mientras fuera algo sencillo.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "41934",
+      "original": "\"Oh... R-right, I did.[lr]",
+      "traduccion": "\"Ah... S-sí, eso dije.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "41935",
+      "original": "I wasn't used to the uniform, and when my skirt caught on something in the kitchen, I just...\"",
+      "traduccion": "No estaba acostumbrada al uniforme, y cuando la falda se me enganchó en algo en la cocina, solo...\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "41936",
+      "original": "\"Hm? You just what?\"",
+      "traduccion": "\"¿Mmm? ¿Solo qué?\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "41937",
+      "original": "\"I punched the floor to keep myself from falling, and may have broken it a little.[lr]",
+      "traduccion": "\"Golpeé el suelo para no caerme y puede que lo haya roto un poco.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "41938",
+      "original": "...The, um, plumbing, that is.\"",
+      "traduccion": "...Eh, bueno, las tuberías.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "41939",
+      "original": "\"That doesn't sound like 'a little.'[lr]",
+      "traduccion": "\"Eso no suena a «un poco».[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "41940",
+      "original": "...Yeesh. No wonder the owner lost it.\"",
+      "traduccion": "...Uf. Con razón el dueño perdió los estribos.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "41942",
+      "original": "\"Hmm... On the bright side, you figured that out early on. Next time, find a job that doesn't make you wear a skirt.\"",
+      "traduccion": "\"Mmm... Míralo por el lado bueno. Lo descubriste pronto. La próxima vez, busca un trabajo donde no te hagan usar falda.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "41943",
+      "original": "\"You're gradually narrowing down the jobs you're suited for. Take today as a win.\"",
+      "traduccion": "\"Poco a poco vas descubriendo qué trabajos te convienen. Date por satisfecha con lo de hoy.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "41945",
+      "original": "\"No, go ahead and laugh, Avenger.[lr]",
+      "traduccion": "\"No, adelante, ríete, Avenger.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "41946",
+      "original": "It's a relief to be made fun of, as always.\"",
+      "traduccion": "Como siempre, me alivia que te burles de mí.\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "41947",
+      "original": "[hfu][cm]\"...And, I [hfchance layer=1][textspeed mul=0.4][hfl]\"[hfu]app[hfl]Huh? [hfu]rec[hfl]Wan[hfu]iate[hfl]t [hfu] [hfl]me [hfu]the[hfl]to [hfu] [hfl]la[hfu]co[hfl]ug[hfu]nc[hfl]h[hfu]er[hfl]?[hfu]n[hfl][hfu][line len=2]\"[hfl]\"[textspeed][lr]",
+      "traduccion": "[hfu][cm]\"...Y te [hfchance layer=1][textspeed mul=0.4][hfl]\"[hfu]a[hfl]¿Eh? [hfu]gra[hfl]¿Quieres[hfu]dez[hfl] que[hfu] [hfl] me[hfu]co[hfl] bur[hfu] [hfl]el [hfu]le[hfl]ges[hfu] de [hfl]to[hfu]ti[hfl]?[hfu].[hfl][hfu][line len=2]\"[hfl]\"[textspeed][lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "41948",
+      "original": "\"Can I, really? Nice, I wasn't sure I could hold it in anymore!\"",
+      "traduccion": "\"¿De verdad puedo? Genial, ¡no sabía cuánto más iba a aguantar!\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "41949",
+      "original": "\"Gyahahahahahahahaha![lr]",
+      "traduccion": "\"¡Guajajajajajajaja![lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "41950",
+      "original": "Man, I can't believe it! What kinda waitress blows up the plumbing? Are you a terrorist?\"[nolr][stopquake][stopmove]",
+      "traduccion": "¡No me lo puedo creer! ¿Qué clase de camarera revienta las tuberías? ¿Eres terrorista?\"[nolr][stopquake][stopmove]"
+    }
+  ]
+}

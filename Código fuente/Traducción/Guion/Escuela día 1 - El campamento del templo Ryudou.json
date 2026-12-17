@@ -1,0 +1,98 @@
+{
+  "sha256_origen": "ba245b5d12535398eb864a713900fe537cc0b34aa8304c34c0ec80d1051eb732",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1t669ljoiul862stg5g2cc05f2.epk",
+  "entradas": [
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "10911",
+      "original": "Tohsaka makes those kinds of nasty remarks, but she seems willing to participate. Sakura also has a cheerful smile on her face.[lr]",
+      "traduccion": "Tohsaka hace ese tipo de comentarios maliciosos, pero parece dispuesta a participar. Sakura también sonríe, contenta.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "10912",
+      "original": "For now, Mitsuzuri nods, as the attendance of everyone here is confirmed.",
+      "traduccion": "De momento, Mitsuzuri asiente al ver que todos los presentes irán."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "10913",
+      "original": "\"Yeah. Then, let's do it at that place.\"[lr]",
+      "traduccion": "\"Sí. Entonces hagámoslo en aquel sitio\".[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "10914",
+      "original": "\"Oh, yes. So, the temple[line len=2]\"[lr]",
+      "traduccion": "\"Ah, sí. En el templo[line len=2]\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "10915",
+      "original": "\"Huh? You're doing the training camp [wvl][se storage=se020.wav]at Ryudou Temple?\"",
+      "traduccion": "\"¿Eh? ¿Van a hacer el campamento [wvl][se storage=se020.wav]en el templo Ryudou?\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "10916",
+      "original": "[chgfg time=300 storage=桜弓道着01g(中) textoff=0]Oh, we're out of time now. I can hear the sound of the bell from the school building.[lr]",
+      "traduccion": "[chgfg time=300 storage=桜弓道着01g(中) textoff=0]Ah, ya no queda tiempo. Oigo el timbre desde el edificio de la escuela.[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "10917",
+      "original": "The range is far from the school building. I need to hurry back.[lr]",
+      "traduccion": "El campo de tiro queda lejos. Tengo que volver deprisa.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "10918",
+      "original": "A field trip or holding a barbeque would be nice, but a training camp isn't bad either.",
+      "traduccion": "Una excursión o una parrillada habría estado bien, pero un campamento de entrenamiento tampoco está nada mal."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "10919",
+      "original": "\"H-hey, I didn't realize...\"[lr]",
+      "traduccion": "\"E-eh, no me había dado cuenta...\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "10920",
+      "original": "\"Yeah, yeah, your attendance is already taken into account. No pulling out now that it's out there, Tohsaka.[lr]",
+      "traduccion": "\"Sí, sí, ya contamos contigo. Ahora que está decidido, no puedes echarte atrás, Tohsaka.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "10921",
+      "original": "Once we've finalized stuff we can run it by the student council. Then on Sunday we'll go to Ryudou's place after practice.\"[lr]",
+      "traduccion": "En cuanto ultimemos los detalles, se lo presentaremos al consejo estudiantil. Y el domingo iremos al templo de Ryudou después de practicar\".[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "10922",
+      "original": "\"Come on. You guys will be late if you don't hurry too.\"[lr]",
+      "traduccion": "\"Vamos. También van a llegar tarde si no se apuran\".[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "10923",
+      "original": "\"Yes, Senpai!\"",
+      "traduccion": "\"¡Sí, Senpai!\""
+    }
+  ]
+}

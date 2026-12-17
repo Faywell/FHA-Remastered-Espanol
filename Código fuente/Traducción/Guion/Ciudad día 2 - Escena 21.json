@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "c57b33db6b4a31511b2c1fc8929b300df4ad3a5c010b18cd1108078a21e8a4f5",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0a6dga6es9b1tj3vup4sm7i03h.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "14632",
+      "original": "\"Did we get through everything?\"[lr]",
+      "traduccion": "\"¿Terminamos todo?\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "14633",
+      "original": "\"Hm, yeah.\"",
+      "traduccion": "\"Mmm, sí.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "14634",
+      "original": "[chgfg time=300 storage=一成02b(中) textoff=0]Issei writes something in his notebook and nods.[lr]",
+      "traduccion": "[chgfg time=300 storage=一成02b(中) textoff=0]Issei anota algo en el cuaderno y asiente.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "14635",
+      "original": "Preparing for the cultural festival[line len=3]even though it's a weekend, we came to Shinto to place orders for materials and go around greeting stores that would be cooperating with us.[lr]",
+      "traduccion": "Preparativos para el festival cultural[line len=3]aunque es fin de semana, vinimos a Shinto para encargar materiales y saludar a los comercios que van a colaborar con nosotros.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "14636",
+      "original": "As for me[line len=3]I came as an advisor for food and material-related things that Issei's not knowledgeable about, but I didn't think that there would be this many stores participating.",
+      "traduccion": "En cuanto a mí[line len=3]vine a asesorarlo en temas de comida y materiales, que Issei no domina. Pero no creí que fueran a participar tantos comercios."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "14637",
+      "original": "\"This side of town is a new area. You can see it as our cultural festival being used for them to build a close relationship with the local town, but we're also being helped. If you think of it that way, it's not a bad thing.\"",
+      "traduccion": "\"Esta parte de la ciudad es nueva. Se puede decir que aprovechan nuestro festival cultural para estrechar lazos con la gente del lugar, pero también nos están ayudando. Visto así, no es nada malo.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "14638",
+      "original": "\"But what happened to the shopping district that helped us from before?\"[lr]",
+      "traduccion": "\"¿Y qué pasó con la zona comercial que nos ayudó antes?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "14639",
+      "original": "\"That's no problem. Our inquiries include plenty of things outside the category of the shopping district.\"[lr]",
+      "traduccion": "\"No hay problema. En la lista tenemos muchas cosas que no entran en lo que ofrecen esos comercios.\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "14640",
+      "original": "\"I see, so it's pretty complicated.\"",
+      "traduccion": "\"Ya veo. Así que es bastante complicado.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "14641",
+      "original": "[clfg textoff=0 time=300 pos=all]And so, even though I was brought with the title of advisor, I was worried about how much I could help out.[lr]",
+      "traduccion": "[clfg textoff=0 time=300 pos=all]Y así, aunque me trajeron con el título de asesor, me preocupaba hasta qué punto podría ayudar.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "14642",
+      "original": "We finish our task for now and as we're about to leave, we find an unexpected person in front of a menswear store.",
+      "traduccion": "Por ahora terminamos la tarea y, cuando estamos por irnos, vemos a alguien inesperado frente a una tienda de ropa para hombre."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "14643",
+      "original": "\"Oh, it's Caster.\"[lr]",
+      "traduccion": "\"Ah, es Caster.\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "14644",
+      "original": "\"It seems like it.\"[lr]",
+      "traduccion": "\"Eso parece.\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "14645",
+      "original": "\"Oh, hello boys.\"[lr]",
+      "traduccion": "\"Ah, hola, chicos.\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "14646",
+      "original": "Issei makes a sour face for some reason. It seems like he gets in a bad mood whenever he sees Caster.",
+      "traduccion": "Por algún motivo, Issei pone mala cara. Parece que le cambia el humor cada vez que ve a Caster."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "14647",
+      "original": "\"Hey boy, are you sure it's okay to leave behind your precious Saber and hang out with your guy friend in a place like this?\"[lr]",
+      "traduccion": "\"Oye, muchacho, ¿seguro que está bien dejar sola a tu querida Saber para salir con tu amigo a un sitio como este?\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "14649",
+      "original": "[font italic=true]...What kind of thing is she saying at first encounter?[font italic=false][lr]",
+      "traduccion": "[font italic=true]...¿Cómo puede soltarme algo así nada más verme?[font italic=false][lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "14650",
+      "original": "Caster is troubling to deal with, whether you're in a bad mood or a good mood.",
+      "traduccion": "Es difícil lidiar con Caster, esté de buen humor o de mal humor."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "14651",
+      "original": "\"...Is it okay for you to leave behind Mr. Kuzuki too, Caster?\"[lr]",
+      "traduccion": "\"...¿Y tú puedes dejar solo al profesor Kuzuki, Caster?\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "14652",
+      "original": "I keep her in check unnecessarily like a busybody.[lr]",
+      "traduccion": "Le suelto una pregunta innecesaria, como buen entrometido.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "14653",
+      "original": "\"It's fine. I came to shop for Souichirou's things today anyway.\"[lr]",
+      "traduccion": "\"No pasa nada. De todos modos, hoy vine a comprarle unas cosas a Souichirou.\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "14654",
+      "original": "Guh... My restraint has no effect at all.[lr]",
+      "traduccion": "Ghh... Mi pregunta no le hizo ni cosquillas.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "14655",
+      "original": "So, that's why she is in a good mood.",
+      "traduccion": "Con razón está de buen humor."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "14656",
+      "original": "\"So you are shopping for Souichirou today.\"[lr]",
+      "traduccion": "\"Entonces hoy has venido a comprarle a Souichirou.\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "14657",
+      "original": "Issei clearly looks relieved.[lr]",
+      "traduccion": "Issei se ve claramente aliviado.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "14658",
+      "original": "\"Issei, are you that happy that Caster is shopping for Mr. Kuzuki?\"[lr]",
+      "traduccion": "\"Issei, ¿tan contento te pone que Caster esté comprando para el profesor Kuzuki?\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "14659",
+      "original": "\"[line len=3]Mrgh, that's not it, but please don't ask.\"[lr]",
+      "traduccion": "\"[line len=3]Mmmgh, no es eso. Por favor, no me preguntes.\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "14660",
+      "original": "I nod.",
+      "traduccion": "Asiento."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "14661",
+      "original": "\"Hey, Caster. Are you not buying any clothes today like the ones you bought last time?[lr]",
+      "traduccion": "\"Oye, Caster. ¿Hoy no vas a comprar ropa como la de la otra vez?[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "14662",
+      "original": "Do you have them at the temple even though you aren't wearing them?\"[lr]",
+      "traduccion": "¿La tienes en el templo aunque no te la pongas?\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "14663",
+      "original": "\"Wha[line len=2]you knew about that, Emiya!?\"[lr]",
+      "traduccion": "\"¡¿Qué[line len=2]tú sabías de eso, Emiya?!\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "14664",
+      "original": "\"Yeah. She was saying that she wanted Saber to wear them before.\"",
+      "traduccion": "\"Sí. Antes dijo que quería que Saber se la pusiera.\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "14665",
+      "original": "Some clothes that had a bunch of frills or something on them.[lr]",
+      "traduccion": "Era ropa con un montón de volantes o algo así.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "14666",
+      "original": "At this point, Illya is in danger. I need to make sure she doesn't run into Caster.",
+      "traduccion": "A este paso, Illya corre peligro. Tengo que procurar que no se cruce con Caster."
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "14667",
+      "original": "\"[line len=3]Oh, no. [cacheimage storage=一成02b(中)][wvl][chgfg storage=一成02b(中) pos=r time=300 textoff=0]Well, it is Caster's taste, so I don't plan to interfere.\"[lr]",
+      "traduccion": "\"[line len=3]Ah, no. [cacheimage storage=一成02b(中)][wvl][chgfg storage=一成02b(中) pos=r time=300 textoff=0]Bueno, es lo que le gusta a Caster, así que no pienso entrometerme.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "14668",
+      "original": "\"R-Really?\"",
+      "traduccion": "\"¿D-De verdad?\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "14669",
+      "original": "An awkward atmosphere flows between the two.[lr]",
+      "traduccion": "Entre los dos se instala un silencio incómodo.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "14670",
+      "original": "Fuji-nee was like this when Rider started living at our place too... Are things not going well even though they live together?",
+      "traduccion": "Fuji-nee también estaba así cuando Rider se mudó con nosotros... ¿Será que no se llevan bien a pesar de vivir juntos?"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "14671",
+      "original": "Come to think of it, did Caster and Mr. Kuzuki have a wedding?[lr]",
+      "traduccion": "Ahora que lo pienso, ¿Caster y el profesor Kuzuki celebraron una boda?[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "14672",
+      "original": "No, before that[line len=3]",
+      "traduccion": "No, antes de eso[line len=3]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "14673",
+      "original": "\"...Hey, Caster. Did you formally get married to Mr. Kuzuki?\"[lr]",
+      "traduccion": "\"...Oye, Caster. ¿Te casaste oficialmente con el profesor Kuzuki?\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "14674",
+      "original": "Oh, she's surprised.[lr]",
+      "traduccion": "Oh, se sorprendió.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "14675",
+      "original": "\"...Boy. What is that supposed to mean?\"[lr]",
+      "traduccion": "\"...Muchacho. ¿Qué se supone que significa eso?\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "14676",
+      "original": "\"Wait, hold off on the murderous intent.[lr]",
+      "traduccion": "\"Espera, guarda esas ganas de matarme.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "14677",
+      "original": "...That wasn't sarcasm. I was wondering when you guys are going to as a supporter from the outside.\"",
+      "traduccion": "...No era sarcasmo. Como alguien que los apoya desde fuera, me preguntaba cuándo se iban a casar.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "14678",
+      "original": "\"...[wait canskip=0 time=400][chgfg time=300 storage=キャスター私服01i(近)][say storage=cty0221_cas_0050 name=キャスター]I-I see.[lr]",
+      "traduccion": "\"...[wait canskip=0 time=400][chgfg time=300 storage=キャスター私服01i(近)][say storage=cty0221_cas_0050 name=キャスター]Y-Ya veo.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "14679",
+      "original": "I-I didn't think that you were supporting us, boy. I-I'll thank you then.\"[lr]",
+      "traduccion": "N-No sabía que estabas de nuestro lado, muchacho. E-Entonces te lo agradezco.\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "14680",
+      "original": "She's blushing. She's definitely blushing.",
+      "traduccion": "Se sonroja. Definitivamente se ha sonrojado."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "14681",
+      "original": "\"You can thank me after the happy ending.[lr]",
+      "traduccion": "\"Puedes agradecérmelo después del final feliz.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "14682",
+      "original": "So, aren't you gonna have a wedding?\"[lr]",
+      "traduccion": "Y bien, ¿no van a celebrar una boda?\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "14683",
+      "original": "\"I don't wish for that much. We just became a married couple on paper, and we haven't had a ceremony.[lr]",
+      "traduccion": "\"No aspiro a tanto. Somos un matrimonio solo en los papeles. No hemos hecho una ceremonia.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "14684",
+      "original": "...Although Reikan recommended us to.\"",
+      "traduccion": "...Aunque Reikan nos la recomendó.\""
+    }
+  ]
+}

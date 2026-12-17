@@ -1,0 +1,434 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5614,
+      "columna": "string",
+      "id": "325129",
+      "original": "それでこそです！　お任せを、マスター！",
+      "traduccion": "¡Así se habla! ¡Déjemelo a mí, Master!"
+    },
+    {
+      "linea": 5615,
+      "columna": "string",
+      "id": "325130",
+      "original": "期待してるわよケイネス",
+      "traduccion": "Cuento contigo, Kayneth."
+    },
+    {
+      "linea": 5616,
+      "columna": "string",
+      "id": "325131",
+      "original": "ケイネス・エルメロイの妻として、夫に聖杯を捧げるわ…\tたぶん…気が向いたら、そのうち",
+      "traduccion": "Como esposa de Kayneth El-Melloi, le entregaré el Holy Grail a mi marido...\tTal vez... cuando me den ganas, algún día."
+    },
+    {
+      "linea": 5617,
+      "columna": "string",
+      "id": "325132",
+      "original": "悪くないわ",
+      "traduccion": "Nada mal."
+    },
+    {
+      "linea": 5618,
+      "columna": "string",
+      "id": "325133",
+      "original": "その調子よランサー",
+      "traduccion": "Así se hace, Lancer."
+    },
+    {
+      "linea": 5619,
+      "columna": "string",
+      "id": "325134",
+      "original": "まとめるわね",
+      "traduccion": "Voy a juntar estas."
+    },
+    {
+      "linea": 5620,
+      "columna": "string",
+      "id": "325135",
+      "original": "私も魔術師の端くれです",
+      "traduccion": "Yo también soy una maga, aunque modesta."
+    },
+    {
+      "linea": 5621,
+      "columna": "string",
+      "id": "325136",
+      "original": "いい調子だわ",
+      "traduccion": "Vamos bien."
+    },
+    {
+      "linea": 5622,
+      "columna": "string",
+      "id": "325137",
+      "original": "まあっ、見て頂戴ランサー",
+      "traduccion": "¡Oh, mira esto, Lancer!"
+    },
+    {
+      "linea": 5623,
+      "columna": "string",
+      "id": "325138",
+      "original": "はぁ…",
+      "traduccion": "Ay..."
+    },
+    {
+      "linea": 5624,
+      "columna": "string",
+      "id": "325139",
+      "original": "諦めないわ",
+      "traduccion": "No me rendiré."
+    },
+    {
+      "linea": 5625,
+      "columna": "string",
+      "id": "325140",
+      "original": "ケイネス？",
+      "traduccion": "¿Kayneth?"
+    },
+    {
+      "linea": 5626,
+      "columna": "string",
+      "id": "325141",
+      "original": "ケイネス……無様ね",
+      "traduccion": "Kayneth... Qué patético."
+    },
+    {
+      "linea": 5627,
+      "columna": "string",
+      "id": "325142",
+      "original": "自分を責めないでランサー",
+      "traduccion": "No te culpes, Lancer."
+    },
+    {
+      "linea": 5628,
+      "columna": "string",
+      "id": "325143",
+      "original": "引き分けですって？",
+      "traduccion": "¿Dices que es un empate?"
+    },
+    {
+      "linea": 5629,
+      "columna": "string",
+      "id": "325144",
+      "original": "子供の遊びじゃないのよ",
+      "traduccion": "Esto no es un juego de niños."
+    },
+    {
+      "linea": 5630,
+      "columna": "string",
+      "id": "325145",
+      "original": "きゃっ、こんなに？",
+      "traduccion": "¡Ah! ¿Tantas?"
+    },
+    {
+      "linea": 5631,
+      "columna": "string",
+      "id": "325146",
+      "original": "素晴らしいわランサー",
+      "traduccion": "Espléndido, Lancer."
+    },
+    {
+      "linea": 5632,
+      "columna": "string",
+      "id": "325147",
+      "original": "勝てばいいのよ",
+      "traduccion": "Lo importante es ganar."
+    },
+    {
+      "linea": 5633,
+      "columna": "string",
+      "id": "325148",
+      "original": "絶好のチャンスね",
+      "traduccion": "Es la oportunidad perfecta."
+    },
+    {
+      "linea": 5634,
+      "columna": "string",
+      "id": "325149",
+      "original": "なんてことなの",
+      "traduccion": "No puedo creer esto."
+    },
+    {
+      "linea": 5635,
+      "columna": "string",
+      "id": "325150",
+      "original": "諦めるのはまだ早いわ",
+      "traduccion": "Aún es pronto para rendirse."
+    },
+    {
+      "linea": 5636,
+      "columna": "string",
+      "id": "325151",
+      "original": "札…わたし、の、札…",
+      "traduccion": "Las cartas... mis... cartas..."
+    },
+    {
+      "linea": 5637,
+      "columna": "string",
+      "id": "325152",
+      "original": "私に譲って頂戴",
+      "traduccion": "Cédemela, por favor."
+    },
+    {
+      "linea": 5638,
+      "columna": "string",
+      "id": "325153",
+      "original": "さすがケイネス。\t降霊科随一の神童と謳われただけのことはあるわ",
+      "traduccion": "Eso esperaba de ti, Kayneth.\tCon razón te consideraban el mayor prodigio de la sección de evocación."
+    },
+    {
+      "linea": 5639,
+      "columna": "string",
+      "id": "325154",
+      "original": "ケイネス、指を",
+      "traduccion": "Kayneth, dame el dedo."
+    },
+    {
+      "linea": 5640,
+      "columna": "string",
+      "id": "325155",
+      "original": "泣かないでケイネス",
+      "traduccion": "No llores, Kayneth."
+    },
+    {
+      "linea": 5641,
+      "columna": "string",
+      "id": "325156",
+      "original": "どういうつもり！？",
+      "traduccion": "¡¿Qué pretendes?!"
+    },
+    {
+      "linea": 5642,
+      "columna": "string",
+      "id": "325157",
+      "original": "いまです、ランサー！",
+      "traduccion": "¡Ahora, Lancer!"
+    },
+    {
+      "linea": 5643,
+      "columna": "string",
+      "id": "325158",
+      "original": "私の目を見てプレイして！",
+      "traduccion": "¡Mírame a los ojos mientras juegas!"
+    },
+    {
+      "linea": 5644,
+      "columna": "string",
+      "id": "325159",
+      "original": "ランサー？　はいアーン",
+      "traduccion": "¿Lancer? Vamos, abre la boca."
+    },
+    {
+      "linea": 5645,
+      "columna": "string",
+      "id": "325160",
+      "original": "勝利は優雅なる者の特権。争うまでもないところだが",
+      "traduccion": "La victoria es privilegio de los elegantes. No debería hacer falta disputarla."
+    },
+    {
+      "linea": 5646,
+      "columna": "string",
+      "id": "325161",
+      "original": "はっ。我が勝利をもって御名を讃えましょう。王よ",
+      "traduccion": "Sí, mi rey. Honraré su nombre con mi victoria."
+    },
+    {
+      "linea": 5647,
+      "columna": "string",
+      "id": "325162",
+      "original": "こんな戦いの果てに……\t果たして本当に根源への道が拓けるというのか？",
+      "traduccion": "Al cabo de semejante combate...\t¿De verdad se abrirá el camino hacia la Root?"
+    },
+    {
+      "linea": 5648,
+      "columna": "string",
+      "id": "325163",
+      "original": "これが遠坂の流儀",
+      "traduccion": "Así hacemos las cosas en la familia Tohsaka."
+    },
+    {
+      "linea": 5649,
+      "columna": "string",
+      "id": "325164",
+      "original": "この並びが美しい",
+      "traduccion": "Qué hermosa disposición."
+    },
+    {
+      "linea": 5650,
+      "columna": "string",
+      "id": "325165",
+      "original": "優雅に一枚……",
+      "traduccion": "Una carta con elegancia..."
+    },
+    {
+      "linea": 5651,
+      "columna": "string",
+      "id": "325166",
+      "original": "余裕の一枚……",
+      "traduccion": "Una carta sin esfuerzo..."
+    },
+    {
+      "linea": 5652,
+      "columna": "string",
+      "id": "325167",
+      "original": "また一歩、勝利に近づいたようだな",
+      "traduccion": "Parece que estamos un paso más cerca de la victoria."
+    },
+    {
+      "linea": 5653,
+      "columna": "string",
+      "id": "325168",
+      "original": "くッ……",
+      "traduccion": "Tsk..."
+    },
+    {
+      "linea": 5654,
+      "columna": "string",
+      "id": "325169",
+      "original": "……平常心だ。慌てることはない",
+      "traduccion": "...Mantén la calma. No hay por qué alterarse."
+    },
+    {
+      "linea": 5655,
+      "columna": "string",
+      "id": "325170",
+      "original": "この程度、大局に影響はない",
+      "traduccion": "Esto no afecta el panorama general."
+    },
+    {
+      "linea": 5656,
+      "columna": "string",
+      "id": "325171",
+      "original": "無様な……",
+      "traduccion": "Qué indigno..."
+    },
+    {
+      "linea": 5657,
+      "columna": "string",
+      "id": "325172",
+      "original": "これは英雄王の機嫌を損ねるな",
+      "traduccion": "Esto pondrá de mal humor al Rey de los Héroes."
+    },
+    {
+      "linea": 5658,
+      "columna": "string",
+      "id": "325173",
+      "original": "及ばなかった、だと？",
+      "traduccion": "¿Dices que no fue suficiente?"
+    },
+    {
+      "linea": 5659,
+      "columna": "string",
+      "id": "325174",
+      "original": "なッ……馬鹿な！",
+      "traduccion": "¡Q-qué...! ¡Imposible!"
+    },
+    {
+      "linea": 5660,
+      "columna": "string",
+      "id": "325175",
+      "original": "この余裕こそ遠坂の気風",
+      "traduccion": "Esta serenidad es el espíritu de los Tohsaka."
+    },
+    {
+      "linea": 5661,
+      "columna": "string",
+      "id": "325176",
+      "original": "この戦い、我々の勝利だ",
+      "traduccion": "Esta batalla es nuestra."
+    },
+    {
+      "linea": 5662,
+      "columna": "string",
+      "id": "325177",
+      "original": "無論、こちらだ",
+      "traduccion": "Por supuesto, esta."
+    },
+    {
+      "linea": 5663,
+      "columna": "string",
+      "id": "325178",
+      "original": "相応しき勝ち方というものがあってね",
+      "traduccion": "Hay maneras apropiadas de ganar."
+    },
+    {
+      "linea": 5664,
+      "columna": "string",
+      "id": "325179",
+      "original": "あってはならないことだ……ッ",
+      "traduccion": "Esto no debería suceder..."
+    },
+    {
+      "linea": 5665,
+      "columna": "string",
+      "id": "325180",
+      "original": "どうなっているのだ？　綺礼！",
+      "traduccion": "¡¿Qué está pasando, Kirei?!"
+    },
+    {
+      "linea": 5666,
+      "columna": "string",
+      "id": "325181",
+      "original": "そんなものを拾うのか？",
+      "traduccion": "¿Vas a recoger eso?"
+    },
+    {
+      "linea": 5667,
+      "columna": "string",
+      "id": "325182",
+      "original": "あまり優雅な仕草には見えんが",
+      "traduccion": "No parece un gesto muy elegante."
+    },
+    {
+      "linea": 5668,
+      "columna": "string",
+      "id": "325183",
+      "original": "浅ましいものだな",
+      "traduccion": "Qué mezquindad."
+    },
+    {
+      "linea": 5669,
+      "columna": "string",
+      "id": "325184",
+      "original": "捲土重来",
+      "traduccion": "Volveré al ataque."
+    },
+    {
+      "linea": 5670,
+      "columna": "string",
+      "id": "325185",
+      "original": "……いいや、拘るまい",
+      "traduccion": "...No, mejor no aferrarse."
+    },
+    {
+      "linea": 5671,
+      "columna": "string",
+      "id": "325186",
+      "original": "この私が……謀られていただと？",
+      "traduccion": "¿A mí... me tendieron una trampa?"
+    },
+    {
+      "linea": 5672,
+      "columna": "string",
+      "id": "325187",
+      "original": "私からの温情と思いたまえ",
+      "traduccion": "Tómalo como un acto de benevolencia de mi parte."
+    },
+    {
+      "linea": 5673,
+      "columna": "string",
+      "id": "325188",
+      "original": "馬鹿なッ！　このような結末、認めるわけにはいかん！",
+      "traduccion": "¡Imposible! ¡No aceptaré un desenlace así!"
+    },
+    {
+      "linea": 5674,
+      "columna": "string",
+      "id": "325189",
+      "original": "よりによって盗みかね。窮するにも程があるな",
+      "traduccion": "¿Precisamente un robo? Tu desesperación es vergonzosa."
+    }
+  ]
+}

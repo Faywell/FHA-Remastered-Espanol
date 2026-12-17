@@ -1,0 +1,336 @@
+{
+  "sha256_origen": "44d961ee86e0a69035ce25b23cea4d304aed7fcdc8f4cbd7eb9502863fc03535",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0dma3nln4gg8s6j13cdeunjflu.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "26812",
+      "original": "...Come to think of it, there was a letter for Tohsaka.",
+      "traduccion": "...Ahora que lo pienso, había una carta para Tohsaka."
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "26813",
+      "original": "\"Sakura, you here?\"[lr]",
+      "traduccion": "\"Sakura, ¿estás aquí?\"[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "26814",
+      "original": "\"Senpai? Yes, you can come in!\"[lr]",
+      "traduccion": "\"¿Senpai? ¡Sí, puedes pasar!\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "26815",
+      "original": "Sakura sounds busy.[lr]",
+      "traduccion": "Sakura parece ocupada.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "26816",
+      "original": "\"Coming in!\"[lr]",
+      "traduccion": "\"¡Voy a entrar!\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "26817",
+      "original": "Sakura is writing something.[lr]",
+      "traduccion": "Sakura está escribiendo algo.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "26818",
+      "original": "There's a large piece of writing paper on the table.",
+      "traduccion": "Sobre la mesa hay una hoja grande de papel de carta."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "26819",
+      "original": "\"That's the letter you mentioned before, right?\"[lr]",
+      "traduccion": "\"Es la carta que mencionaste antes, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "26820",
+      "original": "\"Yes. I want to send my sister a report about recent events. Just a moment. I'll be done soon.\"",
+      "traduccion": "\"Sí. Quiero contarle a mi hermana lo que ha pasado últimamente. Dame un momento. Ya termino\"."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "26821",
+      "original": "The recipient is in London.[lr]",
+      "traduccion": "La destinataria está en Londres.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "26822",
+      "original": "We can't contact her on a moment's notice, so this would be a good time to send her a letter.[lr]",
+      "traduccion": "No podemos comunicarnos con ella de inmediato, así que este sería un buen momento para mandarle una carta.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "26823",
+      "original": "...E-mail would be easier, but Tohsaka stubbornly refuses to use a computer.",
+      "traduccion": "...Un correo electrónico sería más fácil, pero Tohsaka se niega rotundamente a usar una computadora."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "26824",
+      "original": "\"...Hey, Sakura. Do you think Tohsaka will come home anytime soon?\"[lr]",
+      "traduccion": "\"...Oye, Sakura. ¿Crees que Tohsaka volverá pronto a casa?\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "26825",
+      "original": "\"I don't think she can in the near future. She said that October would be difficult, and she'll let us know if she does decide to come back.\"[lr]",
+      "traduccion": "\"No creo que pueda por ahora. Dijo que en octubre le resultaría difícil y que nos avisaría si decide volver\".[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "26826",
+      "original": "\"Oh. So she probably won't be back by the 11th.\"",
+      "traduccion": "\"Ah. Entonces probablemente no vuelva para el día 11\"."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "26827",
+      "original": "Things aren't going so well. If Tohsaka was here, she could figure out this half-cocked situation right away... Okay, maybe not right away, but I think she would find us some leads.",
+      "traduccion": "Las cosas no van muy bien. Si Tohsaka estuviera aquí, entendería este embrollo enseguida... Bueno, quizá no enseguida, pero creo que encontraría alguna pista."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "26828",
+      "original": "\"Hehe. Do you want her to come back?\"[lr]",
+      "traduccion": "\"Je, je. ¿Quieres que vuelva?\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "26829",
+      "original": "Sakura asks.[lr]",
+      "traduccion": "Me pregunta Sakura.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "26830",
+      "original": "She seems happy about it.",
+      "traduccion": "Parece contenta con la idea."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "26831",
+      "original": "\"N-not really.[lr]",
+      "traduccion": "\"N-no mucho.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "26832",
+      "original": "I can only relax mentally when she's not around. It's not a problem for me if she travels a lot this year.\"",
+      "traduccion": "Solo puedo relajarme cuando ella no está. No me importa si viaja mucho este año\"."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "26833",
+      "original": "\"Uh-huh?[wm canskip=0][cacheimage storage=桜私服06a(中)][wvl][chgfg textoff=0 time=200 storage=桜私服06a(中)] That sounds like, 'she doesn't have to come back this year, but I'll run out of patience if she isn't back next year!' That's how you really feel, isn't it?\"",
+      "traduccion": "\"¿Ah, sí?[wm canskip=0][cacheimage storage=桜私服06a(中)][wvl][chgfg textoff=0 time=200 storage=桜私服06a(中)] Eso suena a 'No hace falta que vuelva este año, ¡pero si no vuelve el próximo se me acabará la paciencia!'. Eso es lo que de verdad sientes, ¿verdad?\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "26835",
+      "original": "I don't know what to say. Sakura's growing more formidable day by day.[lr]",
+      "traduccion": "No sé qué decir. Sakura es cada día más temible.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "26836",
+      "original": "She's been maturing even without her big sister around. She's been surrounded by a lot of unique people lately, so it must be educational for her.[lr]",
+      "traduccion": "Ha ido madurando incluso sin su hermana mayor cerca. Últimamente se ha rodeado de gente muy peculiar. Debe de estar aprendiendo mucho.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "26837",
+      "original": "...I wonder what would happen if Tohsaka came back now.",
+      "traduccion": "...Me pregunto qué pasaría si Tohsaka volviera ahora."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "26838",
+      "original": "\"...Well, setting aside how noisy it would be once she's back... There is something I want to consult her about, if I'm being honest.[lr]",
+      "traduccion": "\"...Bueno, dejando de lado el escándalo que se armaría si volviera... La verdad es que hay algo que quiero consultarle.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "26839",
+      "original": "Do you mind asking her to reach out to me in your letter?\"",
+      "traduccion": "¿Podrías pedirle en tu carta que se ponga en contacto conmigo?\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "26840",
+      "original": "\"Oh, is that all? [cacheimage storage=桜私服02a(中)][wvl][chgfg textoff=0 time=300 storage=桜私服02a(中)]She might miss it if you don't say something with a little more feeling.[lr]",
+      "traduccion": "\"Ah, ¿eso es todo? [cacheimage storage=桜私服02a(中)][wvl][chgfg textoff=0 time=300 storage=桜私服02a(中)]Podría pasarlo por alto si no le dices algo con un poco más de sentimiento.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "26841",
+      "original": "If anything, she's liable to throw the letter away if it doesn't sound urgent enough.\"",
+      "traduccion": "Hasta podría tirar la carta si no le parece lo bastante urgente\"."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "26842",
+      "original": "\"...The amazing thing about her is that I can't even deny it.[lr]",
+      "traduccion": "\"...Lo increíble de ella es que ni siquiera puedo negarlo.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "26843",
+      "original": "Okay. Then tell her I'm in a little trouble and that I'd like her to contact me if she feels up to it. Tell her I want her help... Ah, no, not that. She's busy. I can't ask her to come back for this. This is an important time for her, so I shouldn't interrupt...\"",
+      "traduccion": "Bien. Dile que estoy en un pequeño aprieto y que me gustaría que me contactara si tiene ganas. Dile que quiero su ayuda... Ah, no, eso no. Está ocupada. No puedo pedirle que vuelva por esto. Está en un momento importante, así que no debería interrumpirla...\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "26844",
+      "original": "\"...Actually, never mind. She might actually make things worse if she comes back, and I think there's a risk that things could spiral out of control. [cacheimage storage=桜私服01c(中)][wvl][seloop storage=se594.wav time=100][chgfg textoff=0 time=300 storage=桜私服01c(中)]She's doing whatever she wants in London, so I should do the same here. Okay, I've made up my mind.\"",
+      "traduccion": "\"...En fin, olvídalo. Puede que termine empeorando las cosas si vuelve. Y corremos el riesgo de que todo se salga de control. [cacheimage storage=桜私服01c(中)][wvl][seloop storage=se594.wav time=100][chgfg textoff=0 time=300 storage=桜私服01c(中)]Ella hace lo que quiere en Londres, así que yo debería hacer lo mismo aquí. Bien, ya me decidí\"."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "26845",
+      "original": "That was close.[lr]",
+      "traduccion": "Por poco.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "26846",
+      "original": "How big of a favor would I owe Tohsaka if I asked her to come home now?[lr]",
+      "traduccion": "¿Qué favor tan grande le tendría que devolver a Tohsaka si le pidiera que volviera ahora?[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "26847",
+      "original": "She might force me to be her butler for a whole year overseas.",
+      "traduccion": "Podría obligarme a ser su mayordomo durante todo un año en el extranjero."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "26848",
+      "original": "\"Senpai? Is that everything you wanted to say?\"[lr]",
+      "traduccion": "\"¿Senpai? ¿Eso era todo lo que querías decirle?\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "26849",
+      "original": "\"Huh? Uh, no... Um, go with the first thing I said. Just write that I'd like her to reach out. It's all right if she doesn't notice it. Even if she doesn't help, I'll figure this out on my own.\"",
+      "traduccion": "\"¿Eh? Ah, no... A ver, quédate con lo primero. Solo escribe que me gustaría que me contactara. No pasa nada si no lo ve. Aunque no me ayude, lo resolveré por mi cuenta\"."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "26850",
+      "original": "\"'...on my own.' Okay.[lr]",
+      "traduccion": "\"'...por mi cuenta'. De acuerdo.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "26851",
+      "original": "All right, I got that all down. I'll mail it out first thing tomorrow morning!\"[wvs][se storage=se595.wav][lr]",
+      "traduccion": "Bien, ya anoté todo. ¡La enviaré mañana a primera hora!\"[wvs][se storage=se595.wav][lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "26852",
+      "original": "Sakura quickly puts the letter in the envelope and seals it with a cute sticker.",
+      "traduccion": "Sakura mete enseguida la carta en el sobre y lo sella con una pegatina bonita."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "26853",
+      "original": "\"Hm?\"[lr]",
+      "traduccion": "\"¿Mmm?\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "26854",
+      "original": "I feel like there's something suspicious about the way she did that, but I must be imagining it.[lr]",
+      "traduccion": "Hay algo sospechoso en cómo lo hizo, pero debe de ser imaginación mía.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "26855",
+      "original": "\"Thanks. I'll leave you to it then.\"[lr]",
+      "traduccion": "\"Gracias. Entonces lo dejo en tus manos\".[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "26856",
+      "original": "\"Please look forward to the response!\"[lr]",
+      "traduccion": "\"¡Espera con ganas su respuesta!\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "26857",
+      "original": "There's something about that smile...[lr]",
+      "traduccion": "Hay algo en esa sonrisa...[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "26858",
+      "original": "Like I flipped a switch I shouldn't have.",
+      "traduccion": "Como si hubiera tocado un interruptor que no debía."
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "926819",
+      "original": "\"That's the letter you mentioned before, right?\"[r]",
+      "traduccion": "\"Es la carta que mencionaste antes, ¿verdad?\"[r]"
+    }
+  ]
+}

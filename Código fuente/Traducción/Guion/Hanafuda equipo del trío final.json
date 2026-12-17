@@ -1,0 +1,231 @@
+{
+  "sha256_origen": "7e67db148316c30a363f779a45edcfd4516981469169ee2e6e680102229dce77",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/50njcaud4hg8s21dlsortcgu70.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42424",
+      "original": "\"Ahhh... What a nice bath. You can just feel the fatigue melting away, Kane, Maki.\"",
+      "traduccion": "\"Aaah... Qué baño tan agradable. Se siente cómo se va el cansancio, Kane, Maki.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42425",
+      "original": "\"Yeah. It lost its supposed wish-granting power, but I'd say it was still worth the trip.\"",
+      "traduccion": "\"Sí. Perdió el supuesto poder de conceder deseos, pero diría que valió la pena venir.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42426",
+      "original": "\"The imposters are gone, so why don't we stay the night?\"",
+      "traduccion": "\"Las impostoras ya se fueron. ¿Por qué no nos quedamos a dormir?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42427",
+      "original": "\"Huh? Are you sure, Kane?[lr]",
+      "traduccion": "\"¿Eh? ¿Estás segura, Kane?[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42428",
+      "original": "Maki and I don't have any money.\"",
+      "traduccion": "Maki y yo no tenemos dinero.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42429",
+      "original": "\"What do you mean? Your name was on the reservation at the entrance when we arrived.\"",
+      "traduccion": "\"¿A qué te refieres? Cuando llegamos, tu nombre estaba en la reserva de la entrada.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42430",
+      "original": "\"An onsen and accompanying inn just appeared out of the blue. I can only conclude that you were the intended guest all along, Yukika.\"",
+      "traduccion": "\"Un onsen y su posada aparecieron de la nada. Solo puedo concluir que tú eras la invitada desde el principio, Yukika.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42431",
+      "original": "\"Huh, really?[lr]",
+      "traduccion": "\"Ah, ¿de verdad?[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42432",
+      "original": "[hffacechg chara=由紀香 face=哀2 layer=1 time=200]Oh, then... Can I invite my little brothers and Tsuda from the temple?\"",
+      "traduccion": "[hffacechg chara=由紀香 face=哀2 layer=1 time=200]Ah, entonces... ¿puedo invitar a mis hermanitos y a Tsuda, el del templo?\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42433",
+      "original": "\"By all means. I don't know who this Tsuda is, but your brothers are more than welcome. After all, the proprietor is generously...[wvl canskip=0 time=400][hfsigh layer=1][hffacechg chara=氷室 face=怒 layer=1 time=200][playstop time=400 nowait=1] Hm!?\"",
+      "traduccion": "\"Por supuesto. No sé quién es ese Tsuda, pero tus hermanos son más que bienvenidos. Después de todo, el dueño, con toda generosidad...[wvl canskip=0 time=400][hfsigh layer=1][hffacechg chara=氷室 face=怒 layer=1 time=200][playstop time=400 nowait=1] ¿¡Mmm!?\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42434",
+      "original": "\"Yahoo![lr]",
+      "traduccion": "\"¡Yuju![lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42435",
+      "original": "Get out the way! I'm bookin' this whole joint!\"",
+      "traduccion": "¡Háganse a un lado, voy a reservar todo el lugar!\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42436",
+      "original": "\"...Never mind. Not a hint of remorse.\"",
+      "traduccion": "\"...Olvídalo. Ni el menor remordimiento.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42437",
+      "original": "\"Ahaha. You're in high spirits, Maki.\"",
+      "traduccion": "\"Ja, ja. Estás de muy buen humor, Maki.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42438",
+      "original": "\"Duh! The root of all my worries is gone![lr]",
+      "traduccion": "\"¡Claro! ¡Ya se acabó lo que me tenía preocupada![lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42439",
+      "original": "Plus, I got plenty of exercise today,[wvl][hfpop layer=1] and the open-air bath is soothing me to the bone.\"",
+      "traduccion": "Además, hice mucho ejercicio hoy,[wvl][hfpop layer=1] y este baño al aire libre me está relajando hasta los huesos.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42440",
+      "original": "\"Actually...\"",
+      "traduccion": "\"La verdad...\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42441",
+      "original": "\"That's what makes onsen great![lr]",
+      "traduccion": "\"¡Eso es lo bueno de un onsen![lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42442",
+      "original": "[hffacechg chara=蒔寺 face=怒 layer=1 time=200][hfangry layer=1]Someone who wants to use it to grant wishes doesn't understand onsen at all!\"",
+      "traduccion": "[hffacechg chara=蒔寺 face=怒 layer=1 time=200][hfangry layer=1]¡Quien quiera usarlo para que le conceda un deseo no entiende nada de los onsen!\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42443",
+      "original": "\"How unusually insightful for you. Indeed. This is a fitting end to a trying day.\"",
+      "traduccion": "\"Qué perspicaz, para variar. En efecto. Es un final apropiado para un día difícil.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42444",
+      "original": "\"...Especially after all that physical labor. [wvl canskip=0 time=600][hffacechg chara=氷室 face=喜 layer=1 time=200]I suppose we should be thanking the imposters, despite the commotion they caused.\"",
+      "traduccion": "\"...Sobre todo después de tanto esfuerzo físico. [wvl canskip=0 time=600][hffacechg chara=氷室 face=喜 layer=1 time=200]Supongo que deberíamos darles las gracias a las impostoras, a pesar del alboroto que armaron.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42445",
+      "original": "\"Ah ha ha ha! Nah, I never wanna see their faces again!\"",
+      "traduccion": "\"¡Ja, ja, ja, ja! ¡Ni hablar! ¡No quiero volver a verles la cara!\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "42446",
+      "original": "\"Agreed. I'd rather not witness such a frightening version of myself ever again.[lr]",
+      "traduccion": "\"De acuerdo. Preferiría no volver a ver una versión tan aterradora de mí misma.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "42447",
+      "original": "[hffacechg chara=氷室 face=楽 layer=1 time=200]Right, Yukika?\"",
+      "traduccion": "[hffacechg chara=氷室 face=楽 layer=1 time=200]¿Verdad, Yukika?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "42448",
+      "original": "\"Yeah, I don't think it's good to cause so much trouble for everyone.\"",
+      "traduccion": "\"Sí, no creo que esté bien meter a todos en tantos líos.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "42449",
+      "original": "\"That's right![lr]",
+      "traduccion": "\"¡Exacto![lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "42450",
+      "original": "[hffacechg chara=蒔寺 face=哀 layer=1 time=200][hfwww layer=1]I'm sick and tired of that super aggro Yukika.\"",
+      "traduccion": "[hffacechg chara=蒔寺 face=哀 layer=1 time=200][hfwww layer=1]Ya estoy harta de esa Yukika tan agresiva.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "42451",
+      "original": "\"Yes, while you and I were bad enough, Yukika was the greatest victim. I honestly didn't think we could beat her.\"",
+      "traduccion": "\"Sí, aunque tú y yo éramos terribles, Yukika fue la más perjudicada. Sinceramente, creí que no lograríamos vencerla.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "42452",
+      "original": "\"I know, right?\"[br]",
+      "traduccion": "\"¿A que sí?\"[br]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "42453",
+      "original": "\"Without a doubt.\"[br]",
+      "traduccion": "\"Sin duda.\"[br]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "42454",
+      "original": "\"That settles that!\"",
+      "traduccion": "\"¡Asunto resuelto!\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "42455",
+      "original": "\"The other me was so dashing, though.\"",
+      "traduccion": "\"Aunque mi otra yo tenía mucho estilo.\""
+    }
+  ]
+}

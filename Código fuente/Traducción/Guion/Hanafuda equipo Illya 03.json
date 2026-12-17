@@ -1,0 +1,91 @@
+{
+  "sha256_origen": "53fb93dcd4ee5773b79ed8f8433e710e67c413cdc93f4ebc1a13c628738a59c1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/00rfassoq086a4vjq7as6k72pc.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "18887",
+      "original": "\"Oh, it's Shirou.\"",
+      "traduccion": "\"Ah, es Shirou.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "18888",
+      "original": "\"Oh, hey... [wait canskip=0 time=500][hffacechg chara=士郎 face=悩 layer=1 time=200][l][say storage=HIRI3_SHI_0020 _name=士郎]Um.\"",
+      "traduccion": "\"Ah, hola... [wait canskip=0 time=500][hffacechg chara=士郎 face=悩 layer=1 time=200][l][say storage=HIRI3_SHI_0020 _name=士郎]Eh.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "18889",
+      "original": "\"Illyasviel, what were you thinking, bringing Berserker out in broad daylight?\"",
+      "traduccion": "\"Illyasviel, ¿en qué estabas pensando al traer a Berserker a plena luz del día?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "18890",
+      "original": "\"Well, I don't want the other Masters getting in the way of where I want to go.\"",
+      "traduccion": "\"Bueno, no quiero que los otros Masters se interpongan en mi camino.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "19264",
+      "original": "\"The other Masters... Wait...[hfchance layer=1][l][say storage=HIRI3_SHI_0050 _name=士郎]you don't mean...!\"",
+      "traduccion": "\"Los otros Masters... Espera...[hfchance layer=1][l][say storage=HIRI3_SHI_0050 _name=士郎]¡No querrás decir...!\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "19265",
+      "original": "\"Hehehe. We're probably all headed for the same place. But Saber can't go with you.\"",
+      "traduccion": "\"Je, je, je. Seguramente vamos todos al mismo lugar. Pero Saber no puede ir contigo.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "19266",
+      "original": "\"I see. So you received that letter as well.\"",
+      "traduccion": "\"Ya veo. Así que tú también recibiste la carta.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "19267",
+      "original": "\"Yeah. I'm just doing it to pass the time, but it could be fun if Shirou goes, too. [hffacechg chara=イリヤ face=喜 layer=0 time=200][l][say storage=HIRI3_IRI_0050 _name=イリヤ]Hey, why don't we go together?\"",
+      "traduccion": "\"Sí. Solo voy para pasar el rato, pero si Shirou viene podría ser divertido. [hffacechg chara=イリヤ face=喜 layer=0 time=200][l][say storage=HIRI3_IRI_0050 _name=イリヤ]Oye, ¿por qué no vamos juntos?\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "19268",
+      "original": "\"...Sorry, Illya. I promised Saber I'd bring her to the onsen today.\"",
+      "traduccion": "\"...Perdón, Illya. Le prometí a Saber que hoy la llevaría al onsen.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "19269",
+      "original": "\"Hmmm... [wait canskip=0 time=400][hffacechg chara=イリヤ face=怒 layer=0 time=200][hfchance layer=0][l][say storage=HIRI3_IRI_0080 _name=イリヤ]That's fine. I can take you there by force.\"",
+      "traduccion": "\"Mmm... [wait canskip=0 time=400][hffacechg chara=イリヤ face=怒 layer=0 time=200][hfchance layer=0][l][say storage=HIRI3_IRI_0080 _name=イリヤ]No pasa nada. Puedo llevarte a la fuerza.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "19270",
+      "original": "\"Don't worry, I'll hold back. We can't go together if you're dead, after all.[lr]",
+      "traduccion": "\"No te preocupes, me voy a contener. Si te mueres, ya no podemos ir juntos.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "19271",
+      "original": "Go, Berserker!\"",
+      "traduccion": "¡Ve, Berserker!\""
+    }
+  ]
+}

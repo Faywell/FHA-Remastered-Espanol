@@ -1,0 +1,56 @@
+{
+  "sha256_origen": "aa9efc84651fa324e39c24b38ea0b261cc0733afc0b010e9d607fab8ad6d4e3a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3u3k0u91s316pbnc2ho8bdo7fj.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41418",
+      "original": "\"This is Rider's swimsuit, as well as what she wears to work at the antique store.\"",
+      "traduccion": "\"Este es el traje de baño de Rider, y esta es la ropa que usa para trabajar en la tienda de antigüedades.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41419",
+      "original": "\"I hardly need to mention her charming figure.[br]Sunglasses Ver. (center) was unused, but we left it in the assets.\"",
+      "traduccion": "\"Su figura habla por sí sola.[br]La versión con gafas de sol (centro) no se usó, pero la dejamos entre los recursos.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41420",
+      "original": "\"She tried out my Mystic Eye-sealing contacts.[br][cacheimage storage=凛巫女服01a(中)][wvl][chgfg time=300 storage=凛巫女服01a(中)] They're 24-hours disposable lenses, but the materials were easy enough to make.\"",
+      "traduccion": "\"Probó mis lentes de contacto para sellar los Mystic Eyes.[br][cacheimage storage=凛巫女服01a(中)][wvl][chgfg time=300 storage=凛巫女服01a(中)] Son desechables y duran 24 horas, pero no fue difícil preparar el material.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41421",
+      "original": "\"I see.[br]Did you use crystal glass? Or perhaps quartz?\"",
+      "traduccion": "\"Ya veo.[br]¿Usaste vidrio de cristal? ¿O tal vez cuarzo?\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41422",
+      "original": "\"Nope, emerald.[br]The uncut stones are a little quirky. They've been with a gem worker in Brugge for a long time, and I had them process it for me.",
+      "traduccion": "\"No, esmeralda.[br]Las piedras en bruto tienen sus particularidades. Un lapidario de Brujas las tenía desde hace mucho y le pedí que las trabajara para mí."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "41423",
+      "original": "\"...Did you just say they're disposable?\"",
+      "traduccion": "\"...¿Acabas de decir que son desechables?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "41424",
+      "original": "\"...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=200]...[wait canskip=0 time=800][move spread=1 mx=515 magnify=1 time=100 my=122 path=(502,124,255,1.464)(515,122,255,1) storage=ガーンa accel=0 textoff=0][wm canskip=0][se storage=se203.wav][shock vmax=20 time=300 count=2][chgfg time=200 storage=凛巫女服01f頬(中) textoff=0][resumevoice]Ah!\"",
+      "traduccion": "\"...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=100]...[wait canskip=0 time=200]...[wait canskip=0 time=800][move spread=1 mx=515 magnify=1 time=100 my=122 path=(502,124,255,1.464)(515,122,255,1) storage=ガーンa accel=0 textoff=0][wm canskip=0][se storage=se203.wav][shock vmax=20 time=300 count=2][chgfg time=200 storage=凛巫女服01f頬(中) textoff=0][resumevoice]¡Ah!\""
+    }
+  ]
+}

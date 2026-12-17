@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "636170a867710d9586329ceb3c11849c8c6a407342c4a5c2c335dddb668da55c",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/12sj1g6f9bshe5il343a7m9hvl.epk",
+  "entradas": [
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "17273",
+      "original": "Pretty impressive. If you're training that much, it's natural you're known as the black panther more than anything.\"",
+      "traduccion": "Es impresionante. Si entrenas tanto, es natural que te conozcan como la pantera negra.\""
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "17274",
+      "original": "Mrgh... What's with that smooth talking? There's dandiness within his wildness.[lr]",
+      "traduccion": "Mmm... ¿De dónde le sale tanta labia? Debajo de ese aire salvaje tiene sus dotes de galán.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "17275",
+      "original": "[chgfg time=300 storage=蒔寺私服03c(遠) textoff=0]Next, Lancer quickly observes Himuro.",
+      "traduccion": "[chgfg time=300 storage=蒔寺私服03c(遠) textoff=0]Luego Lancer examina a Himuro rápidamente."
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "17276",
+      "original": "\"That woman there is all about the jumping, not the speed... Not horizontally, but vertically.\"[lr]",
+      "traduccion": "\"La mujer de ahí va más por el salto que por la velocidad... Vertical, no a lo largo.\"[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "17277",
+      "original": "\"...Oh, you're right. You've got quite an eye.\"[lr]",
+      "traduccion": "\"...Ah, acertaste. Tienes buen ojo.\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "17278",
+      "original": "\"And, that girl is... [cacheimage storage=ランサー私服01e(遠)][wvl][chgfg time=300 storage=ランサー私服01e(遠) textoff=0]Oh...\"[lr]",
+      "traduccion": "\"Y esa chica es... [cacheimage storage=ランサー私服01e(遠)][wvl][chgfg time=300 storage=ランサー私服01e(遠) textoff=0]Ah...\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "17279",
+      "original": "Saegusa is a manager and isn't athletic.[lr]",
+      "traduccion": "Saegusa es la encargada del club y no compite.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "17280",
+      "original": "[chgfg time=300 storage=氷室私服02a(遠) textoff=0]Lancer is trying to analyze which track event she's good at and seems to be having trouble.",
+      "traduccion": "[chgfg time=300 storage=氷室私服02a(遠) textoff=0]Lancer está tratando de averiguar qué prueba se le da bien y parece que no lo consigue."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "17281",
+      "original": "\"Oh, I'm the manager. Kane is the high jump ace, and Maki is the ace of middle-distance.\"[lr]",
+      "traduccion": "\"Ah, yo soy la encargada. Kane es la estrella del salto de altura y Maki, la de las carreras de media distancia.\"[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "17282",
+      "original": "\"It seems like you do track too, but what's your event?\"[lr]",
+      "traduccion": "\"Parece que tú también haces atletismo, ¿cuál es tu prueba?\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "17283",
+      "original": "[chgfg time=300 storage=ランサー私服01c(遠) textoff=0]Makidera seems to completely believe he's involved with track and field, or... Is she happy that she's being hit on by a guy?[lr]",
+      "traduccion": "[chgfg time=300 storage=ランサー私服01c(遠) textoff=0]Makidera parece convencida de que él también practica atletismo. O... ¿estará feliz de que alguien esté coqueteando con ella?[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "17284",
+      "original": "Whatever the case, it's true that Lancer is a fine man. Even though it's frustrating.",
+      "traduccion": "Sea como sea, es cierto que Lancer es un hombre atractivo. Por más rabia que dé."
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "17285",
+      "original": "\"Me? I'm good at javelin throwing.\"[lr]",
+      "traduccion": "\"¿Yo? Se me da bien el lanzamiento de jabalina.\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "17286",
+      "original": "\"[shock vmax=20 time=400 count=-3]Guh...!\"[lr]",
+      "traduccion": "\"[shock vmax=20 time=400 count=-3]¡Guh...!\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "17287",
+      "original": "...That's not something you're just good at!",
+      "traduccion": "...¡Eso es quedarse muy corto!"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "17288",
+      "original": "\"Oh, you actually do athletics? [cacheimage storage=蒔寺私服04a(遠)][wvl][chgfg time=300 storage=蒔寺私服04a(遠) textoff=0]I'm glad.\"[lr]",
+      "traduccion": "\"Ah, ¿de verdad practicas atletismo? [cacheimage storage=蒔寺私服04a(遠)][wvl][chgfg time=300 storage=蒔寺私服04a(遠) textoff=0]Me alegra.\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "17289",
+      "original": "\"Javelin throwing, so like Kubota.\"[lr]",
+      "traduccion": "\"Lanzamiento de jabalina, como Kubota.\"[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "17290",
+      "original": "\"Oh, you look as though you are quite good at it, but what is your record?\"[lr]",
+      "traduccion": "\"Ah, por tu aspecto diría que se te da bastante bien. ¿Cuál es tu marca?\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "17291",
+      "original": "It flies at a speed of Mach 2 for a distance of about 40 kilometers.",
+      "traduccion": "Sale volando a Mach 2 y recorre unos cuarenta kilómetros."
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "17292",
+      "original": "...No, more than that, Lancer's spear can probably hit a target that's even on the opposite side of the earth.[lr]",
+      "traduccion": "...Aunque, pensándolo bien, la lanza de Lancer seguramente podría acertar a un blanco al otro lado de la Tierra.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "17293",
+      "original": "I'm worried that Lancer might say something careless to the three girls that don't know about his situation...",
+      "traduccion": "Me preocupa que Lancer se vaya de la lengua con estas tres, que no saben nada de él..."
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "17294",
+      "original": "\"Yeah... Well, there aren't many that can beat me. Maybe two or three under certain conditions.\"[lr]",
+      "traduccion": "\"Sí... Bueno, no hay muchos que me puedan ganar. Quizá dos o tres, según las condiciones.\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "17295",
+      "original": "His frivolous talk has an incredible amount of credibility to it.[lr]",
+      "traduccion": "Lo dice a la ligera, pero suena tremendamente convincente.[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "17296",
+      "original": "The girls that don't know the matters don't feel that Lancer is being conceited at all.",
+      "traduccion": "Las chicas no saben lo que hay detrás y ni siquiera les parece que Lancer esté presumiendo."
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "17297",
+      "original": "\"Wow, that's amazing. I'm jealous, ahh.\"[lr]",
+      "traduccion": "\"Vaya, es increíble. Ah, qué envidia.\"[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "17298",
+      "original": "\"I see, you have enough skill to call yourself Fuyuki's panther. Same. You're the same as me. Hehehe.\"[lr]",
+      "traduccion": "\"Ya veo. Tienes nivel para hacerte llamar pantera de Fuyuki. Como yo. Somos iguales. Je, je, je.\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "17299",
+      "original": "Makidera wants to say that she's also impressive.",
+      "traduccion": "Makidera quiere decir que ella también es impresionante."
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "17300",
+      "original": "That aside, Lancer and the three girls strangely seem to have a lot in common.[lr]",
+      "traduccion": "Dejando eso de lado, es raro lo mucho que tienen en común Lancer y las tres chicas.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "17301",
+      "original": "Could he actually succeed in hitting on them...!?",
+      "traduccion": "¡¿Y si de verdad consigue conquistarlas...?!"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "17302",
+      "original": "\"Well, why don't we talk about that more in detail?\"[lr]",
+      "traduccion": "\"Bueno, ¿qué les parece si lo hablamos con más calma?\"[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "17303",
+      "original": "\"That is...are you inviting us?\"[lr]",
+      "traduccion": "\"Es decir... ¿nos estás invitando a salir?\"[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "17304",
+      "original": "\"Huh, w-what should we do, Maki!?\"[lr]",
+      "traduccion": "\"¿Eh? ¡¿Q-qué hacemos, Maki?!\"[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "17305",
+      "original": "\"Mm, isn't it fine? [cacheimage storage=蒔寺私服03c(遠)][wvl][chgfg time=300 storage=蒔寺私服03c(遠) textoff=0]We are free after all.\"[lr]",
+      "traduccion": "\"Mmm, ¿por qué no? [cacheimage storage=蒔寺私服03c(遠)][wvl][chgfg time=300 storage=蒔寺私服03c(遠) textoff=0]De todos modos, tenemos tiempo.\"[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "17306",
+      "original": "Makidera is in a very good mood after being complimented.",
+      "traduccion": "A Makidera la puso de muy buen humor el cumplido."
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "17307",
+      "original": "[chgfg time=300 storage=ランサー私服01a(遠) textoff=0]...Himuro is still wary and Saegusa is surprised about the turn of events, but the flow of things are in Lancer's favor.[lr]",
+      "traduccion": "[chgfg time=300 storage=ランサー私服01a(遠) textoff=0]...Himuro sigue recelosa y Saegusa está sorprendida por el rumbo que tomó la cosa, pero todo favorece a Lancer.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "17308",
+      "original": "[font italic=true]Oh, am I going to witness his first success at picking up girls!?[font italic=false][lr]",
+      "traduccion": "[font italic=true]Ah, ¡¿voy a presenciar su primer éxito ligando?![font italic=false][lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "17309",
+      "original": "But I can't let my school friends... Well, there's one that's on the fence, but... I can't let them fall prey to him...!",
+      "traduccion": "Pero no puedo dejar que mis amigas de la escuela... Bueno, con una no sé si cuento... ¡No puedo permitir que caigan en sus manos!"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "17310",
+      "original": "\"Hey, Himuro. This person seems rather strong and weird, right? I want to hear his stories. [cacheimage storage=蒔寺私服02c(遠)][wvl][chgfg textoff=0 time=300 storage=蒔寺私服02c(遠)]I want him to hang with us.\"[lr]",
+      "traduccion": "\"Oye, Himuro. Este tipo parece fuerte y medio raro, ¿no? Quiero oír sus historias. [cacheimage storage=蒔寺私服02c(遠)][wvl][chgfg textoff=0 time=300 storage=蒔寺私服02c(遠)]Quiero que venga con nosotras.\"[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "17311",
+      "original": "\"Indeed...well, I don't know what you'll do if I don't go. I shall keep you company.\"[lr]",
+      "traduccion": "\"En efecto... Bueno, quién sabe qué harías si no voy. Te acompañaré.\"[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "17312",
+      "original": "\"I-Is it okay if I tag along, too?\"[lr]",
+      "traduccion": "\"¿Y-yo también puedo ir?\"[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "17313",
+      "original": "\"Please do, young lady...you're cute, do you have a boyfriend?\"[lr]",
+      "traduccion": "\"Por supuesto, señorita... Eres muy linda. ¿Tienes novio?\"[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "17314",
+      "original": "Lancer is excited.[lr]",
+      "traduccion": "Lancer está entusiasmado.[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "17315",
+      "original": "Saegusa's all red...poor thing.",
+      "traduccion": "Saegusa se pone toda roja... Pobrecita."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "17316",
+      "original": "\"I-I don't...\"[lr]",
+      "traduccion": "\"N-no...\"[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "17317",
+      "original": "\"Mister, Yukicchi is pure so you can't bully her.\"[lr]",
+      "traduccion": "\"Oiga, señor. Yukicchi es inocente, no la moleste.\"[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "17318",
+      "original": "\"Oh, sorry about that.[lr]",
+      "traduccion": "\"Ah, perdón.[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "17319",
+      "original": "Why don't we get going then?\"[lr]",
+      "traduccion": "¿Qué les parece si nos vamos?\"[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "17320",
+      "original": "Congratulations, Lancer.[lr]",
+      "traduccion": "Felicidades, Lancer.[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "17321",
+      "original": "Clapping softly, I get up from the bench.[lr]",
+      "traduccion": "Aplaudo por lo bajo y me levanto del banco.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "17322",
+      "original": "Also sorry, Lancer.[lr]",
+      "traduccion": "Y lo siento, Lancer.[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "17323",
+      "original": "Even if heaven allows you to hit on them, I won't allow it...!",
+      "traduccion": "Aunque el cielo te deje coquetear con ellas, ¡yo no pienso permitirlo...!"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "17324",
+      "original": "\"Hm...oh, Emiya?[lr]",
+      "traduccion": "\"¿Mmm...? Ah, ¿Emiya?[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "17325",
+      "original": "[chgfg time=300 storage=蒔寺私服01e(遠) textoff=0]Why are you making a sour face?\"[lr]",
+      "traduccion": "[chgfg time=300 storage=蒔寺私服01e(遠) textoff=0]¿Por qué tienes esa cara de pocos amigos?\"[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "17326",
+      "original": "\"Oh? Emiya?\"[lr]",
+      "traduccion": "\"¿Ah? ¿Emiya?\"[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "17327",
+      "original": "\"Emiya?\"[lr]",
+      "traduccion": "\"¿Emiya?\"[lr]"
+    }
+  ]
+}

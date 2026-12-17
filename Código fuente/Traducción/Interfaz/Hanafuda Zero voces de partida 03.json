@@ -1,0 +1,602 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4695,
+      "columna": "string",
+      "id": "324208",
+      "original": "N-no big deal.",
+      "traduccion": "N-no es para tanto."
+    },
+    {
+      "linea": 4696,
+      "columna": "string",
+      "id": "324209",
+      "original": "That was a mudslinging match.",
+      "traduccion": "Esa partida fue un lodazal."
+    },
+    {
+      "linea": 4697,
+      "columna": "string",
+      "id": "324210",
+      "original": "I-I was just unlucky this time.",
+      "traduccion": "S-solo tuve mala suerte esta vez."
+    },
+    {
+      "linea": 4698,
+      "columna": "string",
+      "id": "324211",
+      "original": "So we're evenly matched...",
+      "traduccion": "Así que estamos igualados..."
+    },
+    {
+      "linea": 4699,
+      "columna": "string",
+      "id": "324212",
+      "original": "This is more frustrating than losing...",
+      "traduccion": "Esto es más frustrante que perder..."
+    },
+    {
+      "linea": 4700,
+      "columna": "string",
+      "id": "324213",
+      "original": "I am the card of my hand.",
+      "traduccion": "Yo soy la carta de mi mano."
+    },
+    {
+      "linea": 4701,
+      "columna": "string",
+      "id": "324214",
+      "original": "I thought you said you were good at this.",
+      "traduccion": "Creí que dijiste que se te daba bien."
+    },
+    {
+      "linea": 4702,
+      "columna": "string",
+      "id": "324215",
+      "original": "A key card. I'll take that.",
+      "traduccion": "Una carta clave. Me la quedo."
+    },
+    {
+      "linea": 4703,
+      "columna": "string",
+      "id": "324216",
+      "original": "This card is too much for you to handle.",
+      "traduccion": "Esta carta te queda grande."
+    },
+    {
+      "linea": 4704,
+      "columna": "string",
+      "id": "324217",
+      "original": "It happens.",
+      "traduccion": "Suele pasar."
+    },
+    {
+      "linea": 4705,
+      "columna": "string",
+      "id": "324218",
+      "original": "You're a hasty one.",
+      "traduccion": "Qué impaciente eres."
+    },
+    {
+      "linea": 4706,
+      "columna": "string",
+      "id": "324219",
+      "original": "Tch. Take it.",
+      "traduccion": "Tsk. Tómala."
+    },
+    {
+      "linea": 4707,
+      "columna": "string",
+      "id": "324220",
+      "original": "This is not going well.",
+      "traduccion": "Esto no va bien."
+    },
+    {
+      "linea": 4708,
+      "columna": "string",
+      "id": "324221",
+      "original": "Heh. So naïve.",
+      "traduccion": "Je. Qué ingenuidad."
+    },
+    {
+      "linea": 4709,
+      "columna": "string",
+      "id": "324222",
+      "original": "Don't need to tell me twice!",
+      "traduccion": "¡No hace falta que me lo digas dos veces!"
+    },
+    {
+      "linea": 4710,
+      "columna": "string",
+      "id": "324223",
+      "original": "No use crying over spilt milk...",
+      "traduccion": "De nada sirve llorar por la leche derramada..."
+    },
+    {
+      "linea": 4711,
+      "columna": "string",
+      "id": "324224",
+      "original": "There it is. I'll take it.",
+      "traduccion": "Ahí está. Me la llevo."
+    },
+    {
+      "linea": 4712,
+      "columna": "string",
+      "id": "324225",
+      "original": "What do you think, Casko?",
+      "traduccion": "¿Qué te parece, Casko?"
+    },
+    {
+      "linea": 4713,
+      "columna": "string",
+      "id": "324226",
+      "original": "You're always so...scheming.",
+      "traduccion": "Siempre estás... tramando algo."
+    },
+    {
+      "linea": 4714,
+      "columna": "string",
+      "id": "324227",
+      "original": "Let's keep this up.",
+      "traduccion": "Sigamos así."
+    },
+    {
+      "linea": 4715,
+      "columna": "string",
+      "id": "324228",
+      "original": "Rgh! I got careless!",
+      "traduccion": "¡Argh! ¡Me descuidé!"
+    },
+    {
+      "linea": 4716,
+      "columna": "string",
+      "id": "324230",
+      "original": "...Just get to work, already.",
+      "traduccion": "...Ponte a trabajar de una vez."
+    },
+    {
+      "linea": 4717,
+      "columna": "string",
+      "id": "324231",
+      "original": "Nothing I can do about that.",
+      "traduccion": "No puedo hacer nada al respecto."
+    },
+    {
+      "linea": 4718,
+      "columna": "string",
+      "id": "324232",
+      "original": "I could've blocked that if I had Aias...",
+      "traduccion": "Podría haberlo bloqueado si tuviera a Aias..."
+    },
+    {
+      "linea": 4719,
+      "columna": "string",
+      "id": "324233",
+      "original": "This isn't my final hand.",
+      "traduccion": "Esta no es mi mano final."
+    },
+    {
+      "linea": 4720,
+      "columna": "string",
+      "id": "324234",
+      "original": "I twist my fundamentals...",
+      "traduccion": "Tuerzo mis fundamentos..."
+    },
+    {
+      "linea": 4721,
+      "columna": "string",
+      "id": "324235",
+      "original": "You're just wasting... Ah, pardon me.",
+      "traduccion": "Solo estás desperdiciando... Ah, disculpa."
+    },
+    {
+      "linea": 4722,
+      "columna": "string",
+      "id": "324236",
+      "original": "When it comes to hanafuda, feel, don't think.",
+      "traduccion": "En el Hanafuda hay que dejarse llevar por el instinto."
+    },
+    {
+      "linea": 4723,
+      "columna": "string",
+      "id": "324237",
+      "original": "You seem to like sudden comebacks.",
+      "traduccion": "Parece que te gustan las remontadas inesperadas."
+    },
+    {
+      "linea": 4724,
+      "columna": "string",
+      "id": "324238",
+      "original": "I'd like you to call me a risk taker.",
+      "traduccion": "Prefiero que digas que sé correr riesgos."
+    },
+    {
+      "linea": 4725,
+      "columna": "string",
+      "id": "324239",
+      "original": "Let's have a fair and square game![humming]",
+      "traduccion": "¡Juguemos una partida limpia![humming]"
+    },
+    {
+      "linea": 4726,
+      "columna": "string",
+      "id": "324240",
+      "original": "Hehehe. Now's my time to shine!",
+      "traduccion": "Je, je, je. ¡Es hora de lucirme!"
+    },
+    {
+      "linea": 4727,
+      "columna": "string",
+      "id": "324241",
+      "original": "Achao, how are your hanafuda skills?",
+      "traduccion": "Achao, ¿qué tal se te da el Hanafuda?"
+    },
+    {
+      "linea": 4728,
+      "columna": "string",
+      "id": "324242",
+      "original": "You couldn't tell!?",
+      "traduccion": "¿¡No te diste cuenta!?"
+    },
+    {
+      "linea": 4729,
+      "columna": "string",
+      "id": "324243",
+      "original": "Hehehe. What a pushover.",
+      "traduccion": "Je, je, je. Qué fácil fue."
+    },
+    {
+      "linea": 4730,
+      "columna": "string",
+      "id": "324244",
+      "original": "This hand goes to me![humming]",
+      "traduccion": "¡Esta combinación es para mí![humming]"
+    },
+    {
+      "linea": 4731,
+      "columna": "string",
+      "id": "324245",
+      "original": "My, how fortuitous.",
+      "traduccion": "Vaya, qué suerte."
+    },
+    {
+      "linea": 4732,
+      "columna": "string",
+      "id": "324246",
+      "original": "Here's a nice view of my adorable card handling [heart]",
+      "traduccion": "Así puedes admirar lo linda que me veo manejando las cartas [heart]"
+    },
+    {
+      "linea": 4733,
+      "columna": "string",
+      "id": "324247",
+      "original": "Don't mind if I do! [heart]",
+      "traduccion": "¡Con gusto! [heart]"
+    },
+    {
+      "linea": 4734,
+      "columna": "string",
+      "id": "324248",
+      "original": "Hehehe. Pardon me!",
+      "traduccion": "Je, je, je. ¡Con permiso!"
+    },
+    {
+      "linea": 4735,
+      "columna": "string",
+      "id": "324249",
+      "original": "Ohoho. I'm just being a good wife.",
+      "traduccion": "Jo, jo, jo. Solo me porto como una buena esposa."
+    },
+    {
+      "linea": 4736,
+      "columna": "string",
+      "id": "324250",
+      "original": "Okay, I'll refrain from cheating![humming]",
+      "traduccion": "¡Está bien, no haré trampa![humming]"
+    },
+    {
+      "linea": 4737,
+      "columna": "string",
+      "id": "324251",
+      "original": "Whoa, now.",
+      "traduccion": "Vaya, un momento."
+    },
+    {
+      "linea": 4738,
+      "columna": "string",
+      "id": "324252",
+      "original": "A wasted effort...",
+      "traduccion": "Tanto esfuerzo para nada..."
+    },
+    {
+      "linea": 4739,
+      "columna": "string",
+      "id": "324253",
+      "original": "Mmm! Tamamo-chan, fight!",
+      "traduccion": "¡Mmm! ¡Tamamo-chan, al ataque!"
+    },
+    {
+      "linea": 4740,
+      "columna": "string",
+      "id": "324254",
+      "original": "This won't go quickly...",
+      "traduccion": "Esto va para largo..."
+    },
+    {
+      "linea": 4741,
+      "columna": "string",
+      "id": "324255",
+      "original": "You aren't as good as you claimed.",
+      "traduccion": "No eres tan bueno como decías."
+    },
+    {
+      "linea": 4742,
+      "columna": "string",
+      "id": "324256",
+      "original": "We're honest about our greed! [heart]",
+      "traduccion": "¡No ocultamos nuestra codicia! [heart]"
+    },
+    {
+      "linea": 4743,
+      "columna": "string",
+      "id": "324257",
+      "original": "Ahh, what a waste...",
+      "traduccion": "Ay, qué desperdicio..."
+    },
+    {
+      "linea": 4744,
+      "columna": "string",
+      "id": "324258",
+      "original": "I'll curse the heck out of you! [heart]",
+      "traduccion": "¡Te voy a maldecir con todas mis fuerzas! [heart]"
+    },
+    {
+      "linea": 4745,
+      "columna": "string",
+      "id": "324259",
+      "original": "Great show, Your Majesty![whitestar]",
+      "traduccion": "¡Gran actuación, Su Majestad![whitestar]"
+    },
+    {
+      "linea": 4746,
+      "columna": "string",
+      "id": "324260",
+      "original": "Scored an expensive one![humming]",
+      "traduccion": "¡Me llevé una que vale mucho![humming]"
+    },
+    {
+      "linea": 4747,
+      "columna": "string",
+      "id": "324261",
+      "original": "I can't give this up.",
+      "traduccion": "No puedo renunciar a esto."
+    },
+    {
+      "linea": 4748,
+      "columna": "string",
+      "id": "324262",
+      "original": "Aww, that one!?",
+      "traduccion": "Ay, ¿¡esa!?"
+    },
+    {
+      "linea": 4749,
+      "columna": "string",
+      "id": "324263",
+      "original": "Very shrewd of you...",
+      "traduccion": "Qué astucia..."
+    },
+    {
+      "linea": 4750,
+      "columna": "string",
+      "id": "324264",
+      "original": "You're taking it with you!?",
+      "traduccion": "¿¡Te la vas a llevar!?"
+    },
+    {
+      "linea": 4751,
+      "columna": "string",
+      "id": "324265",
+      "original": "Please go easy on me!",
+      "traduccion": "¡Por favor, ten piedad de mí!"
+    },
+    {
+      "linea": 4752,
+      "columna": "string",
+      "id": "324266",
+      "original": "It's not that kind of game, Your Majesty.",
+      "traduccion": "No es esa clase de juego, Su Majestad."
+    },
+    {
+      "linea": 4753,
+      "columna": "string",
+      "id": "324267",
+      "original": "Don't mind if I do! [heart]",
+      "traduccion": "¡Con gusto! [heart]"
+    },
+    {
+      "linea": 4754,
+      "columna": "string",
+      "id": "324268",
+      "original": "Huh? Your Royal Redness?",
+      "traduccion": "¿Eh? ¿Su Real Alteza Roja?"
+    },
+    {
+      "linea": 4755,
+      "columna": "string",
+      "id": "324269",
+      "original": "Oh, c'mon! I had Tsukimizake and Hanamizake all ready to go!",
+      "traduccion": "¡Vamos! ¡Ya tenía todo listo para Tsukimizake y Hanamizake!"
+    },
+    {
+      "linea": 4756,
+      "columna": "string",
+      "id": "324270",
+      "original": "I win!",
+      "traduccion": "¡Gané!"
+    },
+    {
+      "linea": 4757,
+      "columna": "string",
+      "id": "324271",
+      "original": "What an incredibly...smug man.",
+      "traduccion": "Qué hombre tan... engreído."
+    },
+    {
+      "linea": 4758,
+      "columna": "string",
+      "id": "324272",
+      "original": "Hehehe. I hope you enjoyed the meal. [heart]",
+      "traduccion": "Je, je, je. Espero que hayas disfrutado la comida. [heart]"
+    },
+    {
+      "linea": 4759,
+      "columna": "string",
+      "id": "324273",
+      "original": "I'm just getting started!",
+      "traduccion": "¡Apenas estoy empezando!"
+    },
+    {
+      "linea": 4760,
+      "columna": "string",
+      "id": "324274",
+      "original": "Now! Selfish Shield!",
+      "traduccion": "¡Ahora! ¡Selfish Shield!"
+    },
+    {
+      "linea": 4761,
+      "columna": "string",
+      "id": "324275",
+      "original": "Ow ow ow!",
+      "traduccion": "¡Ay, ay, ay!"
+    },
+    {
+      "linea": 4762,
+      "columna": "string",
+      "id": "324276",
+      "original": "How does it go again? \"I'll start trying tomorrow.\"",
+      "traduccion": "¿Cómo era? «Mañana me pongo las pilas»."
+    },
+    {
+      "linea": 4763,
+      "columna": "string",
+      "id": "324277",
+      "original": "That wasn't fair!",
+      "traduccion": "¡Eso no fue justo!"
+    },
+    {
+      "linea": 4764,
+      "columna": "string",
+      "id": "324278",
+      "original": "Hyaaah! I don't like pain!",
+      "traduccion": "¡Aaaah! ¡No me gusta el dolor!"
+    },
+    {
+      "linea": 4765,
+      "columna": "string",
+      "id": "324279",
+      "original": "Hey, is your power level going down!?",
+      "traduccion": "Oye, ¿¡te está bajando el nivel de poder!?"
+    },
+    {
+      "linea": 4766,
+      "columna": "string",
+      "id": "324280",
+      "original": "Hehehe. That isn't enough to finish this.",
+      "traduccion": "Je, je, je. Eso no bastará para acabar con esto."
+    },
+    {
+      "linea": 4767,
+      "columna": "string",
+      "id": "324281",
+      "original": "The reverse moon lights and obscures the sky...\tOr whatever this barrier is called! Go!",
+      "traduccion": "La luna invertida ilumina y oscurece el cielo...\t¡O como se llame esta barrera! ¡Adelante!"
+    },
+    {
+      "linea": 4768,
+      "columna": "string",
+      "id": "324282",
+      "original": "Time is money... What a wise maxim.",
+      "traduccion": "El tiempo es oro... Qué máxima tan sabia."
+    },
+    {
+      "linea": 4769,
+      "columna": "string",
+      "id": "324283",
+      "original": "Huaaah... I dozed off...",
+      "traduccion": "Aaaah... Me quedé dormida..."
+    },
+    {
+      "linea": 4770,
+      "columna": "string",
+      "id": "324284",
+      "original": "Hurry up! I'm a busy fox!",
+      "traduccion": "¡Date prisa! ¡Soy una zorra muy ocupada!"
+    },
+    {
+      "linea": 4771,
+      "columna": "string",
+      "id": "324285",
+      "original": "Mikon! ...Wait, what are you making me say!?",
+      "traduccion": "¡Mikon! ...Un momento, ¿¡qué me estás haciendo decir!?"
+    },
+    {
+      "linea": 4772,
+      "columna": "string",
+      "id": "324286",
+      "original": "Oh, are we both losing?",
+      "traduccion": "Ah, ¿los dos vamos perdiendo?"
+    },
+    {
+      "linea": 4773,
+      "columna": "string",
+      "id": "324287",
+      "original": "Raise the curtains! Let the play begin!",
+      "traduccion": "¡Que suba el telón! ¡Que comience la función!"
+    },
+    {
+      "linea": 4774,
+      "columna": "string",
+      "id": "324288",
+      "original": "Like \"oiran,\" right!? I've seen this kanji before!",
+      "traduccion": "¿¡Como «oiran»!? ¡Ya vi este kanji antes!"
+    },
+    {
+      "linea": 4775,
+      "columna": "string",
+      "id": "324289",
+      "original": "What's \"hanafuda,\" anyway?",
+      "traduccion": "Y, por cierto, ¿qué es el Hanafuda?"
+    },
+    {
+      "linea": 4776,
+      "columna": "string",
+      "id": "324290",
+      "original": "Umu! I've got it!",
+      "traduccion": "¡Umu! ¡Ya lo tengo!"
+    },
+    {
+      "linea": 4778,
+      "columna": "string",
+      "id": "324292",
+      "original": "Good going, Archer!",
+      "traduccion": "¡Bien hecho, Archer!"
+    },
+    {
+      "linea": 4779,
+      "columna": "string",
+      "id": "324293",
+      "original": "That's a lot. You should group them up.",
+      "traduccion": "Son muchas. Deberías agruparlas."
+    },
+    {
+      "linea": 4780,
+      "columna": "string",
+      "id": "324294",
+      "original": "Feel free to be captivated by me.",
+      "traduccion": "Puedes quedarte contemplando mi belleza."
+    }
+  ]
+}

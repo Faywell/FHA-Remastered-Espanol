@@ -1,0 +1,21 @@
+{
+  "sha256_origen": "b2f48469a603c921fb6834f03fc3e47fb140f84904b0178460c14d4ba5e3b2d7",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5ok2l6cmm3e8m5fcvvjs7eg8cn.epk",
+  "entradas": [
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41363",
+      "original": "\"...I-I am sorry. I was in a daze. It was late last night. Um... May I ask again which fortune you got?\"",
+      "traduccion": "\"...L-lo siento. Estaba medio dormida. Anoche me acosté tarde. Eh... ¿Puedo preguntarte otra vez qué suerte te salió?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41364",
+      "original": "\"There is a 'very' in front of it but...no 'lucky'?[wvl canskip=0 time=400] So that means it is very...spicy?[br][cacheimage storage=セイバー巫女服01d頬(中)][wvl canskip=0 time=800][chgfg time=300 storage=セイバー巫女服01d頬(中)]Very...large?\" [wvs][move textoff=0 spread=1 mx=508 magnify=1 time=200 my=154 path=(511,150,255,1.308)(508,154,255,1) storage=はてなb accel=-2][wm canskip=0]",
+      "traduccion": "\"Dice «muy», pero... ¿no dice «afortunado»?[wvl canskip=0 time=400] Entonces es muy... ¿picante?[br][cacheimage storage=セイバー巫女服01d頬(中)][wvl canskip=0 time=800][chgfg time=300 storage=セイバー巫女服01d頬(中)] ¿Muy... grande?\" [wvs][move textoff=0 spread=1 mx=508 magnify=1 time=200 my=154 path=(511,150,255,1.308)(508,154,255,1) storage=はてなb accel=-2][wm canskip=0]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 2571,
+      "columna": "string",
+      "id": "301249",
+      "original": "End",
+      "traduccion": "Terminar"
+    },
+    {
+      "linea": 2572,
+      "columna": "string",
+      "id": "301250",
+      "original": "Try Again!",
+      "traduccion": "¡Inténtalo de nuevo!"
+    },
+    {
+      "linea": 2573,
+      "columna": "string",
+      "id": "301251",
+      "original": "Use a Command Spell?",
+      "traduccion": "¿Usar un Command Spell?"
+    },
+    {
+      "linea": 2584,
+      "columna": "string",
+      "id": "301262",
+      "original": "Close",
+      "traduccion": "Cerrar"
+    }
+  ]
+}

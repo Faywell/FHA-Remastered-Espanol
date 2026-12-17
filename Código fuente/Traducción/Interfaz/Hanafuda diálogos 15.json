@@ -1,0 +1,427 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5741,
+      "columna": "string",
+      "id": "325256",
+      "original": "落ち着け……急所は外れてる……",
+      "traduccion": "Cálmate... No dio en un punto vital..."
+    },
+    {
+      "linea": 5742,
+      "columna": "string",
+      "id": "325257",
+      "original": "手強い……",
+      "traduccion": "Es fuerte..."
+    },
+    {
+      "linea": 5743,
+      "columna": "string",
+      "id": "325258",
+      "original": "やってくれたわね……",
+      "traduccion": "Sí que te atreves..."
+    },
+    {
+      "linea": 5744,
+      "columna": "string",
+      "id": "325259",
+      "original": "くっ……",
+      "traduccion": "Tsk..."
+    },
+    {
+      "linea": 5745,
+      "columna": "string",
+      "id": "325260",
+      "original": "くっ……",
+      "traduccion": "Tsk..."
+    },
+    {
+      "linea": 5746,
+      "columna": "string",
+      "id": "325261",
+      "original": "どうってことないわ！",
+      "traduccion": "¡No es nada!"
+    },
+    {
+      "linea": 5747,
+      "columna": "string",
+      "id": "325262",
+      "original": "ご満足いただけたかな？",
+      "traduccion": "¿Quedaste satisfecho?"
+    },
+    {
+      "linea": 5748,
+      "columna": "string",
+      "id": "325263",
+      "original": "はっはっは！　褒美を取らすぞ",
+      "traduccion": "¡Ja, ja, ja! ¡Tendrás tu recompensa!"
+    },
+    {
+      "linea": 5749,
+      "columna": "string",
+      "id": "325264",
+      "original": "安らかに眠るがいい",
+      "traduccion": "Que descanses en paz."
+    },
+    {
+      "linea": 5750,
+      "columna": "string",
+      "id": "325265",
+      "original": "まぁ、こんなところだろう",
+      "traduccion": "Bueno, con eso basta."
+    },
+    {
+      "linea": 5751,
+      "columna": "string",
+      "id": "325266",
+      "original": "もっと我を楽しませよ",
+      "traduccion": "Entreténme más."
+    },
+    {
+      "linea": 5752,
+      "columna": "string",
+      "id": "325267",
+      "original": "ところで、告悔は済ませたかね？",
+      "traduccion": "Por cierto, ¿ya confesaste tus pecados?"
+    },
+    {
+      "linea": 5753,
+      "columna": "string",
+      "id": "325268",
+      "original": "私も詰めが甘い",
+      "traduccion": "También yo me descuidé al final."
+    },
+    {
+      "linea": 5754,
+      "columna": "string",
+      "id": "325269",
+      "original": "物足りぬぞ、雑種",
+      "traduccion": "Eso no me basta, mestizo."
+    },
+    {
+      "linea": 5755,
+      "columna": "string",
+      "id": "325270",
+      "original": "まだまだ精進が足りんな……",
+      "traduccion": "Todavía me falta entrenamiento..."
+    },
+    {
+      "linea": 5756,
+      "columna": "string",
+      "id": "325271",
+      "original": "ば、ばかな！",
+      "traduccion": "¡I-imposible!"
+    },
+    {
+      "linea": 5757,
+      "columna": "string",
+      "id": "325272",
+      "original": "痴れ者が！",
+      "traduccion": "¡Insensato!"
+    },
+    {
+      "linea": 5758,
+      "columna": "string",
+      "id": "325273",
+      "original": "なんだと！？",
+      "traduccion": "¡¿Qué dijiste?!"
+    },
+    {
+      "linea": 5759,
+      "columna": "string",
+      "id": "325274",
+      "original": "やってくれる……",
+      "traduccion": "Ya verás..."
+    },
+    {
+      "linea": 5760,
+      "columna": "string",
+      "id": "325275",
+      "original": "我の不興を買う気か……？",
+      "traduccion": "¿Buscas provocar mi ira...?"
+    },
+    {
+      "linea": 5761,
+      "columna": "string",
+      "id": "325276",
+      "original": "私としたことが……",
+      "traduccion": "Yo, de todos..."
+    },
+    {
+      "linea": 5762,
+      "columna": "string",
+      "id": "325277",
+      "original": "ささやかなものだね",
+      "traduccion": "Es poca cosa."
+    },
+    {
+      "linea": 5763,
+      "columna": "string",
+      "id": "325278",
+      "original": "不作法だぞ、雑種！",
+      "traduccion": "¡Qué falta de modales, mestizo!"
+    },
+    {
+      "linea": 5764,
+      "columna": "string",
+      "id": "325279",
+      "original": "ちっ",
+      "traduccion": "Tsk."
+    },
+    {
+      "linea": 5765,
+      "columna": "string",
+      "id": "325280",
+      "original": "これで脱稿、だっ！",
+      "traduccion": "¡Y con esto entrego el manuscrito!"
+    },
+    {
+      "linea": 5766,
+      "columna": "string",
+      "id": "325281",
+      "original": "……お花で、おしおき",
+      "traduccion": "...Las flores te van a castigar."
+    },
+    {
+      "linea": 5767,
+      "columna": "string",
+      "id": "325282",
+      "original": "アアアアサァアアアアア！",
+      "traduccion": "¡Aaaaarthuuuur!"
+    },
+    {
+      "linea": 5768,
+      "columna": "string",
+      "id": "325283",
+      "original": "覚悟はよろしいか？",
+      "traduccion": "¿Ya estás preparado?"
+    },
+    {
+      "linea": 5769,
+      "columna": "string",
+      "id": "325284",
+      "original": "オレだってこれくらいは……！",
+      "traduccion": "¡Hasta yo puedo hacer algo así...!"
+    },
+    {
+      "linea": 5770,
+      "columna": "string",
+      "id": "325285",
+      "original": "上手にできたよ",
+      "traduccion": "Me salió muy bien."
+    },
+    {
+      "linea": 5771,
+      "columna": "string",
+      "id": "325286",
+      "original": "グオオオオオオーーー！",
+      "traduccion": "¡Grrrrraaaah!"
+    },
+    {
+      "linea": 5772,
+      "columna": "string",
+      "id": "325287",
+      "original": "斬り込む！",
+      "traduccion": "¡Al ataque!"
+    },
+    {
+      "linea": 5773,
+      "columna": "string",
+      "id": "325288",
+      "original": "くらえ！",
+      "traduccion": "¡Toma esto!"
+    },
+    {
+      "linea": 5774,
+      "columna": "string",
+      "id": "325289",
+      "original": "……はい、あげる",
+      "traduccion": "...Toma, te lo doy."
+    },
+    {
+      "linea": 5775,
+      "columna": "string",
+      "id": "325290",
+      "original": "ハァァァアアアア――――――",
+      "traduccion": "Aaaaaah..."
+    },
+    {
+      "linea": 5776,
+      "columna": "string",
+      "id": "325291",
+      "original": "脇が甘いですね",
+      "traduccion": "Dejaste el flanco al descubierto."
+    },
+    {
+      "linea": 5777,
+      "columna": "string",
+      "id": "325292",
+      "original": "俺にどうしろと！？",
+      "traduccion": "¡¿Y qué quieres que haga?!"
+    },
+    {
+      "linea": 5778,
+      "columna": "string",
+      "id": "325293",
+      "original": "……ゆるせない……",
+      "traduccion": "...No te lo perdonaré..."
+    },
+    {
+      "linea": 5779,
+      "columna": "string",
+      "id": "325294",
+      "original": "グォオオオオオオオ―――！",
+      "traduccion": "¡Grrrrraaaah!"
+    },
+    {
+      "linea": 5780,
+      "columna": "string",
+      "id": "325295",
+      "original": "不覚……！",
+      "traduccion": "¡Bajé la guardia...!"
+    },
+    {
+      "linea": 5781,
+      "columna": "string",
+      "id": "325296",
+      "original": "どはっ",
+      "traduccion": "¡Ugh!"
+    },
+    {
+      "linea": 5782,
+      "columna": "string",
+      "id": "325297",
+      "original": "おとなげない人……",
+      "traduccion": "Qué inmaduro..."
+    },
+    {
+      "linea": 5783,
+      "columna": "string",
+      "id": "325298",
+      "original": "グォオオオオ―――！",
+      "traduccion": "¡Grrrrraah!"
+    },
+    {
+      "linea": 5784,
+      "columna": "string",
+      "id": "325299",
+      "original": "まだまだ",
+      "traduccion": "Aún queda más."
+    },
+    {
+      "linea": 5785,
+      "columna": "string",
+      "id": "325300",
+      "original": "ぐはっ",
+      "traduccion": "¡Gua, ah!"
+    },
+    {
+      "linea": 5786,
+      "columna": "string",
+      "id": "325301",
+      "original": "…………",
+      "traduccion": "..."
+    },
+    {
+      "linea": 5787,
+      "columna": "string",
+      "id": "325302",
+      "original": "グォオ―――！",
+      "traduccion": "¡Grrraah!"
+    },
+    {
+      "linea": 5788,
+      "columna": "string",
+      "id": "325303",
+      "original": "……っ",
+      "traduccion": "...¡Tsk!"
+    },
+    {
+      "linea": 5789,
+      "columna": "string",
+      "id": "325304",
+      "original": "勝ちましたね",
+      "traduccion": "Ganamos."
+    },
+    {
+      "linea": 5790,
+      "columna": "string",
+      "id": "325305",
+      "original": "味な真似を……！",
+      "traduccion": "Qué jugada tan astuta... ¡Ya verás!"
+    },
+    {
+      "linea": 5791,
+      "columna": "string",
+      "id": "325306",
+      "original": "まあまあ、次があるって旦那！",
+      "traduccion": "¡Vamos, jefe, habrá otra oportunidad!"
+    },
+    {
+      "linea": 5792,
+      "columna": "string",
+      "id": "325307",
+      "original": "畜生、ひっでぇよなぁ……オレのアートが……",
+      "traduccion": "Maldición, qué crueldad... Mi obra..."
+    },
+    {
+      "linea": 5793,
+      "columna": "string",
+      "id": "325308",
+      "original": "大丈夫ですよ、リュウノスケ。一からやり直しましょう",
+      "traduccion": "No pasa nada, Ryuunosuke. Volvamos a empezar."
+    },
+    {
+      "linea": 5794,
+      "columna": "string",
+      "id": "325309",
+      "original": "うお、真っ赤！　オレ真っ赤！　すげえや！",
+      "traduccion": "¡Uy, rojo vivo! ¡Estoy todo rojo! ¡Impresionante!"
+    },
+    {
+      "linea": 5795,
+      "columna": "string",
+      "id": "325310",
+      "original": "死と退廃の饗宴を！",
+      "traduccion": "¡Que empiece el festín de muerte y decadencia!"
+    },
+    {
+      "linea": 5796,
+      "columna": "string",
+      "id": "325311",
+      "original": "これがアートなんだよ、コレが！",
+      "traduccion": "¡Esto sí es arte! ¡Esto!"
+    },
+    {
+      "linea": 5797,
+      "columna": "string",
+      "id": "325312",
+      "original": "さあ、後悔なさい！",
+      "traduccion": "¡Ahora arrepiéntete!"
+    },
+    {
+      "linea": 5798,
+      "columna": "string",
+      "id": "325313",
+      "original": "イイ声で鳴くねぇ、アンタ",
+      "traduccion": "Oye, qué bien gritas."
+    },
+    {
+      "linea": 5799,
+      "columna": "string",
+      "id": "325314",
+      "original": "まだまだ行きますよ！",
+      "traduccion": "¡Todavía no terminamos!"
+    },
+    {
+      "linea": 5800,
+      "columna": "string",
+      "id": "325315",
+      "original": "そらよ、受け取れ！",
+      "traduccion": "¡Ahí va! ¡Toma!"
+    }
+  ]
+}

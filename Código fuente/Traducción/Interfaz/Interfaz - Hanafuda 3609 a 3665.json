@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 3609,
+      "columna": "string",
+      "id": "321466",
+      "original": "Time is money.... And I'll leave my mark on history.",
+      "traduccion": "El tiempo es oro... Y yo dejaré mi huella en la historia."
+    },
+    {
+      "linea": 3610,
+      "columna": "string",
+      "id": "321467",
+      "original": "Take your time...as long as it doesn't inconvenience me.",
+      "traduccion": "Tómate tu tiempo... siempre que no me causes molestias."
+    },
+    {
+      "linea": 3611,
+      "columna": "string",
+      "id": "321468",
+      "original": "Perhaps I'll queue up a drama to watch.",
+      "traduccion": "Quizá ponga alguna serie mientras espero."
+    },
+    {
+      "linea": 3612,
+      "columna": "string",
+      "id": "321469",
+      "original": "Let's have an earnest match.",
+      "traduccion": "Juguemos una partida en serio."
+    },
+    {
+      "linea": 3613,
+      "columna": "string",
+      "id": "321470",
+      "original": "There!",
+      "traduccion": "¡Ahí está!"
+    },
+    {
+      "linea": 3614,
+      "columna": "string",
+      "id": "321471",
+      "original": "Can you still stand?",
+      "traduccion": "¿Todavía puedes mantenerte en pie?"
+    },
+    {
+      "linea": 3615,
+      "columna": "string",
+      "id": "321472",
+      "original": "This is the last blow! Off to Heaven with you!",
+      "traduccion": "¡Este es el golpe final! ¡Directo al cielo!"
+    },
+    {
+      "linea": 3616,
+      "columna": "string",
+      "id": "321473",
+      "original": "Ahh!?",
+      "traduccion": "¡¿Aaah?!"
+    },
+    {
+      "linea": 3617,
+      "columna": "string",
+      "id": "321474",
+      "original": "Ow!",
+      "traduccion": "¡Ay!"
+    },
+    {
+      "linea": 3618,
+      "columna": "string",
+      "id": "321475",
+      "original": "Owwww!",
+      "traduccion": "¡Aaaay!"
+    },
+    {
+      "linea": 3619,
+      "columna": "string",
+      "id": "321476",
+      "original": "Hehe. I'll play with you.",
+      "traduccion": "Je, je. Jugaré contigo."
+    },
+    {
+      "linea": 3620,
+      "columna": "string",
+      "id": "321477",
+      "original": "Let's go, Berserker.",
+      "traduccion": "Vamos, Berserker."
+    },
+    {
+      "linea": 3621,
+      "columna": "string",
+      "id": "321478",
+      "original": "It's only natural.",
+      "traduccion": "Es lo más natural."
+    },
+    {
+      "linea": 3622,
+      "columna": "string",
+      "id": "321479",
+      "original": "Get 'em, Berserker!",
+      "traduccion": "¡A por ellos, Berserker!"
+    },
+    {
+      "linea": 3623,
+      "columna": "string",
+      "id": "321480",
+      "original": "Put it together.",
+      "traduccion": "Júntalo."
+    },
+    {
+      "linea": 3624,
+      "columna": "string",
+      "id": "321482",
+      "original": "Of course.",
+      "traduccion": "Por supuesto."
+    },
+    {
+      "linea": 3625,
+      "columna": "string",
+      "id": "321483",
+      "original": "Okay, another card![humming]",
+      "traduccion": "¡Bien, otra carta![humming]"
+    },
+    {
+      "linea": 3626,
+      "columna": "string",
+      "id": "321484",
+      "original": "Pardon me, I'll be taking that.",
+      "traduccion": "Con permiso, me llevo eso."
+    },
+    {
+      "linea": 3627,
+      "columna": "string",
+      "id": "321485",
+      "original": "Why is this happening!?",
+      "traduccion": "¡¿Por qué está pasando esto?!"
+    },
+    {
+      "linea": 3628,
+      "columna": "string",
+      "id": "321486",
+      "original": "No fair!",
+      "traduccion": "¡Eso no es justo!"
+    },
+    {
+      "linea": 3629,
+      "columna": "string",
+      "id": "321487",
+      "original": "I-I can't believe it...",
+      "traduccion": "N-no me lo puedo creer..."
+    },
+    {
+      "linea": 3630,
+      "columna": "string",
+      "id": "321488",
+      "original": "Fine, I'll give you a handicap!",
+      "traduccion": "¡Está bien, te daré ventaja!"
+    },
+    {
+      "linea": 3631,
+      "columna": "string",
+      "id": "321489",
+      "original": "I went easy on you.",
+      "traduccion": "No me empleé a fondo contigo."
+    },
+    {
+      "linea": 3632,
+      "columna": "string",
+      "id": "321490",
+      "original": "Playtime's over.",
+      "traduccion": "Se acabó el juego."
+    },
+    {
+      "linea": 3633,
+      "columna": "string",
+      "id": "321491",
+      "original": "Huh. You're better than I thought.",
+      "traduccion": "Vaya. Eres mejor de lo que pensaba."
+    },
+    {
+      "linea": 3634,
+      "columna": "string",
+      "id": "321492",
+      "original": "Mrgh. It won't happen again.",
+      "traduccion": "Mmm. No volverá a pasar."
+    },
+    {
+      "linea": 3635,
+      "columna": "string",
+      "id": "321493",
+      "original": "Huh? No way, it's over?",
+      "traduccion": "¿Eh? ¡No puede ser! ¿Ya se acabó?"
+    },
+    {
+      "linea": 3636,
+      "columna": "string",
+      "id": "321494",
+      "original": "Huh? What's that?",
+      "traduccion": "¿Eh? ¿Y eso qué es?"
+    },
+    {
+      "linea": 3637,
+      "columna": "string",
+      "id": "321495",
+      "original": "Huh... I guess that can happen.",
+      "traduccion": "Ah... Supongo que puede pasar."
+    },
+    {
+      "linea": 3638,
+      "columna": "string",
+      "id": "321496",
+      "original": "You might want this, but you can't have it.",
+      "traduccion": "Por mucho que lo quieras, no te lo voy a dar."
+    },
+    {
+      "linea": 3639,
+      "columna": "string",
+      "id": "321497",
+      "original": "I'll take that first.",
+      "traduccion": "Me llevo eso primero."
+    },
+    {
+      "linea": 3640,
+      "columna": "string",
+      "id": "321498",
+      "original": "Ahh! I said you can't!",
+      "traduccion": "¡Aaah! ¡Te dije que no podías!"
+    },
+    {
+      "linea": 3641,
+      "columna": "string",
+      "id": "321499",
+      "original": "Don't just take it away!",
+      "traduccion": "¡No te lo lleves así como así!"
+    },
+    {
+      "linea": 3642,
+      "columna": "string",
+      "id": "321500",
+      "original": "Huh. You're picking that up?",
+      "traduccion": "Ah. ¿Vas a recoger eso?"
+    },
+    {
+      "linea": 3643,
+      "columna": "string",
+      "id": "321501",
+      "original": "Fine, take it.",
+      "traduccion": "Está bien, llévatelo."
+    },
+    {
+      "linea": 3644,
+      "columna": "string",
+      "id": "321502",
+      "original": "Ahhh...",
+      "traduccion": "Aaah..."
+    },
+    {
+      "linea": 3645,
+      "columna": "string",
+      "id": "321503",
+      "original": "You grave robber!",
+      "traduccion": "¡Saqueador de tumbas!"
+    },
+    {
+      "linea": 3646,
+      "columna": "string",
+      "id": "321504",
+      "original": "I-I'm not frustrated!",
+      "traduccion": "¡N-no estoy molesta!"
+    },
+    {
+      "linea": 3647,
+      "columna": "string",
+      "id": "321505",
+      "original": "That was a good play. Hehe.",
+      "traduccion": "Buena jugada. Je, je."
+    },
+    {
+      "linea": 3648,
+      "columna": "string",
+      "id": "321506",
+      "original": "I'll be taking that.",
+      "traduccion": "Me llevo eso."
+    },
+    {
+      "linea": 3649,
+      "columna": "string",
+      "id": "321507",
+      "original": "Come on, that was lame.",
+      "traduccion": "Vamos, eso fue patético."
+    },
+    {
+      "linea": 3650,
+      "columna": "string",
+      "id": "321508",
+      "original": "Mrgh...",
+      "traduccion": "Mmm..."
+    },
+    {
+      "linea": 3651,
+      "columna": "string",
+      "id": "321509",
+      "original": "Aw, how'd that happen?",
+      "traduccion": "Ay, ¿cómo pasó eso?"
+    },
+    {
+      "linea": 3652,
+      "columna": "string",
+      "id": "321510",
+      "original": "How'd you get that!?",
+      "traduccion": "¡¿Cómo conseguiste eso?!"
+    },
+    {
+      "linea": 3653,
+      "columna": "string",
+      "id": "321511",
+      "original": "So you were hiding that.",
+      "traduccion": "Conque tenías eso escondido."
+    },
+    {
+      "linea": 3654,
+      "columna": "string",
+      "id": "321512",
+      "original": "I won't kill you while the sun's out.",
+      "traduccion": "Mientras sea de día, no te mataré."
+    },
+    {
+      "linea": 3655,
+      "columna": "string",
+      "id": "321513",
+      "original": "Hehehe. You can run away, if you want.",
+      "traduccion": "Je, je, je. Si quieres, puedes salir corriendo."
+    },
+    {
+      "linea": 3656,
+      "columna": "string",
+      "id": "321514",
+      "original": "Can you keep going?",
+      "traduccion": "¿Puedes seguir?"
+    },
+    {
+      "linea": 3657,
+      "columna": "string",
+      "id": "321515",
+      "original": "It won't happen again!",
+      "traduccion": "¡No volverá a pasar!"
+    },
+    {
+      "linea": 3658,
+      "columna": "string",
+      "id": "321516",
+      "original": "Huh, you're better than I thought.",
+      "traduccion": "Vaya, eres mejor de lo que pensaba."
+    },
+    {
+      "linea": 3659,
+      "columna": "string",
+      "id": "321517",
+      "original": "Agh! No fair!",
+      "traduccion": "¡Ah! ¡No es justo!"
+    },
+    {
+      "linea": 3660,
+      "columna": "string",
+      "id": "321518",
+      "original": "So that's your move...",
+      "traduccion": "Así que esa es tu jugada..."
+    },
+    {
+      "linea": 3661,
+      "columna": "string",
+      "id": "321519",
+      "original": "What do you think you can do with that?",
+      "traduccion": "¿Y qué crees que puedes hacer con eso?"
+    },
+    {
+      "linea": 3662,
+      "columna": "string",
+      "id": "321520",
+      "original": "Berserker could take this.",
+      "traduccion": "Berserker podría quedarse con esto."
+    },
+    {
+      "linea": 3663,
+      "columna": "string",
+      "id": "321521",
+      "original": "Hehe. You're trying hard.",
+      "traduccion": "Je, je. Sí que te esfuerzas."
+    },
+    {
+      "linea": 3664,
+      "columna": "string",
+      "id": "321522",
+      "original": "Fine, I'll play along.",
+      "traduccion": "Bueno, te seguiré el juego."
+    },
+    {
+      "linea": 3665,
+      "columna": "string",
+      "id": "321523",
+      "original": "Don't blame me if you regret this.",
+      "traduccion": "No me culpes si te arrepientes."
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "sha256_origen": "f149d82a8f61925f8b62979bc8065a4ac1887bd65fa2bf752150057e838f648e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1fd3skee5d5kq6oqaqsi20bjh7.epk",
+  "entradas": [
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "25770",
+      "original": "In front of me,[lr]",
+      "traduccion": "Frente a mí,[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "25771",
+      "original": "I notice someone sitting with their back to me.",
+      "traduccion": "distingo a alguien sentado de espaldas."
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "25772",
+      "original": "\"A man...?\"[lr]",
+      "traduccion": "\"¿Un hombre...?\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "25773",
+      "original": "With the lack of illumination and my poor vision, I can't tell for sure.[lr]",
+      "traduccion": "Con tan poca luz y la vista nublada, no puedo asegurarlo.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "25774",
+      "original": "I manage to make out a male silhouette.[lr]",
+      "traduccion": "Alcanzo a distinguir una silueta masculina.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "25775",
+      "original": "The man is sitting there with his head downcast.[lr]",
+      "traduccion": "El hombre está sentado con la cabeza baja.[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "25776",
+      "original": "He's sitting like he's absorbed in a book, and he doesn't notice me.[lr]",
+      "traduccion": "Parece absorto en un libro y no se da cuenta de que estoy aquí.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "25777",
+      "original": "He seems to be puzzling over something.",
+      "traduccion": "Da la impresión de que está intentando resolver algo."
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "25778",
+      "original": "\"...?\"[lr]",
+      "traduccion": "\"...¿?\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "25779",
+      "original": "I wonder what he's doing. Slowly, I push myself vertical enough to see his hands.[lr]",
+      "traduccion": "Me pregunto qué hace. Poco a poco me incorporo lo suficiente para verle las manos.[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "25780",
+      "original": "My limbs recover more easily than my mind and vision.[lr]",
+      "traduccion": "Mis extremidades se recuperan con más facilidad que mi mente y mi vista.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "25781",
+      "original": "Once I move them, further movement feels easier.",
+      "traduccion": "Una vez que las muevo, cada movimiento se vuelve más fácil."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "25782",
+      "original": "The man isn't looking at a book.[lr]",
+      "traduccion": "El hombre no está mirando un libro.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "25783",
+      "original": "He's looking at...some kind of sliding puzzle.[lr]",
+      "traduccion": "Está mirando... una especie de rompecabezas deslizante.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "25784",
+      "original": "It's a simple game, a picture split into 16 pieces that you shuffle and try to fit back together...I think.[lr]",
+      "traduccion": "Creo que es un juego sencillo. Una imagen dividida en dieciséis piezas que se desordenan y se vuelven a colocar en su sitio...[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "25785",
+      "original": "A form of amusement for children. Something any given person has probably tried once or twice.",
+      "traduccion": "Un entretenimiento para niños. Algo que casi todos han probado alguna vez."
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "25786",
+      "original": "The man is absorbed in the puzzle.[lr]",
+      "traduccion": "El hombre está absorto en el rompecabezas.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "25787",
+      "original": "I stop watching him and rise to a sitting position.[lr]",
+      "traduccion": "Dejo de observarlo y termino de sentarme.[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "25788",
+      "original": "\"Hey. You're awake, Master.\"[lr]",
+      "traduccion": "\"Hola. Ya despertaste, Master\".[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "25789",
+      "original": "He greets me like an old friend.",
+      "traduccion": "Me saluda como a una vieja amiga."
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "25790",
+      "original": "\"Mas...ter...[noise opacity=90]?\"[lr]",
+      "traduccion": "\"¿Mas...ter...[noise opacity=90]?\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "25791",
+      "original": "I startle [stopnoise]at my own voice.",
+      "traduccion": "Me sobresalta [stopnoise]mi propia voz."
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "25792",
+      "original": "\"Hm? What, you still asleep?[lr]",
+      "traduccion": "\"¿Mmm? ¿Sigues dormida o qué?[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "25793",
+      "original": "Come on, wake up already. Your eyes look dead. Where's that super-serious edge?\"[lr]",
+      "traduccion": "Vamos, despierta ya. Tienes los ojos muertos. ¿Se te fue ese aire de persona seria que siempre traes?\"[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "25794",
+      "original": "The man snickers.[lr]",
+      "traduccion": "El hombre suelta una risita.[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "25795",
+      "original": "His annoying laugh doesn't upset me.[lr]",
+      "traduccion": "Su risa fastidiosa no me incomoda.[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "25796",
+      "original": "I just look at him, bemused.",
+      "traduccion": "Me limito a mirarlo, desconcertada."
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "25797",
+      "original": "\"Why am I...\"[lr]",
+      "traduccion": "\"Por qué estoy...\"[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "25798",
+      "original": "I should prioritize this question first.[lr]",
+      "traduccion": "Primero debería aclarar eso.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "25799",
+      "original": "I just can't remember why I was asleep.[lr]",
+      "traduccion": "No consigo recordar por qué estaba dormida.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "25800",
+      "original": "The man frowns[line len=2]somehow I can tell, even though I can't really see him[line len=2]and points to the corner of the room.[lr]",
+      "traduccion": "El hombre frunce el ceño[line len=2]de algún modo lo noto aunque apenas le veo la cara[line len=2]y señala un rincón de la habitación.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "25801",
+      "original": "There's an old, cloudy image of someone there.",
+      "traduccion": "Allí hay una imagen vieja y turbia de alguien."
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "25802",
+      "original": "\"See for yourself.[lr]",
+      "traduccion": "\"Míralo tú misma.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "25803",
+      "original": "You can do everything yourself.\"[lr]",
+      "traduccion": "Puedes hacerlo todo por tu cuenta\".[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "25805",
+      "original": "I move over to the figure with unsteady steps.[lr]",
+      "traduccion": "Me acerco a la figura con pasos vacilantes.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "25806",
+      "original": "The pale moonlight stands out in the unlit room.[lr]",
+      "traduccion": "La pálida luz de la luna resalta en la habitación oscura.[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "25807",
+      "original": "I see a dirty mirror that looks like it's been abandoned for decades in this house, wherever it is.",
+      "traduccion": "Veo un espejo sucio que parece llevar décadas abandonado en esta casa, dondequiera que esté."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "25808",
+      "original": "And in it...[lr]",
+      "traduccion": "Y en él...[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "25809",
+      "original": "I see a figure that's unmistakably me, staring back in amazement.",
+      "traduccion": "veo una figura que es, sin duda, la mía. Me mira con asombro."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "25810",
+      "original": "\"Ah...\"[lr]",
+      "traduccion": "\"Ah...\"[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "25811",
+      "original": "My voice croaks.[lr]",
+      "traduccion": "Me sale un sonido ronco.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "25812",
+      "original": "It's incomprehensible. Why am I so surprised to see the image of myself that I've known for over twenty years?[lr]",
+      "traduccion": "No lo entiendo. ¿Por qué me sorprende tanto ver la imagen que conozco desde hace más de veinte años?[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "25813",
+      "original": "Dark red hair and eyes.[lr]",
+      "traduccion": "Cabello y ojos de un rojo oscuro.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "25814",
+      "original": "A charmless physique that's only good for overpowering other people.[lr]",
+      "traduccion": "Un físico sin encanto, útil solo para imponerse a los demás.[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "25815",
+      "original": "A men's suit, worn like armor, as if to deny being female.[lr]",
+      "traduccion": "Un traje de hombre que llevo como armadura, como si quisiera negar que soy mujer.[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "25816",
+      "original": "This is the person I've always been. Bazett Fraga McRemitz, and no one else.",
+      "traduccion": "Esta es la persona que siempre he sido. Bazett Fraga McRemitz, y nadie más."
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "25818",
+      "original": "And yet, I'm surprised to see myself.[lr]",
+      "traduccion": "Y aun así, verme me sorprende.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "25819",
+      "original": "Something feels wrong about my reflection.[lr]",
+      "traduccion": "Algo anda mal en mi reflejo.[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "25820",
+      "original": "Something is there which shouldn't be there, and something else is missing.[lr]",
+      "traduccion": "Hay algo que no debería estar ahí, y falta otra cosa.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "25821",
+      "original": "Somewhere in the back of my mind, I know it's a contradiction.",
+      "traduccion": "En el fondo sé que es una contradicción."
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "25822",
+      "original": "\"Feeling better yet? Then let's go and kill something.[lr]",
+      "traduccion": "\"¿Ya te sientes mejor? Entonces vayamos a matar algo.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "25823",
+      "original": "Neither of us like getting our asses kicked, do we, [font italic=true]Master?[font italic=false]\"",
+      "traduccion": "A ninguno de los dos nos gusta que nos den una paliza, ¿verdad, [font italic=true]Master?[font italic=false]\""
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "25825",
+      "original": "His words erase a faint wrongness I was feeling.[lr]",
+      "traduccion": "Sus palabras borran la vaga sensación de que algo anda mal.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "25826",
+      "original": "   Master.[lr]",
+      "traduccion": "   Master.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "25827",
+      "original": "Why did I forget that word?[lr]",
+      "traduccion": "¿Por qué había olvidado esa palabra?[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "25828",
+      "original": "Seven mages who fight a miraculous war of survival, bearers of the Holy Grail commanding the ultimate familiars.[lr]",
+      "traduccion": "Siete magos que disputan una guerra milagrosa por sobrevivir, portadores del Holy Grail al mando de los familiares supremos.[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "25829",
+      "original": "I came here to be a Master.[lr]",
+      "traduccion": "Vine aquí para ser Master.[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "25830",
+      "original": "I came to this island in the Far East to take part in a ritual called the Holy Grail War.",
+      "traduccion": "Vine a esta isla del Lejano Oriente para tomar parte en un ritual llamado Holy Grail War."
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "25831",
+      "original": "The Holy Grail is a sacred relic said to grant its owner's wish, but no one has ever obtained the true Holy Grail.[lr]",
+      "traduccion": "El Holy Grail es una reliquia sagrada que, según se dice, concede el deseo de su poseedor. Pero nadie ha conseguido jamás el verdadero Holy Grail.[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "25832",
+      "original": "It's only a legend. The Holy Grail summoned in Fuyuki City is a counterfeit of that legend.[lr]",
+      "traduccion": "Es solo una leyenda. El Holy Grail invocado en la ciudad de Fuyuki es una imitación del que aparece en aquella leyenda.[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "25833",
+      "original": "Still, they call it a Holy Grail because it grants wishes, even if it isn't the original.",
+      "traduccion": "Aun así, lo llaman Holy Grail porque concede deseos, aunque sea una imitación."
+    }
+  ]
+}

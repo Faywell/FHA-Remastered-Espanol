@@ -1,0 +1,693 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5841,
+      "columna": "string",
+      "id": "325356",
+      "original": "Mikon!?",
+      "traduccion": "¿¡Mikon!?"
+    },
+    {
+      "linea": 5842,
+      "columna": "string",
+      "id": "325357",
+      "original": "We got careless.",
+      "traduccion": "Nos descuidamos."
+    },
+    {
+      "linea": 5843,
+      "columna": "string",
+      "id": "325358",
+      "original": "Hmph! Feeble!",
+      "traduccion": "¡Hum! ¡Qué debilidad!"
+    },
+    {
+      "linea": 5845,
+      "columna": "string",
+      "id": "325360",
+      "original": "That won't work.",
+      "traduccion": "Eso no va a funcionar."
+    },
+    {
+      "linea": 5846,
+      "columna": "string",
+      "id": "325361",
+      "original": "Please!",
+      "traduccion": "¡Por favor!"
+    },
+    {
+      "linea": 5847,
+      "columna": "string",
+      "id": "325362",
+      "original": "Now!",
+      "traduccion": "¡Ahora!"
+    },
+    {
+      "linea": 5848,
+      "columna": "string",
+      "id": "325363",
+      "original": "Get them, please!",
+      "traduccion": "¡Acaba con ellos, por favor!"
+    },
+    {
+      "linea": 5849,
+      "columna": "string",
+      "id": "325364",
+      "original": "Now for a trump card...!",
+      "traduccion": "¡Y ahora, la carta de triunfo...!"
+    },
+    {
+      "linea": 5852,
+      "columna": "string",
+      "id": "325367",
+      "original": "Try again next time!",
+      "traduccion": "¡Vuelve a intentarlo la próxima vez!"
+    },
+    {
+      "linea": 5853,
+      "columna": "string",
+      "id": "325368",
+      "original": "Hehe... Haha, hahahaha!",
+      "traduccion": "Je, je... ¡Ja, ja, jajajaja!"
+    },
+    {
+      "linea": 5854,
+      "columna": "string",
+      "id": "325369",
+      "original": "Huh... Am I actually doing well?",
+      "traduccion": "Vaya... ¿De verdad me está yendo bien?"
+    },
+    {
+      "linea": 5855,
+      "columna": "string",
+      "id": "325370",
+      "original": "Face us!",
+      "traduccion": "¡Enfréntanos!"
+    },
+    {
+      "linea": 5856,
+      "columna": "string",
+      "id": "325371",
+      "original": "This is a tad heavy.",
+      "traduccion": "Esto pesa un poco."
+    },
+    {
+      "linea": 5857,
+      "columna": "string",
+      "id": "325372",
+      "original": "Time for you to struggle in agony!",
+      "traduccion": "¡Hora de que te retuerzas de dolor!"
+    },
+    {
+      "linea": 5858,
+      "columna": "string",
+      "id": "325373",
+      "original": "Yes!",
+      "traduccion": "¡Sí!"
+    },
+    {
+      "linea": 5859,
+      "columna": "string",
+      "id": "325374",
+      "original": "Ha!",
+      "traduccion": "¡Ja!"
+    },
+    {
+      "linea": 5860,
+      "columna": "string",
+      "id": "325375",
+      "original": "Easy.",
+      "traduccion": "Fácil."
+    },
+    {
+      "linea": 5861,
+      "columna": "string",
+      "id": "325376",
+      "original": "Be honored.",
+      "traduccion": "Date por honrado."
+    },
+    {
+      "linea": 5862,
+      "columna": "string",
+      "id": "325377",
+      "original": "Wh-what do you think you're doing!?",
+      "traduccion": "¿¡Q-qué crees que haces!?"
+    },
+    {
+      "linea": 5863,
+      "columna": "string",
+      "id": "325378",
+      "original": "You got a good one!",
+      "traduccion": "¡Te salió una buena!"
+    },
+    {
+      "linea": 5864,
+      "columna": "string",
+      "id": "325379",
+      "original": "Whoa, that hurts!",
+      "traduccion": "¡Vaya, eso duele!"
+    },
+    {
+      "linea": 5865,
+      "columna": "string",
+      "id": "325380",
+      "original": "I'm not being arrogant!",
+      "traduccion": "¡No estoy siendo arrogante!"
+    },
+    {
+      "linea": 5866,
+      "columna": "string",
+      "id": "325381",
+      "original": "Owww!",
+      "traduccion": "¡Ayyy!"
+    },
+    {
+      "linea": 5867,
+      "columna": "string",
+      "id": "325382",
+      "original": "We're not done yet.",
+      "traduccion": "Aún no terminamos."
+    },
+    {
+      "linea": 5868,
+      "columna": "string",
+      "id": "325383",
+      "original": "Fine, let's have a slugfest.",
+      "traduccion": "Bien, resolvámoslo a golpes."
+    },
+    {
+      "linea": 5869,
+      "columna": "string",
+      "id": "325384",
+      "original": "Insolent cur!",
+      "traduccion": "¡Perro insolente!"
+    },
+    {
+      "linea": 5871,
+      "columna": "string",
+      "id": "325386",
+      "original": "Whoa.",
+      "traduccion": "Vaya."
+    },
+    {
+      "linea": 5872,
+      "columna": "string",
+      "id": "325387",
+      "original": "What'd you just do?",
+      "traduccion": "¿Qué acabas de hacer?"
+    },
+    {
+      "linea": 5873,
+      "columna": "string",
+      "id": "325388",
+      "original": "...Want to die?",
+      "traduccion": "...¿Quieres morir?"
+    },
+    {
+      "linea": 5874,
+      "columna": "string",
+      "id": "325389",
+      "original": "RevenGe fOR Our WOrKSHOp.",
+      "traduccion": "VeNgAnZa PoR nUeStRo TaLlEr."
+    },
+    {
+      "linea": 5875,
+      "columna": "string",
+      "id": "325390",
+      "original": "Behold, the collective wisdom of the Clock Tower!",
+      "traduccion": "¡Contempla la sabiduría colectiva de la Clock Tower!"
+    },
+    {
+      "linea": 5876,
+      "columna": "string",
+      "id": "325391",
+      "original": "You're finished!",
+      "traduccion": "¡Estás acabado!"
+    },
+    {
+      "linea": 5877,
+      "columna": "string",
+      "id": "325392",
+      "original": "Does it hurt? How much?",
+      "traduccion": "¿Te duele? ¿Cuánto?"
+    },
+    {
+      "linea": 5878,
+      "columna": "string",
+      "id": "325393",
+      "original": "It's the death penalty for you.",
+      "traduccion": "Te espera la pena de muerte."
+    },
+    {
+      "linea": 5879,
+      "columna": "string",
+      "id": "325394",
+      "original": "I can't have you falling yet.",
+      "traduccion": "Todavía no puedo dejar que caigas."
+    },
+    {
+      "linea": 5880,
+      "columna": "string",
+      "id": "325395",
+      "original": "Take this.",
+      "traduccion": "Toma esto."
+    },
+    {
+      "linea": 5881,
+      "columna": "string",
+      "id": "325396",
+      "original": "Next, I'll break your bones.",
+      "traduccion": "Ahora te romperé los huesos."
+    },
+    {
+      "linea": 5882,
+      "columna": "string",
+      "id": "325397",
+      "original": "Just testing your defenses.",
+      "traduccion": "Solo estoy poniendo a prueba tus defensas."
+    },
+    {
+      "linea": 5883,
+      "columna": "string",
+      "id": "325398",
+      "original": "I didn't want to resort to this...",
+      "traduccion": "No quería recurrir a esto..."
+    },
+    {
+      "linea": 5884,
+      "columna": "string",
+      "id": "325399",
+      "original": "Damn you! I won't tolerate this.",
+      "traduccion": "¡Maldito seas! No voy a tolerarlo."
+    },
+    {
+      "linea": 5885,
+      "columna": "string",
+      "id": "325400",
+      "original": "Argh! I'm ashamed of being a flawed retainer...",
+      "traduccion": "¡Argh! Me avergüenza ser un vasallo tan imperfecto..."
+    },
+    {
+      "linea": 5886,
+      "columna": "string",
+      "id": "325401",
+      "original": "Awwww! I'm going back to London!",
+      "traduccion": "¡Buaaa! ¡Me vuelvo a Londres!"
+    },
+    {
+      "linea": 5887,
+      "columna": "string",
+      "id": "325402",
+      "original": "Don't get cocky.",
+      "traduccion": "No te creas tanto."
+    },
+    {
+      "linea": 5888,
+      "columna": "string",
+      "id": "325403",
+      "original": "My mistake...",
+      "traduccion": "Fue un error mío..."
+    },
+    {
+      "linea": 5889,
+      "columna": "string",
+      "id": "325404",
+      "original": "Hey, that hurts!",
+      "traduccion": "¡Oye, eso duele!"
+    },
+    {
+      "linea": 5890,
+      "columna": "string",
+      "id": "325405",
+      "original": "Hmph. Was that a mosquito bite?",
+      "traduccion": "Hum. ¿Fue la picadura de un mosquito?"
+    },
+    {
+      "linea": 5892,
+      "columna": "string",
+      "id": "325407",
+      "original": "Easy.",
+      "traduccion": "Fácil."
+    },
+    {
+      "linea": 5893,
+      "columna": "string",
+      "id": "325408",
+      "original": "Wow, this is pretty amazing, right!?",
+      "traduccion": "Vaya, ¿¡esto es increíble, verdad!?"
+    },
+    {
+      "linea": 5894,
+      "columna": "string",
+      "id": "325409",
+      "original": "We'll end this here...!",
+      "traduccion": "¡Lo acabaremos aquí...!"
+    },
+    {
+      "linea": 5895,
+      "columna": "string",
+      "id": "325410",
+      "original": "Hush hush, now!",
+      "traduccion": "¡Silencio, silencio!"
+    },
+    {
+      "linea": 5896,
+      "columna": "string",
+      "id": "325411",
+      "original": "This one's gonna hurt!",
+      "traduccion": "¡Esto te va a doler!"
+    },
+    {
+      "linea": 5897,
+      "columna": "string",
+      "id": "325412",
+      "original": "Unfortunately... We were faster this time.",
+      "traduccion": "Por desgracia... esta vez fuimos más rápidos."
+    },
+    {
+      "linea": 5898,
+      "columna": "string",
+      "id": "325413",
+      "original": "What's wrong? Your knees are shaking.",
+      "traduccion": "¿Qué pasa? Te tiemblan las rodillas."
+    },
+    {
+      "linea": 5899,
+      "columna": "string",
+      "id": "325414",
+      "original": "Was that right?",
+      "traduccion": "¿Así estaba bien?"
+    },
+    {
+      "linea": 5900,
+      "columna": "string",
+      "id": "325415",
+      "original": "We'll definitely erase it.",
+      "traduccion": "Sin duda lo borraremos."
+    },
+    {
+      "linea": 5901,
+      "columna": "string",
+      "id": "325416",
+      "original": "Heave, ho!",
+      "traduccion": "¡Arriba, arriba!"
+    },
+    {
+      "linea": 5902,
+      "columna": "string",
+      "id": "325417",
+      "original": "What was that!? No one told me you can do that!",
+      "traduccion": "¿¡Qué fue eso!? ¡Nadie me dijo que se podía hacer!"
+    },
+    {
+      "linea": 5903,
+      "columna": "string",
+      "id": "325418",
+      "original": "We can't lose...here...!",
+      "traduccion": "No podemos perder... aquí..."
+    },
+    {
+      "linea": 5904,
+      "columna": "string",
+      "id": "325419",
+      "original": "D-don't think you're winning just because of this!",
+      "traduccion": "¡N-no creas que por esto ya vas ganando!"
+    },
+    {
+      "linea": 5905,
+      "columna": "string",
+      "id": "325420",
+      "original": "OWWWWWW!",
+      "traduccion": "¡AYYYYYY!"
+    },
+    {
+      "linea": 5906,
+      "columna": "string",
+      "id": "325421",
+      "original": "They're strong...!",
+      "traduccion": "¡Son fuertes...!"
+    },
+    {
+      "linea": 5907,
+      "columna": "string",
+      "id": "325422",
+      "original": "Ugh... I'll pay you back for this pain!",
+      "traduccion": "Uf... ¡Vas a pagar por este dolor!"
+    },
+    {
+      "linea": 5908,
+      "columna": "string",
+      "id": "325423",
+      "original": "W-we're still not out of the fight!",
+      "traduccion": "¡T-todavía seguimos en la pelea!"
+    },
+    {
+      "linea": 5909,
+      "columna": "string",
+      "id": "325424",
+      "original": "Just a scratch. We're fine.",
+      "traduccion": "Solo un rasguño. Estamos bien."
+    },
+    {
+      "linea": 5910,
+      "columna": "string",
+      "id": "325425",
+      "original": "Aw, look at that tiny little hand.",
+      "traduccion": "Ay, mira qué manita tan pequeña."
+    },
+    {
+      "linea": 5911,
+      "columna": "string",
+      "id": "325426",
+      "original": "Does this mean I can live now?",
+      "traduccion": "¿Eso significa que ahora puedo vivir?"
+    },
+    {
+      "linea": 5912,
+      "columna": "string",
+      "id": "325427",
+      "original": "...This is the worst.",
+      "traduccion": "...Esto es lo peor."
+    },
+    {
+      "linea": 5913,
+      "columna": "string",
+      "id": "325428",
+      "original": "This is fun. Love ya. [heart]",
+      "traduccion": "Esto es divertido. Te quiero. [heart]"
+    },
+    {
+      "linea": 5914,
+      "columna": "string",
+      "id": "325429",
+      "original": "...How revolting.",
+      "traduccion": "...Qué repulsivo."
+    },
+    {
+      "linea": 5915,
+      "columna": "string",
+      "id": "325430",
+      "original": "La la la[humming]",
+      "traduccion": "La, la, la[humming]"
+    },
+    {
+      "linea": 5916,
+      "columna": "string",
+      "id": "325431",
+      "original": "...It's useless.",
+      "traduccion": "...Es inútil."
+    },
+    {
+      "linea": 5917,
+      "columna": "string",
+      "id": "325432",
+      "original": "Ahh, you're in pretty little pieces!",
+      "traduccion": "¡Aaah, quedaste en trocitos tan bonitos!"
+    },
+    {
+      "linea": 5918,
+      "columna": "string",
+      "id": "325433",
+      "original": "...Congratulations.",
+      "traduccion": "...Felicidades."
+    },
+    {
+      "linea": 5919,
+      "columna": "string",
+      "id": "325434",
+      "original": "Hehe. You might die.",
+      "traduccion": "Je, je. Puede que te mueras."
+    },
+    {
+      "linea": 5920,
+      "columna": "string",
+      "id": "325435",
+      "original": "...That was half-assed.",
+      "traduccion": "...Eso lo hiciste a medias."
+    },
+    {
+      "linea": 5922,
+      "columna": "string",
+      "id": "325437",
+      "original": "...So petty.",
+      "traduccion": "...Qué mezquino."
+    },
+    {
+      "linea": 5923,
+      "columna": "string",
+      "id": "325438",
+      "original": "Not bad.",
+      "traduccion": "Nada mal."
+    },
+    {
+      "linea": 5925,
+      "columna": "string",
+      "id": "325440",
+      "original": "Oh, no...",
+      "traduccion": "Ay, no..."
+    },
+    {
+      "linea": 5928,
+      "columna": "string",
+      "id": "325443",
+      "original": "Not bad.",
+      "traduccion": "Nada mal."
+    },
+    {
+      "linea": 5929,
+      "columna": "string",
+      "id": "325444",
+      "original": "Was I...caught in their trap?",
+      "traduccion": "¿Caí... en su trampa?"
+    },
+    {
+      "linea": 5930,
+      "columna": "string",
+      "id": "325445",
+      "original": "Th-that might be hard, haha, ha...",
+      "traduccion": "E-eso podría estar difícil, ja, ja, ja..."
+    },
+    {
+      "linea": 5931,
+      "columna": "string",
+      "id": "325446",
+      "original": "Ready, set...",
+      "traduccion": "En sus marcas, listos..."
+    },
+    {
+      "linea": 5932,
+      "columna": "string",
+      "id": "325447",
+      "original": "Sure thing, big guy!",
+      "traduccion": "¡Claro que sí, grandulón!"
+    },
+    {
+      "linea": 5939,
+      "columna": "string",
+      "id": "325454",
+      "original": "We're not done yet.",
+      "traduccion": "Aún no hemos terminado."
+    },
+    {
+      "linea": 5943,
+      "columna": "string",
+      "id": "325459",
+      "original": "Simple.",
+      "traduccion": "Sencillo."
+    },
+    {
+      "linea": 5945,
+      "columna": "string",
+      "id": "325500",
+      "original": "Let us begin.",
+      "traduccion": "Comencemos."
+    },
+    {
+      "linea": 5946,
+      "columna": "string",
+      "id": "325501",
+      "original": "No hard feelings.",
+      "traduccion": "Sin rencores."
+    },
+    {
+      "linea": 5947,
+      "columna": "string",
+      "id": "325502",
+      "original": "Let's take it easy.",
+      "traduccion": "Vamos a tomárnoslo con calma."
+    },
+    {
+      "linea": 5948,
+      "columna": "string",
+      "id": "325503",
+      "original": "Heaven shall provide.",
+      "traduccion": "El cielo proveerá."
+    },
+    {
+      "linea": 5949,
+      "columna": "string",
+      "id": "325504",
+      "original": "I'm ready.",
+      "traduccion": "Estoy listo."
+    },
+    {
+      "linea": 5950,
+      "columna": "string",
+      "id": "325505",
+      "original": "Now, what to do...",
+      "traduccion": "Bien, ¿qué hago...?"
+    },
+    {
+      "linea": 5951,
+      "columna": "string",
+      "id": "325506",
+      "original": "Stack them, Lancer.",
+      "traduccion": "Apílalas, Lancer."
+    },
+    {
+      "linea": 5952,
+      "columna": "string",
+      "id": "325507",
+      "original": "Yes, ma'am, right away, ma'am.",
+      "traduccion": "Sí, señora. Enseguida, señora."
+    },
+    {
+      "linea": 5954,
+      "columna": "string",
+      "id": "325509",
+      "original": "Okay, putting them together![humming]",
+      "traduccion": "¡Bien, voy a juntarlas![humming]"
+    },
+    {
+      "linea": 5956,
+      "columna": "string",
+      "id": "325511",
+      "original": "Ah, it increased.",
+      "traduccion": "Ah, aumentó."
+    },
+    {
+      "linea": 5957,
+      "columna": "string",
+      "id": "325512",
+      "original": "I'll take that while I'm at it.",
+      "traduccion": "Ya que estoy, me llevo esa."
+    },
+    {
+      "linea": 5958,
+      "columna": "string",
+      "id": "325513",
+      "original": "Sorry, I'll take that.",
+      "traduccion": "Lo siento, me llevo esa."
+    },
+    {
+      "linea": 5959,
+      "columna": "string",
+      "id": "325514",
+      "original": "Hup.",
+      "traduccion": "Arriba."
+    }
+  ]
+}

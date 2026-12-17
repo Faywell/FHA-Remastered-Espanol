@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "0d5fb65804fc8b5a2f29ca39622233a8e266a453763114cc0c59b0d825ae279d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7t23j5rrt5n1ghk4r6eor8uu2m.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "10974",
+      "original": "\"Good morning, Ms. Fujimura.\"[lr]",
+      "traduccion": "\"Buenos días, señorita Fujimura\".[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "10975",
+      "original": "\"Morning, is everyone doing well?\"[lr]",
+      "traduccion": "\"Buen día. ¿Cómo están todos?\"[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "10976",
+      "original": "A casual greeting unseemly for a teacher in the morning.[lr]",
+      "traduccion": "Un saludo demasiado informal para una profesora a estas horas.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "10977",
+      "original": "...Well, it's Fuji-nee. It would be weird if she talked formally or something.",
+      "traduccion": "...Bueno, es Fuji-nee. Lo raro sería que se pusiera formal."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "10978",
+      "original": "\"Which isn't a problem, but slouching like that is a bit...\"[lr]",
+      "traduccion": "\"Eso no es problema, pero andar así de encorvada ya es otra cosa...\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "10979",
+      "original": "\"What? [cacheimage storage=藤05a(中)][wvl][chgfg storage=藤05a(中) time=300 textoff=0]Is something troubling you, Shirou?\"[lr]",
+      "traduccion": "\"¿Qué? [cacheimage storage=藤05a(中)][wvl][chgfg storage=藤05a(中) time=300 textoff=0]¿Te preocupa algo, Shirou?\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "10980",
+      "original": "Fuji-nee found me tilting my head.[lr]",
+      "traduccion": "Fuji-nee me vio inclinar la cabeza.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "10981",
+      "original": "We're a teacher and student here, but homeroom hasn't even started.",
+      "traduccion": "Aquí somos profesora y alumno, aunque todavía no ha empezado la tutoría."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "10982",
+      "original": "\"Well, I thought it wasn't like the usual Fuji-nee.\"[lr]",
+      "traduccion": "\"Bueno, pensé que no eras la Fuji-nee de siempre\".[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "10983",
+      "original": "\"Hmmm. [cacheimage storage=藤08c(中)][wvl canskip=0 time=400][chgfg time=300 storage=藤08c(中) textoff=0]So what you're trying to say is that I'm not like a teacher.\"[lr]",
+      "traduccion": "\"Mmm. [cacheimage storage=藤08c(中)][wvl canskip=0 time=400][chgfg time=300 storage=藤08c(中) textoff=0]Entonces lo que intentas decir es que no parezco una profesora\".[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "10984",
+      "original": "\"I wouldn't go that far, but... Yeah, there's nothing really wrong right now.\"",
+      "traduccion": "\"No diría tanto, pero... Sí, en realidad ahora no pasa nada\"."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "10985",
+      "original": "[chgfg time=300 storage=藤01b(中) textoff=0]We always see each other, so we know too much about each other's problems.[lr]",
+      "traduccion": "[chgfg time=300 storage=藤01b(中) textoff=0]Nos vemos a toda hora, así que conocemos demasiado bien los problemas del otro.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "10986",
+      "original": "I guess you could say it'd be an ideal relationship for an instructor and pupil[line len=2]Really though, you'd call us more like siblings.",
+      "traduccion": "Supongo que podría parecer una relación ideal entre maestra y alumno[line len=2]aunque en realidad nos parecemos más a unos hermanos."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "10987",
+      "original": "\"Mm, you need to be more serious, Shirou.\"[lr]",
+      "traduccion": "\"Mmm, necesitas tomarte las cosas más en serio, Shirou\".[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "10988",
+      "original": "\"Huh? Something happen?\"[lr]",
+      "traduccion": "\"¿Eh? ¿Pasó algo?\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "10989",
+      "original": "\"Graduation isn't far, but you're still floating around. That's not good.[cacheimage storage=藤10b(中)][wvl][chgfg time=300 storage=藤10b(中) textoff=0] I'm worried as a teacher.\"[lr]",
+      "traduccion": "\"Se acerca la graduación y tú sigues como si nada. Eso no está bien.[cacheimage storage=藤10b(中)][wvl][chgfg time=300 storage=藤10b(中) textoff=0] Como profesora, me preocupa\".[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "10990",
+      "original": "She sounds like she's lamenting her lot in life, but there's no actual bitterness.[lr]",
+      "traduccion": "Suena como si se lamentara de su suerte, aunque no se le nota ninguna amargura.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "10991",
+      "original": "[chgfg time=300 storage=藤02b腕b(中)]I guess that sense of casualness is why other students seem comfortable approaching her with their troubles.",
+      "traduccion": "[chgfg time=300 storage=藤02b腕b(中)]Supongo que esa naturalidad hace que otros alumnos se sientan cómodos contándole sus problemas."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "10992",
+      "original": "\"You need to trust your teacher more and come to me for advice.\"[lr]",
+      "traduccion": "\"Tienes que confiar más en tu profesora y venir a pedirme consejo\".[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "10993",
+      "original": "\"About tonight's dinner?\"[lr]",
+      "traduccion": "\"¿Sobre qué cenamos esta noche?\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "10994",
+      "original": "\"Oh, I want something protein heavy![cacheimage storage=藤06a(中)][wvl][chgfg time=200 storage=藤06a(中) textoff=0] You need protein and lipids for energy!\"[lr]",
+      "traduccion": "\"¡Ah, quiero algo con mucha proteína![cacheimage storage=藤06a(中)][wvl][chgfg time=200 storage=藤06a(中) textoff=0] ¡Para tener energía hacen falta proteínas y grasas!\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "10995",
+      "original": "This is what she's talking about first thing in the morning.[lr]",
+      "traduccion": "Y de esto está hablando a primera hora de la mañana.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "10996",
+      "original": "And like a shadow, another makes his way past us...",
+      "traduccion": "Entonces, como una sombra, otra persona pasa junto a nosotros..."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "10997",
+      "original": "\"Good morning, Mr. Kuzuki.\"[lr]",
+      "traduccion": "\"Buenos días, señor Kuzuki\".[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "10998",
+      "original": "\"Oh, good morning.\"[lr]",
+      "traduccion": "\"Ah, buenos días\".[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "10999",
+      "original": "\"Morning.\"[lr]",
+      "traduccion": "\"Buen día\".[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "11000",
+      "original": "The strict ethics teacher, Mr. Kuzuki, is here.[lr]",
+      "traduccion": "Es el señor Kuzuki, el estricto profesor de ética.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "11001",
+      "original": "Just as it's been said that Mr. Kuzuki is looked up to more by the upperclassmen, I'm also starting to understand his charm as a third year.",
+      "traduccion": "Dicen que los de cursos superiores admiran más al señor Kuzuki. Ahora que estoy en tercero, empiezo a entender qué le ven."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "11002",
+      "original": "\"Ms. Fujimura, I would like to talk to you about this month's schedule.\"[lr]",
+      "traduccion": "\"Señorita Fujimura, me gustaría hablar con usted del calendario de este mes\".[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "11003",
+      "original": "\"Regarding the prep for the cultural festival and midterm exams, correct? [cacheimage storage=藤01a(中)][wvl][chgfg time=300 storage=藤01a(中) textoff=0]Also, when was the regular faculty meeting decided on?\"[lr]",
+      "traduccion": "\"Sobre los preparativos del festival cultural y los exámenes de mitad de semestre, ¿verdad? [cacheimage storage=藤01a(中)][wvl][chgfg time=300 storage=藤01a(中) textoff=0]Por cierto, ¿cuándo quedó la reunión habitual de profesores?\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "11004",
+      "original": "\"It is this evening. We also have the third years' future course guidance.\"[lr]",
+      "traduccion": "\"Es esta tarde. También tenemos la orientación vocacional de los alumnos de tercero\".[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "11005",
+      "original": "\"I understand, future courses are a lot of work. But you are admired by your students...\"",
+      "traduccion": "\"Entiendo. La orientación vocacional da mucho trabajo. Pero sus alumnos lo admiran...\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "11006",
+      "original": "A serious work conversation is happening here.[lr]",
+      "traduccion": "Están teniendo una conversación seria de trabajo aquí mismo.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "11007",
+      "original": "[chgfg time=300 storage=葛木01a眼鏡(中) textoff=0][line len=3]I can't help but rub my eyes to make sure I'm not dreaming.",
+      "traduccion": "[chgfg time=300 storage=葛木01a眼鏡(中) textoff=0][line len=3]Me froto los ojos para asegurarme de que no estoy soñando."
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "11008",
+      "original": "\"No, I haven't gained as much popularity as you, Ms. Fujimura.\"[lr]",
+      "traduccion": "\"No, no soy tan popular como usted, señorita Fujimura\".[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "11009",
+      "original": "\"That is not true; [cacheimage storage=藤08d(中)][wvl][chgfg time=300 storage=藤08d(中) textoff=0]see, Emiya is making a face like he agrees with me.\"[lr]",
+      "traduccion": "\"Eso no es cierto. [cacheimage storage=藤08d(中)][wvl][chgfg time=300 storage=藤08d(中) textoff=0]Mire, Emiya tiene cara de estar de acuerdo conmigo\".[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "11010",
+      "original": "[chgfg time=300 storage=葛木01a眼鏡(中) textoff=0]Don't drag me into the conversation, Fuji-nee.[lr]",
+      "traduccion": "[chgfg time=300 storage=葛木01a眼鏡(中) textoff=0]No me metas en la conversación, Fuji-nee.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "11011",
+      "original": "[chgfg time=300 storage=藤01a(中) textoff=0]But she can't fool around like her usual self in front of Mr. Kuzuki.",
+      "traduccion": "[chgfg time=300 storage=藤01a(中) textoff=0]Pero delante del señor Kuzuki no puede hacer el tonto como de costumbre."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "11012",
+      "original": "\"I think that Mr. Kuzuki is a reliable teacher.\"[lr]",
+      "traduccion": "\"Creo que el señor Kuzuki es un profesor en quien se puede confiar\".[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "11013",
+      "original": "\"...I see. I shall work hard to live up to your belief. [cacheimage storage=葛木01a眼鏡(中)][wvl][chgfg time=300 storage=葛木01a眼鏡(中) textoff=0]Well, then.\"[lr]",
+      "traduccion": "\"...Ya veo. Trabajaré para estar a la altura de esa confianza. [cacheimage storage=葛木01a眼鏡(中)][wvl][chgfg time=300 storage=葛木01a眼鏡(中) textoff=0]Bueno, con permiso\".[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "11014",
+      "original": "Mr. Kuzuki[clfg rule=シャッター左から storage=葛木01a眼鏡(中) time=300 textoff=0] heads off to his classroom.[lr]",
+      "traduccion": "El señor Kuzuki[clfg rule=シャッター左から storage=葛木01a眼鏡(中) time=300 textoff=0] se dirige a su salón.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "11015",
+      "original": "Once his lean figure disappears down the hallway, the tension leaves my body, and Fuji-nee slaps my shoulder.",
+      "traduccion": "En cuanto su silueta delgada desaparece por el pasillo, se me va la tensión del cuerpo y Fuji-nee me da una palmada en el hombro."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "11016",
+      "original": "\"Look at you, acting all goody goody.\"[lr]",
+      "traduccion": "\"Mírate, haciéndote el niño ejemplar\".[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "11017",
+      "original": "\"You also put on an act all of a sudden... So you can do it if you try.\"[lr]",
+      "traduccion": "\"Tú también te pusiste a actuar de repente... Así que sí puedes cuando te lo propones\".[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "11018",
+      "original": "\"What's that, you say? Am I some kind of troublemaker or problem child? You looking down on me like I'm a little girl?\"[lr]",
+      "traduccion": "\"¿Qué dices? ¿Acaso soy una alborotadora, una niña problemática? ¿Me miras por encima del hombro como si fuera una niñita?\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "11019",
+      "original": "She really is emphasizing the girl part.[lr]",
+      "traduccion": "Sí que está poniendo énfasis en lo de niña.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "11020",
+      "original": "\"...Without a doubt. Aren't I also a bad kid since I was raised by such a bad kid[wvl][se storage=se020.wav]...\"[lr]",
+      "traduccion": "\"...Sin duda. ¿No soy también un chico problemático por haberme criado una chica así[wvl][se storage=se020.wav]...?\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "11021",
+      "original": "It seems like we used up the time before homeroom period.",
+      "traduccion": "Parece que ya nos gastamos todo el tiempo que quedaba antes de la tutoría."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "11022",
+      "original": "\"Oh, it's time. Hmm, you're not a bad kid.[lr]",
+      "traduccion": "\"Ah, ya es hora. Mmm, tú no eres un chico problemático.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "11023",
+      "original": "Now, let's get you to class.\"[lr]",
+      "traduccion": "Ahora vamos a llevarte a clase\".[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "11024",
+      "original": "\"...Wow. You're actually gonna be on time today[line len=2]\"[lr]",
+      "traduccion": "\"...Vaya. Hoy sí que vas a llegar a tiempo[line len=2]\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "11025",
+      "original": "\"Hiya!\"",
+      "traduccion": "\"¡Hia!\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "11026",
+      "original": "She lets out a weird yell and starts running. Hey![lr]",
+      "traduccion": "Lanza un grito extraño y sale corriendo. ¡Oye![lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "11027",
+      "original": "That serious teacher from moments ago seems like a lie[line len=2]",
+      "traduccion": "La profesora seria de hace un momento parece mentira[line len=2]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "11028",
+      "original": "\"Come on, you'll be tardy if you don't make it on time, Emiya!\"[wm canskip=0][lr]",
+      "traduccion": "\"¡Vamos, que llegarás tarde si no te apuras, Emiya!\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "11029",
+      "original": "\"Guh, more than a bad kid, she's a riddle wrapped in an enigma...!\"",
+      "traduccion": "\"Agh, más que una chica problemática, es un acertijo dentro de un enigma...!\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "911006",
+      "original": "A serious work conversation is happening here.[r]",
+      "traduccion": "Están teniendo una conversación seria de trabajo aquí mismo.[r]"
+    }
+  ]
+}

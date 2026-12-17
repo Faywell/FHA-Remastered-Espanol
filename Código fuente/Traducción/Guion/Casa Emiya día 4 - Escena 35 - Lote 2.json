@@ -1,0 +1,357 @@
+{
+  "sha256_origen": "8a019ac1999ab1fe11546323ed79abf88771d89cb33672781fac3a46422ead22",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2oj9fphi4gbtn970vva2o3l6nl.epk",
+  "entradas": [
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "5848",
+      "original": "Sakura wouldn't...for me...",
+      "traduccion": "Sakura jamás... a mí..."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "5849",
+      "original": "\"Uh, n-no, I don't!\"[lr]",
+      "traduccion": "\"¡Eh, n-no hago eso!\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "5850",
+      "original": "\"I can definitely see it. Sakura being nice and giving you massages every night. [cacheimage storage=藤06a(中)][wvl][chgfg time=300 storage=藤06a(中) textoff=0]That must be why you're so good at this!\"[lr]",
+      "traduccion": "\"Me lo imagino perfectamente. Sakura, tan atenta, dándote un masaje todas las noches. [cacheimage storage=藤06a(中)][wvl][chgfg time=300 storage=藤06a(中) textoff=0]¡Con razón se te da tan bien!\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "5851",
+      "original": "\"F-[wvl][shock vmax=30 time=300 count=-4]Fuji-nee!\"",
+      "traduccion": "\"¡F-[wvl][shock vmax=30 time=300 count=-4]Fuji-nee!\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "5852",
+      "original": "\"Why are you blushing so much? Do you want Sakura to give you a full-body massage, too?\"[lr]",
+      "traduccion": "\"¿Por qué te sonrojas tanto? ¿También quieres que Sakura te dé un masaje de cuerpo entero?\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "5853",
+      "original": "[chgfg time=300 storage=桜私服10e頬(中) textoff=0]She chuckles in a catlike manner.[lr]",
+      "traduccion": "[chgfg time=300 storage=桜私服10e頬(中) textoff=0]Se ríe con un sonidito felino.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "5854",
+      "original": "[chgfg time=300 storage=桜私服12a頬(中) textoff=0]If Sakura gives me a massage...I'd get so nervous that it'd make my muscles even more tense![lr]",
+      "traduccion": "[chgfg time=300 storage=桜私服12a頬(中) textoff=0]Si Sakura me diera un masaje... ¡Me pondría tan nervioso que se me tensarían aún más los músculos![lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "5855",
+      "original": "\"R-right, Sakura?\"",
+      "traduccion": "\"¿V-verdad, Sakura?\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "5856",
+      "original": "\"There's no hiding it from your big sister... [cacheimage storage=桜私服16a頬(近),藤03a(近)b,i衛宮邸居間(fd)][wvl][play storage=bgm143.ogg][se storage=se151.wav][rep fliplr=0 storages=桜私服16a頬(近),藤03a(近)b time=200 flipudr=0 poss=r,c bg=i衛宮邸居間(fd) indexes=1000,2000 textoff=0][quake vmax=30 hmax=10 time=800]Hurgh!\"[lr]",
+      "traduccion": "\"A tu hermana mayor no se lo puedes ocultar... [cacheimage storage=桜私服16a頬(近),藤03a(近)b,i衛宮邸居間(fd)][wvl][play storage=bgm143.ogg][se storage=se151.wav][rep fliplr=0 storages=桜私服16a頬(近),藤03a(近)b time=200 flipudr=0 poss=r,c bg=i衛宮邸居間(fd) indexes=1000,2000 textoff=0][quake vmax=30 hmax=10 time=800]¡Urgh!\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "5857",
+      "original": "What just happened? Sakura got all red?[lr]",
+      "traduccion": "¿Qué acaba de pasar? ¿Sakura se puso colorada?[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "5858",
+      "original": "\"[chgfg time=200 storage=藤02d腕c(近) textoff=0][move time=50 path=(123,5,255)(128,6,255)(142,1,255)(133,2,255)(133,12,255)(129,1,255)(126,7,255)(140,10,255)(133,10,255)(133,3,255)(128,10,255)(129,4,255)(132,4,255)(132,11,255)(126,2,255)(126,4,255)(126,9,255)(139,4,255)(137,9,255)(131,1,255)(131,5,255)(138,3,255)(135,7,255)(130,4,255)(130,9,255)(127,1,255) storage=藤02d腕c(近) accel=0 textoff=0]Ow ow ow, not there, Sakura!\"[wm canskip=0][lr]",
+      "traduccion": "\"[chgfg time=200 storage=藤02d腕c(近) textoff=0][move time=50 path=(123,5,255)(128,6,255)(142,1,255)(133,2,255)(133,12,255)(129,1,255)(126,7,255)(140,10,255)(133,10,255)(133,3,255)(128,10,255)(129,4,255)(132,4,255)(132,11,255)(126,2,255)(126,4,255)(126,9,255)(139,4,255)(137,9,255)(131,1,255)(131,5,255)(138,3,255)(135,7,255)(130,4,255)(130,9,255)(127,1,255) storage=藤02d腕c(近) accel=0 textoff=0]¡Ay, ay, ay, ahí no, Sakura!\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "5859",
+      "original": "\"S-senpai and I wouldn't do anything that dirty!\"[lr]",
+      "traduccion": "\"¡S-senpai y yo no haríamos nada tan cochino!\"[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "5860",
+      "original": "\"[chgfg time=200 storage=藤03a頬(近)b textoff=0]Ah, [cacheimage storage=藤08d頬(近)][wvl canskip=false time=300][chgfg time=200 storage=藤08d頬(近) textoff=0]S-[cacheimage storage=藤02d頬腕b(近)][wvl canskip=false time=300][chgfg time=200 storage=藤02d頬腕b(近) textoff=0]Sakura, not there. [cacheimage storage=藤03a頬(近)b][wvl canskip=false time=200][chgfg time=200 storage=藤03a頬(近)b textoff=0]You're pressing my acupressure points really hard!\"[lr]",
+      "traduccion": "\"[chgfg time=200 storage=藤03a頬(近)b textoff=0]Ah, [cacheimage storage=藤08d頬(近)][wvl canskip=false time=300][chgfg time=200 storage=藤08d頬(近) textoff=0]S-[cacheimage storage=藤02d頬腕b(近)][wvl canskip=false time=300][chgfg time=200 storage=藤02d頬腕b(近) textoff=0]Sakura, ahí no. [cacheimage storage=藤03a頬(近)b][wvl canskip=false time=200][chgfg time=200 storage=藤03a頬(近)b textoff=0]¡Me estás apretando muy fuerte los puntos de presión!\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "5861",
+      "original": "\"I said it's not like that, [cacheimage storage=桜私服13h(近)][wvl][se storage=se290.wav][se storage=se284.wav][quake vmax=40 hmax=10 time=400][chgfg time=200 storage=桜私服13h(近) textoff=0]I would never massage every inch of Senpai's body!\"",
+      "traduccion": "\"Ya dije que no es así, [cacheimage storage=桜私服13h(近)][wvl][se storage=se290.wav][se storage=se284.wav][quake vmax=40 hmax=10 time=400][chgfg time=200 storage=桜私服13h(近) textoff=0]¡nunca le daría a Senpai un masaje por todo el cuerpo!\""
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "5862",
+      "original": "\"OW, ow ow ow ow ow ow, that hurt!\"[lr]",
+      "traduccion": "\"¡AY, ay, ay, ay, ay, ay, ay, eso dolió!\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "5863",
+      "original": "Fuji-nee lets out an uncharacteristic shriek.[wm canskip=0][lr]",
+      "traduccion": "Fuji-nee suelta un chillido muy poco propio de ella.[wm canskip=0][lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "5864",
+      "original": "[move time=80 path=(-171,0,255)(-160,33,255)(-128,0,255)(-159,0,255) storage=藤03a頬(近)b accel=0 spline=1 textoff=0]Did Sakura panic and poke her too hard somewhere?[wm canskip=0]",
+      "traduccion": "[move time=80 path=(-171,0,255)(-160,33,255)(-128,0,255)(-159,0,255) storage=藤03a頬(近)b accel=0 spline=1 textoff=0]¿Sakura se puso tan nerviosa que apretó demasiado en algún punto?[wm canskip=0]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "5865",
+      "original": "\"Hrrrrgh, are you trying to kill me, Sakura!?\"[lr]",
+      "traduccion": "\"¡Grrr! ¡¿Me quieres matar, Sakura?!\"[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "5866",
+      "original": "\"S-say something, Senpai!\"[lr]",
+      "traduccion": "\"¡D-di algo, Senpai!\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "5867",
+      "original": "\"Me!?\"[lr]",
+      "traduccion": "\"¡¿Yo?!\"[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "5868",
+      "original": "...This is no time to be spacing out and admiring her massage skills.",
+      "traduccion": "...No es momento de quedarme pasmado admirando su técnica."
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "5869",
+      "original": "\"I think a massage from you would feel good.\"[lr]",
+      "traduccion": "\"Creo que un masaje tuyo me sentaría bien.\"[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "5870",
+      "original": "\"Huh? Ah...\"[lr]",
+      "traduccion": "\"¿Eh? Ah...\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "5871",
+      "original": "\"See, he even wants one! [cacheimage storage=藤03a頬(近)b,桜私服03c(近)][wvl canskip=false time=600][se storage=se152.wav][se storage=se138.wav][shock vmax=33 time=400 count=-3][chgfg time=200 storage=藤03a頬(近)b,桜私服03c(近) pos=c,r textoff=0][se storage=se151.wav]Blargh!\"[se storage=se050.wav][lr]",
+      "traduccion": "\"¡Lo ves! ¡Hasta te lo pide! [cacheimage storage=藤03a頬(近)b,桜私服03c(近)][wvl canskip=false time=600][se storage=se152.wav][se storage=se138.wav][shock vmax=33 time=400 count=-3][chgfg time=200 storage=藤03a頬(近)b,桜私服03c(近) pos=c,r textoff=0][se storage=se151.wav]¡Blargh!\"[se storage=se050.wav][lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "5872",
+      "original": "[clfg time=600 pos=all textoff=0]Fuji-nee earns herself another powerful squeeze.[lr]",
+      "traduccion": "[clfg time=600 pos=all textoff=0]Fuji-nee se gana otro apretón tremendo.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "5873",
+      "original": "...This is terrifying. I wonder if Sakura's mastered some weird kung fu like Tohsaka did.",
+      "traduccion": "...Esto da miedo. Me pregunto si Sakura habrá aprendido algún kung-fu raro, como Tohsaka."
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "5874",
+      "original": "\"Ow, [cacheimage storage=藤07a頬腕a(中)][wvl][chgfg time=200 storage=藤07a頬腕a(中) textoff=0]ow ow ow, [wvl][se storage=se151.wav][shock vmax=30 time=300 count=-3]argh!\"[cacheimage storage=藤07a腕b(中)][wvl][chgfg time=300 storage=藤07a腕b(中) pos=c textoff=0][lr]",
+      "traduccion": "\"Ay, [cacheimage storage=藤07a頬腕a(中)][wvl][chgfg time=200 storage=藤07a頬腕a(中) textoff=0]ay, ay, ay, [wvl][se storage=se151.wav][shock vmax=30 time=300 count=-3]¡argh!\"[cacheimage storage=藤07a腕b(中)][wvl][chgfg time=300 storage=藤07a腕b(中) pos=c textoff=0][lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "5875",
+      "original": "\"Sakura, don't go overboard... We can't have you killing her.\"[lr]",
+      "traduccion": "\"Sakura, no te pases... Tampoco queremos que la mates.\"[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "5876",
+      "original": "\"Huh...? [cacheimage storage=桜私服03e(中)][wvl canskip=false time=500][chgfg storage=桜私服03e(中) pos=rc time=300 textoff=0]Oh, I'm sorry.[lr]",
+      "traduccion": "\"¿Eh...? [cacheimage storage=桜私服03e(中)][wvl canskip=false time=500][chgfg storage=桜私服03e(中) pos=rc time=300 textoff=0]Ah, perdón.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "5877",
+      "original": "I used a little too much strength.\"[lr]",
+      "traduccion": "Hice un poco más de fuerza de la cuenta.\"[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "5878",
+      "original": "[move opacity=255 base=藤07a頬腕b(中) cx=259 layer=2 py=321 px=431 affine=(344,339,4.086,1,255,259,279)(291,331,2.203,1,255,258,278)(188,395,8.616,1,0,314,322)(112,434,12.724,1,0,259,279) time=1200 cy=279 mag=1 deg=+0.0 accel=2 spline=1 textoff=0]So she says, but Fuji-nee won't be moving for a while.[wm canskip=0][lr]",
+      "traduccion": "[move opacity=255 base=藤07a頬腕b(中) cx=259 layer=2 py=321 px=431 affine=(344,339,4.086,1,255,259,279)(291,331,2.203,1,255,258,278)(188,395,8.616,1,0,314,322)(112,434,12.724,1,0,259,279) time=1200 cy=279 mag=1 deg=+0.0 accel=2 spline=1 textoff=0]Eso dice, pero Fuji-nee no va a moverse en un rato.[wm canskip=0][lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "5879",
+      "original": "[chgfg storage=桜私服08l(中) pos=rc time=300 textoff=0]...I see. I've learned a few things not to say when Sakura's giving me a massage.",
+      "traduccion": "[chgfg storage=桜私服08l(中) pos=rc time=300 textoff=0]...Ya veo. He aprendido qué cosas no conviene decir mientras Sakura me da un masaje."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "5880",
+      "original": "\"...Kuh, to think you even knew these techniques... I  underestimated you.\"[lr]",
+      "traduccion": "\"...Grr, quién diría que conocías hasta esas técnicas... Te subestimé.\"[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "5881",
+      "original": "\"Are you all right? Should we keep going?\"[lr]",
+      "traduccion": "\"¿Está bien? ¿Seguimos?\"[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "5882",
+      "original": "\"Ah, that was a good one today. Foot massages don't work unless they also make your feet hurt.\"[cacheimage storage=桜私服07c(中)][wvs][chgfg time=300 storage=桜私服07c(中) textoff=0][lr]",
+      "traduccion": "\"Ah, qué buen masaje el de hoy. Si no te duelen los pies, un masaje en los pies no sirve de nada.\"[cacheimage storage=桜私服07c(中)][wvs][chgfg time=300 storage=桜私服07c(中) textoff=0][lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "5883",
+      "original": "Fuji-nee cracks her neck from side to side and stands up.",
+      "traduccion": "Fuji-nee hace crujir el cuello a los dos lados y se levanta."
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "5884",
+      "original": "\"Thanks, Sakura. I feel a lot better.\"[lr]",
+      "traduccion": "\"Gracias, Sakura. Me siento mucho mejor.\"[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "5885",
+      "original": "\"You're quite welcome.\"[lr]",
+      "traduccion": "\"De nada.\"[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "5886",
+      "original": "\"Next time, let's make every nook and cranny of Shirou soft[line len=2]\"",
+      "traduccion": "\"La próxima vez, vamos a dejarle a Shirou blandito hasta el último rincón[line len=2]\""
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "5887",
+      "original": "\"Ahh, n-not that again! I'm weak there!\"[lr]",
+      "traduccion": "\"¡Aaah, o-otra vez no! ¡Ahí soy sensible!\"[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "5888",
+      "original": "\"How many times do I have to say it!? Senpai and I aren't...!\"[lr]",
+      "traduccion": "\"¡¿Cuántas veces tengo que decirlo?! ¡Senpai y yo no...!\"[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "5889",
+      "original": "\"Guargh! What terrible finger pressure! This tiger is preparing for death ...!\"",
+      "traduccion": "\"¡Guargh! ¡Qué presión tan terrible! ¡Esta tigresa se prepara para morir...!\""
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "5890",
+      "original": "Fuji-nee collapses to the ground with a strange smile. I can't tell if she's happy or in pain.[lr]",
+      "traduccion": "Fuji-nee se desploma con una sonrisa extraña. No sé si está feliz o adolorida.[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "5891",
+      "original": "It's a tranquil death that could send her to the Land of Buddha or even Nirvana.",
+      "traduccion": "Es una muerte tranquila que podría llevarla a la Tierra de Buda o incluso al Nirvana."
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "5892",
+      "original": "\"...Don't go too hard on her, Sakura.[lr]",
+      "traduccion": "\"...No seas tan dura con ella, Sakura.[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "5893",
+      "original": "I'm going to go make dinner.\"[lr]",
+      "traduccion": "Voy a preparar la cena.\"[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "5894",
+      "original": "\"Yes, Senpai![lr]",
+      "traduccion": "\"¡Sí, Senpai![lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "5895",
+      "original": "[line len=3][chgfg storage=桜私服06c(中) pos=rc time=300 textoff=0]Hehehe, Ms. Fujimura? I'll take good care of you.\"[lr]",
+      "traduccion": "[line len=3][chgfg storage=桜私服06c(中) pos=rc time=300 textoff=0]Je, je, je. ¿Señorita Fujimura? Voy a cuidarla muy bien.\"[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "5896",
+      "original": "\"Eeek! Damn, Sakura! You scary!\"",
+      "traduccion": "\"¡Aaay! ¡Rayos, Sakura! ¡Das miedo!\""
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "905862",
+      "original": "\"OW, ow ow ow ow ow ow, that hurt!\"[r]",
+      "traduccion": "\"¡AY, ay, ay, ay, ay, ay, ay, eso dolió!\"[r]"
+    }
+  ]
+}

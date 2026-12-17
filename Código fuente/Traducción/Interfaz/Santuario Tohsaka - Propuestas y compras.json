@@ -1,0 +1,196 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1801,
+      "columna": "string",
+      "id": "150700",
+      "original": "Proposal: Be stronger for a good match",
+      "traduccion": "Propuesta: Hazte más fuerte para encontrar una buena pareja"
+    },
+    {
+      "linea": 1802,
+      "columna": "string",
+      "id": "150701",
+      "original": "Proposal: Better to wait",
+      "traduccion": "Propuesta: Mejor espera"
+    },
+    {
+      "linea": 1803,
+      "columna": "string",
+      "id": "150702",
+      "original": "Proposal: Will lose a good match",
+      "traduccion": "Propuesta: Perderás una buena oportunidad"
+    },
+    {
+      "linea": 1804,
+      "columna": "string",
+      "id": "150703",
+      "original": "Proposal: Don't rush, wait for the right time",
+      "traduccion": "Propuesta: No te apresures, espera el momento oportuno"
+    },
+    {
+      "linea": 1805,
+      "columna": "string",
+      "id": "150704",
+      "original": "Proposal: Too conceited",
+      "traduccion": "Propuesta: Demasiada vanidad"
+    },
+    {
+      "linea": 1806,
+      "columna": "string",
+      "id": "150705",
+      "original": "Proposal: Respect their wishes",
+      "traduccion": "Propuesta: Respeta sus deseos"
+    },
+    {
+      "linea": 1807,
+      "columna": "string",
+      "id": "150706",
+      "original": "Proposal: Good match in your hometown",
+      "traduccion": "Propuesta: Hay una buena pareja en tu ciudad natal"
+    },
+    {
+      "linea": 1808,
+      "columna": "string",
+      "id": "150707",
+      "original": "Proposal: Gather yourself, take heart",
+      "traduccion": "Propuesta: Recobra la calma y date ánimo"
+    },
+    {
+      "linea": 1809,
+      "columna": "string",
+      "id": "150708",
+      "original": "Proposal: Don't make a fuss",
+      "traduccion": "Propuesta: No armes un escándalo"
+    },
+    {
+      "linea": 1810,
+      "columna": "string",
+      "id": "150709",
+      "original": "Proposal: Consult your elders",
+      "traduccion": "Propuesta: Consulta a tus mayores"
+    },
+    {
+      "linea": 1811,
+      "columna": "string",
+      "id": "150710",
+      "original": "Proposal: Pay attention to what they say",
+      "traduccion": "Propuesta: Presta atención a lo que te digan"
+    },
+    {
+      "linea": 1812,
+      "columna": "string",
+      "id": "150711",
+      "original": "Proposal: Calmly wait for good luck",
+      "traduccion": "Propuesta: Espera la buena suerte con calma"
+    },
+    {
+      "linea": 1813,
+      "columna": "string",
+      "id": "150712",
+      "original": "Proposal: Opportunity",
+      "traduccion": "Propuesta: Oportunidad"
+    },
+    {
+      "linea": 1814,
+      "columna": "string",
+      "id": "150713",
+      "original": "Proposal: Risk of failure",
+      "traduccion": "Propuesta: Riesgo de fracaso"
+    },
+    {
+      "linea": 1815,
+      "columna": "string",
+      "id": "150714",
+      "original": "Proposal: Lucky if they have elf ears",
+      "traduccion": "Propuesta: Buena suerte si tiene orejas de elfo"
+    },
+    {
+      "linea": 1816,
+      "columna": "string",
+      "id": "150715",
+      "original": "Proposal: Ask a wonderful boy",
+      "traduccion": "Propuesta: Pídeselo a un chico maravilloso"
+    },
+    {
+      "linea": 1817,
+      "columna": "string",
+      "id": "150716",
+      "original": "Proposal: Let them think",
+      "traduccion": "Propuesta: Dale tiempo para pensarlo"
+    },
+    {
+      "linea": 1818,
+      "columna": "string",
+      "id": "150717",
+      "original": "Proposal: Evil god descends",
+      "traduccion": "Propuesta: Desciende un dios maligno"
+    },
+    {
+      "linea": 1819,
+      "columna": "string",
+      "id": "150718",
+      "original": "Proposal: Ew... Cute?",
+      "traduccion": "Propuesta: Puaj... ¿Qué lindo?"
+    },
+    {
+      "linea": 1820,
+      "columna": "string",
+      "id": "150719",
+      "original": "Proposal: Find someone else",
+      "traduccion": "Propuesta: Busca a alguien más"
+    },
+    {
+      "linea": 1821,
+      "columna": "string",
+      "id": "150720",
+      "original": "Proposal: OK during spring",
+      "traduccion": "Propuesta: La primavera es buen momento"
+    },
+    {
+      "linea": 1822,
+      "columna": "string",
+      "id": "150721",
+      "original": "Proposal: OK during fall",
+      "traduccion": "Propuesta: El otoño es buen momento"
+    },
+    {
+      "linea": 1823,
+      "columna": "string",
+      "id": "150722",
+      "original": "Proposal: OK during rainy season",
+      "traduccion": "Propuesta: La temporada de lluvias es buen momento"
+    },
+    {
+      "linea": 1824,
+      "columna": "string",
+      "id": "160001",
+      "original": "You got <price> yen!",
+      "traduccion": "¡Conseguiste <price> yenes!"
+    },
+    {
+      "linea": 1825,
+      "columna": "string",
+      "id": "160002",
+      "original": "You lost <price> yen...",
+      "traduccion": "Perdiste <price> yenes..."
+    },
+    {
+      "linea": 1826,
+      "columna": "string",
+      "id": "160003",
+      "original": "This charm costs <price> yen. Buy it?",
+      "traduccion": "Este amuleto cuesta <price> yenes. ¿Quieres comprarlo?"
+    },
+    {
+      "linea": 1827,
+      "columna": "string",
+      "id": "160004",
+      "original": "Purchase failed due to insufficient funds.",
+      "traduccion": "No tienes suficiente dinero para completar la compra."
+    }
+  ]
+}

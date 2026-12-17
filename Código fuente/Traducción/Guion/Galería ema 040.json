@@ -1,0 +1,119 @@
+{
+  "sha256_origen": "fa4886220a091bcb5b0f8d898cf0e391bf244b3195ad57ee49eb997ffc73cb89",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0bp1ncsb6eloknb6iofalpedca.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41696",
+      "original": "\"Congratulations.[br]You've run all the way to the finish line.\"",
+      "traduccion": "\"Felicidades.[br]Has corrido hasta cruzar la meta.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41697",
+      "original": "\"That hot summer afternoon, that freezing rain,[br]and the quiet asphalt in the twilight...[br]They were all uncertain recollections.\"",
+      "traduccion": "\"Aquella tarde calurosa de verano, aquella lluvia helada,[br]y el asfalto silencioso al anochecer...[br]Todo eran recuerdos inciertos.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41698",
+      "original": "\"We call these beautiful treasures 'memories.'[br]Well done.\"",
+      "traduccion": "\"A estos hermosos tesoros los llamamos «recuerdos».[br]Bien hecho.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41699",
+      "original": "\"...Objectively, all you did was mindlessly tap through the game to complete this collection.\"",
+      "traduccion": "\"...Si somos objetivos, lo único que hiciste fue pulsar sin pensar para completar la colección.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41700",
+      "original": "\"I'll say it as many times as it takes. Congratulations![br][wvl canskip=0 time=400] You'll be fine even without any omikuji.\"",
+      "traduccion": "\"Lo diré las veces que haga falta. ¡Felicidades![br][wvl canskip=0 time=400] Te irá bien incluso sin omikuji.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "41701",
+      "original": "\"You can get by [wvl][move textoff=0 time=120 path=(517,64,255)(517,44,255)(517,57,255)(517,44,255) storage=凛巫女服01b(中) accel=0]on your own, right?[br][wm canskip=0]You won't get anxious, even if you don't [wvl][move textoff=0 time=120 path=(517,64,255)(517,44,255)(517,57,255)(517,44,255) storage=凛巫女服01b(中) accel=0]stack the collected ema[br]next to your pillow and count them every night...right?\"[wm canskip=0]",
+      "traduccion": "\"Puedes arreglártelas [wvl][move textoff=0 time=120 path=(517,64,255)(517,44,255)(517,57,255)(517,44,255) storage=凛巫女服01b(中) accel=0]por tu cuenta, ¿verdad?[br][wm canskip=0]No te vas a angustiar aunque no [wvl][move textoff=0 time=120 path=(517,64,255)(517,44,255)(517,57,255)(517,44,255) storage=凛巫女服01b(中) accel=0]apiles las ema que reuniste[br] junto a la almohada y las cuentes todas las noches... ¿cierto?\"[wm canskip=0]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "41702",
+      "original": "\"I'm sure they've realized that there's a way to live without charms and talismans.\"",
+      "traduccion": "\"Seguro que ya se dio cuenta de que se puede vivir sin amuletos ni talismanes.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "41703",
+      "original": "\"I sure hope so.\"",
+      "traduccion": "\"Eso espero.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "41704",
+      "original": "\"Stop spoiling the moment...[br][cacheimage storage=凛巫女服01g2(中)][wvl canskip=0 time=600][chgfg time=300 storage=凛巫女服01g2(中)]Well it's time we got going.\"",
+      "traduccion": "\"No arruines el momento...[br][cacheimage storage=凛巫女服01g2(中)][wvl canskip=0 time=600][chgfg time=300 storage=凛巫女服01g2(中)]Bueno, ya tenemos que irnos.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "41705",
+      "original": "\"The next time you're here, I'm sure the cherry blossoms will be in bloom.\"",
+      "traduccion": "\"La próxima vez que vengas, seguro que los cerezos estarán en flor.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "41706",
+      "original": "\"But you'll find it.[br][cacheimage storage=セイバー巫女服01a(中)][wvl canskip=0 time=400][chgfg time=300 storage=セイバー巫女服01a(中)]It's a nostalgic sight you've seen before. May your memories with us always be near your heart.\"",
+      "traduccion": "\"Pero sabrás encontrarlo.[br][cacheimage storage=セイバー巫女服01a(中)][wvl canskip=0 time=400][chgfg time=300 storage=セイバー巫女服01a(中)]Es un paisaje conocido que te traerá nostalgia. Que los recuerdos que compartiste con nosotras se queden siempre cerca de tu corazón.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "41707",
+      "original": "\"...Wait, really!?\"",
+      "traduccion": "\"...Un momento, ¿¡de verdad!?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "41708",
+      "original": "\"Now, [wvl canskip=0 time=800]it's time to say goodbye.\"",
+      "traduccion": "\"Ahora [wvl canskip=0 time=800]es hora de despedirse.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "41709",
+      "original": "\"Farewell, until the day we meet again.\"",
+      "traduccion": "\"Adiós, hasta el día en que volvamos a vernos.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "41710",
+      "original": "\"Bye.\"",
+      "traduccion": "\"Chao.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "41711",
+      "original": "\"I don't quite understand...but there you have it![lr]",
+      "traduccion": "\"No lo entiendo del todo... ¡pero así son las cosas![lr]"
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 3161,
+      "columna": "string",
+      "id": "321015",
+      "original": "Oh, lucky.",
+      "traduccion": "Ah, qué suerte."
+    },
+    {
+      "linea": 3162,
+      "columna": "string",
+      "id": "321016",
+      "original": "This could flow well.",
+      "traduccion": "Esto podría salir bien."
+    },
+    {
+      "linea": 3163,
+      "columna": "string",
+      "id": "321017",
+      "original": "It happens.",
+      "traduccion": "Suele pasar."
+    },
+    {
+      "linea": 3164,
+      "columna": "string",
+      "id": "321018",
+      "original": "Nothing to get worked up over.",
+      "traduccion": "No hay por qué alterarse."
+    },
+    {
+      "linea": 3165,
+      "columna": "string",
+      "id": "321019",
+      "original": "This isn't going well...",
+      "traduccion": "Esto no va bien..."
+    },
+    {
+      "linea": 3166,
+      "columna": "string",
+      "id": "321020",
+      "original": "I'm just getting started.",
+      "traduccion": "Apenas estoy empezando."
+    },
+    {
+      "linea": 3167,
+      "columna": "string",
+      "id": "321021",
+      "original": "I won't make excuses.",
+      "traduccion": "No pondré excusas."
+    },
+    {
+      "linea": 3168,
+      "columna": "string",
+      "id": "321022",
+      "original": "Just one more move, I think.",
+      "traduccion": "Creo que solo me falta una jugada."
+    },
+    {
+      "linea": 3169,
+      "columna": "string",
+      "id": "321023",
+      "original": "Rin, you're showing your greed.",
+      "traduccion": "Rin, se te nota la codicia."
+    },
+    {
+      "linea": 3170,
+      "columna": "string",
+      "id": "321024",
+      "original": "Unusual.",
+      "traduccion": "Qué raro."
+    },
+    {
+      "linea": 3171,
+      "columna": "string",
+      "id": "321025",
+      "original": "Don't mind if I do!",
+      "traduccion": "¡Con mucho gusto!"
+    },
+    {
+      "linea": 3172,
+      "columna": "string",
+      "id": "321026",
+      "original": "I won't let this window slip by!",
+      "traduccion": "¡No voy a dejar pasar esta oportunidad!"
+    },
+    {
+      "linea": 3173,
+      "columna": "string",
+      "id": "321027",
+      "original": "It won't end like this!",
+      "traduccion": "¡Esto no terminará así!"
+    },
+    {
+      "linea": 3174,
+      "columna": "string",
+      "id": "321028",
+      "original": "That won't happen again!",
+      "traduccion": "¡No volverá a pasar!"
+    },
+    {
+      "linea": 3175,
+      "columna": "string",
+      "id": "321029",
+      "original": "Discarded the wrong card, huh.",
+      "traduccion": "Descarté la carta equivocada, ¿eh?"
+    },
+    {
+      "linea": 3176,
+      "columna": "string",
+      "id": "321030",
+      "original": "Hmm... No, never mind.",
+      "traduccion": "Mmm... No, da igual."
+    },
+    {
+      "linea": 3177,
+      "columna": "string",
+      "id": "321031",
+      "original": "You took it...",
+      "traduccion": "Te la llevaste..."
+    },
+    {
+      "linea": 3178,
+      "columna": "string",
+      "id": "321032",
+      "original": "...Very well.",
+      "traduccion": "...Muy bien."
+    },
+    {
+      "linea": 3179,
+      "columna": "string",
+      "id": "321033",
+      "original": "Oh?",
+      "traduccion": "¿Ah?"
+    },
+    {
+      "linea": 3180,
+      "columna": "string",
+      "id": "321034",
+      "original": "How unsightly.",
+      "traduccion": "Qué lamentable."
+    },
+    {
+      "linea": 3181,
+      "columna": "string",
+      "id": "321035",
+      "original": "Hm, I see.",
+      "traduccion": "Mmm, ya veo."
+    },
+    {
+      "linea": 3182,
+      "columna": "string",
+      "id": "321036",
+      "original": "Can you continue?",
+      "traduccion": "¿Puedes continuar?"
+    },
+    {
+      "linea": 3183,
+      "columna": "string",
+      "id": "321037",
+      "original": "Arrogant.",
+      "traduccion": "Qué arrogancia."
+    },
+    {
+      "linea": 3184,
+      "columna": "string",
+      "id": "321038",
+      "original": "Heh. You didn't consider the consequences.",
+      "traduccion": "Je. No pensaste en las consecuencias."
+    },
+    {
+      "linea": 3185,
+      "columna": "string",
+      "id": "321039",
+      "original": "Makes sense.",
+      "traduccion": "Tiene sentido."
+    },
+    {
+      "linea": 3186,
+      "columna": "string",
+      "id": "321040",
+      "original": "Point goes to you.",
+      "traduccion": "El punto es tuyo."
+    },
+    {
+      "linea": 3187,
+      "columna": "string",
+      "id": "321041",
+      "original": "That's how it should be.",
+      "traduccion": "Así es como debe ser."
+    },
+    {
+      "linea": 3188,
+      "columna": "string",
+      "id": "321042",
+      "original": "Hmm. Unlucky.",
+      "traduccion": "Mmm. Mala suerte."
+    },
+    {
+      "linea": 3189,
+      "columna": "string",
+      "id": "321043",
+      "original": "Oh? Looks like I can enjoy this.",
+      "traduccion": "¿Ah? Parece que me voy a divertir."
+    },
+    {
+      "linea": 3190,
+      "columna": "string",
+      "id": "321044",
+      "original": "Good grief... I miscalculated.",
+      "traduccion": "Por todos los cielos... Calculé mal."
+    },
+    {
+      "linea": 3191,
+      "columna": "string",
+      "id": "321045",
+      "original": "You'll regret that.",
+      "traduccion": "Te arrepentirás de eso."
+    },
+    {
+      "linea": 3192,
+      "columna": "string",
+      "id": "321046",
+      "original": "Show me what you've got.",
+      "traduccion": "Muéstrame lo que sabes hacer."
+    },
+    {
+      "linea": 3193,
+      "columna": "string",
+      "id": "321047",
+      "original": "Rin, send me magical energy!",
+      "traduccion": "¡Rin, envíame energía mágica!"
+    },
+    {
+      "linea": 3194,
+      "columna": "string",
+      "id": "321048",
+      "original": "Here I go!",
+      "traduccion": "¡Allá voy!"
+    },
+    {
+      "linea": 3195,
+      "columna": "string",
+      "id": "321049",
+      "original": "Acknowledged!",
+      "traduccion": "¡Entendido!"
+    },
+    {
+      "linea": 3196,
+      "columna": "string",
+      "id": "321050",
+      "original": "Obviously!",
+      "traduccion": "¡Por supuesto!"
+    },
+    {
+      "linea": 3197,
+      "columna": "string",
+      "id": "321051",
+      "original": "Has the tide turned against me?",
+      "traduccion": "¿Se me ha vuelto todo en contra?"
+    },
+    {
+      "linea": 3198,
+      "columna": "string",
+      "id": "321052",
+      "original": "You're giving me time to think, too.",
+      "traduccion": "También me estás dando tiempo para pensar."
+    },
+    {
+      "linea": 3199,
+      "columna": "string",
+      "id": "321053",
+      "original": "Please, don't mind me.",
+      "traduccion": "Por favor, no me hagas caso."
+    },
+    {
+      "linea": 3200,
+      "columna": "string",
+      "id": "321054",
+      "original": "Show me you can parry this.",
+      "traduccion": "A ver si puedes detener esto."
+    },
+    {
+      "linea": 3201,
+      "columna": "string",
+      "id": "321055",
+      "original": "Point taken, I suppose?",
+      "traduccion": "Entiendo tu postura, supongo."
+    },
+    {
+      "linea": 3202,
+      "columna": "string",
+      "id": "321056",
+      "original": "You're within my reach. This contest is over!",
+      "traduccion": "Estás a mi alcance. ¡Se acabó la contienda!"
+    },
+    {
+      "linea": 3203,
+      "columna": "string",
+      "id": "321057",
+      "original": "Mrgh.",
+      "traduccion": "Mmmgh."
+    },
+    {
+      "linea": 3204,
+      "columna": "string",
+      "id": "321058",
+      "original": "Argh. I underestimated you.",
+      "traduccion": "Argh. Te subestimé."
+    },
+    {
+      "linea": 3205,
+      "columna": "string",
+      "id": "321059",
+      "original": "Ugh, well played!",
+      "traduccion": "Uf, ¡bien jugado!"
+    },
+    {
+      "linea": 3206,
+      "columna": "string",
+      "id": "321060",
+      "original": "Sasaki Kojirou. Here I come.",
+      "traduccion": "Sasaki Kojirou. Allá voy."
+    },
+    {
+      "linea": 3207,
+      "columna": "string",
+      "id": "321061",
+      "original": "I bear you no grudge.",
+      "traduccion": "No te guardo rencor."
+    },
+    {
+      "linea": 3208,
+      "columna": "string",
+      "id": "321062",
+      "original": "This match goes to me.",
+      "traduccion": "Esta partida es mía."
+    },
+    {
+      "linea": 3209,
+      "columna": "string",
+      "id": "321063",
+      "original": "Is that your true power?",
+      "traduccion": "¿Ese es tu verdadero poder?"
+    },
+    {
+      "linea": 3210,
+      "columna": "string",
+      "id": "321064",
+      "original": "Let's move on, quickly.",
+      "traduccion": "Sigamos, deprisa."
+    },
+    {
+      "linea": 3211,
+      "columna": "string",
+      "id": "321065",
+      "original": "These cards are tastefully adorned.",
+      "traduccion": "Estas cartas están adornadas con buen gusto."
+    },
+    {
+      "linea": 3212,
+      "columna": "string",
+      "id": "321066",
+      "original": "Very well, I will take it.",
+      "traduccion": "Muy bien, me la llevo."
+    },
+    {
+      "linea": 3213,
+      "columna": "string",
+      "id": "321067",
+      "original": "You showed an easily exploited weakness.",
+      "traduccion": "Dejaste al descubierto un punto débil fácil de aprovechar."
+    },
+    {
+      "linea": 3214,
+      "columna": "string",
+      "id": "321068",
+      "original": "There is an appeal to be found even in emptiness.",
+      "traduccion": "Hasta en el vacío puede haber encanto."
+    },
+    {
+      "linea": 3215,
+      "columna": "string",
+      "id": "321069",
+      "original": "How will you close this gap?",
+      "traduccion": "¿Cómo vas a cerrar esta brecha?"
+    },
+    {
+      "linea": 3216,
+      "columna": "string",
+      "id": "321070",
+      "original": "Caster's misfortune has infected me.",
+      "traduccion": "Se me pegó la mala suerte de Caster."
+    },
+    {
+      "linea": 3217,
+      "columna": "string",
+      "id": "321071",
+      "original": "Hm... This isn't going well.",
+      "traduccion": "Mmm... Esto no va bien."
+    },
+    {
+      "linea": 3218,
+      "columna": "string",
+      "id": "321072",
+      "original": "Victory doesn't seem close.",
+      "traduccion": "La victoria no parece cerca."
+    }
+  ]
+}

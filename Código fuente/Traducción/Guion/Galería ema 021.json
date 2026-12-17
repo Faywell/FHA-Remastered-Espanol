@@ -1,0 +1,42 @@
+{
+  "sha256_origen": "c3769e5bb6f90c397424fc803d165b690ddb647e774a53b4e534fe05de435224",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4al8o2k2aao82j2ros62cejajn.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41533",
+      "original": "\"Here's the character artist's comment. [br][cacheimage storage=アーチャー神主01e(中)][wvl][chgfg time=300 storage=アーチャー神主01e(中)] 'Rin's maid outfit (left) follows a faux orthodox concept. Saber's (right) is in the maid cafe style, I guess?'\"",
+      "traduccion": "\"Aquí está el comentario del ilustrador. [br][cacheimage storage=アーチャー神主01e(中)][wvl][chgfg time=300 storage=アーチャー神主01e(中)] «El atuendo de sirvienta de Rin (izquierda) pretende pasar por tradicional. El de Saber (derecha) es del estilo maid café, supongo».\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41534",
+      "original": "\"Hahaha, you little punk. [cacheimage storage=凛巫女服02a(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服02a(中)]Well, it's cute, so I'll allow it.\"",
+      "traduccion": "\"Ja, ja, ja. Qué descarado. [cacheimage storage=凛巫女服02a(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服02a(中)]Bueno, es lindo, así que te lo paso.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41535",
+      "original": "\"There's more.[br][cacheimage storage=アーチャー神主01f(中)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01f(中)]'This maid outfit wouldn't have flown in the past, but it's pretty okay now.'\"",
+      "traduccion": "\"Y sigue.[br][cacheimage storage=アーチャー神主01f(中)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01f(中)]«Este atuendo de sirvienta habría sido impensable antes, pero ahora queda bastante bien».\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41536",
+      "original": "\"Lies!\"",
+      "traduccion": "\"¡Mentira!\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41537",
+      "original": "\"Yeah, he's lying.\"",
+      "traduccion": "\"Sí, está mintiendo.\""
+    }
+  ]
+}

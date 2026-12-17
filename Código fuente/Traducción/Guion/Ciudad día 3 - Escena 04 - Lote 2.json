@@ -1,0 +1,42 @@
+{
+  "sha256_origen": "69fb0d30fc87a20937653cedd2216ad40f1c5d5326a4accf18c7af8b87e94158",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3r6ths0u233g4g8t5pequdop2e.epk",
+  "entradas": [
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "15389",
+      "original": "\"Oh well... No matter what you end up doing, tell me what kind of thing you're trying to make.\"[lr]",
+      "traduccion": "\"Bueno... Sea lo que sea que acabes haciendo, dime qué clase de plato quieres preparar.\"[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "15390",
+      "original": "\"...Let's see...\"",
+      "traduccion": "\"...A ver...\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "15391",
+      "original": "I couldn't abandon Caster, who talks awfully happily about Mr. Kuzuki, so I ended up accompanying her until the end after all.[lr]",
+      "traduccion": "No pude dejar sola a Caster, que hablaba tan contenta del señor Kuzuki, y terminé acompañándola hasta el final.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "15392",
+      "original": "...Without knowing that this was the start of all kinds of trouble.",
+      "traduccion": "...Sin saber que ese sería el principio de toda clase de problemas."
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "915358",
+      "original": "\"...Could it be that you know how to cook, boy?\"[r]",
+      "traduccion": "\"...¿Acaso sabes cocinar, muchacho?\"[r]"
+    }
+  ]
+}

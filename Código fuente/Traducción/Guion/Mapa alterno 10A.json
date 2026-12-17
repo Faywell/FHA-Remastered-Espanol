@@ -1,0 +1,350 @@
+{
+  "sha256_origen": "6d125de3dc871ffb5fb7e1a06f207776b5c7c76f52aaaafcb7e458bd48b5429d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0t30elgo81ssm8dhe4d5ls5kro.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "35786",
+      "original": "\"I'm home!\"",
+      "traduccion": "\"¡Ya llegué!\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "35787",
+      "original": "\"We've returned.\"",
+      "traduccion": "\"Hemos regresado.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "35788",
+      "original": "We came back from shopping.[lr]",
+      "traduccion": "Volvimos de hacer las compras.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "35789",
+      "original": "It's almost 3:00 PM, a good time for afternoon tea.",
+      "traduccion": "Son casi las tres de la tarde. Buena hora para tomar el té."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "35790",
+      "original": "\"Heyyy, Sakura, Tohsaka. I'm going to make tea!\"",
+      "traduccion": "\"¡Oigan, Sakura, Tohsaka! ¡Voy a preparar té!\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "35791",
+      "original": "I yell toward the guesthouse while heading for the living room.[lr]",
+      "traduccion": "Grito en dirección a la casa de invitados mientras me dirijo a la sala.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "35792",
+      "original": "I'll start preparing tea with Saber first.",
+      "traduccion": "Primero voy a preparar el té con Saber."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "35793",
+      "original": "But then...",
+      "traduccion": "Pero entonces..."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "35794",
+      "original": "\"Welcome home. I helped myself to some tea already.\"",
+      "traduccion": "\"Bienvenidos. Ya me serví un poco de té.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "35795",
+      "original": "Bazett is calmly sitting at the table, sipping from a teacup.",
+      "traduccion": "Bazett está tranquilamente sentada a la mesa, bebiendo de una taza."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "35796",
+      "original": "\"...Wha...\"",
+      "traduccion": "\"...Qué...\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "35797",
+      "original": "\"What the[wvl][quake vmax=10 hmax=0]...!?\"",
+      "traduccion": "\"¡¿Qué demonios[wvl][quake vmax=10 hmax=0]...?!\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "35800",
+      "original": "\"(...Shirou. What is she doing here? Do you have some sort of personal connection with her?)\"",
+      "traduccion": "\"(...Shirou. ¿Qué hace aquí? ¿Tienes algún vínculo personal con ella?)\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "35801",
+      "original": "\"(...That's what I wanna know. This is pretty much our first time meeting...though she doesn't feel like a stranger...)\"",
+      "traduccion": "\"(...Eso quisiera saber. Es prácticamente la primera vez que nos vemos... aunque no me resulta una desconocida...)\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "35803",
+      "original": "\"Sakura. May I have another cup of tea?\"",
+      "traduccion": "\"Sakura. ¿Puedo tomar otra taza de té?\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "35804",
+      "original": "\"Y-yes! I'll get you another one right away...!\"[wm canskip=0]",
+      "traduccion": "\"¡S-sí! ¡Ahora mismo le sirvo otra...!\"[wm canskip=0]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "35805",
+      "original": "\"...I neglected to introduce myself.[lr]",
+      "traduccion": "\"...Olvidé presentarme.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "35806",
+      "original": "I'm Bazett Fraga McRemitz. I'm affiliated with the Mage's Association, but currently I'm a freelance mage.\"",
+      "traduccion": "Soy Bazett Fraga McRemitz. Estoy afiliada a la Mage's Association, pero actualmente ejerzo como maga independiente.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "35807",
+      "original": "\"Oh, hello. I'm Shirou Emiya. She's Saber.[lr]",
+      "traduccion": "\"Ah, hola. Soy Shirou Emiya. Ella es Saber.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "35808",
+      "original": "Um... I guess I'm not affiliated with anyone.\"",
+      "traduccion": "Eh... Supongo que no estoy afiliado a nadie.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "35809",
+      "original": "\"I'm well aware that Shirou isn't part of any faction.",
+      "traduccion": "\"Sé muy bien que Shirou no pertenece a ninguna facción."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "35810",
+      "original": "If anything, I'd say that he's the lord of this estate, to put it in your terms.\"",
+      "traduccion": "En todo caso, en sus términos, diría que es el señor de esta propiedad.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "35811",
+      "original": "[large]\"Well said. That's correct, mage.\"[rf]",
+      "traduccion": "[large]\"Bien dicho. Así es, maga.\"[rf]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "35812",
+      "original": "\"I'm glad to hear that. If Saber agrees, then my perception must be correct.\"",
+      "traduccion": "\"Me alegra oírlo. Si Saber está de acuerdo, entonces mi impresión es acertada.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "35813",
+      "original": "\"It is.[lr]",
+      "traduccion": "\"Así es.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "35814",
+      "original": "Shirou is the master of this house. I prefer him in that position.\"",
+      "traduccion": "Shirou es el señor de esta casa. Lo prefiero en ese lugar.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "35815",
+      "original": "Saber and Bazett converse calmly.[lr]",
+      "traduccion": "Saber y Bazett conversan con calma.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "35816",
+      "original": "She's...different from what I imagined... Like, I always imagined her as a scarier person.",
+      "traduccion": "Ella es... distinta de como me la imaginaba. Siempre pensé que daría más miedo."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "35817",
+      "original": "\"Uh-huh, thanks for that.[lr]",
+      "traduccion": "\"Ajá, gracias por eso.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "35818",
+      "original": "So, Miss Bazett, what can I do for you?\"",
+      "traduccion": "Entonces, señorita Bazett, ¿qué puedo hacer por usted?\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "35819",
+      "original": "\"Would you give us a moment, Miss McRemitz?\"",
+      "traduccion": "\"¿Nos permite un momento, señorita McRemitz?\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "35820",
+      "original": "\"Emiya, over here.\"",
+      "traduccion": "\"Emiya, ven aquí.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "35821",
+      "original": "Tohsaka pulls my arm without waiting for a reply.[lr]",
+      "traduccion": "Tohsaka tira de mi brazo sin esperar respuesta.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "35822",
+      "original": "I know what she's thinking, so I stand up without protesting.",
+      "traduccion": "Sé lo que está pensando, así que me levanto sin protestar."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "35823",
+      "original": "\"Sorry, I'll be right back.[lr]",
+      "traduccion": "\"Perdona, enseguida vuelvo.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "35824",
+      "original": "Saber, go ahead and talk to Bazett for now.\"",
+      "traduccion": "Saber, habla con Bazett mientras tanto.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "35825",
+      "original": "\"Yes.\"",
+      "traduccion": "\"Sí.\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "35827",
+      "original": "\"What's this about, Tohsaka?[lr]",
+      "traduccion": "\"¿De qué se trata, Tohsaka?[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "35828",
+      "original": "...I'm starting to get the sense that this is a crazy situation.\"",
+      "traduccion": "...Ya me estoy dando cuenta de que esta situación es una locura.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "35829",
+      "original": "\"Crazy, yeah, but more like I have no idea what she's doing here.[lr]",
+      "traduccion": "\"Sí, es una locura. Sobre todo porque no tengo idea de qué hace aquí.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "35830",
+      "original": "That's a Seal Designation Enforcer, you know!\"",
+      "traduccion": "¡Es una Seal Designation Enforcer, para que lo sepas!\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "35831",
+      "original": "\"They say that the three disasters of the Mage's Association are Gazamy the Evil Spirit, Seal Designations, and then Enforcers, in that order!\"",
+      "traduccion": "\"¡Dicen que los tres desastres de la Mage's Association son el espíritu maligno Gazamy, las Seal Designations y los Enforcers, en ese orden!\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "35832",
+      "original": "\"You get me!? If she felt like it, she could slaughter everyone here and then use us to stuff a sandbag!\"",
+      "traduccion": "\"¡¿Me entiendes?! ¡Si quisiera, podría matarnos a todos y usar nuestros cuerpos para rellenar un saco de boxeo!\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "35833",
+      "original": "\"...We don't know that for sure.[lr]",
+      "traduccion": "\"...Tampoco sabemos eso con seguridad.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "35834",
+      "original": "Is she that dangerous, though? She was smiling like a normal person.\"",
+      "traduccion": "¿De verdad es tan peligrosa? Sonreía como una persona normal.\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "35835",
+      "original": "\"Wow, were we even looking at the same person?\"",
+      "traduccion": "\"Vaya. ¿Estábamos mirando a la misma persona?\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "35836",
+      "original": "\"Um... [cacheimage storage=バゼットイヤリング02c頬(中),凛私服17a(近),black][wvl canskip=0 time=400][rep opacities=255,0 fliplr=0 tops=,22 storages=バゼットイヤリング02c頬(中),凛私服17a(近) time=800 flipud=0 lefts=,-276 poss=c, bg=black indexes=1000,2000][stopdash]This is what I saw.\"",
+      "traduccion": "\"Eh... [cacheimage storage=バゼットイヤリング02c頬(中),凛私服17a(近),black][wvl canskip=0 time=400][rep opacities=255,0 fliplr=0 tops=,22 storages=バゼットイヤリング02c頬(中),凛私服17a(近) time=800 flipud=0 lefts=,-276 poss=c, bg=black indexes=1000,2000][stopdash]Así fue como la vi yo.\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "35837",
+      "original": "\"You're kidding. [cacheimage storage=凛私服14c(近),バゼットイヤリング02d(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛私服14c(近),バゼットイヤリング02d(中)]She only looked like this [cacheimage storage=凛私服14c(近)][wvl canskip=0 time=400][movefg opacity=0 left=538 top=20 time=300 accel=2 storage=凛私服14c(近)]to me.\"[cacheimage storage=バゼットイヤリング02d(中),11悪意][wvs][wm canskip=0][seloop storage=se655.wav volume=60 time=1000][rep fliplr=0 storages=バゼットイヤリング02d(中) time=600 flipud=0 poss=c bg=11悪意 indexes=1000][haze layer=base intime=800 waves=(3,1,10)]",
+      "traduccion": "\"Estás bromeando. [cacheimage storage=凛私服14c(近),バゼットイヤリング02d(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛私服14c(近),バゼットイヤリング02d(中)]Para mí, solo se veía así [cacheimage storage=凛私服14c(近)][wvl canskip=0 time=400][movefg opacity=0 left=538 top=20 time=300 accel=2 storage=凛私服14c(近)].\"[cacheimage storage=バゼットイヤリング02d(中),11悪意][wvs][wm canskip=0][seloop storage=se655.wav volume=60 time=1000][rep fliplr=0 storages=バゼットイヤリング02d(中) time=600 flipud=0 poss=c bg=11悪意 indexes=1000][haze layer=base intime=800 waves=(3,1,10)]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "35838",
+      "original": "\"Mrgh... Still, saying she'll slaughter everyone sounds...\"",
+      "traduccion": "\"Mmm... Aun así, decir que nos va a matar a todos suena...\""
+    }
+  ]
+}

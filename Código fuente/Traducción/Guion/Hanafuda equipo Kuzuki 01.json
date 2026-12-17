@@ -1,0 +1,217 @@
+{
+  "sha256_origen": "27e4baab611211231557cf71fd71e19a7bc98b24a10f4b0af71d6dda8879645d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/57pn4n8t0tgfheqoo37uokqj0l.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "43045",
+      "original": "\"...Souichirou, where are you?\"",
+      "traduccion": "\"...Souichirou, ¿dónde estás?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "43046",
+      "original": "\"...Hehe. I wonder if he'll be surprised at this invitation.\"",
+      "traduccion": "\"...Je, je. Me pregunto si esta invitación lo sorprenderá.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "43047",
+      "original": "\"...No, I'm sure he's the only man who wouldn't be.[lr]",
+      "traduccion": "\"...No. Seguro que es el único hombre al que no le sorprendería.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "43048",
+      "original": "[hffacechg chara=キャスター face=楽 layer=0 time=200]Ah, Souichirou...?\"",
+      "traduccion": "[hffacechg chara=キャスター face=楽 layer=0 time=200]Ah, ¿Souichirou...?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "43051",
+      "original": "\"W-what is happening... Souichirou and that good-for-nothing are staring each other down!\"",
+      "traduccion": "\"¿Q-qué está pasando...? ¡Souichirou y ese inútil están mirándose fijamente!\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "43052",
+      "original": "\"...Checkmate.\"",
+      "traduccion": "\"...Jaque mate.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "43053",
+      "original": "\"...Hm. I do appear to be in a bind. I don't think I can win now.\"",
+      "traduccion": "\"...Mmm. Parece que sí estoy en un aprieto. No creo que pueda ganar ahora.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "43054",
+      "original": "\"...W-[hfchance layer=0]what do you think you're doing, Assassin!?\"",
+      "traduccion": "\"...¿¡Q-[hfchance layer=0]qué crees que haces, Assassin!?\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "43055",
+      "original": "\"Hm? Do you know this man, Caster?\"",
+      "traduccion": "\"¿Mmm? ¿Conoces a este hombre, Caster?\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "43056",
+      "original": "\"Not exactly... But what is happening?\"",
+      "traduccion": "\"No exactamente... Pero ¿qué está pasando?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "43057",
+      "original": "\"As you can see, Souichirou and I are acquainted in this way.\"",
+      "traduccion": "\"Como puedes ver, Souichirou y yo nos conocemos de esta manera.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "43058",
+      "original": "\"Yes. We are 'besties,' to use the modern parlance.\"",
+      "traduccion": "\"Sí. Somos «mejores amigos», como se dice hoy en día.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "43059",
+      "original": "\"...I see... (I'll strangle him later.) Well, Souichirou, would you like to go out with me?\"",
+      "traduccion": "\"...Ya veo... (Lo estrangularé más tarde). Bueno, Souichirou, ¿te gustaría salir conmigo?\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "43060",
+      "original": "\"I don't mind. Where?\"",
+      "traduccion": "\"Por mí está bien. ¿Adónde?\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "43061",
+      "original": "\"The abbot recommended a good onsen resort to me.\"",
+      "traduccion": "\"El abad me recomendó un buen balneario de aguas termales.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "43062",
+      "original": "\"Onsen? That sounds quite tasteful, Souichirou.\"",
+      "traduccion": "\"¿Un onsen? Suena muy refinado, Souichirou.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "43063",
+      "original": "\"Tasteful? ...I struggle to understand.\"",
+      "traduccion": "\"¿Refinado? ...Me cuesta entenderlo.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "43064",
+      "original": "\"Oh, Assassin. Are you interested in onsen as well?\"",
+      "traduccion": "\"Ah, Assassin. ¿También te interesan los onsen?\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "43065",
+      "original": "\"As one also born in this land, I can only say it is tragic that you lack your countrymen's interest in bathing.\"",
+      "traduccion": "\"Como también nací en esta tierra, solo puedo decir que me parece trágico que no compartas la afición de tus compatriotas por los baños.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "43066",
+      "original": "\"Then will you be joining us?\"",
+      "traduccion": "\"Entonces, ¿te unes a nosotros?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "43067",
+      "original": "\"Hm? What brings this sudden change of heart? I would think you were against the notion of anyone interrupting your time with your husband.\"",
+      "traduccion": "\"¿Mmm? ¿A qué viene ese cambio de opinión? Creía que no soportabas que nadie interrumpiera el tiempo que pasas con tu esposo.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "43068",
+      "original": "\"Oh, sometimes the mood strikes me...[wait canskip=0 time=400][hffacechg chara=キャスター face=不満 layer=0 time=200] If I'm lucky, Saber might come and attack.\"",
+      "traduccion": "\"Ah, a veces me apetece...[wait canskip=0 time=400][hffacechg chara=キャスター face=不満 layer=0 time=200] Con suerte, Saber vendrá a atacarnos.\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "43069",
+      "original": "\"...What was that?\"",
+      "traduccion": "\"...¿Qué dijiste?\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "43070",
+      "original": "\"No, nothing.\"",
+      "traduccion": "\"No, nada.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "43071",
+      "original": "\"But surely you haven't forgotten that I can't leave the mountain gate.\"",
+      "traduccion": "\"Pero seguro que no has olvidado que no puedo alejarme de la puerta de la montaña.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "43072",
+      "original": "\"Oh, that?[wait canskip=0 time=400][se storage=se042.wav][hffacechg chara=キャスター face=喜 time=200][hfchance layer=0] ...Voila.\"",
+      "traduccion": "\"¿Ah, eso?[wait canskip=0 time=400][se storage=se042.wav][hffacechg chara=キャスター face=喜 time=200][hfchance layer=0] ...Listo.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "43073",
+      "original": "\"...Hm?\"",
+      "traduccion": "\"...¿Mmm?\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "43074",
+      "original": "\"I've transferred your Master rights from the gate to Souichirou's glasses. Protect him until we return.\"",
+      "traduccion": "\"Trasladé tus derechos de Master de la puerta a las gafas de Souichirou. Protégelo hasta que regresemos.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "43075",
+      "original": "\"That sounds ominous.\"",
+      "traduccion": "\"Eso suena inquietante.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "43076",
+      "original": "\"Then shall we go, Souichirou?\"",
+      "traduccion": "\"Entonces, ¿nos vamos, Souichirou?\""
+    }
+  ]
+}

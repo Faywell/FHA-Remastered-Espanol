@@ -1,0 +1,161 @@
+{
+  "sha256_origen": "b1f80694ae136765d28147dc0beaba556e416ee294df7cdb41909ffb8d922039",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/70p79ab9uvnvm0kvmji13e02jg.epk",
+  "entradas": [
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "12867",
+      "original": "He hands a surprised Mitsuzuri a single flower.[lr]",
+      "traduccion": "Le entrega una sola flor a Mitsuzuri, que se queda sorprendida.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "12868",
+      "original": "\"Um, what is this?\"[lr]",
+      "traduccion": "\"Eh, ¿qué es esto?\"[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "12869",
+      "original": "\"This is my thoughtful present for you who thinks of your comrade...did I misjudge you? Do you not like amber-colored flowers?\"[lr]",
+      "traduccion": "\"Un detalle para ti, que te preocupas por tu compañera... ¿Me equivoqué? ¿No te gustan las flores de color ámbar?\"[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "12870",
+      "original": "\"Um, well, that's not it... [cacheimage storage=美綴02d頬(中)][wvl canskip=0 time=400][chgfg time=300 storage=美綴02d頬(中)]I was just a bit surprised.\"",
+      "traduccion": "\"Eh, bueno, no es eso... [cacheimage storage=美綴02d頬(中)][wvl canskip=0 time=400][chgfg time=300 storage=美綴02d頬(中)]Solo me tomó un poco por sorpresa.\""
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "12871",
+      "original": "\"Come to think of it, I haven't asked for your name. I'm... Well, call me Lancer. That's what I go by now.\"[lr]",
+      "traduccion": "\"Ya que estamos, no te he preguntado cómo te llamas. Yo soy... Bueno, dime Lancer. Así me llaman ahora.\"[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "12872",
+      "original": "\"Y-Yes. M-[cacheimage storage=美綴02i頬(中)][wvl canskip=0 time=400][chgfg textoff=0 storage=美綴02i頬(中) pos=r time=300]my name is[line len=2]\"",
+      "traduccion": "\"S-Sí. M-[cacheimage storage=美綴02i頬(中)][wvl canskip=0 time=400][chgfg textoff=0 storage=美綴02i頬(中) pos=r time=300]Me llamo[line len=2]\""
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "12873",
+      "original": "\"Ayako...\"[lr]",
+      "traduccion": "\"Ayako...\"[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "12874",
+      "original": "\"WAHHHHHHHHHHHHHHH!\"",
+      "traduccion": "\"¡AAAAAAAAAAAAAAAAH!\""
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "12875",
+      "original": "\"R-Rider?\"[lr]",
+      "traduccion": "\"¿R-Rider?\"[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "12876",
+      "original": "\"Huh? Why are you here!?\"[lr]",
+      "traduccion": "\"¡¿Eh?! ¡¿Qué haces aquí?!\"[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "12877",
+      "original": "\"Heheh, I work in this neighborhood. Then I was drawn by the scent of you and the flowers[line len=2]\"[lr]",
+      "traduccion": "\"Je, je. Trabajo por aquí. Y me atrajo el aroma de las flores y el tuyo[line len=2]\"[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "12878",
+      "original": "\"Oh, the flowers! Then please take your time and choose[line len=2]\"",
+      "traduccion": "\"¡Ah, las flores! Entonces tómese su tiempo para escoger[line len=2]\""
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "12879",
+      "original": "\"No, I came out to get lunch, [cacheimage storage=ライダーエプロン04d(近)b][wvl][chgfg textoff=0 time=200 storage=ライダーエプロン04d(近)b]so I came for you more than flowers.\"[lr]",
+      "traduccion": "\"No, salí a buscar algo para almorzar, [cacheimage storage=ライダーエプロン04d(近)b][wvl][chgfg textoff=0 time=200 storage=ライダーエプロン04d(近)b]así que vine más por ti que por las flores.\"[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "12880",
+      "original": "\"What does lunch have to do with me!?\"",
+      "traduccion": "\"¡¿Qué tengo que ver yo con el almuerzo?!\""
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "12881",
+      "original": "...Rider's usual habit came out.[lr]",
+      "traduccion": "...A Rider le salió su costumbre de siempre.[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "12882",
+      "original": "It seems like she likes Mitsuzuri, so she pursued her.",
+      "traduccion": "Parece que le gusta Mitsuzuri, así que fue tras ella."
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "12883",
+      "original": "\"I wanted to fall in love normally!\"[lr]",
+      "traduccion": "\"¡Yo quería enamorarme como una persona normal!\"[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "12884",
+      "original": "\"What!?[lr]",
+      "traduccion": "\"¡¿Qué?![lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "12885",
+      "original": "Hey, Miss!?[wvl][shock vmax=20 time=300 count=-3] The flowers! [wvl][shock vmax=20 time=500 count=-6]You haven't paid!\"",
+      "traduccion": "¡¿Oiga, señorita?![wvl][shock vmax=20 time=300 count=-3] ¡Las flores! [wvl][shock vmax=20 time=500 count=-6]¡No ha pagado!\""
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "12886",
+      "original": "Mitsuzuri runs away.[lr]",
+      "traduccion": "Mitsuzuri sale corriendo.[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "12887",
+      "original": "I was able to see all kinds of unexpected sides of Mitsuzuri today.[lr]",
+      "traduccion": "Hoy vi facetas de Mitsuzuri que jamás habría imaginado.[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "12888",
+      "original": "\"...I wonder what I'm supposed to do as the one who was keeping her company.\"",
+      "traduccion": "\"...¿Y ahora qué se supone que haga yo, que solo vine a acompañarla?\""
+    }
+  ]
+}

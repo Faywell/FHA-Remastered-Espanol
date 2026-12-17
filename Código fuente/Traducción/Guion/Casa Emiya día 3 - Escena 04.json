@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "3cda9086bdf42ece0bfc1226fbe3839d5f96c3a450502f696e1e03f7f9be2d17",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6a72153bq2g0bfgim3dnq1u4jb.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "3561",
+      "original": "\"Saber, I made some tea sweets. Want some?\"[lr]",
+      "traduccion": "\"Saber, preparé algo dulce para el té. ¿Quieres probarlo?\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "3562",
+      "original": "I tried to make some funny-looking donuts that I saw on TV. Apparently, they're called \"sata andagi\" in Okinawa.[lr]",
+      "traduccion": "Intenté hacer unas rosquillas de aspecto curioso que vi en la televisión. Al parecer en Okinawa las llaman \"sata andagi\".[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "3563",
+      "original": "They turned out pretty well for a first try, so I made some tea and am bringing them to Saber to let her try them.",
+      "traduccion": "Para ser la primera vez, quedaron bastante bien. Así que preparé té y voy a llevarle unas a Saber para que las pruebe."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "3564",
+      "original": "\"Is that you, Shirou? Just a moment, please.\"[lr]",
+      "traduccion": "\"¿Eres tú, Shirou? Un momento, por favor.\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "3565",
+      "original": "I hear some rustling sounds inside, and then the door opens.",
+      "traduccion": "Oigo un leve ruido adentro y luego se abre la puerta."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "3566",
+      "original": "\"Thank you for waiting. Please, come in.\"[lr]",
+      "traduccion": "\"Gracias por esperar. Pasa, por favor.\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "3567",
+      "original": "\"Mm. Thanks.\"",
+      "traduccion": "\"Mmm. Gracias.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "3568",
+      "original": "I set the sata andagi down on the table, as well as the tray of tea.",
+      "traduccion": "Dejo los sata andagi sobre la mesa, junto con la bandeja del té."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "3569",
+      "original": "\"Shirou, what are these?\"[lr]",
+      "traduccion": "\"Shirou, ¿qué es esto?\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "3570",
+      "original": "Saber looks expectantly at the treats on the table.[lr]",
+      "traduccion": "Saber mira con expectación los dulces que hay sobre la mesa.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "3571",
+      "original": "If she had a tail, I bet it would be wagging right now.[lr]",
+      "traduccion": "Si tuviera cola, seguro que ahora mismo la estaría moviendo.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "3572",
+      "original": "\"I saw these on TV, so I tried making them. They look pretty tasty, right?\"",
+      "traduccion": "\"Los vi en la televisión y quise prepararlos. Tienen buena pinta, ¿verdad?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "3573",
+      "original": "I pour some tea from the pot and offer it to Saber.[lr]",
+      "traduccion": "Sirvo té de la tetera y se lo ofrezco a Saber.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "3574",
+      "original": "\"I didn't make a lot because it's just a test run.[lr]",
+      "traduccion": "\"No hice muchos porque solo quería probar.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "3575",
+      "original": "I thought they'd taste better while they're still fresh, so I brought them over right away.[l][say storage=emi0304_shi_0032 name=士郎] If you like them, I'll make enough for everyone next time.\"",
+      "traduccion": "Pensé que sabrían mejor recién hechos, así que te los traje enseguida.[l][say storage=emi0304_shi_0032 name=士郎] Si te gustan, la próxima vez haré para todos.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "3576",
+      "original": "\"I see. Then may I try one?\"[lr]",
+      "traduccion": "\"Ya veo. Entonces, ¿puedo probar uno?\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "3577",
+      "original": "\"Go ahead. I don't know if you'll like it, though.\"",
+      "traduccion": "\"Adelante. Aunque no sé si te va a gustar.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "3578",
+      "original": "\"You made them.[lr]",
+      "traduccion": "\"Los hiciste tú.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "3579",
+      "original": "And they smell so good that I'm sure they're delicious. Then, if you don't mind...\"",
+      "traduccion": "Y huelen tan bien que seguro están deliciosos. Entonces, con tu permiso...\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "3580",
+      "original": "Saber politely accepts the sata andagi and then stuffs her cheeks with it.[chgfg time=400 storage=セイバー私服04e(中) textoff=0][wait canskip=false time=400] She can't speak with her mouth full, [chgfg time=400 storage=セイバー私服01b3(中) textoff=0]but her expression says plenty.[lr]",
+      "traduccion": "Saber acepta educadamente el sata andagi y enseguida se llena la boca.[chgfg time=400 storage=セイバー私服04e(中) textoff=0][wait canskip=false time=400] Con la boca llena no puede hablar, [chgfg time=400 storage=セイバー私服01b3(中) textoff=0]pero su expresión lo dice todo.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "3581",
+      "original": "I'm glad they were a success. I sip my tea.",
+      "traduccion": "Me alegra que hayan salido bien. Doy un sorbo al té."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "3582",
+      "original": "Now, then...[lr]",
+      "traduccion": "Y bien...[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "3583",
+      "original": "I could keep watching Saber enjoy her food, but I suddenly have a question.[lr]",
+      "traduccion": "Podría seguir mirando cómo disfruta la comida, pero de pronto se me ocurre una pregunta.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "3584",
+      "original": "\"By the way, what were you doing earlier?\"",
+      "traduccion": "\"Por cierto, ¿qué hacías antes?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "3585",
+      "original": "\"You caught me just as I was changing clothes.[lr]",
+      "traduccion": "\"Llegaste justo cuando me estaba cambiando.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "3586",
+      "original": "There's something I've been wondering too, Shirou.\"[lr]",
+      "traduccion": "También hay algo que quería preguntarte, Shirou.\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "3587",
+      "original": "\"What's up?\"[lr]",
+      "traduccion": "\"¿Qué pasa?\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "3588",
+      "original": "Did I mess up somewhere? I thought they turned out well when I tasted them earlier.",
+      "traduccion": "¿Habré metido la pata en algo? Cuando probé los dulces me pareció que habían quedado bien."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "3589",
+      "original": "\"This is something Rin and Sakura recommended to me, but why do the undergarments, meant to conceal the breasts, come in so many types and patterns?\"[lr]",
+      "traduccion": "\"Es algo que Rin y Sakura me recomendaron. ¿Por qué hay tantas clases y diseños de ropa interior para cubrir el pecho?\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "3591",
+      "original": "I nearly do a tea spit-take.[lr]",
+      "traduccion": "Por poco escupo el té.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "3592",
+      "original": "Luckily it takes a few seconds for my brain to catch up with Saber's roundabout phrasing.",
+      "traduccion": "Por suerte, tardo unos segundos en entender lo que Saber quiso decir con tanto rodeo."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "3593",
+      "original": "\"I don't know if I have the answer to that...\"[lr]",
+      "traduccion": "\"No sé si tengo una respuesta para eso...\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "3594",
+      "original": "Does she expect me, a guy, to know why there are lots of different bras?",
+      "traduccion": "¿De verdad espera que yo, siendo hombre, sepa por qué hay tantos tipos de sostenes?"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "3595",
+      "original": "\"I can understand the belief that a woman should not expose her skin. [l][say storage=emi0304_sav_0071 name=セイバー]That is the purpose of undergarments, I thought, but then why the obsession with their appearance?\"[lr]",
+      "traduccion": "\"Entiendo la idea de que una mujer no debe mostrar la piel. [l][say storage=emi0304_sav_0071 name=セイバー]Creía que para eso servía la ropa interior. ¿A qué viene entonces tanta obsesión con su aspecto?\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "3596",
+      "original": "\"...Obsession?\"",
+      "traduccion": "\"...¿Obsesión?\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "3597",
+      "original": "\"Yes. The other day, Taiga and the others took me to a shop. Undergarments aren't meant to be exposed, so I couldn't understand why there were so many different types to choose from.\"",
+      "traduccion": "\"Sí. El otro día Taiga y las demás me llevaron a una tienda. Como la ropa interior no está hecha para verse, no entendí por qué había tantos tipos para elegir.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "3598",
+      "original": "\"Ah, okay, so it's like...\"[lr]",
+      "traduccion": "\"Ah, entiendo, es que...\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "3599",
+      "original": "I'm starting to feel like a single father having to confront the fact his only daughter is going through puberty.",
+      "traduccion": "Empiezo a sentirme como un padre soltero al que le toca afrontar que su única hija está entrando en la pubertad."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "3600",
+      "original": "However, my only daughter[line len=2][l]I mean, Saber's openly asking me these questions, so I shouldn't tease her, or flee from this challenge.[lr]",
+      "traduccion": "Pero mi única hija[line len=2][l]digo, Saber, me lo pregunta abiertamente. No debería burlarme de ella ni huir de este desafío.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "3601",
+      "original": "...Even if my opponent is a brassiere.",
+      "traduccion": "...Aunque mi oponente sea un sostén."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "3602",
+      "original": "\"Umm... I think...\"[lr]",
+      "traduccion": "\"Eh... Creo que...\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "3603",
+      "original": "I consider the question for a moment, and then come to a conclusion in my own way.[lr]",
+      "traduccion": "Me tomo un momento para pensarlo y llego a mi propia conclusión.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "3604",
+      "original": "\"I think it must be a woman's pride.\"",
+      "traduccion": "\"Creo que debe de ser una cuestión de orgullo femenino.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "3605",
+      "original": "\"Pride...?\"[lr]",
+      "traduccion": "\"¿Orgullo...?\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "3606",
+      "original": "\"Y-yeah.\"",
+      "traduccion": "\"S-Sí.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "3607",
+      "original": "I feel like I just said something very silly.[lr]",
+      "traduccion": "Me parece que acabo de decir una tontería.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "3608",
+      "original": "I mean, trying to evade the question would be even sillier. So I try to keep my composure and carry on the conversation.",
+      "traduccion": "Aunque esquivar la pregunta sería todavía más tonto. Así que intento mantener la compostura y seguir la conversación."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "3609",
+      "original": "\"Female underwear has a huge range of styles and functions compared to the male equivalent, right?[l][say storage=emi0304_shi_0141 name=士郎] It makes me think that there's more than just practical reasons for it.\"[lr]",
+      "traduccion": "\"La ropa interior de mujer tiene muchos más diseños y funciones que la de hombre, ¿verdad?[l][say storage=emi0304_shi_0141 name=士郎] Eso me hace pensar que no todo se debe a razones prácticas.\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "3610",
+      "original": "\"Meaning...?\"",
+      "traduccion": "\"¿Qué quieres decir...?\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "3611",
+      "original": "\"In other words...[lr]",
+      "traduccion": "\"En otras palabras...[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "3612",
+      "original": "There might be some personal vanity at play that makes people want to wear something that they like, to be different from others. [l][say storage=emi0304_shi_0152 name=士郎]Pride.\"[lr]",
+      "traduccion": "Quizá haya algo de vanidad en querer llevar algo que te gusta y distinguirte de los demás. [l][say storage=emi0304_shi_0152 name=士郎]Orgullo.\"[lr]"
+    }
+  ]
+}

@@ -1,0 +1,658 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 6321,
+      "columna": "string",
+      "id": "322551",
+      "original": "I've assembled a hand from the cards I have.",
+      "traduccion": "Formé una combinación con las cartas que tengo."
+    },
+    {
+      "linea": 6322,
+      "columna": "string",
+      "id": "322552",
+      "original": "What!?",
+      "traduccion": "¿¡Qué!?"
+    },
+    {
+      "linea": 6323,
+      "columna": "string",
+      "id": "322553",
+      "original": "I have a hand, but I'm not satisfied with the score.\tI can still make a new hand, so I will choose to\tKoi-Koi and continue the game.",
+      "traduccion": "Tengo una combinación, pero no me basta con esos puntos.\tTodavía puedo formar otra, así que haré\tKoi-Koi y seguiré jugando."
+    },
+    {
+      "linea": 6324,
+      "columna": "string",
+      "id": "322554",
+      "original": "Oh...",
+      "traduccion": "Ah..."
+    },
+    {
+      "linea": 6325,
+      "columna": "string",
+      "id": "322555",
+      "original": "Go ahead and present the hands you've created.\tIn Koi-Koi, this is known as \"calling the\tmatch.\"",
+      "traduccion": "Muestra las combinaciones que has formado.\tEn Koi-Koi, esto se llama «declarar\tel cierre»."
+    },
+    {
+      "linea": 6326,
+      "columna": "string",
+      "id": "322556",
+      "original": "It is?",
+      "traduccion": "¿Ah, sí?"
+    },
+    {
+      "linea": 6327,
+      "columna": "string",
+      "id": "322557",
+      "original": "When you have a scoring hand, you can \tchoose to Koi-Koi or call the match.",
+      "traduccion": "Cuando formas una combinación válida, puedes \thacer Koi-Koi o declarar el cierre."
+    },
+    {
+      "linea": 6329,
+      "columna": "string",
+      "id": "322559",
+      "original": "If you think you can create a better hand,\tor you don't have enough points yet, choose\tKoi-Koi to continue playing.",
+      "traduccion": "Si crees que puedes formar una combinación mejor\to todavía no tienes suficientes puntos,\thaz Koi-Koi para seguir jugando."
+    },
+    {
+      "linea": 6331,
+      "columna": "string",
+      "id": "322561",
+      "original": "Call the match when you want\tto finish the game. ",
+      "traduccion": "Declara el cierre cuando quieras\tterminar la ronda. "
+    },
+    {
+      "linea": 6332,
+      "columna": "string",
+      "id": "322562",
+      "original": "Hm, hm.",
+      "traduccion": "Mmm, mmm."
+    },
+    {
+      "linea": 6333,
+      "columna": "string",
+      "id": "322563",
+      "original": "When you call the match, you subtract\tyour hands' score from your opponent's points.",
+      "traduccion": "Al declarar el cierre, restas el valor\tde tus combinaciones de los puntos del rival."
+    },
+    {
+      "linea": 6334,
+      "columna": "string",
+      "id": "322564",
+      "original": "Ooh.",
+      "traduccion": "Oooh."
+    },
+    {
+      "linea": 6335,
+      "columna": "string",
+      "id": "322565",
+      "original": "Whoever wins becomes the next dealer.",
+      "traduccion": "Quien gane reparte en la siguiente ronda."
+    },
+    {
+      "linea": 6336,
+      "columna": "string",
+      "id": "322566",
+      "original": "If neither player has a hand, or\tyou Koi-Koi and run out of cards before\tcalling the match, the round ends in a draw.",
+      "traduccion": "Si ninguno tiene una combinación, o\thaces Koi-Koi y te quedas sin cartas antes de\tdeclarar el cierre, la ronda termina en empate."
+    },
+    {
+      "linea": 6338,
+      "columna": "string",
+      "id": "322568",
+      "original": "In a draw, neither players' scores decrease,\tand the turn order does not change.",
+      "traduccion": "En un empate, ninguno de los jugadores pierde puntos\ty se mantiene el orden de juego."
+    },
+    {
+      "linea": 6339,
+      "columna": "string",
+      "id": "322569",
+      "original": "While this tutorial is only one round, you can\tcontinue playing until the opponent runs out of\tpoints in an actual game.[cpupoint]",
+      "traduccion": "El tutorial solo dura una ronda, pero en una partida\tpuedes seguir jugando hasta que el rival se quede\tsin puntos.[cpupoint]"
+    },
+    {
+      "linea": 6340,
+      "columna": "string",
+      "id": "322570",
+      "original": "That makes sense.",
+      "traduccion": "Tiene sentido."
+    },
+    {
+      "linea": 6341,
+      "columna": "string",
+      "id": "322571",
+      "original": "It may feel difficult to master at first.\tJust try to memorize the cards and hands as you enjoy the game.",
+      "traduccion": "Puede parecer difícil al principio.\tTrata de memorizar las cartas y las combinaciones mientras te diviertes."
+    },
+    {
+      "linea": 6343,
+      "columna": "string",
+      "id": "322573",
+      "original": "I wish you luck in the battles to come.",
+      "traduccion": "Que tengas suerte en los próximos combates."
+    },
+    {
+      "linea": 6344,
+      "columna": "string",
+      "id": "322601",
+      "original": "...Are you ready?\tLet's begin the tutorial.",
+      "traduccion": "...¿Estás lista?\tComencemos el tutorial."
+    },
+    {
+      "linea": 6346,
+      "columna": "string",
+      "id": "322603",
+      "original": "Choose a card from the \tfield cards in the center.",
+      "traduccion": "Elige una carta de entre las que están \ten el centro de la mesa."
+    },
+    {
+      "linea": 6347,
+      "columna": "string",
+      "id": "322604",
+      "original": "Choose.",
+      "traduccion": "Elige."
+    },
+    {
+      "linea": 6348,
+      "columna": "string",
+      "id": "322605",
+      "original": "Whoever picks the earliest month\tbecomes the dealer and goes first.",
+      "traduccion": "Quien saque la carta del mes más temprano\treparte y juega primero."
+    },
+    {
+      "linea": 6349,
+      "columna": "string",
+      "id": "322606",
+      "original": "You're the dealer.\tYou'll deal the cards and organize the field.",
+      "traduccion": "Tú repartes.\tRepartirás las cartas y ordenarás la mesa."
+    },
+    {
+      "linea": 6350,
+      "columna": "string",
+      "id": "322607",
+      "original": "I'm the dealer.\tI'll deal the cards and organize the field.",
+      "traduccion": "Reparto yo.\tRepartiré las cartas y ordenaré la mesa."
+    },
+    {
+      "linea": 6351,
+      "columna": "string",
+      "id": "322608",
+      "original": "The cards have been dealt.[tefuda][bafuda]\tWe'll start with your turn.",
+      "traduccion": "Ya se repartieron las cartas.[tefuda][bafuda]\tEmpiezas tú."
+    },
+    {
+      "linea": 6352,
+      "columna": "string",
+      "id": "322609",
+      "original": "The cards have been dealt.[tefuda][bafuda]\tWe'll start with my turn.",
+      "traduccion": "Ya se repartieron las cartas.[tefuda][bafuda]\tEmpiezo yo."
+    },
+    {
+      "linea": 6353,
+      "columna": "string",
+      "id": "322610",
+      "original": "When there are 3 cards of the same month on the field, we stack them together.",
+      "traduccion": "Cuando hay 3 cartas del mismo mes en la mesa, se agrupan."
+    },
+    {
+      "linea": 6354,
+      "columna": "string",
+      "id": "322611",
+      "original": "You're going to stack them?",
+      "traduccion": "¿Vas a apilarlas?"
+    },
+    {
+      "linea": 6355,
+      "columna": "string",
+      "id": "322612",
+      "original": "If someone plays the same month card,\tthey can take all 3 cards as well.",
+      "traduccion": "Si alguien juega una carta del mismo mes,\ttambién puede llevarse las 3."
+    },
+    {
+      "linea": 6356,
+      "columna": "string",
+      "id": "322613",
+      "original": "They can get up to 4 cards!",
+      "traduccion": "¡Puede conseguir hasta 4 cartas!"
+    },
+    {
+      "linea": 6357,
+      "columna": "string",
+      "id": "322614",
+      "original": "Choose a card from your hand.\t[tefuda]You can choose one from the field, too.[bafuda]",
+      "traduccion": "Elige una carta de tu mano.\t[tefuda]También puedes elegir una de la mesa.[bafuda]"
+    },
+    {
+      "linea": 6358,
+      "columna": "string",
+      "id": "322615",
+      "original": "Okay. But which one?",
+      "traduccion": "De acuerdo. Pero ¿cuál?"
+    },
+    {
+      "linea": 6359,
+      "columna": "string",
+      "id": "322616",
+      "original": "Cards you can take will be\toutlined in pink.",
+      "traduccion": "Las cartas que puedes tomar tienen\tun borde rosa."
+    },
+    {
+      "linea": 6360,
+      "columna": "string",
+      "id": "322617",
+      "original": "Oh, you're right.",
+      "traduccion": "Ah, es verdad."
+    },
+    {
+      "linea": 6361,
+      "columna": "string",
+      "id": "322618",
+      "original": "Cards of the same month will flash\twhen your mouse cursor is over them.",
+      "traduccion": "Las cartas del mismo mes parpadean\tcuando pasas el cursor sobre ellas."
+    },
+    {
+      "linea": 6362,
+      "columna": "string",
+      "id": "322619",
+      "original": "Even when there are no cards of the same month in your hand and the field,\tyou must still discard one card.",
+      "traduccion": "Aunque ninguna carta de tu mano coincida en mes con las de la mesa,\ttienes que descartar una."
+    },
+    {
+      "linea": 6363,
+      "columna": "string",
+      "id": "322620",
+      "original": "Aw. Which one?",
+      "traduccion": "Ay. ¿Cuál?"
+    },
+    {
+      "linea": 6364,
+      "columna": "string",
+      "id": "322621",
+      "original": "For now, just discard\ta Kasu card.",
+      "traduccion": "Por ahora, simplemente descarta\tuna carta Kasu."
+    },
+    {
+      "linea": 6365,
+      "columna": "string",
+      "id": "322622",
+      "original": "The lowest value card?",
+      "traduccion": "¿La que vale menos?"
+    },
+    {
+      "linea": 6366,
+      "columna": "string",
+      "id": "322623",
+      "original": "Once you have a better grasp of cards and hands,\tyou'll know which cards to keep.",
+      "traduccion": "Cuando conozcas mejor las cartas y las combinaciones,\tsabrás cuáles conviene guardar."
+    },
+    {
+      "linea": 6367,
+      "columna": "string",
+      "id": "322624",
+      "original": "Did you notice?\tThere's a card of the same month on the field.",
+      "traduccion": "¿Lo notaste?\tHay una carta del mismo mes en la mesa."
+    },
+    {
+      "linea": 6368,
+      "columna": "string",
+      "id": "322625",
+      "original": "I see it.",
+      "traduccion": "Ya la vi."
+    },
+    {
+      "linea": 6369,
+      "columna": "string",
+      "id": "322626",
+      "original": "There are 2 cards of the same month on the field.\tChoose one.[bafuda]",
+      "traduccion": "Hay 2 cartas del mismo mes en la mesa.\tElige una.[bafuda]"
+    },
+    {
+      "linea": 6371,
+      "columna": "string",
+      "id": "322628",
+      "original": "This card is yours.\tMove it to your hand.",
+      "traduccion": "Esta carta es tuya.\tLlévala a tu mano."
+    },
+    {
+      "linea": 6372,
+      "columna": "string",
+      "id": "322629",
+      "original": "Grab it.",
+      "traduccion": "Tómala."
+    },
+    {
+      "linea": 6373,
+      "columna": "string",
+      "id": "322630",
+      "original": "There are no cards of the same month on the field,\tso your hand card stays on the field.",
+      "traduccion": "No hay cartas del mismo mes en la mesa,\tasí que la carta que jugaste se queda ahí."
+    },
+    {
+      "linea": 6374,
+      "columna": "string",
+      "id": "322631",
+      "original": "Can't grab it...",
+      "traduccion": "No puedo tomarla..."
+    },
+    {
+      "linea": 6375,
+      "columna": "string",
+      "id": "322632",
+      "original": "2 cards in your hand match the month\tof the field card you selected.\tChoose one.[tefuda]",
+      "traduccion": "2 cartas de tu mano coinciden en mes\tcon la carta que elegiste de la mesa.\tElige una.[tefuda]"
+    },
+    {
+      "linea": 6376,
+      "columna": "string",
+      "id": "322633",
+      "original": "Choose.",
+      "traduccion": "Elige."
+    },
+    {
+      "linea": 6377,
+      "columna": "string",
+      "id": "322634",
+      "original": "Next, draw a card from the deck.[yamafuda]\tThis card must be played on the field.",
+      "traduccion": "Ahora roba una carta del mazo.[yamafuda]\tDebes jugarla en la mesa."
+    },
+    {
+      "linea": 6378,
+      "columna": "string",
+      "id": "322635",
+      "original": "A card on the field matches the month of the card you drew.",
+      "traduccion": "Hay una carta en la mesa que coincide en mes con la que robaste."
+    },
+    {
+      "linea": 6379,
+      "columna": "string",
+      "id": "322636",
+      "original": "2 cards have the same month.\tChoose one.",
+      "traduccion": "Hay 2 cartas del mismo mes.\tElige una."
+    },
+    {
+      "linea": 6380,
+      "columna": "string",
+      "id": "322637",
+      "original": "Choose.",
+      "traduccion": "Elige."
+    },
+    {
+      "linea": 6381,
+      "columna": "string",
+      "id": "322638",
+      "original": "This card is yours.",
+      "traduccion": "Esta carta es tuya."
+    },
+    {
+      "linea": 6383,
+      "columna": "string",
+      "id": "322640",
+      "original": "If there are no cards of the same month on the field, the card is discarded.",
+      "traduccion": "Si no hay cartas del mismo mes en la mesa, se descarta la carta."
+    },
+    {
+      "linea": 6384,
+      "columna": "string",
+      "id": "322641",
+      "original": "Can't take it...",
+      "traduccion": "No puedo llevármela..."
+    },
+    {
+      "linea": 6385,
+      "columna": "string",
+      "id": "322642",
+      "original": "Is that all understood?\tSo far, this has been your turn.",
+      "traduccion": "¿Quedó claro todo?\tHasta ahora fue tu turno."
+    },
+    {
+      "linea": 6387,
+      "columna": "string",
+      "id": "322644",
+      "original": "If you forget the card types or hands,\tpress the View Hands or View Cards button\tat the left to check.",
+      "traduccion": "Si olvidas los tipos de cartas o las combinaciones,\tpulsa Ver combinaciones o Ver cartas\ta la izquierda para consultarlos."
+    },
+    {
+      "linea": 6388,
+      "columna": "string",
+      "id": "322645",
+      "original": "Roger.",
+      "traduccion": "Entendido."
+    },
+    {
+      "linea": 6389,
+      "columna": "string",
+      "id": "322646",
+      "original": "You need one more card to create a hand.",
+      "traduccion": "Te falta una carta para formar una combinación."
+    },
+    {
+      "linea": 6390,
+      "columna": "string",
+      "id": "322647",
+      "original": "I need one more card to create a hand.",
+      "traduccion": "Me falta una carta para formar una combinación."
+    },
+    {
+      "linea": 6391,
+      "columna": "string",
+      "id": "322648",
+      "original": "The hand icon is showing.",
+      "traduccion": "Se ve el icono de la combinación."
+    },
+    {
+      "linea": 6392,
+      "columna": "string",
+      "id": "322649",
+      "original": "Right click the hand icon below\tthe card you took to see which\tcard you still need.",
+      "traduccion": "Haz clic derecho en el icono que hay bajo\tla carta que recogiste para ver qué\tcarta te falta."
+    },
+    {
+      "linea": 6393,
+      "columna": "string",
+      "id": "322650",
+      "original": "Thanks for the advice.",
+      "traduccion": "Gracias por el consejo."
+    },
+    {
+      "linea": 6394,
+      "columna": "string",
+      "id": "322651",
+      "original": "I have created a hand with the cards in my possession.",
+      "traduccion": "Formé una combinación con las cartas que tengo."
+    },
+    {
+      "linea": 6395,
+      "columna": "string",
+      "id": "322652",
+      "original": "What!?",
+      "traduccion": "¿¡Qué!?"
+    },
+    {
+      "linea": 6396,
+      "columna": "string",
+      "id": "322653",
+      "original": "But I don't have enough points.\tI can build a better hand.\tSo I'll Koi-Koi and continue the game.",
+      "traduccion": "Pero no tengo suficientes puntos.\tPuedo formar una combinación mejor.\tAsí que haré Koi-Koi y seguiré jugando."
+    },
+    {
+      "linea": 6397,
+      "columna": "string",
+      "id": "322654",
+      "original": "Oh...",
+      "traduccion": "Ah..."
+    },
+    {
+      "linea": 6398,
+      "columna": "string",
+      "id": "322655",
+      "original": "I have a hand, so I'll score it.\tIn Koi-Koi, this is known as\t\"calling the match.\"",
+      "traduccion": "Ya tengo una combinación, así que voy a puntuarla.\tEn Koi-Koi, esto se llama\t«declarar el cierre»."
+    },
+    {
+      "linea": 6399,
+      "columna": "string",
+      "id": "322656",
+      "original": "It is?",
+      "traduccion": "¿Ah, sí?"
+    },
+    {
+      "linea": 6400,
+      "columna": "string",
+      "id": "322657",
+      "original": "When you've created a hand,\tyou can Koi-Koi or call the match.",
+      "traduccion": "Cuando formas una combinación,\tpuedes hacer Koi-Koi o declarar el cierre."
+    },
+    {
+      "linea": 6402,
+      "columna": "string",
+      "id": "322659",
+      "original": "Choose Koi-Koi to continue the game\twhen you want to create a different hand\tor want more points.",
+      "traduccion": "Elige Koi-Koi para seguir jugando\tcuando quieras formar otra combinación\to conseguir más puntos."
+    },
+    {
+      "linea": 6404,
+      "columna": "string",
+      "id": "322661",
+      "original": "Call the match to settle the score.\tIn Koi-Koi, submitting your hands\tis known as \"calling the match.\"",
+      "traduccion": "Declara el cierre para ajustar la puntuación.\tEn Koi-Koi, presentar tus combinaciones\tse llama «declarar el cierre»."
+    },
+    {
+      "linea": 6405,
+      "columna": "string",
+      "id": "322662",
+      "original": "Hm, hm.",
+      "traduccion": "Mmm, mmm."
+    },
+    {
+      "linea": 6406,
+      "columna": "string",
+      "id": "322663",
+      "original": "If you call the match, the value of your hands\twill be deducted from the opponent's points.",
+      "traduccion": "Si declaras el cierre, el valor de tus combinaciones\tse descontará de los puntos del rival."
+    },
+    {
+      "linea": 6407,
+      "columna": "string",
+      "id": "322664",
+      "original": "Ooh.",
+      "traduccion": "Oooh."
+    },
+    {
+      "linea": 6408,
+      "columna": "string",
+      "id": "322665",
+      "original": "Whoever wins becomes the dealer next round.",
+      "traduccion": "Quien gane reparte en la siguiente ronda."
+    },
+    {
+      "linea": 6409,
+      "columna": "string",
+      "id": "322666",
+      "original": "If neither player can create a hand,\teven after choosing to Koi-Koi,\tthe game is a draw after players run out of hand cards.",
+      "traduccion": "Si ninguno puede formar una combinación,\taunque haya elegido Koi-Koi,\tla ronda acaba en empate al quedarse sin cartas."
+    },
+    {
+      "linea": 6411,
+      "columna": "string",
+      "id": "322668",
+      "original": "In a draw, neither player loses points,\tand the dealer does not change.",
+      "traduccion": "En un empate, ninguno pierde puntos\ty sigue repartiendo la misma persona."
+    },
+    {
+      "linea": 6412,
+      "columna": "string",
+      "id": "322669",
+      "original": "This tutorial is only one round,\tbut in actual play, you can continue\tuntil your opponent runs out of points. [cpupoint]",
+      "traduccion": "Este tutorial solo dura una ronda,\tpero en una partida normal puedes seguir\thasta que el rival se quede sin puntos. [cpupoint]"
+    },
+    {
+      "linea": 6413,
+      "columna": "string",
+      "id": "322670",
+      "original": "That makes sense.",
+      "traduccion": "Tiene sentido."
+    },
+    {
+      "linea": 6414,
+      "columna": "string",
+      "id": "322671",
+      "original": "It might be difficult at first. Just try to memorize\tthe cards and hands as you enjoy the game.",
+      "traduccion": "Quizá sea difícil al principio. Trata de memorizar\tlas cartas y las combinaciones mientras te diviertes."
+    },
+    {
+      "linea": 6416,
+      "columna": "string",
+      "id": "323001",
+      "original": "Begin Round [round]",
+      "traduccion": "Comenzar ronda [round]"
+    },
+    {
+      "linea": 6417,
+      "columna": "string",
+      "id": "323002",
+      "original": "Skip this match?",
+      "traduccion": "¿Saltar esta partida?"
+    },
+    {
+      "linea": 6418,
+      "columna": "string",
+      "id": "323003",
+      "original": "Use a Command Spell to skip this match?",
+      "traduccion": "¿Usar un Command Spell para saltar esta partida?"
+    },
+    {
+      "linea": 6419,
+      "columna": "string",
+      "id": "323004",
+      "original": "Skip [ks]?",
+      "traduccion": "¿Saltar [ks]?"
+    },
+    {
+      "linea": 6420,
+      "columna": "string",
+      "id": "323005",
+      "original": "A game is in progress. Return to title?",
+      "traduccion": "Hay una partida en curso. ¿Volver a la pantalla de título?"
+    },
+    {
+      "linea": 6421,
+      "columna": "string",
+      "id": "323006",
+      "original": "[desc]\t[MP cost / current MP: [mp]]",
+      "traduccion": "[desc]\t[Costo de MP / MP actuales: [mp]]"
+    },
+    {
+      "linea": 6422,
+      "columna": "string",
+      "id": "323007",
+      "original": "Are you sure you want to skip this scene?",
+      "traduccion": "¿Seguro que quieres saltar esta escena?"
+    },
+    {
+      "linea": 6423,
+      "columna": "string",
+      "id": "323008",
+      "original": "The game is a draw.",
+      "traduccion": "La partida termina en empate."
+    },
+    {
+      "linea": 6424,
+      "columna": "string",
+      "id": "323009",
+      "original": "Resume from where you left off?",
+      "traduccion": "¿Continuar desde donde lo dejaste?"
+    },
+    {
+      "linea": 6425,
+      "columna": "string",
+      "id": "323010",
+      "original": "Game data from the previous run will be lost.\tProceed?",
+      "traduccion": "Se perderán los datos de la partida anterior.\t¿Continuar?"
+    }
+  ]
+}

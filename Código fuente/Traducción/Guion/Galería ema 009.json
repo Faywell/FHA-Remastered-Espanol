@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "7fcdb6d8e37b7ee7ca04cf2e41cc8d594f8b3f5cdf85a015ff161261561ad509",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1dd0uerh60039jusedg7ujqcj4.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41430",
+      "original": "\"Now, Caster.[br]The character artist said, 'she has a lot of expressions and it was rough working on her...'\"",
+      "traduccion": "\"Ahora, Caster.[br]El ilustrador de personajes dijo: «Tiene muchas expresiones. Fue difícil trabajar en ella...»\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41431",
+      "original": "\"...That's true.[br]There's a huge gap between the way she is now and the way she was in FSN.\"",
+      "traduccion": "\"...Es verdad.[br]Hay una diferencia enorme entre cómo es ahora y cómo era en FSN.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41432",
+      "original": "\"Relatively speaking...[br][cacheimage storage=アーチャー神主01d(中)b,凛巫女服01i(中)][wvl][chgfg time=300 storage=アーチャー神主01d(中)b,凛巫女服01i(中)][shock vmax=20 time=500 count=15] she's a tsunderererererererererepiki, now.\"",
+      "traduccion": "\"En comparación...[br][cacheimage storage=アーチャー神主01d(中)b,凛巫女服01i(中)][wvl][chgfg time=300 storage=アーチャー神主01d(中)b,凛巫女服01i(中)][shock vmax=20 time=500 count=15] ahora es una tsunderererererererererepiki.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41433",
+      "original": "\"Piki? As in angry?\"",
+      "traduccion": "\"¿Piki? ¿Como de enojada?\""
+    }
+  ]
+}

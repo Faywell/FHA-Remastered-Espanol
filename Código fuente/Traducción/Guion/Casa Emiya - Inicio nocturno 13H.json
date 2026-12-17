@@ -1,0 +1,448 @@
+{
+  "sha256_origen": "4c0f337d94bde534063edb0b7ad325706fc3a4b672065e6de327af11adb9ae17",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1f83rg6bf2p5la0h6uf8bmrt0r.epk",
+  "entradas": [
+    {
+      "linea": 440,
+      "columna": "text",
+      "id": "30502",
+      "original": "At a glance, the husks fill the entire central park.[lr]",
+      "traduccion": "A simple vista, los cascarones llenan todo el parque central.[lr]"
+    },
+    {
+      "linea": 441,
+      "columna": "text",
+      "id": "30503",
+      "original": "This wasteland was once the final battleground of the Holy Grail War ten years ago, and it's turning into a hellscape once more.",
+      "traduccion": "Este páramo fue el último campo de batalla de la Holy Grail War de hace diez años y ahora vuelve a convertirse en un infierno."
+    },
+    {
+      "linea": 442,
+      "columna": "text",
+      "id": "30504",
+      "original": "\"Hmm. Where there's one rat, there's bound to be a nest, as they say... That counterfeiter and his Master have done a good job, but you're just not a good match for them.[lr]",
+      "traduccion": "\"Mmm. Donde hay una rata, de seguro hay un nido, como dicen... Ese falsificador y su Master han hecho un buen trabajo, pero ustedes no son un rival adecuado para ellos.[lr]"
+    },
+    {
+      "linea": 443,
+      "columna": "text",
+      "id": "30505",
+      "original": "Honestly, you're more like a disease than an army.[lr]",
+      "traduccion": "La verdad es que se parecen más a una enfermedad que a un ejército.[lr]"
+    },
+    {
+      "linea": 444,
+      "columna": "text",
+      "id": "30506",
+      "original": "The way you multiply endlessly as long as one of you still remains...that's what I hate the most.\"",
+      "traduccion": "Que se multipliquen sin fin mientras quede siquiera uno de ustedes... Eso es lo que más detesto.\""
+    },
+    {
+      "linea": 445,
+      "columna": "text",
+      "id": "30507",
+      "original": "The corpses form a mountain that threatens to crash down on the boy.[lr]",
+      "traduccion": "Los cadáveres forman una montaña que amenaza con desplomarse sobre el chico.[lr]"
+    },
+    {
+      "linea": 446,
+      "columna": "text",
+      "id": "30508",
+      "original": "He's finished if they swallow him.[lr]",
+      "traduccion": "Si lo engullen, está acabado.[lr]"
+    },
+    {
+      "linea": 447,
+      "columna": "text",
+      "id": "30509",
+      "original": "This unknown creature is just an obstacle.[lr]",
+      "traduccion": "Esta criatura desconocida es solo un obstáculo.[lr]"
+    },
+    {
+      "linea": 448,
+      "columna": "text",
+      "id": "30510",
+      "original": "The fact remains that one will be conquered by the other.",
+      "traduccion": "El hecho es que uno de los dos conquistará al otro."
+    },
+    {
+      "linea": 449,
+      "columna": "text",
+      "id": "30511",
+      "original": "But wasn't their goal to conquer the tower?[lr]",
+      "traduccion": "¿Pero su objetivo no era conquistar la torre?[lr]"
+    },
+    {
+      "linea": 450,
+      "columna": "text",
+      "id": "30512",
+      "original": "Shinto isn't like Miyama.[lr]",
+      "traduccion": "Shinto es distinto de Miyama.[lr]"
+    },
+    {
+      "linea": 451,
+      "columna": "text",
+      "id": "30513",
+      "original": "Over a thousand husks have reached Shinto, but that's only a small fraction of them.[lr]",
+      "traduccion": "Más de mil cascarones han llegado a Shinto, pero son solo una pequeña parte.[lr]"
+    },
+    {
+      "linea": 452,
+      "columna": "text",
+      "id": "30514",
+      "original": "They should be trying to reach the tower, so why...?",
+      "traduccion": "Deberían intentar llegar a la torre, entonces ¿por qué...?"
+    },
+    {
+      "linea": 453,
+      "columna": "text",
+      "id": "30515",
+      "original": "\"You don't even know what you're doing here?[lr]",
+      "traduccion": "\"¿Ni siquiera saben qué están haciendo aquí?[lr]"
+    },
+    {
+      "linea": 454,
+      "columna": "text",
+      "id": "30516",
+      "original": "That sounds like how an insect would think. Honestly, incense to call back the dead sure worked well on you lot. It's wasted on you, but tonight's an open party, so there's no need for niceties.[lr]",
+      "traduccion": "Así pensaría un insecto. La verdad es que el incienso para llamar a los muertos funcionó muy bien con ustedes. Es un desperdicio, pero la fiesta de esta noche está abierta a todos. No hacen falta las cortesías.[lr]"
+    },
+    {
+      "linea": 455,
+      "columna": "text",
+      "id": "30517",
+      "original": "...Yes. [l][say storage=eming13_gil_0053 name=ギル]If you're going to sing of hell, then...\"",
+      "traduccion": "...Sí. [l][say storage=eming13_gil_0053 name=ギル]Si van a cantar al infierno, entonces...\""
+    },
+    {
+      "linea": 456,
+      "columna": "text",
+      "id": "30518",
+      "original": "The boy's cheeks twist into a wicked smile.[lr]",
+      "traduccion": "Las mejillas del chico se tuercen en una sonrisa perversa.[lr]"
+    },
+    {
+      "linea": 457,
+      "columna": "text",
+      "id": "30519",
+      "original": "Glee and scorn.[lr]",
+      "traduccion": "Regocijo y desprecio.[lr]"
+    },
+    {
+      "linea": 458,
+      "columna": "text",
+      "id": "30520",
+      "original": "A mountain of corpses towers over his head.[lr]",
+      "traduccion": "Una montaña de cadáveres se alza sobre su cabeza.[lr]"
+    },
+    {
+      "linea": 459,
+      "columna": "text",
+      "id": "30521",
+      "original": "He has decreed his judgment.",
+      "traduccion": "Ya ha dictado sentencia."
+    },
+    {
+      "linea": 460,
+      "columna": "text",
+      "id": "30522",
+      "original": "The invaders descend upon the boy to tear him apart, falling like an endless rain of buckshot.[lr]",
+      "traduccion": "Los invasores se abalanzan sobre el muchacho para despedazarlo. Caen como una lluvia interminable de perdigones.[lr]"
+    },
+    {
+      "linea": 461,
+      "columna": "text",
+      "id": "30523",
+      "original": "\"A fine beginning to this play. [cacheimage storage=fd37_h1000][wvl canskip=0 time=800][clfg][fg left=0 index=1000 top=-400 storage=fd37_h1000][stopquake][movefg textoff=0 page=back opacity=255 left=0 top=0 time=12000 accel=0 storage=fd37_h1000][noise page=back monocro=0 type=ltDodge opacity=60][noise_back][transex textoff=0 time=400]Struggle to the death as you sing, worthless spite!\"[lr]",
+      "traduccion": "\"Un buen comienzo para esta obra. [cacheimage storage=fd37_h1000][wvl canskip=0 time=800][clfg][fg left=0 index=1000 top=-400 storage=fd37_h1000][stopquake][movefg textoff=0 page=back opacity=255 left=0 top=0 time=12000 accel=0 storage=fd37_h1000][noise page=back monocro=0 type=ltDodge opacity=60][noise_back][transex textoff=0 time=400]¡Luchen hasta la muerte mientras cantan, rencor inútil!\"[lr]"
+    },
+    {
+      "linea": 462,
+      "columna": "text",
+      "id": "30524",
+      "original": "The golden annihilator descends![lr]",
+      "traduccion": "¡Desciende el aniquilador dorado![lr]"
+    },
+    {
+      "linea": 463,
+      "columna": "text",
+      "id": "30525",
+      "original": "He becomes a tempest to overwhelm the dark invaders and root out all sin!",
+      "traduccion": "¡Se convierte en una tempestad que arrasa a los oscuros invasores y arranca todo pecado de raíz!"
+    },
+    {
+      "linea": 464,
+      "columna": "text",
+      "id": "30526",
+      "original": "Nature[line len=2]violence[line len=2]swirls and gathers before the king, denying life[line len=2]no, forbidding existence itself.[lr]",
+      "traduccion": "La naturaleza[line len=2]la violencia[line len=2]se arremolina y se concentra frente al rey. Niega la vida[line len=2]no, prohíbe la existencia misma.[lr]"
+    },
+    {
+      "linea": 465,
+      "columna": "text",
+      "id": "30527",
+      "original": "Overwhelming [font italic=true]truth[font italic=false] rages among the husks who sing of hell.",
+      "traduccion": "Una [font italic=true]verdad[font italic=false] abrumadora se desata entre los cascarones que cantan al infierno."
+    },
+    {
+      "linea": 466,
+      "columna": "text",
+      "id": "30528",
+      "original": "\"...It's time, Ea.[lr]",
+      "traduccion": "\"...Es la hora, Ea.[lr]"
+    },
+    {
+      "linea": 467,
+      "columna": "text",
+      "id": "30529",
+      "original": "This may displease you, but consider it the duty of a trailblazer. [l][say storage=eming13_gl2_0012 name=大ギル][dash textoff=0 mx=0 opacity=255 layer=base irot=-0.0 cx=2 imag=2 time=300 cy=296 mag=2 my=0 storage=fd37b(火の粉あり) rot=-0.0 accel=0][wdash canskip=0]As one who knows Truth, let me teach you something about it!\"",
+      "traduccion": "Quizá esto te desagrade, pero considéralo un deber de quien abre el camino. [l][say storage=eming13_gl2_0012 name=大ギル][dash textoff=0 mx=0 opacity=255 layer=base irot=-0.0 cx=2 imag=2 time=300 cy=296 mag=2 my=0 storage=fd37b(火の粉あり) rot=-0.0 accel=0][wdash canskip=0]¡Permíteme enseñarles algo sobre la Verdad, ya que la conozco!\""
+    },
+    {
+      "linea": 468,
+      "columna": "text",
+      "id": "30530",
+      "original": "The Sword of Rupture creaks in response to its master's call.[lr]",
+      "traduccion": "La Sword of Rupture cruje en respuesta a la llamada de su dueño.[lr]"
+    },
+    {
+      "linea": 469,
+      "columna": "text",
+      "id": "30531",
+      "original": "This is the origin of all lands of death[line len=2]the source of the memories of life.[lr]",
+      "traduccion": "Este es el origen de todas las tierras de muerte[line len=2]la fuente de los recuerdos de la vida.[lr]"
+    },
+    {
+      "linea": 470,
+      "columna": "text",
+      "id": "30532",
+      "original": "If they sing of hell, then it creates hell.[lr]",
+      "traduccion": "Si ellos cantan al infierno, entonces crea el infierno.[lr]"
+    },
+    {
+      "linea": 471,
+      "columna": "text",
+      "id": "30533",
+      "original": "Before Heaven and Earth were created, this land was lava and gas. It was a hell of jumbled, extreme heat and cold.[lr]",
+      "traduccion": "Antes de la creación del Cielo y la Tierra, este lugar era lava y gas. Un infierno en que se mezclaban el calor y el frío extremos.[lr]"
+    },
+    {
+      "linea": 472,
+      "columna": "text",
+      "id": "30534",
+      "original": "Even if there are no memories that recount that intense time, it is engraved into our invisible genes.[lr]",
+      "traduccion": "Aunque no queden recuerdos que relaten aquella época violenta, está grabada en nuestros genes invisibles.[lr]"
+    },
+    {
+      "linea": 473,
+      "columna": "text",
+      "id": "30535",
+      "original": "...That's right.[lr]",
+      "traduccion": "...Así es.[lr]"
+    },
+    {
+      "linea": 474,
+      "columna": "text",
+      "id": "30536",
+      "original": "Hell is but the original shape of the primeval epoch when this serene planet was utterly inhospitable!",
+      "traduccion": "¡El infierno es la forma que tuvo en sus orígenes este planeta sereno, cuando era absolutamente inhóspito!"
+    },
+    {
+      "linea": 475,
+      "columna": "text",
+      "id": "30537",
+      "original": "\"I will open the way to the underworld. Sing as you please, lost ghosts.[lr]",
+      "traduccion": "\"Abriré el camino al inframundo. Canten cuanto quieran, espectros perdidos.[lr]"
+    },
+    {
+      "linea": 476,
+      "columna": "text",
+      "id": "30538",
+      "original": "Why, you won't be bored. I only show such whims once in a lifetime. [wvl canskip=false time=1000]I'll spare no expense. Wager your lives and try to survive until the dawn...!\"",
+      "traduccion": "No se aburrirán. Solo me permito un capricho así una vez en la vida. [wvl canskip=false time=1000]No escatimaré en gastos. Apuesten sus vidas e intenten sobrevivir hasta el amanecer... ¡Vamos!\""
+    },
+    {
+      "linea": 477,
+      "columna": "text",
+      "id": "30539",
+      "original": "The center of the cyclone is no eye of the storm. It is unmistakably an infernal pit.[lr]",
+      "traduccion": "En el centro del ciclón no hay calma alguna. Es, sin duda, un abismo infernal.[lr]"
+    },
+    {
+      "linea": 478,
+      "columna": "text",
+      "id": "30540",
+      "original": "The husks who set foot in this realm plunge into the nothingness from which they came.",
+      "traduccion": "Los cascarones que pisan ese reino se precipitan a la nada de la que vinieron."
+    },
+    {
+      "linea": 479,
+      "columna": "text",
+      "id": "30541",
+      "original": "The likes of Pandemonium could never endure the Truth that the King of Heroes holds high.[lr]",
+      "traduccion": "Nada como el Pandemonium podría soportar la Verdad que el Rey de los Héroes sostiene en alto.[lr]"
+    },
+    {
+      "linea": 480,
+      "columna": "text",
+      "id": "30542",
+      "original": "The army of husks assembled in Shinto perishes.[lr]",
+      "traduccion": "El ejército de cascarones reunido en Shinto perece.[lr]"
+    },
+    {
+      "linea": 481,
+      "columna": "text",
+      "id": "30543",
+      "original": "It can hardly be called a battle. It was literally nature's divine retribution.",
+      "traduccion": "Difícilmente podría llamarse una batalla. Fue, literalmente, el castigo divino de la naturaleza."
+    },
+    {
+      "linea": 482,
+      "columna": "text",
+      "id": "30544",
+      "original": "The thunder doesn't stop, and the storm continues to open the path to the underworld.[lr]",
+      "traduccion": "Los truenos no cesan y la tormenta sigue abriendo el camino al inframundo.[lr]"
+    },
+    {
+      "linea": 483,
+      "columna": "text",
+      "id": "30545",
+      "original": "An army landed in Shinto, and was annihilated by a one-man army.",
+      "traduccion": "Un ejército desembarcó en Shinto y otro, de un solo hombre, lo aniquiló."
+    },
+    {
+      "linea": 484,
+      "columna": "text",
+      "id": "30546",
+      "original": "Tragically, this Servant has no intention of destroying them.[lr]",
+      "traduccion": "Por desgracia, este Servant no se propone destruirlos a todos.[lr]"
+    },
+    {
+      "linea": 485,
+      "columna": "text",
+      "id": "30547",
+      "original": "He will strike down any enemy that opposes him, but he has no interest in the creatures heading for the tower.[lr]",
+      "traduccion": "Abatirá a cualquier enemigo que se le oponga, pero no le interesan las criaturas que se dirigen a la torre.[lr]"
+    },
+    {
+      "linea": 486,
+      "columna": "text",
+      "id": "30548",
+      "original": "The lone Servant doesn't care about defending the tower. He just wants to kill the pests who annoy him.[lr]",
+      "traduccion": "Al Servant solitario no le importa defender la torre. Solo quiere matar a las plagas que lo molestan.[lr]"
+    },
+    {
+      "linea": 487,
+      "columna": "text",
+      "id": "30549",
+      "original": "He is indifferent to the husks heading for the city center, who somehow survived the storm by a one-in-a-million chance.",
+      "traduccion": "Le dan igual los cascarones que van al centro de la ciudad y que, contra una probabilidad de una en un millón, sobrevivieron a la tormenta."
+    },
+    {
+      "linea": 488,
+      "columna": "text",
+      "id": "30550",
+      "original": "...And the lucky enemies are indeed infinite.[lr]",
+      "traduccion": "...Y los enemigos afortunados son, en efecto, infinitos.[lr]"
+    },
+    {
+      "linea": 489,
+      "columna": "text",
+      "id": "30551",
+      "original": "If even one reaches the tower, then their greatest weapon is that he allows them to exist.",
+      "traduccion": "Si uno solo llega a la torre, su mejor arma habrá sido que él les permitiera existir."
+    },
+    {
+      "linea": 490,
+      "columna": "text",
+      "id": "30552",
+      "original": "   Thus, the interlude ends.[lr]",
+      "traduccion": "   Así termina el interludio.[lr]"
+    },
+    {
+      "linea": 491,
+      "columna": "text",
+      "id": "30553",
+      "original": "The army of husks failed to dominate with their overwhelming numbers, but they still accomplished their goal of reaching the ladder to the moon.[lr]",
+      "traduccion": "El ejército de cascarones no consiguió dominar con su superioridad numérica, pero sí logró llegar a la escalera que lleva a la luna.[lr]"
+    },
+    {
+      "linea": 492,
+      "columna": "text",
+      "id": "30554",
+      "original": "One more move.[lr]",
+      "traduccion": "Un movimiento más.[lr]"
+    },
+    {
+      "linea": 493,
+      "columna": "text",
+      "id": "30555",
+      "original": "They just need to lay hands on the outer wall of the tower, then climb it to complete this ending.",
+      "traduccion": "Solo tienen que poner las manos en el muro exterior de la torre y trepar por él para completar este final."
+    },
+    {
+      "linea": 494,
+      "columna": "text",
+      "id": "30556",
+      "original": "\"HuRRY, huRRy, HurrY, hUrry...!\"[rf][lr]",
+      "traduccion": "\"¡dE pRIsa, de PRiSA, De priSA, dE PRIsa...!\"[rf][lr]"
+    },
+    {
+      "linea": 495,
+      "columna": "text",
+      "id": "30557",
+      "original": "Racing through the night, the tower comes into view, and their joy begins to color their resentment.[lr]",
+      "traduccion": "Corren en la noche. La torre aparece ante sus ojos y su alegría empieza a teñir su resentimiento.[lr]"
+    },
+    {
+      "linea": 496,
+      "columna": "text",
+      "id": "30558",
+      "original": "It is the joy of knowing you've won.[lr]",
+      "traduccion": "Es la alegría de saberse victoriosos.[lr]"
+    },
+    {
+      "linea": 497,
+      "columna": "text",
+      "id": "30559",
+      "original": "The relief of knowing you've survived.[lr]",
+      "traduccion": "El alivio de saberse a salvo.[lr]"
+    },
+    {
+      "linea": 498,
+      "columna": "text",
+      "id": "30560",
+      "original": "They don't care how far the traitor has gone.[lr]",
+      "traduccion": "No les importa qué tan lejos haya llegado el traidor.[lr]"
+    },
+    {
+      "linea": 499,
+      "columna": "text",
+      "id": "30561",
+      "original": "Once they arrive, they'll climb the stairs and welcome a new husk. A new self.",
+      "traduccion": "En cuanto lleguen, subirán la escalera y darán la bienvenida a un nuevo cascarón. A un nuevo yo."
+    },
+    {
+      "linea": 501,
+      "columna": "text",
+      "id": "30563",
+      "original": "However...[lr]",
+      "traduccion": "Sin embargo...[lr]"
+    },
+    {
+      "linea": 502,
+      "columna": "text",
+      "id": "30564",
+      "original": "After several thousand of them have broken through the obstacles, they start to feel that something is off.[lr]",
+      "traduccion": "Después de que varios miles superen los obstáculos, empiezan a sentir que algo no va bien.[lr]"
+    },
+    {
+      "linea": 503,
+      "columna": "text",
+      "id": "30565",
+      "original": "They have already arrived.[lr]",
+      "traduccion": "Ya han llegado.[lr]"
+    }
+  ]
+}

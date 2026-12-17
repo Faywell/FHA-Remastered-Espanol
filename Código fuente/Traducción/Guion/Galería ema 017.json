@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "270446869e1e4bb88df88be34f63cdfd97cd4b2b88203361228ffccce9794e09",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5bf69hnnhqv8gj52coarhj7pro.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41505",
+      "original": "\"Kaede Makidera. The character artist has a blunt comment about her: [cacheimage storage=アーチャー神主01a(中)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01a(中)]'In a way, she's a heroine.'\"",
+      "traduccion": "\"Kaede Makidera. El ilustrador de personajes dice sin rodeos: [cacheimage storage=アーチャー神主01a(中)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01a(中)]«En cierto modo, es una heroína».\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41506",
+      "original": "\"Yep.[br]You could say that the animator was so hooked on her, it wouldn't be an exaggeration to say that [font italic=true]Hollow Ataraxia[font italic=false] was made entirely of Kaede Makidera.\"",
+      "traduccion": "\"Sí.[br]Al animador le gustaba tanto que no sería exagerado decir que todo [font italic=true]Hollow Ataraxia[font italic=false] está hecho de Kaede Makidera.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41507",
+      "original": "\"We even had to temporarily ban them from working on any more Makidera.[br]The Chronicles of the Great Dancing Makidera.\"",
+      "traduccion": "\"Hasta tuvimos que prohibirle durante un tiempo que volviera a trabajar en Makidera.[br]Las crónicas de la gran Makidera bailarina.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41508",
+      "original": "\"Still, isn't this a little too awful for a 100-yen ema?\"",
+      "traduccion": "\"Aun así, ¿no es un poco terrible para una ema de 100 yenes?\""
+    }
+  ]
+}

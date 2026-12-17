@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4339,
+      "columna": "string",
+      "id": "322197",
+      "original": "Uh. What?",
+      "traduccion": "Eh. ¿Qué?"
+    },
+    {
+      "linea": 4340,
+      "columna": "string",
+      "id": "322198",
+      "original": "I screwed up!",
+      "traduccion": "¡Metí la pata!"
+    },
+    {
+      "linea": 4341,
+      "columna": "string",
+      "id": "322199",
+      "original": "You're wide open!",
+      "traduccion": "¡Te descuidaste!"
+    },
+    {
+      "linea": 4342,
+      "columna": "string",
+      "id": "322200",
+      "original": "It's not over yet! Don't underestimate me!",
+      "traduccion": "¡Todavía no se acaba! ¡No me subestimes!"
+    },
+    {
+      "linea": 4343,
+      "columna": "string",
+      "id": "322201",
+      "original": "Here goes! Fujimura-style secret technique, PROTON SLASH!",
+      "traduccion": "¡Allá voy! ¡Técnica secreta del estilo Fujimura, PROTON SLASH!"
+    },
+    {
+      "linea": 4344,
+      "columna": "string",
+      "id": "322202",
+      "original": "Ineffective!",
+      "traduccion": "¡No funciona!"
+    },
+    {
+      "linea": 4345,
+      "columna": "string",
+      "id": "322203",
+      "original": "So ineffective!",
+      "traduccion": "¡No funciona para nada!"
+    },
+    {
+      "linea": 4346,
+      "columna": "string",
+      "id": "322204",
+      "original": "Totally ineffective!",
+      "traduccion": "¡Totalmente inútil!"
+    },
+    {
+      "linea": 4347,
+      "columna": "string",
+      "id": "322205",
+      "original": "HA HA HA! Come at me!",
+      "traduccion": "¡JA, JA, JA! ¡Ven por mí!"
+    },
+    {
+      "linea": 4348,
+      "columna": "string",
+      "id": "322206",
+      "original": "Here I go!",
+      "traduccion": "¡Allá voy!"
+    },
+    {
+      "linea": 4349,
+      "columna": "string",
+      "id": "322207",
+      "original": "I got this!",
+      "traduccion": "¡Yo me encargo!"
+    },
+    {
+      "linea": 4350,
+      "columna": "string",
+      "id": "322208",
+      "original": "This match goes to me!",
+      "traduccion": "¡Esta partida es mía!"
+    },
+    {
+      "linea": 4351,
+      "columna": "string",
+      "id": "322209",
+      "original": "Behold my skills!",
+      "traduccion": "¡Contempla mi destreza!"
+    },
+    {
+      "linea": 4352,
+      "columna": "string",
+      "id": "322210",
+      "original": "Something just dropped!",
+      "traduccion": "¡Acaba de caer algo!"
+    },
+    {
+      "linea": 4353,
+      "columna": "string",
+      "id": "322211",
+      "original": "Sure, I'll put these three cards together.",
+      "traduccion": "Claro, voy a combinar estas tres cartas."
+    },
+    {
+      "linea": 4354,
+      "columna": "string",
+      "id": "322212",
+      "original": "My thanks, O gods of Babylonia!",
+      "traduccion": "¡Gracias, oh dioses de Babilonia!"
+    },
+    {
+      "linea": 4355,
+      "columna": "string",
+      "id": "322213",
+      "original": "It's all skill!",
+      "traduccion": "¡Es pura habilidad!"
+    },
+    {
+      "linea": 4356,
+      "columna": "string",
+      "id": "322214",
+      "original": "I'm on a roll, baby!",
+      "traduccion": "¡Estoy en racha, cariño!"
+    },
+    {
+      "linea": 4357,
+      "columna": "string",
+      "id": "322215",
+      "original": "Not enough love!",
+      "traduccion": "¡Falta amor!"
+    },
+    {
+      "linea": 4358,
+      "columna": "string",
+      "id": "322216",
+      "original": "Okay, I'll take that.",
+      "traduccion": "Bien, me llevo esa."
+    },
+    {
+      "linea": 4359,
+      "columna": "string",
+      "id": "322217",
+      "original": "Now for a magnificent upset!",
+      "traduccion": "¡Y ahora, una remontada magnífica!"
+    },
+    {
+      "linea": 4360,
+      "columna": "string",
+      "id": "322218",
+      "original": "It's a perfect handicap.",
+      "traduccion": "Es la desventaja perfecta."
+    },
+    {
+      "linea": 4361,
+      "columna": "string",
+      "id": "322219",
+      "original": "Oh, shit!",
+      "traduccion": "¡Ay, mierda!"
+    },
+    {
+      "linea": 4362,
+      "columna": "string",
+      "id": "322220",
+      "original": "Mm, this isn't going my way...",
+      "traduccion": "Mmm, esto no me está saliendo bien..."
+    },
+    {
+      "linea": 4363,
+      "columna": "string",
+      "id": "322221",
+      "original": "You aren't putting your soul into it!",
+      "traduccion": "¡No estás poniendo el alma en esto!"
+    },
+    {
+      "linea": 4364,
+      "columna": "string",
+      "id": "322222",
+      "original": "I acknowledge you as my rival!",
+      "traduccion": "¡Te reconozco como mi rival!"
+    },
+    {
+      "linea": 4365,
+      "columna": "string",
+      "id": "322223",
+      "original": "Ugh, it wasn't supposed to be this way...",
+      "traduccion": "Uf, no se suponía que fuera así..."
+    },
+    {
+      "linea": 4366,
+      "columna": "string",
+      "id": "322224",
+      "original": "They call me...the Emperor!",
+      "traduccion": "Me llaman... ¡la Emperatriz!"
+    },
+    {
+      "linea": 4367,
+      "columna": "string",
+      "id": "322225",
+      "original": "Has Heaven forsaken me...?",
+      "traduccion": "¿Me ha abandonado el cielo...?"
+    },
+    {
+      "linea": 4369,
+      "columna": "string",
+      "id": "322227",
+      "original": "M-my grand victory!",
+      "traduccion": "¡M-mi gran victoria!"
+    },
+    {
+      "linea": 4370,
+      "columna": "string",
+      "id": "322228",
+      "original": "It happens, I guess!",
+      "traduccion": "¡Supongo que puede pasar!"
+    },
+    {
+      "linea": 4372,
+      "columna": "string",
+      "id": "322230",
+      "original": "Now I know I'll hit a home run tomorrow!",
+      "traduccion": "¡Ahora sé que mañana batearé un jonrón!"
+    },
+    {
+      "linea": 4373,
+      "columna": "string",
+      "id": "322231",
+      "original": "That's miiiiiiine!",
+      "traduccion": "¡Esa es míííía!"
+    },
+    {
+      "linea": 4374,
+      "columna": "string",
+      "id": "322232",
+      "original": "What are you, some kinda psychic?",
+      "traduccion": "¿Qué eres, una especie de vidente?"
+    },
+    {
+      "linea": 4375,
+      "columna": "string",
+      "id": "322233",
+      "original": "I-I'm not mad about it at all!",
+      "traduccion": "¡N-no me enoja para nada!"
+    },
+    {
+      "linea": 4378,
+      "columna": "string",
+      "id": "322236",
+      "original": "Sure, go ahead and take it!",
+      "traduccion": "¡Claro, llévatela!"
+    },
+    {
+      "linea": 4379,
+      "columna": "string",
+      "id": "322237",
+      "original": "Heh heh heh.",
+      "traduccion": "Je, je, je."
+    },
+    {
+      "linea": 4380,
+      "columna": "string",
+      "id": "322238",
+      "original": "Now's our chance, Disciple Number One!",
+      "traduccion": "¡Es nuestra oportunidad, discípulo número uno!"
+    },
+    {
+      "linea": 4381,
+      "columna": "string",
+      "id": "322239",
+      "original": "Go forth, Disciple Number One!",
+      "traduccion": "¡Adelante, discípulo número uno!"
+    },
+    {
+      "linea": 4382,
+      "columna": "string",
+      "id": "322240",
+      "original": "Wh-what was that!?",
+      "traduccion": "¡¿Q-qué fue eso?!"
+    },
+    {
+      "linea": 4383,
+      "columna": "string",
+      "id": "322241",
+      "original": "Not yet! This isn't over!",
+      "traduccion": "¡Todavía no! ¡Esto no se ha acabado!"
+    },
+    {
+      "linea": 4384,
+      "columna": "string",
+      "id": "322242",
+      "original": "No way!",
+      "traduccion": "¡No puede ser!"
+    },
+    {
+      "linea": 4385,
+      "columna": "string",
+      "id": "322243",
+      "original": "Y-you had that...",
+      "traduccion": "T-tú tenías eso..."
+    },
+    {
+      "linea": 4386,
+      "columna": "string",
+      "id": "322244",
+      "original": "Argh, that's the one I wanted!",
+      "traduccion": "¡Argh, esa era la que yo quería!"
+    },
+    {
+      "linea": 4387,
+      "columna": "string",
+      "id": "322245",
+      "original": "We're going to win this, Disciple Number One!",
+      "traduccion": "¡Vamos a ganar, discípulo número uno!"
+    },
+    {
+      "linea": 4388,
+      "columna": "string",
+      "id": "322246",
+      "original": "Awwright, we've got this in the bag!",
+      "traduccion": "¡Muuuy bien, ya ganamos!"
+    },
+    {
+      "linea": 4389,
+      "columna": "string",
+      "id": "322247",
+      "original": "Nnnrgh, you know your stuff.",
+      "traduccion": "Nnngh, se nota que sabes lo que haces."
+    },
+    {
+      "linea": 4390,
+      "columna": "string",
+      "id": "322248",
+      "original": "Now I'm getting serious!",
+      "traduccion": "¡Ahora sí que voy en serio!"
+    },
+    {
+      "linea": 4391,
+      "columna": "string",
+      "id": "322249",
+      "original": "I won't let you have this dojo!",
+      "traduccion": "¡No dejaré que te quedes con este dojo!"
+    },
+    {
+      "linea": 4392,
+      "columna": "string",
+      "id": "322250",
+      "original": "In the blink of an eye, victory seems so distant...",
+      "traduccion": "En un abrir y cerrar de ojos, la victoria parece tan lejana..."
+    },
+    {
+      "linea": 4393,
+      "columna": "string",
+      "id": "322251",
+      "original": "Ugh, am I in trouble?",
+      "traduccion": "Uf, ¿estoy en problemas?"
+    },
+    {
+      "linea": 4394,
+      "columna": "string",
+      "id": "322252",
+      "original": "No fair!",
+      "traduccion": "¡No es justo!"
+    },
+    {
+      "linea": 4395,
+      "columna": "string",
+      "id": "322253",
+      "original": "Time to do this!",
+      "traduccion": "¡Hora de hacerlo!"
+    },
+    {
+      "linea": 4396,
+      "columna": "string",
+      "id": "322254",
+      "original": "I'm bored... Is it over yet?",
+      "traduccion": "Me aburro... ¿Ya acabó?"
+    }
+  ]
+}

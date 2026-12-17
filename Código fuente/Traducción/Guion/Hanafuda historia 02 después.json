@@ -1,0 +1,252 @@
+{
+  "sha256_origen": "300a4c71de80629b9356ad9e39473c0e63edb9327e6de53af25b9587f079ef2d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/50qmkchl5asb5jkk0hvd7bjrua.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "43534",
+      "original": "\"Another point! Saber and Shirou, you lose!\"[nolr][p]",
+      "traduccion": "\"¡Otro punto! ¡Saber y Shirou, perdieron!\"[nolr][p]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "43536",
+      "original": "\"...I'm surprised. Taiga, we really won.\"",
+      "traduccion": "\"...Qué sorpresa. Taiga, de verdad ganamos.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "43537",
+      "original": "[hffacechg chara=ブルマイリヤ face=真剣 time=200][hfchance layer=1]\"No, that's not what surprises me...\"",
+      "traduccion": "[hffacechg chara=ブルマイリヤ face=真剣 time=200][hfchance layer=1]\"No, eso no es lo que me sorprende...\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "43538",
+      "original": "\"Argh... W-why does the Holy Grail War have such a rule...\"",
+      "traduccion": "\"Uf... ¿P-por qué la Holy Grail War tiene una regla así...?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "43539",
+      "original": "\"Because it's more fun that way!\"",
+      "traduccion": "\"¡Porque así es más divertido!\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "43540",
+      "original": "\"You just don't get it, Saber. I'm all about the fun factor first and foremost, [wait canskip=0 time=400][l][hffacechg chara=藤ねえ face=怒 layer=1 time=200][hfchance layer=1][large][say storage=HSTR2A_TIG_0040 _name=藤ねえ]yo![rf]\"",
+      "traduccion": "\"No lo entiendes, Saber. ¡Para mí lo primero es divertirse, [wait canskip=0 time=400][l][hffacechg chara=藤ねえ face=怒 layer=1 time=200][hfchance layer=1][large][say storage=HSTR2A_TIG_0040 _name=藤ねえ]oye![rf]\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "43541",
+      "original": "\"Right, now that you mention it... [l][hffacechg chara=セイバー face=哀2 layer=0 time=200][say storage=HSTR2A_SAV_0030 _name=セイバー]You are a terrifying foe, Taiga Fujimura. [l][hffeelblue layer=0][say storage=HSTR2A_SAV_0040 _name=セイバー] (keels over)\"[nolr][p]",
+      "traduccion": "\"Cierto, ahora que lo mencionas... [l][hffacechg chara=セイバー face=哀2 layer=0 time=200][say storage=HSTR2A_SAV_0030 _name=セイバー]Eres una rival temible, Taiga Fujimura. [l][hffeelblue layer=0][say storage=HSTR2A_SAV_0040 _name=セイバー] (Se desploma).\"[nolr][p]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "43542",
+      "original": "\"Wow... [l][hffacechg chara=ブルマイリヤ face=喜2 layer=0 time=200][hfchance layer=0][say storage=HSTR2A_BIR_0040 _name=ブルマイリヤ]That was incredible, Taiga!\"",
+      "traduccion": "\"Vaya... [l][hffacechg chara=ブルマイリヤ face=喜2 layer=0 time=200][hfchance layer=0][say storage=HSTR2A_BIR_0040 _name=ブルマイリヤ]¡Eso fue increíble, Taiga!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "43543",
+      "original": "\"Wasn't that a Reality Marble just now!?[lr]",
+      "traduccion": "\"¡¿Eso de hace un momento no fue un Reality Marble?![lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "43544",
+      "original": "Where have you been hiding a secret move like that!?\"",
+      "traduccion": "¡¿Dónde tenías escondida una técnica secreta como esa?!\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "43545",
+      "original": "\"Hmm? What's a Reality Marble?\"",
+      "traduccion": "\"¿Mmm? ¿Qué es un Reality Marble?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "43546",
+      "original": "\"It's a grand magecraft that temporarily materializes the caster's mental world and overwrites the real world with it.\"",
+      "traduccion": "\"Es una forma de hechicería avanzada que materializa temporalmente el mundo mental de quien la usa y lo superpone al mundo real.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "43547",
+      "original": "\"You just applied it to competitive hanafuda.\"",
+      "traduccion": "\"Acabas de aplicarla a una partida competitiva de Hanafuda.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "43548",
+      "original": "\"Oh, so that's what it's called. I always use that on New Year's. It's pretty simple once you get the hang of it.\"",
+      "traduccion": "\"Ah, conque así se llama. Siempre la uso en Año Nuevo. Es bastante simple cuando le agarras el truco.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "43549",
+      "original": "\"Really!? [l][hfchance layer=0][say storage=HSTR2A_BIR_0110 _name=ブルマイリヤ]That's so awesome!\"",
+      "traduccion": "\"¡¿De verdad?! [l][hfchance layer=0][say storage=HSTR2A_BIR_0110 _name=ブルマイリヤ]¡Es increíble!\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "43550",
+      "original": "\"I wanna use it too! I want to unfold a wonderland just the way I like it! And stuff Shirou into a world of sexy times!\"",
+      "traduccion": "\"¡Yo también quiero usarla! ¡Quiero desplegar un mundo maravilloso a mi gusto! ¡Y meter a Shirou en un mundo de aventuras picantes!\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "43551",
+      "original": "\"Wahahahahaha[line len=3][l][hffacechg chara=藤ねえ face=真剣 layer=1 time=200][hfchance layer=1][say storage=HSTR2A_TIG_0090 _name=藤ねえ]Haiyah.\"",
+      "traduccion": "\"¡Ja, ja, ja, ja, ja![line len=3][l][hffacechg chara=藤ねえ face=真剣 layer=1 time=200][hfchance layer=1][say storage=HSTR2A_TIG_0090 _name=藤ねえ] ¡Haia!\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "43552",
+      "original": "\"Ow! [wait canskip=0 time=300][l][hffacechg chara=ブルマイリヤ face=哀 layer=0 time=200][hfangry layer=0][say storage=HSTR2A_BIR_0150 _name=ブルマイリヤ]H-h-how dare you raise a fist to your Master!\"",
+      "traduccion": "\"¡Ay! [wait canskip=0 time=300][l][hffacechg chara=ブルマイリヤ face=哀 layer=0 time=200][hfangry layer=0][say storage=HSTR2A_BIR_0150 _name=ブルマイリヤ]¡¿C-c-cómo te atreves a levantarle la mano a tu Master?!\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "43553",
+      "original": "\"Master and Servants have nothing to do with a proper education.\"",
+      "traduccion": "\"Ser Master o Servant no tiene nada que ver con recibir una buena educación.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "43554",
+      "original": "\"Listen, Illya. You might be able to skate by because you're a loli in gym shorts, but get cocky and you'll lose it.\"",
+      "traduccion": "\"Escucha, Illya. Quizá puedas salirte con la tuya por ser una loli en pantalón de gimnasia, pero si te crees demasiado, lo perderás.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "43555",
+      "original": "\"Urgh. I'm afraid to ask what exactly I'll lose.\"[hffacechg chara=ブルマイリヤ face=うーん layer=0 time=200]",
+      "traduccion": "\"Uf. Me da miedo preguntar qué voy a perder exactamente.\"[hffacechg chara=ブルマイリヤ face=うーん layer=0 time=200]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "43556",
+      "original": "\"...Tch. Fine, never mind for now. Can you really use a Reality Marble that simply, though?\"",
+      "traduccion": "\"...Tsk. Bien, por el momento da igual. ¿De verdad puedes usar un Reality Marble con tanta facilidad?\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "43557",
+      "original": "\"Sure. I just swung my practice sword every day and picked it up at some point. Hm, let me think...\"",
+      "traduccion": "\"Sí. Practiqué todos los días con mi espada de entrenamiento y en algún momento aprendí. Mmm, déjame pensar...\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "43558",
+      "original": "\"If you insist, I can consider it. Illya, if you'll become my student, then I don't mind teaching you how.\"",
+      "traduccion": "\"Si insistes, podría considerarlo. Illya, si te haces mi alumna, no me importa enseñarte.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "43559",
+      "original": "\"...Gah. [l][hfchance layer=0][say storage=HSTR2A_BIR_0200 _name=ブルマイリヤ]Are you serious?\"",
+      "traduccion": "\"...Uf. [l][hfchance layer=0][say storage=HSTR2A_BIR_0200 _name=ブルマイリヤ]¿Lo dices en serio?\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "43560",
+      "original": "\"...Urgh. That's terribly tempting, but I want to believe that I won't sell out my pride that easily.[lr]",
+      "traduccion": "\"...Ah. Es muy tentador, pero quiero creer que no voy a vender mi orgullo tan fácilmente.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "43561",
+      "original": "[hffacechg chara=ブルマイリヤ face=楽3 layer=0 time=200]Um. Let me think about it.\"",
+      "traduccion": "[hffacechg chara=ブルマイリヤ face=楽3 layer=0 time=200]Eh. Déjame pensarlo.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "43562",
+      "original": "\"Boo. I thought I finally found a pupil worth training. [l][hffacechg chara=藤ねえ face=楽 layer=1 time=200][say storage=HSTR2A_TIG_0160 _name=藤ねえ]Well, feel free to come apologizing if you ever change your mind.\"",
+      "traduccion": "\"Buuu. Creí que por fin había encontrado a una pupila que valiera la pena entrenar. [l][hffacechg chara=藤ねえ face=楽 layer=1 time=200][say storage=HSTR2A_TIG_0160 _name=藤ねえ]Bueno, puedes venir a disculparte si cambias de parecer.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "43563",
+      "original": "\"Anyway, who are we fighting next?[lr]",
+      "traduccion": "\"En fin, ¿contra quién peleamos ahora?[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "43564",
+      "original": "We've finally dealt out some well-deserved punishment to Shirou...[playstop time=3000 nowait=true]\"",
+      "traduccion": "Por fin le dimos a Shirou un castigo bien merecido...[playstop time=3000 nowait=true]\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "43565",
+      "original": "\"...Hehehe.\"",
+      "traduccion": "\"...Je, je, je.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "43566",
+      "original": "\"No need to go hunting, Ms. Fujimura.[lr]",
+      "traduccion": "\"No hace falta salir de cacería, profesora Fujimura.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "43567",
+      "original": "If it's an enemy you want, I'll face you myself.\"",
+      "traduccion": "Si busca un enemigo, yo misma la enfrentaré.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "43568",
+      "original": "\"W-what is this dark pressure she can't hide no matter how hard she tries...![lr]",
+      "traduccion": "\"¡¿Q-qué es esta presión oscura que no puede ocultar por más que lo intente...?![lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "43569",
+      "original": "[hffacechg chara=藤ねえ face=真剣2 layer=1 time=200][hfchance layer=1]It's you...!\"[nolr][p]",
+      "traduccion": "[hffacechg chara=藤ねえ face=真剣2 layer=1 time=200][hfchance layer=1]¡Eres tú...!\"[nolr][p]"
+    }
+  ]
+}

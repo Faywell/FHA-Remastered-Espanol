@@ -1,0 +1,448 @@
+{
+  "sha256_origen": "74d29d86bcccc110c789de7a25db081f5ba6ed057aca053fa1ca04bb1dd22cf3",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2i0tlhfdg1a8ctpih59h3582mn.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "43225",
+      "original": "Let us turn back time to just over half a year ago.[lr]",
+      "traduccion": "Retrocedamos en el tiempo, a poco más de medio año atrás.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "43226",
+      "original": "This is a tale from another world, of the birth of a Servant and Master, and their friendship.[p][nolr]",
+      "traduccion": "Esta es una historia de otro mundo. La del nacimiento de un Servant y un Master, y de la amistad que surgió entre ellos.[p][nolr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "43227",
+      "original": "Heed my words.",
+      "traduccion": "Escucha mis palabras."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "43228",
+      "original": "My will creates your body, and your sword creates my destiny.",
+      "traduccion": "Mi voluntad crea tu cuerpo y tu espada crea mi destino."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "43229",
+      "original": "If you heed the Grail's call and abide by this will and reason, then answer me!",
+      "traduccion": "¡Si escuchas el llamado del Grail y acatas esta voluntad y esta razón, respóndeme!"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "43230",
+      "original": "I hereby swear...",
+      "traduccion": "Por la presente juro..."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "43231",
+      "original": "You who guards the three words of power,",
+      "traduccion": "Tú, que custodias las tres palabras de poder,"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "43232",
+      "original": "come forth from the circle of binding, Guardian of the Scales!",
+      "traduccion": "¡sal del círculo de invocación, Guardian of the Scales!"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "43233",
+      "original": "\"Ahhhh, I'm falling!\"[nolr][p]",
+      "traduccion": "\"¡Aaaah, me caigo!\"[nolr][p]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "43234",
+      "original": "\"...Mmnargh. I'm a dual-wielder starting today, so I wouldn't mind having both gold and silver.\"",
+      "traduccion": "\"...Mmm, uf. Desde hoy peleo con dos armas, así que no me molestaría tener tanto la de oro como la de plata.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "43235",
+      "original": "\"Mmnyargh... I don't care about any tiger-striped sword. Hurry up and hand it over, loli goddess[wvs][move textoff=0 opacity=255 cx=298 layer=2 py=116 px=488 affine=(489,149,1.848,1,255,298,77)(487,211,9.782,1,255,298,77)(496,447,19.537,1,255,298,77)(500,477,-21.161,1,255,298,77)(549,362,-79.992,1,255,298,77)(782,328,-115.201,1,255,298,77)(854,434,-206.866,1,255,298,77)(893,498,-270,1,255,298,77) time=1000 cy=78 mag=1 deg=+0.0 accel=3 spline=1][move opacity=255 textoff=0 base=hf_ブルマイリヤ-ガーン cx=97 layer=0 py=115 px=134 affine=(166,205,-120,1,255,88,88)(167,354,-360,1,255,88,88)(155,404,-500,1,255,88,88)(155,405,-700,1,255,88,88)(135,406,-900,1,255,88,88)(155,407,-1200,1,255,88,88)(138,353,0,1,255,88,88)(128,341,10,1,150,88,88)(120,351,30,1,255,88,88)(114,364,100,1,255,88,88)(112,382,160,1,255,88,88) time=800 cy=78 mag=1 deg=+0.0 accel=0 spline=1 both=1][sestop storage=se348.wav time=500 nowait=true][se storage=se086.wav][wait canskip=0 time=800][quake vmax=50 hmax=50 time=2000][se storage=se230.wav][se storage=se436.wav][se storage=se152.wav][se storage=se115.wav][fadein textoff=0 noclear=1 time=200 rule=円形(中から外へ) vague=200 storage=爆発a]",
+      "traduccion": "\"Ugh... Que no quiero una espada con rayas de tigre. Apúrate y dámela, diosa loli[wvs][move textoff=0 opacity=255 cx=298 layer=2 py=116 px=488 affine=(489,149,1.848,1,255,298,77)(487,211,9.782,1,255,298,77)(496,447,19.537,1,255,298,77)(500,477,-21.161,1,255,298,77)(549,362,-79.992,1,255,298,77)(782,328,-115.201,1,255,298,77)(854,434,-206.866,1,255,298,77)(893,498,-270,1,255,298,77) time=1000 cy=78 mag=1 deg=+0.0 accel=3 spline=1][move opacity=255 textoff=0 base=hf_ブルマイリヤ-ガーン cx=97 layer=0 py=115 px=134 affine=(166,205,-120,1,255,88,88)(167,354,-360,1,255,88,88)(155,404,-500,1,255,88,88)(155,405,-700,1,255,88,88)(135,406,-900,1,255,88,88)(155,407,-1200,1,255,88,88)(138,353,0,1,255,88,88)(128,341,10,1,150,88,88)(120,351,30,1,255,88,88)(114,364,100,1,255,88,88)(112,382,160,1,255,88,88) time=800 cy=78 mag=1 deg=+0.0 accel=0 spline=1 both=1][sestop storage=se348.wav time=500 nowait=true][se storage=se086.wav][wait canskip=0 time=800][quake vmax=50 hmax=50 time=2000][se storage=se230.wav][se storage=se436.wav][se storage=se152.wav][se storage=se115.wav][fadein textoff=0 noclear=1 time=200 rule=円形(中から外へ) vague=200 storage=爆発a]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "43236",
+      "original": "[line len=2]BLARGH!?\"[wait canskip=0 time=1000][stopmove]",
+      "traduccion": "[line len=2]¡¿GUAJ?!\"[wait canskip=0 time=1000][stopmove]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "43237",
+      "original": "\"Is this some n-n-newfangled natural disaster!?\"",
+      "traduccion": "\"¡¿Es una c-c-clase de desastre natural de última generación?!\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "43238",
+      "original": "\"A pair of gym shorts appeared out of thin air and drop-kicked me in the solar plexus!\"",
+      "traduccion": "\"¡Un pantalón de gimnasia apareció de la nada y me dio una patada voladora en la boca del estómago!\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "43239",
+      "original": "\"Uh... Sorry about that. I messed up.[lr]",
+      "traduccion": "\"Eh... Perdón. Metí la pata.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "43240",
+      "original": "[hffacechg chara=藤ねえ face=うーん layer=1 left=7 top=397 time=200][hfsweat layer=1]I came flying because someone called, but I tripped on my feet when I got here.\"",
+      "traduccion": "[hffacechg chara=藤ねえ face=うーん layer=1 left=7 top=397 time=200][hfsweat layer=1]Vine volando porque alguien llamó, pero al llegar me tropecé.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "43241",
+      "original": "\"Still, I should thank you.[lr]",
+      "traduccion": "\"Aun así, debería darte las gracias.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "43242",
+      "original": "Thanks for breaking my fall, meat cushion.\"",
+      "traduccion": "Gracias por amortiguar mi caída, cojín de carne.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "43243",
+      "original": "\"Hm, I don't really get it but it was my geschehen.\"",
+      "traduccion": "\"Mmm, no entiendo muy bien, pero fue mi geschehen.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "43244",
+      "original": "\"Who woulda thought the freak falling from the sky was such a polite little girl in gym shorts?\"",
+      "traduccion": "\"¿Quién habría pensado que la cosa rara que cayó del cielo sería una niña tan educada en pantalón de gimnasia?\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "43245",
+      "original": "\"Don't call me 'meat cushion' again, though.[lr]",
+      "traduccion": "\"Aunque no vuelvas a llamarme «cojín de carne».[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "43246",
+      "original": "Actually, you're not polite at all!\"",
+      "traduccion": "¡Es más, no eres nada educada!\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "43247",
+      "original": "\"Ow! That hurts, [hfchance pos=upper][l][say storage=HSTR1_BIR_0080 _name=ブルマイリヤ]let me go, ouch, my head's gonna split, [l][say storage=HSTR1_BIR_0090 _name=ブルマイリヤ][hfchance pos=upper]it's gonna crack open![hfstopquake layer=message0]\"[nolr]",
+      "traduccion": "\"¡Ay! ¡Eso duele! [hfchance pos=upper][l][say storage=HSTR1_BIR_0080 _name=ブルマイリヤ]¡Suéltame! ¡Ay, me va a partir la cabeza, [l][say storage=HSTR1_BIR_0090 _name=ブルマイリヤ][hfchance pos=upper]me la va a abrir![hfstopquake layer=message0]\"[nolr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "43248",
+      "original": "\"Oh, I get it! You're a gorilla!\"",
+      "traduccion": "\"¡Ah, ya entendí! ¡Eres una gorila!\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "43249",
+      "original": "\"Horses and dragons are such old-fashioned steeds, but you're part of the new wave! The Gorilla Rider!\"",
+      "traduccion": "\"Los caballos y los dragones son monturas pasadas de moda. ¡Tú eres de la nueva generación! ¡La Gorilla Rider!\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "43250",
+      "original": "\"Oh god, just kill me now![lr]",
+      "traduccion": "\"¡Ay, Dios, mátame de una vez![lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "43251",
+      "original": "I don't want to team up with an embarrassing Servant like that!\"",
+      "traduccion": "¡No quiero hacer equipo con una Servant tan vergonzosa!\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "43252",
+      "original": "\"Eeek! I don't wanna fight something like that either![lr]",
+      "traduccion": "\"¡Iiiiih! ¡Yo tampoco quiero pelear contra algo así![lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "43253",
+      "original": "...Hold on.\"",
+      "traduccion": "...Un momento.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "43254",
+      "original": "\"What Servant?[lr]",
+      "traduccion": "\"¿Cómo que Servant?[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "43255",
+      "original": "You're the one who got summoned. Doesn't that make you the Servant?\"",
+      "traduccion": "A ti te invocaron. ¿Eso no te convierte en la Servant?\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "43256",
+      "original": "\"What are you talking about? I was invited here as a Master. There was an open position, so they asked me to fill it as a mage.\"",
+      "traduccion": "\"¿De qué hablas? A mí me invitaron como Master. Había un puesto vacante y me pidieron que lo ocupara como maga.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "43257",
+      "original": "\"Wait, I thought I summoned the Servant I wanted on the way over, but...\"",
+      "traduccion": "\"Espera. Creí que había invocado al Servant que quería de camino hacia aquí, pero...\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "43258",
+      "original": "\"Um... (looks around)\"",
+      "traduccion": "\"Eh... (Mira alrededor).\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "43259",
+      "original": "\"Uhh... (head on a swivel)\"",
+      "traduccion": "\"Eeeh... (Gira la cabeza a todos lados).\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "43260",
+      "original": "\"Nobody else is here.[lr]",
+      "traduccion": "\"No hay nadie más.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "43261",
+      "original": "It only goes to reason that you're my Servant.\"[wm canskip=0]",
+      "traduccion": "Por lógica, tú eres mi Servant.\"[wm canskip=0]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "43262",
+      "original": "\"That's nonsense![lr]",
+      "traduccion": "\"¡Qué disparate![lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "43263",
+      "original": "Preposterous! Are you telling me to serve this little girl, O gods of Babylonia!?\"",
+      "traduccion": "¡Absurdo! ¡¿Me están diciendo que sirva a esta niñita, dioses de Babilonia?!\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "43264",
+      "original": "\"...Wouldn't it paint a better picture if I was the Master and the little girl was the Servant?\"",
+      "traduccion": "\"...¿No quedaría mejor que yo fuera el Master y la niñita, la Servant?\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "43265",
+      "original": "\"Umm, that might've flown a century ago.\"",
+      "traduccion": "\"Mmm, quizá eso habría funcionado hace un siglo.\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "43266",
+      "original": "\"But now, we live in an age of degeneracy.[lr]",
+      "traduccion": "\"Pero ahora vivimos en una época de decadencia.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "43267",
+      "original": "They say that the small ruling the big is first-rate moe. You get me?\"",
+      "traduccion": "Dicen que cuando la pequeña manda sobre el grande, eso es moe de primera. ¿Me entiendes?\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "43268",
+      "original": "\"Hrmm, an old bat like me can't keep up with you young'uns.\"",
+      "traduccion": "\"Mmm, una vieja como yo no puede seguirles el ritmo a los jóvenes.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "43270",
+      "original": "\"I can't get a read on your age.[lr]",
+      "traduccion": "\"Contigo no hay manera de adivinar la edad.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "43271",
+      "original": "Don't tell me there's a hatch on your back that a sly old fox might emerge from.\"",
+      "traduccion": "No me digas que tienes una trampilla en la espalda por la que podría salir un zorro viejo y astuto.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "43272",
+      "original": "\"...Do I look like a theme park mascot to you?\"",
+      "traduccion": "\"...¿Tengo cara de mascota de parque temático?\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "43273",
+      "original": "\"You're not completely wrong, I guess.[lr]",
+      "traduccion": "\"Supongo que no estás del todo equivocada.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "43274",
+      "original": "Neither of us are the type to fight head-on, so why don't you just behave and obey me?\"",
+      "traduccion": "Ninguno de los dos es de pelear de frente. ¿Por qué no te portas bien y me obedeces?\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "43275",
+      "original": "\"Me aside, you're the kind of person who has to live by finding the weirdest angles to attack.\"",
+      "traduccion": "\"Dejándome a mí de lado, tú eres de los que sobreviven buscando los ángulos más raros para atacar.\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "43276",
+      "original": "\"You've got that right.[lr]",
+      "traduccion": "\"En eso tienes razón.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "43277",
+      "original": "...You're pretty persuasive, despite that baby face.\"",
+      "traduccion": "...Eres muy persuasiva para tener esa cara de bebé.\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "43278",
+      "original": "\"Y'know, I'm starting to feel like you're the Master, too.\"",
+      "traduccion": "\"¿Sabes? Ya me empieza a parecer que tú eres la Master.\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "43279",
+      "original": "\"I'm glad you agree.[lr]",
+      "traduccion": "\"Me alegra que estemos de acuerdo.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "43280",
+      "original": "Let's introduce ourselves, then. I'm Illyasviel. [l][say storage=HSTR1_BIR_0300 _name=ブルマイリヤ][hffacechg chara=ブルマイリヤ face=楽3 layer=0 time=200]You can call me Illya for short.\"",
+      "traduccion": "Presentémonos, entonces. Soy Illyasviel. [l][say storage=HSTR1_BIR_0300 _name=ブルマイリヤ][hffacechg chara=ブルマイリヤ face=楽3 layer=0 time=200]Puedes llamarme Illya.\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "43281",
+      "original": "\"What about you? You could just tell me your class, but what's your True Name?\"",
+      "traduccion": "\"¿Y tú? Puedes decirme tu clase, pero ¿cuál es tu True Name?\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "43282",
+      "original": "\"Hm. Hmmm. [l][hffacechg chara=藤ねえ face=うーん layer=1 time=200][hfsweat layer=1][hfquake layer=message1 wait=0 hmax=3 vmax=4][say storage=HSTR1_TIG_0260 _name=藤ねえ]Hmmmmmm.\"",
+      "traduccion": "\"Mmm. Mmmm. [l][hffacechg chara=藤ねえ face=うーん layer=1 time=200][hfsweat layer=1][hfquake layer=message1 wait=0 hmax=3 vmax=4][say storage=HSTR1_TIG_0260 _name=藤ねえ]Mmmmmmm.\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "43283",
+      "original": "\"Wait a minute, don't tell me...\"",
+      "traduccion": "\"Un momento. No me digas que...\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "43284",
+      "original": "\"Indeed. I don't remember a thing. But I'm sure my class is Sa...ber...?[lr]",
+      "traduccion": "\"Exacto. No me acuerdo de nada. Aunque seguro que mi clase es Sa... ber... ¿no?[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "43285",
+      "original": "And my specialty weapon is...feminine charms...?\"",
+      "traduccion": "Y mi arma especial es... ¿el encanto femenino?\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "43286",
+      "original": "\"No way. You're not Saber, nor are you charming.\"",
+      "traduccion": "\"De ninguna manera. Ni eres Saber ni tienes encanto.\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "43287",
+      "original": "\"You're such a mean Master, Illya![lr]",
+      "traduccion": "\"¡Qué mala Master eres, Illya![lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "43288",
+      "original": "Don't you believe your own Servant!?\"",
+      "traduccion": "¡¿No le crees a tu propia Servant?!\""
+    }
+  ]
+}

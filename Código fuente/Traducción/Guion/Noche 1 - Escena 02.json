@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "93106d5e48baea5cba91a63bff3abc23e030d0befbeecec42682149cc2cf4165",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/19e9sqdhtqn2n385rk9j1dk2kv.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "31185",
+      "original": "The mountain gate is silent.[lr]",
+      "traduccion": "La entrada de la montaña está en silencio.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "31186",
+      "original": "The stone steps stretch into the night sky.[lr]",
+      "traduccion": "Los escalones de piedra ascienden hacia el cielo nocturno.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "31187",
+      "original": "...For some reason, the long stairway appears as if it extends into the sky itself.[lr]",
+      "traduccion": "...Por algún motivo, parece que la larga escalera se prolonga hasta el cielo mismo.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "31188",
+      "original": "Fortunately, the moon isn't directly above Ryudou Temple, so the stairs end at the temple, rather than literally leading to some otherworldly lunar realm.",
+      "traduccion": "Por suerte, la luna no está justo encima del templo Ryudou, así que la escalera termina en el templo en vez de llevar a un reino lunar de otro mundo."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "31189",
+      "original": "I peer into the temple from the gate.[lr]",
+      "traduccion": "Me asomo al templo desde la entrada.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "31190",
+      "original": "Nothing seems amiss in the temple grounds.[lr]",
+      "traduccion": "En el recinto no parece haber nada fuera de lugar.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "31191",
+      "original": "If I want to investigate further, I'll have to go inside...[lr]",
+      "traduccion": "Para investigar más, tendré que entrar...[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "31192",
+      "original": "\"...You there. Take another step and you'll lose your head.\"[lr]",
+      "traduccion": "\"...Tú, el de ahí. Da un paso más y perderás la cabeza.\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "31193",
+      "original": "...but as you can see, a Servant still guards the mountain gate.",
+      "traduccion": "...Pero, como se ve, todavía hay un Servant vigilando la entrada de la montaña."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "31194",
+      "original": "\"You must have a lot of free time, if you're still upholding your role when you don't need to protect this place anymore.[lr]",
+      "traduccion": "\"Te debe de sobrar el tiempo si sigues en tu puesto cuando ya no hace falta proteger este lugar.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "31195",
+      "original": "...Wait. Are there a lot of burglars trying to steal the Buddha statues lately?\"",
+      "traduccion": "...Un momento. ¿Últimamente hay muchos ladrones que intentan robarse las estatuas de Buda?\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "31196",
+      "original": "\"Haha. I haven't seen any thieves, but others have passed through these gates. See? One just went right by you.\"[lr]",
+      "traduccion": "\"Ja, ja. No he visto ladrones, pero otros han cruzado esta entrada. ¿Ves? Uno acaba de pasar a tu lado.\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "31197",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "31198",
+      "original": "Of course, there's no one there.[lr]",
+      "traduccion": "Por supuesto, no hay nadie.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "31199",
+      "original": "[chgfg textoff=0 time=300 storage=小次郎01b(遠)]All I feel is a lukewarm breeze against my cheek.",
+      "traduccion": "[chgfg textoff=0 time=300 storage=小次郎01b(遠)]Solo siento una brisa tibia contra la mejilla."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "31200",
+      "original": "\"Cut that out. It's forbidden to tell ghost stories at a temple.[lr]",
+      "traduccion": "\"No hagas eso. Está prohibido contar historias de fantasmas en un templo.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "31201",
+      "original": "I'm freaked out enough already being here on my own, so you don't need to intimidate...\"[lr]",
+      "traduccion": "Ya me asusta bastante estar aquí solo. No hace falta que me intimides...\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "31202",
+      "original": "Oh, I see.[lr]",
+      "traduccion": "Ah, ya veo.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "31203",
+      "original": "Servants are spirits too, so he might actually mean it.",
+      "traduccion": "Los Servants también son espíritus. Quizá lo diga en serio."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "31204",
+      "original": "\"...Hey, are there really ghosts around here?\"[lr]",
+      "traduccion": "\"...Oye, ¿de verdad hay fantasmas por aquí?\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "31205",
+      "original": "\"Indeed. You've just failed to notice them.[lr]",
+      "traduccion": "\"En efecto. Es solo que no los has notado.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "31206",
+      "original": "In life, I was a humble peasant. I never had any sense for the spiritual, and I only became aware of others like me once I was summoned here.\"",
+      "traduccion": "En vida fui un humilde campesino. Nunca tuve sensibilidad para lo espiritual. Solo me di cuenta de que había otros como yo cuando me invocaron aquí.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "31207",
+      "original": "That makes sense.[lr]",
+      "traduccion": "Tiene sentido.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "31208",
+      "original": "...Well, if I can't see them, then no harm done.[lr]",
+      "traduccion": "...Bueno, si no puedo verlos, no pueden hacerme daño.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "31209",
+      "original": "The only ghosts that can hurt humans are the ones that we can see.[lr]",
+      "traduccion": "Los únicos fantasmas que pueden dañar a los humanos son los que podemos ver.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "31210",
+      "original": "If they're invisible, then they won't pose a threat to my life, no matter what they are.",
+      "traduccion": "Si son invisibles, sean lo que sean, mi vida no corre peligro."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "31211",
+      "original": "\"Try dying once, if you'd like to know more.[lr]",
+      "traduccion": "\"Prueba a morirte una vez si quieres saber más.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "31212",
+      "original": "I'm sure the vixen would readily give you a quick death, if you ask.\"[lr]",
+      "traduccion": "Seguro que, si le pides a la bruja una muerte rápida, te la concederá de buena gana.\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "31213",
+      "original": "\"No thanks. I don't trust Caster as far as I can throw her.[lr]",
+      "traduccion": "\"No, gracias. De Caster no me fío ni un pelo.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "31214",
+      "original": "She might say yes at first out of goodwill, but I have a feeling she'd get a flash of evil inspiration midway and betray me on the altar.\"",
+      "traduccion": "Tal vez al principio acepte de buena fe, pero seguro que a mitad de camino se le ocurre alguna maldad y acaba traicionándome en el altar.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "31215",
+      "original": "\"I can't argue with that. You should be careful whenever she's dressed as a Servant.\"",
+      "traduccion": "\"Eso no puedo discutírtelo. Ten cuidado siempre que vaya vestida de Servant.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "31216",
+      "original": "Caster's probably a good woman at heart.[lr]",
+      "traduccion": "Probablemente Caster sea una buena mujer en el fondo.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "31217",
+      "original": "She's reformed now, but after living a life stained with treachery and dirty dealings, she still has moments when she smirks and slips back into witch mode.[wm canskip=0][wm canskip=0][wdash canskip=0][lr]",
+      "traduccion": "Ahora ha cambiado, pero, tras una vida marcada por traiciones y artimañas, aún tiene momentos en que sonríe con malicia y vuelve a ponerse en modo bruja.[wm canskip=0][wm canskip=0][wdash canskip=0][lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "31218",
+      "original": "Among the Servants I shouldn't let my guard down around, [chgfg textoff=0 time=200 storage=キャスターローブ無し02b(近)]she's got to be one of the riskiest.",
+      "traduccion": "Entre los Servants con quienes no debo bajar la guardia, [chgfg textoff=0 time=200 storage=キャスターローブ無し02b(近)]ella es de los más peligrosos."
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "31219",
+      "original": "\"But what business have you here tonight?[lr]",
+      "traduccion": "\"¿Pero qué te trae aquí esta noche?[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "31220",
+      "original": "I suggest you come back during daytime if it's something mundane. I may no longer be obligated to guard this gate, but her Command Spells still bind me. I can't stay my blade against any who would come at this hour.\"",
+      "traduccion": "Si es por algo trivial, vuelve de día. Tal vez ya no esté obligado a vigilar esta entrada, pero sus Command Spells todavía me atan. No puedo contener mi espada ante quien se presente a estas horas.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "31221",
+      "original": "\"Oh, I see. She used a Command Spell to make you stand guard here.\"[lr]",
+      "traduccion": "\"Ah, ya veo. Usó un Command Spell para obligarte a vigilar aquí.\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "31222",
+      "original": "This Servant was unrelated to the Holy Grail War, to begin with. Assassin's only role was to intercept enemies who attempted to breach the gate with his sword.[lr]",
+      "traduccion": "Para empezar, este Servant no tenía relación con la Holy Grail War. La única función de Assassin era impedir a espada que el enemigo cruzara la entrada.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "31223",
+      "original": "He wouldn't have anything to do with disturbances in town, nor would he care.",
+      "traduccion": "No tendría nada que ver con las anomalías de la ciudad ni le importarían."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "31224",
+      "original": "\"...I'm leaving. Sorry for the intrusion.\"[lr]",
+      "traduccion": "\"...Ya me voy. Perdona la intromisión.\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "31225",
+      "original": "\"Oh, did you just come here to chat?\"",
+      "traduccion": "\"Ah, ¿solo viniste a conversar?\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "31226",
+      "original": "\"If you're just standing guard, then we're good.[lr]",
+      "traduccion": "\"Si solo estás vigilando, todo está bien.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "31227",
+      "original": "I'll bring you a gift the next time I visit.\"[lr]",
+      "traduccion": "La próxima vez te traeré un regalo.\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "31228",
+      "original": "I leave the mountain gate.",
+      "traduccion": "Me alejo de la entrada."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "31229",
+      "original": "\"Well, well. Then do come back with a pretty flower in hand[line len=2]no, make that two.[lr]",
+      "traduccion": "\"Vaya, vaya. Entonces vuelve con una flor bonita en la mano[line len=2]no, mejor que sean dos.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "31230",
+      "original": "Not that I'm complaining, but it's rather disgraceful for a man to be alone on such a moonlit night.\"",
+      "traduccion": "No es que me queje, pero es una pena que un hombre esté solo en una noche de luna como esta.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "31231",
+      "original": "I think he's asking me to bring Saber and Rider.[lr]",
+      "traduccion": "Creo que me está pidiendo que traiga a Saber y a Rider.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "31232",
+      "original": "I'm not sure whether to call him bold or bizarre.[lr]",
+      "traduccion": "No sé si llamarlo atrevido o raro.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "31233",
+      "original": "He might be the only guy who'd make a pass at two Servants who used to be his mortal enemies.",
+      "traduccion": "Quizá sea el único capaz de intentar cortejar a dos Servants que fueron sus enemigas mortales."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "31234",
+      "original": "Though... I can relate.[lr]",
+      "traduccion": "Aunque... lo entiendo.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "31235",
+      "original": "A beautiful springtime night like this might be a nice occasion for an evening party.",
+      "traduccion": "Una noche de primavera tan hermosa podría ser buena ocasión para una reunión."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "931196",
+      "original": "\"Haha. I haven't seen any thieves, but others have passed through these gates. See? One just went right by you.\"[r]",
+      "traduccion": "\"Ja, ja. No he visto ladrones, pero otros han cruzado esta entrada. ¿Ves? Uno acaba de pasar a tu lado.\"[r]"
+    }
+  ]
+}

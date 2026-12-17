@@ -1,0 +1,455 @@
+{
+  "sha256_origen": "3827ed8ffe9ac58185c74fcfc6e9e53b89ceeac0f9c95ff4c5bf598a51f10a7b",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/51q9u587sbi6u1tdk3e325rhf7.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "26859",
+      "original": "I'll ask her about our current situation.[lr]",
+      "traduccion": "Le preguntaré qué piensa de nuestra situación.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "26860",
+      "original": "Tohsaka came back home because she heard about what's happening to the town, so it would be good to get her opinion.",
+      "traduccion": "Tohsaka regresó porque se enteró de lo que pasa en la ciudad, así que me vendría bien conocer su opinión."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "26861",
+      "original": "\"Yeah, I did a quick survey of the town. We don't have much to go on at the moment.[lr]",
+      "traduccion": "\"Sí, eché un vistazo rápido por la ciudad. Por ahora tenemos pocas pistas.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "26862",
+      "original": "Do you know anything, Emiya?\"[lr]",
+      "traduccion": "¿Tú sabes algo, Emiya?\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "26863",
+      "original": "She's already eager to talk about it, and cuts to the question before I do.[lr]",
+      "traduccion": "Ya tiene ganas de hablar del tema y se adelanta a mi pregunta.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "26864",
+      "original": "I'm glad we're not wasting time, but I have another question first.",
+      "traduccion": "Me alegra que no perdamos el tiempo, pero primero quiero preguntarle otra cosa."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "26865",
+      "original": "\"Hey, Tohsaka. What's Archer up to? Is he on standby somewhere close since you came home?\"[lr]",
+      "traduccion": "\"Oye, Tohsaka. ¿Qué hace Archer? ¿Está esperando por aquí ahora que volviste?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "26866",
+      "original": "\"I broke things off with Archer. We aren't Master and Servant anymore.\"[lr]",
+      "traduccion": "\"Rompí con Archer. Ya no somos Master y Servant\".[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "26867",
+      "original": "\"Huh? What do you mean? You severed your pact?\"",
+      "traduccion": "\"¿Eh? ¿Qué quieres decir? ¿Rompiste el pacto?\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "26868",
+      "original": "\"More like it got severed. It hasn't been in effect since the Holy Grail War ended. It was his choice.\"",
+      "traduccion": "\"Más bien se rompió. No está vigente desde que acabó la Holy Grail War. Fue decisión suya\"."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "26869",
+      "original": "\"Rider and Saber might be okay with how things are now, but he probably had his reasons.[lr]",
+      "traduccion": "\"Quizá a Rider y Saber les parezca bien seguir así, pero él tendrá sus razones.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "26870",
+      "original": "We're not working together 24/7. We just give and take when the situation requires it.[lr]",
+      "traduccion": "No trabajamos juntos a todas horas. Nos ayudamos cuando la situación lo requiere.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "26871",
+      "original": "I'm still anchoring him to the mortal world, but I've cut off his magical energy supply.\"",
+      "traduccion": "Aún lo mantengo anclado al mundo de los vivos, pero corté su suministro de energía mágica\"."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "26872",
+      "original": "\"I thought you knew that already. Why are you asking now?\"[lr]",
+      "traduccion": "\"Creía que ya lo sabías. ¿Por qué lo preguntas ahora?\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "26874",
+      "original": "That's right.[lr]",
+      "traduccion": "Es cierto.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "26875",
+      "original": "That's the relationship they have now.[lr]",
+      "traduccion": "Esa es la relación que tienen ahora.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "26876",
+      "original": "Archer isn't nearby, but he'll conditionally help Tohsaka when she needs him.[lr]",
+      "traduccion": "Archer no está cerca, pero está dispuesto a ayudar a Tohsaka en ciertas condiciones cuando ella lo necesita.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "26877",
+      "original": "...I don't know what spurred him to make that choice, but that's how it has to be now.[lr]",
+      "traduccion": "...No sé qué lo impulsó a elegir eso, pero así es como deben ser las cosas ahora.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "26878",
+      "original": "If he kept on being Tohsaka's Servant, it would have given rise to a critical contradiction of some kind.",
+      "traduccion": "Si hubiera seguido siendo el Servant de Tohsaka, habría surgido alguna contradicción importante."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "26879",
+      "original": "\"Emiya? Your face is worrying me.[lr]",
+      "traduccion": "\"¿Emiya? Me preocupa la cara que pones.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "26880",
+      "original": "I know you don't like Archer, but do you dislike talking about him too?\"",
+      "traduccion": "Sé que Archer no te cae bien, pero ¿tampoco te gusta hablar de él?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "26881",
+      "original": "\"Nah, I just got a little lightheaded. Sorry for bringing it up. I'll get to the point.[lr]",
+      "traduccion": "\"No, solo me mareé un poco. Perdón por sacar el tema. Voy al grano.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "26882",
+      "original": "What do you think after taking a look around town? Does anything feel wrong or out of place to you?\"",
+      "traduccion": "¿Qué piensas después de echar un vistazo por la ciudad? ¿Hay algo que te parezca raro o fuera de lugar?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "26883",
+      "original": "\"Hmm. I'm not sure. Something is strange, but not strange enough to feel strange, if that makes any sense.[lr]",
+      "traduccion": "\"Mmm. No estoy segura. Algo es raro, pero no lo bastante raro para sentirse raro, si se entiende lo que digo.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "26884",
+      "original": "Sorry for sounding so abstract. It's like someone set things up so that the moment you feel something's wrong, you won't be able to notice what exactly is wrong with it.\"[cacheimage storage=凛私服08a(中),fd07(背景),white][wvs][rep textoff=0 fliplr=0 tops=,0, storages=凛私服08a(中),fd07(背景),white time=200 flipud=0 opacities=,0,0 lefts=,0, poss=c,,c indexes=1000,2000,3000]",
+      "traduccion": "Perdona si suena abstracto. Es como si alguien lo hubiera preparado todo para que, en cuanto notes que algo anda mal, ya no puedas saber exactamente qué es\".[cacheimage storage=凛私服08a(中),fd07(背景),white][wvs][rep textoff=0 fliplr=0 tops=,0, storages=凛私服08a(中),fd07(背景),white time=200 flipud=0 opacities=,0,0 lefts=,0, poss=c,,c indexes=1000,2000,3000]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "26886",
+      "original": "Is she saying that the situation corrects itself as soon as you notice something is wrong with it?[lr]",
+      "traduccion": "¿Está diciendo que la situación se corrige sola en cuanto notas que algo anda mal?[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "26887",
+      "original": "In other words, thinking that it's correct is a mistake.[lr]",
+      "traduccion": "En otras palabras, creer que todo está bien es un error.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "26888",
+      "original": "Then... [move textoff=0 time=100 path=(0,0,0)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,0) storage=fd07(背景) accel=0][move textoff=0 time=100 path=(0,0,0)(0,0,255)(0,0,200)(0,0,155)(0,0,100)(0,0,55)(0,0,0)(0,0,255)(0,0,100)(0,0,0)(0,0,0) storage=white accel=0]If I assume that events that aren't correct, and that events which would normally never occur in Fuyuki [font italic=true]are[font italic=false] correct...",
+      "traduccion": "Entonces... [move textoff=0 time=100 path=(0,0,0)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,255)(0,0,0) storage=fd07(背景) accel=0][move textoff=0 time=100 path=(0,0,0)(0,0,255)(0,0,200)(0,0,155)(0,0,100)(0,0,55)(0,0,0)(0,0,255)(0,0,100)(0,0,0)(0,0,0) storage=white accel=0]Si supongo que las cosas que están mal, y que nunca ocurrirían normalmente en Fuyuki, [font italic=true]sí[font italic=false] están bien..."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "26889",
+      "original": "\"You look like you know something. What happened while I was gone?\"[lr]",
+      "traduccion": "\"Parece que sabes algo. ¿Qué pasó mientras yo no estaba?\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "26890",
+      "original": "\"Nothing. Nothing at all, but...\"[lr]",
+      "traduccion": "\"Nada. No pasó absolutamente nada, pero...\".[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "26891",
+      "original": "Where did I acquire this extra knowledge?",
+      "traduccion": "¿De dónde saqué todo lo que sé de más?"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "26892",
+      "original": "\"...There's something I want to tell you.[lr]",
+      "traduccion": "\"...Hay algo que quiero contarte.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "26893",
+      "original": "I don't know why I'm saying this...\"[lr]",
+      "traduccion": "No sé por qué te digo esto...\".[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "26894",
+      "original": "As calmly as I can manage, I explain my thoughts.[lr]",
+      "traduccion": "Con toda la calma que puedo, le explico lo que pienso.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "26895",
+      "original": "I recount my battle against Archer, which hasn't happened yet.[lr]",
+      "traduccion": "Le cuento mi combate contra Archer, que todavía no ha ocurrido.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "26896",
+      "original": "I describe how Saber will fall fighting a Master I've never seen.[lr]",
+      "traduccion": "Le describo cómo caerá Saber al luchar contra una Master que nunca he visto.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "26897",
+      "original": "I tell her the story of Fuyuki City that ends in four days.",
+      "traduccion": "Le cuento la historia de la ciudad de Fuyuki, que acaba en cuatro días."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "26898",
+      "original": "\"...Just to be sure, you only [font italic=true]know of[font italic=false] these events, right? You haven't seen them personally, or experienced the fourth day yet.\"[lr]",
+      "traduccion": "\"...Para estar segura, tú solo [font italic=true]sabes de[font italic=false] esos sucesos, ¿verdad? No los has visto en persona ni has vivido todavía el cuarto día\".[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "26899",
+      "original": "\"Yeah. I only know of them. It's not like I dreamed of them or heard about them from somewhere.\"",
+      "traduccion": "\"Sí. Solo sé de ellos. No es que los haya soñado ni que me los hayan contado\"."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "26900",
+      "original": "\"And you still know of them. If they happen in this town, then you're aware of them, somehow.[lr]",
+      "traduccion": "\"Y aun así sabes de ellos. Si ocurren en esta ciudad, de alguna manera estás al tanto.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "26901",
+      "original": "But right now, you can't remember them because you don't know them [font italic=true]yet[font italic=false].\"",
+      "traduccion": "Pero ahora mismo no los puedes recordar porque [font italic=true]todavía[font italic=false] no los conoces\"."
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "26902",
+      "original": "\"At that point, it's not like you're [font italic=true]starting over[font italic=false]. It's only you that's in that state while Sakura and I are normal, so it doesn't apply to all of Fuyuki.[lr]",
+      "traduccion": "\"Entonces, no es que [font italic=true]vuelvas a empezar[font italic=false]. Solo tú estás en ese estado. Sakura y yo estamos como siempre, así que no afecta a toda Fuyuki.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "26903",
+      "original": "...No. Is it that Fuyuki is like this only during these four days, and you're the only one who can watch it from the side...?\"",
+      "traduccion": "...No. ¿Será que Fuyuki está así solo durante esos cuatro días y tú eres el único que puede observar lo que pasa desde fuera...?\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "26904",
+      "original": "...What I told Tohsaka about is the end of the fourth day, which I somehow know about.[lr]",
+      "traduccion": "...Lo que le conté a Tohsaka fue el final del cuarto día, que de alguna manera conozco.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "26905",
+      "original": "Shirou Emiya doesn't have a future beyond the fourth day.[lr]",
+      "traduccion": "Shirou Emiya no tiene futuro después del cuarto día.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "26906",
+      "original": "Tohsaka mumbles to herself, contemplating what it means.",
+      "traduccion": "Tohsaka murmura para sí, pensando en lo que eso significa."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "26907",
+      "original": "\"...I see. The war hasn't been restarted. It's being reenacted. That would explain how all of the Servants are present. In that case, um...only one person is lying, not everyone...\"[lr]",
+      "traduccion": "\"...Ya veo. La guerra no se reanudó. La están recreando. Eso explicaría que todos los Servants estén aquí. Si es así, eh... solo una persona miente. No todas...\".[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "26908",
+      "original": "Tohsaka's expression is grave.[lr]",
+      "traduccion": "Tohsaka pone cara seria.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "26909",
+      "original": "Grave as if she just thought of something unpleasant.",
+      "traduccion": "Tan seria como si acabara de pensar en algo desagradable."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "26910",
+      "original": "\"Tohsaka...? Did you figure something out about this absurd situation?\"[lr]",
+      "traduccion": "\"...¿Tohsaka? ¿Descubriste algo sobre esta situación absurda?\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "26911",
+      "original": "\"...Yeah. On the [font italic=true]big[font italic=false] presumption that what you're saying is true, I think I've more or less figured out how this works.\"[lr]",
+      "traduccion": "\"...Sí. Suponiendo, y ya es [font italic=true]mucho[font italic=false] suponer, que lo que dices es verdad, creo que más o menos entiendo cómo funciona\".[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "26912",
+      "original": "That sounds promising.[lr]",
+      "traduccion": "Eso suena prometedor.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "26913",
+      "original": "I'm a little sad she doesn't completely believe me, though.",
+      "traduccion": "Aunque me entristece un poco que no me crea del todo."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "26914",
+      "original": "\"Okay. What I'm going to say is just a thought exercise based on your tall tale. It has [cacheimage storage=凛私服12a(中)][wvl canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服12a(中)]absolutely [cacheimage storage=凛私服14b(中)][wvl canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服14b(中)]nothing [cacheimage storage=凛私服06a(中)][wvl canskip=0 time=500][chgfg textoff=0 time=300 storage=凛私服06a(中)]to do with the state of the town, so keep that in mind as you listen.\"[cacheimage storage=凛私服11c(中)][wvs][chgfg textoff=0 time=200 storage=凛私服11c(中)][lr]",
+      "traduccion": "\"Bien. Lo que voy a decir es solo un ejercicio mental basado en tu cuento. No tiene [cacheimage storage=凛私服12a(中)][wvl canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服12a(中)]absolutamente [cacheimage storage=凛私服14b(中)][wvl canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服14b(中)]nada [cacheimage storage=凛私服06a(中)][wvl canskip=0 time=500][chgfg textoff=0 time=300 storage=凛私服06a(中)]que ver con lo que pasa en la ciudad, así que tenlo presente\".[cacheimage storage=凛私服11c(中)][wvs][chgfg textoff=0 time=200 storage=凛私服11c(中)][lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "26915",
+      "original": "\"Got it. It's just a wild theory.\"",
+      "traduccion": "\"Entendido. Es solo una teoría descabellada\"."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "26916",
+      "original": "\"Not even that. It's just an arrangement of everything in order to coherently explain your wild story.[lr]",
+      "traduccion": "\"Ni siquiera eso. Solo he ordenado las cosas para que tu historia descabellada tenga sentido.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "26917",
+      "original": "All right. Um, where's my glasses...\"[lr]",
+      "traduccion": "Bien. Eh, ¿dónde están mis lentes...?\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "26918",
+      "original": "Ms. Tohsaka fishes a pair of spectacles out of her bag.[lr]",
+      "traduccion": "La señorita Tohsaka saca unos lentes de su bolso.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "26919",
+      "original": "It's been a while since I've seen her in lecture mode.",
+      "traduccion": "Hacía tiempo que no la veía ponerse en modo profesora."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "26920",
+      "original": "\"Now, according to what you said, there's clearly something strange about these four days, October 8th to the 11th.[lr]",
+      "traduccion": "\"Según lo que dijiste, es evidente que pasa algo raro en esos cuatro días, del 8 al 11 de octubre.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "26921",
+      "original": "Saber and Rider say that the Holy Grail War has resumed, but that doesn't make sense.[lr]",
+      "traduccion": "Saber y Rider dicen que la Holy Grail War se reanudó, pero eso no tiene sentido.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "26922",
+      "original": "...You know it, don't you? If the war really picked up where we left off, then we would be missing people.\"",
+      "traduccion": "...Lo sabes, ¿verdad? Si la guerra de verdad hubiera continuado donde la dejamos, faltaría gente\"."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "26923",
+      "original": "Right.[lr]",
+      "traduccion": "Cierto.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "26924",
+      "original": "If this was a continuation, then the parties who dropped out half a year ago shouldn't exist.",
+      "traduccion": "Si esto fuera una continuación, quienes quedaron fuera hace medio año no deberían existir."
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "b1f80694ae136765d28147dc0beaba556e416ee294df7cdb41909ffb8d922039",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/70p79ab9uvnvm0kvmji13e02jg.epk",
+  "entradas": [
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "12811",
+      "original": "\"Khh... What admirable dedication it is to give flowers to your compatriot that you fight alongside in this day and age where there are no social obligations.[lr]",
+      "traduccion": "\"Ghh... Qué lealtad tan admirable. En estos tiempos en que nadie le debe nada a nadie, ¡tú le llevas flores a alguien que lucha a tu lado![lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "12812",
+      "original": "I haven't been able to get along with archers lately, but I think I'd be able to get along with you!\"",
+      "traduccion": "Últimamente no he podido llevarme bien con los arqueros, ¡pero creo que contigo sí me llevaría bien!\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "12814",
+      "original": "This man must be thinking that kyudo club is some combat massacre group that has each other's backs.",
+      "traduccion": "Este hombre debe de creer que el club de kyudo es una banda de guerreros sanguinarios que se cubren las espaldas."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "12815",
+      "original": "\"You're gonna make them cry. Actually, they're gonna cry. I can imagine them dying, thinking about how being cared for by a woman like you is a blessing in disguise!\"[lr]",
+      "traduccion": "\"Vas a hacer que llore. No, seguro que llora. ¡Me la imagino muriendo y pensando que al final fue una suerte que una mujer como tú la cuidara!\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "12816",
+      "original": "\"They didn't die. I don't want a flower offering... Ugh, what are you making!?\"[lr]",
+      "traduccion": "\"No se murió. No quiero una ofrenda floral... Uf, ¡¿qué estás preparando?!\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "12817",
+      "original": "I stop Lancer from choosing funeral flowers.[lr]",
+      "traduccion": "Detengo a Lancer antes de que escoja más flores para un funeral.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "12818",
+      "original": "...But to be honest, he does have pretty good taste in bouquet making.",
+      "traduccion": "...Aunque, para ser sincero, tiene bastante buen gusto para armar ramos."
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "12819",
+      "original": "\"A warrior... [cacheimage storage=美綴01a(中)][wvl canskip=0 time=400][chgfg storage=美綴01a(中) pos=r time=400 textoff=0]Do you do any martial arts too, Mr. Clerk?\"[lr]",
+      "traduccion": "\"Un guerrero... [cacheimage storage=美綴01a(中)][wvl canskip=0 time=400][chgfg storage=美綴01a(中) pos=r time=400 textoff=0]¿Usted también practica alguna arte marcial, señor florista?\"[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "12820",
+      "original": "\"Huh? Well, I did it all; from sword fighting, to using a bow, to using a tank. [cacheimage storage=ランサーエプロン花屋01a(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01a(中)]Although my main profession is using a spear.\"[lr]",
+      "traduccion": "\"¿Eh? Bueno, he hecho de todo: luchar con espada, usar un arco, manejar un tanque. [cacheimage storage=ランサーエプロン花屋01a(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01a(中)]Aunque mi especialidad es la lanza.\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "12821",
+      "original": "\"Spearmanship? Is it an ancient martial art?\"[lr]",
+      "traduccion": "\"¿La lanza? ¿Es un arte marcial antiguo?\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "12822",
+      "original": "\"...?\"[lr]",
+      "traduccion": "\"...¿?\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "12823",
+      "original": "He makes an expression as if wondering what that is.",
+      "traduccion": "Pone cara de preguntarse qué es eso."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "12824",
+      "original": "\"...Mitsuzuri. Doesn't that kinda stuff not matter?[lr]",
+      "traduccion": "\"...Mitsuzuri. ¿Y eso qué importa?[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "12825",
+      "original": "More than that, can you actually make the get-well flowers?\"[lr]",
+      "traduccion": "Y tú, ¿puedes preparar de una vez un ramo para alguien que está enfermo?\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "12826",
+      "original": "\"What, Emiya? You sound dissatisfied. What's wrong with enjoying martial arts?\"",
+      "traduccion": "\"¿Qué pasa, Emiya? Suenas molesto. ¿Qué tiene de malo que a alguien le gusten las artes marciales?\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "12827",
+      "original": "\"Haha, I had a little something with him, so he's still holding a grudge. [cacheimage storage=ランサーエプロン花屋01b(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01b(中)]He's so persistent, geez. He should put up with it since he's alive.\"[lr]",
+      "traduccion": "\"Ja, ja. El chico y yo tuvimos un pequeño roce y todavía me guarda rencor. [cacheimage storage=ランサーエプロン花屋01b(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01b(中)]Uf, qué insistente. Debería conformarse con seguir vivo.\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "12829",
+      "original": "What a terrifying theory.[lr]",
+      "traduccion": "Qué manera tan aterradora de ver las cosas.[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "12830",
+      "original": "Is he some gambler pretending not to know while piercing through a person's heart, saying, \"It's not murder if I don't get caught\"?",
+      "traduccion": "¿Será de esos que le atraviesan el corazón a alguien y luego se hacen los desentendidos, convencidos de que \"si no me atrapan, no es asesinato\"?"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "12831",
+      "original": "\"Emiya. I don't know why, but I don't admire holding grudges about matches. Even if you quit kyudo, I don't want you to forget the mentality of a martial artist at the very least.[lr]",
+      "traduccion": "\"Emiya. No sé qué pasó, pero me parece mal guardar rencor por un combate. Aunque hayas dejado el kyudo, por lo menos no olvides la actitud de un artista marcial.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "12832",
+      "original": "Just because you had a little something, why are you sulking that much?\"[lr]",
+      "traduccion": "¿Por qué te enfurruñas tanto por un pequeño roce?\"[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "12833",
+      "original": "Fool.[lr]",
+      "traduccion": "Ingenua.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "12834",
+      "original": "If you think you can just sweep everything under the rug because I'm still alive, then this world is no better than a stirring coliseum.",
+      "traduccion": "Si crees que todo se puede dar por olvidado porque sigo vivo, entonces el mundo no es más que un coliseo en plena función."
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "12835",
+      "original": "\"But it's my first time meeting a spearman. I use a polearm.\"[lr]",
+      "traduccion": "\"Es la primera vez que conozco a un lancero. Yo uso un arma de asta.\"[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "12836",
+      "original": "\"Yeah. Come to think of it, that's your number one specialty, huh?\"[lr]",
+      "traduccion": "\"Sí. Ahora que lo pienso, esa es tu especialidad, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "12837",
+      "original": "\"Yeah, there's a strong impression that it's a martial art for powerless girls, so it's a martial art that doesn't have much to do with boys.\"",
+      "traduccion": "\"Sí. Está muy extendida la idea de que es un arte marcial para chicas sin fuerza, así que pocos chicos lo practican.\""
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "12838",
+      "original": "\"I see. So it's like a halberd... [cacheimage storage=ランサーエプロン花屋01b(中)][wvl][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01b(中)]But you know, there's no such thing as men or women in warriors. That's just about whether it suits you or not. At any rate, my spear is[line len=2]\"[lr]",
+      "traduccion": "\"Ya veo. Algo así como una alabarda... [cacheimage storage=ランサーエプロン花屋01b(中)][wvl][chgfg textoff=0 time=300 storage=ランサーエプロン花屋01b(中)]Pero, ¿sabes? Entre guerreros da igual si eres hombre o mujer. Depende de si el arma te va bien. En fin, mi lanza[line len=2]\"[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "12839",
+      "original": "\"Hey, wait. That is[line len=2]\"",
+      "traduccion": "\"Eh, espera. Eso es[line len=2]\""
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "12840",
+      "original": "\"...Hrrk!\"[lr]",
+      "traduccion": "\"...¡Ghj!\"[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "12841",
+      "original": "He effortlessly and smoothly swings a spear close to two meters as if handling a flower arrangement tool.[lr]",
+      "traduccion": "Blande con soltura una lanza de casi dos metros como si fuera un utensilio para arreglar flores.[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "12842",
+      "original": "The spear transforms into a whip with just the snap of the wrist, and it flies freely through the store[line len=2]",
+      "traduccion": "Con un giro de muñeca, la lanza se convierte en un látigo y vuela libremente por la tienda[line len=2]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "12843",
+      "original": "\"As you can see, this was handed down directly from one female warrior. Though it's unfortunate that she's not known very well in this country.\"[lr]",
+      "traduccion": "\"Como puedes ver, me lo enseñó directamente una guerrera. Lástima que en este país no sea muy conocida.\"[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "12844",
+      "original": "Without letting a single petal fall from the store interior which is covered in flowers, he grabs only the flowers that he wants.",
+      "traduccion": "De entre todas las flores de la tienda, recoge solo las que quiere sin que caiga un solo pétalo."
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "12845",
+      "original": "\"...That's a rare trans[line len=2]I mean, yes.\"[lr]",
+      "traduccion": "\"...Vaya transfor[line len=2]digo, sí.\"[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "12846",
+      "original": "It's more rare for someone to get a spear out to cut flowers.",
+      "traduccion": "Más raro todavía es sacar una lanza para cortar flores."
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "12847",
+      "original": "\"So, can I take it that we're long-handled spear buddies?\"[lr]",
+      "traduccion": "\"Entonces, ¿puedo decir que somos compañeros de armas de asta?\"[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "12848",
+      "original": "\"T-That would be an honor! Compared to your wonderful spearmanship skills, [cacheimage storage=美綴02c(中)][wvl][chgfg textoff=0 time=200 storage=美綴02c(中)]I am[line len=2]\"[lr]",
+      "traduccion": "\"¡S-Sería un honor! Comparada con su extraordinario dominio de la lanza, [cacheimage storage=美綴02c(中)][wvl][chgfg textoff=0 time=200 storage=美綴02c(中)]yo[line len=2]\"[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "12849",
+      "original": "\"Well, more than his skills, his lack of common sense of swinging around a spear in a flower shop is...\"[lr]",
+      "traduccion": "\"Bueno, más que su destreza, lo que me llama la atención es la poca sensatez de blandir una lanza en una florería...\"[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "12850",
+      "original": "What, even Mitsuzuri is going insane.",
+      "traduccion": "Pero bueno. Hasta Mitsuzuri está perdiendo la cabeza."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "12851",
+      "original": "\"Um, where did you learn your spearmanship? If you can please tell me... Um, I would love to hear.\"[lr]",
+      "traduccion": "\"Eh, ¿dónde aprendió a usar la lanza? Si me lo pudiera contar... Eh, me encantaría oírlo.\"[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "12852",
+      "original": "\"I have enough stories to tell as the flowers here, enough to sell...[wvl][se volume=80 storage=se359.wav][cacheimage storage=ランサーエプロン花屋01g(中)][wvl canskip=0 time=400][chgfg time=300 textoff=0 storage=ランサーエプロン花屋01g(中)] All right, it's finished.\"[lr]",
+      "traduccion": "\"Tengo tantas historias como flores en la tienda. Podría hasta venderlas...[wvl][se volume=80 storage=se359.wav][cacheimage storage=ランサーエプロン花屋01g(中)][wvl canskip=0 time=400][chgfg time=300 textoff=0 storage=ランサーエプロン花屋01g(中)] Bien, ya está listo.\"[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "12853",
+      "original": "\"Oh...\"[lr]",
+      "traduccion": "\"Ah...\"[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "12854",
+      "original": "Lancer hands her the completed bouquet.",
+      "traduccion": "Lancer le entrega el ramo terminado."
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "12855",
+      "original": "\"It's soft and kind... I can feel the emotions of the person who made it. Even though you're such a great fighter.\"[lr]",
+      "traduccion": "\"Es tan delicado... Se siente el cariño de quien lo hizo. Y eso que es usted tan buen luchador.\"[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "12856",
+      "original": "Mitsuzuri looks at the flowers in awe.",
+      "traduccion": "Mitsuzuri mira las flores maravillada."
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "12857",
+      "original": "\"...Hm, it is nice after all.\"[lr]",
+      "traduccion": "\"...Mmm, sí que queda bien.\"[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "12858",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "12859",
+      "original": "\"Flowers look great with a beautiful martial artist. It's what you call eye candy.\"[lr]",
+      "traduccion": "\"A una artista marcial tan guapa le sientan bien las flores. Da gusto verlo.\"[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "12860",
+      "original": "Lancer laughs while brushing off his apron.",
+      "traduccion": "Lancer se ríe mientras se sacude el delantal."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "12861",
+      "original": "\"Oh...\"[lr]",
+      "traduccion": "\"Ah...\"[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "12862",
+      "original": "\"It's not flattery. It's my true feelings.\"[lr]",
+      "traduccion": "\"No lo digo por halagarte. Es lo que pienso.\"[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "12863",
+      "original": "\"Haha... [cacheimage storage=美綴02i頬(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=美綴02i頬(中)]But, I don't feel bad hearing you say that.\"",
+      "traduccion": "\"Ja, ja... [cacheimage storage=美綴02i頬(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=美綴02i頬(中)]Pues no me molesta oírlo.\""
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "12864",
+      "original": "Mitsuzuri is smiling happily.[lr]",
+      "traduccion": "Mitsuzuri sonríe de buena gana.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "12865",
+      "original": "I've known Mitsuzuri since we got into Homurahara, but this is my first time seeing her act so feminine.",
+      "traduccion": "Conozco a Mitsuzuri desde que entramos en Homurahara, y es la primera vez que la veo actuar de una forma tan femenina."
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "12866",
+      "original": "\"Then, this is for you.\"[lr]",
+      "traduccion": "\"Entonces, esto es para ti.\"[lr]"
+    }
+  ]
+}

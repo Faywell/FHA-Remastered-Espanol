@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "ada555dd2974929d877e9c88b8c60be838b96aa98ff4b427402958aa9776a957",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/56jnklgl3nm34g2h62hpj56khs.epk",
+  "entradas": [
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "31563",
+      "original": "And all at once,[lr]",
+      "traduccion": "Y, de golpe,[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "31564",
+      "original": "the mage loses her will to fight.[lr]",
+      "traduccion": "la maga pierde las ganas de luchar.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "31565",
+      "original": "She's on the verge of weeping after taking one look at the enemy.[lr]",
+      "traduccion": "Está al borde del llanto con solo ver a su enemigo.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "31566",
+      "original": "...Until Lancer's heartless words break the dam on her tears.",
+      "traduccion": "...Hasta que las palabras despiadadas de Lancer abren el dique que contenía sus lágrimas."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "31567",
+      "original": "\"Oi. I'm about to kill you, you know.\"[lr]",
+      "traduccion": "\"Oye. Voy a matarte, ¿lo sabes?\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "31568",
+      "original": "\"Eh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "31569",
+      "original": "She puts up her fists in fright.[lr]",
+      "traduccion": "Alza los puños, asustada.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "31570",
+      "original": "The gesture doesn't have the same steel it did earlier.",
+      "traduccion": "El gesto ya no tiene la firmeza de antes."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "31571",
+      "original": "\"W-wait, please. I...I don't have any reason to fight you.[lr]",
+      "traduccion": "\"E-espera, por favor. Yo... no tengo ningún motivo para luchar contigo.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "31572",
+      "original": "You shouldn't have any reason to fight me, either.\"[lr]",
+      "traduccion": "Tú tampoco deberías tener motivo para luchar conmigo.\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "31573",
+      "original": "\"Sure I do. You're here to win the Holy Grail War.[lr]",
+      "traduccion": "\"Claro que sí. Estás aquí para ganar la Holy Grail War.[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "31574",
+      "original": "The war won't end until all other Servants are defeated.[lr]",
+      "traduccion": "La guerra no acabará hasta que todos los demás Servants hayan caído.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "31575",
+      "original": "Right now, you're here to kill me.\"",
+      "traduccion": "Ahora mismo estás aquí para matarme.\""
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "31576",
+      "original": "The shadow laughs.[lr]",
+      "traduccion": "La sombra se ríe.[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "31577",
+      "original": "It's a chuckle of agreement.",
+      "traduccion": "Es una risita de aprobación."
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "31578",
+      "original": "\"No[line len=2]I...[shock vmax=10 time=300 count=-3]I won't fight you...![lr]",
+      "traduccion": "\"No[line len=2]yo...[shock vmax=10 time=300 count=-3]¡No lucharé contigo...![lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "31579",
+      "original": "Yeah, I won't. I won't do it, [wvl][shock vmax=10 time=300 count=-3]I'm not going to fight you![lr]",
+      "traduccion": "Sí, no lo haré. No lo haré, [wvl][shock vmax=10 time=300 count=-3]¡no voy a luchar contigo![lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "31580",
+      "original": "Because, I mean... [cacheimage storage=バゼット02i(遠)][wvl canskip=0 time=600][chgfg textoff=0 pos=c time=300 storage=バゼット02i(遠)]Don't you...[line len=3][wvl canskip=0 time=300]know...me...?\"",
+      "traduccion": "Porque, digo... [cacheimage storage=バゼット02i(遠)][wvl canskip=0 time=600][chgfg textoff=0 pos=c time=300 storage=バゼット02i(遠)]¿No...[line len=3][wvl canskip=0 time=300]me... conoces...?\""
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "31581",
+      "original": "\"I don't have a damn clue who you are. I've never seen such a loser in my life.\"[lr]",
+      "traduccion": "\"No tengo la menor idea de quién eres. Nunca vi a nadie tan patético en mi vida.\"[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "31582",
+      "original": "At Lancer's last remark,[lr]",
+      "traduccion": "Al oír las últimas palabras de Lancer,[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "31583",
+      "original": "the mage sags like a puppet with its strings cut.[lr]",
+      "traduccion": "la maga se desploma como una marioneta a la que le cortan los hilos.[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "31584",
+      "original": "\"...Then, are you my enemy?\"[lr]",
+      "traduccion": "\"...Entonces, ¿eres mi enemigo?\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "31585",
+      "original": "Before she completely collapses, she forces herself to stay on her feet.",
+      "traduccion": "Antes de caer por completo, se obliga a mantenerse en pie."
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "31586",
+      "original": "\"That's right. Ath nGabla, the Shoal of Four Branches. As a rune user, you know what that means.\"[lr]",
+      "traduccion": "\"Eso es. Ath nGabla, the Shoal of Four Branches. Usas runas, así que sabes lo que significa.\"[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "31587",
+      "original": "\"...Warriors who enter the circle cannot flee.[lr]",
+      "traduccion": "\"...Los guerreros que entran en el círculo no pueden huir.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "31588",
+      "original": "And warriors who see the circle cannot retreat.[lr]",
+      "traduccion": "Y los guerreros que ven el círculo no pueden retirarse.[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "31589",
+      "original": "...It is a great geas of dueling, passed down to us from the Knights of the Red Branch.\"",
+      "traduccion": "...Es un poderoso geas de duelo, legado por los Caballeros de la Rama Roja.\""
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "31590",
+      "original": "So that's what Lancer's engraving really does.[lr]",
+      "traduccion": "Así que eso es lo que hacen las marcas de Lancer.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "31591",
+      "original": "The mage regains her warrior's mien, and the spearman takes hold of his weapon with both hands.",
+      "traduccion": "La maga recupera su temple de guerrera y el lancero empuña su arma con ambas manos."
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "31592",
+      "original": "...The air freezes.[lr]",
+      "traduccion": "...El aire se congela.[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "31593",
+      "original": "Lancer's Noble Phantasm awaits its owner's command.",
+      "traduccion": "El Noble Phantasm de Lancer aguarda la orden de su dueño."
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "31594",
+      "original": "Ten meters away, the mage stands poised for battle, a lead-colored sphere floating behind her.[lr]",
+      "traduccion": "A diez metros, la maga se prepara para el combate. Detrás de ella flota una esfera de color plomo.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "31595",
+      "original": "That sphere must be Bazett Fraga McRemitz's greatest secret[line len=2]Fragarach, a magical relic from the Age of Gods.[lr]",
+      "traduccion": "Esa esfera debe de ser el mayor secreto de Bazett Fraga McRemitz[line len=2]Fragarach, una reliquia mágica de la Era de los Dioses.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "31596",
+      "original": "Lancer knows its power. He even dubbed it the ultimate interception Mystic Code.",
+      "traduccion": "Lancer conoce su poder. Hasta la llamó el Mystic Code de intercepción definitivo."
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "31597",
+      "original": "Even knowing that, he still can't hold back against her.[lr]",
+      "traduccion": "Aun sabiéndolo, no consigue contenerse ante ella.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "31598",
+      "original": "\"Your heart...\"[lr]",
+      "traduccion": "\"Tu corazón...\"[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "31599",
+      "original": "The spearman tenses his arms.[lr]",
+      "traduccion": "El lancero tensa los brazos.[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "31600",
+      "original": "He isn't going to throw it. Lancer turns his body itself into a spear.",
+      "traduccion": "No va a arrojarla. Lancer convierte su propio cuerpo en una lanza."
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "31601",
+      "original": "\"...Answerer.\"[lr]",
+      "traduccion": "\"...Answerer.\"[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "31602",
+      "original": "Bazett deploys the sphere.[lr]",
+      "traduccion": "Bazett despliega la esfera.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "31603",
+      "original": "She levels the sword of the gods[line len=2]protected by a curse, a concept[line len=2]at the spearman's heart.[lr]",
+      "traduccion": "Apunta la espada de los dioses[line len=2]protegida por una maldición, un concepto[line len=2]al corazón del lancero.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "31604",
+      "original": "\"...is mine!!!\"",
+      "traduccion": "\"¡Es mío!\""
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "31605",
+      "original": "Simultaneously, True Names are invoked and weapons are launched.[lr]",
+      "traduccion": "Al mismo tiempo, se invocan los True Names y se lanzan las armas.[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "31606",
+      "original": "First is the cursed crimson spear, Gáe Bolg.[lr]",
+      "traduccion": "Primero, la lanza carmesí maldita, Gáe Bolg.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "31607",
+      "original": "\"You underestimate me, Servant!\"[lr]",
+      "traduccion": "\"¡Me subestimas, Servant!\"[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "31608",
+      "original": "Fragarach, the Retrograde Sword of Light, intercepts Gáe Bolg.[lr]",
+      "traduccion": "Fragarach, the Retrograde Sword of Light, intercepta a Gáe Bolg.[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "31609",
+      "original": "There's no such thing as \"wait and see\" when it comes to Ath nGabla.[lr]",
+      "traduccion": "En Ath nGabla no hay lugar para «esperar y ver».[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "31610",
+      "original": "Both fighters move to annihilate each other with their most powerful attacks!",
+      "traduccion": "¡Ambos combatientes intentan aniquilarse con sus ataques más poderosos!"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "31611",
+      "original": "Two points intersect.[lr]",
+      "traduccion": "Dos puntas se cruzan.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "31612",
+      "original": "Each attack is meant to slay its target.[lr]",
+      "traduccion": "Cada ataque está hecho para matar a su objetivo.[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "31613",
+      "original": "The spearman has no shield to block the sword, and the mage has no way to evade the spear.[lr]",
+      "traduccion": "El lancero no tiene escudo para detener la espada y la maga no tiene forma de esquivar la lanza.[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "31614",
+      "original": "However...if both fighters attack each other at the same time, then the mage won't be hurt.[lr]",
+      "traduccion": "Sin embargo... si los dos se atacan al mismo tiempo, la maga no sufrirá daño.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "31615",
+      "original": "Just a sliver.[lr]",
+      "traduccion": "Basta una fracción.[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "31616",
+      "original": "As long as the mage's blade strikes home just slightly faster, the duel will end in her favor.",
+      "traduccion": "Con que la hoja de la maga dé en el blanco un poco antes, el duelo terminará a su favor."
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "31617",
+      "original": "Fragarach, the Retrograde Sword of Light.[lr]",
+      "traduccion": "Fragarach, the Retrograde Sword of Light.[lr]"
+    }
+  ]
+}

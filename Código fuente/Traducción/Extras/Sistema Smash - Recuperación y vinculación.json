@@ -1,0 +1,574 @@
+{
+  "sha256_origen": "461a3d80ed43623e9c888364d49346f3d196babc45cfd539fc1e9e87f893bf33",
+  "contenedor": "smashboot.dat",
+  "ruta_interna": ".smash/locale/us/epk/smashsysteminternalstring.epk",
+  "entradas": [
+    {
+      "linea": 159,
+      "columna": "jp",
+      "id": "20002",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 160,
+      "columna": "jp",
+      "id": "20003",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 161,
+      "columna": "jp",
+      "id": "20004",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 162,
+      "columna": "jp",
+      "id": "20005",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 163,
+      "columna": "jp",
+      "id": "20006",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 164,
+      "columna": "jp",
+      "id": "20007",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 165,
+      "columna": "jp",
+      "id": "20008",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 166,
+      "columna": "jp",
+      "id": "20009",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 167,
+      "columna": "jp",
+      "id": "20010",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 168,
+      "columna": "jp",
+      "id": "20011",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 169,
+      "columna": "jp",
+      "id": "20012",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 170,
+      "columna": "jp",
+      "id": "20400",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 171,
+      "columna": "jp",
+      "id": "20401",
+      "original": "Unable to connect to server. Authentication failed.",
+      "traduccion": "No se pudo conectar al servidor. Falló la autenticación."
+    },
+    {
+      "linea": 172,
+      "columna": "jp",
+      "id": "20403",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 173,
+      "columna": "jp",
+      "id": "20404",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 174,
+      "columna": "jp",
+      "id": "20407",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 175,
+      "columna": "jp",
+      "id": "20408",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 176,
+      "columna": "jp",
+      "id": "20499",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 177,
+      "columna": "jp",
+      "id": "20500",
+      "original": "An error occurred while accessing the server.",
+      "traduccion": "Se produjo un error al acceder al servidor."
+    },
+    {
+      "linea": 178,
+      "columna": "jp",
+      "id": "20502",
+      "original": "An error occurred while accessing the server.",
+      "traduccion": "Se produjo un error al acceder al servidor."
+    },
+    {
+      "linea": 179,
+      "columna": "jp",
+      "id": "20503",
+      "original": "An error occurred while accessing the server.",
+      "traduccion": "Se produjo un error al acceder al servidor."
+    },
+    {
+      "linea": 180,
+      "columna": "jp",
+      "id": "20599",
+      "original": "An error occurred while accessing the server.",
+      "traduccion": "Se produjo un error al acceder al servidor."
+    },
+    {
+      "linea": 181,
+      "columna": "jp",
+      "id": "29999",
+      "original": "A network error has occurred.",
+      "traduccion": "Se produjo un error de red."
+    },
+    {
+      "linea": 182,
+      "columna": "jp",
+      "id": "30000",
+      "original": "An error occurred while accessing the server.",
+      "traduccion": "Se produjo un error al acceder al servidor."
+    },
+    {
+      "linea": 183,
+      "columna": "jp",
+      "id": "30001",
+      "original": "Failed to connect to server.",
+      "traduccion": "No se pudo conectar al servidor."
+    },
+    {
+      "linea": 184,
+      "columna": "jp",
+      "id": "30002",
+      "original": "An error occurred while accessing the server.",
+      "traduccion": "Se produjo un error al acceder al servidor."
+    },
+    {
+      "linea": 185,
+      "columna": "jp",
+      "id": "30003",
+      "original": "An error occurred while accessing the server.",
+      "traduccion": "Se produjo un error al acceder al servidor."
+    },
+    {
+      "linea": 186,
+      "columna": "jp",
+      "id": "30004",
+      "original": "An error occurred while accessing the server.",
+      "traduccion": "Se produjo un error al acceder al servidor."
+    },
+    {
+      "linea": 187,
+      "columna": "jp",
+      "id": "30005",
+      "original": "An error occurred while accessing the server.",
+      "traduccion": "Se produjo un error al acceder al servidor."
+    },
+    {
+      "linea": 188,
+      "columna": "jp",
+      "id": "30006",
+      "original": "Server connection disconnected due to inactivity. ",
+      "traduccion": "Se perdió la conexión con el servidor por inactividad. "
+    },
+    {
+      "linea": 189,
+      "columna": "jp",
+      "id": "30007",
+      "original": "The server connection was disconnected  because another device logged in.",
+      "traduccion": "Se cerró la conexión con el servidor porque se inició sesión desde otro dispositivo."
+    },
+    {
+      "linea": 190,
+      "columna": "jp",
+      "id": "30008",
+      "original": "Currently this account can not be used.",
+      "traduccion": "Por el momento no se puede usar esta cuenta."
+    },
+    {
+      "linea": 191,
+      "columna": "jp",
+      "id": "31000",
+      "original": "An error occurred while accessing the server.",
+      "traduccion": "Se produjo un error al acceder al servidor."
+    },
+    {
+      "linea": 192,
+      "columna": "jp",
+      "id": "31001",
+      "original": "An error occurred while accessing the server.",
+      "traduccion": "Se produjo un error al acceder al servidor."
+    },
+    {
+      "linea": 193,
+      "columna": "jp",
+      "id": "31100",
+      "original": "An internal error occurred while accessing the server.",
+      "traduccion": "Se produjo un error interno al acceder al servidor."
+    },
+    {
+      "linea": 194,
+      "columna": "jp",
+      "id": "31101",
+      "original": "An internal error occurred while accessing the server.",
+      "traduccion": "Se produjo un error interno al acceder al servidor."
+    },
+    {
+      "linea": 195,
+      "columna": "jp",
+      "id": "31102",
+      "original": "An internal error occurred while accessing the server.",
+      "traduccion": "Se produjo un error interno al acceder al servidor."
+    },
+    {
+      "linea": 196,
+      "columna": "jp",
+      "id": "31103",
+      "original": "An internal error occurred while accessing the server.",
+      "traduccion": "Se produjo un error interno al acceder al servidor."
+    },
+    {
+      "linea": 197,
+      "columna": "jp",
+      "id": "31104",
+      "original": "An internal error occurred while accessing the server.",
+      "traduccion": "Se produjo un error interno al acceder al servidor."
+    },
+    {
+      "linea": 198,
+      "columna": "jp",
+      "id": "31105",
+      "original": "An internal error occurred while accessing the server.",
+      "traduccion": "Se produjo un error interno al acceder al servidor."
+    },
+    {
+      "linea": 199,
+      "columna": "jp",
+      "id": "31106",
+      "original": "An internal error occurred while accessing the server.",
+      "traduccion": "Se produjo un error interno al acceder al servidor."
+    },
+    {
+      "linea": 200,
+      "columna": "jp",
+      "id": "31107",
+      "original": "An internal error occurred while accessing the server.",
+      "traduccion": "Se produjo un error interno al acceder al servidor."
+    },
+    {
+      "linea": 201,
+      "columna": "jp",
+      "id": "32000",
+      "original": "An internal error occurred while accessing the server.",
+      "traduccion": "Se produjo un error interno al acceder al servidor."
+    },
+    {
+      "linea": 202,
+      "columna": "jp",
+      "id": "32001",
+      "original": "An internal error occurred while accessing the server.",
+      "traduccion": "Se produjo un error interno al acceder al servidor."
+    },
+    {
+      "linea": 203,
+      "columna": "jp",
+      "id": "32002",
+      "original": "An internal error occurred while accessing the server.",
+      "traduccion": "Se produjo un error interno al acceder al servidor."
+    },
+    {
+      "linea": 204,
+      "columna": "jp",
+      "id": "32003",
+      "original": "An internal error occurred while accessing the server.",
+      "traduccion": "Se produjo un error interno al acceder al servidor."
+    },
+    {
+      "linea": 205,
+      "columna": "jp",
+      "id": "40000",
+      "original": "No longer available.",
+      "traduccion": "Ya no está disponible."
+    },
+    {
+      "linea": 206,
+      "columna": "jp",
+      "id": "40001",
+      "original": "No longer available.",
+      "traduccion": "Ya no está disponible."
+    },
+    {
+      "linea": 207,
+      "columna": "jp",
+      "id": "40002",
+      "original": "The item that can not be purchased.",
+      "traduccion": "Este artículo no se puede comprar."
+    },
+    {
+      "linea": 208,
+      "columna": "jp",
+      "id": "99999",
+      "original": "An error has occurred.",
+      "traduccion": "Se produjo un error."
+    },
+    {
+      "linea": 209,
+      "columna": "jp",
+      "id": "1000000004",
+      "original": "New update detected. Downloading files.",
+      "traduccion": "Se encontró una actualización. Descargando archivos."
+    },
+    {
+      "linea": 210,
+      "columna": "jp",
+      "id": "1000000005",
+      "original": "Application failed to close properly. Recovering data.",
+      "traduccion": "La aplicación no se cerró correctamente. Recuperando datos."
+    },
+    {
+      "linea": 211,
+      "columna": "jp",
+      "id": "1000000006",
+      "original": "Recovery operation failed. Please wait a while and then try again.",
+      "traduccion": "No se pudieron recuperar los datos. Espera un momento y vuelve a intentarlo."
+    },
+    {
+      "linea": 212,
+      "columna": "jp",
+      "id": "1000000007",
+      "original": "New update detected. Please download the latest version.",
+      "traduccion": "Se encontró una actualización. Descarga la versión más reciente."
+    },
+    {
+      "linea": 213,
+      "columna": "jp",
+      "id": "1000000008",
+      "original": "New update detected. The application will now close.",
+      "traduccion": "Se encontró una actualización. La aplicación se cerrará."
+    },
+    {
+      "linea": 214,
+      "columna": "jp",
+      "id": "1000000009",
+      "original": "Server is currently under maintenance. The application will now close.",
+      "traduccion": "El servidor está en mantenimiento. La aplicación se cerrará."
+    },
+    {
+      "linea": 215,
+      "columna": "jp",
+      "id": "1000000010",
+      "original": "Checking extended data for Android.",
+      "traduccion": "Comprobando los datos adicionales para Android."
+    },
+    {
+      "linea": 216,
+      "columna": "jp",
+      "id": "1000000011",
+      "original": "Failed to download extended data for Android. Please check your device or network settings and restart the application. ",
+      "traduccion": "No se pudieron descargar los datos adicionales para Android. Revisa la configuración del dispositivo o de la red y reinicia la aplicación. "
+    },
+    {
+      "linea": 217,
+      "columna": "jp",
+      "id": "1000000012",
+      "original": "Installing extended data for Android. Please wait.",
+      "traduccion": "Instalando los datos adicionales para Android. Espera un momento."
+    },
+    {
+      "linea": 218,
+      "columna": "jp",
+      "id": "1000000013",
+      "original": "Failed to install extended data for Android.",
+      "traduccion": "No se pudieron instalar los datos adicionales para Android."
+    },
+    {
+      "linea": 219,
+      "columna": "jp",
+      "id": "1000000014",
+      "original": "Downloading update.",
+      "traduccion": "Descargando la actualización."
+    },
+    {
+      "linea": 220,
+      "columna": "jp",
+      "id": "1000000015",
+      "original": "Download Size",
+      "traduccion": "Tamaño de la descarga"
+    },
+    {
+      "linea": 221,
+      "columna": "jp",
+      "id": "1000000016",
+      "original": "Required Space",
+      "traduccion": "Espacio necesario"
+    },
+    {
+      "linea": 222,
+      "columna": "jp",
+      "id": "1000000017",
+      "original": "Current Free Space",
+      "traduccion": "Espacio libre actual"
+    },
+    {
+      "linea": 223,
+      "columna": "jp",
+      "id": "1000000018",
+      "original": "Sign in to Game Center?",
+      "traduccion": "¿Quieres iniciar sesión en Game Center?"
+    },
+    {
+      "linea": 224,
+      "columna": "jp",
+      "id": "1000000019",
+      "original": "Sign in to Google Play Games?",
+      "traduccion": "¿Quieres iniciar sesión en Google Play Games?"
+    },
+    {
+      "linea": 225,
+      "columna": "jp",
+      "id": "1000000020",
+      "original": "Do you want to login or register with your fuzz ID? fuzz ID registration is free and can be used on multiple platforms.",
+      "traduccion": "¿Quieres iniciar sesión o registrarte con tu ID de fuzz? El registro es gratuito y puedes usarlo en varias plataformas."
+    },
+    {
+      "linea": 226,
+      "columna": "jp",
+      "id": "1000000021",
+      "original": "fuzz ID login failed.",
+      "traduccion": "No se pudo iniciar sesión con el ID de fuzz."
+    },
+    {
+      "linea": 227,
+      "columna": "jp",
+      "id": "1000000022",
+      "original": "Link Play Data",
+      "traduccion": "Vincular datos de juego"
+    },
+    {
+      "linea": 228,
+      "columna": "jp",
+      "id": "1000000023",
+      "original": "Select an external service to link your play data.",
+      "traduccion": "Selecciona un servicio externo para vincular tus datos de juego."
+    },
+    {
+      "linea": 229,
+      "columna": "jp",
+      "id": "1000000024",
+      "original": "By linking your play data, you can recover your account if you lose your device, or transfer to a new one.",
+      "traduccion": "Al vincular tus datos de juego puedes recuperar tu cuenta si pierdes el dispositivo o transferirla a uno nuevo."
+    },
+    {
+      "linea": 230,
+      "columna": "jp",
+      "id": "1000000025",
+      "original": "If you have lost your device or changed to a new device, you can transfer your previous play data via the linked account.  Paid items will not be carried over when play data is linked between different platforms. Paid items are managed individually on each platform.  This will delete play data on this device and transfer to a new device. Is this okay? ",
+      "traduccion": "Si pierdes el dispositivo o lo cambias por uno nuevo, puedes transferir tus datos de juego anteriores con la cuenta vinculada.  Los artículos de pago no se transfieren al vincular datos de juego entre plataformas distintas. Se administran por separado en cada plataforma.  Se borrarán los datos de juego de este dispositivo y se transferirán al nuevo. ¿Quieres continuar? "
+    },
+    {
+      "linea": 231,
+      "columna": "jp",
+      "id": "1000000026",
+      "original": "Play Data Transfer",
+      "traduccion": "Transferencia de datos de juego"
+    },
+    {
+      "linea": 232,
+      "columna": "jp",
+      "id": "1000000027",
+      "original": "Select a service to transfer your play data.",
+      "traduccion": "Selecciona un servicio para transferir tus datos de juego."
+    },
+    {
+      "linea": 233,
+      "columna": "jp",
+      "id": "1000000028",
+      "original": "Delete the play data on this device and overwrite it with the data from the linked external service account.",
+      "traduccion": "Se borrarán los datos de juego de este dispositivo y se reemplazarán con los de la cuenta del servicio externo vinculado."
+    },
+    {
+      "linea": 234,
+      "columna": "jp",
+      "id": "1000000029",
+      "original": "This will cancel the link with Game Center. Is that okay?",
+      "traduccion": "Se cancelará la vinculación con Game Center. ¿Quieres continuar?"
+    },
+    {
+      "linea": 235,
+      "columna": "jp",
+      "id": "1000000030",
+      "original": "This will cancel the link with Google Play Games. Is that okay?",
+      "traduccion": "Se cancelará la vinculación con Google Play Games. ¿Quieres continuar?"
+    },
+    {
+      "linea": 236,
+      "columna": "jp",
+      "id": "1000000031",
+      "original": "This will cancel the link with your fuzz ID account. Is that okay?",
+      "traduccion": "Se cancelará la vinculación con tu ID de fuzz. ¿Quieres continuar?"
+    },
+    {
+      "linea": 237,
+      "columna": "jp",
+      "id": "1000000032",
+      "original": "Link with Game Center account has been canceled.",
+      "traduccion": "Se canceló la vinculación con Game Center."
+    },
+    {
+      "linea": 238,
+      "columna": "jp",
+      "id": "1000000033",
+      "original": "Link with Google Play Games has been canceled.",
+      "traduccion": "Se canceló la vinculación con Google Play Games."
+    },
+    {
+      "linea": 239,
+      "columna": "jp",
+      "id": "1000000034",
+      "original": "Link with fuzz ID has been canceled.",
+      "traduccion": "Se canceló la vinculación con el ID de fuzz."
+    }
+  ]
+}

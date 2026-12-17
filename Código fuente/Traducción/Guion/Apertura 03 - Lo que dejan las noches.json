@@ -1,0 +1,322 @@
+{
+  "sha256_origen": "05b6e18b1889fae0d3bde19ee4a2cd2e371fdf3fa0e85d286eddfe3782ff3c3d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3sm4a9irhb2u6bd92d2jd3s0rs.epk",
+  "entradas": [
+    {
+      "linea": 439,
+      "columna": "text",
+      "id": "23361",
+      "original": "\"What is it? [cacheimage storage=バゼット05a(中)][wvl][movefg textoff=0 opacity=255 time=700 pos=c accel=-2 storage=バゼット05a(中)]Did you spot something, Master?\"[lr]",
+      "traduccion": "«¿Qué pasa? [cacheimage storage=バゼット05a(中)][wvl][movefg textoff=0 opacity=255 time=700 pos=c accel=-2 storage=バゼット05a(中)]¿Viste algo, Master?»[lr]"
+    },
+    {
+      "linea": 440,
+      "columna": "text",
+      "id": "23362",
+      "original": "I walk up to her curiously.[lr]",
+      "traduccion": "Me acerco con curiosidad.[lr]"
+    },
+    {
+      "linea": 441,
+      "columna": "text",
+      "id": "23363",
+      "original": "    And then...[wm canskip=0][wm canskip=0][clfg textoff=0 time=10 storage=バゼット05a(遠)][lr]",
+      "traduccion": "    Y entonces…[wm canskip=0][wm canskip=0][clfg textoff=0 time=10 storage=バゼット05a(遠)][lr]"
+    },
+    {
+      "linea": 442,
+      "columna": "text",
+      "id": "23364",
+      "original": "\"...I know something's wrong with me.[lr]",
+      "traduccion": "«…Sé que algo anda mal conmigo.[lr]"
+    },
+    {
+      "linea": 443,
+      "columna": "text",
+      "id": "23365",
+      "original": "I hate to admit it, but you're right, Aŋra Mainiiu.[lr]",
+      "traduccion": "Me cuesta admitirlo, pero tienes razón, Aŋra Mainiiu.[lr]"
+    },
+    {
+      "linea": 444,
+      "columna": "text",
+      "id": "23366",
+      "original": "I am a fool. I can't deny it, when you put it that bluntly.\"[lr]",
+      "traduccion": "Soy una tonta. No puedo negarlo cuando me lo dices tan claramente».[lr]"
+    },
+    {
+      "linea": 445,
+      "columna": "text",
+      "id": "23367",
+      "original": "She says it in a normal tone.",
+      "traduccion": "Lo dice con toda naturalidad."
+    },
+    {
+      "linea": 446,
+      "columna": "text",
+      "id": "23368",
+      "original": "\"...[wait canskip=false time=800][say storage=snplg03_anr_0560 name=アンリ]No one's ever told you that before, then.\"[lr]",
+      "traduccion": "«…[wait canskip=false time=800][say storage=snplg03_anr_0560 name=アンリ]Entonces nunca te lo habían dicho».[lr]"
+    },
+    {
+      "linea": 447,
+      "columna": "text",
+      "id": "23369",
+      "original": "\"Yes. I've never had anyone around me who talks to me as directly as you do.\"[lr]",
+      "traduccion": "«Así es. Nunca he tenido a nadie cerca que me hable tan directamente como tú».[lr]"
+    },
+    {
+      "linea": 448,
+      "columna": "text",
+      "id": "23370",
+      "original": "This chick has rotten luck.[lr]",
+      "traduccion": "Esta chica tiene una mala suerte terrible.[lr]"
+    },
+    {
+      "linea": 449,
+      "columna": "text",
+      "id": "23371",
+      "original": "There's no shortage of beta dudes who could tell her that, but she's never gotten involved with a single one.",
+      "traduccion": "No faltan tipos de poca monta que podrían decírselo, pero jamás se ha relacionado con ninguno."
+    },
+    {
+      "linea": 450,
+      "columna": "text",
+      "id": "23372",
+      "original": "\"I had no idea. When someone points out your weakness, it also means that he sees you for who you are. A little irritating, I'll admit, but it does make me feel better.[lr]",
+      "traduccion": "«No lo sabía. Que alguien te señale una debilidad también significa que te ve tal como eres. Es un poco irritante, lo admito, pero me hace sentir mejor.[lr]"
+    },
+    {
+      "linea": 451,
+      "columna": "text",
+      "id": "23373",
+      "original": "...Yeah. I can actually relax with you. It isn't fair that I'm the only tense one all the time.\"",
+      "traduccion": "…Sí. Contigo de verdad puedo relajarme. No es justo que yo sea la única que está tensa todo el tiempo»."
+    },
+    {
+      "linea": 452,
+      "columna": "text",
+      "id": "23374",
+      "original": "\"...\"[lr]",
+      "traduccion": "«…»[lr]"
+    },
+    {
+      "linea": 453,
+      "columna": "text",
+      "id": "23375",
+      "original": "I can't help but stare.[lr]",
+      "traduccion": "No puedo evitar quedarme mirándola.[lr]"
+    },
+    {
+      "linea": 454,
+      "columna": "text",
+      "id": "23376",
+      "original": "Among all the sights I could get bored of, this one is a rare one, and it can only happen here.",
+      "traduccion": "De todas las cosas que podría llegar a aburrirme de ver, esta es una rareza que solo puede ocurrir aquí."
+    },
+    {
+      "linea": 455,
+      "columna": "text",
+      "id": "23377",
+      "original": "\"Let's go, Aŋra Mainiiu. We're checking the industrial area of Shinto next.\"[lr]",
+      "traduccion": "«Vamos, Aŋra Mainiiu. Ahora revisaremos la zona industrial de Shinto».[lr]"
+    },
+    {
+      "linea": 456,
+      "columna": "text",
+      "id": "23378",
+      "original": "\"Roger that, Master. And you can just call me Aŋra. It's a mouthful, isn't it?\"",
+      "traduccion": "«Entendido, Master. Y puedes llamarme Aŋra. Es un nombre algo largo, ¿no?»"
+    },
+    {
+      "linea": 457,
+      "columna": "text",
+      "id": "23379",
+      "original": "\"Hm? It makes no difference to me.[lr]",
+      "traduccion": "«¿Mmm? A mí me da igual.[lr]"
+    },
+    {
+      "linea": 458,
+      "columna": "text",
+      "id": "23380",
+      "original": "...If you'd prefer I shorten it, I can call you Aŋra. But it sounds a tad plain, if you ask me.[lr]",
+      "traduccion": "…Si prefieres que lo acorte, puedo llamarte Aŋra. Pero a mí me suena un poco corriente.[lr]"
+    },
+    {
+      "linea": 459,
+      "columna": "text",
+      "id": "23381",
+      "original": "It just sounds commonplace. Unworthy of a Heroic Spirit.\"",
+      "traduccion": "Es un nombre común y corriente. Indigno de un Heroic Spirit»."
+    },
+    {
+      "linea": 460,
+      "columna": "text",
+      "id": "23382",
+      "original": "\"You get hung up on the weirdest things.[lr]",
+      "traduccion": "«Te fijas en las cosas más raras.[lr]"
+    },
+    {
+      "linea": 461,
+      "columna": "text",
+      "id": "23383",
+      "original": "...A-ha. So it bothers you because your name isn't normal, either.[lr]",
+      "traduccion": "…Ajá. Así que te molesta porque tu nombre tampoco es normal.[lr]"
+    },
+    {
+      "linea": 462,
+      "columna": "text",
+      "id": "23384",
+      "original": "I'd just as soon have the contrast[line len=2]oh, but we both have men's names.\"[lr]",
+      "traduccion": "A mí hasta me gustaría que hubiera contraste[line len=2]ah, pero los dos tenemos nombres de hombre».[lr]"
+    },
+    {
+      "linea": 463,
+      "columna": "text",
+      "id": "23385",
+      "original": "My name's definitely boring, but it's adorable compared to my Master's.[lr]",
+      "traduccion": "Mi nombre será aburrido, pero al lado del de mi Master hasta suena adorable.[lr]"
+    },
+    {
+      "linea": 464,
+      "columna": "text",
+      "id": "23386",
+      "original": "There's nothing pretty about \"Bazett.\" It's harsh and devoid of any feminine charm.",
+      "traduccion": "«Bazett» no tiene nada de bonito. Es áspero y no tiene ningún encanto femenino."
+    },
+    {
+      "linea": 465,
+      "columna": "text",
+      "id": "23387",
+      "original": "\"...Aŋra Mainiiu, I believe I said that a person's name is their life.[lr]",
+      "traduccion": "«…Aŋra Mainiiu, creo que dije que el nombre de una persona es su vida.[lr]"
+    },
+    {
+      "linea": 466,
+      "columna": "text",
+      "id": "23388",
+      "original": "I hope you're ready for the consequences of laughing at mine.\"[lr]",
+      "traduccion": "Espero que estés preparado para las consecuencias de reírte del mío».[lr]"
+    },
+    {
+      "linea": 467,
+      "columna": "text",
+      "id": "23389",
+      "original": "\"Not at all. I'm not ready, nor do I have a problem with your name.\"[lr]",
+      "traduccion": "«En absoluto. No estoy preparado, ni tengo ningún problema con tu nombre».[lr]"
+    },
+    {
+      "linea": 468,
+      "columna": "text",
+      "id": "23390",
+      "original": "\"Very good. This topic is now off-limits.\"",
+      "traduccion": "«Muy bien. Este tema queda cerrado»."
+    },
+    {
+      "linea": 469,
+      "columna": "text",
+      "id": "23391",
+      "original": "With that, we return to the Holy Grail War.[lr]",
+      "traduccion": "Con eso, volvemos a la Holy Grail War.[lr]"
+    },
+    {
+      "linea": 470,
+      "columna": "text",
+      "id": "23392",
+      "original": "The night patrol is enjoyable, as far as such things can be.[lr]",
+      "traduccion": "La patrulla nocturna es agradable, dentro de lo que cabe.[lr]"
+    },
+    {
+      "linea": 471,
+      "columna": "text",
+      "id": "23393",
+      "original": "I've started to understand how it feels for days to sluggishly pass by.[lr]",
+      "traduccion": "He empezado a entender qué se siente cuando los días pasan despacio.[lr]"
+    },
+    {
+      "linea": 472,
+      "columna": "text",
+      "id": "23394",
+      "original": "But I only understand it. I don't [font italic=true]own[font italic=false] it.",
+      "traduccion": "Pero solo lo entiendo. No lo siento [font italic=true]mío[font italic=false]."
+    },
+    {
+      "linea": 473,
+      "columna": "text",
+      "id": "23395",
+      "original": "The nights will continue as long as someone wishes for them.[lr]",
+      "traduccion": "Las noches continuarán mientras alguien las desee.[lr]"
+    },
+    {
+      "linea": 474,
+      "columna": "text",
+      "id": "23396",
+      "original": "I and the woman I'm contracted with are unconsciously prolonging this war.[lr]",
+      "traduccion": "La mujer con la que hice el contrato y yo prolongamos esta guerra sin darnos cuenta.[lr]"
+    },
+    {
+      "linea": 475,
+      "columna": "text",
+      "id": "23397",
+      "original": "It's on repeat, with no end or sequel.",
+      "traduccion": "Se repite, sin final ni continuación."
+    },
+    {
+      "linea": 476,
+      "columna": "text",
+      "id": "23398",
+      "original": "Regardless, its radiance will eventually fade.[lr]",
+      "traduccion": "Aun así, su resplandor acabará apagándose.[lr]"
+    },
+    {
+      "linea": 477,
+      "columna": "text",
+      "id": "23399",
+      "original": "Once only its shape is left, its color will grow muddy.[lr]",
+      "traduccion": "Cuando solo quede la forma, su color se enturbiará.[lr]"
+    },
+    {
+      "linea": 478,
+      "columna": "text",
+      "id": "23400",
+      "original": "Something you've seen before won't have the same fresh glow to it after you've seen it once.[lr]",
+      "traduccion": "Algo que ya has visto no vuelve a brillar con la frescura de la primera vez.[lr]"
+    },
+    {
+      "linea": 479,
+      "columna": "text",
+      "id": "23401",
+      "original": "Just like a solar eclipse.[lr]",
+      "traduccion": "Igual que un eclipse solar.[lr]"
+    },
+    {
+      "linea": 480,
+      "columna": "text",
+      "id": "23402",
+      "original": "It turns black and never shines again.",
+      "traduccion": "Se vuelve negro y no brilla nunca más."
+    },
+    {
+      "linea": 481,
+      "columna": "text",
+      "id": "23403",
+      "original": "\"...Hah.\"[lr]",
+      "traduccion": "«…Ja».[lr]"
+    },
+    {
+      "linea": 482,
+      "columna": "text",
+      "id": "23404",
+      "original": "I feel a little silly.[lr]",
+      "traduccion": "Me siento un poco tonto.[lr]"
+    },
+    {
+      "linea": 483,
+      "columna": "text",
+      "id": "23405",
+      "original": "Thinking about whose wish it is exactly won't change a thing.",
+      "traduccion": "Pensar de quién es exactamente ese deseo no va a cambiar nada."
+    }
+  ]
+}

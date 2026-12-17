@@ -1,0 +1,665 @@
+{
+  "sha256_origen": "2ae4ff9d7d93ffd18c0de28c6e30d6a0cae64dda9a46de2216bf508601fdba97",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1isdpiju7bdna5lmiu64gkabse.epk",
+  "entradas": [
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "27228",
+      "original": "Is that agreeable to you, Miss Tohsaka?\"",
+      "traduccion": "¿Le parece bien, señorita Tohsaka?\""
+    },
+    {
+      "linea": 224,
+      "columna": "text",
+      "id": "27229",
+      "original": "\"You asked for it.[lr]",
+      "traduccion": "\"Tú lo pediste.[lr]"
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "27230",
+      "original": "So you're going to fight me in close quarters without magecraft, in that dress?\"",
+      "traduccion": "¿Así que vas a pelear cuerpo a cuerpo conmigo sin hechicería y con ese vestido?\""
+    },
+    {
+      "linea": 226,
+      "columna": "text",
+      "id": "27231",
+      "original": "\"I don't mind if you even use your vaunted Gandr.[lr]",
+      "traduccion": "\"No me importa si hasta usas tu famoso Gandr.[lr]"
+    },
+    {
+      "linea": 227,
+      "columna": "text",
+      "id": "27232",
+      "original": "I'm happy to fight bare-handed like a proper mage.\"",
+      "traduccion": "Con gusto pelearé con las manos desnudas, como una verdadera maga\"."
+    },
+    {
+      "linea": 228,
+      "columna": "text",
+      "id": "27233",
+      "original": "\"That's a good attitude, for a Tohsaka.[lr]",
+      "traduccion": "\"Esa es una buena actitud para una Tohsaka.[lr]"
+    },
+    {
+      "linea": 229,
+      "columna": "text",
+      "id": "27234",
+      "original": "I've slightly changed my opinion of you.\"",
+      "traduccion": "He cambiado un poco de opinión sobre ti\"."
+    },
+    {
+      "linea": 230,
+      "columna": "text",
+      "id": "27235",
+      "original": "\"But don't worry.[lr]",
+      "traduccion": "\"Pero no te preocupes.[lr]"
+    },
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "27236",
+      "original": "A dress like this, in my hands...\"",
+      "traduccion": "Un vestido así, en mis manos...\""
+    },
+    {
+      "linea": 233,
+      "columna": "text",
+      "id": "27238",
+      "original": "\"Fuh, [cacheimage storage=white,iイギリス女子寮,ルヴィア02a(近)][wvl][fadein textoff=0 time=200 storage=white][clfg][se storage=se673.wav][fg index=1000 pos=c storage=iイギリス女子寮][fg index=2000 pos=rc storage=ルヴィア02a(近)][dash textoff=0 mx=-111 page=back opacity=255 layer=all irot=-0.0 cx=239 imag=2.4 time=300 cy=570 mag=1.4 my=-173 rot=-0.0 accel=3][shock vmax=20 time=800 count=-10][transex textoff=0 time=200][se storage=se673.wav]sei!!!\"",
+      "traduccion": "\"¡Fuh, [cacheimage storage=white,iイギリス女子寮,ルヴィア02a(近)][wvl][fadein textoff=0 time=200 storage=white][clfg][se storage=se673.wav][fg index=1000 pos=c storage=iイギリス女子寮][fg index=2000 pos=rc storage=ルヴィア02a(近)][dash textoff=0 mx=-111 page=back opacity=255 layer=all irot=-0.0 cx=239 imag=2.4 time=300 cy=570 mag=1.4 my=-173 rot=-0.0 accel=3][shock vmax=20 time=800 count=-10][transex textoff=0 time=200][se storage=se673.wav]sei!\""
+    },
+    {
+      "linea": 234,
+      "columna": "text",
+      "id": "27239",
+      "original": "\"What do you think? As you can see, it's easy to convert it for combat use, I must say!\"",
+      "traduccion": "\"¿Qué te parece? Como ves, puedo adaptarlo para el combate con toda facilidad\"."
+    },
+    {
+      "linea": 235,
+      "columna": "text",
+      "id": "27240",
+      "original": "\"W-what the heck is that dress!?[lr]",
+      "traduccion": "\"¿¡Q-qué demonios es ese vestido!?[lr]"
+    },
+    {
+      "linea": 236,
+      "columna": "text",
+      "id": "27241",
+      "original": "I-it had attachments and could go sleeveless all along...!?\"",
+      "traduccion": "¿¡T-tenía piezas desmontables y podía quedarse sin mangas desde el principio...!?\""
+    },
+    {
+      "linea": 237,
+      "columna": "text",
+      "id": "27242",
+      "original": "\"Of course. A lady has her tastes to uphold.\"",
+      "traduccion": "\"Por supuesto. Una dama debe respetar sus propios gustos\"."
+    },
+    {
+      "linea": 238,
+      "columna": "text",
+      "id": "27243",
+      "original": "\"You could search the whole world and not find anyone else with tastes like that.\"",
+      "traduccion": "\"Podrías buscar por todo el mundo y no encontrarías a nadie más con esos gustos\"."
+    },
+    {
+      "linea": 239,
+      "columna": "text",
+      "id": "27244",
+      "original": "\"I just said they're [font italic=true]my[font italic=false] tastes![lr]",
+      "traduccion": "\"¡Acabo de decir que son [font italic=true]mis[font italic=false] gustos![lr]"
+    },
+    {
+      "linea": 240,
+      "columna": "text",
+      "id": "27245",
+      "original": "Do you know how much the tailoring fees would be if I tore my dress every time I get into a fight!?\"",
+      "traduccion": "¿¡Sabes cuánto me cobrarían por los arreglos si rompiera el vestido en cada pelea!?\""
+    },
+    {
+      "linea": 241,
+      "columna": "text",
+      "id": "27246",
+      "original": "\"...Were you tearing it off every time?\"",
+      "traduccion": "\"...¿Lo rompías todas las veces?\""
+    },
+    {
+      "linea": 242,
+      "columna": "text",
+      "id": "27247",
+      "original": "\"Ah...no, ahem.[lr]",
+      "traduccion": "\"Ah... no. Ejem.[lr]"
+    },
+    {
+      "linea": 243,
+      "columna": "text",
+      "id": "27248",
+      "original": "The head of a noble family never knows when she might be ambushed.\"",
+      "traduccion": "La cabeza de una familia noble nunca sabe cuándo la pueden emboscar\"."
+    },
+    {
+      "linea": 244,
+      "columna": "text",
+      "id": "27249",
+      "original": "\"This is just my way of staying prepared.\"",
+      "traduccion": "\"Es mi manera de estar preparada\"."
+    },
+    {
+      "linea": 246,
+      "columna": "text",
+      "id": "27251",
+      "original": "\"W-what is that incredulous look you're giving me...![lr]",
+      "traduccion": "\"¡Q-qué es esa cara de incredulidad...![lr]"
+    },
+    {
+      "linea": 247,
+      "columna": "text",
+      "id": "27252",
+      "original": "Fine, if you don't believe me, then I'll make you understand!\"",
+      "traduccion": "¡Bien, si no me crees, voy a hacer que lo entiendas!\""
+    },
+    {
+      "linea": 248,
+      "columna": "text",
+      "id": "27253",
+      "original": "\"(She took a stance![lr]",
+      "traduccion": "\"(¡Se puso en guardia![lr]"
+    },
+    {
+      "linea": 249,
+      "columna": "text",
+      "id": "27254",
+      "original": "That stability and forward-leaning stance...she's got skills!)\"",
+      "traduccion": "Esa estabilidad y el peso hacia delante... ¡Sabe lo que hace!)\""
+    },
+    {
+      "linea": 250,
+      "columna": "text",
+      "id": "27255",
+      "original": "\"Hmph. Looks like you know a thing or two, Luviagelita.[lr]",
+      "traduccion": "\"Vaya. Parece que sabes un par de cosas, Luviagelita.[lr]"
+    },
+    {
+      "linea": 251,
+      "columna": "text",
+      "id": "27256",
+      "original": "Your fashion sense aside, this means I don't have to hold back when I kick your butt.\"",
+      "traduccion": "Dejando de lado tus gustos, esto significa que no tengo que contenerme para darte una paliza\"."
+    },
+    {
+      "linea": 252,
+      "columna": "text",
+      "id": "27257",
+      "original": "\"The feeling is mutual.[lr]",
+      "traduccion": "\"El sentimiento es mutuo.[lr]"
+    },
+    {
+      "linea": 253,
+      "columna": "text",
+      "id": "27258",
+      "original": "You're lucky this is a wooden floor, Miss Tohsaka.\"",
+      "traduccion": "Tiene suerte de que el piso sea de madera, señorita Tohsaka\"."
+    },
+    {
+      "linea": 254,
+      "columna": "text",
+      "id": "27259",
+      "original": "\"Eeeek! Hello, hello, Mister Anthony? Mayday! Something dangerous has appeared in the dormitory! I-I don't want another pay cut. My salary is low enough!\"",
+      "traduccion": "\"¡Aaah! ¿Hola, hola, señor Anthony? ¡Socorro! ¡Ha aparecido algo peligroso en la residencia! N-no quiero otra rebaja de sueldo. ¡Ya me pagan bastante poco!\""
+    },
+    {
+      "linea": 255,
+      "columna": "text",
+      "id": "27260",
+      "original": "\"I apologize, Miss Octavia.[lr]",
+      "traduccion": "\"Disculpe, señorita Octavia.[lr]"
+    },
+    {
+      "linea": 256,
+      "columna": "text",
+      "id": "27261",
+      "original": "But there's no need to worry. [cacheimage storage=凛私服16b(近),ルヴィア02g(中)][wvl][se storage=se083.wav][movefg textoff=0 opacity=0 left=625 top=65 time=300 accel=3 storage=凛私服16b(近)][movefg textoff=0 opacity=0 left=-123 top=45 time=300 accel=0 storage=ルヴィア02g(中)]I'll end this with the first strike!\"",
+      "traduccion": "Pero no tiene de qué preocuparse. [cacheimage storage=凛私服16b(近),ルヴィア02g(中)][wvl][se storage=se083.wav][movefg textoff=0 opacity=0 left=625 top=65 time=300 accel=3 storage=凛私服16b(近)][movefg textoff=0 opacity=0 left=-123 top=45 time=300 accel=0 storage=ルヴィア02g(中)]¡Acabaré con esto de un solo golpe!\""
+    },
+    {
+      "linea": 257,
+      "columna": "text",
+      "id": "27262",
+      "original": "\"Kyaaaah!? M-Miss Tohsaka, where did you learn such wonderful kung fu at your age!?\"",
+      "traduccion": "\"¡¿Aaaah?! ¡S-señorita Tohsaka! ¿¡Dónde aprendió un kung fu tan admirable a su edad!?\""
+    },
+    {
+      "linea": 258,
+      "columna": "text",
+      "id": "27263",
+      "original": "\"Marvelous! Your personal twist on it is fearsome, but you've achieved an amazing bengquan with your stature!\"",
+      "traduccion": "\"¡Maravilloso! Tu estilo personal da miedo, pero ¡es increíble que puedas hacer ese bengquan con tu estatura!\""
+    },
+    {
+      "linea": 259,
+      "columna": "text",
+      "id": "27264",
+      "original": "\"(Got her![lr]",
+      "traduccion": "\"(¡La tengo![lr]"
+    },
+    {
+      "linea": 260,
+      "columna": "text",
+      "id": "27265",
+      "original": "At this range, victory is mine!)\"",
+      "traduccion": "¡A esta distancia, la victoria es mía!)\""
+    },
+    {
+      "linea": 261,
+      "columna": "text",
+      "id": "27266",
+      "original": "\"...Heh. How naïve, Miss Tohsaka!\"",
+      "traduccion": "\"...Je. ¡Qué ingenua, señorita Tohsaka!\""
+    },
+    {
+      "linea": 262,
+      "columna": "text",
+      "id": "27267",
+      "original": "\"Huh!? No way. From behind!?\"",
+      "traduccion": "\"¿¡Eh!? No puede ser. ¿¡Por detrás!?\""
+    },
+    {
+      "linea": 263,
+      "columna": "text",
+      "id": "27268",
+      "original": "\"Say whaaaat!?[lr]",
+      "traduccion": "\"¿¡Cóóómo!?[lr]"
+    },
+    {
+      "linea": 264,
+      "columna": "text",
+      "id": "27269",
+      "original": "Luviagelita just assumed a low battle stance, sinking her hips to the ground![lr]",
+      "traduccion": "¡Luviagelita acaba de adoptar una postura baja, casi con las caderas en el suelo![lr]"
+    },
+    {
+      "linea": 265,
+      "columna": "text",
+      "id": "27270",
+      "original": "That's unmistakably catch-as-catch-can!\"",
+      "traduccion": "¡Eso es catch-as-catch-can sin lugar a dudas!\""
+    },
+    {
+      "linea": 266,
+      "columna": "text",
+      "id": "27271",
+      "original": "\"The ancient English grappling techniques from Lancashire!\"",
+      "traduccion": "\"¡Las antiguas técnicas de agarre inglesas de Lancashire!\""
+    },
+    {
+      "linea": 267,
+      "columna": "text",
+      "id": "27272",
+      "original": "\"Wha[line len=2]\"",
+      "traduccion": "\"¿Qu[line len=2]\""
+    },
+    {
+      "linea": 268,
+      "columna": "text",
+      "id": "27273",
+      "original": "\"Your back is mine!\"",
+      "traduccion": "\"¡Tu espalda es mía!\""
+    },
+    {
+      "linea": 269,
+      "columna": "text",
+      "id": "27274",
+      "original": "\"No way... Pro wrestling!? You're insane!\"",
+      "traduccion": "\"No puede ser... ¿¡Lucha libre profesional!? ¡Estás loca!\""
+    },
+    {
+      "linea": 270,
+      "columna": "text",
+      "id": "27275",
+      "original": "\"She lands it! The rising star of Finland, the hound of the ring, the lady forklift, LUVIAGELITA EDELFELT!\"",
+      "traduccion": "\"¡Lo consigue! ¡La estrella ascendente de Finlandia, el sabueso del ring, la dama montacargas, LUVIAGELITA EDELFELT!\""
+    },
+    {
+      "linea": 271,
+      "columna": "text",
+      "id": "27276",
+      "original": "\"There we have it, a knockout in the first round, in 13 seconds![lr]",
+      "traduccion": "\"¡Ahí lo tienen! ¡Nocaut en el primer asalto, en trece segundos![lr]"
+    },
+    {
+      "linea": 272,
+      "columna": "text",
+      "id": "27277",
+      "original": "An unbelievable fighter has appeared!!!\"",
+      "traduccion": "¡Ha aparecido una luchadora increíble!\""
+    },
+    {
+      "linea": 273,
+      "columna": "text",
+      "id": "27278",
+      "original": "\"...It's a three-count.[lr]",
+      "traduccion": "\"...Es una cuenta de tres.[lr]"
+    },
+    {
+      "linea": 274,
+      "columna": "text",
+      "id": "27279",
+      "original": "Miss Tohsaka, you lost because you showed your hand too soon. The fight doesn't begin until the gong sounds, you know.\"",
+      "traduccion": "Señorita Tohsaka, perdió porque mostró sus cartas demasiado pronto. El combate no empieza hasta que suena el gong\"."
+    },
+    {
+      "linea": 275,
+      "columna": "text",
+      "id": "27280",
+      "original": "\"Huurgh... Stars... I see stars...\"",
+      "traduccion": "\"Uuugh... Estrellas... Veo estrellas...\"."
+    },
+    {
+      "linea": 276,
+      "columna": "text",
+      "id": "27281",
+      "original": "\"Uh... [wvl canskip=0 time=500]Damn.\"[lr]",
+      "traduccion": "\"Eh... [wvl canskip=0 time=500]Maldición\".[lr]"
+    },
+    {
+      "linea": 277,
+      "columna": "text",
+      "id": "27282",
+      "original": "Her opponent sounds amazing, but so is Tohsaka for not hesitating to pick a fight.[lr]",
+      "traduccion": "Su rival suena impresionante, igual que Tohsaka, que no dudó en buscar pelea.[lr]"
+    },
+    {
+      "linea": 278,
+      "columna": "text",
+      "id": "27283",
+      "original": "You can tell she's got a record.[lr]",
+      "traduccion": "Se nota que tiene experiencia.[lr]"
+    },
+    {
+      "linea": 279,
+      "columna": "text",
+      "id": "27284",
+      "original": "A dormitory is different from our school campus, but it clearly isn't Tohsaka's first time fighting at school.",
+      "traduccion": "Una residencia no es lo mismo que nuestra escuela, pero es evidente que Tohsaka ya se había peleado en un centro de estudios."
+    },
+    {
+      "linea": 280,
+      "columna": "text",
+      "id": "27285",
+      "original": "\"Then you went for round two, which just turned into a dirty fight.[lr]",
+      "traduccion": "\"Luego pasaron al segundo asalto, y acabaron peleando sucio.[lr]"
+    },
+    {
+      "linea": 281,
+      "columna": "text",
+      "id": "27286",
+      "original": "When you calmed down, the lobby was trashed, and both of you got punished... You know, it sounds like you got yourself banned from that dorm.\"[lr]",
+      "traduccion": "Cuando se calmaron, el vestíbulo estaba destrozado y castigaron a las dos... Oye, parece que tú misma te ganaste la expulsión\".[lr]"
+    },
+    {
+      "linea": 282,
+      "columna": "text",
+      "id": "27287",
+      "original": "\"It wasn't my fault![lr]",
+      "traduccion": "\"¡No fue culpa mía![lr]"
+    },
+    {
+      "linea": 283,
+      "columna": "text",
+      "id": "27288",
+      "original": "If Luvia hadn't come at me, I wouldn't have gotten a dishonorable nickname before even starting school!\"",
+      "traduccion": "¡Si Luvia no me hubiera atacado, no me habrían puesto un apodo vergonzoso antes de empezar las clases!\""
+    },
+    {
+      "linea": 285,
+      "columna": "text",
+      "id": "27290",
+      "original": "While I'm curious about this nickname, I can already tell it has something to do with beasts or typhoons.[lr]",
+      "traduccion": "Siento curiosidad por el apodo, pero seguro que tiene algo que ver con bestias o tifones.[lr]"
+    },
+    {
+      "linea": 286,
+      "columna": "text",
+      "id": "27291",
+      "original": "\"...What are you grinning at? Got something to say to me?\"",
+      "traduccion": "\"...¿De qué te ríes? ¿Tienes algo que decirme?\""
+    },
+    {
+      "linea": 287,
+      "columna": "text",
+      "id": "27292",
+      "original": "\"Yeah. But don't get mad. I'm just saying what I feel.[lr]",
+      "traduccion": "\"Sí. Pero no te enojes. Solo digo lo que siento.[lr]"
+    },
+    {
+      "linea": 288,
+      "columna": "text",
+      "id": "27293",
+      "original": "Um, this Luvia girl sounds like a good match for you.[lr]",
+      "traduccion": "Bueno, esa tal Luvia parece hecha a tu medida.[lr]"
+    },
+    {
+      "linea": 289,
+      "columna": "text",
+      "id": "27294",
+      "original": "Like you met a friend you get along with, [cacheimage storage=凛fd特殊04a(中),m02タイガーぱんちb][wvl][se storage=se101.wav][chgfg textoff=0 pos=c time=200 storage=凛fd特殊04a(中) last=凛私服12b(中)]ow!\"[se storage=se229.wav][se storage=se230.wav][quake vmax=30 hmax=10 time=1200][fadein time=200 storage=m02タイガーぱんちb][texton][lr]",
+      "traduccion": "Como si hubieras encontrado una amiga con quien te llevas bien, [cacheimage storage=凛fd特殊04a(中),m02タイガーぱんちb][wvl][se storage=se101.wav][chgfg textoff=0 pos=c time=200 storage=凛fd特殊04a(中) last=凛私服12b(中)]¡ay!\"[se storage=se229.wav][se storage=se230.wav][quake vmax=30 hmax=10 time=1200][fadein time=200 storage=m02タイガーぱんちb][texton][lr]"
+    },
+    {
+      "linea": 290,
+      "columna": "text",
+      "id": "27295",
+      "original": "I can see them![lr]",
+      "traduccion": "¡Las veo![lr]"
+    },
+    {
+      "linea": 291,
+      "columna": "text",
+      "id": "27296",
+      "original": "I haven't seen stars like that in a while!",
+      "traduccion": "¡Hace mucho que no veía estrellas así!"
+    },
+    {
+      "linea": 292,
+      "columna": "text",
+      "id": "27297",
+      "original": "\"...Argh, I nailed that so well.[lr]",
+      "traduccion": "\"...Uf, qué bien me salió ese golpe.[lr]"
+    },
+    {
+      "linea": 293,
+      "columna": "text",
+      "id": "27298",
+      "original": "If only I pulled this off back then, I wouldn't have eaten that back drop...!\"[lr]",
+      "traduccion": "¡Si me hubiera salido así entonces, no habría acabado en el suelo con ese back drop...!\"[lr]"
+    },
+    {
+      "linea": 294,
+      "columna": "text",
+      "id": "27299",
+      "original": "She shakes her fist.[lr]",
+      "traduccion": "Sacude el puño.[lr]"
+    },
+    {
+      "linea": 295,
+      "columna": "text",
+      "id": "27300",
+      "original": "Oh, so this Luvia lady finished her off with a back drop...",
+      "traduccion": "Ah, así que esa tal Luvia la remató con un back drop..."
+    },
+    {
+      "linea": 296,
+      "columna": "text",
+      "id": "27301",
+      "original": "\"And why did you just hit me with that?\"[lr]",
+      "traduccion": "\"¿Y por qué acabas de golpearme?\"[lr]"
+    },
+    {
+      "linea": 297,
+      "columna": "text",
+      "id": "27302",
+      "original": "\"Hehe. My body just reacted when you said the one thing I didn't want to hear.\"[lr]",
+      "traduccion": "\"Je, je. Mi cuerpo reaccionó en cuanto dijiste lo único que no quería oír\".[lr]"
+    },
+    {
+      "linea": 298,
+      "columna": "text",
+      "id": "27303",
+      "original": "...They do say we're defined by the people we associate with.[lr]",
+      "traduccion": "...Dicen que la gente con la que nos juntamos dice mucho de nosotros.[lr]"
+    },
+    {
+      "linea": 299,
+      "columna": "text",
+      "id": "27304",
+      "original": "Tohsaka's violence score has clearly gone up since meeting Luvia.",
+      "traduccion": "El nivel de violencia de Tohsaka claramente subió desde que conoció a Luvia."
+    },
+    {
+      "linea": 300,
+      "columna": "text",
+      "id": "27305",
+      "original": "\"...Hmph. Just to be clear before you get the wrong idea, I'll never be friends with Luvia.[lr]",
+      "traduccion": "\"...Bah. Para que te quede claro y no te hagas ideas, jamás seré amiga de Luvia.[lr]"
+    },
+    {
+      "linea": 301,
+      "columna": "text",
+      "id": "27306",
+      "original": "She hates Japanese people, and her hobby is bullying Japanese people. She threw a glove at me in the end.\"[lr]",
+      "traduccion": "Odia a los japoneses y su pasatiempo es acosarlos. Al final me lanzó un guante\".[lr]"
+    },
+    {
+      "linea": 302,
+      "columna": "text",
+      "id": "27307",
+      "original": "\"Wow, a glove? That's so old school.\"[lr]",
+      "traduccion": "\"Vaya, ¿un guante? Eso sí es a la antigua\".[lr]"
+    },
+    {
+      "linea": 303,
+      "columna": "text",
+      "id": "27308",
+      "original": "Still, she does sound like a straightforward sort.[lr]",
+      "traduccion": "Aun así, parece de las que van de frente.[lr]"
+    },
+    {
+      "linea": 304,
+      "columna": "text",
+      "id": "27309",
+      "original": "If Tohsaka had been raised in England, I have no doubt she would have thrown a glove at me at some point.",
+      "traduccion": "Si Tohsaka se hubiera criado en Inglaterra, seguro que en algún momento me habría lanzado un guante."
+    },
+    {
+      "linea": 305,
+      "columna": "text",
+      "id": "27310",
+      "original": "\"That's kind of extreme. Does she have a grudge against Japan?\"",
+      "traduccion": "\"Eso es un poco extremo. ¿Le tiene rencor a Japón?\""
+    },
+    {
+      "linea": 306,
+      "columna": "text",
+      "id": "27311",
+      "original": "\"Yeah. She... Her name's Luviagelita Edelfelt. Edelfelt is a famous, noble house.[lr]",
+      "traduccion": "\"Sí. Ella... Se llama Luviagelita Edelfelt. Los Edelfelt son una famosa casa noble.[lr]"
+    },
+    {
+      "linea": 307,
+      "columna": "text",
+      "id": "27312",
+      "original": "They're aristocrats, but they train their people like mercenaries. They always happily show up when there's conflict, and they're feared as 'the world's most beautiful hyenas' for being glory hounds.\"",
+      "traduccion": "Son aristócratas, pero entrenan a los suyos como si fueran mercenarios. Siempre acuden con gusto donde hay conflictos, y se les teme como 'las hienas más hermosas del mundo' por su afán de gloria\"."
+    },
+    {
+      "linea": 308,
+      "columna": "text",
+      "id": "27313",
+      "original": "\"...[wait canskip=0 time=800][say storage=emimp15_shi_0180 name=士郎]You know...those descriptions are starting to sound familiar.\"[lr]",
+      "traduccion": "\"...[wait canskip=0 time=800][say storage=emimp15_shi_0180 name=士郎]Oye... esas descripciones empiezan a sonarme\".[lr]"
+    },
+    {
+      "linea": 309,
+      "columna": "text",
+      "id": "27314",
+      "original": "\"Shut up and listen![wm canskip=0][lr]",
+      "traduccion": "\"¡Cállate y escucha![wm canskip=0][lr]"
+    },
+    {
+      "linea": 310,
+      "columna": "text",
+      "id": "27315",
+      "original": "Since they love fighting, they joined a ritual on an island country in the Far East out of curiosity.[lr]",
+      "traduccion": "Como les encanta pelear, se unieron por curiosidad a un ritual en un país insular del Lejano Oriente.[lr]"
+    },
+    {
+      "linea": 311,
+      "columna": "text",
+      "id": "27316",
+      "original": "It was sixty years ago. The Edelfelts were led by twin sisters at the time. They were renowned mages, but they suffered a crushing defeat. Only one of the sisters survived.\"",
+      "traduccion": "Fue hace sesenta años. En ese entonces, dos hermanas gemelas dirigían a los Edelfelt. Eran magas de renombre, pero sufrieron una derrota aplastante. Solo una de las hermanas sobrevivió\"."
+    },
+    {
+      "linea": 313,
+      "columna": "text",
+      "id": "27318",
+      "original": "The light-hearted story suddenly becomes grim.[lr]",
+      "traduccion": "La historia, que era ligera, se vuelve sombría de golpe.[lr]"
+    },
+    {
+      "linea": 314,
+      "columna": "text",
+      "id": "27319",
+      "original": "Edelfelt.[lr]",
+      "traduccion": "Edelfelt.[lr]"
+    },
+    {
+      "linea": 315,
+      "columna": "text",
+      "id": "27320",
+      "original": "Twin matriarchs.[lr]",
+      "traduccion": "Matriarcas gemelas.[lr]"
+    },
+    {
+      "linea": 316,
+      "columna": "text",
+      "id": "27321",
+      "original": "And, a ritual on an island in the Far East, sixty years ago.",
+      "traduccion": "Y un ritual en una isla del Lejano Oriente hace sesenta años."
+    },
+    {
+      "linea": 317,
+      "columna": "text",
+      "id": "27322",
+      "original": "\"Tohsaka, you mean...\"[lr]",
+      "traduccion": "\"Tohsaka, te refieres a...\".[lr]"
+    },
+    {
+      "linea": 318,
+      "columna": "text",
+      "id": "27323",
+      "original": "\"The Third Holy Grail War. That's why Luvia hates Japanese people.[lr]",
+      "traduccion": "\"La Third Holy Grail War. Por eso Luvia odia a los japoneses.[lr]"
+    },
+    {
+      "linea": 319,
+      "columna": "text",
+      "id": "27324",
+      "original": "But they really underestimated us. Those twin matriarchs hated each other's guts, apparently. I heard rumors that the younger sister's death was due to the sisters falling out.\"",
+      "traduccion": "Pero nos subestimaron por completo. Al parecer, las dos matriarcas gemelas no se soportaban. Oí rumores de que la menor murió por una pelea entre las dos\"."
+    },
+    {
+      "linea": 320,
+      "columna": "text",
+      "id": "27325",
+      "original": "\"...Oh yeah. If I recall correctly, they built mansions here to spite the Einzberns. Like a hideout in a forest.[lr]",
+      "traduccion": "\"...Ah, claro. Si mal no recuerdo, construyeron mansiones aquí para provocar a los Einzbern. Como un escondite en el bosque.[lr]"
+    }
+  ]
+}

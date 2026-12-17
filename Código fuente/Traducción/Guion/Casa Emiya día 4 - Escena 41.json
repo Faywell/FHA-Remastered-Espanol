@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "c8e47c0db4427d8cd7cd3b2b7ad1512836b5b31abae22d0640dfeedf19fa8cfd",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/10vasogs1b64puhqe74bo3vbao.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "5897",
+      "original": "...It should be about that time.[lr]",
+      "traduccion": "...Ya casi es la hora.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "5898",
+      "original": "I have a truly unusual guest coming over today.[lr]",
+      "traduccion": "Hoy viene una visita muy poco habitual.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "5899",
+      "original": "Oh, she's here.[lr]",
+      "traduccion": "Ah, ya llegó.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "5900",
+      "original": "I get up and go to the front door.",
+      "traduccion": "Me levanto y voy a la puerta de entrada."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "5901",
+      "original": "\"Welcome...\"[lr]",
+      "traduccion": "\"Bienvenida...\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "5902",
+      "original": "...Hm? Nobody's here?[lr]",
+      "traduccion": "...¿Mmm? ¿No hay nadie?[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "5903",
+      "original": "\"...There really isn't anyone here. Am I getting pranked?",
+      "traduccion": "\"...De verdad no hay nadie. ¿Me están haciendo una broma?"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "5904",
+      "original": "\"Goodness, not even Fuji-nee plays ding-dong ditch these days, much less elementary school kids. [cacheimage storage=キャスター私服01e(近)][wvl][playstop time=200 nowait=1][movefg textoff=0 opacity=255 left=53 top=10 time=200 accel=2 storage=キャスター私服01e(近)][shock vmax=40 time=400 count=4][wm canskip=0][movefg textoff=0 opacity=255 left=250 top=10 time=5000 accel=0 storage=キャスター私服01e(近)]Wuhh!?\"[lr]",
+      "traduccion": "\"Caray, hoy en día ni Fuji-nee toca el timbre y sale corriendo, mucho menos los niños de primaria. [cacheimage storage=キャスター私服01e(近)][wvl][playstop time=200 nowait=1][movefg textoff=0 opacity=255 left=53 top=10 time=200 accel=2 storage=キャスター私服01e(近)][shock vmax=40 time=400 count=4][wm canskip=0][movefg textoff=0 opacity=255 left=250 top=10 time=5000 accel=0 storage=キャスター私服01e(近)]¡¿Eh?!\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "5905",
+      "original": "Caster's shoes are already in the entranceway. How did she get in?",
+      "traduccion": "Los zapatos de Caster ya están en la entrada. ¿Cómo entró?"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "5906",
+      "original": "\"Oi...\"[lr]",
+      "traduccion": "\"Oye...\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "5907",
+      "original": "\"Good day to you, boy. I took the liberty of deactivating your detection Bounded Field.\"[lr]",
+      "traduccion": "\"Buen día, muchacho. Me tomé la libertad de desactivar tu Bounded Field de detección.\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "5908",
+      "original": "\"...\"",
+      "traduccion": "\"...\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "5909",
+      "original": "She looks at the shoes pensively, seemingly uninterested in me.[lr]",
+      "traduccion": "Contempla los zapatos, pensativa, como si yo no le interesara.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "5910",
+      "original": "Is she worried that the heels aren't lined up?",
+      "traduccion": "¿Le preocupa que no estén alineados los talones?"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "5911",
+      "original": "\"By the way, is Sakura in?\"[lr]",
+      "traduccion": "\"Por cierto, ¿está Sakura?\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "5912",
+      "original": "\"Oh, is that what this is about?\"[lr]",
+      "traduccion": "\"Ah, ¿de eso se trata?\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "5913",
+      "original": "From Caster's point of view, this was originally the enemy's home. Things are tense between her and Tohsaka and Saber.[lr]",
+      "traduccion": "Para Caster, esta era originalmente la casa del enemigo. Las cosas siguen tensas entre ella, Tohsaka y Saber.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "5914",
+      "original": "She's checking whether Sakura might be here to potentially take her side.",
+      "traduccion": "Quiere saber si Sakura está aquí para ponerse de su parte si hace falta."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "5915",
+      "original": "\"No, she's out shopping in Shinto today. She said she won't be back until tonight.\"[lr]",
+      "traduccion": "\"No. Hoy fue de compras a Shinto. Dijo que no volvería hasta la noche.\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "5916",
+      "original": "\"That's a relief.\"[lr]",
+      "traduccion": "\"Qué alivio.\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "5917",
+      "original": "\"Yeah, if you'd told me ahead of time, I could've stopped... [wvl canskip=0 time=400]What?\"[lr]",
+      "traduccion": "\"Sí, si me hubieras avisado, podría haber evitado que... [wvl canskip=0 time=400]¿Qué?\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "5918",
+      "original": "\"I want to avoid her seeing me here.\"",
+      "traduccion": "\"Quiero evitar que me vea aquí.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "5919",
+      "original": "\"You know, that girl believes I'm the perfect wife. If she knew that I was going to you for help...\"[lr]",
+      "traduccion": "\"Sabes, esa chica cree que soy la esposa perfecta. Si supiera que vengo a pedirte ayuda...\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "5920",
+      "original": "\"I get it. You don't want to shatter her dreams.[lr]",
+      "traduccion": "\"Entiendo. No quieres romperle la ilusión.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "5921",
+      "original": "I recall the incident when we were out shopping. Sakura would be disappointed if she knew.",
+      "traduccion": "Recuerdo lo que pasó cuando salimos de compras. Sakura se desilusionaría si lo supiera."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "5922",
+      "original": "\"Gods forbid. I just don't want to embarrass myself.\"[lr]",
+      "traduccion": "\"Que los dioses no lo permitan. Solo quiero evitar hacer el ridículo.\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "5923",
+      "original": "\"...Okay, I'll remember that.[lr]",
+      "traduccion": "\"...Bien, lo tendré en cuenta.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "5924",
+      "original": "I'll keep this visit a secret from Sakura, and I'll chase everyone else off, so you can relax.\"",
+      "traduccion": "No le diré a Sakura que viniste y echaré a los demás para que estés tranquila.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "5925",
+      "original": "\"Then once again, good day.[lr]",
+      "traduccion": "\"Entonces, una vez más, buen día.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "5926",
+      "original": "No, I suppose I should call you my master or teacher today.\"",
+      "traduccion": "Aunque supongo que hoy debería llamarte maestro o instructor.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "5927",
+      "original": "\"Not that one. A lot of them are spongy on the inside, so bigger isn't necessarily better.\"[lr]",
+      "traduccion": "\"Esa no. Muchas salen huecas por dentro, así que más grande no siempre es mejor.\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "5928",
+      "original": "I am teaching this master of magecraft how to pick potatoes at the market.[lr]",
+      "traduccion": "Le estoy enseñando a una maestra de la hechicería a escoger papas en el mercado.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "5929",
+      "original": "It's funny where life takes you.",
+      "traduccion": "Qué vueltas da la vida."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "5930",
+      "original": "\"R-really? Yes, I knew that. It's completely elementary.\"[lr]",
+      "traduccion": "\"¿D-de verdad? Sí, ya sabía eso. Es de lo más elemental.\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "5931",
+      "original": "Caster gives me her signature seductive chuckle.[lr]",
+      "traduccion": "Caster suelta su habitual risita seductora.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "5932",
+      "original": "But it lacks any of its usual vigor.",
+      "traduccion": "Pero no tiene la fuerza de siempre."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "5933",
+      "original": "\"Let's go with nikujaga[line len=2]meat and potato stew. It's a relatively Japanese recipe.\"[lr]",
+      "traduccion": "\"Hagamos nikujaga[line len=2]un guiso de carne y papas. Es una receta bastante japonesa.\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "5934",
+      "original": "And so...[lr]",
+      "traduccion": "Y así...[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "5935",
+      "original": "Caster's here to take cooking lessons from me, based on our earlier agreement.",
+      "traduccion": "Caster está aquí para tomar clases de cocina conmigo, tal como acordamos antes."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "5936",
+      "original": "\"...[humming]\"[lr]",
+      "traduccion": "\"...[humming]\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "5937",
+      "original": "The sight of this eye-catching beauty draped in a colorful costume, standing in a quaint Japanese kitchen, feels way out of place.",
+      "traduccion": "Esta mujer tan llamativa, envuelta en un traje colorido en una modesta cocina japonesa, parece completamente fuera de lugar."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "5938",
+      "original": "\"Do you think Souichirou would like this stew...?\"[lr]",
+      "traduccion": "\"¿Crees que a Souichirou le gustará este guiso...?\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "5939",
+      "original": "\"How am I supposed to know that?\"[lr]",
+      "traduccion": "\"¿Y cómo se supone que lo voy a saber?\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "5940",
+      "original": "\"You're the one who said that single men enjoy homemade meat and potato stew.\"",
+      "traduccion": "\"Tú dijiste que a los hombres solteros les gusta el guiso casero de carne con papas.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "5941",
+      "original": "\"I don't know if that applies to everyone. It's more like a shared fantasy, or a self-serving male dream.[lr]",
+      "traduccion": "\"No sé si valga para todos. Es más bien una fantasía compartida, un sueño de hombres que se imaginan atendidos.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "5942",
+      "original": "Before you worry about that, roll up your sleeves first.\"",
+      "traduccion": "Antes de preocuparte por eso, súbete las mangas.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "5943",
+      "original": "\"Huh? O-oh, silly me. [cacheimage storage=キャスターローブ無し01c(中)][wvl canskip=0 time=200][chgfg time=400 storage=キャスターローブ無し01c(中) textoff=0]Yes, I knew that. Really.[lr]",
+      "traduccion": "\"¿Eh? A-ah, qué despiste. [cacheimage storage=キャスターローブ無し01c(中)][wvl canskip=0 time=200][chgfg time=400 storage=キャスターローブ無し01c(中) textoff=0]Sí, ya lo sabía. De verdad.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "5944",
+      "original": "Don't worry, I just need to cast wards of water, soil, and grease resistance on it. That'll make it completely antiseptic!\"",
+      "traduccion": "No te preocupes. Solo tengo que aplicarle unos hechizos para que resista el agua, la tierra y la grasa. ¡Así quedará completamente aséptico!\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "5945",
+      "original": "\"...Sure, okay.\"[lr]",
+      "traduccion": "\"...Sí, está bien.\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "5946",
+      "original": "Are we really going to be okay, though?[lr]",
+      "traduccion": "¿De verdad estamos preparados para esto?[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "5947",
+      "original": "Once we get back on track and I teach Caster how to remove the potato shoots, she uses the kitchen knife with surprising dexterity.",
+      "traduccion": "Cuando volvemos a lo nuestro y le enseño a quitarles los brotes a las papas, Caster maneja el cuchillo con una destreza sorprendente."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "5948",
+      "original": "\"Oh, you're used to knives, huh?\"[lr]",
+      "traduccion": "\"Ah, ya estás acostumbrada a los cuchillos, ¿eh?\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "5949",
+      "original": "\"Whatever do you mean?\"[lr]",
+      "traduccion": "\"¿A qué te refieres?\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "5950",
+      "original": "\"The way you use that kitchen knife. It doesn't make you seem like a novice.\"[lr]",
+      "traduccion": "\"A cómo usas ese cuchillo de cocina. No pareces principiante.\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "5951",
+      "original": "When I first started teaching Sakura, she was so nervous I couldn't take my eyes off her. In contrast, Caster's knifework is confident and relaxed.",
+      "traduccion": "Cuando empecé a enseñarle a Sakura, estaba tan nerviosa que no podía quitarle los ojos de encima. Caster, en cambio, maneja el cuchillo con soltura y seguridad."
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "c213003cd26f945f5728607eb047a9202cb9d7bf81f20c052f9a19a5c8a9ab24",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4uetii6o8186sa36djeh3a07bk.epk",
+  "entradas": [
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "32615",
+      "original": "She looks just like a predator getting ready to pounce.",
+      "traduccion": "Parece un depredador a punto de saltar sobre su presa."
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "32616",
+      "original": "\"Give me the order, Master. I am your sword.\"[lr]",
+      "traduccion": "\"Dame la orden, Master. Soy tu espada.\"[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "32617",
+      "original": "She bares Excalibur's blade.[lr]",
+      "traduccion": "Descubre el filo de Excalibur.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "32618",
+      "original": "Saber concentrates all of her magical energy into her body, sparing none to coat her weapon.",
+      "traduccion": "Saber concentra toda la energía mágica en su cuerpo, sin reservar nada para recubrir el arma."
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "32619",
+      "original": "\"We'll time it with the next attack! Fifteen seconds left...!\"[wdash canskip=0][lr]",
+      "traduccion": "\"¡Lo haremos coincidir con el siguiente ataque! ¡Quedan quince segundos...!\"[wdash canskip=0][lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "32620",
+      "original": "The firing hammer drops.[lr]",
+      "traduccion": "Cae el percutor.[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "32621",
+      "original": "I need to do more than just get the timing right.[lr]",
+      "traduccion": "No basta con acertar el momento.[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "32622",
+      "original": "There are two challenges.[lr]",
+      "traduccion": "Hay dos dificultades.[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "32623",
+      "original": "Shirou Emiya's true worth will be measured once I activate my Command Spell.",
+      "traduccion": "Cuando active mi Command Spell, se pondrá a prueba la verdadera valía de Shirou Emiya."
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "32624",
+      "original": "[font italic=true]\"Trigger, on. (Command Spell, loaded.)\"[font italic=false]",
+      "traduccion": "[font italic=true]\"Trigger, on. (Command Spell cargado).\"[font italic=false]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "32625",
+      "original": "Ten seconds.[lr]",
+      "traduccion": "Diez segundos.[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "32626",
+      "original": "Command Spells can be used to temporarily strengthen a Servant.[lr]",
+      "traduccion": "Los Command Spells sirven para fortalecer temporalmente a un Servant.[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "32627",
+      "original": "Their enormous magical energy can be converted into power for a Servant to use. It's sheer brute force.[wm canskip=0][wm canskip=0][wsplinemove canskip=0][lr]",
+      "traduccion": "Su enorme energía mágica se puede convertir en poder que un Servant puede usar. Es pura fuerza bruta.[wm canskip=0][wm canskip=0][wsplinemove canskip=0][lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "32628",
+      "original": "It's enough power to fill up Saber's exceptional Magic Circuits.[wm canskip=0][wm canskip=0][wm canskip=0][wsplinemove canskip=0][lr]",
+      "traduccion": "Poder suficiente para llenar los excepcionales Magic Circuits de Saber.[wm canskip=0][wm canskip=0][wm canskip=0][wsplinemove canskip=0][lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "32629",
+      "original": "Enough to resurrect the King of Knights' legendary dominance of the battlefield.[wm canskip=0][wm canskip=0][wm canskip=0][wsplinemove canskip=0][sestop time=1000 nowait=true][se storage=se170.wav][shock vmax=20 time=300 count=-3][fadein textoff=0 time=200 storage=B20(FD)]",
+      "traduccion": "Suficiente para devolverle al King of Knights su legendario dominio del campo de batalla.[wm canskip=0][wm canskip=0][wm canskip=0][wsplinemove canskip=0][sestop time=1000 nowait=true][se storage=se170.wav][shock vmax=20 time=300 count=-3][fadein textoff=0 time=200 storage=B20(FD)]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "32630",
+      "original": "I use my Command Spell to order her to [font italic=true]fly[font italic=false].[lr]",
+      "traduccion": "Uso mi Command Spell para ordenarle que [font italic=true]vuele[font italic=false].[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "32631",
+      "original": "It's not a figure of speech. Saber will literally leap all the way from here to the rooftop of the Center Building.",
+      "traduccion": "No es una forma de hablar. Saber saltará literalmente desde aquí hasta la azotea del Edificio Central."
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "32632",
+      "original": "Saber has fought Rider before.[lr]",
+      "traduccion": "Saber ya se enfrentó a Rider.[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "32633",
+      "original": "Now, we'll reenact[line len=2]no, her movement is limited to her line of sight, so I just need to amplify her magical energy when she jumps to extend her range.[lr]",
+      "traduccion": "Ahora repetiremos[line len=2]no, su movimiento está limitado a su campo de visión. Solo tengo que aumentar su energía mágica justo cuando salte para ampliar su alcance.[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "32634",
+      "original": "If we use the Command Spell entirely to augment her jump, it might even be possible to reduce several kilometers to zero...!",
+      "traduccion": "Si dedicamos todo el Command Spell a potenciar el salto, tal vez podamos reducir a cero varios kilómetros..."
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "32635",
+      "original": "\"In accordance with my contract to the Holy Grail, the seventh Master commands you.\"",
+      "traduccion": "\"En virtud de mi contrato con el Holy Grail, el séptimo Master te ordena.\""
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "32636",
+      "original": "Five seconds.[lr]",
+      "traduccion": "Cinco segundos.[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "32637",
+      "original": "The opponent is a nameless bowman.[lr]",
+      "traduccion": "Nuestro oponente es un arquero sin nombre.[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "32638",
+      "original": "A blacksmith Heroic Spirit who uses Projected Noble Phantasms as arrows.[lr]",
+      "traduccion": "Un Heroic Spirit herrero que usa Noble Phantasms creados por Projection como flechas.[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "32639",
+      "original": "His arrowhead's name is Hrunting, the Hound of the Red Plains. This time, he means to strike his prey.[lr]",
+      "traduccion": "La punta de su flecha se llama Hrunting, the Hound of the Red Plains. Esta vez quiere abatir a su presa.[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "32640",
+      "original": "...Correction. Add five seconds.[lr]",
+      "traduccion": "...Corrección. Cinco segundos más.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "32641",
+      "original": "It takes longer to charge. He draws his bow to its limit and feeds even more magical energy into his weapon, to resist the unleashed fury of Saber's magical energy.[wm canskip=0]",
+      "traduccion": "Tarda más en cargarlo. Tensa el arco al límite e insufla aún más energía mágica al arma para resistir toda la furia de la energía desatada de Saber.[wm canskip=0]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "32642",
+      "original": "That's why our timing will be crucial.[lr]",
+      "traduccion": "Por eso el momento exacto es decisivo.[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "32643",
+      "original": "It's risky for her to jump first, or even at the same time.[wm canskip=0][lr]",
+      "traduccion": "Es arriesgado que salte antes, o incluso a la vez.[wm canskip=0][lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "32644",
+      "original": "Saber herself will be our arrow. If she jumps before Archer looses his arrow, he'll shoot her down.[lr]",
+      "traduccion": "La propia Saber será nuestra flecha. Si salta antes de que Archer dispare, él la derribará.[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "32645",
+      "original": "We need her to move just [font italic=true]after[font italic=false] he shoots.[wm canskip=0][lr]",
+      "traduccion": "Necesitamos que se mueva justo [font italic=true]después[font italic=false] de que dispare.[wm canskip=0][lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "32646",
+      "original": "To jump exactly 0.1 seconds after his arrow flies.",
+      "traduccion": "Que salte exactamente una décima de segundo después de que salga la flecha."
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "32647",
+      "original": "Then, before Archer can nock his next arrow after spending all of his energy on the last one[line len=2][lr]",
+      "traduccion": "Entonces, antes de que Archer pueda encajar la flecha siguiente tras haber gastado toda su energía en la anterior[line len=2][lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "32648",
+      "original": "No, even before that. We'll exploit his vulnerability right after his shot.[lr]",
+      "traduccion": "No, incluso antes. Aprovecharemos lo vulnerable que queda justo después del disparo.[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "32649",
+      "original": "We'll strike him down with Saber's sword.[wm canskip=0]",
+      "traduccion": "Lo derribaremos con la espada de Saber.[wm canskip=0]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "32650",
+      "original": "Each combatant's magical energy howls.[lr]",
+      "traduccion": "La energía mágica de los dos combatientes aúlla.[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "32651",
+      "original": "The intensity of their face-off seems to make the moon flicker in the sky.",
+      "traduccion": "La intensidad del enfrentamiento parece hacer titilar la luna en el cielo."
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "32652",
+      "original": "Five. [wait canskip=0 time=300][rep textoff=0 fliplr=0 tops=0,0,-7 storages=red,fd04,橋決戦07(素材・ビル窓抜き) time=200 flipud=0 opacities=255,220,150 lefts=0,0,-135 bg=red indexes=2000,1000,4000][movefg textoff=0 opacity=100 left=-135 top=-57 time=1500 accel=-2 storage=橋決戦07(素材・ビル窓抜き)][movefg textoff=0 opacity=0 left=0 top=0 time=1300 accel=0 storage=red]Not yet.[wm canskip=0][wm canskip=0]",
+      "traduccion": "Cinco. [wait canskip=0 time=300][rep textoff=0 fliplr=0 tops=0,0,-7 storages=red,fd04,橋決戦07(素材・ビル窓抜き) time=200 flipud=0 opacities=255,220,150 lefts=0,0,-135 bg=red indexes=2000,1000,4000][movefg textoff=0 opacity=100 left=-135 top=-57 time=1500 accel=-2 storage=橋決戦07(素材・ビル窓抜き)][movefg textoff=0 opacity=0 left=0 top=0 time=1300 accel=0 storage=red]Todavía no.[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "32653",
+      "original": "Three. [seloop volume=60 storage=se351.wav][wait canskip=0 time=300][rep textoff=0 fliplr=0 tops=-77,600,-500,170,0 storages=030_エクスカリバーa,シネスコw1000b,シネスコw1000a,031_セイバーb13up,white time=200 flipud=0 opacities=0,,,0,0 lefts=690,-100,-100,351,0 bg=o冬樹大橋の上(行き)-(深夜) indexes=2000,3000,1000,4000,5000][find storage=030_エクスカリバーa][movefg textoff=0 opacity=255 left=-100 top=-400 time=400 accel=0 storage=シネスコw1000a][movefg textoff=0 opacity=255 left=-100 top=500 time=400 accel=0 storage=シネスコw1000b][move textoff=0 time=280 path=(209,226,100)(150,255,255)(134,266,255)(137,250,255) storage=031_セイバーb13up accel=-2 spline=1][move textoff=0 opacity=0 base=030_エクスカリバーa cx=95 time=1000 storage=030_エクスカリバーa py=227 px=775 affine=(669,250,-18.435,1,55,95,308)(639,268,-12.095,1,100,95,308)(616,285,-7.595,1,155,95,308)(598,311,-6.116,1,255,95,308)(602,250,-1.975,1,255,95,308) cy=308 mag=1 deg=-21.448 accel=0 spline=1][move textoff=0 time=120 path=(0,0,0)(0,0,0)(0,0,0)(0,0,0)(0,0,0)(0,0,230)(0,0,180)(0,0,100)(0,0,0) storage=white accel=0]I'm so tense, my Command Spell feels like it's about to tear off.[wait canskip=0 time=600][se storage=se575.wav][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0]",
+      "traduccion": "Tres. [seloop volume=60 storage=se351.wav][wait canskip=0 time=300][rep textoff=0 fliplr=0 tops=-77,600,-500,170,0 storages=030_エクスカリバーa,シネスコw1000b,シネスコw1000a,031_セイバーb13up,white time=200 flipud=0 opacities=0,,,0,0 lefts=690,-100,-100,351,0 bg=o冬樹大橋の上(行き)-(深夜) indexes=2000,3000,1000,4000,5000][find storage=030_エクスカリバーa][movefg textoff=0 opacity=255 left=-100 top=-400 time=400 accel=0 storage=シネスコw1000a][movefg textoff=0 opacity=255 left=-100 top=500 time=400 accel=0 storage=シネスコw1000b][move textoff=0 time=280 path=(209,226,100)(150,255,255)(134,266,255)(137,250,255) storage=031_セイバーb13up accel=-2 spline=1][move textoff=0 opacity=0 base=030_エクスカリバーa cx=95 time=1000 storage=030_エクスカリバーa py=227 px=775 affine=(669,250,-18.435,1,55,95,308)(639,268,-12.095,1,100,95,308)(616,285,-7.595,1,155,95,308)(598,311,-6.116,1,255,95,308)(602,250,-1.975,1,255,95,308) cy=308 mag=1 deg=-21.448 accel=0 spline=1][move textoff=0 time=120 path=(0,0,0)(0,0,0)(0,0,0)(0,0,0)(0,0,0)(0,0,230)(0,0,180)(0,0,100)(0,0,0) storage=white accel=0]Estoy tan tenso que siento que el Command Spell se me va a arrancar.[wait canskip=0 time=600][se storage=se575.wav][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "32654",
+      "original": "One. [wait canskip=0 time=300][rep textoff=0 fliplr=0 tops=0 storages=fd04d time=200 flipud=0 opacities=0 lefts=0 bg=fd04c indexes=1000][move textoff=0 spread=1 mx=400 magnify=1.2 time=100 my=300 path=(400,300,50,1.2)(400,300,70,1)(400,300,100,0.9)(400,300,100,1.03) storage=fd04d accel=3][se volume=50 storage=se579.wav]I focus on his fingers.[wm canskip=0][shock vmax=10 time=200 count=-4]",
+      "traduccion": "Uno. [wait canskip=0 time=300][rep textoff=0 fliplr=0 tops=0 storages=fd04d time=200 flipud=0 opacities=0 lefts=0 bg=fd04c indexes=1000][move textoff=0 spread=1 mx=400 magnify=1.2 time=100 my=300 path=(400,300,50,1.2)(400,300,70,1)(400,300,100,0.9)(400,300,100,1.03) storage=fd04d accel=3][se volume=50 storage=se579.wav]Me concentro en sus dedos.[wm canskip=0][shock vmax=10 time=200 count=-4]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "32655",
+      "original": "Saber...![lr]",
+      "traduccion": "¡Saber...![lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "32656",
+      "original": "\"Go! [wvl][se storage=se084.wav][dash mx=0 textoff=0 opacity=100 layer=base irot=-0.0 cx=545 imag=2.1 time=200 cy=0 mag=1.7 my=0 storage=fd04d rot=-0.0 accel=0]Cut...him...[wvl][wdash canskip=0][se storage=se085.wav][dash textoff=0 mx=107 opacity=255 layer=base irot=-0.0 cx=-63 imag=2 time=200 cy=51 mag=2 my=20 storage=02汎用セイバー01右_e rot=-0.0 accel=0]down!\"[wdash canskip=0][lr]",
+      "traduccion": "\"¡Ve! [wvl][se storage=se084.wav][dash mx=0 textoff=0 opacity=100 layer=base irot=-0.0 cx=545 imag=2.1 time=200 cy=0 mag=1.7 my=0 storage=fd04d rot=-0.0 accel=0]¡De...rrí...[wvl][wdash canskip=0][se storage=se085.wav][dash textoff=0 mx=107 opacity=255 layer=base irot=-0.0 cx=-63 imag=2 time=200 cy=51 mag=2 my=20 storage=02汎用セイバー01右_e rot=-0.0 accel=0]balo!\"[wdash canskip=0][lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "32657",
+      "original": "...A flash of light crosses four thousand meters in no time at all.[lr]",
+      "traduccion": "...Un destello de luz recorre cuatro mil metros en un instante.[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "32658",
+      "original": "Archer's arrow is one of the greatest magical weapons he can create using all of his power. It slices through the air, intent on slaying its prey.[lr]",
+      "traduccion": "La flecha de Archer es una de las mayores armas mágicas que puede crear con todo su poder. Corta el aire, decidida a matar a su presa.[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "32659",
+      "original": "His Projection is the demonic sword Hrunting.[lr]",
+      "traduccion": "Su Projection es la espada demoníaca Hrunting.[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "32660",
+      "original": "Even if Saber deflects it, it will continue to seek its target as long as its shooter keeps aiming.[lr]",
+      "traduccion": "Aunque Saber la desvíe, seguirá buscando el blanco mientras el tirador siga apuntando.[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "32661",
+      "original": "Saber's ability to defend against it is immaterial.[lr]",
+      "traduccion": "Da igual que Saber pueda defenderse de ella.[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "32662",
+      "original": "In fact, the moment she deflects it, the hound will run down its true mark with a hungry howl.[wdash canskip=0]",
+      "traduccion": "De hecho, en cuanto ella la desvíe, el sabueso alcanzará a su verdadero blanco con un aullido hambriento.[wdash canskip=0]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "32663",
+      "original": "As long as Saber hardens her defense, Archer's victory is certain.[lr]",
+      "traduccion": "Mientras Saber refuerce su defensa, la victoria de Archer es segura.[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "32664",
+      "original": "That is...[lr]",
+      "traduccion": "Eso es...[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "32665",
+      "original": "...as long as she stays on the defensive.[wm canskip=0][wm canskip=0][wm canskip=0]",
+      "traduccion": "...mientras ella siga a la defensiva.[wm canskip=0][wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "32666",
+      "original": "\"...!\"[lr]",
+      "traduccion": "\"...¡!\"[lr]"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "32667",
+      "original": "It ends in less than a second.[lr]",
+      "traduccion": "Todo acaba en menos de un segundo.[lr]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "32668",
+      "original": "The scene plays out in the brief moment after the sniper's fingers release the arrow.[lr]",
+      "traduccion": "La escena ocurre en el breve instante después de que el tirador suelta la flecha.[lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "32669",
+      "original": "Saber vanishes. The bridge is left undefended.[wdash canskip=0][wm canskip=0][lr]",
+      "traduccion": "Saber desaparece. El puente queda desprotegido.[wdash canskip=0][wm canskip=0][lr]"
+    }
+  ]
+}

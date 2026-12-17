@@ -1,0 +1,441 @@
+{
+  "sha256_origen": "e6ce22987759637bd4416cf9c6851f323df4448766f4d501917696f605c4597d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/30inc5kcdr5jrh02neqks1pfcq.epk",
+  "entradas": [
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "1971",
+      "original": "...a woman whom I've never seen with the naked eye.",
+      "traduccion": "...una mujer a la que nunca he visto en persona."
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "1972",
+      "original": "\"Hello. What business do you have here on this fine day, mage from the Mage's Association?\"[lr]",
+      "traduccion": "\"Hola. ¿Qué la trae por aquí en este día tan agradable, maga de la Asociación de Magos?\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "1973",
+      "original": "\"That's what I'd like to know. I heard this was Kiritsugu Emiya's estate, so what are you doing here?[lr]",
+      "traduccion": "\"Eso quisiera saber yo. Me dijeron que esta era la propiedad de Kiritsugu Emiya. ¿Qué hace usted aquí?[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "1974",
+      "original": "...I did hear that he adopted a child...\"",
+      "traduccion": "...Sí oí decir que había adoptado a un niño...\""
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "1975",
+      "original": "\"You want to see his son? He has nothing to do with you Association people. If you have a message for him, I can take it.\"",
+      "traduccion": "\"¿Quiere ver a su hijo? Él no tiene nada que ver con ustedes, los de la Asociación. Si trae un mensaje para él, puedo recibirlo en su nombre\"."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "1976",
+      "original": "Tohsaka's smile also contains flat denial. In response,[lr]",
+      "traduccion": "La sonrisa de Tohsaka deja claro que no está dispuesta a ceder. En respuesta,[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "1977",
+      "original": "\"...I have no desire to fight you right now.[lr]",
+      "traduccion": "\"...Ahora mismo no tengo intención de pelear con usted.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "1978",
+      "original": "But I will take action if you are needlessly aggressive. There are witnesses here, too. Deactivate your Magic Crest.\"[lr]",
+      "traduccion": "Pero intervendré si se pone agresiva sin necesidad. Aquí también hay testigos. Desactive su Magic Crest\".[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "1979",
+      "original": "The woman nonchalantly suppresses it.",
+      "traduccion": "La mujer lo neutraliza sin inmutarse."
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "1980",
+      "original": "It seems Tohsaka had activated the Magic Crest on her left arm.[lr]",
+      "traduccion": "Parece que Tohsaka había activado el Magic Crest de su brazo izquierdo.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "1981",
+      "original": "Having someone see right through her backup plan just makes Tohsaka even more tense.",
+      "traduccion": "Que alguien le lea las intenciones con tanta facilidad la pone aún más tensa."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "1982",
+      "original": "...But Tohsaka's just as aware of how pointless it is.[lr]",
+      "traduccion": "...Pero Tohsaka sabe igual de bien lo inútil que sería pelear.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "1983",
+      "original": "The woman before us has no intention of fighting, and I don't think this is some kind of trick.[lr]",
+      "traduccion": "La mujer que tenemos delante no tiene intención de hacerlo, y dudo que sea un engaño.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "1984",
+      "original": "I know this because she's on a completely different level as a fighting mage.[lr]",
+      "traduccion": "Lo sé porque, como maga de combate, está a otro nivel.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "1985",
+      "original": "If she decided to fight, she could render us helpless without even needing to ambush us.",
+      "traduccion": "Si decidiera pelear, podría dejarnos indefensos sin siquiera tener que sorprendernos."
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "1986",
+      "original": "\"...I understand. You're just here to inspect us today, I take it?\"[lr]",
+      "traduccion": "\"...Comprendo. Supongo que hoy solo está aquí para observarnos, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "1987",
+      "original": "\"Yes. I didn't come to fight as a Master[cacheimage storage=バゼット右手グローブ01a(中)][wvl][line len=3][chgfg textoff=0 time=200 storage=バゼット右手グローブ01a(中)]Still, I'm unimpressed by your lack of caution. Why isn't Saber with you during the daytime?\"",
+      "traduccion": "\"Sí. No he venido a combatir como Master[cacheimage storage=バゼット右手グローブ01a(中)][wvl][line len=3][chgfg textoff=0 time=200 storage=バゼット右手グローブ01a(中)]Aun así, me sorprende su falta de cautela. ¿Por qué Saber no la acompaña de día?\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "1988",
+      "original": "\"Saber isn't with us...?\"[lr]",
+      "traduccion": "\"¿Que Saber no nos acompaña...?\"[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "1989",
+      "original": "Tohsaka sounds quizzical.[lr]",
+      "traduccion": "Tohsaka suena desconcertada.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "1990",
+      "original": "\"...I see. Since we are both alive, that means they haven't met each other yet... It looks like I'll have to make it brief.\"[lr]",
+      "traduccion": "\"...Entiendo. Como las dos seguimos vivas, eso significa que todavía no se han encontrado... Parece que tendré que ser breve\".[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "1991",
+      "original": "She mutters something to herself that's hard to catch.[lr]",
+      "traduccion": "Murmura algo para sí misma que apenas alcanzo a oír.[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "1992",
+      "original": "The woman is looking only at Tohsaka.",
+      "traduccion": "La mujer solo mira a Tohsaka."
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "1993",
+      "original": "...There are fundamental discrepancies in their conversation.[lr]",
+      "traduccion": "...Hay contradicciones de fondo en su conversación.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "1994",
+      "original": "Like the date, the Servants she mentions, and even the way she says Tohsaka's name.[lr]",
+      "traduccion": "La fecha, los Servants que menciona e incluso la forma en que pronuncia el nombre de Tohsaka.[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "1995",
+      "original": "It's like there's a wrongness that you'd notice if you took one wrong step, but neither of them have realized it.[lr]",
+      "traduccion": "Es como si bastara un paso en falso para darse cuenta de que algo anda mal. Y ninguna de las dos lo ha notado.[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "1996",
+      "original": "It's a chilly, precarious balance.[lr]",
+      "traduccion": "Es un equilibrio inquietante y precario.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "1997",
+      "original": "This miracle is like walking a tightrope over an abyss.",
+      "traduccion": "Este milagro es como caminar por una cuerda floja sobre un abismo."
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "1998",
+      "original": "Without saying anything, I watch it unfold.[lr]",
+      "traduccion": "Observo cómo se desarrolla todo sin decir nada.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "1999",
+      "original": "Tohsaka's often told me not to say anything I don't have to if an Association mage ever comes around.[lr]",
+      "traduccion": "Tohsaka me ha repetido muchas veces que, si alguna vez aparece un mago de la Asociación, diga solo lo indispensable.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "2000",
+      "original": "I gaze at the woman blankly, astonished even.[lr]",
+      "traduccion": "Miro a la mujer con la mente en blanco, casi atónito.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "2001",
+      "original": "The eighth Master who was never there, and who shouldn't exist.",
+      "traduccion": "La octava Master, que nunca estuvo allí y que no debería existir."
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "2002",
+      "original": "\"...This doesn't make sense. Did you come here to appraise Kiritsugu Emiya's legacy? He was a freelance mage who didn't belong to the Association.\"[lr]",
+      "traduccion": "\"...Esto no tiene sentido. ¿Vino a evaluar el legado de Kiritsugu Emiya? Era un mago independiente que no pertenecía a la Asociación\".[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "2003",
+      "original": "\"That isn't within my jurisdiction. I was just curious about the winner of the previous Holy Grail War.[lr]",
+      "traduccion": "\"Eso no entra en mis atribuciones. Solo sentía curiosidad por el ganador de la anterior Holy Grail War.[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "2004",
+      "original": "Doesn't that go for you, too? Aren't you visiting the Emiya residence to acquire the Holy Grail sleeping in this town?\"",
+      "traduccion": "¿No es también su caso? ¿No visita la residencia Emiya para conseguir el Holy Grail que duerme en esta ciudad?\""
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "2005",
+      "original": "\"Huh...?\"[lr]",
+      "traduccion": "\"¿Eh...?\"[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "2006",
+      "original": "Tohsaka's doubt turns to certainty.[lr]",
+      "traduccion": "La duda de Tohsaka se convierte en certeza.[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "2007",
+      "original": "It sounds like she's finally figured something out about the puzzling conversation.",
+      "traduccion": "Parece que al fin ha comprendido algo de esta conversación desconcertante."
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "2008",
+      "original": "\"...Hold on. Does the Association have the wrong idea about the Holy Grail?[lr]",
+      "traduccion": "\"...Un momento. ¿La Asociación tiene una idea equivocada sobre el Holy Grail?[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "2009",
+      "original": "The Holy Grail War is over. The ritual failed on a grand scale this time, and the foundation to summon the Grail itself is gone.[lr]",
+      "traduccion": "La Holy Grail War terminó. Esta vez el ritual fracasó por completo, y ya no existe la base necesaria para invocar al propio Grial.[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "2010",
+      "original": "The Fuyuki Holy Grail War ended with the fifth run.\"",
+      "traduccion": "La Holy Grail War de Fuyuki concluyó con la quinta edición\"."
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "2011",
+      "original": "How wonderfully balanced.[lr]",
+      "traduccion": "Qué equilibrio tan perfecto.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "2012",
+      "original": "But then she strays from the path.[lr]",
+      "traduccion": "Pero entonces ella se desvía.[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "2013",
+      "original": "It's only natural. This tightrope can't go on forever.[lr]",
+      "traduccion": "Es natural. Esta cuerda floja no puede extenderse para siempre.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "2014",
+      "original": "Why is this woman going to such lengths to pursue this, when she already knows the answer?",
+      "traduccion": "¿Por qué insiste tanto esta mujer si ya conoce la respuesta?"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "2015",
+      "original": "\"...I want to confirm something.[lr]",
+      "traduccion": "\"...Quiero confirmar algo.[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "2016",
+      "original": "Did you just say that the Fifth Holy Grail War already finished?\"",
+      "traduccion": "¿Acaba de decir que la Fifth Holy Grail War ya terminó?\""
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "2017",
+      "original": "   I feel a sudden chill.[lr]",
+      "traduccion": "   Me recorre un escalofrío repentino.[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "2018",
+      "original": "The instant Tohsaka confirms, the mage's fist will shoot out at her.[lr]",
+      "traduccion": "En cuanto Tohsaka lo confirme, la maga le lanzará el puño.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "2019",
+      "original": "But she faces the naked hostility head-on, and nods.",
+      "traduccion": "Pero ella afronta de lleno la hostilidad manifiesta y asiente."
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "2020",
+      "original": "\"Yes. That miracle will never be summoned here again.[lr]",
+      "traduccion": "\"Sí. Ese milagro no volverá a invocarse aquí.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "2021",
+      "original": "The Fifth Holy Grail War ended due to the illegal actions of Kirei Kotomine, the overseer sent by the Holy Church.[lr]",
+      "traduccion": "La Fifth Holy Grail War terminó por los actos ilícitos de Kirei Kotomine, el supervisor enviado por la Santa Iglesia.[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "2022",
+      "original": "Since his death, the Church has withdrawn from this land too, not just you Association types.\"[lr]",
+      "traduccion": "Desde su muerte, la Iglesia también se ha retirado de este lugar, igual que ustedes, los de la Asociación\".[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "2023",
+      "original": "\"Kirei...Kotomine?\"",
+      "traduccion": "\"¿Kirei... Kotomine?\""
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "2024",
+      "original": "It drops.[lr]",
+      "traduccion": "Cae.[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "2025",
+      "original": "The woman had managed to keep her composure when she heard the absurd news that the Holy Grail War was over.[lr]",
+      "traduccion": "La mujer había mantenido la compostura al oír la noticia absurda de que la Holy Grail War había terminado.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "2026",
+      "original": "But that one sentence...[lr]",
+      "traduccion": "Pero esa sola frase...[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "2027",
+      "original": "...has finally caused the iron mask to fall from her face.",
+      "traduccion": "...por fin ha hecho caer la máscara de hierro de su rostro."
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "2028",
+      "original": "\"[delay speed=200 canskip=0]Kotomine is...[wvl canskip=0 time=500]dead...?[delay speed=user]\"[lr]",
+      "traduccion": "\"[delay speed=200 canskip=0]¿Kotomine está...[wvl canskip=0 time=500]muerto...?[delay speed=user]\"[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "2029",
+      "original": "\"Yes. He's been dead for half a year. He was defeated by the victor of the Holy Grail War, Shirou Emiya.\"[lr]",
+      "traduccion": "\"Sí. Murió hace medio año. Lo derrotó Shirou Emiya, el vencedor de la Holy Grail War\".[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "2030",
+      "original": "Tohsaka's eyes turn to me.",
+      "traduccion": "Tohsaka me mira."
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "2031",
+      "original": "\"Shirou Emiya... I...I don't know of a Master by that name. No, this Holy Grail War can't have a victor...[cacheimage storage=バゼット03腕変えグローブa(中)][wvl][chgfg textoff=0 time=200 storage=バゼット03腕変えグローブa(中)] It can't be...\"[lr]",
+      "traduccion": "\"Shirou Emiya... Yo... no conozco a ningún Master con ese nombre. No, esta Holy Grail War no puede tener un vencedor...[cacheimage storage=バゼット03腕変えグローブa(中)][wvl][chgfg textoff=0 time=200 storage=バゼット03腕変えグローブa(中)] No puede ser...\"[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "2032",
+      "original": "Unacceptable.[lr]",
+      "traduccion": "Inaceptable.[lr]"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "sha256_origen": "9d56fe2821feacca8ce33dc25e564d17ff8914c23775653a8d7174c434e9900f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7f7b1r5kdgtumg5m0lkdk6iij1.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41411",
+      "original": "\"These are Sella and Leysritt's swimsuits.\"",
+      "traduccion": "\"Estos son los trajes de baño de Sella y Leysritt.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41412",
+      "original": "\"Oh? They look better in them than I expected.[lr]",
+      "traduccion": "\"¿Ah, sí? Les quedan mejor de lo que esperaba.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41413",
+      "original": "We can finally tell their hairstyles apart. Some people might be very happy about that.\"",
+      "traduccion": "Por fin podemos distinguir sus peinados. Seguro que a más de uno le alegra.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41414",
+      "original": "\"'Pay attention to Sella's small boobs,' they said! The nerve!\"",
+      "traduccion": "\"¡Dijeron que se fijaran en el busto pequeño de Sella! ¡Qué descaro!\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41415",
+      "original": "\"...Why are you upset? [cacheimage storage=アーチャー神主01h(中)][wvl][chgfg time=300 storage=アーチャー神主01h(中)]Why not just laugh it off? [cacheimage storage=アーチャー神主01c(中)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01c(中)]Hmm.[lr]",
+      "traduccion": "\"...¿Por qué te enojas? [cacheimage storage=アーチャー神主01h(中)][wvl][chgfg time=300 storage=アーチャー神主01h(中)]¿No puedes tomártelo con humor? [cacheimage storage=アーチャー神主01c(中)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01c(中)]Mmm.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "41416",
+      "original": "To be honest, I grow weary of these body proportion discussions, but this is a once-in-a-lifetime opportunity, so let's thoroughly[line len=2]\"",
+      "traduccion": "Para ser sincera, ya me cansan las conversaciones sobre proporciones, pero esta es una oportunidad única en la vida, así que examinemos a fondo[line len=2]\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "41417",
+      "original": "\"Go [wait canskip=0 time=200]to [se storage=se114.wav][wait canskip=0 time=100][se storage=se114.wav]hell! [delay speed=user][wait canskip=0 time=300][br][se storage=se114.wav][wm canskip=0][wm canskip=0][move textoff=0 time=150 path=(100,0,255)(-41,0,255)(-20,0,255) storage=凛巫女服02c(中)b accel=0][se storage=se230.wav][move textoff=0 time=150 path=(-116,0,255)(-203,0,255)(-352,0,255)(-522,0,255) storage=アーチャー神主01j(中)b accel=0] Just die, already!\"[wm canskip=0][wm canskip=0][wait canskip=0 time=400][se storage=se155.wav][quake time=1000 vmax=30 hmax=20][wait canskip=0 time=800]",
+      "traduccion": "\"¡Vete [wait canskip=0 time=200]al [se storage=se114.wav][wait canskip=0 time=100][se storage=se114.wav]infierno! [delay speed=user][wait canskip=0 time=300][br][se storage=se114.wav][wm canskip=0][wm canskip=0][move textoff=0 time=150 path=(100,0,255)(-41,0,255)(-20,0,255) storage=凛巫女服02c(中)b accel=0][se storage=se230.wav][move textoff=0 time=150 path=(-116,0,255)(-203,0,255)(-352,0,255)(-522,0,255) storage=アーチャー神主01j(中)b accel=0] ¡Muérete de una vez!\"[wm canskip=0][wm canskip=0][wait canskip=0 time=400][se storage=se155.wav][quake time=1000 vmax=30 hmax=20][wait canskip=0 time=800]"
+    }
+  ]
+}

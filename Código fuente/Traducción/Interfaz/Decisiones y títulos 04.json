@@ -1,0 +1,826 @@
+{
+  "sha256_origen": "7791100839f17ffbda974c53a2201f188d19a7df0f604a722b2346fce5b6a2e1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/statictext.epk",
+  "entradas": [
+    {
+      "linea": 301,
+      "columna": "text",
+      "id": "306",
+      "original": "Mitsuzuri Revival",
+      "traduccion": "El regreso de Mitsuzuri"
+    },
+    {
+      "linea": 302,
+      "columna": "text",
+      "id": "307",
+      "original": "Successor",
+      "traduccion": "Sucesor"
+    },
+    {
+      "linea": 303,
+      "columna": "text",
+      "id": "308",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 304,
+      "columna": "text",
+      "id": "309",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 305,
+      "columna": "text",
+      "id": "310",
+      "original": "Three Girls on One Day",
+      "traduccion": "Tres chicas en un mismo día"
+    },
+    {
+      "linea": 306,
+      "columna": "text",
+      "id": "311",
+      "original": "Bridge of Perpetual Night / Left",
+      "traduccion": "Puente de la noche perpetua / Izquierda"
+    },
+    {
+      "linea": 307,
+      "columna": "text",
+      "id": "264",
+      "original": "Beach with Shin-chan",
+      "traduccion": "En la playa con Shin-chan"
+    },
+    {
+      "linea": 308,
+      "columna": "text",
+      "id": "317",
+      "original": "Great Chase! Two Teachers, an Elf, and an Apprentice",
+      "traduccion": "¡Gran persecución! Dos docentes, una elfa y una aprendiz"
+    },
+    {
+      "linea": 309,
+      "columna": "text",
+      "id": "318",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 310,
+      "columna": "text",
+      "id": "319",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 311,
+      "columna": "text",
+      "id": "320",
+      "original": "Border",
+      "traduccion": "Frontera"
+    },
+    {
+      "linea": 312,
+      "columna": "text",
+      "id": "321",
+      "original": "Blue Panther VS Black Panther",
+      "traduccion": "Pantera Azul contra Pantera Negra"
+    },
+    {
+      "linea": 313,
+      "columna": "text",
+      "id": "269",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 314,
+      "columna": "text",
+      "id": "323",
+      "original": "Sakura and Caster United Episode",
+      "traduccion": "Sakura y Caster hacen equipo"
+    },
+    {
+      "linea": 315,
+      "columna": "text",
+      "id": "324",
+      "original": "An Adventure About Maids",
+      "traduccion": "Una aventura de sirvientas"
+    },
+    {
+      "linea": 316,
+      "columna": "text",
+      "id": "270",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 317,
+      "columna": "text",
+      "id": "327",
+      "original": "Rumors About the Two",
+      "traduccion": "Rumores sobre las dos"
+    },
+    {
+      "linea": 318,
+      "columna": "text",
+      "id": "328",
+      "original": "Old-Fashioned Rin",
+      "traduccion": "Rin a la antigua"
+    },
+    {
+      "linea": 319,
+      "columna": "text",
+      "id": "329",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 320,
+      "columna": "text",
+      "id": "330",
+      "original": "Great Destruction! The Legend of the Resurrected Autocrat Engraved in the Ancient Lithograph!",
+      "traduccion": "¡Gran destrucción! ¡La leyenda del déspota resucitado, grabada en la losa!"
+    },
+    {
+      "linea": 321,
+      "columna": "text",
+      "id": "334",
+      "original": "1日目開始",
+      "traduccion": "Comienza el primer día"
+    },
+    {
+      "linea": 322,
+      "columna": "text",
+      "id": "335",
+      "original": "Fuji-nee's Persimmon Smorgasbord",
+      "traduccion": "El bufé de caquis de Fuji-nee"
+    },
+    {
+      "linea": 323,
+      "columna": "text",
+      "id": "336",
+      "original": "Today's Menu War",
+      "traduccion": "La guerra por el menú de hoy"
+    },
+    {
+      "linea": 324,
+      "columna": "text",
+      "id": "337",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 325,
+      "columna": "text",
+      "id": "338",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 326,
+      "columna": "text",
+      "id": "339",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 328,
+      "columna": "text",
+      "id": "341",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 329,
+      "columna": "text",
+      "id": "342",
+      "original": "Sakura Recently",
+      "traduccion": "Sakura últimamente"
+    },
+    {
+      "linea": 330,
+      "columna": "text",
+      "id": "343",
+      "original": "Saber Recently",
+      "traduccion": "Saber últimamente"
+    },
+    {
+      "linea": 331,
+      "columna": "text",
+      "id": "272",
+      "original": "Restart",
+      "traduccion": "Reiniciar"
+    },
+    {
+      "linea": 332,
+      "columna": "text",
+      "id": "345",
+      "original": "凛帰国からの開始",
+      "traduccion": "Comenzar desde el regreso de Rin"
+    },
+    {
+      "linea": 333,
+      "columna": "text",
+      "id": "280",
+      "original": "Persimmon Cooking",
+      "traduccion": "Cocinar con caquis"
+    },
+    {
+      "linea": 334,
+      "columna": "text",
+      "id": "348",
+      "original": "The King's Clothes is a × Swimsuit (King of the Waterfront / Prologue)",
+      "traduccion": "El atuendo del rey es un × traje de baño (El rey de la costa / Prólogo)"
+    },
+    {
+      "linea": 335,
+      "columna": "text",
+      "id": "349",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 336,
+      "columna": "text",
+      "id": "350",
+      "original": "Afternoon Light",
+      "traduccion": "La luz de la tarde"
+    },
+    {
+      "linea": 337,
+      "columna": "text",
+      "id": "353",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 338,
+      "columna": "text",
+      "id": "354",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 339,
+      "columna": "text",
+      "id": "355",
+      "original": "Invader",
+      "traduccion": "Invasor"
+    },
+    {
+      "linea": 340,
+      "columna": "text",
+      "id": "356",
+      "original": "Rider, Bicycle, and Jealous Sakura",
+      "traduccion": "Rider, una bicicleta y una Sakura celosa"
+    },
+    {
+      "linea": 341,
+      "columna": "text",
+      "id": "357",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 342,
+      "columna": "text",
+      "id": "283",
+      "original": "Storehouse of Irises",
+      "traduccion": "El almacén de lirios"
+    },
+    {
+      "linea": 343,
+      "columna": "text",
+      "id": "360",
+      "original": "Dialogue / Lost Loop II",
+      "traduccion": "Diálogo / Bucle perdido II"
+    },
+    {
+      "linea": 344,
+      "columna": "text",
+      "id": "364",
+      "original": "2日目開始",
+      "traduccion": "Comienza el segundo día"
+    },
+    {
+      "linea": 345,
+      "columna": "text",
+      "id": "365",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 346,
+      "columna": "text",
+      "id": "366",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 347,
+      "columna": "text",
+      "id": "367",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 348,
+      "columna": "text",
+      "id": "368",
+      "original": "Temptation of Chestnut Pie",
+      "traduccion": "La tentación de la tarta de castañas"
+    },
+    {
+      "linea": 349,
+      "columna": "text",
+      "id": "369",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 350,
+      "columna": "text",
+      "id": "370",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 351,
+      "columna": "text",
+      "id": "371",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 352,
+      "columna": "text",
+      "id": "284",
+      "original": "A Five-Year Guest",
+      "traduccion": "Una visita de cinco años"
+    },
+    {
+      "linea": 353,
+      "columna": "text",
+      "id": "373",
+      "original": "Sugar Confectionary Tea Time",
+      "traduccion": "La hora del té y los dulces"
+    },
+    {
+      "linea": 354,
+      "columna": "text",
+      "id": "374",
+      "original": "Potato Sorrow",
+      "traduccion": "Pena de papas"
+    },
+    {
+      "linea": 355,
+      "columna": "text",
+      "id": "375",
+      "original": "Hugging a Plushie",
+      "traduccion": "Abrazar un peluche"
+    },
+    {
+      "linea": 356,
+      "columna": "text",
+      "id": "376",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 357,
+      "columna": "text",
+      "id": "377",
+      "original": "Rider, Reading, and Jealous Sakura",
+      "traduccion": "Rider, la lectura y una Sakura celosa"
+    },
+    {
+      "linea": 358,
+      "columna": "text",
+      "id": "378",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 359,
+      "columna": "text",
+      "id": "379",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 360,
+      "columna": "text",
+      "id": "380",
+      "original": "Luxury Ingredient Trap",
+      "traduccion": "La trampa del ingrediente de lujo"
+    },
+    {
+      "linea": 361,
+      "columna": "text",
+      "id": "285",
+      "original": "A Light Promise",
+      "traduccion": "Una pequeña promesa"
+    },
+    {
+      "linea": 362,
+      "columna": "text",
+      "id": "384",
+      "original": "3日目開始",
+      "traduccion": "Comienza el tercer día"
+    },
+    {
+      "linea": 363,
+      "columna": "text",
+      "id": "385",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 364,
+      "columna": "text",
+      "id": "386",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 365,
+      "columna": "text",
+      "id": "387",
+      "original": "What is the Methodology of Matrimony?",
+      "traduccion": "¿Cuál es el método para casarse?"
+    },
+    {
+      "linea": 366,
+      "columna": "text",
+      "id": "388",
+      "original": "The King's Selecting Assistant",
+      "traduccion": "El asistente de selección del rey"
+    },
+    {
+      "linea": 367,
+      "columna": "text",
+      "id": "389",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 368,
+      "columna": "text",
+      "id": "390",
+      "original": "This is Maintained Twice a Week",
+      "traduccion": "Esto se mantiene dos veces por semana"
+    },
+    {
+      "linea": 369,
+      "columna": "text",
+      "id": "391",
+      "original": "Memories with Sakura",
+      "traduccion": "Recuerdos con Sakura"
+    },
+    {
+      "linea": 370,
+      "columna": "text",
+      "id": "392",
+      "original": "Rin and Over-Technology",
+      "traduccion": "Rin y el exceso de tecnología"
+    },
+    {
+      "linea": 371,
+      "columna": "text",
+      "id": "294",
+      "original": "Blackmail and Pool Ticket",
+      "traduccion": "Chantaje y entrada a la piscina"
+    },
+    {
+      "linea": 372,
+      "columna": "text",
+      "id": "394",
+      "original": "Mitsuzuri Visits",
+      "traduccion": "Mitsuzuri viene de visita"
+    },
+    {
+      "linea": 373,
+      "columna": "text",
+      "id": "395",
+      "original": "Autumn, Sky, and Golden Flavor",
+      "traduccion": "Otoño, cielo y sabor dorado"
+    },
+    {
+      "linea": 374,
+      "columna": "text",
+      "id": "396",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 375,
+      "columna": "text",
+      "id": "397",
+      "original": "Iron and the Second Button",
+      "traduccion": "Hierro y el segundo botón"
+    },
+    {
+      "linea": 376,
+      "columna": "text",
+      "id": "398",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 377,
+      "columna": "text",
+      "id": "399",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 378,
+      "columna": "text",
+      "id": "400",
+      "original": "Gorgon's Cellar",
+      "traduccion": "La bodega de la Gorgona"
+    },
+    {
+      "linea": 379,
+      "columna": "text",
+      "id": "403",
+      "original": "4日目開始",
+      "traduccion": "Comienza el cuarto día"
+    },
+    {
+      "linea": 380,
+      "columna": "text",
+      "id": "404",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 381,
+      "columna": "text",
+      "id": "405",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 382,
+      "columna": "text",
+      "id": "406",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 383,
+      "columna": "text",
+      "id": "407",
+      "original": "Dragontrance Chronicle",
+      "traduccion": "Crónica del trance del dragón"
+    },
+    {
+      "linea": 384,
+      "columna": "text",
+      "id": "408",
+      "original": "Level Up?",
+      "traduccion": "¿Subir de nivel?"
+    },
+    {
+      "linea": 385,
+      "columna": "text",
+      "id": "409",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 386,
+      "columna": "text",
+      "id": "410",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 387,
+      "columna": "text",
+      "id": "411",
+      "original": "Penguin Shaved Ice Machine",
+      "traduccion": "Máquina de hielo raspado con forma de pingüino"
+    },
+    {
+      "linea": 388,
+      "columna": "text",
+      "id": "295",
+      "original": "Tohsaka Expedition Troop",
+      "traduccion": "Expedición Tohsaka"
+    },
+    {
+      "linea": 389,
+      "columna": "text",
+      "id": "413",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 390,
+      "columna": "text",
+      "id": "414",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 391,
+      "columna": "text",
+      "id": "415",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 392,
+      "columna": "text",
+      "id": "416",
+      "original": "Pool and Mystic Eye Killers",
+      "traduccion": "La piscina y los Mystic Eye Killers"
+    },
+    {
+      "linea": 393,
+      "columna": "text",
+      "id": "417",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 394,
+      "columna": "text",
+      "id": "418",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 395,
+      "columna": "text",
+      "id": "419",
+      "original": "The Hidden Trick to Shiatsu is Sincerity.",
+      "traduccion": "El secreto del shiatsu es la sinceridad."
+    },
+    {
+      "linea": 396,
+      "columna": "text",
+      "id": "296",
+      "original": "The Dreams of Caster the Cook",
+      "traduccion": "Los sueños de Caster, la cocinera"
+    },
+    {
+      "linea": 397,
+      "columna": "text",
+      "id": "304",
+      "original": "Awakening (Fake)",
+      "traduccion": "Despertar (falso)"
+    },
+    {
+      "linea": 398,
+      "columna": "text",
+      "id": "425",
+      "original": "Saber's Room",
+      "traduccion": "Habitación de Saber"
+    },
+    {
+      "linea": 399,
+      "columna": "text",
+      "id": "426",
+      "original": "Sakura's Room",
+      "traduccion": "Habitación de Sakura"
+    },
+    {
+      "linea": 400,
+      "columna": "text",
+      "id": "430",
+      "original": "Rin's Room",
+      "traduccion": "Habitación de Rin"
+    },
+    {
+      "linea": 401,
+      "columna": "text",
+      "id": "433",
+      "original": "Rider's Room",
+      "traduccion": "Habitación de Rider"
+    },
+    {
+      "linea": 402,
+      "columna": "text",
+      "id": "438",
+      "original": "Living Room",
+      "traduccion": "Sala de estar"
+    },
+    {
+      "linea": 403,
+      "columna": "text",
+      "id": "442",
+      "original": "The Future is Now",
+      "traduccion": "El futuro es ahora"
+    },
+    {
+      "linea": 405,
+      "columna": "text",
+      "id": "448",
+      "original": "Merciless Mentor",
+      "traduccion": "Maestra despiadada"
+    },
+    {
+      "linea": 406,
+      "columna": "text",
+      "id": "449",
+      "original": "People Who Give and Take",
+      "traduccion": "Gente que da y gente que recibe"
+    },
+    {
+      "linea": 407,
+      "columna": "text",
+      "id": "450",
+      "original": "Airmail",
+      "traduccion": "Correo aéreo"
+    },
+    {
+      "linea": 408,
+      "columna": "text",
+      "id": "451",
+      "original": "Consulting Rin",
+      "traduccion": "Consultar a Rin"
+    },
+    {
+      "linea": 409,
+      "columna": "text",
+      "id": "452",
+      "original": "In London",
+      "traduccion": "En Londres"
+    },
+    {
+      "linea": 410,
+      "columna": "text",
+      "id": "453",
+      "original": "A Drink Before Bed",
+      "traduccion": "Una bebida antes de dormir"
+    },
+    {
+      "linea": 412,
+      "columna": "text",
+      "id": "455",
+      "original": "Monster",
+      "traduccion": "Monstruo"
+    },
+    {
+      "linea": 413,
+      "columna": "text",
+      "id": "456",
+      "original": "What Looks Good on Rider",
+      "traduccion": "Lo que le sienta bien a Rider"
+    },
+    {
+      "linea": 414,
+      "columna": "text",
+      "id": "457",
+      "original": "Bath Hero",
+      "traduccion": "El héroe del baño"
+    },
+    {
+      "linea": 415,
+      "columna": "text",
+      "id": "458",
+      "original": "Sister Crisis",
+      "traduccion": "Crisis entre hermanas"
+    },
+    {
+      "linea": 416,
+      "columna": "text",
+      "id": "459",
+      "original": "Elixir: Proof of Wild Nature",
+      "traduccion": "Elixir: prueba de naturaleza salvaje"
+    },
+    {
+      "linea": 417,
+      "columna": "text",
+      "id": "460",
+      "original": "Quartet Overture",
+      "traduccion": "Obertura del cuarteto"
+    },
+    {
+      "linea": 418,
+      "columna": "text",
+      "id": "461",
+      "original": "Stray Tiger",
+      "traduccion": "Tigre extraviado"
+    },
+    {
+      "linea": 419,
+      "columna": "text",
+      "id": "462",
+      "original": "Awakening (Future)",
+      "traduccion": "Despertar (futuro)"
+    },
+    {
+      "linea": 420,
+      "columna": "text",
+      "id": "463",
+      "original": "Not",
+      "traduccion": "No"
+    }
+  ]
+}

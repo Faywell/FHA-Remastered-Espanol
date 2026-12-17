@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "60ddf056fb0547a390a5fa07ee9b05453a1eb0039f6b07bf5644066188ec9706",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/24gktqa6bq0hkdom3s4pjejvvm.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "7274",
+      "original": "I leave the main temple and make for the forest behind it.[lr]",
+      "traduccion": "Salgo del edificio principal y me dirijo al bosque que hay detrás.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "7275",
+      "original": "I'm fond of taking walks on this back road.[lr]",
+      "traduccion": "Me gusta pasear por este sendero.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "7276",
+      "original": "I avoid the route that leads to the large cemetery, taking the scenic route.[lr]",
+      "traduccion": "Evito la ruta que lleva al cementerio grande y tomo el camino con mejores vistas.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "7277",
+      "original": "When, suddenly...[lr]",
+      "traduccion": "Cuando, de repente...[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "7278",
+      "original": "\"...[wait canskip=0 time=1000][say storage=ryu0304_rad_0000 name=ライダー]Is that really you, Shirou?\"[lr]",
+      "traduccion": "\"...[wait canskip=0 time=1000][say storage=ryu0304_rad_0000 name=ライダー]¿De verdad eres tú, Shirou?\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "7279",
+      "original": "...a familiar voice calls out to me.",
+      "traduccion": "...me llama una voz conocida."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "7280",
+      "original": "\"Huh, Rider? Why are you here?\"[wvs][se storage=se048.wav][lr]",
+      "traduccion": "\"¿Eh? ¿Rider? ¿Qué haces aquí?\"[wvs][se storage=se048.wav][lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "7281",
+      "original": "\"...I came to check out something I was curious about.\"[lr]",
+      "traduccion": "\"...Vine a comprobar algo que me daba curiosidad.\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "7282",
+      "original": "Rider appears from the other side of a thicket.[lr]",
+      "traduccion": "Rider aparece del otro lado de unos matorrales.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "7283",
+      "original": "...I unconsciously stiffen at the sight of her familiar black dress.[lr]",
+      "traduccion": "...Al ver ese vestido negro tan familiar, me pongo rígido sin querer.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "7284",
+      "original": "Given past experience, I tense up on reflex.",
+      "traduccion": "Después de lo que viví, me tenso por reflejo."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "7285",
+      "original": "\"...Shirou, what are you doing here?\"[lr]",
+      "traduccion": "\"...Shirou, ¿qué haces aquí?\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "7286",
+      "original": "\"Huh? I was just taking a walk... Issei lives at the temple, and I've always taken walks back here.[lr]",
+      "traduccion": "\"¿Eh? Solo estaba dando un paseo... Issei vive en el templo y siempre he paseado por aquí.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "7287",
+      "original": "What were you curious about, Rider...?\"",
+      "traduccion": "¿Qué te daba curiosidad, Rider...?\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "7288",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "7289",
+      "original": "Rider goes silent.[lr]",
+      "traduccion": "Rider guarda silencio.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "7290",
+      "original": "...I can feel her gaze boring into me intently from behind her blindfold.[lr]",
+      "traduccion": "...Siento cómo me atraviesa con la mirada desde detrás de la venda.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "7291",
+      "original": "It isn't exactly murderous, but it's cold, bordering on hostile.[lr]",
+      "traduccion": "Su mirada no tiene intención asesina, pero es fría, casi hostil.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "7292",
+      "original": "...What is it they say about walking into a lion's den? I feel pinned by her gaze, even though she isn't using her Mystic Eyes on me.",
+      "traduccion": "...¿Qué decían de meterse en la cueva del león? Su mirada me deja clavado en el sitio, aunque no esté usando sus Mystic Eyes."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "7293",
+      "original": "\"...Nothing. I must have misunderstood the situation. You would leave traces of your presence here if you frequented this path.\"[lr]",
+      "traduccion": "\"...Nada. Debí de interpretar mal la situación. Si vinieras a menudo por este sendero, habrías dejado rastros de tu presencia.\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "7294",
+      "original": "\"Rider...?\"[lr]",
+      "traduccion": "\"¿Rider...?\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "7295",
+      "original": "\"Pardon me, Shirou.[lr]",
+      "traduccion": "\"Discúlpame, Shirou.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "7296",
+      "original": "...I hope you'll forget this incident.\"",
+      "traduccion": "...Espero que olvides este incidente.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "7297",
+      "original": "The tension slowly drains from my body.[lr]",
+      "traduccion": "Poco a poco, la tensión abandona mi cuerpo.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "7298",
+      "original": "Rider smiles softly, as if to move on from that awkward moment.[lr]",
+      "traduccion": "Rider sonríe con suavidad, como si quisiera dejar atrás el momento incómodo.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "7299",
+      "original": "\"...I won't forget it just because you asked.[lr]",
+      "traduccion": "\"...No voy a olvidarlo solo porque me lo pidas.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "7300",
+      "original": "But I guess I shouldn't ask what you're doing here.\"",
+      "traduccion": "Pero supongo que no debo preguntar qué haces aquí.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "7301",
+      "original": "\"No, I don't mind.[lr]",
+      "traduccion": "\"No, no me molesta.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "7302",
+      "original": "...I came here because I sensed a disruption in the leylines. This is Caster's territory, and accordingly fraught with her magecraft, but the distortion I sensed isn't one of her workings.[lr]",
+      "traduccion": "...Vine porque detecté una alteración en las líneas ley. Este es el territorio de Caster, así que está lleno de rastros de su hechicería. Sin embargo, la distorsión que percibí no es obra suya.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "7303",
+      "original": "I suspected it might be the doing of another Master or Servant, but that also doesn't seem to be the case.\"",
+      "traduccion": "Sospeché que podría ser obra de otro Master o Servant, pero tampoco parece ser el caso.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "7304",
+      "original": "\"Another Servant... Did you end up fighting Assassin at the gate?\"[lr]",
+      "traduccion": "\"Otro Servant... ¿Tuviste que pelear con Assassin en la entrada?\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "7305",
+      "original": "\"No. He simply greeted me and allowed me to pass.\"[lr]",
+      "traduccion": "\"No. Solo me saludó y me dejó pasar.\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "7306",
+      "original": "\"Greeted you? Like, with a 'hello'?\"[lr]",
+      "traduccion": "\"¿Te saludó? ¿Así, con un 'hola'?\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "7307",
+      "original": "Rider nods.[lr]",
+      "traduccion": "Rider asiente.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "7308",
+      "original": "...That's some gatekeeper.[lr]",
+      "traduccion": "...Menudo guardián.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "7309",
+      "original": "Assassin must be pretty confident in his ability to sense killing intent.",
+      "traduccion": "Assassin debe de confiar mucho en su capacidad para detectar intenciones asesinas."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "7310",
+      "original": "\"...I'm sorry.[l][say storage=ryu0304_rad_0081 name=ライダー]",
+      "traduccion": "\"...Lo siento.[l][say storage=ryu0304_rad_0081 name=ライダー]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "7311",
+      "original": " My appearance must be making you uneasy, Shirou.[l][say storage=ryu0304_rad_0082 name=ライダー]",
+      "traduccion": " Mi aspecto debe de incomodarte, Shirou.[l][say storage=ryu0304_rad_0082 name=ライダー]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "7312",
+      "original": " This helps me focus on my work, but if it bothers you, should I change back into my usual outfit?\"[lr]",
+      "traduccion": " Así me concentro mejor en mi tarea, pero, si te incomoda, ¿quieres que vuelva a ponerme la ropa de siempre?\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "7313",
+      "original": "\"Oh, uh, no need for that.[l][say storage=ryu0304_shi_0061 name=士郎]",
+      "traduccion": "\"Ah, eh, no hace falta.[l][say storage=ryu0304_shi_0061 name=士郎]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "7314",
+      "original": " More importantly, what kind of leyline distortion are we talking about?\"[lr]",
+      "traduccion": " Lo importante, ¿de qué clase de distorsión en las líneas ley hablamos?\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "7315",
+      "original": "\"...Can't you feel it, Shirou?\"",
+      "traduccion": "\"...¿No la percibes, Shirou?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "7316",
+      "original": "At her suggestion, I sharpen my senses.[lr]",
+      "traduccion": "Al oírla, agudizo los sentidos.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "7317",
+      "original": "...I can't sense magical energy, but I'm confident in my ability to notice changes in my surroundings and the seams in the world.[lr]",
+      "traduccion": "...No puedo percibir la energía mágica, pero confío en mi capacidad para notar los cambios a mi alrededor y las costuras del mundo.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "7318",
+      "original": "With senses, not spells[line len=2]with instinct, not theory[line len=2]I feel the entire structure of the mountain.",
+      "traduccion": "Con los sentidos, sin hechizos[line len=2]con el instinto, sin teorías[line len=2]percibo toda la estructura de la montaña."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "7319",
+      "original": "\"...First, I can feel a dense spiritual aura covering the entire mountain. That's to be expected, thanks to Fuyuki's leylines...but there's a different current that seems to overlap with it. It's cleverly concealed, but I'm guessing this is Caster's Bounded Field.[lr]",
+      "traduccion": "\"...Para empezar, siento una densa aura espiritual sobre toda la montaña. Era de esperar, con las líneas ley de Fuyuki... pero hay una corriente distinta que parece superponerse a ella. Está muy bien oculta, pero supongo que es el Bounded Field de Caster.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "7320",
+      "original": "Other than that...I don't feel anything else abnormal.\"",
+      "traduccion": "Aparte de eso... no percibo ninguna otra anomalía.\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "7321",
+      "original": "I look up.[lr]",
+      "traduccion": "Levanto la vista.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "7322",
+      "original": "...Rider pauses to think. She looks frustrated.",
+      "traduccion": "...Rider se queda pensando. Parece frustrada."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "7323",
+      "original": "\"...I see.[lr]",
+      "traduccion": "\"...Entiendo.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "7324",
+      "original": "If you cannot perceive it, then the problem may lie with me, rather than the mountain.[lr]",
+      "traduccion": "Si tú no lo percibes, tal vez el problema esté en mí y no en la montaña.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "7325",
+      "original": "...I am an aberrant being, so I must be closer to this side than I imagined.\"",
+      "traduccion": "...Soy un ser aberrante, así que debo de estar más cerca de este lado de lo que imaginaba.\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "7326",
+      "original": "Closer to this side.[lr]",
+      "traduccion": "Más cerca de este lado.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "7327",
+      "original": "That sounds...ominous.[lr]",
+      "traduccion": "Eso suena... inquietante.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "7328",
+      "original": "Rider bites her lip for a second, then lightly shakes her head and turns back to me.",
+      "traduccion": "Rider se muerde el labio un instante, luego niega suavemente con la cabeza y vuelve a mirarme."
+    }
+  ]
+}

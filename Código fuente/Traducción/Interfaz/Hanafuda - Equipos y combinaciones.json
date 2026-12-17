@@ -1,0 +1,189 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 2759,
+      "columna": "string",
+      "id": "306023",
+      "original": "Willow with Swallow",
+      "traduccion": "Sauce con golondrina"
+    },
+    {
+      "linea": 2760,
+      "columna": "string",
+      "id": "306024",
+      "original": "December",
+      "traduccion": "Diciembre"
+    },
+    {
+      "linea": 2761,
+      "columna": "string",
+      "id": "306025",
+      "original": "Paulownia with Phoenix",
+      "traduccion": "Paulonia con fénix"
+    },
+    {
+      "linea": 2766,
+      "columna": "string",
+      "id": "307001",
+      "original": "Player Select",
+      "traduccion": "Selección de jugador"
+    },
+    {
+      "linea": 2767,
+      "columna": "string",
+      "id": "307002",
+      "original": "Team\tMuscle Girl Squad",
+      "traduccion": "Equipo\tMuscle Girl Squad"
+    },
+    {
+      "linea": 2768,
+      "columna": "string",
+      "id": "307003",
+      "original": "Team\tTeacher and His Hopeless Romantic Wife (+1)",
+      "traduccion": "Equipo\tTeacher and His Hopeless Romantic Wife (+1)"
+    },
+    {
+      "linea": 2769,
+      "columna": "string",
+      "id": "307004",
+      "original": "Team\tEuro Construction",
+      "traduccion": "Equipo\tEuro Construction"
+    },
+    {
+      "linea": 2770,
+      "columna": "string",
+      "id": "307005",
+      "original": "Team\tPriest and His Merry Band",
+      "traduccion": "Equipo\tPriest and His Merry Band"
+    },
+    {
+      "linea": 2771,
+      "columna": "string",
+      "id": "307006",
+      "original": "Team\tHomurahara Meow-Meow Brigade",
+      "traduccion": "Equipo\tHomurahara Meow-Meow Brigade"
+    },
+    {
+      "linea": 2772,
+      "columna": "string",
+      "id": "307007",
+      "original": "Team\tCherry Blossom Celsian",
+      "traduccion": "Equipo\tCherry Blossom Celsian"
+    },
+    {
+      "linea": 2773,
+      "columna": "string",
+      "id": "307008",
+      "original": "Team\tLong Live the Glutton King",
+      "traduccion": "Equipo\tLong Live the Glutton King"
+    },
+    {
+      "linea": 2774,
+      "columna": "string",
+      "id": "307009",
+      "original": "Team\tHomurahara Meow-Meows",
+      "traduccion": "Equipo\tHomurahara Meow-Meows"
+    },
+    {
+      "linea": 2775,
+      "columna": "string",
+      "id": "307010",
+      "original": "Team\tMy Seaweed ~Just Let Me Die 2006~",
+      "traduccion": "Equipo\tMy Seaweed ~Just Let Me Die 2006~"
+    },
+    {
+      "linea": 2776,
+      "columna": "string",
+      "id": "307011",
+      "original": "Team\tTiger&Shorts Blood Night Breath Zero Rage",
+      "traduccion": "Equipo\tTiger&Shorts Blood Night Breath Zero Rage"
+    },
+    {
+      "linea": 2777,
+      "columna": "string",
+      "id": "307012",
+      "original": "Team\tBook of Absolute Territory Revelation",
+      "traduccion": "Equipo\tBook of Absolute Territory Revelation"
+    },
+    {
+      "linea": 2778,
+      "columna": "string",
+      "id": "307013",
+      "original": "Begin",
+      "traduccion": "Empezar"
+    },
+    {
+      "linea": 2779,
+      "columna": "string",
+      "id": "307014",
+      "original": "Fight",
+      "traduccion": "Combate"
+    },
+    {
+      "linea": 2805,
+      "columna": "string",
+      "id": "307040",
+      "original": "PLAYER",
+      "traduccion": "JUGADOR"
+    },
+    {
+      "linea": 2808,
+      "columna": "string",
+      "id": "307043",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 2809,
+      "columna": "string",
+      "id": "308001",
+      "original": "1. Goko (10 pts)",
+      "traduccion": "1. Goko (10 ptos.)"
+    },
+    {
+      "linea": 2810,
+      "columna": "string",
+      "id": "308002",
+      "original": "2. Shiko (8 pts)",
+      "traduccion": "2. Shiko (8 ptos.)"
+    },
+    {
+      "linea": 2811,
+      "columna": "string",
+      "id": "308003",
+      "original": "Four Ko cards. If Ame is included, becomes Ameshiko (7 pts).",
+      "traduccion": "Cuatro cartas Ko. Si una es Ame, se convierte en Ameshiko (7 ptos.)."
+    },
+    {
+      "linea": 2812,
+      "columna": "string",
+      "id": "308004",
+      "original": "3. Sanko (5 pts)",
+      "traduccion": "3. Sanko (5 ptos.)"
+    },
+    {
+      "linea": 2813,
+      "columna": "string",
+      "id": "308005",
+      "original": "Three Ko cards other than Ame.",
+      "traduccion": "Tres cartas Ko que no sean Ame."
+    },
+    {
+      "linea": 2814,
+      "columna": "string",
+      "id": "308006",
+      "original": "4. Hanamizake (3 pts)",
+      "traduccion": "4. Hanamizake (3 ptos.)"
+    },
+    {
+      "linea": 2815,
+      "columna": "string",
+      "id": "308007",
+      "original": "5. Tsukimizake (3 pts)",
+      "traduccion": "5. Tsukimizake (3 ptos.)"
+    }
+  ]
+}

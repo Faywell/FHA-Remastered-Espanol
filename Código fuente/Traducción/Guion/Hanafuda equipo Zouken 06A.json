@@ -1,0 +1,420 @@
+{
+  "sha256_origen": "fe35815591abd39c6e3e911c08abfc9284fdc136d0d4bd0ae3c46cc72376a707",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/66k36b21jkfr5hu3bduaumf49r.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42887",
+      "original": "\"Hm. I only meant this as a slight detour, but it's become quite a journey.\"",
+      "traduccion": "\"Mmm. Solo quería desviarme un poco, pero esto se ha convertido en todo un viaje.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42888",
+      "original": "\"So, where is this onsen?[lr]",
+      "traduccion": "\"Bien, ¿y dónde queda ese onsen?[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42889",
+      "original": "I still haven't seen anything that might resemble it.\"",
+      "traduccion": "Todavía no he visto nada que se le parezca.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42890",
+      "original": "\"Actually, it's ready and waiting for you, Grandfather.\"",
+      "traduccion": "\"De hecho, ya está listo y te está esperando, abuelo.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42891",
+      "original": "\"(If she's wearing that here.........[wait canskip=0 time=200][hffacechg chara=真アサ face=哀 layer=1 time=300]I want to go home.)\"",
+      "traduccion": "\"(Si va vestida así aquí.........[wait canskip=0 time=200][hffacechg chara=真アサ face=哀 layer=1 time=300] Quiero irme a casa).\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42892",
+      "original": "\"I'm glad you're here.[lr]",
+      "traduccion": "\"Me alegra que estés aquí.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42893",
+      "original": "I've had a bit too much horseplay for a man my age, and I'm tired. Lead the way, Sakura.\"",
+      "traduccion": "Ya he tenido demasiado ajetreo para un hombre de mi edad y estoy cansado. Guíame, Sakura.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42894",
+      "original": "\"This way, please.[lr]",
+      "traduccion": "\"Por aquí, por favor.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42895",
+      "original": "I've prepared the best bath ever for you.\"[nolr]",
+      "traduccion": "Te preparé el mejor baño de tu vida.\"[nolr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42896",
+      "original": "\"How do you like it?[lr]",
+      "traduccion": "\"¿Qué te parece?[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42897",
+      "original": "In addition to the well-cooked doubanjiang bath,\"",
+      "traduccion": "Además del baño de doubanjiang bien cocido,\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42898",
+      "original": "\"We have a kenzan back-busting moxibustion treatment after you get out of the bath,[lr]",
+      "traduccion": "\"al salir te espera un tratamiento de moxibustión con kenzan que te va a partir la espalda,[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42899",
+      "original": "as well as a body massage that will knead your hands and feet like buckwheat flour.\"",
+      "traduccion": "y un masaje corporal que te amasará las manos y los pies como si fueran harina de trigo sarraceno.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42900",
+      "original": "\"Oho?[lr]",
+      "traduccion": "\"¿Ah, sí?[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42901",
+      "original": "Hm, hm.[lr]",
+      "traduccion": "Mmm, mmm.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42902",
+      "original": "I am feeling rather stiff.\"",
+      "traduccion": "La verdad es que ando bastante entumecido.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42903",
+      "original": "\"Our spa package also features the cauldron of Hell, Hell's mountain of needles, and the Sanjiva experience.[lr]",
+      "traduccion": "\"Nuestro paquete también incluye el Caldero del Infierno, la Montaña de Agujas del Infierno y la experiencia Sanjiva.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42904",
+      "original": "We've done our very best to deliver.[heart]\"",
+      "traduccion": "Hicimos todo lo posible para ofrecerte lo mejor.[heart]\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42905",
+      "original": "\"Um. What is the Sanjiva experience?\"",
+      "traduccion": "\"Eh... ¿Qué es la experiencia Sanjiva?\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42906",
+      "original": "\"It's one of the eight greater hells, a paradise where you easily get brought back to life no matter how many times you die. I'm told you'll be restored to normal no matter how badly you're hurt.\"",
+      "traduccion": "\"Es uno de los ocho grandes infiernos. Un paraíso en el que te devuelven a la vida sin dificultad, por muchas veces que mueras. Según me cuentan, por graves que sean tus heridas, te dejan como nuevo.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42907",
+      "original": "\"Uh-huh. So you basically get killed over and over.[lr]",
+      "traduccion": "\"Ajá. En otras palabras, te matan una y otra vez.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42908",
+      "original": "Lord mage, my Hassan instincts are telling me this is trouble.\"",
+      "traduccion": "Mi señor, mi instinto de Hassan me dice que esto acabará mal.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "42909",
+      "original": "\"Oh, nonsense! I'd love a tour of Hell![lr]",
+      "traduccion": "\"¡Tonterías! ¡Me encantaría recorrer el infierno![lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "42910",
+      "original": "I must commend your exquisite taste, Sakura![lr]",
+      "traduccion": "¡Sakura, debo felicitarte por tu gusto exquisito![lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "42911",
+      "original": "Let us partake right away, Assassin!\"",
+      "traduccion": "¡Vamos a probarlo ahora mismo, Assassin!\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "42912",
+      "original": "\"(Uh...is he telling me to kill myself?)\"",
+      "traduccion": "\"(Eh... ¿Me está diciendo que me mate?)\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "42913",
+      "original": "\"Let's see. That bubbling crater must be your mental landscape, yes?\"",
+      "traduccion": "\"Veamos. Ese cráter burbujeante debe de ser un reflejo de tu mente, ¿verdad?\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "42914",
+      "original": "\"Where is the hot spring bath?[lr]",
+      "traduccion": "\"¿Dónde están las aguas termales?[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "42915",
+      "original": "I hope it has peaches in the water.\"",
+      "traduccion": "Espero que haya duraznos en el agua.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "42916",
+      "original": "\"Heh. Hehe. Hehehehe!\"",
+      "traduccion": "\"Je. Je, je. ¡Jejejeje!\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "42917",
+      "original": "\"That's enough playing dumb, Grandfather.[lr]",
+      "traduccion": "\"Basta de hacerte el tonto, abuelo.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "42918",
+      "original": "You know that letter was a trap, don't you?\"",
+      "traduccion": "Sabes que la carta era una trampa, ¿verdad?\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "42919",
+      "original": "\"I won't let you escape now that you're here.[lr]",
+      "traduccion": "\"Ahora que viniste, no dejaré que escapes.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "42920",
+      "original": "You can't win now that you're tired from all your battles, and no help is coming.\"",
+      "traduccion": "No puedes ganar después de agotarte peleando y nadie va a venir a ayudarte.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "42921",
+      "original": "\"...Another convoluted scheme.[lr]",
+      "traduccion": "\"...Otra intriga enrevesada.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "42922",
+      "original": "The odds were 9:1 in your favor from the start.\"",
+      "traduccion": "Desde el principio tenías las probabilidades nueve a uno a tu favor.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "42923",
+      "original": "\"Indeed. Sakura could win with ease, but she won't feel better unless she really pounds you into the dirt.\"",
+      "traduccion": "\"En efecto. Sakura podría ganar sin esfuerzo, pero no se quedará a gusto hasta dejarte por los suelos.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "42924",
+      "original": "\"Indeed?[lr]",
+      "traduccion": "\"¿En efecto?[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "42925",
+      "original": "So you're telling me to get in that hot bath!?\"",
+      "traduccion": "¿¡Me estás diciendo que me meta en ese baño caliente!?\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "42926",
+      "original": "\"Y-yes, I am.[lr]",
+      "traduccion": "\"S-sí, eso digo.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "42927",
+      "original": "If you won't do it yourself, then I'll just have to use this compulsory bathing machine!\"[nolr]",
+      "traduccion": "¡Si no entras por tu cuenta, tendré que usar esta máquina de baño obligatorio!\"[nolr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "42928",
+      "original": "\"...Sakura likes using this.[lr]",
+      "traduccion": "\"...A Sakura le gusta usarla.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "42929",
+      "original": "Just the other day, she used it to squash a reluctant Shinji, like this.\"[wdash canskip=0]",
+      "traduccion": "El otro día aplastó a Shinji así cuando se negó a entrar.\"[wdash canskip=0]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "42930",
+      "original": "\"Hmm. That is good, too.[lr]",
+      "traduccion": "\"Mmm. Eso también está bien.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "42931",
+      "original": "I enjoy hot baths.[lr]",
+      "traduccion": "Me gustan los baños calientes.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "42932",
+      "original": "But still...\"",
+      "traduccion": "Pero aun así...\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "42933",
+      "original": "\"Sakura is such a dull choice for this scheme.[lr]",
+      "traduccion": "\"Sakura no tiene gracia para un plan como este.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "42934",
+      "original": "I am very picky about my bathing attendants, you know.\"",
+      "traduccion": "Ya sabes que soy muy exigente con quien me atiende en el baño.\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "42935",
+      "original": "\"All right.[lr]",
+      "traduccion": "\"Muy bien.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "42936",
+      "original": "[large][fadebgm time=200 volume=0][sestop time=200 nowait=1]Send the next girl in,[rf] Sakura.\"[nolr]",
+      "traduccion": "[large][fadebgm time=200 volume=0][sestop time=200 nowait=1] Que pase la siguiente,[rf] Sakura.\"[nolr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "42937",
+      "original": "\"At least bring me one of the top three girls from the popularity poll, you silly girl.\"",
+      "traduccion": "\"Por lo menos tráeme a una de las tres primeras de la encuesta de popularidad, niña tonta.\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "42938",
+      "original": "\"Sh-Shinji said the same thing...![lr]",
+      "traduccion": "\"¡Sh-Shinji dijo lo mismo...![lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "42939",
+      "original": "That's it! I'm putting you through the Eight Great Traumas bath!\"",
+      "traduccion": "¡Ya basta! ¡Te voy a meter en el baño de los Ocho Grandes Traumas!\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "42940",
+      "original": "\"Lord mage, that was uncalled for. She may be an unpopular secondary heroine, but she's still an upstanding girl.\"",
+      "traduccion": "\"Mi señor, eso estuvo de más. Aunque sea una heroína secundaria poco popular, se porta muy bien.\""
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "42941",
+      "original": "\"Waaaaah! You're just as guilty, skull man![lr]",
+      "traduccion": "\"¡Buaaaa! ¡Tú tienes tanta culpa como él, cara de calavera![lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "42942",
+      "original": "Let's get them, Rider!\"",
+      "traduccion": "¡Vamos por ellos, Rider!\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "42943",
+      "original": "\"Hmm... My grandchildren have such troublesome personalities...\"[nolr]",
+      "traduccion": "\"Mmm... Qué carácter tan difícil tienen mis nietos...\"[nolr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "42944",
+      "original": "\"...Oh, Sakura.[lr]",
+      "traduccion": "\"...Ah, Sakura.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "42945",
+      "original": "I'd like to say something before we fight. Listen closely.\"",
+      "traduccion": "Me gustaría decir algo antes de pelear. Escucha con atención.\""
+    }
+  ]
+}

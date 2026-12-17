@@ -1,0 +1,168 @@
+{
+  "sha256_origen": "6fab44e50dd3cb14965fb9fbaa074392f5bd9310266576ab930767e0e0f24dd3",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4srpcang4drd31p2frat56b4kl.epk",
+  "entradas": [
+    {
+      "linea": 900,
+      "columna": "text",
+      "id": "37289",
+      "original": "\"You want to talk with Miss Saegusa, right? You see, Ayako and Shirou and I...\"",
+      "traduccion": "\"Quieres hablar con la señorita Saegusa, ¿verdad? Lo que pasa es que Ayako, Shirou y yo...\""
+    },
+    {
+      "linea": 901,
+      "columna": "text",
+      "id": "37290",
+      "original": "\"Look, I need to talk to them too, and I'll treat you to a meal, so just come with me. [cacheimage storage=凛私服04c(遠)][wvl][chgfg time=300 storage=凛私服04c(遠) textoff=0]Why don't we hang out at Saint-Brieuc?\"",
+      "traduccion": "\"Mira, también tengo que hablar con ellos, y te invito a comer, así que ven conmigo. [cacheimage storage=凛私服04c(遠)][wvl][chgfg time=300 storage=凛私服04c(遠) textoff=0]¿Por qué no vamos a Saint-Brieuc?\""
+    },
+    {
+      "linea": 902,
+      "columna": "text",
+      "id": "37291",
+      "original": "\"Okay, ah, but I...\"",
+      "traduccion": "\"De acuerdo, ah, pero yo...\""
+    },
+    {
+      "linea": 903,
+      "columna": "text",
+      "id": "37292",
+      "original": "Lady Tohsaka's laugh sounds forced, somehow.[lr]",
+      "traduccion": "La risa de Lady Tohsaka suena algo forzada.[lr]"
+    },
+    {
+      "linea": 904,
+      "columna": "text",
+      "id": "37293",
+      "original": "[clfg time=400 rule=シャッター左から pos=all]She half-drags Lady Saber away.[lr]",
+      "traduccion": "[clfg time=400 rule=シャッター左から pos=all]Se lleva a Lady Saber casi a rastras.[lr]"
+    },
+    {
+      "linea": 905,
+      "columna": "text",
+      "id": "37294",
+      "original": "Yukika follows them, as if drawn in by a magnet. The bus stop to Shinto is ahead of them.",
+      "traduccion": "Yukika las sigue como atraída por un imán. Delante de ellas está la parada del autobús a Shinto."
+    },
+    {
+      "linea": 906,
+      "columna": "text",
+      "id": "37295",
+      "original": "\"Hey, they're going to take Yukika with them.\"",
+      "traduccion": "\"Oye, se van a llevar a Yukika.\""
+    },
+    {
+      "linea": 907,
+      "columna": "text",
+      "id": "37296",
+      "original": "\"That would be a problem. But how should we handle this? Lady Tohsaka's acting a bit odd.\"",
+      "traduccion": "\"Eso sería un problema. ¿Pero cómo lo manejamos? Lady Tohsaka se está comportando de una manera un poco rara.\""
+    },
+    {
+      "linea": 908,
+      "columna": "text",
+      "id": "37297",
+      "original": "Still, I feel awkward interrupting them.[lr]",
+      "traduccion": "Aun así, me incomoda interrumpirlas.[lr]"
+    },
+    {
+      "linea": 909,
+      "columna": "text",
+      "id": "37298",
+      "original": "It would be one thing if Yukika didn't want to go, but she was happy to accept. We'd just be getting in the way.[lr]",
+      "traduccion": "Si Yukika no quisiera ir sería otra cosa, pero aceptó encantada. Solo estorbaríamos.[lr]"
+    },
+    {
+      "linea": 910,
+      "columna": "text",
+      "id": "37299",
+      "original": "Whether it's good or bad timing, the bus arrives.",
+      "traduccion": "Para bien o para mal, llega el autobús."
+    },
+    {
+      "linea": 911,
+      "columna": "text",
+      "id": "37300",
+      "original": "\"Tch. What's she up to?\"",
+      "traduccion": "\"Tsk. ¿Qué estará tramando?\""
+    },
+    {
+      "linea": 912,
+      "columna": "text",
+      "id": "37301",
+      "original": "Makidera starts running.[lr]",
+      "traduccion": "Makidera echa a correr.[lr]"
+    },
+    {
+      "linea": 913,
+      "columna": "text",
+      "id": "37302",
+      "original": "She runs up to the bus as the door's about to close, [se storage=se058.wav]and wedges herself into it.",
+      "traduccion": "Alcanza el autobús justo cuando la puerta está a punto de cerrarse [se storage=se058.wav]y se mete a la fuerza."
+    },
+    {
+      "linea": 914,
+      "columna": "text",
+      "id": "37303",
+      "original": "\"That's going a little far, Makino-G.\"",
+      "traduccion": "\"Eso ya es pasarse un poco, Makino-G.\""
+    },
+    {
+      "linea": 915,
+      "columna": "text",
+      "id": "37304",
+      "original": "Doing something like that is just going to cause a traffic disturbance.[lr]",
+      "traduccion": "Con algo así solo va a perturbar el tránsito.[lr]"
+    },
+    {
+      "linea": 916,
+      "columna": "text",
+      "id": "37305",
+      "original": "I wonder how the others are reacting to the sudden bus-jacking.[sestop time=3000 storage=se570.wav nowait=1][se storage=se059.wav][lr]",
+      "traduccion": "Me pregunto cómo estarán reaccionando las demás al abordaje repentino.[sestop time=3000 storage=se570.wav nowait=1][se storage=se059.wav][lr]"
+    },
+    {
+      "linea": 917,
+      "columna": "text",
+      "id": "37306",
+      "original": "...I watch in astonishment as the bus leaves.",
+      "traduccion": "...Miro con asombro cómo se aleja el autobús."
+    },
+    {
+      "linea": 918,
+      "columna": "text",
+      "id": "37307",
+      "original": "\"...Hm.\"",
+      "traduccion": "\"...Mmm.\""
+    },
+    {
+      "linea": 919,
+      "columna": "text",
+      "id": "37308",
+      "original": "Now I'm all alone.[lr]",
+      "traduccion": "Ahora estoy sola.[lr]"
+    },
+    {
+      "linea": 920,
+      "columna": "text",
+      "id": "37309",
+      "original": "...Should I have gone with Makidera? But I'd feel pathetic if I got on the bus in the same manner.[lr]",
+      "traduccion": "...¿Debí irme con Makidera? Pero me sentiría patética si hubiera subido al autobús del mismo modo.[lr]"
+    },
+    {
+      "linea": 921,
+      "columna": "text",
+      "id": "37310",
+      "original": "I can imagine her yelling, \"Stop spacing out! Seat cushion revoked!\" right about now.",
+      "traduccion": "Hasta me imagino que ahora mismo me grita: «¡Deja de distraerte! ¡Cojín confiscado!»."
+    },
+    {
+      "linea": 922,
+      "columna": "text",
+      "id": "37311",
+      "original": "\"Good grief.\"",
+      "traduccion": "\"Válgame Dios.\""
+    }
+  ]
+}

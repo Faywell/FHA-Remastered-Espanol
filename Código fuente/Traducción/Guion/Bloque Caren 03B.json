@@ -1,0 +1,427 @@
+{
+  "sha256_origen": "2ba55d96045de735c546b30c6a1886a3b4df27fcab53e826777a0a213c58366d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/40b805iui327si3i3qd0jt2b3t.epk",
+  "entradas": [
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "20221",
+      "original": "Though you are far from a stray lamb.\"",
+      "traduccion": "Aunque tú distas mucho de ser un cordero descarriado.\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "20222",
+      "original": "\"That's harsh. I won't deny it, though.[lr]",
+      "traduccion": "\"Qué dura. Aunque no te lo discuto.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "20223",
+      "original": "Yeah, I can't think of anything I want to confess, so I don't need to talk to you.\"[lr]",
+      "traduccion": "Pues sí, no se me ocurre nada que quiera confesar, así que no necesito hablar contigo.\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "20224",
+      "original": "\"...We have nothing to say to each other, then.\"",
+      "traduccion": "\"...Entonces no tenemos nada que decirnos.\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "20225",
+      "original": "With that, the conversation ends.[lr]",
+      "traduccion": "Con eso acaba la conversación.[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "20226",
+      "original": "Silence falls on the church again.[lr]",
+      "traduccion": "El silencio vuelve a caer sobre la iglesia.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "20227",
+      "original": "[chgfg textoff=0 time=200 storage=カレン修道服無帽04b(中)]Caren lingers, even though she knows where I stand.[lr]",
+      "traduccion": "[chgfg textoff=0 time=200 storage=カレン修道服無帽04b(中)]Caren se queda, aunque ya sabe lo que pienso.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "20228",
+      "original": "Neither of us have anything to do with the other now, so she could just leave.",
+      "traduccion": "Ninguno tiene ya nada que ver con el otro. Podría irse sin más."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "20229",
+      "original": "\"Are you sure there's nothing else you want to talk about?\"[lr]",
+      "traduccion": "\"¿Seguro que no hay nada más de lo que quieras hablar?\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "20230",
+      "original": "\"I said no.\"[lr]",
+      "traduccion": "\"Ya dije que no.\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "20232",
+      "original": "...Damn it. She's going to stay here forever unless I say something, isn't she?[wm canskip=0][lr]",
+      "traduccion": "...Maldición. Se va a quedar aquí para siempre si no digo nada, ¿verdad?[wm canskip=0][lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "20233",
+      "original": "\"Fine. Let's start with you.\"[lr]",
+      "traduccion": "\"Está bien. Empieza tú.\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "20234",
+      "original": "\"Huh?\"[wm canskip=0]",
+      "traduccion": "\"¿Eh?\"[wm canskip=0]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "20235",
+      "original": "\"Don't 'huh' me.[lr]",
+      "traduccion": "\"No me digas «eh».[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "20236",
+      "original": "I don't want to talk, so that only leaves you.[lr]",
+      "traduccion": "Yo no quiero hablar, así que solo quedas tú.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "20237",
+      "original": "I might not have any conversation material, but I'll at least hear you out.\"",
+      "traduccion": "Puede que yo no tenga tema de conversación, pero al menos te escucharé.\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "20238",
+      "original": "\"I see. How reasonable.[lr]",
+      "traduccion": "\"Ya veo. Qué razonable.[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "20239",
+      "original": "May I speak about anything I want, then?\"",
+      "traduccion": "¿Puedo hablar de lo que me plazca, entonces?\""
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "20240",
+      "original": "\"Sure, anything's fine.[lr]",
+      "traduccion": "\"Claro, de lo que quieras.[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "20241",
+      "original": "If you don't know where to start, then you can talk about your background or your hobbies. At its core, conversation is about letting others know who you are.\"",
+      "traduccion": "Si no sabes por dónde empezar, puedes hablar de tu pasado o de tus pasatiempos. En el fondo, conversar sirve para que otros sepan quién eres.\""
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "20242",
+      "original": "\"That is true...[lr]",
+      "traduccion": "\"Es verdad...[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "20243",
+      "original": "But are you really fine with that?\"[lr]",
+      "traduccion": "Pero ¿de verdad te parece bien?\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "20244",
+      "original": "\"Yeah. I'll listen, if you've got something to say.\"",
+      "traduccion": "\"Sí. Si tienes algo que decir, te escucho.\""
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "20245",
+      "original": "I'm not interested, but I won't stop her if she wants to talk.[lr]",
+      "traduccion": "No me interesa, pero si quiere hablar no se lo voy a impedir.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "20246",
+      "original": "Besides, it'll all be new and interesting info to me.",
+      "traduccion": "Además, cada detalle que cuente será nuevo e interesante para mí."
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "20247",
+      "original": "\"...Very well.[lr]",
+      "traduccion": "\"...Muy bien.[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "20248",
+      "original": "This topic may seem unnecessary to you, but perhaps you'll still find it meaningful.\"",
+      "traduccion": "Quizá te parezca innecesario hablar de esto, pero puede que encuentres algo que te sirva.\""
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "20249",
+      "original": "Caren goes quiet for a while.[lr]",
+      "traduccion": "Caren se queda callada un rato.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "20250",
+      "original": "She must not be used to talking about her past.[lr]",
+      "traduccion": "No debe de estar acostumbrada a hablar de su pasado.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "20251",
+      "original": "She settles into a gloomy, meditative state, as if trying to recollect her past.",
+      "traduccion": "Se sume en una reflexión sombría, como si intentara recordar su pasado."
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "20252",
+      "original": "It was as boring as I expected.[wdash canskip=0][lr]",
+      "traduccion": "Fue tan aburrido como esperaba.[wdash canskip=0][lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "20253",
+      "original": "She was born in a southern European republic, and lost both parents at an early age.[lr]",
+      "traduccion": "Nació en una república del sur de Europa y perdió a sus padres a temprana edad.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "20254",
+      "original": "She never knew who her father was.[lr]",
+      "traduccion": "Nunca supo quién era su padre.[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "20255",
+      "original": "Her frail and sickly mother died a year after childbirth.[lr]",
+      "traduccion": "Su madre, débil y enfermiza, murió un año después de dar a luz.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "20256",
+      "original": "Records state that she was killed by a robber, but the truth is that she committed suicide.",
+      "traduccion": "Según los registros, la mató un ladrón, pero la verdad es que se quitó la vida."
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "20257",
+      "original": "The Church views suicide as a violation of the Lord's teachings.[lr]",
+      "traduccion": "La Iglesia considera que el suicidio contradice las enseñanzas del Señor.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "20258",
+      "original": "It isn't a major sin, but they believe that someone who takes their own life can't pass through the gates to Heaven, and is condemned to eternal suffering in Purgatory.[lr]",
+      "traduccion": "No lo considera un pecado grave, pero cree que quien se quita la vida no puede cruzar las puertas del Cielo y queda condenado a sufrir eternamente en el Purgatorio.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "20259",
+      "original": "...It's a nice story, actually.[lr]",
+      "traduccion": "...En realidad, es una historia bonita.[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "20260",
+      "original": "Her mother was a devout believer who found enough meaning at the end of her tormented life to turn her back on God.[lr]",
+      "traduccion": "Su madre era una creyente devota que al final de su vida atormentada encontró un sentido que le bastó para darle la espalda a Dios.[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "20261",
+      "original": "...Granted, it has nothing to do with her daughter, whatever it might have been.[lr]",
+      "traduccion": "...Claro que su hija no tuvo nada que ver con eso, fuera lo que fuese.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "20262",
+      "original": "No matter how wonderful her self-discovery was, it doesn't change the fact that she abandoned her child along with the Lord's teachings.",
+      "traduccion": "Por maravilloso que fuera su descubrimiento, abandonó a su hija junto con las enseñanzas del Señor."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "20263",
+      "original": "There was no one left to take care of her child.[lr]",
+      "traduccion": "No quedó nadie que pudiera cuidar a la niña.[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "20264",
+      "original": "Her mother had no next of kin, and her father was unknown.[lr]",
+      "traduccion": "Su madre no tenía parientes cercanos y se desconocía quién era su padre.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "20265",
+      "original": "She must have sold her body to some passing man like a harlot. That's what people said about her mother, at least.[wt canskip=0][current withback=false]",
+      "traduccion": "Decían que su madre debió de venderle el cuerpo a algún hombre de paso, como una prostituta.[wt canskip=0][current withback=false]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "20266",
+      "original": "Without any relatives to depend on, the child passed into the care of the priest of a small church.[lr]",
+      "traduccion": "Como no tenía parientes a quienes recurrir, la niña quedó al cuidado del sacerdote de una iglesia pequeña.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "20267",
+      "original": "He was a priest of exemplary faith, who only held scorn for the believer who fornicated with a random man before taking her own life.[lr]",
+      "traduccion": "Era un sacerdote de fe ejemplar, que solo sentía desprecio por la creyente que había fornicado con un desconocido antes de quitarse la vida.[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "20268",
+      "original": "The child had no belongings to bring into God's house, save one.",
+      "traduccion": "La niña no tenía nada que llevar a la casa de Dios, salvo una cosa."
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "20270",
+      "original": "Her mother had left her nothing but her name.[lr]",
+      "traduccion": "Su madre no le había dejado más que el nombre.[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "20271",
+      "original": "The priest gave the child her deceased mother's surname, rather than his own.[lr]",
+      "traduccion": "El sacerdote le dio a la niña el apellido de su difunta madre en lugar del suyo.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "20272",
+      "original": "Her mother's maiden name was \"Hortensia,\"[lr]",
+      "traduccion": "El apellido de soltera de su madre era «Hortensia»,[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "20273",
+      "original": "the name of a flower that blooms on rainy days.[wm canskip=0][wdash canskip=0]",
+      "traduccion": "el nombre de una flor que se abre en los días de lluvia.[wm canskip=0][wdash canskip=0]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "20274",
+      "original": "Caren lived with the priest for eight years.[lr]",
+      "traduccion": "Caren vivió con el sacerdote ocho años.[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "20275",
+      "original": "The priest was full of love for the Lord, but spared none for the baby he adopted.[lr]",
+      "traduccion": "El sacerdote rebosaba de amor por el Señor, pero no le guardaba nada de afecto a la bebé que había adoptado.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "20276",
+      "original": "The government sent child support payments, but she was not allowed to go to school. Instead, she was consigned to menial labor for the church.",
+      "traduccion": "El gobierno enviaba una asignación para mantenerla, pero no le permitieron ir a la escuela. En su lugar, la pusieron a hacer las tareas más humildes de la iglesia."
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "20277",
+      "original": "The girl's birth itself was a sin.[lr]",
+      "traduccion": "El mero nacimiento de la niña era un pecado.[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "20278",
+      "original": "She had not been christened at birth, so she would not receive God's love until she was baptized.[lr]",
+      "traduccion": "No la habían bautizado al nacer, así que no recibiría el amor de Dios hasta pasar por el bautismo.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "20279",
+      "original": "Until then, the priest said the human Caren would never be recognized as a child of God.[lr]",
+      "traduccion": "Hasta entonces, decía el sacerdote, Caren jamás sería reconocida como hija de Dios.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "20280",
+      "original": "Though, she doubted whether this priest, who was twice as stern as anyone she'd met, would be gracious enough to baptize an orphan.[wm canskip=0][wdash canskip=0]",
+      "traduccion": "Pero dudaba que aquel sacerdote, dos veces más severo que cualquiera que conociera, tuviera la bondad de bautizar a una huérfana.[wm canskip=0][wdash canskip=0]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "20281",
+      "original": "There were two reasons why he didn't give her a satisfactory education: [lr]",
+      "traduccion": "Había dos razones por las que no le daba una educación adecuada: [lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "20282",
+      "original": "he wanted to limit her living expenses, and he didn't want to grant her knowledge.[lr]",
+      "traduccion": "quería reducir los gastos de su manutención y se negaba a darle acceso al conocimiento.[lr]"
+    }
+  ]
+}

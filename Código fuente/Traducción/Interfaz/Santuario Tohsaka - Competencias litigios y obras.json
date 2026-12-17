@@ -1,0 +1,357 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1601,
+      "columna": "string",
+      "id": "150500",
+      "original": "Conflict: Can't win",
+      "traduccion": "Conflictos: No puedes ganar"
+    },
+    {
+      "linea": 1602,
+      "columna": "string",
+      "id": "150501",
+      "original": "Conflict: Let it rip",
+      "traduccion": "Conflictos: Dale con todo"
+    },
+    {
+      "linea": 1603,
+      "columna": "string",
+      "id": "150502",
+      "original": "Conflict: Can reconcile",
+      "traduccion": "Conflictos: La reconciliación es posible"
+    },
+    {
+      "linea": 1604,
+      "columna": "string",
+      "id": "150503",
+      "original": "Conflict: Sleep is for the dead",
+      "traduccion": "Conflictos: Dormir es para los muertos"
+    },
+    {
+      "linea": 1605,
+      "columna": "string",
+      "id": "150504",
+      "original": "Conflict: No mercy! Fire!",
+      "traduccion": "Conflictos: ¡Sin piedad! ¡Fuego!"
+    },
+    {
+      "linea": 1606,
+      "columna": "string",
+      "id": "150505",
+      "original": "Conflict: Won't die in vain",
+      "traduccion": "Conflictos: No morirás en vano"
+    },
+    {
+      "linea": 1607,
+      "columna": "string",
+      "id": "150506",
+      "original": "Conflict: Better than peace",
+      "traduccion": "Conflictos: Mejor que la paz"
+    },
+    {
+      "linea": 1608,
+      "columna": "string",
+      "id": "150507",
+      "original": "Conflict: Sir, yes sir",
+      "traduccion": "Conflictos: ¡Sí, señor!"
+    },
+    {
+      "linea": 1609,
+      "columna": "string",
+      "id": "150508",
+      "original": "Conflict: I love war!",
+      "traduccion": "Conflictos: ¡Me encanta la guerra!"
+    },
+    {
+      "linea": 1610,
+      "columna": "string",
+      "id": "150509",
+      "original": "Conflict: Then it's war.",
+      "traduccion": "Conflictos: Entonces habrá guerra."
+    },
+    {
+      "linea": 1611,
+      "columna": "string",
+      "id": "150510",
+      "original": "Conflict: Undefeated in the air",
+      "traduccion": "Conflictos: Invicto en el aire"
+    },
+    {
+      "linea": 1612,
+      "columna": "string",
+      "id": "150511",
+      "original": "Conflict: War is hell",
+      "traduccion": "Conflictos: La guerra es un infierno"
+    },
+    {
+      "linea": 1613,
+      "columna": "string",
+      "id": "150512",
+      "original": "Contest: Look before you leap",
+      "traduccion": "Competencias: Mira antes de saltar"
+    },
+    {
+      "linea": 1614,
+      "columna": "string",
+      "id": "150513",
+      "original": "Contest: Early bird gets the worm",
+      "traduccion": "Competencias: Al que madruga le va mejor"
+    },
+    {
+      "linea": 1615,
+      "columna": "string",
+      "id": "150514",
+      "original": "Contest: First to spot the enemy wins",
+      "traduccion": "Competencias: Gana quien vea primero al enemigo"
+    },
+    {
+      "linea": 1616,
+      "columna": "string",
+      "id": "150515",
+      "original": "Contest: You sore loser",
+      "traduccion": "Competencias: Qué mal perdedor"
+    },
+    {
+      "linea": 1617,
+      "columna": "string",
+      "id": "150516",
+      "original": "Contest: I'll kill you",
+      "traduccion": "Competencias: Te voy a matar"
+    },
+    {
+      "linea": 1618,
+      "columna": "string",
+      "id": "150517",
+      "original": "Contest: Don't think, feel",
+      "traduccion": "Competencias: No pienses, siente"
+    },
+    {
+      "linea": 1619,
+      "columna": "string",
+      "id": "150518",
+      "original": "Contest: You'll lose here",
+      "traduccion": "Competencias: Aquí perderás"
+    },
+    {
+      "linea": 1620,
+      "columna": "string",
+      "id": "150519",
+      "original": "Contest: Feels gooood",
+      "traduccion": "Competencias: Qué bieeen se siente"
+    },
+    {
+      "linea": 1621,
+      "columna": "string",
+      "id": "150520",
+      "original": "Contest: Square button is bad luck",
+      "traduccion": "Competencias: El botón cuadrado trae mala suerte"
+    },
+    {
+      "linea": 1622,
+      "columna": "string",
+      "id": "150521",
+      "original": "Lawsuit: Win",
+      "traduccion": "Litigios: Victoria"
+    },
+    {
+      "linea": 1623,
+      "columna": "string",
+      "id": "150522",
+      "original": "Lawsuit: Opportunity",
+      "traduccion": "Litigios: Oportunidad"
+    },
+    {
+      "linea": 1624,
+      "columna": "string",
+      "id": "150523",
+      "original": "Lawsuit: Lose",
+      "traduccion": "Litigios: Derrota"
+    },
+    {
+      "linea": 1625,
+      "columna": "string",
+      "id": "150524",
+      "original": "Lawsuit: Drawn-out win",
+      "traduccion": "Litigios: Victoria tras un largo proceso"
+    },
+    {
+      "linea": 1626,
+      "columna": "string",
+      "id": "150525",
+      "original": "Lawsuit: Settlement is lucky",
+      "traduccion": "Litigios: Llegar a un acuerdo trae suerte"
+    },
+    {
+      "linea": 1627,
+      "columna": "string",
+      "id": "150526",
+      "original": "Lawsuit: Poor people will win",
+      "traduccion": "Litigios: Ganarán los pobres"
+    },
+    {
+      "linea": 1628,
+      "columna": "string",
+      "id": "150527",
+      "original": "Lawsuit: Rich people better watch out",
+      "traduccion": "Litigios: Que se cuiden los ricos"
+    },
+    {
+      "linea": 1629,
+      "columna": "string",
+      "id": "150528",
+      "original": "Lawsuit: Won't go as you think",
+      "traduccion": "Litigios: No saldrá como esperas"
+    },
+    {
+      "linea": 1630,
+      "columna": "string",
+      "id": "150529",
+      "original": "Lawsuit: Cry yourself to sleep",
+      "traduccion": "Litigios: Llora hasta dormirte"
+    },
+    {
+      "linea": 1631,
+      "columna": "string",
+      "id": "150530",
+      "original": "Lawsuit: It can't be!",
+      "traduccion": "Litigios: ¡No puede ser!"
+    },
+    {
+      "linea": 1632,
+      "columna": "string",
+      "id": "150531",
+      "original": "Lawsuit: Legal victory",
+      "traduccion": "Litigios: Victoria judicial"
+    },
+    {
+      "linea": 1633,
+      "columna": "string",
+      "id": "150532",
+      "original": "Lawsuit: Objection!",
+      "traduccion": "Litigios: ¡Protesto!"
+    },
+    {
+      "linea": 1634,
+      "columna": "string",
+      "id": "150533",
+      "original": "Lawsuit: Keep silent",
+      "traduccion": "Litigios: Guarda silencio"
+    },
+    {
+      "linea": 1635,
+      "columna": "string",
+      "id": "150534",
+      "original": "Lawsuit: You are the culprit",
+      "traduccion": "Litigios: Tú eres el culpable"
+    },
+    {
+      "linea": 1636,
+      "columna": "string",
+      "id": "150535",
+      "original": "Lawsuit: Break down crying for good luck",
+      "traduccion": "Litigios: Romper a llorar trae suerte"
+    },
+    {
+      "linea": 1637,
+      "columna": "string",
+      "id": "150536",
+      "original": "Lawsuit: Psychiatric examination is lucky",
+      "traduccion": "Litigios: El examen psiquiátrico trae suerte"
+    },
+    {
+      "linea": 1638,
+      "columna": "string",
+      "id": "150537",
+      "original": "Construction: Proceed with a plan",
+      "traduccion": "Construcción: Avanza con un plan"
+    },
+    {
+      "linea": 1639,
+      "columna": "string",
+      "id": "150538",
+      "original": "Construction: Have a solid foundation",
+      "traduccion": "Construcción: Asegura cimientos sólidos"
+    },
+    {
+      "linea": 1640,
+      "columna": "string",
+      "id": "150539",
+      "original": "Construction: Watch the drainage",
+      "traduccion": "Construcción: Cuida el drenaje"
+    },
+    {
+      "linea": 1641,
+      "columna": "string",
+      "id": "150540",
+      "original": "Construction: Watch the airflow",
+      "traduccion": "Construcción: Cuida la ventilación"
+    },
+    {
+      "linea": 1642,
+      "columna": "string",
+      "id": "150541",
+      "original": "Construction: Tour the site for good luck",
+      "traduccion": "Construcción: Recorrer la obra trae suerte"
+    },
+    {
+      "linea": 1643,
+      "columna": "string",
+      "id": "150542",
+      "original": "Construction: Natural lighting is essential",
+      "traduccion": "Construcción: La luz natural es esencial"
+    },
+    {
+      "linea": 1644,
+      "columna": "string",
+      "id": "150543",
+      "original": "Construction: Consider storage space",
+      "traduccion": "Construcción: Prevé espacio de almacenamiento"
+    },
+    {
+      "linea": 1645,
+      "columna": "string",
+      "id": "150544",
+      "original": "Construction: Carefully consider and improve the plan",
+      "traduccion": "Construcción: Revisa con cuidado el plan y mejóralo"
+    },
+    {
+      "linea": 1646,
+      "columna": "string",
+      "id": "150545",
+      "original": "Construction: Build a living room for good luck",
+      "traduccion": "Construcción: Construir una sala trae suerte"
+    },
+    {
+      "linea": 1647,
+      "columna": "string",
+      "id": "150546",
+      "original": "Construction: Due diligence is important",
+      "traduccion": "Construcción: Revisa bien todos los detalles"
+    },
+    {
+      "linea": 1648,
+      "columna": "string",
+      "id": "150547",
+      "original": "Construction: Be certain of the terrain",
+      "traduccion": "Construcción: Asegúrate de que el terreno sea adecuado"
+    },
+    {
+      "linea": 1649,
+      "columna": "string",
+      "id": "150548",
+      "original": "Moving: Opportunity - pick a day",
+      "traduccion": "Mudanza: Hay una oportunidad, elige un día"
+    },
+    {
+      "linea": 1650,
+      "columna": "string",
+      "id": "150549",
+      "original": "Moving: Don't rush",
+      "traduccion": "Mudanza: No te apresures"
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "fd5a90332303fb201ad254a51be7bb28816a65379e97fa61efe7ff65dd1f6264",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0pvqrlnf0an9aj0a27pmc5sdds.epk",
+  "entradas": [
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "16391",
+      "original": "\"Y-You really don't get it![lr]",
+      "traduccion": "\"¡D-de verdad no lo entiendes![lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "16392",
+      "original": "Wives are supposed to wait for their husband's return[line len=3]\"[lr]",
+      "traduccion": "Se supone que las esposas deben esperar a que vuelva su marido[line len=3]\"[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "16393",
+      "original": "The moment that Caster raises her voice, Mr. Kuzuki turns around.",
+      "traduccion": "En cuanto Caster levanta la voz, el señor Kuzuki se da la vuelta."
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "16394",
+      "original": "\"Oh, are you allergic to pollen?[lr]",
+      "traduccion": "\"Ah, ¿tiene alergia al polen?[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "16395",
+      "original": "I hear that it's been rough in the autumn lately. I'm totally fine, though.\"[lr]",
+      "traduccion": "Dicen que últimamente el otoño ha sido terrible. A mí no me afecta para nada.\"[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "16396",
+      "original": "\"No. I just thought I heard a familiar voice.\"[lr]",
+      "traduccion": "\"No. Solo creí oír una voz conocida.\"[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "16397",
+      "original": "\"The more people gossip, the more pollen increases.\"[lr]",
+      "traduccion": "\"Cuanto más chismea la gente, más polen hay.\"[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "16398",
+      "original": "\"...[wait canskip=0 time=400][chgfg textoff=0 time=300 storage=葛木01a眼鏡(近)][say storage=cty0404_kuz_0010 name=葛木]Is that an urban legend?\"",
+      "traduccion": "\"...[wait canskip=0 time=400][chgfg textoff=0 time=300 storage=葛木01a眼鏡(近)][say storage=cty0404_kuz_0010 name=葛木]¿Es una leyenda urbana?\""
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "16399",
+      "original": "\"Haah... Haah... That was close...\"[lr]",
+      "traduccion": "\"Aaah... Aaah... Estuvo cerca...\"[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "16400",
+      "original": "\"So you are doubting Mr. Kuzuki after all.\"[lr]",
+      "traduccion": "\"Así que al final sí desconfías del señor Kuzuki.\"[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "16401",
+      "original": "\"Guh.\"[lr]",
+      "traduccion": "\"Guh.\"[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "16402",
+      "original": "Caster hides behind a dress that's on display at the clothes store and scrunches her eyebrows.",
+      "traduccion": "Caster se esconde detrás de un vestido expuesto en una tienda de ropa y frunce el ceño."
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "16403",
+      "original": "\"Who said such a thing?\"[lr]",
+      "traduccion": "\"¿Quién dijo tal cosa?\"[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "16404",
+      "original": "\"So, [wvl canskip=0 time=400]you don't want your husband to know that you're doubting him, [wvl canskip=0 time=400]huh?\"[lr]",
+      "traduccion": "\"Entonces, [wvl canskip=0 time=400]no quieres que tu marido sepa que desconfías de él, [wvl canskip=0 time=400]¿eh?\"[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "16405",
+      "original": "\"...Whatever happened to you? [l][say storage=cty0404_cas_0251 name=キャスター]The boy that I know had a bit more of a lovable and honest personality.\"",
+      "traduccion": "\"...¿Pero qué te pasó? [l][say storage=cty0404_cas_0251 name=キャスター]El chico que yo conocía era un poco más encantador y sincero.\""
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "16406",
+      "original": "\"Does that mean gullible?\"[lr]",
+      "traduccion": "\"¿Quieres decir que era un ingenuo?\"[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "16407",
+      "original": "That's offensive.[lr]",
+      "traduccion": "Eso sí es ofensivo.[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "16408",
+      "original": "They say that you should pay attention when looking at a boy you haven't seen in three days.",
+      "traduccion": "Dicen que hay que mirar con atención a un chico al que no has visto en tres días."
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "16409",
+      "original": "\"I've changed.[lr]",
+      "traduccion": "\"He cambiado.[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "16410",
+      "original": "After spending time at an estate that's turned into a den of demons because of those schemers, whether I like it or not[line len=2]\"[lr]",
+      "traduccion": "Después de pasar tiempo en una casa que esas intrigantes convirtieron en un nido de demonios, quiera o no[line len=2]\"[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "16411",
+      "original": "\"What on earth are those two doing?[lr]",
+      "traduccion": "\"¿Qué estarán haciendo esos dos?[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "16412",
+      "original": "Oh, they moved again.\"[lr]",
+      "traduccion": "Ah, volvieron a moverse.\"[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "16413",
+      "original": "\"Caster?\"[lr]",
+      "traduccion": "\"¿Caster?\"[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "16414",
+      "original": "...She's not even listening.[lr]",
+      "traduccion": "...Ni siquiera me escucha.[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "16415",
+      "original": "And she just goes off on her own.",
+      "traduccion": "Y se va por su cuenta."
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "16417",
+      "original": "\"...I'm seriously starting to get hungry. I'm going to get going.\"[lr]",
+      "traduccion": "\"...Ya me está entrando bastante hambre. Me voy.\"[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "16418",
+      "original": "Caster turns around quickly and sinks her claws into my shoulders.",
+      "traduccion": "Caster se da vuelta a toda prisa y me clava las uñas en los hombros."
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "16419",
+      "original": "\"Wait a minute![lr]",
+      "traduccion": "\"¡Espera un momento![lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "16420",
+      "original": "Saber's the only one that can get away with being cute by acting hungry! It's just unsightly when boys do it!\"[lr]",
+      "traduccion": "¡Saber es la única que puede hacerse la linda diciendo que tiene hambre! ¡Cuando lo hace un chico, queda fatal!\"[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "16421",
+      "original": "\"Well, good luck with the rest.\"[lr]",
+      "traduccion": "\"Bueno, suerte con lo demás.\"[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "16422",
+      "original": "\"...Hrrk![lr]",
+      "traduccion": "\"...¡Guh![lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "16423",
+      "original": "W-Wait, wait, wait[line len=3]!\"",
+      "traduccion": "¡E-espera, espera, espera[line len=3]!\""
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "16424",
+      "original": "Caster, who is clinging onto the hem of my shirt, slides across the smooth floor like a snow sled.[lr]",
+      "traduccion": "Caster se aferra al borde de mi camisa y se desliza por el suelo liso como un trineo sobre la nieve.[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "16425",
+      "original": "I keep on walking without any regard.",
+      "traduccion": "Sigo caminando sin hacerle caso."
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "16426",
+      "original": "\"I can understand your worries.[lr]",
+      "traduccion": "\"Entiendo que te preocupe.[lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "16427",
+      "original": "But it's not a good hobby to follow behind people.\"[lr]",
+      "traduccion": "Pero seguir a la gente no es un buen pasatiempo.\"[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "16428",
+      "original": "\"Bah... Bah...\"[lr]",
+      "traduccion": "\"Pe... Pe...\"[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "16429",
+      "original": "\"...Bah?\"[lr]",
+      "traduccion": "\"...¿Pe?\"[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "16430",
+      "original": "I get appalled seeing Caster sitting on her knees in tears and finally stop.",
+      "traduccion": "Me quedo pasmado al verla de rodillas y llorando. Al fin me detengo."
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "16431",
+      "original": "\"B-But if I follow them by myself[line len=3][lr]",
+      "traduccion": "\"P-pero si los sigo sola[line len=3][lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "16432",
+      "original": "I'll look like a weird person, or a lover that's in love with someone else's husband!\"[lr]",
+      "traduccion": "¡voy a parecer una rarita, o una amante enamorada del marido de otra!\"[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "16433",
+      "original": "\"So those are your true feelings.[lr]",
+      "traduccion": "\"Así que eso es lo que sientes de verdad.[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "16434",
+      "original": "...But well, isn't it fine? What's wrong with some questioning? You should just say it without getting embarrassed.\"[lr]",
+      "traduccion": "...Bueno, ¿y qué tiene de malo preguntar un poco? Deberías decirlo sin vergüenza.\"[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "16435",
+      "original": "\"...Huh?\"",
+      "traduccion": "\"...¿Eh?\""
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "16436",
+      "original": "\"That you're Medea Kuzuki. That you're genuinely that man's wife[line len=3]like that.\"[lr]",
+      "traduccion": "\"Que eres Medea Kuzuki. Que de verdad eres la esposa de ese hombre[line len=3]algo así.\"[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "16437",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "16438",
+      "original": "Caster, who was in a staggering pose, looks up.",
+      "traduccion": "Caster, que apenas se sostenía, levanta la vista."
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "16439",
+      "original": "\"...C-Can you repeat that again?\"[lr]",
+      "traduccion": "\"...¿P-puedes repetir eso?\"[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "16440",
+      "original": "\"Wait... What?\"[lr]",
+      "traduccion": "\"Un momento... ¿Qué?\"[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "16441",
+      "original": "English?",
+      "traduccion": "¿Inglés?"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "16442",
+      "original": "\"Umm, Medea Kuzuki?\"[lr]",
+      "traduccion": "\"Eh, ¿Medea Kuzuki?\"[lr]"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "16444",
+      "original": "\"...Medea... Kuzu...ki...\"[delay speed=user]",
+      "traduccion": "\"...Medea... Kuzu...ki...\"[delay speed=user]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "16445",
+      "original": "\"T-That's... Good.[lr]",
+      "traduccion": "\"E-eso... suena bien.[lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "16446",
+      "original": "That's it. Yes. Medea Kuzuki!\"",
+      "traduccion": "Eso es. ¡Sí! ¡Medea Kuzuki!\""
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "16447",
+      "original": "\"I need to have Assassin carve a nameplate when I get home!\"[lr]",
+      "traduccion": "\"¡Cuando llegue a casa, tengo que pedirle a Assassin que talle una placa con ese nombre!\"[lr]"
+    }
+  ]
+}

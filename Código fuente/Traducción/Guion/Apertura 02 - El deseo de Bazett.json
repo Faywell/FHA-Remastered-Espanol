@@ -1,0 +1,462 @@
+{
+  "sha256_origen": "944fa21780673e43fb84986dd830a1bcc50ee2d5e1ad62d2e6bc0a642b1f8a6e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5o4tci0s1o1pmih8j941acjgsq.epk",
+  "entradas": [
+    {
+      "linea": 251,
+      "columna": "text",
+      "id": "22616",
+      "original": "\"Yeah, and what's he like? A familiar is supposed to represent the spellcaster's preference, so I'd expect a female Master to summon some hot guy.[lr]",
+      "traduccion": "«Sí. ¿Y cómo es? Se supone que un familiar refleja los gustos de quien lo invoca, así que esperaría que una Master invocara a un tipo atractivo.[lr]"
+    },
+    {
+      "linea": 252,
+      "columna": "text",
+      "id": "22617",
+      "original": "Oh. Or were you trying to summon a woman? [wvl canskip=0 time=800]That's...deep. Don't tell me you were cross-dressing for both business and pleasure.\"",
+      "traduccion": "Ah. ¿O intentabas invocar a una mujer? [wvl canskip=0 time=800]Eso tiene… su trasfondo. No me digas que te vestías de hombre tanto por trabajo como por gusto»."
+    },
+    {
+      "linea": 253,
+      "columna": "text",
+      "id": "22618",
+      "original": "\"I have no such proclivities. I made a pact with you because I judged it the correct course of action. It has nothing to do with any feeling for the opposite sex.[lr]",
+      "traduccion": "«No tengo esa clase de inclinaciones. Hice un pacto contigo porque consideré que era lo correcto. No tiene nada que ver con lo que pueda sentir por el sexo opuesto.[lr]"
+    },
+    {
+      "linea": 254,
+      "columna": "text",
+      "id": "22619",
+      "original": "...However, I admit that what I said was misleading. Yes, I was fixated on a Heroic Spirit other than you.\"",
+      "traduccion": "…Sin embargo, admito que di a entender otra cosa. Sí, pensaba mucho en otro Heroic Spirit»."
+    },
+    {
+      "linea": 255,
+      "columna": "text",
+      "id": "22620",
+      "original": "\"Yeah, that. You might as well tell me the rest. Nothing to lose, so let's keep as few secrets as we can.[lr]",
+      "traduccion": "«Sí, eso. Ya puestos, cuéntame el resto. No hay nada que perder, así que mejor tener el mínimo de secretos posible.[lr]"
+    },
+    {
+      "linea": 256,
+      "columna": "text",
+      "id": "22621",
+      "original": "So, Master. Which Heroic Spirit were you trying to summon?\"",
+      "traduccion": "Entonces, Master, ¿qué Heroic Spirit intentabas invocar?»"
+    },
+    {
+      "linea": 257,
+      "columna": "text",
+      "id": "22622",
+      "original": "\"...I wasn't exactly trying to summon him.[lr]",
+      "traduccion": "«…No es que estuviera intentando invocarlo.[lr]"
+    },
+    {
+      "linea": 258,
+      "columna": "text",
+      "id": "22623",
+      "original": "There was no guarantee I could summon him, since I didn't believe he actually existed.\"[lr]",
+      "traduccion": "No había garantía de que pudiera hacerlo. Ni siquiera creía que hubiera existido de verdad».[lr]"
+    },
+    {
+      "linea": 259,
+      "columna": "text",
+      "id": "22624",
+      "original": "Her voice grows timid, uncertain.[lr]",
+      "traduccion": "La voz se le vuelve tímida, insegura.[lr]"
+    },
+    {
+      "linea": 260,
+      "columna": "text",
+      "id": "22625",
+      "original": "She must be reliving an old memory.[lr]",
+      "traduccion": "Debe de estar reviviendo un recuerdo antiguo.[lr]"
+    },
+    {
+      "linea": 261,
+      "columna": "text",
+      "id": "22626",
+      "original": "She shrinks back, as if admonishing herself.",
+      "traduccion": "Se encoge, como si se estuviera reprendiendo a sí misma."
+    },
+    {
+      "linea": 262,
+      "columna": "text",
+      "id": "22627",
+      "original": "\"I see. You can't summon a hero you don't believe in. But you wanted to meet him.\"[lr]",
+      "traduccion": "«Ya veo. No puedes invocar a un héroe en el que no crees. Pero querías conocerlo».[lr]"
+    },
+    {
+      "linea": 263,
+      "columna": "text",
+      "id": "22628",
+      "original": "\"...I'm not sure. It's embarrassing to talk about, but I'm not sure myself.\"",
+      "traduccion": "«…No estoy segura. Me da vergüenza hablar de esto, pero ni yo misma lo sé»."
+    },
+    {
+      "linea": 264,
+      "columna": "text",
+      "id": "22629",
+      "original": "\"...This is about my childhood.[lr]",
+      "traduccion": "«…Esto tiene que ver con mi infancia.[lr]"
+    },
+    {
+      "linea": 265,
+      "columna": "text",
+      "id": "22630",
+      "original": "I was, um, a cold child, towards everything.[lr]",
+      "traduccion": "Yo era, bueno, una niña fría. Todo me dejaba indiferente.[lr]"
+    },
+    {
+      "linea": 266,
+      "columna": "text",
+      "id": "22631",
+      "original": "I couldn't really understand what people around me called 'fun,' and I often troubled my parents.[lr]",
+      "traduccion": "No acababa de entender lo que quienes me rodeaban llamaban “divertirse”, y a menudo preocupaba a mis padres.[lr]"
+    },
+    {
+      "linea": 267,
+      "columna": "text",
+      "id": "22632",
+      "original": "...My father once said that I spent my entire day like I was working. He often apologized to me, all while looking guilty.\"[wt canskip=0][current withback=false]",
+      "traduccion": "…Una vez, mi padre dijo que pasaba el día entero como si estuviera trabajando. Se disculpaba conmigo a menudo, siempre con cara de culpa».[wt canskip=0][current withback=false]"
+    },
+    {
+      "linea": 268,
+      "columna": "text",
+      "id": "22633",
+      "original": "\"I think only my parents felt any guilt.[lr]",
+      "traduccion": "«Creo que solo mis padres se sentían culpables.[lr]"
+    },
+    {
+      "linea": 269,
+      "columna": "text",
+      "id": "22634",
+      "original": "I never sensed the way my father felt, and the days passed in tedium, like they do now.[lr]",
+      "traduccion": "Nunca entendí cómo se sentía mi padre, y los días pasaban con el mismo hastío que ahora.[lr]"
+    },
+    {
+      "linea": 270,
+      "columna": "text",
+      "id": "22635",
+      "original": "Most of my memories are of those bland days.[lr]",
+      "traduccion": "La mayoría de mis recuerdos son de esos días insulsos.[lr]"
+    },
+    {
+      "linea": 271,
+      "columna": "text",
+      "id": "22636",
+      "original": "But there was one thing I was obsessed with.[lr]",
+      "traduccion": "Pero hubo algo que llegó a obsesionarme.[lr]"
+    },
+    {
+      "linea": 272,
+      "columna": "text",
+      "id": "22637",
+      "original": "Even now, I'm not sure if it was really that special. I read a storybook I happened to find in my family's library, about an old story of my country, and it made me very sad.\"",
+      "traduccion": "Ni siquiera ahora sé si era tan especial. Por casualidad encontré un libro de cuentos en la biblioteca de mi familia. Leí una vieja historia de mi país y me puso muy triste»."
+    },
+    {
+      "linea": 273,
+      "columna": "text",
+      "id": "22638",
+      "original": "\"...An old story. So that's it.\"[lr]",
+      "traduccion": "«…Una historia antigua. Así que era eso».[lr]"
+    },
+    {
+      "linea": 274,
+      "columna": "text",
+      "id": "22639",
+      "original": "It's hard to believe, but that's who she wanted to meet.[lr]",
+      "traduccion": "Cuesta creerlo, pero a él era a quien quería conocer.[lr]"
+    },
+    {
+      "linea": 275,
+      "columna": "text",
+      "id": "22640",
+      "original": "A young girl dreamed and forgot it as she grew up. Just one of life's many abandoned fantasies.",
+      "traduccion": "Una niña soñó con algo y lo olvidó al crecer. Una más entre tantas fantasías que dejamos atrás en la vida."
+    },
+    {
+      "linea": 276,
+      "columna": "text",
+      "id": "22641",
+      "original": "\"...Yes. Just during this short period of my childhood, I was like the other children my age. A heroic tale captured my heart.[lr]",
+      "traduccion": "«…Sí. Solo durante aquella breve etapa de mi infancia fui como los demás niños de mi edad. Una historia de héroes me cautivó.[lr]"
+    },
+    {
+      "linea": 277,
+      "columna": "text",
+      "id": "22642",
+      "original": "But the tale didn't have a pretty ending. It certainly wasn't a story worth praising.\"",
+      "traduccion": "Pero no tenía un final feliz. Desde luego, no era una historia digna de elogio»."
+    },
+    {
+      "linea": 278,
+      "columna": "text",
+      "id": "22643",
+      "original": "\"...Everyone said it was a tale of valor, but I couldn't see it that way. That's when I began to think that I wanted to save him.[lr]",
+      "traduccion": "«…Todos decían que era una historia de valor, pero yo no podía verla así. Entonces empecé a pensar que quería salvarlo.[lr]"
+    },
+    {
+      "linea": 279,
+      "columna": "text",
+      "id": "22644",
+      "original": "...It's not as if I could actually do anything, but I wished that it could be so.\"",
+      "traduccion": "…No es que yo pudiera hacer nada de verdad, pero deseaba que fuera posible»."
+    },
+    {
+      "linea": 280,
+      "columna": "text",
+      "id": "22645",
+      "original": "\"...\"[lr]",
+      "traduccion": "«…»[lr]"
+    },
+    {
+      "linea": 281,
+      "columna": "text",
+      "id": "22646",
+      "original": "Generally, humans have an urge to save things, and most of 'em like that idea.[lr]",
+      "traduccion": "Por lo general, los humanos sienten el impulso de salvar a otros, y a la mayoría le gusta la idea.[lr]"
+    },
+    {
+      "linea": 282,
+      "columna": "text",
+      "id": "22647",
+      "original": "Even I harbor similar feelings.[lr]",
+      "traduccion": "Hasta yo albergo sentimientos parecidos.[lr]"
+    },
+    {
+      "linea": 283,
+      "columna": "text",
+      "id": "22648",
+      "original": "No matter what form that desire takes, you can't blame her for at least feeling that way.[lr]",
+      "traduccion": "Sea cual sea la forma que tome ese deseo, no se le puede reprochar que lo sienta.[lr]"
+    },
+    {
+      "linea": 284,
+      "columna": "text",
+      "id": "22649",
+      "original": "However...",
+      "traduccion": "Sin embargo…"
+    },
+    {
+      "linea": 285,
+      "columna": "text",
+      "id": "22650",
+      "original": "                                     [font italic=true]Am I really allowed to wish for that?[font italic=false]",
+      "traduccion": "                                     [font italic=true]¿De verdad tengo derecho a desear eso?[font italic=false]"
+    },
+    {
+      "linea": 286,
+      "columna": "text",
+      "id": "22651",
+      "original": "The answer might be clear to the rest of us, but it wasn't for that little girl.[lr]",
+      "traduccion": "Para el resto puede que la respuesta sea evidente. Para aquella niña, no lo era.[lr]"
+    },
+    {
+      "linea": 287,
+      "columna": "text",
+      "id": "22652",
+      "original": "Bazett wished for something that anyone could do.[lr]",
+      "traduccion": "Bazett deseaba algo que cualquiera podía hacer.[lr]"
+    },
+    {
+      "linea": 288,
+      "columna": "text",
+      "id": "22653",
+      "original": "She wanted to save a hero from a fairy tale, the only person she ever acknowledged.[lr]",
+      "traduccion": "Quería salvar a un héroe de un cuento de hadas, la única persona a la que había reconocido como tal.[lr]"
+    },
+    {
+      "linea": 289,
+      "columna": "text",
+      "id": "22654",
+      "original": "\"...Ha.\"[lr]",
+      "traduccion": "«…Ja».[lr]"
+    },
+    {
+      "linea": 290,
+      "columna": "text",
+      "id": "22655",
+      "original": "No \"whatever\" from me this time.[lr]",
+      "traduccion": "Esta vez no pienso decir que me da igual.[lr]"
+    },
+    {
+      "linea": 291,
+      "columna": "text",
+      "id": "22656",
+      "original": "[noise opacity=90]Bastard, I'll kill you if I ever see you.[stopnoise]",
+      "traduccion": "[noise opacity=90]Maldito, te mataré si alguna vez te veo.[stopnoise]"
+    },
+    {
+      "linea": 292,
+      "columna": "text",
+      "id": "22657",
+      "original": "\"Awfully selfless of you. So is that your wish? Seems like a pretty cheap thing to use the Holy Grail on.\"[lr]",
+      "traduccion": "«Qué generosa. ¿Ese es tu deseo? Parece poca cosa para usar el Holy Grail».[lr]"
+    },
+    {
+      "linea": 293,
+      "columna": "text",
+      "id": "22658",
+      "original": "I snicker.[lr]",
+      "traduccion": "Suelto una risita.[lr]"
+    },
+    {
+      "linea": 294,
+      "columna": "text",
+      "id": "22659",
+      "original": "It's pretty funny, actually. Like pitting two fairy tales against each other.",
+      "traduccion": "La verdad, tiene gracia. Como enfrentar un cuento de hadas con otro."
+    },
+    {
+      "linea": 295,
+      "columna": "text",
+      "id": "22660",
+      "original": "\"I-I told you, that was just while I was a child. I was only saying that's the Heroic Spirit I would choose to summon now.[lr]",
+      "traduccion": "«Y-ya te dije que eso solo fue cuando era niña. Solo decía que es el Heroic Spirit que elegiría invocar ahora.[lr]"
+    },
+    {
+      "linea": 296,
+      "columna": "text",
+      "id": "22661",
+      "original": "It would be my motive for summoning him, if I had a catalyst that could call him forth.\"[lr]",
+      "traduccion": "Ese sería mi motivo para invocarlo, si tuviera un catalizador capaz de traerlo hasta aquí».[lr]"
+    },
+    {
+      "linea": 297,
+      "columna": "text",
+      "id": "22662",
+      "original": "\"Hahaha. But you got a punk like me, instead. You've got rotten luck with men, Master!\"",
+      "traduccion": "«Ja, ja, ja. Pero en su lugar te tocó un desgraciado como yo. ¡Qué mala suerte tienes con los hombres, Master!»"
+    },
+    {
+      "linea": 298,
+      "columna": "text",
+      "id": "22663",
+      "original": "I cackle.[lr]",
+      "traduccion": "Me río a carcajadas.[lr]"
+    },
+    {
+      "linea": 299,
+      "columna": "text",
+      "id": "22664",
+      "original": "Seriously, she's one unlucky lady.",
+      "traduccion": "En serio, esta mujer tiene muy mala suerte."
+    },
+    {
+      "linea": 300,
+      "columna": "text",
+      "id": "22665",
+      "original": "\"Avenger. My desire is to secure the Holy Grail and bring it back to the Mage's Association. I have no wish to use on the Grail itself.\"[lr]",
+      "traduccion": "«Avenger. Mi deseo es conseguir el Holy Grail y llevarlo de vuelta a la Asociación de Magos. No tengo ningún deseo que pedirle al Grail».[lr]"
+    },
+    {
+      "linea": 301,
+      "columna": "text",
+      "id": "22666",
+      "original": "\"I know. You aren't cunning enough for that.\"[lr]",
+      "traduccion": "«Lo sé. No eres lo bastante astuta para eso».[lr]"
+    },
+    {
+      "linea": 302,
+      "columna": "text",
+      "id": "22667",
+      "original": "You can't wish for what doesn't exist, anyway.[lr]",
+      "traduccion": "De todos modos, no puedes pedir algo que no existe.[lr]"
+    },
+    {
+      "linea": 303,
+      "columna": "text",
+      "id": "22668",
+      "original": "Zero times anything is still zero.",
+      "traduccion": "Cero multiplicado por cualquier cosa sigue siendo cero."
+    },
+    {
+      "linea": 304,
+      "columna": "text",
+      "id": "22669",
+      "original": "\"...Now it's your turn, Avenger. I answered your questions. Tell me what your wish is.\"[lr]",
+      "traduccion": "«…Ahora te toca, Avenger. Ya respondí tus preguntas. Dime cuál es tu deseo».[lr]"
+    },
+    {
+      "linea": 305,
+      "columna": "text",
+      "id": "22670",
+      "original": "\"Eh?\"[lr]",
+      "traduccion": "«¿Eh?»[lr]"
+    },
+    {
+      "linea": 306,
+      "columna": "text",
+      "id": "22671",
+      "original": "Damn, she turned the tables on me.[lr]",
+      "traduccion": "Mierda. Me dio la vuelta a la pregunta.[lr]"
+    },
+    {
+      "linea": 307,
+      "columna": "text",
+      "id": "22672",
+      "original": "The truth is, I don't have a wish for the Holy Grail, just like my Master.[lr]",
+      "traduccion": "La verdad es que no tengo ningún deseo que pedirle al Holy Grail, igual que mi Master.[lr]"
+    },
+    {
+      "linea": 308,
+      "columna": "text",
+      "id": "22673",
+      "original": "I think it's a little tragic that there's only one thing I'm obsessed with right now.",
+      "traduccion": "Me parece un poco trágico que ahora mismo solo haya una cosa que me obsesione."
+    },
+    {
+      "linea": 309,
+      "columna": "text",
+      "id": "22674",
+      "original": "\"My wish?[lr]",
+      "traduccion": "«¿Mi deseo?[lr]"
+    },
+    {
+      "linea": 310,
+      "columna": "text",
+      "id": "22675",
+      "original": "Hmm, if I had to say, I guess I want to finish a picture.\"[lr]",
+      "traduccion": "Mmm, si tuviera que decir uno, supongo que quiero terminar una imagen».[lr]"
+    },
+    {
+      "linea": 311,
+      "columna": "text",
+      "id": "22676",
+      "original": "Heh heh. Her face says she has no idea what I'm talking about.[lr]",
+      "traduccion": "Je, je. Por su cara se nota que no tiene ni idea de qué le hablo.[lr]"
+    },
+    {
+      "linea": 312,
+      "columna": "text",
+      "id": "22677",
+      "original": "After this, when we go back to the hideout and she finds the unfinished sliding puzzle I'm working on, she'll get pissed off and tell me to answer the question.",
+      "traduccion": "Cuando volvamos al escondite y encuentre el rompecabezas de piezas deslizantes que todavía estoy armando, se va a enojar y me va a exigir una respuesta."
+    },
+    {
+      "linea": 313,
+      "columna": "text",
+      "id": "22678",
+      "original": "\"...Wait. Did you feel that wave of strong magical energy?\"[lr]",
+      "traduccion": "«…Espera. ¿Sentiste esa oleada de energía mágica tan intensa?»[lr]"
+    },
+    {
+      "linea": 314,
+      "columna": "text",
+      "id": "22679",
+      "original": "\"Sorry, I can't detect magical energy. But I saw where it came from. Something just lit up on top of that building.\"[lr]",
+      "traduccion": "«Lo siento, no puedo detectar energía mágica. Pero vi de dónde vino. Algo se iluminó en lo alto de ese edificio».[lr]"
+    },
+    {
+      "linea": 315,
+      "columna": "text",
+      "id": "22680",
+      "original": "Bazett reacts quickly.[lr]",
+      "traduccion": "Bazett reacciona enseguida.[lr]"
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1516,
+      "columna": "string",
+      "id": "150415",
+      "original": "Finances: Rare items bring fortune",
+      "traduccion": "Finanzas: Los objetos raros traen fortuna"
+    },
+    {
+      "linea": 1517,
+      "columna": "string",
+      "id": "150416",
+      "original": "Finances: Cooperation brings prosperity",
+      "traduccion": "Finanzas: Cooperar trae prosperidad"
+    },
+    {
+      "linea": 1518,
+      "columna": "string",
+      "id": "150417",
+      "original": "Finances: Don't forget to be thankful",
+      "traduccion": "Finanzas: No olvides dar las gracias"
+    },
+    {
+      "linea": 1519,
+      "columna": "string",
+      "id": "150418",
+      "original": "Finances: Wait for your luck to turn",
+      "traduccion": "Finanzas: Espera a que cambie tu suerte"
+    },
+    {
+      "linea": 1520,
+      "columna": "string",
+      "id": "150419",
+      "original": "Finances: Work as a pair",
+      "traduccion": "Finanzas: Trabaja en pareja"
+    },
+    {
+      "linea": 1521,
+      "columna": "string",
+      "id": "150420",
+      "original": "Finances: Lose something important",
+      "traduccion": "Finanzas: Perderás algo importante"
+    },
+    {
+      "linea": 1522,
+      "columna": "string",
+      "id": "150421",
+      "original": "Debt: Troubles",
+      "traduccion": "Deudas: Problemas"
+    },
+    {
+      "linea": 1523,
+      "columna": "string",
+      "id": "150422",
+      "original": "Debt: Unlucky",
+      "traduccion": "Deudas: Mala suerte"
+    },
+    {
+      "linea": 1524,
+      "columna": "string",
+      "id": "150423",
+      "original": "Debt: Opportunity",
+      "traduccion": "Deudas: Oportunidad"
+    },
+    {
+      "linea": 1525,
+      "columna": "string",
+      "id": "150424",
+      "original": "Debt: Good",
+      "traduccion": "Deudas: Buen augurio"
+    },
+    {
+      "linea": 1526,
+      "columna": "string",
+      "id": "150425",
+      "original": "Debt: Issues",
+      "traduccion": "Deudas: Complicaciones"
+    },
+    {
+      "linea": 1527,
+      "columna": "string",
+      "id": "150426",
+      "original": "Gambling: Don't forget yourself",
+      "traduccion": "Apuestas: No pierdas la cabeza"
+    },
+    {
+      "linea": 1528,
+      "columna": "string",
+      "id": "150427",
+      "original": "Gambling: Beginner's luck",
+      "traduccion": "Apuestas: Suerte de principiante"
+    },
+    {
+      "linea": 1529,
+      "columna": "string",
+      "id": "150428",
+      "original": "Gambling: Don't",
+      "traduccion": "Apuestas: Evítalas"
+    },
+    {
+      "linea": 1530,
+      "columna": "string",
+      "id": "150429",
+      "original": "Gambling: Unlucky",
+      "traduccion": "Apuestas: Mala suerte"
+    },
+    {
+      "linea": 1531,
+      "columna": "string",
+      "id": "150430",
+      "original": "Gambling: East-West-South-North-White-Green-Red",
+      "traduccion": "Apuestas: Este-Oeste-Sur-Norte-Blanco-Verde-Rojo"
+    },
+    {
+      "linea": 1532,
+      "columna": "string",
+      "id": "150431",
+      "original": "Gambling: Sorry, that's \"ron\"",
+      "traduccion": "Apuestas: Perdón, eso es «ron»"
+    },
+    {
+      "linea": 1533,
+      "columna": "string",
+      "id": "150432",
+      "original": "Gambling: Heavenly Hand",
+      "traduccion": "Apuestas: Mano celestial"
+    },
+    {
+      "linea": 1534,
+      "columna": "string",
+      "id": "150433",
+      "original": "Gambling: Waiting for Hell",
+      "traduccion": "Apuestas: Espera infernal"
+    },
+    {
+      "linea": 1535,
+      "columna": "string",
+      "id": "150434",
+      "original": "Gambling: (fidget) (mutter)",
+      "traduccion": "Apuestas: (se revuelve) (murmura)"
+    },
+    {
+      "linea": 1536,
+      "columna": "string",
+      "id": "150435",
+      "original": "Job search: Efforts will be rewarded",
+      "traduccion": "Búsqueda de empleo: Tu esfuerzo tendrá recompensa"
+    },
+    {
+      "linea": 1537,
+      "columna": "string",
+      "id": "150436",
+      "original": "Job search: Whether you get what you want depends on your effort",
+      "traduccion": "Búsqueda de empleo: Conseguir lo que quieres depende de tu esfuerzo"
+    },
+    {
+      "linea": 1538,
+      "columna": "string",
+      "id": "150437",
+      "original": "Job search: Lucky if water is involved",
+      "traduccion": "Búsqueda de empleo: Suerte en asuntos relacionados con el agua"
+    },
+    {
+      "linea": 1539,
+      "columna": "string",
+      "id": "150438",
+      "original": "Job search: Lucky if earth is involved",
+      "traduccion": "Búsqueda de empleo: Suerte en asuntos relacionados con la tierra"
+    },
+    {
+      "linea": 1540,
+      "columna": "string",
+      "id": "150439",
+      "original": "Job search: Don't get cocky",
+      "traduccion": "Búsqueda de empleo: No te confíes"
+    },
+    {
+      "linea": 1541,
+      "columna": "string",
+      "id": "150440",
+      "original": "Job search: Dark outlook",
+      "traduccion": "Búsqueda de empleo: Panorama sombrío"
+    },
+    {
+      "linea": 1542,
+      "columna": "string",
+      "id": "150441",
+      "original": "Job search: Patience will be rewarded",
+      "traduccion": "Búsqueda de empleo: La paciencia tendrá recompensa"
+    },
+    {
+      "linea": 1543,
+      "columna": "string",
+      "id": "150442",
+      "original": "Job search: Poor",
+      "traduccion": "Búsqueda de empleo: Mal augurio"
+    },
+    {
+      "linea": 1544,
+      "columna": "string",
+      "id": "150443",
+      "original": "Job search: Helps to take a pause",
+      "traduccion": "Búsqueda de empleo: Una pausa te hará bien"
+    },
+    {
+      "linea": 1545,
+      "columna": "string",
+      "id": "150444",
+      "original": "Job search: Unfortunate events",
+      "traduccion": "Búsqueda de empleo: Sucesos desafortunados"
+    },
+    {
+      "linea": 1546,
+      "columna": "string",
+      "id": "150445",
+      "original": "Job search: Unsteady",
+      "traduccion": "Búsqueda de empleo: Inestabilidad"
+    },
+    {
+      "linea": 1547,
+      "columna": "string",
+      "id": "150446",
+      "original": "Job search: Will meet a good boss",
+      "traduccion": "Búsqueda de empleo: Encontrarás un buen jefe"
+    },
+    {
+      "linea": 1548,
+      "columna": "string",
+      "id": "150447",
+      "original": "Job search: Slow but sure",
+      "traduccion": "Búsqueda de empleo: Despacio, pero con paso firme"
+    },
+    {
+      "linea": 1549,
+      "columna": "string",
+      "id": "150448",
+      "original": "Job search: Gradually better",
+      "traduccion": "Búsqueda de empleo: Mejorará poco a poco"
+    },
+    {
+      "linea": 1550,
+      "columna": "string",
+      "id": "150449",
+      "original": "Job search: Devotion is lucky",
+      "traduccion": "Búsqueda de empleo: La dedicación trae suerte"
+    },
+    {
+      "linea": 1551,
+      "columna": "string",
+      "id": "150450",
+      "original": "Job search: Caution is lucky",
+      "traduccion": "Búsqueda de empleo: La prudencia trae suerte"
+    },
+    {
+      "linea": 1552,
+      "columna": "string",
+      "id": "150451",
+      "original": "Job search: Won't work out if you try",
+      "traduccion": "Búsqueda de empleo: Si lo intentas, no saldrá bien"
+    },
+    {
+      "linea": 1553,
+      "columna": "string",
+      "id": "150452",
+      "original": "Employee: Unlucky",
+      "traduccion": "Empleo: Mala suerte"
+    },
+    {
+      "linea": 1554,
+      "columna": "string",
+      "id": "150453",
+      "original": "Employee: Good",
+      "traduccion": "Empleo: Buen augurio"
+    },
+    {
+      "linea": 1555,
+      "columna": "string",
+      "id": "150454",
+      "original": "Employee: Lucky",
+      "traduccion": "Empleo: Buena suerte"
+    }
+  ]
+}

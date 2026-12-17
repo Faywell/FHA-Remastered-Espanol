@@ -1,0 +1,28 @@
+{
+  "sha256_origen": "110427fcd5f2b446385ebb483267b9afebdef2efde6dcd85880848eb6f2ca43a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6ckcfb6n5mnvnkff7s6obbnglt.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41346",
+      "original": "\"That is good. The gods were watching over your daily good deeds.\"",
+      "traduccion": "\"Eso es bueno. Los dioses han visto las buenas acciones que haces cada día.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41347",
+      "original": "\"Apparently there are eight million gods in this country. I also wish for you to receive their divine protection.[br][cacheimage storage=セイバー巫女服01f(中)][wvl][chgfg time=300 storage=セイバー巫女服01f(中)]Then, as the priestess instructed...\"",
+      "traduccion": "\"Al parecer, en este país hay ocho millones de dioses. Yo también deseo que recibas su protección divina.[br][cacheimage storage=セイバー巫女服01f(中)][wvl][chgfg time=300 storage=セイバー巫女服01f(中)]Bien, como indicó la sacerdotisa...\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41348",
+      "original": "\"I speak this prayer humbly and reverently.\"[wm canskip=0]",
+      "traduccion": "\"Elevo esta plegaria con humildad y reverencia.\"[wm canskip=0]"
+    }
+  ]
+}

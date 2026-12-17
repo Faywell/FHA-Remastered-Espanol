@@ -1,0 +1,161 @@
+{
+  "sha256_origen": "a84b856725a65bb98223a492a114087048a1147d9f1cf2b5712c2f41b1155cd0",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3b6oitjb5tfvgjoj2s64r8uueh.epk",
+  "entradas": [
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "13928",
+      "original": "\"I need to get myself together more, and I want to say,[cacheimage storage=桜私服08k(中)][wvl canskip=0 time=300][chgfg textoff=0 storage=桜私服08k(中) time=200] 'You owe me, Nee-san!'[lr]",
+      "traduccion": "\"Tengo que volverme más firme. Quiero decirle:[cacheimage storage=桜私服08k(中)][wvl canskip=0 time=300][chgfg textoff=0 storage=桜私服08k(中) time=200] '¡Me debes una, Nee-san!'[lr]"
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "13929",
+      "original": "[chgfg storage=桜私服03e(中) time=300]at least once.\"[lr]",
+      "traduccion": "[chgfg storage=桜私服03e(中) time=300]Al menos una vez.\"[lr]"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "13930",
+      "original": "\"...I'm sure that'll happen soon. Don't tell Tohsaka that we talked about this, okay?\"[lr]",
+      "traduccion": "\"...Seguro que llegará pronto el día. No le cuentes a Tohsaka que hablamos de esto, ¿sí?\"[lr]"
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "13931",
+      "original": "\"Yes, Nee-san will probably get mad if she finds out.\"",
+      "traduccion": "\"Sí. Si Nee-san se entera, seguramente se enoje.\""
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "13932",
+      "original": "We both laugh a bit.[lr]",
+      "traduccion": "Los dos nos reímos un poco.[lr]"
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "13933",
+      "original": "I feel like I understand Tohsaka's complicated parts a bit more.[lr]",
+      "traduccion": "Siento que ahora entiendo un poco mejor las facetas más complicadas de Tohsaka.[lr]"
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "13934",
+      "original": "[line len=3]Then...",
+      "traduccion": "[line len=3]Entonces..."
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "13935",
+      "original": "\"There is something I would like to ask you, Sakura[line len=3]\"[lr]",
+      "traduccion": "\"Hay algo que me gustaría preguntarte, Sakura[line len=3]\"[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "13936",
+      "original": "\"Oh...[cacheimage storage=桜私服08h(中)][wvl canskip=0 time=400][chgfg textoff=0 storage=桜私服08h(中) time=300]that's right, we have to keep on cleaning!\"[lr]",
+      "traduccion": "\"Ah...[cacheimage storage=桜私服08h(中)][wvl canskip=0 time=400][chgfg textoff=0 storage=桜私服08h(中) time=300]¡cierto! ¡Tenemos que seguir limpiando!\"[lr]"
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "13937",
+      "original": "\"Shoot, we won't get things done even if we keep going until the sun sets...\"[lr]",
+      "traduccion": "\"Maldición, así no acabaremos ni cuando se ponga el sol...\"[lr]"
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "13938",
+      "original": "\"Let's get this over with then, Senpai!\"",
+      "traduccion": "\"¡Entonces vamos a terminar de una vez, Senpai!\""
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "13939",
+      "original": "\"[line len=3]Anfung Mittelstand.\"",
+      "traduccion": "\"[line len=3]Anfung Mittelstand.\""
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "13940",
+      "original": "\"...Did it go well, Rider?\"[lr]",
+      "traduccion": "\"...¿Salió bien, Rider?\"[lr]"
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "13941",
+      "original": "\"Yes, well done.\"[lr]",
+      "traduccion": "\"Sí, bien hecho.\"[lr]"
+    },
+    {
+      "linea": 224,
+      "columna": "text",
+      "id": "13942",
+      "original": "The long Tohsaka house cleaning has finished.",
+      "traduccion": "La larga limpieza de la casa Tohsaka ha terminado."
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "13943",
+      "original": "\"Thank you for all your hard work today, everyone!\"[lr]",
+      "traduccion": "\"¡Gracias a todos por el esfuerzo de hoy!\"[lr]"
+    },
+    {
+      "linea": 226,
+      "columna": "text",
+      "id": "13944",
+      "original": "\"Sorry for making you three help out.\"[lr]",
+      "traduccion": "\"Perdón por hacer que me ayudaran las tres.\"[lr]"
+    },
+    {
+      "linea": 227,
+      "columna": "text",
+      "id": "13945",
+      "original": "\"No worries. You too, Shirou, good work today.\"[lr]",
+      "traduccion": "\"No te preocupes. Tú también trabajaste mucho hoy, Shirou.\"[lr]"
+    },
+    {
+      "linea": 228,
+      "columna": "text",
+      "id": "13946",
+      "original": "\"Yes. You were helping out in every area everyone was in charge of.\" ",
+      "traduccion": "\"Sí. Estuviste ayudando a cada una en la parte que le tocó.\" "
+    },
+    {
+      "linea": 229,
+      "columna": "text",
+      "id": "13947",
+      "original": "We leave the deserted Tohsaka house.[lr]",
+      "traduccion": "Nos vamos de la casa desierta de Tohsaka.[lr]"
+    },
+    {
+      "linea": 230,
+      "columna": "text",
+      "id": "13948",
+      "original": "I don't know when the owner of the mansion will come back, but until then, we need to keep this house clean.",
+      "traduccion": "No sé cuándo volverá la dueña de la mansión, pero hasta entonces, hay que mantenerla limpia."
+    },
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "913723",
+      "original": "\"All right, four people is perfect.\"[r]",
+      "traduccion": "\"Bien, cuatro es el número perfecto.\"[r]"
+    }
+  ]
+}

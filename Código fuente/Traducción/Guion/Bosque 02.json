@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "b2c4eeb0520de90e60c1b380fce3f2023a80256eff8d60d07dd4bbe58c1288af",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0k99ginb0r1cuuui8tho5dluqa.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "18087",
+      "original": "\"Hello! Good to see you!\"[wm canskip=0][rf]",
+      "traduccion": "\"¡Hola! ¡Qué gusto verte!\"[wm canskip=0][rf]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "18089",
+      "original": "I fall over from the shock.",
+      "traduccion": "Del susto, me caigo al suelo."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "18090",
+      "original": "\"Wh-wh-wh-who's there!?\"",
+      "traduccion": "\"¡¿Q-q-q-quién anda ahí?!\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "18091",
+      "original": "\"Not sure how to answer that. I have no name, you see. That's a real puzzler of a question, actually.[lr]",
+      "traduccion": "\"No sé bien cómo responder. Resulta que no tengo nombre. La verdad, es una pregunta difícil.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "18092",
+      "original": "Yeah, I know that I'm me, but I don't know who I am. What a dilemma.[lr]",
+      "traduccion": "Sí, sé que soy yo, pero no sé quién soy. Qué dilema.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "18093",
+      "original": "Mm, does that make me an unidentified entity?\"",
+      "traduccion": "Mmm, ¿eso me convierte en una entidad no identificada?\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "18095",
+      "original": "...Oh, no.[lr]",
+      "traduccion": "...Ay, no.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "18096",
+      "original": "I think I've just warped into some ominous dimension.",
+      "traduccion": "Creo que acabo de caer en alguna dimensión siniestra."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "18097",
+      "original": "\"Enough beating around the bush![lr]",
+      "traduccion": "\"¡Basta de vueltas![lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "18098",
+      "original": "I'm the mercenary sergeant, here on orders to help you conquer Illya's Castle, that den of evil in this forest!\"",
+      "traduccion": "Soy la sargento mercenaria. ¡Tengo órdenes de ayudarlos a conquistar el Castillo de Illya, esa guarida del mal que se esconde en el bosque!\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "18099",
+      "original": "\"And you're, um... Runner 46, Shirou Emiya from Fuyuki City, and Runner 99, Saber from faraway Britannia!\"[cacheimage storage=セイバー鎧01a(中)][wvs][fg textoff=0 opacity=0 left=-254 index=2000 top=71 time=100 storage=セイバー鎧01a(中)][lr]",
+      "traduccion": "\"Y ustedes son, eh... ¡el corredor 46, Shirou Emiya, de la ciudad de Fuyuki, y la corredora 99, Saber, de la lejana Britania!\"[cacheimage storage=セイバー鎧01a(中)][wvs][fg textoff=0 opacity=0 left=-254 index=2000 top=71 time=100 storage=セイバー鎧01a(中)][lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "18100",
+      "original": "\"Yes. Let us bring down that wicked castle today.\"",
+      "traduccion": "\"Sí. Hoy derribaremos ese castillo maligno.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "18101",
+      "original": "\"S-[wvl][shock vmax=20 time=300 count=-3]Saber!? When did you get here!?\"",
+      "traduccion": "\"¡¿S-[wvl][shock vmax=20 time=300 count=-3]Saber?! ¡¿Cuándo llegaste?!\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "18102",
+      "original": "\"When? Why would you say that, Shirou? I heard from Illyasviel...\"",
+      "traduccion": "\"¿Cuándo? ¿Por qué me preguntas eso, Shirou? Illyasviel me dijo...\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "18103",
+      "original": "\"Good evening! [cacheimage storage=イリヤ11a(中)][wvl canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ11a(中)]How's everyone doing? [cacheimage storage=イリヤ02a(中)][wvl canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ02a(中)]Are you all getting along with Shirou while I'm gone? [cacheimage storage=イリヤ05a(中)][wvl canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ05a(中)]Wait, you are? [cacheimage storage=イリヤ04a(中)][wvl canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ04a(中)]Good, good[cacheimage storage=イリヤ01a(近),black][wvl canskip=0 time=500][clfg][fg index=1000 pos=c storage=イリヤ01a(近)][dash page=back textoff=0 mx=136 opacity=255 layer=all irot=-0.0 cx=120 imag=2 time=300 cy=488 mag=2 my=-1 rot=-0.0 accel=-2][fadein textoff=0 time=100 storage=black noclear=1][line len=3]You're dead meat.[lr]",
+      "traduccion": "\"¡Buenas noches! [cacheimage storage=イリヤ11a(中)][wvl canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ11a(中)]¿Cómo están todos? [cacheimage storage=イリヤ02a(中)][wvl canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ02a(中)]¿Se llevan bien con Shirou mientras no estoy? [cacheimage storage=イリヤ05a(中)][wvl canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ05a(中)]¿Cómo? ¿Sí? [cacheimage storage=イリヤ04a(中)][wvl canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ04a(中)]Bien, bien[cacheimage storage=イリヤ01a(近),black][wvl canskip=0 time=500][clfg][fg index=1000 pos=c storage=イリヤ01a(近)][dash page=back textoff=0 mx=136 opacity=255 layer=all irot=-0.0 cx=120 imag=2 time=300 cy=488 mag=2 my=-1 rot=-0.0 accel=-2][fadein textoff=0 time=100 storage=black noclear=1][line len=3]Están muertos.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "18104",
+      "original": "Anyway, I just finished building my new castle, so come play, okay? [cacheimage storage=イリヤ11c(中)][wvl canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ11c(中)]Hehehe. Try and destroy it, if you can.\"",
+      "traduccion": "En fin, acabo de terminar mi castillo nuevo. Vengan a jugar, ¿sí? [cacheimage storage=イリヤ11c(中)][wvl canskip=0 time=400][chgfg textoff=0 mono=1 color=0xffFFFFFF time=300 storage=イリヤ11c(中)]Je, je, je. Intenten destruirlo, si pueden.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "18105",
+      "original": "\"She sent such a polite invitation, don't you think?[lr]",
+      "traduccion": "\"Qué invitación tan cortés nos mandó, ¿no te parece?[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "18106",
+      "original": "When I saw you headed to the forest, I realized it was finally time, and hastened to join the march.\"",
+      "traduccion": "Cuando te vi venir al bosque entendí que por fin había llegado la hora y me apresuré a sumarme a la marcha.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "18107",
+      "original": "\"I-I never heard about any invitation...![lr]",
+      "traduccion": "\"¡A-a mí nadie me habló de una invitación...![lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "18108",
+      "original": "For that matter, doesn't this person strike you as weird, Saber!?[wvl][shock vmax=10 time=400 count=-3]\"",
+      "traduccion": "Y, ya que estamos, ¡¿no te parece rara esta persona, Saber?![wvl][shock vmax=10 time=400 count=-3]\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "18109",
+      "original": "\"...Now that you mention it...her coloring is rather sweet. But Shirou, it isn't right to judge people based on appearance.\"[lr]",
+      "traduccion": "\"...Ahora que lo dices... tiene unos colores bastante dulces. Pero, Shirou, no está bien juzgar a la gente por su aspecto.\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "18110",
+      "original": "\"That's not the problem here. It's her acting that's the problem, not her coloring.\"",
+      "traduccion": "\"El problema es su actuación. Los colores me dan igual.\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "18111",
+      "original": "\"Shut up! Cut the chatter, recruits![lr]",
+      "traduccion": "\"¡Silencio! ¡Se acabó la charla, reclutas![lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "18112",
+      "original": "It's way too late for you to talk back to a supporting character, you bargain-bin protagonist!\"",
+      "traduccion": "¡Se te pasó la hora de venir a replicarle a un personaje secundario, protagonista de saldo!\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "18113",
+      "original": "\"See, Shirou? She's upset because you're making idle conversation before a battle.[lr]",
+      "traduccion": "\"¿Ves, Shirou? Está molesta porque conversas de trivialidades antes de una batalla.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "18114",
+      "original": "A superior officer's orders are absolute on the battlefield. Your commander is God. She is Truth. Bury any thoughts of unfairness and discontent. A soldier's duty is to be a member of a fighting force.[lr]",
+      "traduccion": "En el campo de batalla, las órdenes de un superior son absolutas. Tu comandante es Dios. Es la Verdad. Entierra toda idea de injusticia o descontento. El deber de un soldado es formar parte de la fuerza de combate.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "18115",
+      "original": "You still fail to comprehend this.\"",
+      "traduccion": "Todavía no lo comprendes.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "18116",
+      "original": "\"Well said, Saber! This is the run! With an uncontrollable weapon of mass destruction like Saber on our side, Illya's Castle is as good as papier-mâché![lr]",
+      "traduccion": "\"¡Bien dicho, Saber! ¡Esta vez lo logramos! Con un arma de destrucción masiva incontrolable como Saber de nuestro lado, ¡el Castillo de Illya parece hecho de papel maché![lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "18117",
+      "original": "Am I right, Saber!?\"",
+      "traduccion": "¡¿Verdad, Saber?!\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "18118",
+      "original": "\"Hehehe. You're eager to see blood tonight.\"",
+      "traduccion": "\"Je, je, je. Veo que tienes ganas de ver sangre esta noche.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "18119",
+      "original": "\"Smashing! This week, victory shall be ours![lr]",
+      "traduccion": "\"¡Magnífico! ¡Esta semana la victoria será nuestra![lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "18120",
+      "original": "Okay, is everyone ready?[lr]",
+      "traduccion": "Bien, ¿están todos listos?[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "18121",
+      "original": "Shirou, are you ready to assume control of Saber?\"",
+      "traduccion": "Shirou, ¿estás listo para tomar el control de Saber?\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "18122",
+      "original": "\"...I have no idea if I should say yes or no, but give us the rundown.\"",
+      "traduccion": "\"...No sé si decir que sí o que no, pero explícanos de qué va.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "18123",
+      "original": "\"Hm! Well met, my elite soldiers![lr]",
+      "traduccion": "\"¡Mmm! ¡Bienvenidos, mis soldados de élite![lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "18124",
+      "original": "You must now brave numerous trials and breach that redoubt of evil, Illya's Castle![lr]",
+      "traduccion": "¡Ahora deberán superar numerosas pruebas y abrirse paso hasta ese bastión del mal, el Castillo de Illya![lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "18125",
+      "original": "There, you will defeat Lord Loli Gym Shorts, and take the castle for ourselves! I think it's high time [font italic=true]I[font italic=false] get to rule as a princess!\"",
+      "traduccion": "¡Allí derrotarán a Su Señoría, la Loli del Pantalón de Gimnasia, y el castillo será nuestro! ¡Ya va siendo hora de que [font italic=true]yo[font italic=false] pueda reinar como princesa!\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "18126",
+      "original": "Thunder roars.[lr]",
+      "traduccion": "Retumba un trueno.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "18127",
+      "original": "...She's ignoring everything I say, but I get what she wants us to do.",
+      "traduccion": "...Ignora todo lo que digo, pero entiendo lo que quiere que hagamos."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "18128",
+      "original": "\"So basically, we can't get to the Einzbern Castle until we beat a bunch of minigames?\"[lr]",
+      "traduccion": "\"O sea que para llegar al castillo de los Einzbern tenemos que superar una serie de minijuegos.\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "18129",
+      "original": "\"Precisely. Beyond this point lies a demonic realm governed by the absurd. But I know you've got what it takes to pull through![whitestar]\"",
+      "traduccion": "\"Exacto. A partir de aquí se extiende un reino demoníaco regido por el absurdo. ¡Pero sé que pueden superarlo![whitestar]\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "18130",
+      "original": "\"As you wish! 'Tis time to dispense with mercy; I will strike down all rivals ahead of me with this sacred sword![lr]",
+      "traduccion": "\"¡A tus órdenes! ¡Es hora de dejar de lado la piedad! ¡Con esta espada sagrada abatiré a todos los rivales que se interpongan![lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "18131",
+      "original": "I expect you have no objections to that, Shirou.\"",
+      "traduccion": "Supongo que no tienes ninguna objeción, Shirou.\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "18132",
+      "original": "Saber's ready to make heads roll.[lr]",
+      "traduccion": "Saber ya está lista para hacer rodar cabezas.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "18133",
+      "original": "Her biggest flaw is that she refuses to finish in anything but first place in a competition.",
+      "traduccion": "Su mayor defecto es que, si compite, solo acepta quedar en primer lugar."
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "18134",
+      "original": "\"That's right. Consider every other team your enemy.[lr]",
+      "traduccion": "\"Así es. Consideren enemigo a cualquier otro equipo.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "18135",
+      "original": "This course consists of three stages.[lr]",
+      "traduccion": "El recorrido consta de tres etapas.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "18136",
+      "original": "Shirou and Saber, form a team and overcome all challenges.\"",
+      "traduccion": "Shirou y Saber, formen equipo y superen todos los obstáculos.\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "18137",
+      "original": "\"All right, let's get started![lr]",
+      "traduccion": "\"Muy bien, ¡empecemos![lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "18138",
+      "original": "This is a holy war to conquer the evil fort in the woods[line len=2]a lovey-dovey game between you and me![lr]",
+      "traduccion": "Esta es una guerra santa para conquistar el fuerte maligno del bosque[line len=2]¡un jueguito de amor entre tú y yo![lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "18139",
+      "original": "I call it...!\"",
+      "traduccion": "¡Y se llama...!\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "918118",
+      "original": "\"Hehehe. You're eager to see blood tonight.\"[r]",
+      "traduccion": "\"Je, je, je. Veo que tienes ganas de ver sangre esta noche.\"[r]"
+    }
+  ]
+}

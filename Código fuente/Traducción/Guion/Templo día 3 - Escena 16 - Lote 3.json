@@ -1,0 +1,133 @@
+{
+  "sha256_origen": "97b4aa2b19ff25a7b39532a5741607ee7d262883d537eff23e032b88bcfe9de4",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4vkqcs5c1tnk1jdpfa9co6ovq2.epk",
+  "entradas": [
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "7557",
+      "original": "I'm sure she's trying her hardest.[lr]",
+      "traduccion": "Seguro que está haciendo todo lo que puede.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "7558",
+      "original": "[chgfg time=300 storage=小次郎03b(中) textoff=0]   Kojirou smiles faintly at the invitation. There's no way she knows the weight of what she's asking him to commit to.",
+      "traduccion": "[chgfg time=300 storage=小次郎03b(中) textoff=0]   Kojirou sonríe levemente ante la invitación. Ella no tiene forma de saber la importancia de lo que le pide."
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "7559",
+      "original": "\"You have younger brothers, my lady?\"[lr]",
+      "traduccion": "\"¿Tienes hermanos menores, señorita?\"[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "7560",
+      "original": "\"Yes. I'm the oldest.\"[lr]",
+      "traduccion": "\"Sí. Soy la mayor.\"[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "7561",
+      "original": "\"I see. They must be kind and thoughtful, like their sister.\"[lr]",
+      "traduccion": "\"Ya veo. Deben de ser amables y considerados, como su hermana.\"[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "7562",
+      "original": "[chgfg time=300 storage=由紀香私服01c頬(中) textoff=0]Saegusa blushes bright red at Kojirou's compliment.[lr]",
+      "traduccion": "[chgfg time=300 storage=由紀香私服01c頬(中) textoff=0]Saegusa se pone roja como un tomate con el cumplido de Kojirou.[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "7563",
+      "original": "[shock vmax=20 time=400 count=-4][chgfg time=200 pos=r storage=由紀香私服01l(中) textoff=0]She starts to panic again.",
+      "traduccion": "[shock vmax=20 time=400 count=-4][chgfg time=200 pos=r storage=由紀香私服01l(中) textoff=0]Vuelve a ponerse nerviosa."
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "7564",
+      "original": "\"Th-that isn't true! [wm canskip=0][cacheimage storage=由紀香私服01n(近),由紀香私服02h(近)][wvl canskip=0 time=200][movefg textoff=0 opacity=0 left=404 top=220 time=300 accel=0 storage=由紀香私服01n(近)][movefg textoff=0 opacity=255 left=411 top=240 time=300 accel=0 storage=由紀香私服02h(近)]They're naughty, they don't listen to me, they eat too much, they're always stirring up trouble, [wm canskip=0][wm canskip=0][cacheimage storage=由紀香私服01d(近),由紀香私服02h(近),由紀香私服02d(近),小次郎03a(近)][wvl][movefg textoff=0 opacity=255 left=418 top=200 time=300 accel=0 storage=由紀香私服01d(近)][movefg textoff=0 opacity=0 left=459 top=199 time=300 accel=0 storage=由紀香私服02h(近)]and I bet they're going to say weird things to you and it oh gosh makes me so nervous I'm sorry, um!\"[wm canskip=0][wm canskip=0][rep textoff=0 fliplr=0 tops=207, fliplrs=,1 storages=由紀香私服02d(近),小次郎03a(近) time=300 flipudr=0 lefts=436, monos=,1 poss=,l colors=,0xFF5A5A5A indexes=1000,4000][move textoff=0 time=260 path=(431,219,255)(427,206,255)(425,219,255) storage=由紀香私服02d(近) accel=-2][wm canskip=0][lr]",
+      "traduccion": "\"¡E-eso no es verdad! [wm canskip=0][cacheimage storage=由紀香私服01n(近),由紀香私服02h(近)][wvl canskip=0 time=200][movefg textoff=0 opacity=0 left=404 top=220 time=300 accel=0 storage=由紀香私服01n(近)][movefg textoff=0 opacity=255 left=411 top=240 time=300 accel=0 storage=由紀香私服02h(近)]Son traviesos, no me hacen caso, comen demasiado, siempre están armando algún lío, [wm canskip=0][wm canskip=0][cacheimage storage=由紀香私服01d(近),由紀香私服02h(近),由紀香私服02d(近),小次郎03a(近)][wvl][movefg textoff=0 opacity=255 left=418 top=200 time=300 accel=0 storage=由紀香私服01d(近)][movefg textoff=0 opacity=0 left=459 top=199 time=300 accel=0 storage=由紀香私服02h(近)]y seguro que le dicen cosas raras y, ay, eso me pone tan nerviosa, lo siento, ¡eh!\"[wm canskip=0][wm canskip=0][rep textoff=0 fliplr=0 tops=207, fliplrs=,1 storages=由紀香私服02d(近),小次郎03a(近) time=300 flipudr=0 lefts=436, monos=,1 poss=,l colors=,0xFF5A5A5A indexes=1000,4000][move textoff=0 time=260 path=(431,219,255)(427,206,255)(425,219,255) storage=由紀香私服02d(近) accel=-2][wm canskip=0][lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "7565",
+      "original": "\"There's no need for alarm, Lady Yukika. Yes, it may not be a terrible idea to share some old tales.\"",
+      "traduccion": "\"No hay motivo para alarmarse, señorita Yukika. Sí, quizá no sea mala idea contarles algunas historias de antaño.\""
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "7566",
+      "original": "Kojirou nods, once again amping up the dramatic flair.[lr]",
+      "traduccion": "Kojirou asiente y vuelve a ponerse teatral.[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "7567",
+      "original": "He's being evasive, but I didn't realize he was this socially adept[line len=2]or was this his genuine personality all along? If so, I've gravely underestimated Saegusa.",
+      "traduccion": "Está esquivando la pregunta, pero no sabía que tuviera tanto don de gentes[line len=2]¿o será así de verdad, y siempre lo fue? De ser así, subestimé muchísimo a Saegusa."
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "7568",
+      "original": "\"Really!?\"[lr]",
+      "traduccion": "\"¡¿De verdad?!\"[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "7569",
+      "original": "\"If the mood strikes me, I will reveal myself to them. But it is dangerous to visit at night. Bring them by during the day.\"[lr]",
+      "traduccion": "\"Si me apetece, me mostraré ante ellos. Pero es peligroso venir de noche. Tráelos durante el día.\"[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "7570",
+      "original": "\"Th-then I'll come back again with my brothers another time! [cacheimage storage=由紀香私服02b(中)][wvl][chgfg time=300 storage=由紀香私服02b(中) textoff=0]Thank you and sorry again for asking all this!\"[lr]",
+      "traduccion": "\"¡E-entonces volveré con mis hermanos otro día! [cacheimage storage=由紀香私服02b(中)][wvl][chgfg time=300 storage=由紀香私服02b(中) textoff=0]¡Muchas gracias y disculpe de nuevo por pedirle todo esto!\"[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "7571",
+      "original": "[clfg textoff=0 pos=all time=300]She bows repeatedly.[lr]",
+      "traduccion": "[clfg textoff=0 pos=all time=300]Hace varias reverencias.[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "7572",
+      "original": "I missed my chance to make an exit...but all's well that ends well. Honestly, this is just eavesdropping. Kojirou probably knows I'm here, but it's rude to Saegusa.",
+      "traduccion": "Se me pasó la oportunidad de escabullirme... pero bien está lo que bien acaba. La verdad, esto es escuchar a escondidas. Kojirou probablemente sabe que estoy aquí, pero con Saegusa estoy siendo descortés."
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "7573",
+      "original": "I leave the mountain gate as quietly as I can.[lr]",
+      "traduccion": "Me alejo de la puerta de la montaña haciendo el menor ruido posible.[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "7574",
+      "original": "\"Guess I'll take a look around the temple grounds...\"",
+      "traduccion": "\"Supongo que daré una vuelta por el templo...\""
+    }
+  ]
+}

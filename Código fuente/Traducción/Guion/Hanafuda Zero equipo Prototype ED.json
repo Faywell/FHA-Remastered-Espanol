@@ -1,0 +1,357 @@
+{
+  "sha256_origen": "c4618f5678a8d6fc3ea0d12a7b0d931d404e2e283f72b407e112a63580ccd9db",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6sqkmetn30125a6i1hjpt638g9.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44898",
+      "original": "\"And so we beat my big sister. Then we drugged her, packed her into a coffin, shipped it to the Association...and now we're at the onsen.\"",
+      "traduccion": "\"Y así vencimos a mi hermana mayor. Luego la sedamos, la metimos en un ataúd, lo enviamos a la Asociación... y ahora estamos en el onsen.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44899",
+      "original": "\"Mixed bathing!? Are you kidding me!?\"",
+      "traduccion": "\"¿¡Un baño mixto!? ¿¡Están bromeando!?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44900",
+      "original": "\"Now that's rare to see in this day and age. Whoever built this place has good taste.\"",
+      "traduccion": "\"Eso sí que es raro hoy en día. Quien construyó este lugar tiene buen gusto.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "44901",
+      "original": "\"Ah, yes. Gender equality. By the way, Lancer, shouldn't you at least bring a towel? It's the bare minimum of good manners to wear one around your waist.\"",
+      "traduccion": "\"Ah, sí. Igualdad entre hombres y mujeres. Por cierto, Lancer, ¿no deberías llevar al menos una toalla? Cubrirse la cintura con una es lo mínimo por cortesía.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "44902",
+      "original": "\"Oh, sorry. It slipped my mind because it's been so long. You're not supposed to wear swimsuits, either. It's not like you have anything to hide as a man.\"",
+      "traduccion": "\"Ah, disculpa. Se me olvidó porque hace mucho que no vengo. Tampoco se supone que lleves traje de baño. Como hombre, no es como si tuvieras algo que esconder.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "44903",
+      "original": "\"Of course, I didn't bring anything so uncivilized with me. Swimsuits are a sacrilege against onsen.[wvl canskip=false time=200][hffacechg2 chara=セイバーprt face=喜 pos=winner time=400 textclear=0][hfsigh layer=2] Right, Ayaka?\"",
+      "traduccion": "\"Por supuesto, no traje nada tan incivilizado. Los trajes de baño son un sacrilegio en un onsen.[wvl canskip=false time=200][hffacechg2 chara=セイバーprt face=喜 pos=winner time=400 textclear=0][hfsigh layer=2] ¿Verdad, Ayaka?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "44904",
+      "original": "\"Y-you two...[wvl canskip=false time=200][hffacechg2 chara=綾香 face=驚き3 pos=winner time=400 textclear=0] No, never mind you, Lancer. Saber!? Are you really okay with this!?[wvl][hfwww layer=2] It's a mixed bath! Do you understand what means!?\"",
+      "traduccion": "\"U-ustedes dos...[wvl canskip=false time=200][hffacechg2 chara=綾香 face=驚き3 pos=winner time=400 textclear=0] No, olvídalo, Lancer. ¿¡Saber!? ¿¡De verdad estás de acuerdo con esto!?[wvl][hfwww layer=2] ¡Es un baño mixto! ¿¡Entiendes lo que significa!?\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "44905",
+      "original": "\"I know it means this bathhouse doesn't have separate baths for men and women. I've heard the custom dates back to Japan's Edo period.\"",
+      "traduccion": "\"Entiendo que estos baños no tienen áreas separadas para hombres y mujeres. He oído que la costumbre se remonta al período Edo de Japón.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "44906",
+      "original": "\"Yup. Well, I'm off to the dressing room. Don't take too long.[wvl canskip=false time=200][hffacechg2 chara=ランサーprt face=喜 pos=winner time=300 textclear=0][hfpop layer=2] The onsen is supposed to be our reward. Don't let it go to waste, all right?\"",
+      "traduccion": "\"Así es. Bien, me voy al vestuario. No tarden demasiado.[wvl canskip=false time=200][hffacechg2 chara=ランサーprt face=喜 pos=winner time=300 textclear=0][hfpop layer=2] Se supone que el onsen es nuestro premio. No lo desperdicien, ¿de acuerdo?\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "44907",
+      "original": "\"Y-you're right, but...!\"",
+      "traduccion": "\"¡T-tienes razón, pero...!\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "44908",
+      "original": "\"Ayaka. A lord should properly reward one's subjects. I shouldn't have to explain that it is the mark of a first-rate Master.\"",
+      "traduccion": "\"Ayaka. Un señor debe recompensar debidamente a sus súbditos. No debería tener que explicarte que es una cualidad de un Master de primera.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "44909",
+      "original": "\"W-w-wha...\"",
+      "traduccion": "\"¿Q-q-qué...?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "44910",
+      "original": "\"Well, I'll be going ahead, too. Now, let's take off our clothes and go into the bath.\"",
+      "traduccion": "\"Bueno, yo también me adelanto. Ahora, quitémonos la ropa y metamos al baño.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "44911",
+      "original": "\"Guh! Saber, you idiot! I can't believe you guys finally decided to get along with each other [font italic=true]now[font italic=false]!\"",
+      "traduccion": "\"¡Urgh! ¡Saber, idiota! ¡No puedo creer que justo [font italic=true]ahora[font italic=false] hayan decidido llevarse bien!\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "44912",
+      "original": "(But the way things are going, this is not good! Think, Ayaka! I don't think there's any way to avoid the mixed bath... In that case...[wvl canskip=false time=200][hffacechg2 chara=綾香 face=驚き2 pos=winner time=300 textclear=0][hfchance layer=2]I know!)",
+      "traduccion": "(¡Pero esto no va bien! ¡Piensa, Ayaka! No creo que haya forma de esquivar el baño mixto... En ese caso...[wvl canskip=false time=200][hffacechg2 chara=綾香 face=驚き2 pos=winner time=300 textclear=0][hfchance layer=2] ¡Ya sé!)"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "44913",
+      "original": "\"Wait, time out, you two! I need to use the bath first, so don't go in yet!\"",
+      "traduccion": "\"¡Esperen, un momento, ustedes dos! Tengo que usar el baño primero, así que todavía no entren.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "44914",
+      "original": "\"Huh? Sure, I don't mind.\"",
+      "traduccion": "\"¿Eh? Claro. Por mí, no hay problema.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "44915",
+      "original": "\"Neither do I. We can just go in after you.\"",
+      "traduccion": "\"A mí tampoco me molesta. Podemos entrar después de ti.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "44916",
+      "original": "\"Th-those beasts! ...Hmph! But this is matter of life or death. Just you watch, this is how I'll fight back!\"",
+      "traduccion": "\"¡E-esas bestias! ...¡Hum! Pero esto es cuestión de vida o muerte. Ya verán, ¡así voy a defenderme!\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "44917",
+      "original": "\"I-is that even allowed!?\"",
+      "traduccion": "\"¿¡E-eso siquiera está permitido!?\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "44918",
+      "original": "\"Phew, dodged that bullet... 'Build a wall separating men's and women's baths' was a pretty silly thing to use my wish on, but this has been one big silly adventure.\"",
+      "traduccion": "\"Uf, de la que me salvé... «Levanta un muro que separe el baño de hombres del de mujeres» fue una forma muy tonta de gastar el deseo, pero toda esta aventura ha sido una tontería.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "44919",
+      "original": "\"I'm pretty sure I'm wishing within my means, at least.\"",
+      "traduccion": "\"Al menos estoy casi segura de que es un deseo dentro de mis posibilidades.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "44920",
+      "original": "\"Hot damn, girls really are strongest at the eleventh hour...[wvl canskip=false time=200][hffacechg2 chara=ランサーprt face=困惑 pos=winner time=400 textclear=0] What now, Sir Knight? You gonna leave things half-finished when the prize was right under your nose?\"",
+      "traduccion": "\"Caray, las chicas sí que se vuelven fuertes en el último minuto...[wvl canskip=false time=200][hffacechg2 chara=ランサーprt face=困惑 pos=winner time=400 textclear=0] ¿Y ahora qué, señor caballero? ¿Vas a dejar esto a medias cuando tenías el premio enfrente?\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "44921",
+      "original": "\"...Lancer. No matter how noble we try to frame it, we are weapons. The Noble Phantasms we wield are meant to destroy, not save.\"",
+      "traduccion": "\"...Lancer. Por muy noble que queramos hacerlo sonar, somos armas. Los Noble Phantasms que blandimos existen para destruir y no para salvar.\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "44922",
+      "original": "\"Yeah. Okay, let's demolish it.\"",
+      "traduccion": "\"Sí. Bueno, derribémoslo.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "44923",
+      "original": "\"Let's.\"",
+      "traduccion": "\"Hagámoslo.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "44924",
+      "original": "\"Hey! I can hear you two! What do you think you're doing!?\"",
+      "traduccion": "\"¡Oigan! ¡Los oigo! ¿¡Qué creen que están haciendo!?\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "44925",
+      "original": "\"On my mark, then. Even a wall built by the Holy Grail shouldn't be able to withstand two Noble Phantasms at once...\"[skip_next_tag][br]",
+      "traduccion": "\"A mi señal, entonces. Ni siquiera un muro levantado por el Holy Grail debería aguantar dos Noble Phantasms a la vez...\"[skip_next_tag][br]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "44926",
+      "original": "\"Hold it! And you call yourselves heroes!? Learn to consider a bashful girl's feelings!\"",
+      "traduccion": "\"¡Alto! ¿¡Y se hacen llamar héroes!? ¡Aprendan a tener en cuenta lo que siente una chica tímida!\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "44927",
+      "original": "\"Fools, go take a cold shower and reflect on what you're doing! Bedroom hijinks are private matters, but this is the onsen! A place of open and honorable mingling between the sexes!\"",
+      "traduccion": "\"¡Necios, vayan a darse una ducha fría y piensen en lo que hacen! Los juegos de alcoba son privados, ¡pero esto es el onsen! ¡Un lugar donde hombres y mujeres conviven con franqueza y honor!\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "44928",
+      "original": "\"What...\"",
+      "traduccion": "\"Qué...\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "44929",
+      "original": "\"...did he say?\"",
+      "traduccion": "\"...¿dijo?\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "44930",
+      "original": "\"A bride's bare body is meant to be seen [font italic=true]after[font italic=false] wedding vows have been exchanged! I, the King of Heroes, will not allow you to destroy this wall without Ayaka's consent!\"",
+      "traduccion": "\"¡El cuerpo desnudo de una novia se contempla [font italic=true]después[font italic=false] de intercambiar los votos! ¡Yo, el Rey de los Héroes, no permitiré que destruyan este muro sin el consentimiento de Ayaka!\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "44931",
+      "original": "\"Sit down, insolent knaves! [wvl][hfwww layer=2]You'll tarnish Ayaka's purity over my dead body!\"",
+      "traduccion": "\"¡Siéntense, bribones insolentes! [wvl][hfwww layer=2]¡Solo sobre mi cadáver mancillarán la pureza de Ayaka!\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "44932",
+      "original": "\"W-what a straight shooter aura! I can't believe what I'm hearing! Are you Ayaka's mother or something!?\"",
+      "traduccion": "\"¡Q-qué aura tan honrada! ¡No puedo creer lo que oigo! ¿¡Eres la mamá de Ayaka o qué!?\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "44933",
+      "original": "\"At least call me her big brother! I try to play the part of her reliable upperclassman from college!\"",
+      "traduccion": "\"¡Al menos llámame su hermano mayor! ¡Trato de hacer el papel de su compañero mayor de confianza en la universidad!\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "44934",
+      "original": "\"Uh, then that makes me a struggling neighborhood host. I'll be the maiden's high school upperclassman.\"",
+      "traduccion": "\"Eh, entonces a mí me toca ser un anfitrión de barrio que a duras penas sale adelante. Seré el compañero mayor de la doncella en la preparatoria.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "44935",
+      "original": "\"What...what about me? Rider is in the same year as her, so what other positions are still open?\"",
+      "traduccion": "\"Qué... ¿y qué hay de mí? Rider está en su mismo año, ¿qué otros puestos quedan libres?\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "44936",
+      "original": "\"Hmm...[wvl canskip=false time=200][hffacechg2 chara=アーチャーprt face=喜 pos=winner time=400 textclear=0][hfsigh layer=2] What about a blond exchange student doing a homestay at the Sajyou house?\"",
+      "traduccion": "\"Mmm...[wvl canskip=false time=200][hffacechg2 chara=アーチャーprt face=喜 pos=winner time=400 textclear=0][hfsigh layer=2] ¿Qué tal un estudiante rubio de intercambio alojado en la casa de los Sajyou?\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "44937",
+      "original": "\"Oh, I like that. Why don't I act mysterious and bad at Japanese, when I'm actually royalty? I think I'm well suited for the role.\"",
+      "traduccion": "\"Ah, me gusta. ¿Por qué no hago de alguien misterioso que habla mal japonés, pero que en realidad es de la realeza? Creo que el papel me queda muy bien.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "44938",
+      "original": "\"Urgh... As much as I hate to admit it, you're right.[wvl canskip=false time=400][hffacechg2 chara=セイバーprt face=笑顔 pos=winner time=400 textclear=0] This could be interesting, so let's think about the backstory a little more. Who would Ayaka be in this scenario?\"",
+      "traduccion": "\"Urgh... Por mucho que me cueste admitirlo, tienes razón.[wvl canskip=false time=400][hffacechg2 chara=セイバーprt face=笑顔 pos=winner time=400 textclear=0] Puede ser interesante, así que pensemos un poco más en la historia. ¿Quién sería Ayaka en este escenario?\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "44939",
+      "original": "\"I said I can still hear you.... Well, looks like somebody's having fun. Are we sure they aren't actually buddies?\"",
+      "traduccion": "\"Ya les dije que todavía puedo oírlos... Bueno, parece que alguien se divierte. ¿Seguro que no son amigos de verdad?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "44940",
+      "original": "\"...That makes me the odd one out.[wvl canskip=false time=200][hffacechg2 chara=綾香 face=喜2 pos=winner time=400 textclear=0][hfsigh layer=2][se storage=SE_0006.wav] ...I guess it's fine. This bath is nice, and it feels like I'm on vacation. I'm glad we came.\"",
+      "traduccion": "\"...Eso me convierte en la que sobra.[wvl canskip=false time=200][hffacechg2 chara=綾香 face=喜2 pos=winner time=400 textclear=0][hfsigh layer=2][se storage=SE_0006.wav] ...Supongo que está bien. El baño es agradable y parece que estoy de vacaciones. Me alegra haber venido.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "44941",
+      "original": "\"...Yeah. We might be from another world, but it's nice to do this once in a while, Dad...\"",
+      "traduccion": "\"...Sí. Quizá vengamos de otro mundo, pero está bien hacer esto de vez en cuando, papá...\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "44942",
+      "original": "\"By the way, Ayaka, why were you so eager to do this when you dislike fighting? Did you want to visit an onsen that badly?\"",
+      "traduccion": "\"Por cierto, Ayaka, ¿por qué tenías tantas ganas de participar si no te gusta pelear? ¿Tanto querías visitar un onsen?\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "44943",
+      "original": "\"Hm? I don't really hate fighting. I just don't like scary things happening to me.\"",
+      "traduccion": "\"¿Mmm? En realidad, no odio pelear. Solo me disgusta que me pasen cosas que dan miedo.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "44944",
+      "original": "\"Huh?\"",
+      "traduccion": "\"¿Eh?\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "44945",
+      "original": "\"We fought a lot of people and won, as expected. It's like Archer said: we're veterans.\"",
+      "traduccion": "\"Nos enfrentamos con mucha gente y ganamos, como era de esperar. Archer lo dijo: somos veteranos.\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "44946",
+      "original": "\"I was confident we wouldn't lose to anyone other than my sister. After all, everyone needs to be the ones taking lessons from us.\"",
+      "traduccion": "\"Estaba segura de que no perderíamos con nadie más que mi hermana. Al final, son todos ellos quienes tienen que aprender de nosotros.\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "44949",
+      "original": "\"...I know what you're all thinking. Yeah.[wvl canskip=false time=200][hffacechg2 chara=セイバーprt face=哀 pos=winner time=400 textclear=0][hfsweat layer=2 ox=-20 oy=50] I'll be the one to say it. Ayaka scares me the most.\"",
+      "traduccion": "\"...Sé lo que están pensando todos. Sí.[wvl canskip=false time=200][hffacechg2 chara=セイバーprt face=哀 pos=winner time=400 textclear=0][hfsweat layer=2 ox=-20 oy=50] Me toca decirlo. Ayaka es la que más miedo me da.\""
+    }
+  ]
+}

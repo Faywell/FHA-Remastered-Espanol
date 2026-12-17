@@ -1,0 +1,511 @@
+{
+  "sha256_origen": "b08cd024d1bc13766c8ac4615501d044dfc5569f928233b6065833a80673563f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/popup_data.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "maintext",
+      "id": "1",
+      "original": "Illustration added to Gallery.",
+      "traduccion": "Ilustración añadida a la galería."
+    },
+    {
+      "linea": 4,
+      "columna": "maintext",
+      "id": "2",
+      "original": "\"Love Detective Himuro\" unlocked in EX Block.",
+      "traduccion": "«Himuro, detective del amor» se desbloqueó en el bloque EX."
+    },
+    {
+      "linea": 4,
+      "columna": "subtext",
+      "id": "2",
+      "original": "Episode added to Eclipse.",
+      "traduccion": "Se añadió un episodio a Eclipse."
+    },
+    {
+      "linea": 5,
+      "columna": "maintext",
+      "id": "3",
+      "original": "Sequel.",
+      "traduccion": "Epílogo."
+    },
+    {
+      "linea": 5,
+      "columna": "subtext",
+      "id": "3",
+      "original": "The final episode has been added to Eclipse.",
+      "traduccion": "Se añadió el último episodio a Eclipse."
+    },
+    {
+      "linea": 6,
+      "columna": "maintext",
+      "id": "4",
+      "original": "Nothing out of the ordinary.",
+      "traduccion": "Nada fuera de lo común."
+    },
+    {
+      "linea": 6,
+      "columna": "subtext",
+      "id": "4",
+      "original": "There are no clues in Miyama.\tCross the bridge and continue your investigation in Shinto.",
+      "traduccion": "No quedan pistas en Miyama.\tCruza el puente y continúa la investigación en Shinto."
+    },
+    {
+      "linea": 7,
+      "columna": "maintext",
+      "id": "5",
+      "original": "You have plans with Rin at the pool...!",
+      "traduccion": "¡Quedaste con Rin en la piscina...!"
+    },
+    {
+      "linea": 7,
+      "columna": "subtext",
+      "id": "5",
+      "original": "A new Special Story is available.\tSpecial Stories can be selected from the house entrance during weekend mornings.",
+      "traduccion": "Hay una nueva Historia especial disponible.\tPuedes elegir las Historias especiales desde la entrada de la casa durante las mañanas del fin de semana."
+    },
+    {
+      "linea": 8,
+      "columna": "maintext",
+      "id": "6",
+      "original": "You have plans with Saber at the pool...!",
+      "traduccion": "¡Quedaste con Saber en la piscina...!"
+    },
+    {
+      "linea": 8,
+      "columna": "subtext",
+      "id": "6",
+      "original": "A new Special Story is available.\tSpecial Stories can be selected from the house entrance during weekend mornings.",
+      "traduccion": "Hay una nueva Historia especial disponible.\tPuedes elegir las Historias especiales desde la entrada de la casa durante las mañanas del fin de semana."
+    },
+    {
+      "linea": 9,
+      "columna": "maintext",
+      "id": "7",
+      "original": "You have plans with Saber at school.",
+      "traduccion": "Quedaste con Saber en la escuela."
+    },
+    {
+      "linea": 9,
+      "columna": "subtext",
+      "id": "7",
+      "original": "A new Special Story is available.\tSpecial Stories can be selected from the house entrance during weekend mornings.",
+      "traduccion": "Hay una nueva Historia especial disponible.\tPuedes elegir las Historias especiales desde la entrada de la casa durante las mañanas del fin de semana."
+    },
+    {
+      "linea": 10,
+      "columna": "maintext",
+      "id": "8",
+      "original": "You have plans with Sakura at the pool...!",
+      "traduccion": "¡Quedaste con Sakura en la piscina...!"
+    },
+    {
+      "linea": 10,
+      "columna": "subtext",
+      "id": "8",
+      "original": "A new Special Story is available.\tSpecial Stories can be selected from the house entrance during weekend mornings.",
+      "traduccion": "Hay una nueva Historia especial disponible.\tPuedes elegir las Historias especiales desde la entrada de la casa durante las mañanas del fin de semana."
+    },
+    {
+      "linea": 11,
+      "columna": "maintext",
+      "id": "9",
+      "original": "You have a date with Rin...!",
+      "traduccion": "¡Tienes una cita con Rin...!"
+    },
+    {
+      "linea": 11,
+      "columna": "subtext",
+      "id": "9",
+      "original": "A new Special Story is available.\tSpecial Stories can be selected from the house entrance during weekend mornings.",
+      "traduccion": "Hay una nueva Historia especial disponible.\tPuedes elegir las Historias especiales desde la entrada de la casa durante las mañanas del fin de semana."
+    },
+    {
+      "linea": 12,
+      "columna": "maintext",
+      "id": "10",
+      "original": "You've overcome a difficult problem.",
+      "traduccion": "Has superado un problema difícil."
+    },
+    {
+      "linea": 12,
+      "columna": "subtext",
+      "id": "10",
+      "original": "At Rin's suggestion, you're considering a training camp.\tGet permission to hold it somewhere.",
+      "traduccion": "Por sugerencia de Rin, te planteas organizar un campamento de entrenamiento.\tConsigue permiso para hacerlo en algún sitio."
+    },
+    {
+      "linea": 13,
+      "columna": "maintext",
+      "id": "11",
+      "original": "You exchanged a small promise with Sakura.",
+      "traduccion": "Le hiciste una pequeña promesa a Sakura."
+    },
+    {
+      "linea": 13,
+      "columna": "subtext",
+      "id": "11",
+      "original": "What place would meet Sakura's wishes...?",
+      "traduccion": "¿Qué lugar le gustaría a Sakura...?"
+    },
+    {
+      "linea": 14,
+      "columna": "maintext",
+      "id": "12",
+      "original": "Training camp approved! Off to camp!",
+      "traduccion": "¡Campamento de entrenamiento aprobado! ¡En marcha!"
+    },
+    {
+      "linea": 14,
+      "columna": "subtext",
+      "id": "12",
+      "original": "On the night of October 9th, you can choose to go to the\ttraining camp when you decide to sleep for the day.",
+      "traduccion": "La noche del 9 de octubre, puedes elegir ir al\tcampamento de entrenamiento cuando decidas acostarte."
+    },
+    {
+      "linea": 15,
+      "columna": "maintext",
+      "id": "13",
+      "original": "―――Go to Shinto at night.",
+      "traduccion": "―――Ve a Shinto por la noche."
+    },
+    {
+      "linea": 15,
+      "columna": "subtext",
+      "id": "13",
+      "original": "No need to explain. Prepare as best you can and assault the bridge.",
+      "traduccion": "No hace falta explicarlo. Prepárate lo mejor que puedas y asalta el puente."
+    },
+    {
+      "linea": 16,
+      "columna": "maintext",
+      "id": "14",
+      "original": "You obtained the Hanafuda artifact...!",
+      "traduccion": "¡Conseguiste el artefacto de Hanafuda...!"
+    },
+    {
+      "linea": 16,
+      "columna": "subtext",
+      "id": "14",
+      "original": "The time is nigh!\tA fated rival awaits you somewhere out in the world...!",
+      "traduccion": "¡Se acerca el momento!\t¡En algún lugar te espera el rival que te deparó el destino...!"
+    },
+    {
+      "linea": 17,
+      "columna": "maintext",
+      "id": "15",
+      "original": "―――Go to the church at night.",
+      "traduccion": "―――Ve a la iglesia por la noche."
+    },
+    {
+      "linea": 17,
+      "columna": "subtext",
+      "id": "15",
+      "original": "...The conclusion draws near. Based on the pact with the spearman, you go to battle.",
+      "traduccion": "...Se acerca el desenlace. El pacto con el lancero te lleva al combate."
+    },
+    {
+      "linea": 18,
+      "columna": "maintext",
+      "id": "16",
+      "original": "You've received a final word of advice.",
+      "traduccion": "Has recibido un último consejo."
+    },
+    {
+      "linea": 18,
+      "columna": "subtext",
+      "id": "16",
+      "original": "You can hear what Rin has to say during your evening free time at the Emiya residence.",
+      "traduccion": "Puedes escuchar lo que tiene que decir Rin durante tu tiempo libre nocturno en la residencia Emiya."
+    },
+    {
+      "linea": 19,
+      "columna": "maintext",
+      "id": "17",
+      "original": "You've acquired information on Edelfelt...!",
+      "traduccion": "¡Conseguiste información sobre los Edelfelt...!"
+    },
+    {
+      "linea": 19,
+      "columna": "subtext",
+      "id": "17",
+      "original": "The Twin Mansion (older sister) is now available on the afternoon Miyama map. ",
+      "traduccion": "La mansión gemela (hermana mayor) ya está disponible en el mapa de Miyama por la tarde. "
+    },
+    {
+      "linea": 20,
+      "columna": "maintext",
+      "id": "18",
+      "original": "You can now use Strengthening and Projection magecraft.",
+      "traduccion": "Ya puedes usar Strengthening y Projection."
+    },
+    {
+      "linea": 20,
+      "columna": "subtext",
+      "id": "18",
+      "original": "Now that you've regained your weapons, you just need to nail down your objective.\tThe enemy you must defeat awaits you in the wasteland of chirping cicadas.",
+      "traduccion": "Ahora que recuperaste tus armas, solo te queda fijar tu objetivo.\tEl enemigo al que debes vencer espera en el páramo donde cantan las cigarras."
+    },
+    {
+      "linea": 21,
+      "columna": "maintext",
+      "id": "19",
+      "original": "You have a date with Sakura...!",
+      "traduccion": "¡Tienes una cita con Sakura...!"
+    },
+    {
+      "linea": 21,
+      "columna": "subtext",
+      "id": "19",
+      "original": "A new Special Story is available.\tSpecial Stories can be selected from the house entrance during weekend mornings.",
+      "traduccion": "Hay una nueva Historia especial disponible.\tPuedes elegir las Historias especiales desde la entrada de la casa durante las mañanas del fin de semana."
+    },
+    {
+      "linea": 22,
+      "columna": "maintext",
+      "id": "20",
+      "original": "You acquired the Elixir Supplement treasure card...!",
+      "traduccion": "¡Conseguiste la carta de tesoro Suplemento de elixir...!"
+    },
+    {
+      "linea": 22,
+      "columna": "subtext",
+      "id": "20",
+      "original": "The mysterious elixir is now available during your evening free time at the Emiya residence.",
+      "traduccion": "El misterioso elixir ya está disponible durante tu tiempo libre nocturno en la residencia Emiya."
+    },
+    {
+      "linea": 23,
+      "columna": "maintext",
+      "id": "21",
+      "original": "You acquired the Bath Boost treasure card...!",
+      "traduccion": "¡Conseguiste la carta de tesoro Baño revitalizante...!"
+    },
+    {
+      "linea": 23,
+      "columna": "subtext",
+      "id": "21",
+      "original": "You can now take a bath during your evening free time at the Emiya residence.",
+      "traduccion": "Ya puedes bañarte durante tu tiempo libre nocturno en la residencia Emiya."
+    },
+    {
+      "linea": 24,
+      "columna": "maintext",
+      "id": "22",
+      "original": "...You've arrived.",
+      "traduccion": "...Has llegado."
+    },
+    {
+      "linea": 24,
+      "columna": "subtext",
+      "id": "22",
+      "original": "The fourth night is finally ending.\tMake your final choice during your evening free time as you patrol the town.",
+      "traduccion": "Por fin termina la cuarta noche.\tToma la decisión final durante tu tiempo libre nocturno, mientras patrullas la ciudad."
+    },
+    {
+      "linea": 25,
+      "columna": "maintext",
+      "id": "23",
+      "original": "Tiger&Shorts Hanafuda Travel Journal has been unlocked.",
+      "traduccion": "Se desbloqueó Diario de viaje de Tiger&Shorts."
+    },
+    {
+      "linea": 25,
+      "columna": "subtext",
+      "id": "23",
+      "original": "Farewell, Shinji-Oh!\tEnjoy from the Special menu on the title screen.",
+      "traduccion": "¡Adiós, Shinji-Oh!\tPuedes jugarlo desde «Especial» en la pantalla de título."
+    },
+    {
+      "linea": 26,
+      "columna": "maintext",
+      "id": "24",
+      "original": "You're sending a letter to Rin.",
+      "traduccion": "Estás enviando una carta a Rin."
+    },
+    {
+      "linea": 26,
+      "columna": "subtext",
+      "id": "24",
+      "original": "Sakura is writing the letter during your evening free time at the Emiya residence.",
+      "traduccion": "Sakura escribe la carta durante tu tiempo libre nocturno en la residencia Emiya."
+    },
+    {
+      "linea": 27,
+      "columna": "maintext",
+      "id": "25",
+      "original": "You've breached the Dead Bridge.",
+      "traduccion": "Lograste abrirte paso por el Puente muerto."
+    },
+    {
+      "linea": 27,
+      "columna": "subtext",
+      "id": "25",
+      "original": "You can now cross the bridge to patrol Shinto at night.",
+      "traduccion": "Ya puedes cruzar el puente para patrullar Shinto por la noche."
+    },
+    {
+      "linea": 28,
+      "columna": "maintext",
+      "id": "26",
+      "original": "Like it or not, Sakura sent a letter to Rin...!",
+      "traduccion": "¡Te guste o no, Sakura le envió una carta a Rin...!"
+    },
+    {
+      "linea": 28,
+      "columna": "subtext",
+      "id": "26",
+      "original": "It's been mailed to her in London.",
+      "traduccion": "Se la envió por correo a Londres."
+    },
+    {
+      "linea": 29,
+      "columna": "maintext",
+      "id": "27",
+      "original": "...You got a strange card.",
+      "traduccion": "...Conseguiste una carta extraña."
+    },
+    {
+      "linea": 29,
+      "columna": "subtext",
+      "id": "27",
+      "original": "There's no point in continuing what you've been doing so far.\tFind someone who can decipher it for you. Just pick someone.",
+      "traduccion": "No tiene sentido seguir haciendo lo mismo.\tBusca a alguien que la descifre. Elige a quien sea."
+    },
+    {
+      "linea": 30,
+      "columna": "maintext",
+      "id": "28",
+      "original": "―――The Morning Glow―――",
+      "traduccion": "―――El resplandor del alba―――"
+    },
+    {
+      "linea": 30,
+      "columna": "subtext",
+      "id": "28",
+      "original": "The church gate is open during the morning.\tBe careful not to let your shell crumble.",
+      "traduccion": "La entrada de la iglesia está abierta por la mañana.\tProcura que no se desmorone tu envoltura."
+    },
+    {
+      "linea": 31,
+      "columna": "maintext",
+      "id": "29",
+      "original": "...You acquired an earring.",
+      "traduccion": "...Conseguiste un pendiente."
+    },
+    {
+      "linea": 31,
+      "columna": "subtext",
+      "id": "29",
+      "original": "...You acquired her remains.\tGo to the docks and ask for help again.",
+      "traduccion": "...Conseguiste sus restos.\tVe a los muelles y pide ayuda otra vez."
+    },
+    {
+      "linea": 32,
+      "columna": "maintext",
+      "id": "30",
+      "original": "...You failed.",
+      "traduccion": "...Has fallado."
+    },
+    {
+      "linea": 32,
+      "columna": "subtext",
+      "id": "30",
+      "original": "...You're missing something.\tTry again to remember who you are.",
+      "traduccion": "...Te falta algo.\tIntenta recordar quién eres."
+    },
+    {
+      "linea": 33,
+      "columna": "maintext",
+      "id": "31",
+      "original": "It's the final night.",
+      "traduccion": "Es la última noche."
+    },
+    {
+      "linea": 33,
+      "columna": "subtext",
+      "id": "31",
+      "original": "...You can't meet here.\tFirst, you need to reach the night where you first saw her.",
+      "traduccion": "...Aquí no pueden encontrarse.\tPrimero tienes que llegar a la noche en que la viste por primera vez."
+    },
+    {
+      "linea": 34,
+      "columna": "subtext",
+      "id": "32",
+      "original": "Seek the one who guards the bridge, and the one who shows the way to the light.\tBid your final farewell to the guardians' truth and the guide.",
+      "traduccion": "Busca a quien custodia el puente y a quien muestra el camino hacia la luz.\tDespídete para siempre de la verdad de los guardianes y de tu guía."
+    },
+    {
+      "linea": 35,
+      "columna": "maintext",
+      "id": "33",
+      "original": "You've unlocked Tempest! Illya's Castle.",
+      "traduccion": "Se desbloqueó Tempest! Illya's Castle."
+    },
+    {
+      "linea": 35,
+      "columna": "subtext",
+      "id": "33",
+      "original": "Enjoy from the Special menu on the title screen.",
+      "traduccion": "Puedes jugarlo desde «Especial» en la pantalla de título."
+    },
+    {
+      "linea": 36,
+      "columna": "maintext",
+      "id": "34",
+      "original": "Dead Bridge.",
+      "traduccion": "Puente muerto."
+    },
+    {
+      "linea": 36,
+      "columna": "subtext",
+      "id": "34",
+      "original": "A sniper is blocking the path to Shinto.\tYou'll need to defeat this enemy to keep solving the mystery.",
+      "traduccion": "Un francotirador bloquea el paso a Shinto.\tTendrás que derrotarlo para seguir resolviendo el misterio."
+    },
+    {
+      "linea": 37,
+      "columna": "maintext",
+      "id": "35",
+      "original": "The second act begins.",
+      "traduccion": "Comienza el segundo acto."
+    },
+    {
+      "linea": 37,
+      "columna": "subtext",
+      "id": "35",
+      "original": "You cannot defeat the true enemy until you unravel what's really happening.\tReach the events of the beginning and meet the girl who will be your guide.",
+      "traduccion": "No podrás derrotar al verdadero enemigo hasta averiguar qué está pasando.\tVuelve a los sucesos del comienzo y encuentra a la chica que te guiará."
+    },
+    {
+      "linea": 38,
+      "columna": "maintext",
+      "id": "36",
+      "original": "You've identified the remains.",
+      "traduccion": "Identificaste los restos."
+    },
+    {
+      "linea": 38,
+      "columna": "subtext",
+      "id": "36",
+      "original": "The Cup of Heaven awaits you in the winter castle.\tGo and learn the truth.",
+      "traduccion": "La Copa del Cielo te espera en el castillo invernal.\tVe y descubre la verdad."
+    },
+    {
+      "linea": 39,
+      "columna": "maintext",
+      "id": "37",
+      "original": "Rise! Operation Super Space-Time Tiger&Shorts Hanafuda has been unlocked.",
+      "traduccion": "Se desbloqueó Rise! Operation Super Space-Time Tiger&Shorts Hanafuda."
+    },
+    {
+      "linea": 40,
+      "columna": "maintext",
+      "id": "38",
+      "original": "Jump! Super Space-Time Tiger&Shorts Hanafuda Journal EX has been unlocked.",
+      "traduccion": "Se desbloqueó Jump! Super Space-Time Tiger&Shorts Hanafuda Journal EX."
+    }
+  ]
+}

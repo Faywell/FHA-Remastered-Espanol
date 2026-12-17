@@ -1,0 +1,399 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4510,
+      "columna": "string",
+      "id": "324023",
+      "original": "う～ん……",
+      "traduccion": "Mmm..."
+    },
+    {
+      "linea": 4511,
+      "columna": "string",
+      "id": "324024",
+      "original": "案外、難しいものね",
+      "traduccion": "Es más difícil de lo que parece."
+    },
+    {
+      "linea": 4512,
+      "columna": "string",
+      "id": "324025",
+      "original": "焦ったら負けよ",
+      "traduccion": "Si te precipitas, pierdes."
+    },
+    {
+      "linea": 4513,
+      "columna": "string",
+      "id": "324026",
+      "original": "次こそは、必ず！",
+      "traduccion": "¡La próxima vez, seguro!"
+    },
+    {
+      "linea": 4514,
+      "columna": "string",
+      "id": "324027",
+      "original": "えっ？　駄目だったの？",
+      "traduccion": "¿Eh? ¿No funcionó?"
+    },
+    {
+      "linea": 4515,
+      "columna": "string",
+      "id": "324028",
+      "original": "これは予想外ね",
+      "traduccion": "No me lo esperaba."
+    },
+    {
+      "linea": 4516,
+      "columna": "string",
+      "id": "324029",
+      "original": "あらまぁ",
+      "traduccion": "Vaya, vaya."
+    },
+    {
+      "linea": 4517,
+      "columna": "string",
+      "id": "324030",
+      "original": "これってチャンスなんじゃない？",
+      "traduccion": "¿No será una buena oportunidad?"
+    },
+    {
+      "linea": 4518,
+      "columna": "string",
+      "id": "324031",
+      "original": "ごめんあそばせ",
+      "traduccion": "Con permiso."
+    },
+    {
+      "linea": 4519,
+      "columna": "string",
+      "id": "324032",
+      "original": "こっちがいいわよね",
+      "traduccion": "Esta conviene más, ¿verdad?"
+    },
+    {
+      "linea": 4520,
+      "columna": "string",
+      "id": "324033",
+      "original": "ええっ？　そんな……",
+      "traduccion": "¿¡Eh!? No puede ser..."
+    },
+    {
+      "linea": 4521,
+      "columna": "string",
+      "id": "324034",
+      "original": "困ったわね……",
+      "traduccion": "Esto es un problema..."
+    },
+    {
+      "linea": 4522,
+      "columna": "string",
+      "id": "324035",
+      "original": "手段を選ばないってわけね？",
+      "traduccion": "Así que no te importa cómo conseguirlo, ¿eh?"
+    },
+    {
+      "linea": 4523,
+      "columna": "string",
+      "id": "324036",
+      "original": "どういうこと？",
+      "traduccion": "¿Qué significa eso?"
+    },
+    {
+      "linea": 4524,
+      "columna": "string",
+      "id": "324037",
+      "original": "それが欲しかったの？",
+      "traduccion": "¿Esa era la que querías?"
+    },
+    {
+      "linea": 4525,
+      "columna": "string",
+      "id": "324038",
+      "original": "チャンスよ、セイバー！",
+      "traduccion": "¡Esta es tu oportunidad, Saber!"
+    },
+    {
+      "linea": 4526,
+      "columna": "string",
+      "id": "324039",
+      "original": "まぁ、欲張りは禁物よね",
+      "traduccion": "Bueno, no hay que ser codiciosa."
+    },
+    {
+      "linea": 4527,
+      "columna": "string",
+      "id": "324040",
+      "original": "なんてこと……",
+      "traduccion": "No puede ser..."
+    },
+    {
+      "linea": 4528,
+      "columna": "string",
+      "id": "324041",
+      "original": "花札って楽しいわね、セイバー",
+      "traduccion": "El Hanafuda es divertido, ¿verdad, Saber?"
+    },
+    {
+      "linea": 4529,
+      "columna": "string",
+      "id": "324042",
+      "original": "ありがとうセイバー。あなたのお陰で、生き延びられたわ",
+      "traduccion": "Gracias, Saber. Pude salir con vida gracias a ti."
+    },
+    {
+      "linea": 4530,
+      "columna": "string",
+      "id": "324043",
+      "original": "え、ええ……ごめんなさい、あなた",
+      "traduccion": "S-sí... Perdóname, cariño."
+    },
+    {
+      "linea": 4531,
+      "columna": "string",
+      "id": "324044",
+      "original": "大丈夫よセイバー。あなたのマスターを信じて",
+      "traduccion": "Tranquila, Saber. Confía en tu Master."
+    },
+    {
+      "linea": 4532,
+      "columna": "string",
+      "id": "324045",
+      "original": "随分な非礼ね",
+      "traduccion": "Qué falta de respeto."
+    },
+    {
+      "linea": 4533,
+      "columna": "string",
+      "id": "324046",
+      "original": "ええ、気をつけてねセイバー！",
+      "traduccion": "¡Sí, ten cuidado, Saber!"
+    },
+    {
+      "linea": 4534,
+      "columna": "string",
+      "id": "324047",
+      "original": "まだまだいくわよ！",
+      "traduccion": "¡Aún no hemos terminado!"
+    },
+    {
+      "linea": 4535,
+      "columna": "string",
+      "id": "324048",
+      "original": "チャンスよね？　あなた",
+      "traduccion": "Es una buena oportunidad, ¿verdad, cariño?"
+    },
+    {
+      "linea": 4536,
+      "columna": "string",
+      "id": "324049",
+      "original": "どうぞごゆっくり",
+      "traduccion": "Tómate tu tiempo."
+    },
+    {
+      "linea": 4537,
+      "columna": "string",
+      "id": "324050",
+      "original": "どうやら敵は切嗣の術中に嵌ったみたいね",
+      "traduccion": "Parece que el enemigo cayó en la trampa de Kiritsugu."
+    },
+    {
+      "linea": 4538,
+      "columna": "string",
+      "id": "324051",
+      "original": "セイバー、武運を！",
+      "traduccion": "¡Que la fortuna te acompañe, Saber!"
+    },
+    {
+      "linea": 4539,
+      "columna": "string",
+      "id": "324052",
+      "original": "お願い―――来て、セイバー！",
+      "traduccion": "¡Por favor... ven, Saber!"
+    },
+    {
+      "linea": 4540,
+      "columna": "string",
+      "id": "324053",
+      "original": "ええ、今回はスピード勝負よランサー！",
+      "traduccion": "¡Sí, esta vez gana quien sea más rápido, Lancer!"
+    },
+    {
+      "linea": 4541,
+      "columna": "string",
+      "id": "324054",
+      "original": "お任せします、アーチャーさん！",
+      "traduccion": "¡Lo dejo en tus manos, Archer-san!"
+    },
+    {
+      "linea": 4542,
+      "columna": "string",
+      "id": "324055",
+      "original": "そこ、ケンカしないでくださーい！",
+      "traduccion": "¡Ustedes dos, dejen de pelear!"
+    },
+    {
+      "linea": 4543,
+      "columna": "string",
+      "id": "324056",
+      "original": "始めるわよ、みんな！",
+      "traduccion": "¡Vamos a empezar, todos!"
+    },
+    {
+      "linea": 4544,
+      "columna": "string",
+      "id": "324057",
+      "original": "小さいコトからコツコツと……",
+      "traduccion": "Poco a poco, empezando por lo más pequeño..."
+    },
+    {
+      "linea": 4545,
+      "columna": "string",
+      "id": "324058",
+      "original": "はい、これで一つっと",
+      "traduccion": "Bien, con esto ya tengo una."
+    },
+    {
+      "linea": 4546,
+      "columna": "string",
+      "id": "324059",
+      "original": "あ、三枚だ。セイバー",
+      "traduccion": "Ah, son tres cartas, Saber."
+    },
+    {
+      "linea": 4547,
+      "columna": "string",
+      "id": "324060",
+      "original": "かたよってますね",
+      "traduccion": "Están muy desparejas."
+    },
+    {
+      "linea": 4548,
+      "columna": "string",
+      "id": "324061",
+      "original": "アーチャーさん、こういうの好きでしょ？",
+      "traduccion": "Archer-san, te gustan estas cosas, ¿verdad?"
+    },
+    {
+      "linea": 4549,
+      "columna": "string",
+      "id": "324062",
+      "original": "やった！",
+      "traduccion": "¡Lo logré!"
+    },
+    {
+      "linea": 4550,
+      "columna": "string",
+      "id": "324063",
+      "original": "おあいにくさま",
+      "traduccion": "Qué lástima... por ti."
+    },
+    {
+      "linea": 4551,
+      "columna": "string",
+      "id": "324064",
+      "original": "順調、順調♪",
+      "traduccion": "Todo marcha bien, todo marcha bien ♪"
+    },
+    {
+      "linea": 4552,
+      "columna": "string",
+      "id": "324065",
+      "original": "あ、ありがと。こんなのフツーだけど",
+      "traduccion": "Ah, gracias. Tampoco es para tanto."
+    },
+    {
+      "linea": 4553,
+      "columna": "string",
+      "id": "324066",
+      "original": "あれ、とれない？",
+      "traduccion": "¿Eh? ¿No puedo tomarla?"
+    },
+    {
+      "linea": 4554,
+      "columna": "string",
+      "id": "324067",
+      "original": "うわぁ……凡ミス……",
+      "traduccion": "Ay... Qué error tan tonto..."
+    },
+    {
+      "linea": 4555,
+      "columna": "string",
+      "id": "324068",
+      "original": "どうせ凡才ですよーだ",
+      "traduccion": "Sí, sí, ya sé que no soy ningún genio."
+    },
+    {
+      "linea": 4556,
+      "columna": "string",
+      "id": "324069",
+      "original": "ぐぬぬ……",
+      "traduccion": "Grr..."
+    },
+    {
+      "linea": 4557,
+      "columna": "string",
+      "id": "324070",
+      "original": "あー、もったいなーい！",
+      "traduccion": "¡Ay, qué desperdicio!"
+    },
+    {
+      "linea": 4558,
+      "columna": "string",
+      "id": "324071",
+      "original": "見て見て、セイバー！",
+      "traduccion": "¡Mira, mira, Saber!"
+    },
+    {
+      "linea": 4559,
+      "columna": "string",
+      "id": "324072",
+      "original": "ふふ、見なおしてくれた？",
+      "traduccion": "Je, je, ¿ahora tienes una mejor opinión de mí?"
+    },
+    {
+      "linea": 4560,
+      "columna": "string",
+      "id": "324073",
+      "original": "ワオ、ゴージャス",
+      "traduccion": "Vaya, qué elegante."
+    },
+    {
+      "linea": 4561,
+      "columna": "string",
+      "id": "324074",
+      "original": "やった、これ欲しかったんだ！",
+      "traduccion": "¡Sí, esa era la que quería!"
+    },
+    {
+      "linea": 4562,
+      "columna": "string",
+      "id": "324075",
+      "original": "誰か、あれ取って！",
+      "traduccion": "¡Que alguien tome esa!"
+    },
+    {
+      "linea": 4563,
+      "columna": "string",
+      "id": "324076",
+      "original": "もうっ、持ってたのに……",
+      "traduccion": "Ay, si ya la tenía..."
+    },
+    {
+      "linea": 4564,
+      "columna": "string",
+      "id": "324077",
+      "original": "あれ、失敗しちゃった……？",
+      "traduccion": "¿Eh? ¿Me equivoqué...?"
+    },
+    {
+      "linea": 4565,
+      "columna": "string",
+      "id": "324078",
+      "original": "むむ……",
+      "traduccion": "Mmm..."
+    }
+  ]
+}

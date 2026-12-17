@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "f2b4a0d4d67e946353335fd7bccabb7cf97de08287d2b285b3b51b05e2761008",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5ek45mttf83ou0qtfhl6e6df8l.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "31469",
+      "original": "The church never changes.[lr]",
+      "traduccion": "La iglesia sigue igual que siempre.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "31470",
+      "original": "There's nothing here anymore.[lr]",
+      "traduccion": "Aquí ya no queda nada.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "31471",
+      "original": "I should check someplace else.[lr]",
+      "traduccion": "Será mejor que revise otro sitio.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "31472",
+      "original": "I hope I have a concrete reason for coming here next time.",
+      "traduccion": "Ojalá la próxima vez tenga un motivo concreto para venir."
+    }
+  ]
+}

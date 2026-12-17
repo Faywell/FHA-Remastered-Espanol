@@ -1,0 +1,91 @@
+{
+  "sha256_origen": "8e6e1deb382c8739a0a512146a10244739a60b5d9b5d0a8bef9c4ac953a7b893",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/36gqpkt2cfu17lb10vihcfv40d.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45368",
+      "original": "\"Lancer!? What are you doing here?\"",
+      "traduccion": "\"¿¡Lancer!? ¿Qué haces aquí?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45369",
+      "original": "\"I've been waiting for you, Saber. This time, let us have an honorable duel.\"",
+      "traduccion": "\"Te he estado esperando, Saber. Esta vez, tengamos un duelo honorable.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "45370",
+      "original": "\"Lancer, wait! You're being deceived! Actually, I might be, too. I don't even know what's going on anymore!\"",
+      "traduccion": "\"¡Espera, Lancer! ¡Te están engañando! De hecho, puede que a mí también. ¡Ya ni sé qué ocurre!\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "45371",
+      "original": "\"...What?\"",
+      "traduccion": "\"...¿Qué?\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "45372",
+      "original": "\"What are you doing, Lancer? They are Masters after the Holy Grail bath too. Dispose of them and clear the way.\"",
+      "traduccion": "\"¿Qué haces, Lancer? Ellas son Masters que también buscan el baño del Holy Grail. Deshazte de ellas y despeja el paso.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "45373",
+      "original": "\"Ooh, I can't believe I get to witness Lancer being all stylish in action...\"",
+      "traduccion": "\"Oooh, no puedo creer que vaya a ver a Lancer en acción con tanto estilo...\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "45374",
+      "original": "\"His Master looks ready to throw down.[wvl][se storage=SE_0036.wav][wait canskip=false time=400][hffgchg2 chara=アイリ face=驚き pos=center time=400 twno=1][hfsigh layer=2] Oh, a phone call. Um...\"",
+      "traduccion": "\"Su Master parece dispuesto a pelear.[wvl][se storage=SE_0036.wav][wait canskip=false time=400][hffgchg2 chara=アイリ face=驚き pos=center time=400 twno=1][hfsigh layer=2] Ah, una llamada. Eh...\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "45375",
+      "original": "\"Listen, Iri. Provoke Saber so that the fish doesn't get away. I'm going to secure a sniping position.\"",
+      "traduccion": "\"Escucha, Iri. Provoca a Saber para que no se nos escape el pez. Voy a buscar dónde apostarme.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "45376",
+      "original": "\"...Um.\"",
+      "traduccion": "\"...Eh.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "45377",
+      "original": "\"Saber, I think we should settle things with Lancer as soon as possible. The longer we drag this out, the worse it's going to get.\"",
+      "traduccion": "\"Saber, creo que deberíamos resolver lo de Lancer cuanto antes. Cuanto más se alargue, peor será.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "45378",
+      "original": "\"Argh. I understand, Irisviel. Now that it's come to this, we have no choice.\"",
+      "traduccion": "\"Argh. Entiendo, Irisviel. Ahora que llegamos a esto, no tenemos opción.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "45379",
+      "original": "\"Let us duel!\"",
+      "traduccion": "\"¡Batámonos!\""
+    }
+  ]
+}

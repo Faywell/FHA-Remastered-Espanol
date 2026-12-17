@@ -1,0 +1,923 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 201,
+      "columna": "string",
+      "id": "29022",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 202,
+      "columna": "string",
+      "id": "29023",
+      "original": "OK",
+      "traduccion": "Aceptar"
+    },
+    {
+      "linea": 203,
+      "columna": "string",
+      "id": "29024",
+      "original": "Move",
+      "traduccion": "Mover"
+    },
+    {
+      "linea": 204,
+      "columna": "string",
+      "id": "30001",
+      "original": "MENU",
+      "traduccion": "MENÚ"
+    },
+    {
+      "linea": 205,
+      "columna": "string",
+      "id": "30007",
+      "original": "Config",
+      "traduccion": "Ajustes"
+    },
+    {
+      "linea": 206,
+      "columna": "string",
+      "id": "30008",
+      "original": "Control",
+      "traduccion": "Controles"
+    },
+    {
+      "linea": 207,
+      "columna": "string",
+      "id": "30010",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 208,
+      "columna": "string",
+      "id": "30011",
+      "original": "Flag List",
+      "traduccion": "Lista de hitos"
+    },
+    {
+      "linea": 209,
+      "columna": "string",
+      "id": "30012",
+      "original": "Save & Title",
+      "traduccion": "Guardar y volver al título"
+    },
+    {
+      "linea": 210,
+      "columna": "string",
+      "id": "31001",
+      "original": "Control",
+      "traduccion": "Controles"
+    },
+    {
+      "linea": 211,
+      "columna": "string",
+      "id": "31002",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 212,
+      "columna": "string",
+      "id": "31005",
+      "original": "Fast rewind",
+      "traduccion": "Retroceso rápido"
+    },
+    {
+      "linea": 213,
+      "columna": "string",
+      "id": "31013",
+      "original": "Fast forward",
+      "traduccion": "Avance rápido"
+    },
+    {
+      "linea": 214,
+      "columna": "string",
+      "id": "31014",
+      "original": "(Toggle Loop)",
+      "traduccion": "(Activar o desactivar el bucle)"
+    },
+    {
+      "linea": 215,
+      "columna": "string",
+      "id": "31022",
+      "original": "Tap Screen",
+      "traduccion": "Toca la pantalla"
+    },
+    {
+      "linea": 216,
+      "columna": "string",
+      "id": "31044",
+      "original": "Previous Page",
+      "traduccion": "Página anterior"
+    },
+    {
+      "linea": 217,
+      "columna": "string",
+      "id": "31045",
+      "original": "Next Page",
+      "traduccion": "Página siguiente"
+    },
+    {
+      "linea": 218,
+      "columna": "string",
+      "id": "31046",
+      "original": "Backlog",
+      "traduccion": "Historial de texto"
+    },
+    {
+      "linea": 219,
+      "columna": "string",
+      "id": "31047",
+      "original": "Advance Text",
+      "traduccion": "Avanzar el texto"
+    },
+    {
+      "linea": 220,
+      "columna": "string",
+      "id": "31060",
+      "original": "OK",
+      "traduccion": "Aceptar"
+    },
+    {
+      "linea": 221,
+      "columna": "string",
+      "id": "31062",
+      "original": "Keyboard",
+      "traduccion": "Teclado"
+    },
+    {
+      "linea": 222,
+      "columna": "string",
+      "id": "31063",
+      "original": "Mouse",
+      "traduccion": "Ratón"
+    },
+    {
+      "linea": 223,
+      "columna": "string",
+      "id": "31064",
+      "original": "Controller",
+      "traduccion": "Mando"
+    },
+    {
+      "linea": 224,
+      "columna": "string",
+      "id": "31067",
+      "original": "Zoom Out/In",
+      "traduccion": "Alejar o acercar"
+    },
+    {
+      "linea": 225,
+      "columna": "string",
+      "id": "31068",
+      "original": "Change Page",
+      "traduccion": "Cambiar de página"
+    },
+    {
+      "linea": 226,
+      "columna": "string",
+      "id": "31073",
+      "original": "Auto Mode",
+      "traduccion": "Modo automático"
+    },
+    {
+      "linea": 227,
+      "columna": "string",
+      "id": "31076",
+      "original": "Stop Auto Mode",
+      "traduccion": "Detener el modo automático"
+    },
+    {
+      "linea": 228,
+      "columna": "string",
+      "id": "31078",
+      "original": "Advance Text, Confirm",
+      "traduccion": "Avanzar el texto o confirmar"
+    },
+    {
+      "linea": 229,
+      "columna": "string",
+      "id": "31079",
+      "original": "Hide Text Window",
+      "traduccion": "Ocultar la ventana de texto"
+    },
+    {
+      "linea": 230,
+      "columna": "string",
+      "id": "31098",
+      "original": "Hold",
+      "traduccion": "Mantén presionado"
+    },
+    {
+      "linea": 231,
+      "columna": "string",
+      "id": "31109",
+      "original": "Drag Left Corner to Right",
+      "traduccion": "Arrastra de la esquina izquierda hacia la derecha"
+    },
+    {
+      "linea": 232,
+      "columna": "string",
+      "id": "31110",
+      "original": "Drag Right Corner to Left",
+      "traduccion": "Arrastra de la esquina derecha hacia la izquierda"
+    },
+    {
+      "linea": 233,
+      "columna": "string",
+      "id": "31122",
+      "original": "End game",
+      "traduccion": "Salir del juego"
+    },
+    {
+      "linea": 234,
+      "columna": "string",
+      "id": "31123",
+      "original": "Switch display mode",
+      "traduccion": "Cambiar el modo de pantalla"
+    },
+    {
+      "linea": 235,
+      "columna": "string",
+      "id": "31125",
+      "original": "Move cursor to bottom of screen",
+      "traduccion": "Lleva el cursor al borde inferior de la pantalla"
+    },
+    {
+      "linea": 236,
+      "columna": "string",
+      "id": "31127",
+      "original": "Drag right from center of screen",
+      "traduccion": "Arrastra del centro de la pantalla hacia la derecha"
+    },
+    {
+      "linea": 237,
+      "columna": "string",
+      "id": "31128",
+      "original": "Drag left from center of screen",
+      "traduccion": "Arrastra del centro de la pantalla hacia la izquierda"
+    },
+    {
+      "linea": 238,
+      "columna": "string",
+      "id": "31129",
+      "original": "Swipe Screen",
+      "traduccion": "Desliza el dedo por la pantalla"
+    },
+    {
+      "linea": 239,
+      "columna": "string",
+      "id": "31131",
+      "original": "Quick Jump",
+      "traduccion": "Salto rápido"
+    },
+    {
+      "linea": 240,
+      "columna": "string",
+      "id": "31133",
+      "original": "Controls",
+      "traduccion": "Controles"
+    },
+    {
+      "linea": 241,
+      "columna": "string",
+      "id": "31136",
+      "original": "Configure system settings",
+      "traduccion": "Cambiar los ajustes del sistema"
+    },
+    {
+      "linea": 242,
+      "columna": "string",
+      "id": "31140",
+      "original": "Drag Left to Right",
+      "traduccion": "Arrastra de izquierda a derecha"
+    },
+    {
+      "linea": 243,
+      "columna": "string",
+      "id": "31141",
+      "original": "Drag Right to Left",
+      "traduccion": "Arrastra de derecha a izquierda"
+    },
+    {
+      "linea": 244,
+      "columna": "string",
+      "id": "32001",
+      "original": "Flag List",
+      "traduccion": "Lista de hitos"
+    },
+    {
+      "linea": 245,
+      "columna": "string",
+      "id": "32002",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 246,
+      "columna": "string",
+      "id": "32003",
+      "original": "New",
+      "traduccion": "Nuevo"
+    },
+    {
+      "linea": 247,
+      "columna": "string",
+      "id": "32004",
+      "original": "Nighttime Holy Grail War 1",
+      "traduccion": "Holy Grail War nocturna 1"
+    },
+    {
+      "linea": 248,
+      "columna": "string",
+      "id": "32005",
+      "original": "Sakura/Overseer",
+      "traduccion": "Sakura / Supervisor"
+    },
+    {
+      "linea": 249,
+      "columna": "string",
+      "id": "32006",
+      "original": "Lancer/Overseer",
+      "traduccion": "Lancer / Supervisor"
+    },
+    {
+      "linea": 250,
+      "columna": "string",
+      "id": "32007",
+      "original": "End of Four Nights",
+      "traduccion": "Fin de las cuatro noches"
+    },
+    {
+      "linea": 251,
+      "columna": "string",
+      "id": "32008",
+      "original": "Nighttime Holy Grail War 2",
+      "traduccion": "Holy Grail War nocturna 2"
+    },
+    {
+      "linea": 252,
+      "columna": "string",
+      "id": "32009",
+      "original": "Dead Bridge",
+      "traduccion": "Puente muerto"
+    },
+    {
+      "linea": 253,
+      "columna": "string",
+      "id": "32010",
+      "original": "Saber's Answer",
+      "traduccion": "La respuesta de Saber"
+    },
+    {
+      "linea": 254,
+      "columna": "string",
+      "id": "32011",
+      "original": "Rider's Answer",
+      "traduccion": "La respuesta de Rider"
+    },
+    {
+      "linea": 255,
+      "columna": "string",
+      "id": "32012",
+      "original": "Lancer's Answer",
+      "traduccion": "La respuesta de Lancer"
+    },
+    {
+      "linea": 256,
+      "columna": "string",
+      "id": "32013",
+      "original": "Caster's Answer",
+      "traduccion": "La respuesta de Caster"
+    },
+    {
+      "linea": 257,
+      "columna": "string",
+      "id": "32014",
+      "original": "Events of the Haunted Night",
+      "traduccion": "Sucesos de la noche embrujada"
+    },
+    {
+      "linea": 258,
+      "columna": "string",
+      "id": "32015",
+      "original": "Nighttime Holy Grail War 3",
+      "traduccion": "Holy Grail War nocturna 3"
+    },
+    {
+      "linea": 259,
+      "columna": "string",
+      "id": "32016",
+      "original": "Golden Child",
+      "traduccion": "Niño dorado"
+    },
+    {
+      "linea": 260,
+      "columna": "string",
+      "id": "32017",
+      "original": "Unacquired Magecraft ",
+      "traduccion": "Magecraft sin aprender "
+    },
+    {
+      "linea": 261,
+      "columna": "string",
+      "id": "32018",
+      "original": "King's Advice",
+      "traduccion": "El consejo del rey"
+    },
+    {
+      "linea": 262,
+      "columna": "string",
+      "id": "32019",
+      "original": "Magecraft Learned",
+      "traduccion": "Magecraft aprendido"
+    },
+    {
+      "linea": 263,
+      "columna": "string",
+      "id": "32020",
+      "original": "A Gallery of Husks",
+      "traduccion": "Una galería de cascarones"
+    },
+    {
+      "linea": 264,
+      "columna": "string",
+      "id": "32021",
+      "original": "Archer Crushed",
+      "traduccion": "Archer aplastado"
+    },
+    {
+      "linea": 265,
+      "columna": "string",
+      "id": "32022",
+      "original": "Saber Defeated",
+      "traduccion": "Saber derrotada"
+    },
+    {
+      "linea": 266,
+      "columna": "string",
+      "id": "32023",
+      "original": "Nighttime Holy Grail War 4",
+      "traduccion": "Holy Grail War nocturna 4"
+    },
+    {
+      "linea": 267,
+      "columna": "string",
+      "id": "32024",
+      "original": "Cleaning Mansion Revenge",
+      "traduccion": "Venganza al limpiar la mansión"
+    },
+    {
+      "linea": 268,
+      "columna": "string",
+      "id": "32025",
+      "original": "Mage's Association Letter",
+      "traduccion": "Carta de la Asociación de Magos"
+    },
+    {
+      "linea": 269,
+      "columna": "string",
+      "id": "32026",
+      "original": "News About Returning Home",
+      "traduccion": "Noticias sobre el regreso a casa"
+    },
+    {
+      "linea": 270,
+      "columna": "string",
+      "id": "32027",
+      "original": "Rin Comes Home",
+      "traduccion": "Rin vuelve a casa"
+    },
+    {
+      "linea": 271,
+      "columna": "string",
+      "id": "32028",
+      "original": "Rin's Guidance",
+      "traduccion": "La orientación de Rin"
+    },
+    {
+      "linea": 272,
+      "columna": "string",
+      "id": "32029",
+      "original": "Nighttime Holy Grail War 5",
+      "traduccion": "Holy Grail War nocturna 5"
+    },
+    {
+      "linea": 273,
+      "columna": "string",
+      "id": "32030",
+      "original": "Training Camp 1",
+      "traduccion": "Campamento de entrenamiento 1"
+    },
+    {
+      "linea": 274,
+      "columna": "string",
+      "id": "32031",
+      "original": "Training Camp 2",
+      "traduccion": "Campamento de entrenamiento 2"
+    },
+    {
+      "linea": 275,
+      "columna": "string",
+      "id": "32032",
+      "original": "Training Camp 3",
+      "traduccion": "Campamento de entrenamiento 3"
+    },
+    {
+      "linea": 276,
+      "columna": "string",
+      "id": "32033",
+      "original": "One Night at Kageyama",
+      "traduccion": "Una noche en Kageyama"
+    },
+    {
+      "linea": 279,
+      "columna": "string",
+      "id": "32036",
+      "original": "Fairy Tale",
+      "traduccion": "Cuento de hadas"
+    },
+    {
+      "linea": 280,
+      "columna": "string",
+      "id": "32037",
+      "original": "Guardian (Ryudou)",
+      "traduccion": "Guardián (Ryudou)"
+    },
+    {
+      "linea": 281,
+      "columna": "string",
+      "id": "32038",
+      "original": "Saber Date / School",
+      "traduccion": "Cita con Saber / Escuela"
+    },
+    {
+      "linea": 282,
+      "columna": "string",
+      "id": "32039",
+      "original": "Last Guardian",
+      "traduccion": "Último guardián"
+    },
+    {
+      "linea": 283,
+      "columna": "string",
+      "id": "32040",
+      "original": "Invisible Arm",
+      "traduccion": "Brazo invisible"
+    },
+    {
+      "linea": 284,
+      "columna": "string",
+      "id": "32041",
+      "original": "Nighttime Holy Grail War 6",
+      "traduccion": "Holy Grail War nocturna 6"
+    },
+    {
+      "linea": 286,
+      "columna": "string",
+      "id": "32043",
+      "original": "London Travel Tale",
+      "traduccion": "Historia del viaje a Londres"
+    },
+    {
+      "linea": 287,
+      "columna": "string",
+      "id": "32044",
+      "original": "Guardian (Swordsman)",
+      "traduccion": "Guardián (espadachín)"
+    },
+    {
+      "linea": 288,
+      "columna": "string",
+      "id": "32045",
+      "original": "Twin Mansion",
+      "traduccion": "Mansión gemela"
+    },
+    {
+      "linea": 289,
+      "columna": "string",
+      "id": "32046",
+      "original": "Murderer at the Twin Mansion",
+      "traduccion": "Asesino en la mansión gemela"
+    },
+    {
+      "linea": 290,
+      "columna": "string",
+      "id": "32047",
+      "original": "Lancer's Joint Struggle",
+      "traduccion": "Lancer lucha en equipo"
+    },
+    {
+      "linea": 291,
+      "columna": "string",
+      "id": "32048",
+      "original": "Cup of Heaven",
+      "traduccion": "Copa del Cielo"
+    },
+    {
+      "linea": 292,
+      "columna": "string",
+      "id": "32049",
+      "original": "Nighttime Holy Grail War 7",
+      "traduccion": "Holy Grail War nocturna 7"
+    },
+    {
+      "linea": 294,
+      "columna": "string",
+      "id": "32051",
+      "original": "Guardian (Mage)",
+      "traduccion": "Guardián (mago)"
+    },
+    {
+      "linea": 295,
+      "columna": "string",
+      "id": "32052",
+      "original": "Inverted Moon of Heaven",
+      "traduccion": "Luna invertida del cielo"
+    },
+    {
+      "linea": 297,
+      "columna": "string",
+      "id": "40004",
+      "original": "Fast forward",
+      "traduccion": "Avance rápido"
+    },
+    {
+      "linea": 298,
+      "columna": "string",
+      "id": "40005",
+      "original": "Fast rewind",
+      "traduccion": "Retroceso rápido"
+    },
+    {
+      "linea": 299,
+      "columna": "string",
+      "id": "40006",
+      "original": "Auto Mode x1",
+      "traduccion": "Modo automático ×1"
+    },
+    {
+      "linea": 300,
+      "columna": "string",
+      "id": "40007",
+      "original": "Auto Mode x1.3",
+      "traduccion": "Modo automático ×1,3"
+    },
+    {
+      "linea": 301,
+      "columna": "string",
+      "id": "40008",
+      "original": "Auto Mode x2",
+      "traduccion": "Modo automático ×2"
+    },
+    {
+      "linea": 302,
+      "columna": "string",
+      "id": "40009",
+      "original": "Stop",
+      "traduccion": "Detener"
+    },
+    {
+      "linea": 303,
+      "columna": "string",
+      "id": "40010",
+      "original": "Select",
+      "traduccion": "Seleccionar"
+    },
+    {
+      "linea": 305,
+      "columna": "string",
+      "id": "40012",
+      "original": "Go to the Emiya residence map",
+      "traduccion": "Ir al mapa de la casa de los Emiya"
+    },
+    {
+      "linea": 306,
+      "columna": "string",
+      "id": "40013",
+      "original": "Go to the Ryudou Temple map",
+      "traduccion": "Ir al mapa del templo Ryudou"
+    },
+    {
+      "linea": 307,
+      "columna": "string",
+      "id": "40014",
+      "original": "Go to the school map",
+      "traduccion": "Ir al mapa de la escuela"
+    },
+    {
+      "linea": 308,
+      "columna": "string",
+      "id": "40015",
+      "original": "Cross the bridge to move between Miyama and Shinto",
+      "traduccion": "Cruzar el puente para ir de Miyama a Shinto o viceversa"
+    },
+    {
+      "linea": 309,
+      "columna": "string",
+      "id": "40016",
+      "original": "Question [num]",
+      "traduccion": "Pregunta [num]"
+    },
+    {
+      "linea": 310,
+      "columna": "string",
+      "id": "42002",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 311,
+      "columna": "string",
+      "id": "42003",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 312,
+      "columna": "string",
+      "id": "42004",
+      "original": "Play Voice",
+      "traduccion": "Reproducir voz"
+    },
+    {
+      "linea": 313,
+      "columna": "string",
+      "id": "42005",
+      "original": "Move",
+      "traduccion": "Mover"
+    },
+    {
+      "linea": 314,
+      "columna": "string",
+      "id": "42007",
+      "original": "Play",
+      "traduccion": "Reproducir"
+    },
+    {
+      "linea": 315,
+      "columna": "string",
+      "id": "70001",
+      "original": "Continue",
+      "traduccion": "Continuar"
+    },
+    {
+      "linea": 316,
+      "columna": "string",
+      "id": "70004",
+      "original": "Gallery",
+      "traduccion": "Galería"
+    },
+    {
+      "linea": 317,
+      "columna": "string",
+      "id": "70005",
+      "original": "Config",
+      "traduccion": "Ajustes"
+    },
+    {
+      "linea": 318,
+      "columna": "string",
+      "id": "70007",
+      "original": "Start",
+      "traduccion": "Comenzar"
+    },
+    {
+      "linea": 321,
+      "columna": "string",
+      "id": "70010",
+      "original": "Press Any Key",
+      "traduccion": "Presiona cualquier tecla"
+    },
+    {
+      "linea": 322,
+      "columna": "string",
+      "id": "70011",
+      "original": "Exit",
+      "traduccion": "Salir"
+    },
+    {
+      "linea": 323,
+      "columna": "string",
+      "id": "71001",
+      "original": "This game is a work of fiction. Names and groups represented in this game are either the product of the author's imagination or used in a fictitious manner.\tAny resemblance to actual persons or groups, living or dead, is purely coincidental.\t\tThis game contains graphic scenes that may be disturbing for some players.\t\tThe recording and distribution of any images, audio, or video contained within this game without express permission from the rights holders is strictly prohibited.\tHowever, recording or streaming the game using your platform's dedicated recording function is allowed, with the exception of sequences in the game where such functions are restricted.\tOtherwise, please enjoy the game within the confines of the law.",
+      "traduccion": "Este juego es una obra de ficción. Los nombres y grupos que aparecen son producto de la imaginación de su autor o se usan de forma ficticia.\tCualquier parecido con personas, vivas o fallecidas, o con grupos reales es pura coincidencia.\t\tEste juego contiene escenas explícitas que pueden resultar perturbadoras para algunas personas.\t\tQueda estrictamente prohibido grabar y distribuir imágenes, audio o video de este juego sin el permiso expreso de los titulares de los derechos.\tSe permite grabar o transmitir el juego mediante la función de grabación de tu plataforma, salvo en las secuencias donde dicha función esté restringida.\tEn cualquier otro caso, disfruta del juego dentro de los límites de la ley."
+    },
+    {
+      "linea": 324,
+      "columna": "string",
+      "id": "72001",
+      "original": "Entrance",
+      "traduccion": "Entrada"
+    },
+    {
+      "linea": 325,
+      "columna": "string",
+      "id": "72003",
+      "original": "Achieved",
+      "traduccion": "Avance"
+    },
+    {
+      "linea": 327,
+      "columna": "string",
+      "id": "72005",
+      "original": "START",
+      "traduccion": "COMENZAR"
+    },
+    {
+      "linea": 328,
+      "columna": "string",
+      "id": "72006",
+      "original": "DELETE",
+      "traduccion": "BORRAR"
+    },
+    {
+      "linea": 329,
+      "columna": "string",
+      "id": "72007",
+      "original": "COPY",
+      "traduccion": "COPIAR"
+    },
+    {
+      "linea": 330,
+      "columna": "string",
+      "id": "72008",
+      "original": "PLAY TIME",
+      "traduccion": "TIEMPO DE JUEGO"
+    },
+    {
+      "linea": 331,
+      "columna": "string",
+      "id": "72014",
+      "original": "1ST DAY",
+      "traduccion": "DÍA 1"
+    },
+    {
+      "linea": 332,
+      "columna": "string",
+      "id": "72015",
+      "original": "2ND DAY",
+      "traduccion": "DÍA 2"
+    },
+    {
+      "linea": 333,
+      "columna": "string",
+      "id": "72016",
+      "original": "3RD DAY",
+      "traduccion": "DÍA 3"
+    },
+    {
+      "linea": 334,
+      "columna": "string",
+      "id": "72017",
+      "original": "4TH DAY",
+      "traduccion": "DÍA 4"
+    },
+    {
+      "linea": 335,
+      "columna": "string",
+      "id": "72018",
+      "original": "Morning",
+      "traduccion": "Mañana"
+    },
+    {
+      "linea": 336,
+      "columna": "string",
+      "id": "72019",
+      "original": "Afternoon",
+      "traduccion": "Tarde"
+    },
+    {
+      "linea": 337,
+      "columna": "string",
+      "id": "72020",
+      "original": "After school",
+      "traduccion": "Después de clases"
+    },
+    {
+      "linea": 338,
+      "columna": "string",
+      "id": "72021",
+      "original": "Night",
+      "traduccion": "Noche"
+    },
+    {
+      "linea": 339,
+      "columna": "string",
+      "id": "72022",
+      "original": "Hour(s)",
+      "traduccion": "Hora(s)"
+    },
+    {
+      "linea": 340,
+      "columna": "string",
+      "id": "72023",
+      "original": "Minute(s)",
+      "traduccion": "Minuto(s)"
+    }
+  ]
+}

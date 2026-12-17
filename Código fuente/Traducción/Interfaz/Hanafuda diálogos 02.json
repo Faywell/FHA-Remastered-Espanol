@@ -1,0 +1,497 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4901,
+      "columna": "string",
+      "id": "324415",
+      "original": "なにがいけなかったのかなぁ……？",
+      "traduccion": "¿Qué habré hecho mal...?"
+    },
+    {
+      "linea": 4902,
+      "columna": "string",
+      "id": "324416",
+      "original": "え、そんなのアリ！？",
+      "traduccion": "¡¿Eh?! ¿Eso se puede hacer?"
+    },
+    {
+      "linea": 4903,
+      "columna": "string",
+      "id": "324417",
+      "original": "うひゃあっ、なになに！？",
+      "traduccion": "¡Ay! ¡¿Qué fue eso?!"
+    },
+    {
+      "linea": 4904,
+      "columna": "string",
+      "id": "324418",
+      "original": "わわっ……大丈夫、みんな！？",
+      "traduccion": "¡Ay...! ¡¿Están todos bien?!"
+    },
+    {
+      "linea": 4905,
+      "columna": "string",
+      "id": "324419",
+      "original": "ここが勝負どころ！",
+      "traduccion": "¡Aquí se decide la partida!"
+    },
+    {
+      "linea": 4906,
+      "columna": "string",
+      "id": "324420",
+      "original": "とっておき……行くよー！！",
+      "traduccion": "¡Ahí va mi mejor jugada!"
+    },
+    {
+      "linea": 4907,
+      "columna": "string",
+      "id": "324421",
+      "original": "ん？　考え中かな？",
+      "traduccion": "¿Mmm? ¿Estará pensando?"
+    },
+    {
+      "linea": 4908,
+      "columna": "string",
+      "id": "324422",
+      "original": "んー……、眠くなってきちゃった……",
+      "traduccion": "Mmm... Ya me está dando sueño..."
+    },
+    {
+      "linea": 4909,
+      "columna": "string",
+      "id": "324423",
+      "original": "なにをそんなに悩んでるんだろう……？",
+      "traduccion": "¿Qué le estará dando tantas vueltas...?"
+    },
+    {
+      "linea": 4910,
+      "columna": "string",
+      "id": "324424",
+      "original": "こうなったら……いくしかないよね！",
+      "traduccion": "Si estamos así... ¡hay que lanzarse!"
+    },
+    {
+      "linea": 4911,
+      "columna": "string",
+      "id": "324425",
+      "original": "わわわ……クロって実はギャンブル好き！？",
+      "traduccion": "Ay, ay... ¡¿A Kuro le gustan las apuestas?!"
+    },
+    {
+      "linea": 4912,
+      "columna": "string",
+      "id": "324426",
+      "original": "野良犬の意地を見せてやる……！",
+      "traduccion": "¡Te mostraré el orgullo de un perro callejero...!"
+    },
+    {
+      "linea": 4913,
+      "columna": "string",
+      "id": "324427",
+      "original": "やるぞ、奪いつくせバーサーカー！",
+      "traduccion": "¡Vamos, arrasa con todo, Berserker!"
+    },
+    {
+      "linea": 4914,
+      "columna": "string",
+      "id": "324428",
+      "original": "桜ちゃんは何であがりたい？",
+      "traduccion": "Sakura-chan, ¿con qué combinación quieres cerrar?"
+    },
+    {
+      "linea": 4915,
+      "columna": "string",
+      "id": "324429",
+      "original": "桜ちゃんが退屈している！？　やれ、バーサーカー！",
+      "traduccion": "¡¿Sakura-chan se aburre?! ¡Haz algo, Berserker!"
+    },
+    {
+      "linea": 4916,
+      "columna": "string",
+      "id": "324430",
+      "original": "ふ。もらったな、この勝負",
+      "traduccion": "Je. Esta partida es mía."
+    },
+    {
+      "linea": 4917,
+      "columna": "string",
+      "id": "324431",
+      "original": "よし、どうだ！　見ていてくれたかい、葵さん！",
+      "traduccion": "¡Bien, qué tal eso! ¿Me estabas mirando, Aoi-san?"
+    },
+    {
+      "linea": 4918,
+      "columna": "string",
+      "id": "324432",
+      "original": "……さ、さっさとあがっちゃおうかな……",
+      "traduccion": "...Q-quizá deba cerrar cuanto antes..."
+    },
+    {
+      "linea": 4919,
+      "columna": "string",
+      "id": "324433",
+      "original": "よーし、おじさん纏めちゃうぞー",
+      "traduccion": "Muy bien, el tío va a juntar estas cartas."
+    },
+    {
+      "linea": 4920,
+      "columna": "string",
+      "id": "324434",
+      "original": "はは、ついてるな",
+      "traduccion": "Ja, ja, qué suerte."
+    },
+    {
+      "linea": 4921,
+      "columna": "string",
+      "id": "324435",
+      "original": "よし、風は吹いてるな",
+      "traduccion": "Bien, el viento sopla a mi favor."
+    },
+    {
+      "linea": 4922,
+      "columna": "string",
+      "id": "324436",
+      "original": "俺の運を甘く見たな？",
+      "traduccion": "Subestimaste mi suerte, ¿eh?"
+    },
+    {
+      "linea": 4923,
+      "columna": "string",
+      "id": "324437",
+      "original": "よっしゃあ、ツモ！",
+      "traduccion": "¡Sí, Tsumo!"
+    },
+    {
+      "linea": 4924,
+      "columna": "string",
+      "id": "324438",
+      "original": "ごはっ……！",
+      "traduccion": "¡Gua, ah...!"
+    },
+    {
+      "linea": 4925,
+      "columna": "string",
+      "id": "324439",
+      "original": "ふ、いいんだ……なれっこさ……",
+      "traduccion": "Je, está bien... Ya estoy acostumbrado..."
+    },
+    {
+      "linea": 4926,
+      "columna": "string",
+      "id": "324440",
+      "original": "葵さんはどうしてるのかなぁ……",
+      "traduccion": "¿Cómo estará Aoi-san...?"
+    },
+    {
+      "linea": 4927,
+      "columna": "string",
+      "id": "324441",
+      "original": "凛ちゃんはどうしてるかなぁ……",
+      "traduccion": "¿Cómo estará Rin-chan...?"
+    },
+    {
+      "linea": 4928,
+      "columna": "string",
+      "id": "324442",
+      "original": "これも時臣の仕業だ……！",
+      "traduccion": "¡Esto también es obra de Tokiomi...!"
+    },
+    {
+      "linea": 4929,
+      "columna": "string",
+      "id": "324443",
+      "original": "へこむなあ……",
+      "traduccion": "Qué deprimente..."
+    },
+    {
+      "linea": 4930,
+      "columna": "string",
+      "id": "324444",
+      "original": "よし、生き延びた！",
+      "traduccion": "¡Bien, sobreviví!"
+    },
+    {
+      "linea": 4931,
+      "columna": "string",
+      "id": "324445",
+      "original": "ハッ、たいした事はないな！",
+      "traduccion": "¡Ja! ¡No fue para tanto!"
+    },
+    {
+      "linea": 4932,
+      "columna": "string",
+      "id": "324446",
+      "original": "ま、まあいいだろう",
+      "traduccion": "B-bueno, supongo que está bien."
+    },
+    {
+      "linea": 4933,
+      "columna": "string",
+      "id": "324447",
+      "original": "え？おわり？ほんと？",
+      "traduccion": "¿Eh? ¿Se acabó? ¿En serio?"
+    },
+    {
+      "linea": 4934,
+      "columna": "string",
+      "id": "324448",
+      "original": "ははは！　見たか時臣！",
+      "traduccion": "¡Ja, ja, ja! ¡¿Viste eso, Tokiomi?!"
+    },
+    {
+      "linea": 4935,
+      "columna": "string",
+      "id": "324449",
+      "original": "嬉しいけど、嬉しくないなそれ！？",
+      "traduccion": "¡Se supone que debería alegrarme!"
+    },
+    {
+      "linea": 4936,
+      "columna": "string",
+      "id": "324450",
+      "original": "これがキー札とみた！",
+      "traduccion": "¡Apuesto a que esta es la carta decisiva!"
+    },
+    {
+      "linea": 4937,
+      "columna": "string",
+      "id": "324451",
+      "original": "おまえには渡さない！",
+      "traduccion": "¡No te la voy a dar!"
+    },
+    {
+      "linea": 4938,
+      "columna": "string",
+      "id": "324452",
+      "original": "桜ちゃん、これ欲しいだろ？",
+      "traduccion": "Sakura-chan, ¿quieres esta, verdad?"
+    },
+    {
+      "linea": 4939,
+      "columna": "string",
+      "id": "324453",
+      "original": "俺が目を付けていたのに！",
+      "traduccion": "¡Yo le había echado el ojo!"
+    },
+    {
+      "linea": 4940,
+      "columna": "string",
+      "id": "324454",
+      "original": "ああ、ちょっと待って……！",
+      "traduccion": "¡Ah, espera un segundo...!"
+    },
+    {
+      "linea": 4941,
+      "columna": "string",
+      "id": "324455",
+      "original": "俺の札を盗んだな！？",
+      "traduccion": "¡¿Me robaste mi carta?!"
+    },
+    {
+      "linea": 4942,
+      "columna": "string",
+      "id": "324456",
+      "original": "おまわりさーん！　ドロボウがいまーす！",
+      "traduccion": "¡Policía! ¡Hay un ladrón!"
+    },
+    {
+      "linea": 4943,
+      "columna": "string",
+      "id": "324457",
+      "original": "くそ、また裏目か！",
+      "traduccion": "¡Maldición, otra vez me salió al revés!"
+    },
+    {
+      "linea": 4944,
+      "columna": "string",
+      "id": "324458",
+      "original": "今に見てろよ……時臣ィ！",
+      "traduccion": "Ya verás... ¡Tokiooomi!"
+    },
+    {
+      "linea": 4945,
+      "columna": "string",
+      "id": "324459",
+      "original": "いけ、バーサーカー！",
+      "traduccion": "¡Vamos, Berserker!"
+    },
+    {
+      "linea": 4946,
+      "columna": "string",
+      "id": "324460",
+      "original": "チャンスだ、取るぞ桜ちゃん！",
+      "traduccion": "¡Es nuestra oportunidad, Sakura-chan! ¡Tomémosla!"
+    },
+    {
+      "linea": 4947,
+      "columna": "string",
+      "id": "324461",
+      "original": "そんな……お手軽役が……！",
+      "traduccion": "No puede ser... ¡Con una combinación tan fácil...!"
+    },
+    {
+      "linea": 4948,
+      "columna": "string",
+      "id": "324462",
+      "original": "ようやく吐き出したな！",
+      "traduccion": "¡Por fin la soltaste!"
+    },
+    {
+      "linea": 4949,
+      "columna": "string",
+      "id": "324463",
+      "original": "見たか、これが俺のちかぐぼはあぁ……！",
+      "traduccion": "¡¿Viste?! ¡Este es mi pode... guaaj...!"
+    },
+    {
+      "linea": 4950,
+      "columna": "string",
+      "id": "324464",
+      "original": "はぁ……はぁ……今回も、なんとかなったか……",
+      "traduccion": "Ah... Ah... Parece que salimos de esta también..."
+    },
+    {
+      "linea": 4951,
+      "columna": "string",
+      "id": "324465",
+      "original": "ああ、大丈夫だよ。ありがとう、桜ちゃん",
+      "traduccion": "Sí, estoy bien. Gracias, Sakura-chan."
+    },
+    {
+      "linea": 4952,
+      "columna": "string",
+      "id": "324466",
+      "original": "ぐぼあ……！",
+      "traduccion": "¡Gua, ah...!"
+    },
+    {
+      "linea": 4953,
+      "columna": "string",
+      "id": "324467",
+      "original": "くそ、こんな事で……ぐふっ！",
+      "traduccion": "Maldición, por una cosa así... ¡Ugh!"
+    },
+    {
+      "linea": 4954,
+      "columna": "string",
+      "id": "324468",
+      "original": "……いや、俺もう、ダメ……",
+      "traduccion": "...No, ya no... puedo más..."
+    },
+    {
+      "linea": 4955,
+      "columna": "string",
+      "id": "324469",
+      "original": "他人のものをとるなっ！",
+      "traduccion": "¡No tomes lo que no es tuyo!"
+    },
+    {
+      "linea": 4956,
+      "columna": "string",
+      "id": "324470",
+      "original": "やば、なにあれ！？　格好よくないか！？",
+      "traduccion": "¡Rayos! ¡¿Y eso?! ¡¿A que se ve genial?!"
+    },
+    {
+      "linea": 4957,
+      "columna": "string",
+      "id": "324471",
+      "original": "俺はまだいける！　ゴホッゴホッ",
+      "traduccion": "¡Todavía puedo seguir! Cof, cof."
+    },
+    {
+      "linea": 4958,
+      "columna": "string",
+      "id": "324472",
+      "original": "俺のゴミば……魔術を食らえ！",
+      "traduccion": "¡Prueba mi hechice... mi hechicería!"
+    },
+    {
+      "linea": 4959,
+      "columna": "string",
+      "id": "324473",
+      "original": "……早くしてくれないか。こっちは病弱なんだ……",
+      "traduccion": "...¿Te importaría darte prisa? Soy de salud delicada..."
+    },
+    {
+      "linea": 4960,
+      "columna": "string",
+      "id": "324474",
+      "original": "葵さん、今ごろなにしてるかな……ふふふ",
+      "traduccion": "¿Qué estará haciendo Aoi-san a estas horas...? Je, je, je."
+    },
+    {
+      "linea": 4961,
+      "columna": "string",
+      "id": "324475",
+      "original": "メディアミックス……なんて甘い響き……",
+      "traduccion": "Media mix... Qué dulce suena eso..."
+    },
+    {
+      "linea": 4962,
+      "columna": "string",
+      "id": "324476",
+      "original": "よし、ラノベとか書いてみよっかな☆",
+      "traduccion": "Bien, quizá escriba una novela ligera☆"
+    },
+    {
+      "linea": 4963,
+      "columna": "string",
+      "id": "324477",
+      "original": "………ふふふ……葵さん……凛ちゃん……桜ちゃん……",
+      "traduccion": "...Je, je, je... Aoi-san... Rin-chan... Sakura-chan..."
+    },
+    {
+      "linea": 4964,
+      "columna": "string",
+      "id": "324478",
+      "original": "ああ。君を守るためだ、俺は負けない！",
+      "traduccion": "Sí. Lo hago para protegerte. ¡No perderé!"
+    },
+    {
+      "linea": 4965,
+      "columna": "string",
+      "id": "324479",
+      "original": "耐えろバーサーカー、押し返すぞ！",
+      "traduccion": "¡Resiste, Berserker! ¡Vamos a contraatacar!"
+    },
+    {
+      "linea": 4966,
+      "columna": "string",
+      "id": "324480",
+      "original": "アーチボルト家９代目当主ケイネス・エルメロイが\tここに推参仕る！",
+      "traduccion": "¡Kayneth El-Melloi, noveno jefe de la casa Archibald,\tse presenta ante ustedes!"
+    },
+    {
+      "linea": 4967,
+      "columna": "string",
+      "id": "324481",
+      "original": "課外授業を始めよう。科目は恐怖と苦痛について",
+      "traduccion": "Empecemos la clase extracurricular. El tema es el miedo y el dolor."
+    },
+    {
+      "linea": 4968,
+      "columna": "string",
+      "id": "324482",
+      "original": "ロード・エルメロイの家臣として恥じぬ闘いを見せてもらおう",
+      "traduccion": "Demuéstrame que sabes luchar como corresponde a un servidor de Lord El-Melloi."
+    },
+    {
+      "linea": 4969,
+      "columna": "string",
+      "id": "324483",
+      "original": "如何なる勝負事でも私が一流であるとご覧にいれよう",
+      "traduccion": "Les demostraré que sobresalgo en cualquier clase de competencia."
+    },
+    {
+      "linea": 4970,
+      "columna": "string",
+      "id": "324484",
+      "original": "わ、私とソラウは、ふ、二人で一人のマスターなのだ",
+      "traduccion": "S-Sola-Ui y yo somos... d-dos personas y un solo Master."
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4775,
+      "columna": "string",
+      "id": "324289",
+      "original": "ところで、花札とは何か？",
+      "traduccion": "Por cierto, ¿qué es el Hanafuda?"
+    },
+    {
+      "linea": 4776,
+      "columna": "string",
+      "id": "324290",
+      "original": "うむ、任せよ！",
+      "traduccion": "¡Mmm, déjamelo a mí!"
+    },
+    {
+      "linea": 4777,
+      "columna": "string",
+      "id": "324291",
+      "original": "ロサ・イクトゥス！",
+      "traduccion": "¡Rosa Ictus!"
+    },
+    {
+      "linea": 4778,
+      "columna": "string",
+      "id": "324292",
+      "original": "よい調子だな、アーチャー！",
+      "traduccion": "¡Vamos bien, Archer!"
+    },
+    {
+      "linea": 4779,
+      "columna": "string",
+      "id": "324293",
+      "original": "多いな、まとめるがよい",
+      "traduccion": "Hay muchas. Júntalas."
+    },
+    {
+      "linea": 4780,
+      "columna": "string",
+      "id": "324294",
+      "original": "うむ、見取れてよいぞ",
+      "traduccion": "Mmm, puedes quedarte admirándome."
+    },
+    {
+      "linea": 4781,
+      "columna": "string",
+      "id": "324295",
+      "original": "気持ちいいな！",
+      "traduccion": "¡Qué gusto!"
+    },
+    {
+      "linea": 4782,
+      "columna": "string",
+      "id": "324296",
+      "original": "まだまだ取るぞっ！",
+      "traduccion": "¡Aún me llevaré más!"
+    },
+    {
+      "linea": 4783,
+      "columna": "string",
+      "id": "324297",
+      "original": "ほほう。慣れておるな、キャス狐",
+      "traduccion": "Vaya. Tienes práctica, Casko."
+    },
+    {
+      "linea": 4784,
+      "columna": "string",
+      "id": "324298",
+      "original": "なぜ取れぬのだっ！",
+      "traduccion": "¿¡Por qué no puedo tomarla!?"
+    },
+    {
+      "linea": 4785,
+      "columna": "string",
+      "id": "324299",
+      "original": "ええい、次こそは！",
+      "traduccion": "¡Bah! ¡La próxima sí!"
+    },
+    {
+      "linea": 4786,
+      "columna": "string",
+      "id": "324300",
+      "original": "余はつまらぬ！",
+      "traduccion": "¡Esto me aburre!"
+    },
+    {
+      "linea": 4787,
+      "columna": "string",
+      "id": "324301",
+      "original": "痛みわけだな",
+      "traduccion": "Hemos quedado en tablas."
+    },
+    {
+      "linea": 4788,
+      "columna": "string",
+      "id": "324302",
+      "original": "次を見ているがよい！",
+      "traduccion": "¡Ya verás en la próxima!"
+    },
+    {
+      "linea": 4789,
+      "columna": "string",
+      "id": "324303",
+      "original": "よい勝負だった",
+      "traduccion": "Fue una buena partida."
+    },
+    {
+      "linea": 4790,
+      "columna": "string",
+      "id": "324304",
+      "original": "あまりにも悲しいではないか……",
+      "traduccion": "Esto es demasiado triste..."
+    },
+    {
+      "linea": 4791,
+      "columna": "string",
+      "id": "324305",
+      "original": "でかした、見事だ！",
+      "traduccion": "¡Bien hecho! ¡Magnífico!"
+    },
+    {
+      "linea": 4792,
+      "columna": "string",
+      "id": "324306",
+      "original": "それは逃さぬ！",
+      "traduccion": "¡Esa no se me escapa!"
+    },
+    {
+      "linea": 4793,
+      "columna": "string",
+      "id": "324307",
+      "original": "これはよい札だ！",
+      "traduccion": "¡Es una buena carta!"
+    },
+    {
+      "linea": 4794,
+      "columna": "string",
+      "id": "324308",
+      "original": "あわわ、それはダメだ！",
+      "traduccion": "¡Ah, ah, con esa no!"
+    },
+    {
+      "linea": 4795,
+      "columna": "string",
+      "id": "324309",
+      "original": "余が狙っておったのに……",
+      "traduccion": "Pero si iba por esa..."
+    },
+    {
+      "linea": 4796,
+      "columna": "string",
+      "id": "324310",
+      "original": "人の持ち物を……",
+      "traduccion": "Lo que me pertenece..."
+    },
+    {
+      "linea": 4797,
+      "columna": "string",
+      "id": "324311",
+      "original": "痴れ者めっ！",
+      "traduccion": "¡Necio!"
+    },
+    {
+      "linea": 4798,
+      "columna": "string",
+      "id": "324312",
+      "original": "ふん、まったく悔しくない",
+      "traduccion": "Bah. No me molesta en lo más mínimo."
+    },
+    {
+      "linea": 4799,
+      "columna": "string",
+      "id": "324313",
+      "original": "後で取り返すからなっ！",
+      "traduccion": "¡Te la voy a recuperar después!"
+    },
+    {
+      "linea": 4800,
+      "columna": "string",
+      "id": "324314",
+      "original": "それを待っていた！",
+      "traduccion": "¡Eso estaba esperando!"
+    },
+    {
+      "linea": 4801,
+      "columna": "string",
+      "id": "324315",
+      "original": "あれだ、押さえよアチャ男！",
+      "traduccion": "¡Esa, no dejes que se escape, Archer!"
+    },
+    {
+      "linea": 4802,
+      "columna": "string",
+      "id": "324316",
+      "original": "うむ、[す  い ]垂[ ぜ  ん]涎の切り札よな！",
+      "traduccion": "¡Mmm, [す  い ]es una carta [ ぜ  ん]que hace agua la boca!"
+    },
+    {
+      "linea": 4803,
+      "columna": "string",
+      "id": "324317",
+      "original": "余の酒が流れたのか！？",
+      "traduccion": "¿¡Mi sake se perdió al anularse la ronda!?"
+    },
+    {
+      "linea": 4804,
+      "columna": "string",
+      "id": "324318",
+      "original": "貴様が持っていたのか",
+      "traduccion": "Conque tú la tenías."
+    },
+    {
+      "linea": 4805,
+      "columna": "string",
+      "id": "324319",
+      "original": "余の勝ちだな！",
+      "traduccion": "¡La victoria es mía!"
+    },
+    {
+      "linea": 4806,
+      "columna": "string",
+      "id": "324320",
+      "original": "うむ、よい働きだアーチャー！",
+      "traduccion": "¡Mmm, buen trabajo, Archer!"
+    },
+    {
+      "linea": 4807,
+      "columna": "string",
+      "id": "324321",
+      "original": "あんまりではないか……",
+      "traduccion": "Esto sí es demasiado..."
+    },
+    {
+      "linea": 4808,
+      "columna": "string",
+      "id": "324322",
+      "original": "盾になれ、キャス狐！",
+      "traduccion": "¡Haz de escudo, Casko!"
+    },
+    {
+      "linea": 4809,
+      "columna": "string",
+      "id": "324323",
+      "original": "余はまだ本気ではないからなっ！",
+      "traduccion": "¡Todavía no estoy jugando en serio!"
+    },
+    {
+      "linea": 4810,
+      "columna": "string",
+      "id": "324324",
+      "original": "まことか！？",
+      "traduccion": "¿¡En serio!?"
+    },
+    {
+      "linea": 4811,
+      "columna": "string",
+      "id": "324325",
+      "original": "来るがいい、受けてみせよう",
+      "traduccion": "Adelante. Verás que puedo soportarlo."
+    },
+    {
+      "linea": 4812,
+      "columna": "string",
+      "id": "324326",
+      "original": "こいこいだっ！　まだまだ盛るぞっ！",
+      "traduccion": "¡Koi-Koi! ¡Sigamos subiendo la apuesta!"
+    },
+    {
+      "linea": 4813,
+      "columna": "string",
+      "id": "324327",
+      "original": "万雷の喝采を聞け！　至高の芸術をここに！",
+      "traduccion": "¡Escuchen los aplausos atronadores! ¡Aquí está el arte supremo!"
+    },
+    {
+      "linea": 4814,
+      "columna": "string",
+      "id": "324328",
+      "original": "……余は待たされるのは好かぬ",
+      "traduccion": "...No me gusta que me hagan esperar."
+    },
+    {
+      "linea": 4815,
+      "columna": "string",
+      "id": "324329",
+      "original": "急ぐがよい、無礼である！",
+      "traduccion": "¡Date prisa, qué insolencia!"
+    },
+    {
+      "linea": 4816,
+      "columna": "string",
+      "id": "324330",
+      "original": "もしや、眠っておるのか？",
+      "traduccion": "¿No te habrás dormido?"
+    },
+    {
+      "linea": 4817,
+      "columna": "string",
+      "id": "324331",
+      "original": "退屈だ。芸をせよ、キャス狐",
+      "traduccion": "Me aburro. Haz algún número, Casko."
+    },
+    {
+      "linea": 4818,
+      "columna": "string",
+      "id": "324332",
+      "original": "うむ！　華々しいのは大好きだ！",
+      "traduccion": "¡Sí! ¡Me encanta lo fastuoso!"
+    },
+    {
+      "linea": 4819,
+      "columna": "string",
+      "id": "324333",
+      "original": "余は楽しい！",
+      "traduccion": "¡Me estoy divirtiendo!"
+    },
+    {
+      "linea": 4820,
+      "columna": "string",
+      "id": "324334",
+      "original": "さあ、我を興じさせてみよ雑種。褒美に死を賜わそう",
+      "traduccion": "Vamos, diviérteme, mestizo. Como recompensa te concederé la muerte."
+    },
+    {
+      "linea": 4821,
+      "columna": "string",
+      "id": "324335",
+      "original": "さて戯れるか。我を退屈させるなよ時臣",
+      "traduccion": "Bien, juguemos un poco. Procura no aburrirme, Tokiomi."
+    },
+    {
+      "linea": 4822,
+      "columna": "string",
+      "id": "324336",
+      "original": "どうした綺礼よ。退屈ならせめて此奴らの悲嘆に興じてみよ",
+      "traduccion": "¿Qué pasa, Kirei? Si te aburres, al menos deléitate con la desesperación de estos."
+    },
+    {
+      "linea": 4823,
+      "columna": "string",
+      "id": "324337",
+      "original": "瑣事は気にするな時臣。今を愉しめば良いのだ",
+      "traduccion": "No te preocupes por pequeñeces, Tokiomi. Basta con disfrutar del momento."
+    },
+    {
+      "linea": 4824,
+      "columna": "string",
+      "id": "324338",
+      "original": "うむ",
+      "traduccion": "Mmm."
+    },
+    {
+      "linea": 4825,
+      "columna": "string",
+      "id": "324339",
+      "original": "良かろう",
+      "traduccion": "Muy bien."
+    },
+    {
+      "linea": 4826,
+      "columna": "string",
+      "id": "324340",
+      "original": "見苦しいぞ。まとめておけ",
+      "traduccion": "Qué feo se ve. Agrúpalas."
+    },
+    {
+      "linea": 4827,
+      "columna": "string",
+      "id": "324341",
+      "original": "我のものだ",
+      "traduccion": "Es mío."
+    },
+    {
+      "linea": 4828,
+      "columna": "string",
+      "id": "324342",
+      "original": "当然だな",
+      "traduccion": "Como era de esperar."
+    },
+    {
+      "linea": 4829,
+      "columna": "string",
+      "id": "324343",
+      "original": "譲るがいい",
+      "traduccion": "Más te vale cedérmela."
+    },
+    {
+      "linea": 4830,
+      "columna": "string",
+      "id": "324344",
+      "original": "図に乗るなよ",
+      "traduccion": "No te creas tanto."
+    },
+    {
+      "linea": 4831,
+      "columna": "string",
+      "id": "324345",
+      "original": "不愉快だ",
+      "traduccion": "Qué desagradable."
+    },
+    {
+      "linea": 4832,
+      "columna": "string",
+      "id": "324346",
+      "original": "ふん",
+      "traduccion": "Bah."
+    },
+    {
+      "linea": 4833,
+      "columna": "string",
+      "id": "324347",
+      "original": "退屈だぞ",
+      "traduccion": "Me aburres."
+    },
+    {
+      "linea": 4834,
+      "columna": "string",
+      "id": "324348",
+      "original": "さて、誰の首を刎ねるか……",
+      "traduccion": "Bien. ¿A quién decapito primero...?"
+    },
+    {
+      "linea": 4835,
+      "columna": "string",
+      "id": "324349",
+      "original": "ほほう？　続けるか",
+      "traduccion": "¿Vaya? ¿Vas a seguir?"
+    },
+    {
+      "linea": 4836,
+      "columna": "string",
+      "id": "324350",
+      "original": "フン、魅せるではないか",
+      "traduccion": "Bah, sí que sabes lucirte."
+    },
+    {
+      "linea": 4837,
+      "columna": "string",
+      "id": "324351",
+      "original": "我は勝利を惜しまぬ",
+      "traduccion": "No escatimo victorias."
+    },
+    {
+      "linea": 4838,
+      "columna": "string",
+      "id": "324352",
+      "original": "勝ちすぎるのも退屈なのだがな",
+      "traduccion": "Aunque ganar demasiado también aburre."
+    },
+    {
+      "linea": 4839,
+      "columna": "string",
+      "id": "324353",
+      "original": "うむ、献上せよ",
+      "traduccion": "Mmm, ofréceselo a tu rey."
+    },
+    {
+      "linea": 4840,
+      "columna": "string",
+      "id": "324354",
+      "original": "貢ぐがいい",
+      "traduccion": "Entrégamelo como tributo."
+    }
+  ]
+}

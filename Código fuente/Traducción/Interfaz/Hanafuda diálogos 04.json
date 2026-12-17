@@ -1,0 +1,399 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5041,
+      "columna": "string",
+      "id": "324555",
+      "original": "そんなものに価値を見出すというのか？",
+      "traduccion": "¿Dices que le encuentras valor a eso?"
+    },
+    {
+      "linea": 5042,
+      "columna": "string",
+      "id": "324556",
+      "original": "どうせ、私には不要なもの……",
+      "traduccion": "De todos modos, no lo necesito..."
+    },
+    {
+      "linea": 5043,
+      "columna": "string",
+      "id": "324557",
+      "original": "それを、手放すというのか？",
+      "traduccion": "¿Vas a deshacerte de eso?"
+    },
+    {
+      "linea": 5044,
+      "columna": "string",
+      "id": "324558",
+      "original": "さっさと片付けたかったところだが……",
+      "traduccion": "Quería acabar cuanto antes, pero..."
+    },
+    {
+      "linea": 5045,
+      "columna": "string",
+      "id": "324559",
+      "original": "それがお前の愉悦だというのか？",
+      "traduccion": "¿Eso es lo que te da placer?"
+    },
+    {
+      "linea": 5046,
+      "columna": "string",
+      "id": "324560",
+      "original": "そろそろ諦めたらどうだ？",
+      "traduccion": "¿Por qué no te rindes de una vez?"
+    },
+    {
+      "linea": 5047,
+      "columna": "string",
+      "id": "324561",
+      "original": "戯れ言を抜かすな、アーチャー",
+      "traduccion": "No digas disparates, Archer."
+    },
+    {
+      "linea": 5048,
+      "columna": "string",
+      "id": "324562",
+      "original": "（ほう……そんなにも悔しいですか？　我が師よ）",
+      "traduccion": "(Vaya... ¿Tanto le molesta, maestro?)"
+    },
+    {
+      "linea": 5049,
+      "columna": "string",
+      "id": "324563",
+      "original": "やはり、このような愚行から得るところなど何もない",
+      "traduccion": "Como era de esperar, no se gana nada con semejante estupidez."
+    },
+    {
+      "linea": 5050,
+      "columna": "string",
+      "id": "324564",
+      "original": "衛宮切嗣……私が戦うべきは、ただ一人、あの男のみ",
+      "traduccion": "Kiritsugu Emiya... Es el único contra el que debo luchar."
+    },
+    {
+      "linea": 5051,
+      "columna": "string",
+      "id": "324565",
+      "original": "そこまでして欲するモノとは何だ？",
+      "traduccion": "¿Qué deseas tanto como para llegar a ese extremo?"
+    },
+    {
+      "linea": 5052,
+      "columna": "string",
+      "id": "324566",
+      "original": "拙いですね",
+      "traduccion": "Qué torpe."
+    },
+    {
+      "linea": 5053,
+      "columna": "string",
+      "id": "324567",
+      "original": "深追いは禁物なのだがな……",
+      "traduccion": "No conviene perseguirlo demasiado, pero..."
+    },
+    {
+      "linea": 5054,
+      "columna": "string",
+      "id": "324568",
+      "original": "形ばかりの虚ろな技だが……",
+      "traduccion": "Una técnica vacía que solo sirve para aparentar..."
+    },
+    {
+      "linea": 5055,
+      "columna": "string",
+      "id": "324569",
+      "original": "……",
+      "traduccion": "..."
+    },
+    {
+      "linea": 5056,
+      "columna": "string",
+      "id": "324570",
+      "original": "迷う者を咎める私ではない",
+      "traduccion": "Yo no reprendo a quienes dudan."
+    },
+    {
+      "linea": 5057,
+      "columna": "string",
+      "id": "324571",
+      "original": "答えなど、求めるだけ虚しいぞ",
+      "traduccion": "Buscar una respuesta solo te deja más vacío."
+    },
+    {
+      "linea": 5058,
+      "columna": "string",
+      "id": "324572",
+      "original": "無駄な足掻きと笑うかね？",
+      "traduccion": "¿Te ríes porque me resisto en vano?"
+    },
+    {
+      "linea": 5059,
+      "columna": "string",
+      "id": "324573",
+      "original": "さてお手並み拝見だ。可愛い騎士王さん",
+      "traduccion": "Veamos de qué eres capaz, mi linda Rey de los Caballeros."
+    },
+    {
+      "linea": 5060,
+      "columna": "string",
+      "id": "324574",
+      "original": "いいぞアイリ。そのまま相手を引きつけてくれ……",
+      "traduccion": "Bien, Iri. Sigue entreteniendo al rival..."
+    },
+    {
+      "linea": 5061,
+      "columna": "string",
+      "id": "324575",
+      "original": "計画通り……",
+      "traduccion": "Según lo planeado..."
+    },
+    {
+      "linea": 5062,
+      "columna": "string",
+      "id": "324576",
+      "original": "クリア……",
+      "traduccion": "Zona despejada..."
+    },
+    {
+      "linea": 5063,
+      "columna": "string",
+      "id": "324577",
+      "original": "リロード",
+      "traduccion": "Recargando."
+    },
+    {
+      "linea": 5064,
+      "columna": "string",
+      "id": "324578",
+      "original": "もらった",
+      "traduccion": "Te tengo."
+    },
+    {
+      "linea": 5065,
+      "columna": "string",
+      "id": "324579",
+      "original": "ヒット",
+      "traduccion": "Impacto."
+    },
+    {
+      "linea": 5066,
+      "columna": "string",
+      "id": "324580",
+      "original": "よし",
+      "traduccion": "Bien."
+    },
+    {
+      "linea": 5067,
+      "columna": "string",
+      "id": "324581",
+      "original": "ちっ……",
+      "traduccion": "Tsk..."
+    },
+    {
+      "linea": 5068,
+      "columna": "string",
+      "id": "324582",
+      "original": "そうきたか",
+      "traduccion": "Así que vas por ahí."
+    },
+    {
+      "linea": 5069,
+      "columna": "string",
+      "id": "324583",
+      "original": "持久戦か……",
+      "traduccion": "Esto será una guerra de desgaste..."
+    },
+    {
+      "linea": 5070,
+      "columna": "string",
+      "id": "324584",
+      "original": "根比べだな",
+      "traduccion": "Veamos quién aguanta más."
+    },
+    {
+      "linea": 5071,
+      "columna": "string",
+      "id": "324585",
+      "original": "決め手に欠けたか",
+      "traduccion": "Me faltó un golpe decisivo."
+    },
+    {
+      "linea": 5072,
+      "columna": "string",
+      "id": "324586",
+      "original": "何だと！？",
+      "traduccion": "¡¿Qué dijiste?!"
+    },
+    {
+      "linea": 5073,
+      "columna": "string",
+      "id": "324587",
+      "original": "ほう？",
+      "traduccion": "¿Ah, sí?"
+    },
+    {
+      "linea": 5074,
+      "columna": "string",
+      "id": "324588",
+      "original": "こんなこともあるのか",
+      "traduccion": "Así que esto también puede pasar."
+    },
+    {
+      "linea": 5075,
+      "columna": "string",
+      "id": "324589",
+      "original": "順調だな",
+      "traduccion": "Vamos bien."
+    },
+    {
+      "linea": 5076,
+      "columna": "string",
+      "id": "324590",
+      "original": "問題ない",
+      "traduccion": "No hay problema."
+    },
+    {
+      "linea": 5077,
+      "columna": "string",
+      "id": "324591",
+      "original": "しくじったか",
+      "traduccion": "¿Metí la pata?"
+    },
+    {
+      "linea": 5078,
+      "columna": "string",
+      "id": "324592",
+      "original": "戦略を見直すべきか？",
+      "traduccion": "¿Será mejor replantear la estrategia?"
+    },
+    {
+      "linea": 5079,
+      "columna": "string",
+      "id": "324593",
+      "original": "何を企んでいる？",
+      "traduccion": "¿Qué estás tramando?"
+    },
+    {
+      "linea": 5080,
+      "columna": "string",
+      "id": "324594",
+      "original": "こいつ、要注意だな",
+      "traduccion": "Tengo que vigilar a este."
+    },
+    {
+      "linea": 5081,
+      "columna": "string",
+      "id": "324595",
+      "original": "舞弥、援護を頼む",
+      "traduccion": "Maiya, necesito apoyo."
+    },
+    {
+      "linea": 5082,
+      "columna": "string",
+      "id": "324596",
+      "original": "予想済みだ",
+      "traduccion": "Ya lo había previsto."
+    },
+    {
+      "linea": 5083,
+      "columna": "string",
+      "id": "324597",
+      "original": "そうだろうと思ったよ",
+      "traduccion": "Me lo imaginaba."
+    },
+    {
+      "linea": 5084,
+      "columna": "string",
+      "id": "324598",
+      "original": "迂闊だったな",
+      "traduccion": "Qué descuido."
+    },
+    {
+      "linea": 5085,
+      "columna": "string",
+      "id": "324599",
+      "original": "みすみす見逃すとはな……",
+      "traduccion": "Dejar pasar la oportunidad así..."
+    },
+    {
+      "linea": 5086,
+      "columna": "string",
+      "id": "324600",
+      "original": "やられた……",
+      "traduccion": "Me atraparon..."
+    },
+    {
+      "linea": 5087,
+      "columna": "string",
+      "id": "324601",
+      "original": "よし、このまま追い詰める",
+      "traduccion": "Bien. Sigamos acorralándolo."
+    },
+    {
+      "linea": 5088,
+      "columna": "string",
+      "id": "324602",
+      "original": "もういいアイリ、ひとまず撤退だ",
+      "traduccion": "Es suficiente, Iri. Retirémonos por ahora."
+    },
+    {
+      "linea": 5089,
+      "columna": "string",
+      "id": "324603",
+      "original": "やれやれ、扱いにくいサーヴァントだ。\tこれでは作戦も糞もない",
+      "traduccion": "En fin, qué Servant tan difícil de manejar.\tAsí no hay plan que valga."
+    },
+    {
+      "linea": 5090,
+      "columna": "string",
+      "id": "324604",
+      "original": "まんまとしてやられたな……",
+      "traduccion": "Caí de lleno en la trampa..."
+    },
+    {
+      "linea": 5091,
+      "columna": "string",
+      "id": "324605",
+      "original": "先手を打たれたか！？",
+      "traduccion": "¡¿Se me adelantaron?!"
+    },
+    {
+      "linea": 5092,
+      "columna": "string",
+      "id": "324606",
+      "original": "まだだ……もっと引きつける",
+      "traduccion": "Aún no... Que se acerque un poco más."
+    },
+    {
+      "linea": 5093,
+      "columna": "string",
+      "id": "324607",
+      "original": "ああ、ここで仕留める！",
+      "traduccion": "Sí, ¡aquí lo remato!"
+    },
+    {
+      "linea": 5094,
+      "columna": "string",
+      "id": "324608",
+      "original": "待つのには慣れている",
+      "traduccion": "Estoy acostumbrado a esperar."
+    },
+    {
+      "linea": 5095,
+      "columna": "string",
+      "id": "324609",
+      "original": "次に動いたときが、最後だ",
+      "traduccion": "El próximo movimiento será el último."
+    },
+    {
+      "linea": 5096,
+      "columna": "string",
+      "id": "324610",
+      "original": "チャンスは一度限り……だが、これしかない！",
+      "traduccion": "Solo tendré una oportunidad... ¡pero no hay otra opción!"
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "af37505e5bb975c12b5d74041639d4156a892da0b0e9e31ed7b8e3faaa40dfc5",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6hi5du72j2me871mcailcke6v4.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "9646",
+      "original": "The gust of wind blows up the dry dust into the air.[lr]",
+      "traduccion": "Una ráfaga levanta el polvo seco.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "9647",
+      "original": "The morning practice must've finished, as there are not many people.[lr]",
+      "traduccion": "El entrenamiento de la mañana debe de haber terminado. Apenas queda gente.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "9648",
+      "original": "Just as I was about to turn back,[lr]",
+      "traduccion": "Justo cuando voy a dar media vuelta,[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "9649",
+      "original": "\"All right! Found the handyman!\"[cacheimage storage=蒔寺制服01c(中)][wvs][wm canskip=0][movefg textoff=0 opacity=255 time=200 pos=c accel=3 storage=蒔寺制服01c(中)][se storage=se089.wav][wm canskip=0][lr]",
+      "traduccion": "\"¡Bien! ¡Encontré al técnico!\"[cacheimage storage=蒔寺制服01c(中)][wvs][wm canskip=0][movefg textoff=0 opacity=255 time=200 pos=c accel=3 storage=蒔寺制服01c(中)][se storage=se089.wav][wm canskip=0][lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "9650",
+      "original": "...She comes running, talking in a rude manner.",
+      "traduccion": "...viene corriendo hacia mí con esos modales tan suyos."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "9651",
+      "original": "\"What, Makidera? Did you break equipment again while creating a new track event?\"[lr]",
+      "traduccion": "\"¿Qué pasa, Makidera? ¿Volviste a romper algo inventando una nueva prueba de atletismo?\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "9652",
+      "original": "\"Wrench head! You can repair something no matter how many times it breaks, but a lost life won't return a second time!\"",
+      "traduccion": "\"¡Cabeza de llave inglesa! Algo se puede reparar por muchas veces que se rompa. ¡Una vida perdida no se recupera!\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "9653",
+      "original": "\"...Putting that nickname aside.[lr]",
+      "traduccion": "\"...Dejando de lado el apodo.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "9654",
+      "original": "That's not for someone who only breaks things to say. Fixing them is a pain too... Hey wait, what are you pulling at?\"[lr]",
+      "traduccion": "No es algo que deba decir quien solo rompe cosas. Arreglarlas también cuesta... Oye, espera, ¿por qué me jalas?\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "9655",
+      "original": "\"Stop babbling! I don't want to have to ask for your help either, but this is no time to be bringing personal feelings into this!\"",
+      "traduccion": "\"¡Deja de hablar! A mí tampoco me gusta tener que pedirte ayuda, pero ahora no importan nuestras diferencias.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "9656",
+      "original": "\"Makidera. What kind of way of talking is that when you had me not only fix the track club equipment but even your own rice cooker?\"[lr]",
+      "traduccion": "\"Makidera. ¿Así me hablas después de pedirme que arreglara el equipo del club y hasta tu arrocera?\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "9657",
+      "original": "\"Rice scoop head![lr]",
+      "traduccion": "\"¡Cabeza de cuchara![lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "9658",
+      "original": "If you have time to delve into the past like that, then scoop the fleeting possibility called life!\"",
+      "traduccion": "Si tienes tiempo para remover el pasado, ¡aprovecha y rescata esa oportunidad fugaz que se llama vida!\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "9659",
+      "original": "\"...[lr]",
+      "traduccion": "\"...[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "9660",
+      "original": "Life? What are you talking about?\"[lr]",
+      "traduccion": "¿Una vida? ¿De qué hablas?\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "9661",
+      "original": "\"She might die!\"[lr]",
+      "traduccion": "\"¡Podría morir!\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "9662",
+      "original": "\"What!?\"[lr]",
+      "traduccion": "\"¡¿Qué?!\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "9663",
+      "original": "\"This is vexing, but you're the only one who can save her!\"",
+      "traduccion": "\"Me da rabia admitirlo, ¡pero solo tú puedes salvarla!\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "9664",
+      "original": "\"Whattt?\"[lr]",
+      "traduccion": "\"¿C-cómo?\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "9665",
+      "original": "I can't keep quiet if she's asking me to save a life.[lr]",
+      "traduccion": "Si me pide que salve una vida, no puedo quedarme callado.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "9666",
+      "original": "Kaede Makidera is formidable.[lr]",
+      "traduccion": "Kaede Makidera es temible.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "9667",
+      "original": "Did she sense the man that will eventually become the champion of justice with that sense of smell!?",
+      "traduccion": "¡¿Habrá olfateado al hombre que algún día será un héroe de la justicia?!"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "9668",
+      "original": "\"Okay, lead me there![lr]",
+      "traduccion": "\"¡Bien, guíame![lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "9669",
+      "original": "Even if it means that the neck of a Peeps marshmallow came off, or that your neck will fall off if I don't give you my English homework until tomorrow!\"[lr]",
+      "traduccion": "¡Aunque a un malvavisco Peeps se le haya caído la cabeza, o la que vaya a rodar sea la tuya si no te paso la tarea de inglés para mañana!\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "9670",
+      "original": "\"Fine, such business is a daily occurrence![lr]",
+      "traduccion": "\"¡Bueno, esas cosas pasan todos los días![lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "9671",
+      "original": "But, that'll be for another time!\"",
+      "traduccion": "¡Eso queda para después!\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "9672",
+      "original": "\"[move textoff=0 time=150 path=(292,152,255)(274,142,255)(255,152,255)(242,141,255)(226,155,255)(220,142,255) storage=由紀香制服01c(遠) accel=0]Agh...ugh...[cacheimage storage=由紀香制服01e(遠)][wvl][wm canskip=0][chgfg textoff=0 time=200 storage=由紀香制服01e(遠)][move textoff=0 time=150 path=(243,153,255)(260,141,255)(281,157,255)(299,144,255)(314,156,255)(331,142,255)(357,157,255)(373,142,255)(401,156,255)(419,141,255) storage=由紀香制服01e(遠) accel=0]ahh...[cacheimage storage=由紀香制服01d(遠)][wvl][wm canskip=0][chgfg textoff=0 time=200 storage=由紀香制服01d(遠)]oh,[wvl canskip=0 time=200][move textoff=0 time=100 path=(419,151,255)(430,141,255)(431,152,255) storage=由紀香制服01d(遠) accel=0] Maki!\"[lr]",
+      "traduccion": "\"[move textoff=0 time=150 path=(292,152,255)(274,142,255)(255,152,255)(242,141,255)(226,155,255)(220,142,255) storage=由紀香制服01c(遠) accel=0]Ah... uf...[cacheimage storage=由紀香制服01e(遠)][wvl][wm canskip=0][chgfg textoff=0 time=200 storage=由紀香制服01e(遠)][move textoff=0 time=150 path=(243,153,255)(260,141,255)(281,157,255)(299,144,255)(314,156,255)(331,142,255)(357,157,255)(373,142,255)(401,156,255)(419,141,255) storage=由紀香制服01e(遠) accel=0]aaah...[cacheimage storage=由紀香制服01d(遠)][wvl][wm canskip=0][chgfg textoff=0 time=200 storage=由紀香制服01d(遠)]ah,[wvl canskip=0 time=200][move textoff=0 time=100 path=(419,151,255)(430,141,255)(431,152,255) storage=由紀香制服01d(遠) accel=0] ¡Maki!\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "9673",
+      "original": "\"Wha[line len=3][wvl][shock vmax=10 time=400 count=-3]wait, it was true!?[lr]",
+      "traduccion": "\"Qué[line len=3][wvl][shock vmax=10 time=400 count=-3]espera, ¡¿era verdad?![lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "9674",
+      "original": "The one that was dying was Saegusa!?\"[lr]",
+      "traduccion": "¡¿La que se estaba muriendo era Saegusa?!\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "9675",
+      "original": "\"Oh, Emiya.\"[lr]",
+      "traduccion": "\"Ah, Emiya.\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "9676",
+      "original": "\"Shaking your body like that... Where does it hurt?\"[lr]",
+      "traduccion": "\"Con lo que estás temblando... ¿Dónde te duele?\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "9677",
+      "original": "\"Huh?\"",
+      "traduccion": "\"¿Eh?\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "9678",
+      "original": "\"No, not me. Look, up there...\"[lr]",
+      "traduccion": "\"No, yo no. Mira allá arriba...\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "9679",
+      "original": "When I look at what she's pointing at...[wait canskip=0 time=400][se storage=se670.wav][lr]",
+      "traduccion": "Cuando miro adonde señala...[wait canskip=0 time=400][se storage=se670.wav][lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "9680",
+      "original": "A calico kitten is snug and curled up in a tree.",
+      "traduccion": "Hay un gatito tricolor acurrucado en un árbol."
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "9681",
+      "original": "\"The one who noticed was Yukika... It seems like that kitten can't get down.\"[lr]",
+      "traduccion": "\"Yukika lo vio... Parece que el gatito no puede bajar.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "9682",
+      "original": "\"What a...cliché punchline.\"",
+      "traduccion": "\"Qué... desenlace tan predecible.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "9683",
+      "original": "\"Um, Emiya, can you save it?\"[lr]",
+      "traduccion": "\"Eh, Emiya, ¿puedes rescatarlo?\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "9684",
+      "original": "\"Of course, I'll try.\"[lr]",
+      "traduccion": "\"Claro, lo intentaré.\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "9685",
+      "original": "\"I'm counting on you. If it's you, you might be able to reach it.\"[lr]",
+      "traduccion": "\"Cuento contigo. Quizá tú sí puedas alcanzarlo.\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "9686",
+      "original": "\"Hm, it's you, Himuro.[lr]",
+      "traduccion": "\"Ah, eres tú, Himuro.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "9687",
+      "original": "Can't you save it if you jump? You're the ace of high jump, right?\"",
+      "traduccion": "¿No puedes salvarlo de un salto? Eres la estrella de salto de altura, ¿no?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "9688",
+      "original": "\"Kane isn't good with cats.\"[lr]",
+      "traduccion": "\"Kane no se lleva bien con los gatos.\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "9689",
+      "original": "\"Yeah, we should rub the kitten onto Kane and have fun once we save it!\"[lr]",
+      "traduccion": "\"Sí, cuando lo rescatemos se lo vamos a restregar a Kane, ¡ya verás qué divertido!\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "9690",
+      "original": "\"Makino-G... Once we get the kitten down, I shall hang you from the tree instead.\"[lr]",
+      "traduccion": "\"Makino-G... En cuanto bajemos al gatito, te colgaré a ti del árbol.\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "9691",
+      "original": "\"Geez, so scary...! The horror!\"",
+      "traduccion": "\"¡Caray, qué miedo...! ¡Qué horror!\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "9692",
+      "original": "We go right under the kitten and measure our distance.[lr]",
+      "traduccion": "Nos ponemos justo debajo del gatito y calculamos la distancia.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "9693",
+      "original": "I am definitely the tallest out of these members.[lr]",
+      "traduccion": "Sin duda, soy el más alto del grupo.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "9694",
+      "original": "But even then, I can't reach the branch even if I stand on my tiptoes.[lr]",
+      "traduccion": "Aun así, ni de puntillas alcanzo la rama.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "9695",
+      "original": "Even if I were to climb the tree, when the trunk is this thin, the branches would shake greatly and the kitten would be flung.[lr]",
+      "traduccion": "Y, si trepara al árbol, con un tronco tan delgado las ramas se agitarían tanto que el gatito saldría volando.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "9696",
+      "original": "Shake the trunk and drop the kitten... Even Makidera wouldn't do such a thing.",
+      "traduccion": "Sacudir el tronco y hacer caer al gatito... Ni Makidera haría algo así."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "9697",
+      "original": "\"Then, I'll kick the tree with all my might, so you and Yukicchi catch it when it falls.\"[lr]",
+      "traduccion": "\"Entonces le daré una patada al árbol con todas mis fuerzas y ustedes dos, Yukicchi y tú, lo atrapan cuando caiga.\"[lr]"
+    }
+  ]
+}

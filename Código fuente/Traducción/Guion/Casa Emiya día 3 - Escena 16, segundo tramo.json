@@ -1,0 +1,420 @@
+{
+  "sha256_origen": "134673e4d9bcd68c1664e593f109d7ecdb7c0c8fbd28e0fce158be68c2c11a97",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1vjsbaa79jadb3chc24qnee54t.epk",
+  "entradas": [
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "4197",
+      "original": "\"It was just a coincidence.\"",
+      "traduccion": "\"Fue pura casualidad.\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "4198",
+      "original": "\"Oh, looks like I'm out of time.\"[lr]",
+      "traduccion": "\"Ah, parece que se me acabó el tiempo.\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "4199",
+      "original": "Rider pulls back once Sakura shows up.[lr]",
+      "traduccion": "Rider retrocede en cuanto aparece Sakura.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "4200",
+      "original": "It's a very graceful movement.",
+      "traduccion": "Lo hace con mucha elegancia."
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "4201",
+      "original": "\"Don't act so disappointed, Rider. [cacheimage storage=美綴私服02c(中)][wvl][chgfg time=300 storage=美綴私服02c(中) textoff=0]You can see Mitsuzuri at the kyudo club whenever you want.\"",
+      "traduccion": "\"No pongas esa cara tan triste, Rider. [cacheimage storage=美綴私服02c(中)][wvl][chgfg time=300 storage=美綴私服02c(中) textoff=0]Puedes ver a Mitsuzuri en el club de kyudo cuando quieras.\""
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "4202",
+      "original": "\"That's right. I'm sure you'll become fast friends. So hang in there, Rider.\"[lr]",
+      "traduccion": "\"Eso es. Seguro que se hacen amigas enseguida. Así que no te desanimes, Rider.\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "4203",
+      "original": "\"True... Unfortunately, I still haven't completely moved on from past pains,[cacheimage storage=ライダー私服01a(中)][wvl canskip=false time=300][chgfg time=300 storage=ライダー私服01a(中) textoff=0] and I wouldn't want to rush things now, so I'll take my leave.[lr]",
+      "traduccion": "\"Es verdad... Por desgracia, aún no he superado del todo ciertos dolores del pasado[cacheimage storage=ライダー私服01a(中)][wvl canskip=false time=300][chgfg time=300 storage=ライダー私服01a(中) textoff=0] y prefiero no precipitarme, así que me retiro.[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "4204",
+      "original": "Take good care of Sakura, Ayako.\"[lr]",
+      "traduccion": "Cuida bien de Sakura, Ayako.\"[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "4205",
+      "original": "Rider leaves the entrance.",
+      "traduccion": "Rider se aleja de la entrada."
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "4206",
+      "original": "\"...Whew. I didn't think I'd run into her here. That threw me for a loop.\"[lr]",
+      "traduccion": "\"...Uf. No pensé que me la encontraría aquí. Me tomó por sorpresa.\"[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "4207",
+      "original": "\"Ah, sorry Senpai, but let me give you a belated welcome.\"[lr]",
+      "traduccion": "\"Ah, perdón, Senpai, pero déjame darte la bienvenida, aunque sea tarde.\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "4208",
+      "original": "\"Hey Mitsuzuri, what's up? Come on in.\"",
+      "traduccion": "\"Hola, Mitsuzuri. ¿Qué pasa? Entra.\""
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "4209",
+      "original": "\"Thanks, pardon the intrusion.\"[lr]",
+      "traduccion": "\"Gracias. Con permiso.\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "4210",
+      "original": "\"Ah, [cacheimage storage=桜私服04b(中)][wvl][movefg opacity=255 time=600 pos=l accel=-2 storage=桜私服04b(中) textoff=0]I'll make some tea.\"[wm canskip=0][lr]",
+      "traduccion": "\"Ah, [cacheimage storage=桜私服04b(中)][wvl][movefg opacity=255 time=600 pos=l accel=-2 storage=桜私服04b(中) textoff=0]voy a preparar té.\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "4211",
+      "original": "\"Huh? ...Okay. Thanks, Sakura.\"",
+      "traduccion": "\"¿Eh?... Bueno. Gracias, Sakura.\""
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "4212",
+      "original": "\"...Huh.\"[lr]",
+      "traduccion": "\"...Vaya.\"[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "4213",
+      "original": "\"What?\"[lr]",
+      "traduccion": "\"¿Qué?\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "4214",
+      "original": "\"Matou. She's totally like a loving commuter wife now.\"[lr]",
+      "traduccion": "\"Matou. Parece una esposa cariñosa que viene de visita a su propia casa.\"[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "4215",
+      "original": "   I don't know what to say to that.[lr]",
+      "traduccion": "   No sé qué decir a eso.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "4216",
+      "original": "Argh, she must be getting me back for Rider.",
+      "traduccion": "Argh, seguro que se está desquitando por lo de Rider."
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "4217",
+      "original": "\"Stop pulling my leg. She isn't the only other one who lives here, you know. There's Rider and Saber, and...\"",
+      "traduccion": "\"Deja de tomarme el pelo. No es la única que vive aquí, ¿sabes? Están Rider y Saber, y...\""
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "4218",
+      "original": "\"Tohsaka and Ms. Fujimura too, right? How lively. [cacheimage storage=美綴私服01b(中)][wvl][chgfg storage=美綴私服01b(中) time=300 textoff=0]But as long as Matou's happy to be your dear visiting wife.\"[lr]",
+      "traduccion": "\"Tohsaka y la señorita Fujimura también, ¿no? Qué animado. [cacheimage storage=美綴私服01b(中)][wvl][chgfg storage=美綴私服01b(中) time=300 textoff=0]Pero mientras Matou sea feliz viniendo a hacer de tu querida esposa...\"[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "4219",
+      "original": "\"Mrgh...\"[lr]",
+      "traduccion": "\"Mmmgh...\"[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "4220",
+      "original": "She might have a point, but I don't know.",
+      "traduccion": "Quizá tenga algo de razón, pero no sé."
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "4221",
+      "original": "\"Love makes people stronger, eh? Maybe I really should get myself a boyfriend.\"[lr]",
+      "traduccion": "\"El amor hace más fuerte a la gente, ¿eh? Quizá de verdad deba buscarme un novio.\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "4222",
+      "original": "\"Ah... You still don't have one after that, huh?\"[lr]",
+      "traduccion": "\"Ah... Así que, después de aquello, todavía no tienes, ¿eh?\"[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "4223",
+      "original": "\"Nope. As an aftereffect from that whole thing, I avoided guys for a while, until now. All the ones around me are busy thinking about their futures, too.\"",
+      "traduccion": "\"No. Después de todo lo que pasó, evité a los chicos por un tiempo, hasta ahora. Y los que conozco están ocupados pensando en su futuro.\""
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "4224",
+      "original": "\"That time\" must be referring to the incident in April.[lr]",
+      "traduccion": "Con \"aquello\" debe de referirse al incidente de abril.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "4225",
+      "original": "[chgfg time=300 storage=美綴私服01a(中) textoff=0]I miss those days a little, but they were also a nightmare I have trouble forgetting. I can't believe she went that far...",
+      "traduccion": "[chgfg time=300 storage=美綴私服01a(中) textoff=0]Extraño un poco esos días, pero también fueron una pesadilla que me cuesta olvidar. No puedo creer que llegara tan lejos..."
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "4226",
+      "original": "\"I'll say it as many times as I have to, but that didn't count. Why do I have to go along with what Tohsaka says in this situation?\"[lr]",
+      "traduccion": "\"Lo diré las veces que haga falta: eso no cuenta. ¿Por qué tengo que seguirle el juego a Tohsaka en este asunto?\"[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "4227",
+      "original": "\"You have to admit, what you did wasn't a great look.\"",
+      "traduccion": "\"Tienes que admitir que lo que hiciste no quedó muy bien.\""
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "4228",
+      "original": "\"Even you turned a blind eye to her schemes.[lr]",
+      "traduccion": "\"Hasta tú hiciste la vista gorda ante sus planes.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "4229",
+      "original": "Honestly, there's something at your core that's so cold or robotic. I never figured you for such a stone-hearted, friendless person.\"[lr]",
+      "traduccion": "De verdad, hay algo tan frío o tan mecánico en ti, en el fondo... Nunca te imaginé con un corazón de piedra, como si no tuvieras amigos.\"[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "4230",
+      "original": "\"Uh, what is she talking about, [cacheimage storage=美綴私服02a(中)][wvl][chgfg time=300 storage=美綴私服02a(中) textoff=0]Senpai?\"",
+      "traduccion": "\"Eh, ¿de qué está hablando, [cacheimage storage=美綴私服02a(中)][wvl][chgfg time=300 storage=美綴私服02a(中) textoff=0]Senpai?\""
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "4231",
+      "original": "\"Ahaha... Just a battle I lost. Sorry, Matou. I'd rather not talk about it now.\"[lr]",
+      "traduccion": "\"Ja, ja, ja... De una batalla que perdí, nada más. Perdón, Matou. Prefiero no hablar de eso ahora.\"[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "4232",
+      "original": "\"Yeah, it ended in a winner-takes-all outcome for Tohsaka.\"[lr]",
+      "traduccion": "\"Sí, al final Tohsaka se quedó con todo.\"[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "4233",
+      "original": "\"Haah... Were you playing mahjong or something?\"[lr]",
+      "traduccion": "\"Uf... ¿Estaban jugando al mahjong o algo así?\"[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "4234",
+      "original": "If only it was that harmless.[lr]",
+      "traduccion": "Ojalá hubiera sido algo tan inofensivo.[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "4235",
+      "original": "It was so incredibly embarrassing and pathetic that I don't feel comfortable talking about it to other people.",
+      "traduccion": "Fue tan vergonzoso y patético que no me siento cómodo contándoselo a nadie."
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "4236",
+      "original": "\"Anyway! Thanks for the tea, Matou.\"[lr]",
+      "traduccion": "\"¡En fin! Gracias por el té, Matou.\"[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "4237",
+      "original": "\"Yes, please take your time to enjoy it.\"[lr]",
+      "traduccion": "\"Sí, disfrútalo con calma, por favor.\"[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "4238",
+      "original": "\"Um... Would you like some bubuzuke? Don't let the door hit you on the way out...\"",
+      "traduccion": "\"Eh... ¿Te gustaría un poco de bubuzuke? Que no te pegue la puerta al salir...\""
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "4239",
+      "original": "\"Funny joke, Emiya. That's what you say to get someone out of your house, not welcome them.\"[lr]",
+      "traduccion": "\"Qué gracioso, Emiya. Eso se dice para echar a alguien de casa, no para recibirlo.\"[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "4240",
+      "original": "\"Ochazuke with salmon and plum in it does sound quite tasteful.\"[lr]",
+      "traduccion": "\"Un ochazuke con salmón y ciruela suena bastante rico.\"[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "4241",
+      "original": "\"Yeah, if we made it with bonito stock instead of tea, [cacheimage storage=桜私服09a(中)][wvl][chgfg time=300 storage=桜私服09a(中) textoff=0]it would be quite light.\"",
+      "traduccion": "\"Sí. Si lo hacemos con caldo de bonito en vez de té, [cacheimage storage=桜私服09a(中)][wvl][chgfg time=300 storage=桜私服09a(中) textoff=0]quedaría bastante ligero.\""
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "4242",
+      "original": "Sakura drifts off-topic to cooking, but I'm all for it.[lr]",
+      "traduccion": "Sakura se desvía del tema para hablar de cocina, y a mí me parece perfecto.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "4243",
+      "original": "Mitsuzuri sighs at us and says.",
+      "traduccion": "Mitsuzuri suspira y nos dice:"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "4244",
+      "original": "\"Haaah. Watching you two makes me so jealous I want to bless you at the altar myself.\"[lr]",
+      "traduccion": "\"Uf. Me da tanta envidia verlos que me dan ganas de bendecirlos yo misma en el altar.\"[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "4245",
+      "original": "\"Wha-[wvl][shock vmax=20 time=300 count=-3]what are you talking about, Senpai!? W-who is marrying whom!?\"",
+      "traduccion": "\"Q-Qué[wvl][shock vmax=20 time=300 count=-3]¡¿de qué estás hablando, Senpai?! ¡¿Q-Quién se casa con quién?!\""
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "4246",
+      "original": "\"Don't be so shy, Matou! You're cute.\"[lr]",
+      "traduccion": "\"¡No seas tan tímida, Matou! Qué linda eres.\"[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "4247",
+      "original": "\"Please stop laughing too, Senpai!\"[lr]",
+      "traduccion": "\"¡Y tú deja de reírte, por favor, Senpai!\"[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "4248",
+      "original": "\"I'm not laughing! I'm starting to panic, too!\"[lr]",
+      "traduccion": "\"¡No me estoy riendo! ¡A mí también me están entrando los nervios!\"[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "4249",
+      "original": "I don't mean to brag, but the hand holding my teacup is trembling violently.",
+      "traduccion": "Y no es por presumir, pero la mano con la que sostengo la taza me tiembla como nunca."
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "4250",
+      "original": "\"See? That's why I say April doesn't count. If you and Matou are this lovey-dovey, [cacheimage storage=桜私服10e頬(中)][wvl][chgfg time=300 storage=桜私服10e頬(中) textoff=0]then things must be off with Tohsaka.\"[lr]",
+      "traduccion": "\"¿Ven? Por eso digo que lo de abril no cuenta. Si tú y Matou están tan acaramelados, [cacheimage storage=桜私服10e頬(中)][wvl][chgfg time=300 storage=桜私服10e頬(中) textoff=0]algo no cuadra con lo de Tohsaka.\"[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "4251",
+      "original": "\"I'd like you to bring that up to her directly... Anyway, you wanted to talk to Sakura?\"",
+      "traduccion": "\"Me gustaría que se lo dijeras a ella directamente... En fin, ¿querías hablar con Sakura?\""
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "4252",
+      "original": "\"Right, right. I got carried away teasing you. Matou, about the tournament coming up...\"[lr]",
+      "traduccion": "\"Cierto, cierto. Me dejé llevar molestándolos. Matou, sobre el torneo que se acerca...\"[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "4253",
+      "original": "\"Yes?\"[lr]",
+      "traduccion": "\"¿Sí?\"[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "4254",
+      "original": "   The farcical atmosphere vanishes, and they get down to business.[lr]",
+      "traduccion": "   Se acaba el espectáculo y se ponen serias.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "4255",
+      "original": "I'll just listen without getting in the way.",
+      "traduccion": "Me limitaré a escuchar sin estorbar."
+    }
+  ]
+}

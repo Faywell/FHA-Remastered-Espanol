@@ -1,0 +1,161 @@
+{
+  "sha256_origen": "e207f2cfbd3a6f442df9d970d71e7a4ed668f44eb7cc745b2376e1578dcc7e35",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0nq8t98hptotlr9r6dlsepsa5k.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "43145",
+      "original": "\"...It's not here.\"",
+      "traduccion": "\"...No está aquí.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "43146",
+      "original": "\"Eh?\"",
+      "traduccion": "\"¿Eh?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "43147",
+      "original": "\"Not here, or here, [l][hffacechg chara=ギルガメッシュ face=哀 time=200][say storage=HKOT1_GIL_0030 _name=ギルガメッシュ]or here.[l][hffacechg chara=ギルガメッシュ face=怒2 time=200][hfangry layer=0][say storage=HKOT1_GIL_0040 _name=ギルガメッシュ] Why do I not have it!?\"",
+      "traduccion": "\"Ni aquí, ni aquí, [l][hffacechg chara=ギルガメッシュ face=哀 time=200][say storage=HKOT1_GIL_0030 _name=ギルガメッシュ]ni aquí.[l][hffacechg chara=ギルガメッシュ face=怒2 time=200][hfangry layer=0][say storage=HKOT1_GIL_0040 _name=ギルガメッシュ] ¿¡Por qué no lo tengo!?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "43148",
+      "original": "\"Pipe down. What don't you have?\"",
+      "traduccion": "\"Baja la voz. ¿Qué no tienes?\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "43149",
+      "original": "\"Onsen.\"",
+      "traduccion": "\"Un onsen.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "43150",
+      "original": "\"Huh?\"",
+      "traduccion": "\"¿Cómo?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "43151",
+      "original": "\"Kotomine said that onsen are this country's treasures. I was curious, but I can't find anything resembling an onsen in my treasury.\"",
+      "traduccion": "\"Kotomine dijo que los onsen son tesoros de este país. Me dio curiosidad, pero en mi tesoro no encuentro nada que se parezca a un onsen.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "43152",
+      "original": "\"...I mean, I'd be pretty surprised if you had that in there.\"",
+      "traduccion": "\"...La verdad, me sorprendería mucho que tuvieras uno ahí.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "43153",
+      "original": "\"Nonsense, Lancer! My vaults contain the prototypes of every Noble Phantasm there is! Tell me why it wouldn't have a national treasure!?\"",
+      "traduccion": "\"¡Tonterías, Lancer! ¡Mis bóvedas guardan el prototipo de cada Noble Phantasm que existe! ¿¡Por qué no habría de tener un tesoro nacional!?\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "43154",
+      "original": "\"...You know, I've been thinking a lot about how dumb you are.\"",
+      "traduccion": "\"...Sabes, llevo mucho tiempo pensando en lo tonto que eres.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "43155",
+      "original": "\"Again, hogwash. I'm probably so wise you can't even tell.\"",
+      "traduccion": "\"Otra tontería. Seguro que soy tan sabio que ni siquiera eres capaz de apreciarlo.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "43156",
+      "original": "\"And there's no cure for that! Look, it's because bathing in onsen wasn't a thing where you grew up!\"",
+      "traduccion": "\"¡Y eso no tiene cura! Mira, es que en donde creciste nadie se bañaba en onsen.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "43157",
+      "original": "\"Grr! And you're telling me you know what an onsen is!?\"",
+      "traduccion": "\"¡Grr! ¿¡Y me vas a decir que tú sabes qué es un onsen!?\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "43158",
+      "original": "\"...Wait. You seriously don't know?\"",
+      "traduccion": "\"...Espera. ¿De verdad no sabes?\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "43159",
+      "original": "\"Indeed. I do not lie.[lr]",
+      "traduccion": "\"En efecto. No miento.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "43160",
+      "original": "What is it, some type of sword? Does it create hot water when you swing it?\"",
+      "traduccion": "¿Qué es, una especie de espada? ¿La blandes y sale agua caliente?\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "43161",
+      "original": "\"So you do have some twisted idea of it, you twat!\"",
+      "traduccion": "\"¡Así que sí tienes una idea, por disparatada que sea, idiota!\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "43162",
+      "original": "\"Hm. Then why don't you go acquire one?\"",
+      "traduccion": "\"Mmm. Entonces ¿por qué no vas a conseguir uno?\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "43163",
+      "original": "\"...What are you talking about? There's no onsen around here. How is he gonna...\"",
+      "traduccion": "\"...¿De qué hablas? Por aquí no hay ningún onsen. ¿Cómo va a...?\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "43164",
+      "original": "\"Earlier, I received reports that the Einzberns have procured yet another Valhalla Onsen...[l][hffacechg chara=言峰 face=楽 time=200][say storage=HKOT1_KOT_0030 _name=言峰] You could go take it before anyone else does.\"",
+      "traduccion": "\"Hace un rato me informaron de que los Einzbern consiguieron otro Onsen Valhalla...[l][hffacechg chara=言峰 face=楽 time=200][say storage=HKOT1_KOT_0030 _name=言峰] Podrías tomarlo antes de que se adelante alguien.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "43165",
+      "original": "\"Ah, then it would be mine. Then let's go, Kotomine, Lancer!\"",
+      "traduccion": "\"Ah, entonces será mío. ¡Vamos, Kotomine, Lancer!\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "43166",
+      "original": "\"Ha! Why should I[line len=2][l][hffacechg chara=ランサー face=驚 time=200][hfangry layer=1][say storage=HKOT1_RAN_0110 _name=ランサー]LET ME GO! It's time for me to water the flowers!\"",
+      "traduccion": "\"¡Ja! ¿Y por qué iba yo a[line len=2][l][hffacechg chara=ランサー face=驚 time=200][hfangry layer=1][say storage=HKOT1_RAN_0110 _name=ランサー] ¡SUÉLTENME! ¡Me toca regar las flores!\""
+    }
+  ]
+}

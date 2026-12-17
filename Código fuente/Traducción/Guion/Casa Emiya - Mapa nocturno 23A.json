@@ -1,0 +1,518 @@
+{
+  "sha256_origen": "1b2848c65ebe4977e9d2434d12d4c0bbf66fd62a8cc642fa11b6ae0ab9b24bfa",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0u6uc0a9hsquij8nvvhmlgkr0p.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "29134",
+      "original": "\"Illya, want anything?\"[lr]",
+      "traduccion": "\"Illya, ¿quieres algo?\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "29135",
+      "original": "\"Hmm...if you still have any tea, sure.\"",
+      "traduccion": "\"Mmm... Si todavía queda té, sí\"."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "29136",
+      "original": "We're watching TV together.[lr]",
+      "traduccion": "Estamos viendo la televisión juntos.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "29137",
+      "original": "The others have already finished taking baths and gone off to their rooms.[lr]",
+      "traduccion": "Las demás ya se bañaron y se fueron a sus cuartos.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "29138",
+      "original": "Illya and I are the only ones in the living room at this hour. She's watching an uninteresting news program.",
+      "traduccion": "A estas horas, Illya y yo somos los únicos en la sala. Ella está viendo un noticiero de lo más aburrido."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "29139",
+      "original": "\"Is this interesting, Illya?\"[lr]",
+      "traduccion": "\"¿Esto te interesa, Illya?\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "29140",
+      "original": "\"Not really. But I need to know what's going on in the world, don't I?\"[lr]",
+      "traduccion": "\"No mucho. Pero tengo que saber qué pasa en el mundo, ¿no?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "29141",
+      "original": "\"It's entertainment news, though... [cacheimage storage=イリヤ01a(中)][wvl][chgfg time=300 storage=イリヤ01a(中) textoff=0]Just a bunch of stuff that doesn't matter, like who married or divorced whom...\"",
+      "traduccion": "\"Pero son noticias de espectáculos... [cacheimage storage=イリヤ01a(中)][wvl][chgfg time=300 storage=イリヤ01a(中) textoff=0]Puras cosas sin importancia, como quién se casó o se divorció de quién...\"."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "29142",
+      "original": "\"Shirou? I'm done with the bath.\"[lr]",
+      "traduccion": "\"¿Shirou? Ya terminé de bañarme\".[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "29143",
+      "original": "Saber appears, freshly bathed.[lr]",
+      "traduccion": "Saber aparece recién salida del baño.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "29144",
+      "original": "Oh, I guess they're all done. That makes me the last one left.",
+      "traduccion": "Ah, parece que ya terminaron todas. Entonces soy el último."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "29145",
+      "original": "\"Was it a good bath, Saber?\"[lr]",
+      "traduccion": "\"¿Qué tal el baño, Saber?\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "29146",
+      "original": "\"Yes.\"",
+      "traduccion": "\"Bien\"."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "29147",
+      "original": "Saber adeptly braids her hair in front of me, returning to her usual appearance.[lr]",
+      "traduccion": "Saber se trenza el cabello con destreza delante de mí y recupera su aspecto habitual.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "29148",
+      "original": "I think she looks a little childish when her hair is down...",
+      "traduccion": "Creo que se ve un poco infantil con el cabello suelto..."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "29149",
+      "original": "\"Okay. Why don't we take a bath together, Shirou?\"[lr]",
+      "traduccion": "\"Bien. ¿Y si nos bañamos juntos, Shirou?\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "29150",
+      "original": "\"Yeah... Huh?\"[lr]",
+      "traduccion": "\"Sí... ¿Eh?\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "29151",
+      "original": "\"What?\"[lr]",
+      "traduccion": "\"¿Qué?\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "29152",
+      "original": "I freeze half a second after starting to get up.[lr]",
+      "traduccion": "Me quedo quieto medio segundo después de empezar a levantarme.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "29153",
+      "original": "Illya...wants to take a bath together?",
+      "traduccion": "¿Illya... quiere que nos bañemos juntos?"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "29154",
+      "original": "\"...What are you talking about, Illyasviel?\"[lr]",
+      "traduccion": "\"...¿De qué estás hablando, Illyasviel?\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "29155",
+      "original": "\"I'm asking Shirou to take a bath with me.[lr]",
+      "traduccion": "\"Le estoy pidiendo a Shirou que se bañe conmigo.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "29156",
+      "original": "I know it could be taken the wrong way if I leave out the subject.\"[lr]",
+      "traduccion": "Sé que, si omito el sujeto, podría malinterpretarse\".[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "29157",
+      "original": "\"Wait, hold on. What's going on?\"",
+      "traduccion": "\"Espera un momento. ¿Qué está pasando?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "29158",
+      "original": "I check to see if Illya is joking.[lr]",
+      "traduccion": "Trato de ver si Illya está bromeando.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "29159",
+      "original": "The idea of bathing with her sounds incredibly dangerous...",
+      "traduccion": "La idea de bañarme con ella suena peligrosísima..."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "29160",
+      "original": "\"N...\"[lr]",
+      "traduccion": "\"N...\".[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "29161",
+      "original": "\"Not allowed![rf][lr]",
+      "traduccion": "\"¡De ninguna manera![rf][lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "29162",
+      "original": "What are you thinking, Illyasviel!?\"[lr]",
+      "traduccion": "¿¡En qué estás pensando, Illyasviel!?\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "29163",
+      "original": "[chgfg time=300 storage=イリヤ11a(中) textoff=0]Saber loses her temper before I can.",
+      "traduccion": "[chgfg time=300 storage=イリヤ11a(中) textoff=0]Saber pierde la paciencia antes que yo."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "29164",
+      "original": "\"Heheeeh, you're insecure, are you?\"[lr]",
+      "traduccion": "\"Je, je. Te sientes insegura, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "29165",
+      "original": "\"What are you implying?\"[lr]",
+      "traduccion": "\"¿Qué estás insinuando?\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "29166",
+      "original": "\"You're worried I'm going to do something weird with my big brother in the bath, right? [cacheimage storage=イリヤ10a(中)][wvl][chgfg storage=イリヤ10a(中) pos=l time=300 textoff=0]It's okay, I trust him.\"",
+      "traduccion": "\"Te preocupa que haga algo raro con mi hermano mayor en el baño, ¿no? [cacheimage storage=イリヤ10a(中)][wvl][chgfg storage=イリヤ10a(中) pos=l time=300 textoff=0]Tranquila, confío en él\"."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "29167",
+      "original": "She laughs innocently.[lr]",
+      "traduccion": "Se ríe con inocencia.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "29168",
+      "original": "...I'm pretty sure she's laughing [font italic=true]at[font italic=false] Saber.",
+      "traduccion": "...Estoy casi seguro de que se está riendo [font italic=true]de[font italic=false] Saber."
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "29169",
+      "original": "\"...No, Shirou wouldn't do something like that.[lr]",
+      "traduccion": "\"...No, Shirou no haría algo así.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "29170",
+      "original": "He would not lose himself to untoward desires.\"[lr]",
+      "traduccion": "No se dejaría llevar por deseos indebidos\".[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "29171",
+      "original": "\"Yeah. Nothing happened when you took a bath with him, after all.\"",
+      "traduccion": "\"Sí. Al fin y al cabo, no pasó nada cuando te bañaste con él\"."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "29172",
+      "original": "[chgfg time=300 storage=セイバー私服06b腕b(中) pos=r textoff=0]What?[lr]",
+      "traduccion": "[chgfg time=300 storage=セイバー私服06b腕b(中) pos=r textoff=0]¿Qué?[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "29173",
+      "original": "H-how do you know that!?",
+      "traduccion": "¿¡C-cómo lo sabes!?"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "29174",
+      "original": "\"Th-that was an accident, wasn't it, Shirou?\"[lr]",
+      "traduccion": "\"F-fue un accidente, ¿verdad, Shirou?\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "29175",
+      "original": "\"An accident. Spontaneous troubles are what we call accidents.\"",
+      "traduccion": "\"Un accidente. Así llamamos a los problemas que surgen de la nada\"."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "29176",
+      "original": "\"But you wouldn't stay to warm up together if it was an accident, would you? You're more mature than me, so I'm sure nothing will happen if I do it.[cacheimage storage=イリヤ01f(中)][wvl][chgfg time=300 storage=イリヤ01f(中) textoff=0] Right, Big Brother?\"",
+      "traduccion": "\"Pero si fue un accidente, no se habrían quedado para entrar en calor juntos, ¿o sí? Tú eres más madura que yo, así que seguro que no pasa nada si me baño con él.[cacheimage storage=イリヤ01f(中)][wvl][chgfg time=300 storage=イリヤ01f(中) textoff=0] ¿Verdad, hermanito mayor?\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "29177",
+      "original": "[chgfg time=300 storage=セイバー私服20d(中) textoff=0]She ignores Saber's flustered reaction and laughs at me.[lr]",
+      "traduccion": "[chgfg time=300 storage=セイバー私服20d(中) textoff=0]Ignora el desconcierto de Saber y se ríe de mí.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "29178",
+      "original": "Still, I can't answer that question.",
+      "traduccion": "Aun así, no puedo responder a eso."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "29179",
+      "original": "\"I-it can't happen, Illyasviel!\"[lr]",
+      "traduccion": "\"¡E-eso no puede ser, Illyasviel!\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "29180",
+      "original": "\"Why not? Do you want to be the only one that got to bathe with Shirou alone that badly? [cacheimage storage=イリヤ11c(中)][wvl][chgfg storage=イリヤ11c(中) pos=l time=400 textoff=0]Saber, you naughty girl...\"",
+      "traduccion": "\"¿Por qué no? ¿Tantas ganas tienes de ser la única que se ha bañado a solas con Shirou? [cacheimage storage=イリヤ11c(中)][wvl][chgfg storage=イリヤ11c(中) pos=l time=400 textoff=0]Qué traviesa eres, Saber...\"."
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "29181",
+      "original": "\"That's not it at all! B-but men and women bathing together disrupts public morals, [cacheimage storage=セイバー私服06c腕a(中)][wvl][chgfg time=300 storage=セイバー私服06c腕a(中) textoff=0]and that's not good!\"",
+      "traduccion": "\"¡No es eso! P-pero que hombres y mujeres se bañen juntos va contra las buenas costumbres, [cacheimage storage=セイバー私服06c腕a(中)][wvl][chgfg time=300 storage=セイバー私服06c腕a(中) textoff=0]¡y eso no está bien!\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "29182",
+      "original": "[chgfg time=300 storage=イリヤ11a(中) textoff=0]It's true that things would get crazy if we allowed mixed bathing. Even if we wouldn't have to worry about the order people use the bath anymore, my mental health couldn't take it.",
+      "traduccion": "[chgfg time=300 storage=イリヤ11a(中) textoff=0]Es verdad que todo se volvería un caos si permitiéramos los baños mixtos. Aunque dejaríamos de preocuparnos por el orden de entrada, mi salud mental no lo aguantaría."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "29183",
+      "original": "\"Let's say you and I are fine. But what would he do if it was Rin or Sakura?\"[lr]",
+      "traduccion": "\"Digamos que contigo o conmigo no pasa nada. ¿Pero qué haría si fuera Rin o Sakura?\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "29184",
+      "original": "\"What would you do, Shirou?\"",
+      "traduccion": "\"¿Qué harías, Shirou?\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "29185",
+      "original": "\"Ugh...\"[lr]",
+      "traduccion": "\"Uf...\".[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "29186",
+      "original": "I mean, you ask me, but...this is a situation where the man needs to keep his mouth shut and keep drinking tea. Honestly, I want to just roll on the floor all the way back to my bedroom.",
+      "traduccion": "Me lo preguntas, pero... en una situación así, al hombre le toca callarse y seguir tomando té. La verdad, tengo ganas de rodar por el suelo hasta mi cuarto."
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "29187",
+      "original": "\"See? Shirou also doesn't want mixed bathing.\"[lr]",
+      "traduccion": "\"¿Ves? Shirou tampoco quiere baños mixtos\".[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "29188",
+      "original": "\"You really think so? How can you tell unless you peek inside him?",
+      "traduccion": "\"¿De verdad lo crees? ¿Cómo puedes saberlo sin mirar dentro de él?"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "29189",
+      "original": "[chgfg time=300 storage=イリヤ02b(中) textoff=0]Illya grins as she says something sinister.[lr]",
+      "traduccion": "[chgfg time=300 storage=イリヤ02b(中) textoff=0]Illya sonríe al decir algo inquietante.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "29190",
+      "original": "[chgfg time=300 storage=セイバー私服13c(中) textoff=0]What does she mean by \"peek\"? Just looking, right? I know that might not be a challenge for Illya, but I'd prefer it if she didn't.[lr]",
+      "traduccion": "[chgfg time=300 storage=セイバー私服13c(中) textoff=0]¿Qué quiere decir con «mirar»? Solo mirar, ¿verdad? A Illya quizá no le costaría nada, pero preferiría que no lo hiciera.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "29191",
+      "original": "[chgfg time=300 storage=イリヤ07b(中) textoff=0]When I shake my head, Illya glares at me unhappily.",
+      "traduccion": "[chgfg time=300 storage=イリヤ07b(中) textoff=0]Cuando niego con la cabeza, Illya me mira de mala gana."
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "29192",
+      "original": "\"[move time=120 path=(-50,26,255)(-50,3,255)(-50,29,255)(-50,5,255)(-50,32,255)(-50,0,255) storage=イリヤ03a(中) accel=0 textoff=0]Boo. No fair that only Saber gets to bathe with you. I want to go together, too!\"[wm canskip=0][lr]",
+      "traduccion": "\"[move time=120 path=(-50,26,255)(-50,3,255)(-50,29,255)(-50,5,255)(-50,32,255)(-50,0,255) storage=イリヤ03a(中) accel=0 textoff=0]Buuu. No es justo que solo Saber pueda bañarse contigo. ¡Yo también quiero entrar contigo!\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "29193",
+      "original": "\"No. In any case, mixed bathing is prohibited.\"[lr]",
+      "traduccion": "\"No. En cualquier caso, están prohibidos los baños mixtos\".[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "29194",
+      "original": "\"Hm, then what if I wear a swimsuit? That's okay, right?\"",
+      "traduccion": "\"Mmm, ¿y si me pongo un traje de baño? Así sí se puede, ¿verdad?\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "29195",
+      "original": "[chgfg time=300 storage=セイバー私服06b腕b(中) textoff=0]...This is starting to turn into some hot springs comedy.[lr]",
+      "traduccion": "[chgfg time=300 storage=セイバー私服06b腕b(中) textoff=0]...Esto empieza a parecer una comedia de aguas termales.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "29196",
+      "original": "However, forget swimsuits, you can't even wear bath towels when going into the water at a hot spring.[lr]",
+      "traduccion": "Aunque en las aguas termales no dejan entrar al agua ni con toalla, mucho menos con traje de baño.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "29197",
+      "original": "I do remember bringing a towel into the bathtub when I was a kid... Wait, Illya's swimsuit?",
+      "traduccion": "Recuerdo que de niño me metía con una toalla en la bañera... Espera, ¿el traje de baño de Illya?"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "29198",
+      "original": "\"When everyone's in swimsuits at the pool, that doesn't count as mixed bathing. So you can't complain about that, right?\"[lr]",
+      "traduccion": "\"En la piscina todos llevan traje de baño y eso no cuenta como baño mixto. Así que no puedes quejarte, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "29199",
+      "original": "\"Going there, are you... That is true, but...\"[lr]",
+      "traduccion": "\"Así que piensas llevarlo por ahí... Es cierto, pero...\".[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "29200",
+      "original": "\"And you got to go to the pool with Shirou, too. You've already got a double lead on me....\"",
+      "traduccion": "\"Y tú ya fuiste a la piscina con Shirou. Ya me llevas el doble de ventaja...\"."
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "29201",
+      "original": "Illya seems to find that upsetting.[lr]",
+      "traduccion": "Parece que eso le molesta a Illya.[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "29202",
+      "original": "...Illya had a swimsuit too, huh?",
+      "traduccion": "...Así que Illya también tenía un traje de baño."
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "29203",
+      "original": "\"Illya, why don't we go to the pool, then?\"[lr]",
+      "traduccion": "\"Illya, entonces ¿por qué no vamos a la piscina?\"[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "29204",
+      "original": "\"Really?\"[lr]",
+      "traduccion": "\"¿En serio?\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "29205",
+      "original": "\"You can't show off your swimsuit in the bathroom... It'd be a waste. I want to get a proper look at it by the pool.\"",
+      "traduccion": "\"No puedes lucir el traje de baño en el baño... Sería un desperdicio. Quiero verlo bien junto a la piscina\"."
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "29206",
+      "original": "Yeah, it would be a waste in that cramped bathroom. Best to appreciate it with the summer vibes of the poolside.[lr]",
+      "traduccion": "Sí, sería un desperdicio en ese baño tan estrecho. Mejor apreciarlo con el ambiente veraniego de la piscina.[lr]"
+    }
+  ]
+}

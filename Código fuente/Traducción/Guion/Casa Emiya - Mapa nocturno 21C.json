@@ -1,0 +1,532 @@
+{
+  "sha256_origen": "41c5f9220c6acec71cbefc4d808ced31c3955c2f51ca36228b5947b403297026",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/53162fvbon0ffb02noqp8d80mg.epk",
+  "entradas": [
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "28347",
+      "original": "\"I see. That does make sense.\"[lr]",
+      "traduccion": "\"Ya veo. Tiene sentido\".[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "28348",
+      "original": "\"Huh, really...\"",
+      "traduccion": "\"Ah, ¿en serio...?\""
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "28349",
+      "original": "\"...Or so...\"[lr]",
+      "traduccion": "\"...O eso...\".[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "28350",
+      "original": "\"So?\"",
+      "traduccion": "\"¿Eso qué?\""
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "28351",
+      "original": "\"Or so I [wvl][se storage=se072.wav]thought![lr]",
+      "traduccion": "\"¡O eso [wvl][se storage=se072.wav]creía![lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "28352",
+      "original": "Until I actually [font italic=true]lived[font italic=false] there!\"[lr]",
+      "traduccion": "¡Hasta que [font italic=true]viví[font italic=false] allí!\"[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "28353",
+      "original": "THONK![lr]",
+      "traduccion": "¡PUM![lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "28354",
+      "original": "She slams her fists on the table, launching plates, pears, and forks into the air.[wm canskip=0][wm canskip=0]",
+      "traduccion": "Golpea la mesa con los puños y manda platos, peras y tenedores por el aire.[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "28355",
+      "original": "\"Bad... [cacheimage storage=凛私服16a(近)][wvl canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服16a(近)]Bad... [cacheimage storage=凛私服16e(近)][wvl canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服16e(近)][lquake storage=凛私服16e(近) vmax=8 hmax=8]Bad...![wait canskip=0 time=500][lr]",
+      "traduccion": "\"Mala... [cacheimage storage=凛私服16a(近)][wvl canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服16a(近)]Mala... [cacheimage storage=凛私服16e(近)][wvl canskip=0 time=500][chgfg textoff=0 time=200 storage=凛私服16e(近)][lquake storage=凛私服16e(近) vmax=8 hmax=8]¡Mala...![wait canskip=0 time=500][lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "28356",
+      "original": "Bad doesn't even begin to describe it![lr]",
+      "traduccion": "¡Mala se queda cortísimo![lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "28357",
+      "original": "It's like consuming fuel! [cacheimage storage=凛私服06a(近)][wvl][chgfg textoff=0 time=200 storage=凛私服06a(近)]I'm talking literal gasoline![lr]",
+      "traduccion": "¡Es como tragar combustible! [cacheimage storage=凛私服06a(近)][wvl][chgfg textoff=0 time=200 storage=凛私服06a(近)]¡Hablo de gasolina de verdad![lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "28358",
+      "original": "They'll eat anything as long as they can digest it! [cacheimage storage=凛私服07b髪b(近),凛私服07b髪a(近)][wvl][chgfg textoff=0 time=200 storage=凛私服07b髪b(近)][chgfg textoff=0 time=300 storage=凛私服07b髪a(近)]No, even that's giving them too much credit![lr]",
+      "traduccion": "¡Se comen cualquier cosa mientras la puedan digerir! [cacheimage storage=凛私服07b髪b(近),凛私服07b髪a(近)][wvl][chgfg textoff=0 time=200 storage=凛私服07b髪b(近)][chgfg textoff=0 time=300 storage=凛私服07b髪a(近)]¡No, hasta eso es darles demasiado crédito![lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "28359",
+      "original": "Those Londoners [wvl canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav]lack the literal brain capacity [wvl canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav]to make [wvl canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav]their own [wvl canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav]food [wvl canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav]delicious [cacheimage storage=凛私服17a頬(近)][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=凛私服17a頬(近)][shock vmax=40 time=300 count=-4][se storage=se082.wav]at all!\"",
+      "traduccion": "¡A esos londinenses [wvl canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav]no les da la cabeza [wvl canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav]para hacer [wvl canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav]que su propia [wvl canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav]comida [wvl canskip=0 time=500][shock vmax=20 time=300 count=-4][se storage=se065.wav]sepa bien [cacheimage storage=凛私服17a頬(近)][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=凛私服17a頬(近)][shock vmax=40 time=300 count=-4][se storage=se082.wav]ni por casualidad!\""
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "28361",
+      "original": "Hmm. I wonder if that's really true.[lr]",
+      "traduccion": "Mmm. Me pregunto si de verdad será así.[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "28362",
+      "original": "I don't think anyone like that actually exists.",
+      "traduccion": "No creo que exista gente así."
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "28363",
+      "original": "\"But Tohsaka, aren't they famous over there for their fish and chips?[lr]",
+      "traduccion": "\"Pero, Tohsaka, ¿no son famosos allí por el fish and chips?[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "28364",
+      "original": "And the fast food, like hamburgers, should at least taste fine, right?\"[lr]",
+      "traduccion": "Y la comida rápida, como las hamburguesas, al menos debería saber bien, ¿no?\"[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "28365",
+      "original": "\"You're so open-minded, Emiya... [cacheimage storage=凛私服06g(中)][wvl][chgfg textoff=0 time=200 storage=凛私服06g(中)]One question, though...\"",
+      "traduccion": "\"Qué comprensivo eres, Emiya... [cacheimage storage=凛私服06g(中)][wvl][chgfg textoff=0 time=200 storage=凛私服06g(中)]Solo una pregunta...\"."
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "28366",
+      "original": "\"Are you telling me to eat deep-fried whitefish three meals a day!?[lr]",
+      "traduccion": "\"¿¡Me dices que coma pescado blanco frito tres veces al día!?[lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "28367",
+      "original": "With mountains of fries!?[lr]",
+      "traduccion": "¿¡Con montañas de papas fritas!?[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "28368",
+      "original": "I'd need cola to wash down all that [wvl][se storage=se230.wav]junk food, too!\"[rf]",
+      "traduccion": "¡Y encima necesitaría un refresco de cola para tragar toda esa [wvl][se storage=se230.wav]comida chatarra!\"[rf]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "28369",
+      "original": "Our living room [se storage=se044.wav]is rocked by a [se storage=se072.wav]violent tremor.[se storage=se079.wav][lr]",
+      "traduccion": "Nuestra sala [se storage=se044.wav]se sacude con un [se storage=se072.wav]violento temblor.[se storage=se079.wav][lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "28370",
+      "original": "Then, casually and boldly, the red lady from London reaches for an oddly colored can.",
+      "traduccion": "Entonces, con total descaro y como si nada, la dama de rojo que volvió de Londres toma una lata de un color extraño."
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "28371",
+      "original": "\"Aaaah, no, [wvl][shock vmax=20 time=300 count=-3]you can't, Miss Tohsaka![lr]",
+      "traduccion": "\"¡Aaay, no, [wvl][shock vmax=20 time=300 count=-3]no puede, señorita Tohsaka![lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "28372",
+      "original": "That's beer... I mean, not beer, but it is a strangely colored, oddly flavored, imported soft drink from my personal collection!\"[lr]",
+      "traduccion": "¡Eso es cerveza... Digo, no es cerveza, sino un refresco importado, de color y sabor raros, de mi colección personal!\"[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "28373",
+      "original": "\"What does that even mean...\"",
+      "traduccion": "\"Y eso qué significa...\"."
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "28374",
+      "original": "\"...Puaah![lr]",
+      "traduccion": "\"...¡Puaaah![lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "28375",
+      "original": "Ooooh, the rumors were true...![lr]",
+      "traduccion": "¡Aaah, los rumores eran ciertos...![lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "28376",
+      "original": "Who in the world brutalized that country's food culture this badly!?\"",
+      "traduccion": "¿¡Quién demonios destrozó tanto la cultura gastronómica de ese país!?\""
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "28377",
+      "original": "\"You probably won't find many people who know.\"[lr]",
+      "traduccion": "\"Seguro que no encuentras a mucha gente que lo sepa\".[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "28378",
+      "original": "Glaring around the room, Tohsaka searches for a target of her bloodlust until her sunken eyes settle on our bona fide English person.[wm canskip=0]",
+      "traduccion": "Tohsaka recorre la sala con la mirada en busca de alguien contra quien descargar su furia. Sus ojos hundidos se detienen en nuestra inglesa de pura cepa.[wm canskip=0]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "28379",
+      "original": "\"IT WAS YOUUUUUU!\"[lr]",
+      "traduccion": "\"¡FUISTE TÚÚÚÚ!\"[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "28380",
+      "original": "Saber is the focus of her rage.[lr]",
+      "traduccion": "Saber se convierte en el blanco de su furia.[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "28381",
+      "original": "\"Huh!?[lr]",
+      "traduccion": "\"¿¡Eh!?[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "28382",
+      "original": "I'm sorry! I'm sorry! I don't know what I did wrong, but please forgive me!\"[lr]",
+      "traduccion": "¡Perdón! ¡Perdón! ¡No sé qué hice mal, pero por favor perdóname!\"[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "28383",
+      "original": "Saber confesses to sins she never committed.",
+      "traduccion": "Saber confiesa pecados que nunca cometió."
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "28384",
+      "original": "\"...You were that happy to come home, I see.\"[lr]",
+      "traduccion": "\"...Conque tenías tantas ganas de volver a casa\".[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "28385",
+      "original": "Her little sister is mysteriously moved to tears.",
+      "traduccion": "Su hermana menor se conmueve hasta las lágrimas, vaya uno a saber por qué."
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "28386",
+      "original": "\"Silly Rin. You reap what you sow.[lr]",
+      "traduccion": "\"Rin, tonta. Cosechas lo que siembras.[lr]"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "28387",
+      "original": "Anyone would get stressed out traveling to another country without a personal chef.\"[lr]",
+      "traduccion": "A cualquiera le daría estrés viajar a otro país sin un cocinero personal\".[lr]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "28388",
+      "original": "And the Einzbern princess casually talks like a rich girl.",
+      "traduccion": "Y la princesa de los Einzbern habla con toda naturalidad como una niña rica."
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "28389",
+      "original": "\"Rin, please forgive me!\"[lr]",
+      "traduccion": "\"¡Rin, por favor, perdóname!\"[lr]"
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "28390",
+      "original": "\"Never! Someone needs to crack down on you English savages, or future generations will never forgive us![lr]",
+      "traduccion": "\"¡Jamás! ¡Alguien tiene que ponerles un alto a ustedes, salvajes ingleses, o las generaciones futuras nunca nos lo perdonarán![lr]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "28391",
+      "original": "Take this, and this, and this, you barbarian, reeee!\"",
+      "traduccion": "¡Toma esto, y esto, y esto, bárbara! ¡Iiiih!\""
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "28392",
+      "original": "Tohsaka [se storage=se072.wav]becomes a food demon [se storage=se044.wav]and hurls herself at Saber.[se storage=se072.wav][lr]",
+      "traduccion": "Tohsaka [se storage=se072.wav]se convierte en un demonio de la gastronomía [se storage=se044.wav]y se lanza sobre Saber.[se storage=se072.wav][lr]"
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "28393",
+      "original": "However, [se storage=se123.wav]the tables are [se storage=se132.wav]suddenly turned on her, [se storage=se152.wav][se storage=se155.wav][se storage=se231.wav]as she's caught in a joint lock [se storage=se232.wav]and pinned into a submission hold against her seat cushion.[lr]",
+      "traduccion": "Sin embargo, [se storage=se123.wav]la situación [se storage=se132.wav]se vuelve de golpe en su contra, [se storage=se152.wav][se storage=se155.wav][se storage=se231.wav]cuando Saber la atrapa con una llave [se storage=se232.wav]y la inmoviliza contra su cojín.[lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "28394",
+      "original": "Still, she struggles in spite of her defeat, defending her righteous indignation as only Tohsaka can.",
+      "traduccion": "Aun derrotada, sigue forcejeando y defendiendo su justa indignación como solo Tohsaka sabe hacerlo."
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "28395",
+      "original": "\"Well, [cacheimage storage=藤fd特殊02a(中)][wvl canskip=0 time=400][shock vmax=20 time=300 count=-3][chgfg textoff=0 pos=r time=200 storage=藤fd特殊02a(中)]ain't this getting fun? Good times.\"[lr]",
+      "traduccion": "\"Bueno, [cacheimage storage=藤fd特殊02a(中)][wvl canskip=0 time=400][shock vmax=20 time=300 count=-3][chgfg textoff=0 pos=r time=200 storage=藤fd特殊02a(中)]esto se está poniendo divertido. Qué buen rato\".[lr]"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "28396",
+      "original": "Meanwhile, my stress level is at an all-time high.",
+      "traduccion": "Mientras tanto, mi nivel de estrés bate todos los récords."
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "28397",
+      "original": "\"Shirou, your eyes look like the big Buddha's at the temple.\"[lr]",
+      "traduccion": "\"Shirou, tienes los ojos como el gran Buda del templo\".[lr]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "28398",
+      "original": "\"Mm, I sure do. Japanese food sure is wonderful.\"[lr]",
+      "traduccion": "\"Mmm, es verdad. Qué maravillosa es la comida japonesa\".[lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "28399",
+      "original": "\"Weirdo.\"[lr]",
+      "traduccion": "\"Qué raro eres\".[lr]"
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "28400",
+      "original": "Illya pulls the plate of pears in front of herself, then plops herself down in my lap.",
+      "traduccion": "Illya se acerca el plato de peras y se deja caer en mi regazo."
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "28401",
+      "original": "\"H-hey, Illya!\"[lr]",
+      "traduccion": "\"¡O-oye, Illya!\"[lr]"
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "28402",
+      "original": "\"Big Brother? [cacheimage storage=イリヤ01f(近)][wvl][chgfg textoff=0 time=300 storage=イリヤ01f(近)]Say 'ahhh.'\"",
+      "traduccion": "\"¿Hermanito mayor? [cacheimage storage=イリヤ01f(近)][wvl][chgfg textoff=0 time=300 storage=イリヤ01f(近)]Di 'aaa'\"."
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "28406",
+      "original": "\"Repent! Repent, I say[line len=2][cacheimage storage=凛fd特殊03d頬(中)][wvl canskip=0 time=500][stoplquake layer=all][chgfg textoff=0 last=凛fd特殊04b(中) time=200 storage=凛fd特殊03d頬(中) top=80 left=230]Oro?\"[lr]",
+      "traduccion": "\"¡Arrepiéntete! ¡He dicho que te arrepientas[line len=2][cacheimage storage=凛fd特殊03d頬(中)][wvl canskip=0 time=500][stoplquake layer=all][chgfg textoff=0 last=凛fd特殊04b(中) time=200 storage=凛fd特殊03d頬(中) top=80 left=230]¿Oro?\"[lr]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "28407",
+      "original": "Saber abruptly sits up straight.",
+      "traduccion": "Saber se incorpora de golpe."
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "28408",
+      "original": "\"Hold it right there, Illyasviel.\"[lr]",
+      "traduccion": "\"Espera un momento, Illyasviel\".[lr]"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "28409",
+      "original": "\"Say 'ahhh.'\"[lr]",
+      "traduccion": "\"Di 'aaa'\".[lr]"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "28410",
+      "original": "\"A-ahhh...\"[lr]",
+      "traduccion": "\"A-aaa...\".[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "28411",
+      "original": "Illya crams the pear into my half-open mouth.",
+      "traduccion": "Illya me mete la pera en la boca entreabierta."
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "28412",
+      "original": "\"What, Saber?\"[lr]",
+      "traduccion": "\"¿Qué pasa, Saber?\"[lr]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "28413",
+      "original": "\"My patience (saving throw against petrification) also has its limits.\"[lr]",
+      "traduccion": "\"Mi paciencia (tirada de salvación contra la petrificación) también tiene sus límites\".[lr]"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "28414",
+      "original": "That was fast![lr]",
+      "traduccion": "¡Eso fue rápido![lr]"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "28415",
+      "original": "Sakura keeps sipping her tea with a downcast look.",
+      "traduccion": "Sakura sigue bebiendo el té con la mirada baja."
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "28416",
+      "original": "\"...Yeah, I think our ceasefire agreement just crumbled.\"[lr]",
+      "traduccion": "\"...Sí, creo que nuestro alto el fuego acaba de venirse abajo\".[lr]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "28417",
+      "original": "\"With a crash.\"[lr]",
+      "traduccion": "\"Con estrépito\".[lr]"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "28418",
+      "original": "\"Hang on, who collapsed a what now?\"",
+      "traduccion": "\"Espera, ¿qué se le vino abajo a quién?\""
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "28419",
+      "original": "\"Rin, your panties are on crooked.\"[lr]",
+      "traduccion": "\"Rin, tienes la ropa interior torcida\".[lr]"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "28420",
+      "original": "\"What? You're kidding.\"[lr]",
+      "traduccion": "\"¿Qué? Estás bromeando\".[lr]"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "28421",
+      "original": "\"That isn't the problem here!\"",
+      "traduccion": "\"¡Ese no es el problema!\""
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "28422",
+      "original": "\"Fight!\"[lr]",
+      "traduccion": "\"¡Peleen!\"[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "28423",
+      "original": "Fuji-nee clangs her disposable chopsticks on a plate.[lr]",
+      "traduccion": "Fuji-nee hace sonar sus palillos desechables contra un plato.[lr]"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "28425",
+      "original": "The tiger cheerfully breaks into an acapella melody, [stopmove][chgfg textoff=0 time=200 storage=藤fd特殊02c(中) last=藤fd特殊03_左構えb(中)]completely unhinged by her beer.[lr]",
+      "traduccion": "La tigresa se pone a cantar alegremente a capela, [stopmove][chgfg textoff=0 time=200 storage=藤fd特殊02c(中) last=藤fd特殊03_左構えb(中)]completamente desatada por la cerveza.[lr]"
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "28426",
+      "original": "Meanwhile, Illya is still leaning back against me, stuffing pear slices into my mouth.",
+      "traduccion": "Mientras tanto, Illya sigue recostada contra mí, metiéndome trozos de pera en la boca."
+    }
+  ]
+}

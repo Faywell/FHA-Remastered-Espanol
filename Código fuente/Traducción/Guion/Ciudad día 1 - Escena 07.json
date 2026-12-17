@@ -1,0 +1,455 @@
+{
+  "sha256_origen": "73f1d2b94e4b4036afb253b642c70b21bb054996066ada92e327f8e0bb43f00f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3vm73ncotmtqq20ltgmh3npebf.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "11578",
+      "original": "\"Huh...?\"[lr]",
+      "traduccion": "\"¿Eh...?\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "11579",
+      "original": "An odd thing crosses the corner of my eye in the middle of the bridge.[lr]",
+      "traduccion": "En mitad del puente, algo extraño me cruza por el rabillo del ojo.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "11580",
+      "original": "I pause and observe it, but I can't tell at all what it's trying to do or what it wants.[lr]",
+      "traduccion": "Me detengo a observarlo, pero no consigo averiguar qué intenta hacer ni qué quiere.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "11581",
+      "original": "\"...What is he doing?\"[lr]",
+      "traduccion": "\"...¿Qué está haciendo?\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "11582",
+      "original": "Fortunately, there aren't any people around.[lr]",
+      "traduccion": "Por suerte, no hay nadie alrededor.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "11583",
+      "original": "I climb up the steel frame and move to the other side to interrogate the suspicious person.",
+      "traduccion": "Subo por la estructura de acero al otro lado para interrogar al sospechoso."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "11584",
+      "original": "The road on the bridge is empty.[lr]",
+      "traduccion": "La calzada del puente está vacía.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "11585",
+      "original": "There's no road closure, yet there's not a single car passing by.[lr]",
+      "traduccion": "La circulación no está cortada y, aun así, no pasa ni un auto.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "11586",
+      "original": "There stands the most suspicious man.",
+      "traduccion": "Ahí está el tipo más sospechoso de todos."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "11587",
+      "original": "\"...Hey. What are you doing here?\"[lr]",
+      "traduccion": "\"...Oye. ¿Qué haces aquí?\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "11588",
+      "original": "\"You too. What are you trying to do walking around during the day without a particular objective?\"[lr]",
+      "traduccion": "\"Lo mismo te pregunto. ¿Qué pretendes paseándote de día sin rumbo fijo?\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "11589",
+      "original": "...This is the usual, but there's something refreshing about how much we don't get along.",
+      "traduccion": "...Lo de siempre, aunque hay algo refrescante en lo mal que nos llevamos."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "11590",
+      "original": "\"I'm acting within normal boundaries. The pedestrian bridge is down there. Why are you on the roadside? You're not a bird, so it's not like you to like high places...\"[lr]",
+      "traduccion": "\"Yo hago lo normal. El paso peatonal está ahí abajo. ¿Por qué estás al borde de la calzada? No eres un pájaro para que te gusten las alturas...\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "11591",
+      "original": "Oh. Yikes, it seems like he does.",
+      "traduccion": "Ah. Vaya, parece que sí le gustan."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "11592",
+      "original": "\"...Well, it's not like you excessively like high places, right?[lr]",
+      "traduccion": "\"...Bueno, tampoco es que te gusten demasiado las alturas, ¿no?[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "11593",
+      "original": "I'm also okay with them to a normal extent, but not enough to go every day.\"[lr]",
+      "traduccion": "A mí también me gustan hasta cierto punto, pero no tanto como para venir todos los días\".[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "11594",
+      "original": "...Wait. If it were a decent human being, that height would be scary no matter what.[lr]",
+      "traduccion": "...Un momento. A cualquiera en su sano juicio le daría miedo esta altura.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "11595",
+      "original": "I think it's wrong as a living creature to not be cautious about a place like that where you might fall to your death if you take a wrong step.[lr]",
+      "traduccion": "No me parece normal que un ser vivo se descuide en un sitio donde un paso en falso puede matarlo.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "11596",
+      "original": "Well, I won't say who, but...",
+      "traduccion": "En fin, no diré por quién lo digo, pero..."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "11597",
+      "original": "\"So why are you here?[lr]",
+      "traduccion": "\"Entonces, ¿por qué estás aquí?[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "11598",
+      "original": "It has nothing to do with me, so I want you to explain it exactly to me.\"[lr]",
+      "traduccion": "Como no tiene nada que ver conmigo, quiero que me expliques exactamente qué haces\".[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "11599",
+      "original": "\"I'm only here when I need to be. No matter how much time passes, my fundamental preferences don't change. The cause is my master.[lr]",
+      "traduccion": "\"Solo estoy aquí cuando hace falta. Por más tiempo que pase, mis gustos de fondo no cambian. Todo viene de mi Master.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "11600",
+      "original": "...Well, let's see. Just think that preferring high places is a strength when it comes to mages.\"[lr]",
+      "traduccion": "...Bueno, digamos que, para los magos, la afición por las alturas es una ventaja\".[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "11601",
+      "original": "\"Mrgh.\"",
+      "traduccion": "\"Mmm\"."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "11602",
+      "original": "We both go quiet, with indescribable expressions.[lr]",
+      "traduccion": "Los dos nos quedamos callados, con caras indescriptibles.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "11603",
+      "original": "I understand when he tells me to \"just think that.\"",
+      "traduccion": "Entiendo qué quiere decir con «digamos»."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "11604",
+      "original": "\"All right, I'll pretend like this conversation didn't happen. It would benefit us both for once.\"[lr]",
+      "traduccion": "\"De acuerdo, haré como si no hubiéramos tenido esta conversación. Por una vez nos conviene a los dos\".[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "11605",
+      "original": "\"That is sensible...but let me warn you. When you cross the ocean, hold back on that and sightseeing. You must avoid bridges more than towers. The bridge that appears in that one song in particular is a matter of life or death.\"[lr]",
+      "traduccion": "\"Es sensato... Pero te advierto algo. Cuando cruces el océano, no hagas eso ni te pongas a hacer turismo. Aléjate de los puentes más que de las torres. Sobre todo, evita el puente de aquella canción. Es cuestión de vida o muerte\".[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "11606",
+      "original": "\"I appreciate the valuable warning. So, can I change that fate?\"",
+      "traduccion": "\"Gracias por el valioso consejo. Entonces, ¿puedo cambiar ese destino?\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "11607",
+      "original": "\"Now. You might be able to postpone it depending on your effort, but...[lr]",
+      "traduccion": "\"Veamos. Tal vez logres aplazarlo si te esfuerzas, pero...[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "11608",
+      "original": "It seems like your fate isn't something you can change with just your effort.\"",
+      "traduccion": "No parece un destino que puedas cambiar por tu cuenta\"."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "11609",
+      "original": "Apparently you'll need to get help from others in order to make some definitive changes.[lr]",
+      "traduccion": "Por lo visto, necesitaré ayuda de los demás para cambiar las cosas de verdad.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "11610",
+      "original": "...The problem is that someone who is associated with Shirou Emiya is the devil that will knock him off of the bridge called the \"demon's gate.\"",
+      "traduccion": "...El problema es que cierta persona cercana a Shirou Emiya es el demonio que lo tirará del puente conocido como la «puerta del demonio»."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "11611",
+      "original": "\"That's not a warning. Don't make it a death sentence.\"[lr]",
+      "traduccion": "\"Eso no es una advertencia. No me condenes a muerte\".[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "11612",
+      "original": "\"What? You're mentally prepared, right? The winter River Thames is rough. Become an expert in swimming.\"[lr]",
+      "traduccion": "\"¿Qué? Ya estás mentalmente preparado, ¿no? En invierno, el Támesis está bravo. Aprende a nadar muy bien\".[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "11613",
+      "original": "He's laughing joyfully. Dammit, he thinks it's other people's business.",
+      "traduccion": "Se ríe encantado. Rayos, habla como si no fuera asunto suyo."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "11614",
+      "original": "\"...Ugh, I don't need to hear about that much into the future. I'm asking about the current bridge.[lr]",
+      "traduccion": "\"...Uf, no necesito oír cosas de un futuro tan lejano. Te pregunto por este puente, ahora.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "11615",
+      "original": "You must have something in mind taking position at a high place like this. Are you trying to continue the Holy Grail War?\"",
+      "traduccion": "Si elegiste un sitio tan alto, algo tendrás en mente. ¿Intentas continuar la Holy Grail War?\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "11616",
+      "original": "...Something that already happened.[lr]",
+      "traduccion": "...Algo que ya ocurrió.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "11617",
+      "original": "Based on a confrontation that has nothing to do with us, the Shirou Emiya who couldn't pass through the bridge before, is now able to.[lr]",
+      "traduccion": "Tras un enfrentamiento que no tiene nada que ver con nosotros, el Shirou Emiya que antes no podía cruzar el puente ahora sí puede.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "11618",
+      "original": "Shirou Emiya won't stand still on the night bridge anymore, but does Archer still plan to repeat this for as long as this Holy Grail War lasts?",
+      "traduccion": "Shirou Emiya ya no se quedará inmóvil en el puente de noche, pero ¿Archer piensa repetir esto mientras dure esta Holy Grail War?"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "11619",
+      "original": "\"'Continue the Holy Grail War,' huh... I certainly did have a fixation on fighting Saber.[lr]",
+      "traduccion": "\"‘Continuar la Holy Grail War’, ¿eh...? Es cierto que estaba empeñado en luchar contra Saber.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "11620",
+      "original": "But, my plan did slightly change. No, rather than a change in mind, I should say that I could see what I need to do now.\"[lr]",
+      "traduccion": "Pero mi plan cambió un poco. O, más bien, ahora veo qué tengo que hacer\".[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "11621",
+      "original": "\"Huh? Does that mean you're fighting whoever is continuing the Holy Grail War?\"",
+      "traduccion": "\"¿Eh? ¿Eso quiere decir que estás luchando contra quien mantiene en marcha la Holy Grail War?\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "11622",
+      "original": "\"I thought I had been narrowing down my aim to just that enemy from the start. That was a part of why I was monitoring the town from the rooftop of a building. I wonder how many times I've shot down familiars that have invaded Shinto.\"[lr]",
+      "traduccion": "\"Creía que, desde el principio, me había concentrado en ese enemigo. En parte por eso vigilaba la ciudad desde la azotea. ¿Cuántas veces habré abatido a los familiares que invadían Shinto?\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "11623",
+      "original": "\"Familiars... You mean those dog-like monsters?\"",
+      "traduccion": "\"¿Familiares...? ¿Te refieres a esos monstruos que parecen perros?\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "11624",
+      "original": "\"Yeah. It's a funny story, but I feel like I've been repeating it for many days. Now, I wonder when I realized that it was meaningless. Was it yesterday or just now?\"",
+      "traduccion": "\"Sí. Es curioso, pero siento que llevo muchos días repitiéndolo. Ahora me pregunto cuándo me di cuenta de que no servía de nada. ¿Ayer o hace un momento?\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "11625",
+      "original": "...Archer himself must not even know the reason he realized that that was \"meaningless.\"[lr]",
+      "traduccion": "...Ni el propio Archer debe de saber por qué se dio cuenta de que «no servía de nada».[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "11626",
+      "original": "Just like how the previous me and current me don't connect, Archer's actions don't connect either.",
+      "traduccion": "Así como no hay continuidad entre mi yo de antes y el de ahora, tampoco la hay entre las acciones de Archer."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "11627",
+      "original": "\"I see. Either way, you stopped sniping from the rooftop. Did you get tired of shooting down so many of them?\"[lr]",
+      "traduccion": "\"Entiendo. En cualquier caso, dejaste de disparar desde la azotea. ¿Te cansaste de abatir a tantos?\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "11628",
+      "original": "\"...'Get tired,' huh? I do feel like I have been repeating the same thing. However. Even if it is a day that doesn't change at all from yesterday, I don't get tired of things to the point of them feeling meaningless.[lr]",
+      "traduccion": "\"...‘Cansarme’, ¿eh? Sí, siento que llevo repitiendo lo mismo. Pero, aunque el día sea idéntico al anterior, no me canso hasta el punto de pensar que lo que hago carece de sentido.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "11629",
+      "original": "If I continued shooting based on whether I get tired of it or not, I would've been repeating the same thing for decades.\"",
+      "traduccion": "Si siguiera disparando hasta cansarme, habría repetido lo mismo durante décadas\"."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "11630",
+      "original": "\"...Even if nothing changes and no new things happen?\"[lr]",
+      "traduccion": "\"...¿Aunque no cambie nada ni ocurra nada nuevo?\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "11631",
+      "original": "\"Of course. Reality is different from a book that you're tired of reading. Even if it's a repetition of the same thing, there's no such thing as nothing happening.[lr]",
+      "traduccion": "\"Claro. La realidad es distinta de un libro que te cansaste de leer. Por mucho que se repita lo mismo, siempre pasa algo.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "11632",
+      "original": "If...tentatively, there was someone that was tired of that repetition, that person must've repeated the Holy Grail War a million, no, a trillion times.\"",
+      "traduccion": "Si... por poner un caso, alguien se cansara de repetirlo, tendría que haber repetido la Holy Grail War un millón de veces. No, un billón\"."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "11633",
+      "original": "Repeating a trillion times, huh?[lr]",
+      "traduccion": "¿Repetirlo un billón de veces?[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "11634",
+      "original": "But, as a result of repeating it a trillion times, Archer might've gotten tired of shooting.[lr]",
+      "traduccion": "Aunque, después de un billón de repeticiones, puede que Archer sí se haya cansado de disparar.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "11635",
+      "original": "I'm the same.[lr]",
+      "traduccion": "A mí me pasa lo mismo.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "11636",
+      "original": "According to Tohsaka, it's restarting and not looping, but I have no way of telling which version of Shirou Emiya I am.",
+      "traduccion": "Según Tohsaka, esto se reinicia en vez de dar vueltas en un bucle, pero no tengo forma de saber qué versión de Shirou Emiya soy."
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "11637",
+      "original": "\"...Oh well. So, why are you here after quitting shooting? Are you planning to break the bridge this time?\"[lr]",
+      "traduccion": "\"...En fin. ¿Por qué estás aquí ahora que dejaste de disparar? ¿Esta vez vas a romper el puente?\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "11638",
+      "original": "\"...Well. To be honest, I'm still not really sure.\"[lr]",
+      "traduccion": "\"...Bueno. Para ser sincero, todavía no estoy muy seguro\".[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "11639",
+      "original": "...He glares into the horizon.[lr]",
+      "traduccion": "...Clava la mirada en el horizonte.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "11640",
+      "original": "His sharp eyes that shoot through an enemy from a thousand miles away...are directed towards the mountains of Ryudou Temple.",
+      "traduccion": "Esos ojos agudos, capaces de abatir a un enemigo a mil millas, apuntan a las montañas del templo Ryudou."
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "11641",
+      "original": "\"Well, it's what you call excessive solicitude. Even if that was the case, I have no obligation to stay here. I'm just securing an advantageous position just in case.\"[lr]",
+      "traduccion": "\"En fin, es lo que llamarías preocuparse de más. Aunque fuera así, no tengo obligación de quedarme aquí. Solo estoy asegurando una posición ventajosa por si acaso\".[lr]"
+    }
+  ]
+}

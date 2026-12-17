@@ -1,0 +1,21 @@
+{
+  "sha256_origen": "ed1943d8eb25d2c743f426c80479011e29362ac930a4475f23a283f6cd454f64",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/47u0i5evkjb60lhc11kjhemtjp.epk",
+  "entradas": [
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "852",
+      "original": "[font italic=true]\"Trace... (Begin...)\"[font italic=false][lr]",
+      "traduccion": "[font italic=true]\"Trace... (Inicio...)\"[font italic=false][lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "855",
+      "original": "[font italic=true]\"...On. (...Projection.)\"[font italic=false][lr]",
+      "traduccion": "[font italic=true]\"...On. (...Proyección.)\"[font italic=false][lr]"
+    }
+  ]
+}

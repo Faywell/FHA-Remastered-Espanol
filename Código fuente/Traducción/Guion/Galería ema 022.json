@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "4dda097ce96b57ca1c4a34521a46e96630c8cb1c182266ca77860044e6c85c82",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7s4aq5n6vdkirehkptacdputud.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41538",
+      "original": "\"'Sakura's maid outfit (Left) is in a waitress style.[br]Rider's (Right) dressed as a maid from Tsukihime.'[br]                                                [line len=1]Character Artist.\"",
+      "traduccion": "\"«El atuendo de sirvienta de Sakura (izquierda) es de camarera.[br] Rider (derecha) va vestida de sirvienta de Tsukihime».[br]                                                [line len=1]El ilustrador de personajes.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41539",
+      "original": "\"Rider's super thoroughbred ponytail is wonderful, but Sakura looks great in that, too.\"",
+      "traduccion": "\"La cola de caballo de pura sangre de Rider es maravillosa, pero a Sakura también le queda muy bien el atuendo.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41541",
+      "original": "\"Why do you look so eager? There's no punchline.[br][cacheimage storage=凛巫女服01d(中)][wvl][chgfg time=300 storage=凛巫女服01d(中)] She's the kind of girl that really shines [move textoff=0 spread=1 mx=565 magnify=1 time=250 my=190 path=(552,200,255,1)(538,208,255,1.179)(516,219,0,1) storage=020_溜息 accel=-2 spline=1]if you compliment her at the right time.\"[wm canskip=0]",
+      "traduccion": "\"¿Por qué esa cara de expectativa? No hay ningún chiste.[br][cacheimage storage=凛巫女服01d(中)][wvl][chgfg time=300 storage=凛巫女服01d(中)] Es de las chicas que brillan de verdad [move textoff=0 spread=1 mx=565 magnify=1 time=250 my=190 path=(552,200,255,1)(538,208,255,1.179)(516,219,0,1) storage=020_溜息 accel=-2 spline=1]si las halagas en el momento justo.\"[wm canskip=0]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41542",
+      "original": "\"...I worry for your apprentice's fate.\"",
+      "traduccion": "\"...Me preocupa el futuro de tu aprendiz.\""
+    }
+  ]
+}

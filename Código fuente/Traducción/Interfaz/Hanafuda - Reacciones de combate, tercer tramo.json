@@ -1,0 +1,399 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 3219,
+      "columna": "string",
+      "id": "321073",
+      "original": "There's a thrill to be found in defeat.",
+      "traduccion": "Hasta perder tiene su emoción."
+    },
+    {
+      "linea": 3220,
+      "columna": "string",
+      "id": "321074",
+      "original": "One move too slow.",
+      "traduccion": "Una jugada demasiado tarde."
+    },
+    {
+      "linea": 3221,
+      "columna": "string",
+      "id": "321075",
+      "original": "I hope you aren't being hasty, Master.",
+      "traduccion": "Espero que no te estés precipitando, Master."
+    },
+    {
+      "linea": 3222,
+      "columna": "string",
+      "id": "321076",
+      "original": "Rare, but it happens.",
+      "traduccion": "Es raro, pero pasa."
+    },
+    {
+      "linea": 3223,
+      "columna": "string",
+      "id": "321077",
+      "original": "It's nice to have such splendid cards sometimes.",
+      "traduccion": "Da gusto tener cartas así de espléndidas de vez en cuando."
+    },
+    {
+      "linea": 3224,
+      "columna": "string",
+      "id": "321078",
+      "original": "This is fine.",
+      "traduccion": "Así está bien."
+    },
+    {
+      "linea": 3225,
+      "columna": "string",
+      "id": "321079",
+      "original": "I won't simply let you have it.",
+      "traduccion": "No voy a dejar que te la lleves sin más."
+    },
+    {
+      "linea": 3226,
+      "columna": "string",
+      "id": "321080",
+      "original": "Oh, a misstep.",
+      "traduccion": "Ah, qué mal paso."
+    },
+    {
+      "linea": 3227,
+      "columna": "string",
+      "id": "321081",
+      "original": "You took that from me. Heh heh heh.",
+      "traduccion": "Me la quitaste. Je, je, je."
+    },
+    {
+      "linea": 3228,
+      "columna": "string",
+      "id": "321082",
+      "original": "Oh, you're using that?",
+      "traduccion": "Ah, ¿vas a usar eso?"
+    },
+    {
+      "linea": 3229,
+      "columna": "string",
+      "id": "321083",
+      "original": "All things are fleeting, indeed.",
+      "traduccion": "Todas las cosas son efímeras, en efecto."
+    },
+    {
+      "linea": 3230,
+      "columna": "string",
+      "id": "321084",
+      "original": "Very well played!",
+      "traduccion": "¡Muy bien jugado!"
+    },
+    {
+      "linea": 3231,
+      "columna": "string",
+      "id": "321085",
+      "original": "Hm. Is the tide changing?",
+      "traduccion": "Mmm. ¿Está cambiando el rumbo de la partida?"
+    },
+    {
+      "linea": 3232,
+      "columna": "string",
+      "id": "321086",
+      "original": "That was off the mark.",
+      "traduccion": "Eso no dio en el blanco."
+    },
+    {
+      "linea": 3233,
+      "columna": "string",
+      "id": "321087",
+      "original": "Well, that was amusing.",
+      "traduccion": "Bueno, eso me divirtió."
+    },
+    {
+      "linea": 3234,
+      "columna": "string",
+      "id": "321088",
+      "original": "Is it only the field that flows?",
+      "traduccion": "¿Solo cambia lo que hay en la mesa?"
+    },
+    {
+      "linea": 3235,
+      "columna": "string",
+      "id": "321089",
+      "original": "...Oh?",
+      "traduccion": "...¿Ah?"
+    },
+    {
+      "linea": 3236,
+      "columna": "string",
+      "id": "321090",
+      "original": "I don't intend to go easy on you.",
+      "traduccion": "No pienso contenerme contigo."
+    },
+    {
+      "linea": 3237,
+      "columna": "string",
+      "id": "321091",
+      "original": "I won't need to get serious.",
+      "traduccion": "No tendré que ponerme serio."
+    },
+    {
+      "linea": 3238,
+      "columna": "string",
+      "id": "321092",
+      "original": "My Master's going to scold me.",
+      "traduccion": "Mi Master me va a regañar."
+    },
+    {
+      "linea": 3239,
+      "columna": "string",
+      "id": "321093",
+      "original": "That's still on the table, eh?",
+      "traduccion": "Eso todavía está sobre la mesa, ¿eh?"
+    },
+    {
+      "linea": 3240,
+      "columna": "string",
+      "id": "321094",
+      "original": "Are you sure you want to show me that?",
+      "traduccion": "¿Seguro que quieres mostrarme eso?"
+    },
+    {
+      "linea": 3241,
+      "columna": "string",
+      "id": "321095",
+      "original": "Intriguing. There you go.",
+      "traduccion": "Interesante. Ahí tienes."
+    },
+    {
+      "linea": 3242,
+      "columna": "string",
+      "id": "321096",
+      "original": "Can you respond to my secret technique?",
+      "traduccion": "¿Podrás contrarrestar mi técnica secreta?"
+    },
+    {
+      "linea": 3243,
+      "columna": "string",
+      "id": "321097",
+      "original": "Are you swifter than a swallow?",
+      "traduccion": "¿Eres más veloz que una golondrina?"
+    },
+    {
+      "linea": 3244,
+      "columna": "string",
+      "id": "321098",
+      "original": "...No helping it.",
+      "traduccion": "...No hay remedio."
+    },
+    {
+      "linea": 3245,
+      "columna": "string",
+      "id": "321099",
+      "original": "You do enjoy long pauses, don't you?",
+      "traduccion": "Te gustan las pausas largas, ¿eh?"
+    },
+    {
+      "linea": 3246,
+      "columna": "string",
+      "id": "321100",
+      "original": "It's about time to settle this.",
+      "traduccion": "Ya va siendo hora de resolver esto."
+    },
+    {
+      "linea": 3247,
+      "columna": "string",
+      "id": "321101",
+      "original": "My Master has a short temper, you see.",
+      "traduccion": "Verás, mi Master tiene poca paciencia."
+    },
+    {
+      "linea": 3248,
+      "columna": "string",
+      "id": "321102",
+      "original": "Many a little makes a nickel.",
+      "traduccion": "De poquito en poquito se junta mucho."
+    },
+    {
+      "linea": 3249,
+      "columna": "string",
+      "id": "321103",
+      "original": "How many more points until you die?",
+      "traduccion": "¿Cuántos puntos te quedan antes de morir?"
+    },
+    {
+      "linea": 3250,
+      "columna": "string",
+      "id": "321104",
+      "original": "According to my calculations... Die.",
+      "traduccion": "Según mis cálculos... Muere."
+    },
+    {
+      "linea": 3251,
+      "columna": "string",
+      "id": "321105",
+      "original": "Tsk. Playing dirty.",
+      "traduccion": "Tsk. Qué juego tan sucio."
+    },
+    {
+      "linea": 3252,
+      "columna": "string",
+      "id": "321106",
+      "original": "Are my glasses cracked...!?",
+      "traduccion": "¡¿Se me agrietaron los anteojos...?!"
+    },
+    {
+      "linea": 3253,
+      "columna": "string",
+      "id": "321107",
+      "original": "Kane, kanenenenenenene!?",
+      "traduccion": "¡¿Kane, kanenenenenenene?!"
+    },
+    {
+      "linea": 3254,
+      "columna": "string",
+      "id": "321108",
+      "original": "Will you show up, Yukino-G?",
+      "traduccion": "¿Vas a aparecer, Yukino-G?"
+    },
+    {
+      "linea": 3255,
+      "columna": "string",
+      "id": "321109",
+      "original": "Kane you hear my heart pounding!?",
+      "traduccion": "¡¿Kane, oyes cómo me late el corazón?!"
+    },
+    {
+      "linea": 3256,
+      "columna": "string",
+      "id": "321110",
+      "original": "Observe each of our personalities in our work.",
+      "traduccion": "Fíjate en cómo se refleja nuestra personalidad en lo que hacemos."
+    },
+    {
+      "linea": 3257,
+      "columna": "string",
+      "id": "321111",
+      "original": "Hm, a bit of cheating.",
+      "traduccion": "Mmm, un poco de trampa."
+    },
+    {
+      "linea": 3258,
+      "columna": "string",
+      "id": "321112",
+      "original": "Bad luck isn't luck. It's talent.",
+      "traduccion": "Lo mío no es mala suerte. Es talento."
+    },
+    {
+      "linea": 3259,
+      "columna": "string",
+      "id": "321113",
+      "original": "...Tsk.",
+      "traduccion": "...Tsk."
+    },
+    {
+      "linea": 3260,
+      "columna": "string",
+      "id": "321114",
+      "original": "Get your unwanted kids in order.",
+      "traduccion": "Pon en orden a tus niños indeseados."
+    },
+    {
+      "linea": 3261,
+      "columna": "string",
+      "id": "321115",
+      "original": "Hehe.",
+      "traduccion": "Je, je."
+    },
+    {
+      "linea": 3262,
+      "columna": "string",
+      "id": "321116",
+      "original": "Kane, cower before my genius.",
+      "traduccion": "Kane, tiembla ante mi genio."
+    },
+    {
+      "linea": 3263,
+      "columna": "string",
+      "id": "321117",
+      "original": "The AC's so strong here.",
+      "traduccion": "Qué fuerte está el aire acondicionado aquí."
+    },
+    {
+      "linea": 3264,
+      "columna": "string",
+      "id": "321118",
+      "original": "Next.",
+      "traduccion": "Siguiente."
+    },
+    {
+      "linea": 3265,
+      "columna": "string",
+      "id": "321119",
+      "original": "How boring.",
+      "traduccion": "Qué aburrido."
+    },
+    {
+      "linea": 3266,
+      "columna": "string",
+      "id": "321120",
+      "original": "Didn't copy this for nothing.",
+      "traduccion": "No copié esto para nada."
+    },
+    {
+      "linea": 3267,
+      "columna": "string",
+      "id": "321121",
+      "original": "Hm.",
+      "traduccion": "Mmm."
+    },
+    {
+      "linea": 3268,
+      "columna": "string",
+      "id": "321122",
+      "original": "Kane, do you feel fate at work?",
+      "traduccion": "Kane, ¿sientes la mano del destino?"
+    },
+    {
+      "linea": 3269,
+      "columna": "string",
+      "id": "321123",
+      "original": "Kaaane Kane Kane Kane Kane!",
+      "traduccion": "¡Kaaane, Kane, Kane, Kane, Kane!"
+    },
+    {
+      "linea": 3271,
+      "columna": "string",
+      "id": "321125",
+      "original": "Hm. I could do the same, but...",
+      "traduccion": "Mmm. Podría hacer lo mismo, pero..."
+    },
+    {
+      "linea": 3272,
+      "columna": "string",
+      "id": "321126",
+      "original": "Surely you don't think this is a trap.",
+      "traduccion": "Seguro que no crees que esto sea una trampa."
+    },
+    {
+      "linea": 3273,
+      "columna": "string",
+      "id": "321127",
+      "original": "I didn't mean to give you that.",
+      "traduccion": "No quería darte eso."
+    },
+    {
+      "linea": 3274,
+      "columna": "string",
+      "id": "321128",
+      "original": "But I won't let this go.",
+      "traduccion": "Pero no lo voy a dejar pasar."
+    },
+    {
+      "linea": 3275,
+      "columna": "string",
+      "id": "321129",
+      "original": "I'll do something clever.",
+      "traduccion": "Se me ocurrirá algo ingenioso."
+    }
+  ]
+}

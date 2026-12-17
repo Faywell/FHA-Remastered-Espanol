@@ -1,0 +1,350 @@
+{
+  "sha256_origen": "22e6a338ab92c2fa91c1cc0f7e13a36b4d21ad78f8a6a8141b1d756b01308be1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/468budr1lrl64qv9hfp5t4pk0k.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "14529",
+      "original": "I move around the park while humming.[lr]",
+      "traduccion": "Recorro el parque tarareando.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "14530",
+      "original": "It was an afternoon patrol without any results, but I'm not unsatisfied.[lr]",
+      "traduccion": "La ronda de la tarde no dio ningún resultado, pero no me molesta.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "14531",
+      "original": "After all, it's a perfect sunny day.[lr]",
+      "traduccion": "Al fin y al cabo, hace un día de sol perfecto.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "14532",
+      "original": "There's no doubt that my footsteps are also light and bouncy.",
+      "traduccion": "Hasta camino con el paso más ligero."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "14533",
+      "original": "\"Hmm, nothing's happening, but this is fine.\"[lr]",
+      "traduccion": "\"Mmm, no pasa nada, pero así está bien.\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "14534",
+      "original": "Happiness is rather cheap.[lr]",
+      "traduccion": "La felicidad sale bastante barata.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "14535",
+      "original": "I want to slowly take in my happiness among strangers on days like this.[lr]",
+      "traduccion": "En días así quiero saborear mi felicidad con calma, rodeado de desconocidos.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "14536",
+      "original": "Man, on a peaceful afternoon like this, I don't want to[fadein time=300 storage=black][rep fliplr=0 storages=凛私服05b(中),セイバー私服01a(中) time=300 flipud=0 poss=r,l bg=black indexes=1000,2000][wait canskip=0 time=400][rep fliplr=0 storages=凛私服06d(中),セイバー私服13a(中) time=300 flipud=0 poss=r,l bg=black indexes=1000,2000] run into this pair,[lr]",
+      "traduccion": "Uf, en una tarde tan tranquila no quiero[fadein time=300 storage=black][rep fliplr=0 storages=凛私服05b(中),セイバー私服01a(中) time=300 flipud=0 poss=r,l bg=black indexes=1000,2000][wait canskip=0 time=400][rep fliplr=0 storages=凛私服06d(中),セイバー私服13a(中) time=300 flipud=0 poss=r,l bg=black indexes=1000,2000] toparme con este par[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "14537",
+      "original": "[wait canskip=0 time=400][rep fliplr=0 storages=桜私服04c(中),ライダー私服01d(中) time=300 flipud=0 poss=l,r bg=black indexes=1000,2000]or this pair please, I beg of you, God[line len=3]",
+      "traduccion": "[wait canskip=0 time=400][rep fliplr=0 storages=桜私服04c(中),ライダー私服01d(中) time=300 flipud=0 poss=l,r bg=black indexes=1000,2000]ni con este otro. Por favor, te lo suplico, Dios[line len=3]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "14538",
+      "original": "[line len=3]What was that just now?[lr]",
+      "traduccion": "[line len=3]¿Qué fue eso?[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "14539",
+      "original": "I feel like something rather physical for an oracle got tangled around my right ankle.",
+      "traduccion": "Siento que algo demasiado físico para ser una señal divina se enreda en mi tobillo derecho."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "14540",
+      "original": "\"...No. No way, no freaking way.\"[lr]",
+      "traduccion": "\"...No. No puede ser. No puede ser, maldita sea.\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "14541",
+      "original": "I complain as much as I can while crossing my heart.[lr]",
+      "traduccion": "Protesto todo lo que puedo mientras hago la señal de la cruz.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "14542",
+      "original": "In an instant,[lr]",
+      "traduccion": "En un instante,[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "14543",
+      "original": "Shirou Emiya is reeled in somewhere in public, without being noticed by anyone.",
+      "traduccion": "alguien pesca a Shirou Emiya en pleno espacio público sin que nadie se dé cuenta."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "14544",
+      "original": "\"...Fish!\"[lr]",
+      "traduccion": "\"...¡Pescado!\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "14545",
+      "original": "I roll over on the tiled floor.[lr]",
+      "traduccion": "Ruedo sobre un suelo de baldosas.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "14546",
+      "original": "I stop spinning (abduction complete),[lr]",
+      "traduccion": "Dejo de dar vueltas (secuestro consumado),[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "14547",
+      "original": "the red string disappears as if nothing happened (destruction of evidence),[lr]",
+      "traduccion": "el hilo rojo desaparece como si nada (eliminación de pruebas),[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "14548",
+      "original": "and the girl who is clearly the main culprit greets the catch acting like she had nothing to do with it.",
+      "traduccion": "y la chica que a todas luces es la culpable saluda a su presa como si no tuviera nada que ver."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "14549",
+      "original": "\"Good day. What a coincidence, Shirou Emiya.\"[lr]",
+      "traduccion": "\"Buenas tardes. Qué coincidencia, Shirou Emiya.\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "14551",
+      "original": "I stand up while brushing off dust.[lr]",
+      "traduccion": "Me levanto y me sacudo el polvo.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "14552",
+      "original": "Of course, with unwavering scornful eyes as if to say, \"What's going on? I'm ready to fight unless you give me a good excuse or two.\"",
+      "traduccion": "Por supuesto, la miro con un desprecio firme, como diciendo: \"¿Qué está pasando? Si no me das una o dos buenas excusas, estoy listo para pelear\"."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "14553",
+      "original": "\"Oh? Is there anything wrong? It does not seem like you have any external wounds as far as I can see.\"[lr]",
+      "traduccion": "\"¿Ah? ¿Ocurre algo? Hasta donde puedo ver, no tiene ninguna herida externa.\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "14554",
+      "original": "Guh, defensive strength of steel.[lr]",
+      "traduccion": "Ghh. Tiene una defensa de acero.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "14555",
+      "original": "It seems like my glare isn't enough to cause any damage on the girl.",
+      "traduccion": "Parece que mi mirada no basta para hacerle el menor daño."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "14556",
+      "original": "\"...That's right. I forgot that she never feels any remorse at all unless it's her own failure...\"[lr]",
+      "traduccion": "\"...Cierto. Olvidé que nunca se arrepiente de nada a menos que haya cometido un error...\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "14557",
+      "original": "To be exact, her own failure that she screwed up herself.[lr]",
+      "traduccion": "Para ser preciso, un error que reconozca como suyo.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "14558",
+      "original": "She will only reflect on her actions when it's something that she feels at fault for.[lr]",
+      "traduccion": "Solo reflexiona sobre lo que hizo si siente que fue culpa suya.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "14559",
+      "original": "So, this action must seem \"correct\" to her.",
+      "traduccion": "Así que debe de pensar que hizo lo \"correcto\"."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "14560",
+      "original": "\"Hey. Were you the type of person to do stuff like this?\"[lr]",
+      "traduccion": "\"Oye. ¿Siempre has sido de hacer cosas así?\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "14561",
+      "original": "\"I usually do not, but it was your request this time.[lr]",
+      "traduccion": "\"Normalmente no, pero en esta ocasión me lo pidió usted.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "14562",
+      "original": "You told me to talk to you if I have the time.\"[lr]",
+      "traduccion": "Me dijo que le hablara si tenía tiempo.\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "14563",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "14564",
+      "original": "I tilt my head in confusion.",
+      "traduccion": "Inclino la cabeza, confundido."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "14565",
+      "original": "\"What? Did I ever say myself that I wanted you to do this kind of thing to me?\"[lr]",
+      "traduccion": "\"¿Qué? ¿Cuándo te pedí que me hicieras algo así?\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "14566",
+      "original": "\"You certainly did. You told me to capture you using my Holy Shroud that I'm good at using.\"[lr]",
+      "traduccion": "\"Sin duda me lo pidió. Me dijo que lo capturara usando el Holy Shroud que tan bien sé manejar.\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "14567",
+      "original": "\"Mrgh.\"[lr]",
+      "traduccion": "\"Mmmgh.\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "14568",
+      "original": "...Hmm. I don't recall, but it's starting to sound like I've brought this upon myself.",
+      "traduccion": "...Mmm. No me acuerdo, pero empieza a sonar como si me lo hubiera buscado."
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "14569",
+      "original": "\"...Got it. I'm not aware of it, but that's my mistake. I'd like for you to talk to me normally from now on.\"[lr]",
+      "traduccion": "\"...Entendido. No lo recuerdo, pero la culpa es mía. De ahora en adelante, quiero que me hables de forma normal.\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "14570",
+      "original": "\"Yes. I, too, was worried about whether we would be able to have a normal conversation in this kind of situation.\"[lr]",
+      "traduccion": "\"Sí. También me preocupaba que, en una situación así, no pudiéramos conversar con normalidad.\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "14571",
+      "original": "She's almost getting it.[lr]",
+      "traduccion": "Casi lo entiende.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "14572",
+      "original": "She's right to feel worried about that.[lr]",
+      "traduccion": "En eso tiene motivos para preocuparse.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "14573",
+      "original": "It's correct, so I want her to worry about whether it's okay for her to do something like this from now on.",
+      "traduccion": "Y, ya que acierta en eso, me gustaría que en adelante también se preguntara si está bien hacer cosas así."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "14574",
+      "original": "\"...Phew. Anyway, hello, Caren. How rare for us to meet at a place like this.\"[lr]",
+      "traduccion": "\"...Uf. En fin, hola, Caren. Qué raro encontrarnos en un lugar como este.\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "14575",
+      "original": "\"Yes. I also did not think that I'd be able to speak with you at this hour.\"[lr]",
+      "traduccion": "\"Sí. Yo tampoco esperaba poder hablar con usted a esta hora.\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "14576",
+      "original": "\"Yeah, you were saying something like that. Was it... You have to be at the church during the day or something?[lr]",
+      "traduccion": "\"Cierto, me dijiste algo parecido. ¿Era que... tienes que estar en la iglesia de día o algo así?[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "14577",
+      "original": "Is it all right for you to be here right now?\"",
+      "traduccion": "¿Puedes estar aquí ahora?\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "14578",
+      "original": "\"There's exceptions to anything. It's not impossible to even go out into town for a bit.\"[lr]",
+      "traduccion": "\"Todo tiene sus excepciones. Salir un rato a la ciudad tampoco es imposible.\"[lr]"
+    }
+  ]
+}

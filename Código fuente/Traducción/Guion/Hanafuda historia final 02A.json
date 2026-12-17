@@ -1,0 +1,350 @@
+{
+  "sha256_origen": "8269637518b4a65e3d3a9bfd4b41e738e9760b3363bc28cf57df8a0de31ced5b",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7n0fcromg8i3k79dg0vrrrg0pp.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44292",
+      "original": "\"Hah, haah, haaah... We won, but... Taiga, that was...\"",
+      "traduccion": "\"Ja, jaa, jaaa... Ganamos, pero... Taiga, eso fue...\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44293",
+      "original": "\"Heh. A ruthless coup de grace... You've grown strong, Illya...\"[nolr][p]",
+      "traduccion": "\"Je. Un golpe de gracia despiadado... Te has hecho fuerte, Illya...\"[nolr][p]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44294",
+      "original": "\"I knew it...! Hang in there, Taiga! Why did you hold back!?\"",
+      "traduccion": "\"¡Lo sabía...! ¡Resiste, Taiga! ¿¡Por qué te contuviste!?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "44295",
+      "original": "\"The Taiga I know would never die!\"",
+      "traduccion": "\"¡La Taiga que conozco nunca se moriría!\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "44296",
+      "original": "\"I mean, seriously, you never die no matter what happens! I bet you'd give cockroaches a run for their money in sheer survival ability, so why...!?\"",
+      "traduccion": "\"¡Lo digo en serio! ¡Pase lo que pase, nunca te mueres! ¡Apuesto a que hasta las cucarachas envidian tu capacidad de sobrevivir! ¿¡Entonces por qué...!?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "44297",
+      "original": "\"Oof, that cuts me deep...[l][hffacechg chara=藤ねえ face=まったく2 layer=0 time=200][say storage=HSTRE2_TIG_0030 _name=藤ねえ] But it's okay, Illya. You fought well.\"",
+      "traduccion": "\"Uf, eso me dolió en el alma...[l][hffacechg chara=藤ねえ face=まったく2 layer=0 time=200][say storage=HSTRE2_TIG_0030 _name=藤ねえ] Pero tranquila, Illya. Peleaste bien.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "44298",
+      "original": "\"You don't need my help anymore.\"",
+      "traduccion": "\"Ya no necesitas mi ayuda.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "44299",
+      "original": "\"Servants disappear when the Holy Grail War ends. So before the end, as your master, I just wanted to be the bedrock for...your growth...\"",
+      "traduccion": "\"Los Servants desaparecen cuando acaba la Holy Grail War. Así que, antes del final, como tu maestra, solo quería aportar mi granito de arena... para que pudieras crecer...\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "44300",
+      "original": "\"No...! [l][hfwww layer=1][say storage=HSTRE2_BIR_0060 _name=ブルマイリヤ]It's all wrong, Taiga! You aren't supposed to be this cool of a character!\"",
+      "traduccion": "\"¡No...! [l][hfwww layer=1][say storage=HSTRE2_BIR_0060 _name=ブルマイリヤ]¡Así no va la cosa, Taiga! ¡Se supone que tu personaje no es tan genial!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "44301",
+      "original": "\"Also, [l][hfchance layer=1][say storage=HSTRE2_BIR_0090 _name=ブルマイリヤ]I don't understand![lr]",
+      "traduccion": "\"Además, [l][hfchance layer=1][say storage=HSTRE2_BIR_0090 _name=ブルマイリヤ]¡no lo entiendo![lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "44302",
+      "original": "[hffacechg chara=ブルマイリヤ face=哀2 layer=1 time=200]Are you telling me that you turned into experience points for me to level up?\"",
+      "traduccion": "[hffacechg chara=ブルマイリヤ face=哀2 layer=1 time=200]¿Me estás diciendo que te convertiste en puntos de experiencia para que yo subiera de nivel?\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "44303",
+      "original": "\"...Heh. That's the dead simple truth. Hehe...\"",
+      "traduccion": "\"...Je. Es la pura y simple verdad. Je, je...\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "44304",
+      "original": "\"But it's okay, Illya.[lr]",
+      "traduccion": "\"Pero no pasa nada, Illya.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "44305",
+      "original": "Let's just say you can be my dream now...\"",
+      "traduccion": "Digamos que ahora puedes vivir mi sueño...\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "44306",
+      "original": "\"That sounds like it would be a huge pain in the butt. [l][hfchance layer=1][say storage=HSTRE2_BIR_0140 _name=ブルマイリヤ]I don't want this at all![lr]",
+      "traduccion": "\"Eso suena a un fastidio enorme. [l][hfchance layer=1][say storage=HSTRE2_BIR_0140 _name=ブルマイリヤ]¡No quiero nada de esto![lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "44307",
+      "original": "[hfwww layer=1]And I have no idea what you're talking about!\"",
+      "traduccion": "[hfwww layer=1]¡Y no tengo idea de qué estás hablando!\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "44308",
+      "original": "\"Hurgh...[l][hffeelblue layer=0][say storage=HSTRE2_TIG_0110 _name=藤ねえ]blargh.\"",
+      "traduccion": "\"Urgh...[l][hffeelblue layer=0][say storage=HSTRE2_TIG_0110 _name=藤ねえ] blargh.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "44310",
+      "original": "\"The stars are moving on their own... Is that the Holy Grail...?\"[nolr][p]",
+      "traduccion": "\"Las estrellas se mueven solas... ¿Será el Holy Grail...?\"[nolr][p]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "44311",
+      "original": "\"You've done well to arrive here, traveler from another world. In the name of celestial motion, I shall grant you one wish.\"",
+      "traduccion": "\"Has hecho bien en llegar hasta aquí, viajera de otro mundo. En nombre del movimiento de los astros, te concederé un deseo.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "44312",
+      "original": "\"A wish...? My wish?\"",
+      "traduccion": "\"¿Un deseo...? ¿Mi deseo?\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "44313",
+      "original": "\"Right! Make the whole world into a gym...!\"[wait canskip=0 time=800]",
+      "traduccion": "\"¡Claro! ¡Convierte el mundo entero en un gimnasio...!\"[wait canskip=0 time=800]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "44314",
+      "original": "\"...No, I don't care about that anymore. If you're a god, then bring Taiga back to life.\"[wm canskip=0]",
+      "traduccion": "\"...No, ya no me importa. Si eres un dios, devuelve a Taiga a la vida.\"[wm canskip=0]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "44315",
+      "original": "\"...Oh? [l][hfwww layer=0][say storage=HSTRE2_HSI_0030 _name=星神]You could ask me to make you the heroine of your own storyline, you know.\"",
+      "traduccion": "\"...¿Ah, sí? [l][hfwww layer=0][say storage=HSTRE2_HSI_0030 _name=星神]Sabes que podrías pedirme ser la heroína de tu propia historia.\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "44316",
+      "original": "\"Sadly, that won't happen... And if it was going to be all official, then that wish would belong to the Illya of this world.\"",
+      "traduccion": "\"Por desgracia, eso no va a pasar... Y si fuera a ser oficial, ese deseo le tocaría a la Illya de este mundo.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "44317",
+      "original": "\"I'm the Master of this strange Servant. I have to look after her.\"",
+      "traduccion": "\"Yo soy la Master de esta Servant tan rara. Tengo que cuidar de ella.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "44318",
+      "original": "\"...Are you sure?\"",
+      "traduccion": "\"...¿Estás segura?\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "44319",
+      "original": "\"At this rate, both of you will take on peculiar character traits...\"",
+      "traduccion": "\"A este paso, las dos acabarán teniendo rasgos muy peculiares...\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "44320",
+      "original": "\"And you'll be destined to play nothing but peculiar roles in peculiar worlds.\"",
+      "traduccion": "\"Y estarán destinadas a interpretar papeles peculiares en mundos peculiares.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "44321",
+      "original": "\"I'll be blunt. A harsh fate lies in store for you.\"",
+      "traduccion": "\"Te lo diré sin rodeos. Les espera un destino duro.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "44322",
+      "original": "\"...Yeah. I think I know what you mean.\"",
+      "traduccion": "\"...Sí. Creo que entiendo a qué te refieres.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "44323",
+      "original": "\"Taiga and I are going to learn about a lot of events, and we won't get to interact with any normal timelines' stories because we know them all.\"",
+      "traduccion": "\"Taiga y yo vamos a enterarnos de muchas cosas, y como ya sabremos lo que pasa en todas las líneas temporales normales, no podremos participar en sus historias.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "44324",
+      "original": "\"Um, it's like we'll be ghosts haunting a bunch of different worlds, right?\"",
+      "traduccion": "\"A ver... Es como si fuéramos fantasmas que rondan por distintos mundos, ¿no?\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "44325",
+      "original": "\"Correct. Scene shifters, if you will.\"",
+      "traduccion": "\"Exacto. Tramoyistas, por así decirlo.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "44326",
+      "original": "\"Yeah. But that also means anything could happen. While we won't have a home to go back to, we can go anywhere.\"",
+      "traduccion": "\"Sí. Pero eso también significa que podría pasar cualquier cosa. No tendremos un hogar al que volver, pero podremos ir adonde queramos.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "44327",
+      "original": "\"It would be lonely all by myself, but I won't be bored with that loud idiot around. It's actually a happy ending, if you think about it.\"",
+      "traduccion": "\"Me sentiría sola sin compañía, pero con esa tonta escandalosa cerca no me voy a aburrir. Si lo piensas bien, es un final feliz.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "44328",
+      "original": "\"I see... Then I will question you no further.[lr]",
+      "traduccion": "\"Entiendo... Entonces no haré más preguntas.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "44329",
+      "original": "[hfwww layer=0][nolr]Return to life, Servant. Use your power to spread chaos through the world!\"[p]",
+      "traduccion": "[hfwww layer=0][nolr]Vuelve a la vida, Servant. ¡Usa tu poder para sembrar el caos por el mundo!\"[p]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "44330",
+      "original": "\"Farewell. If we are still fated to meet again, let it be in a hundred years!\"[nolr][p]",
+      "traduccion": "\"Adiós. Si el destino quiere que nos encontremos otra vez, ¡que sea dentro de cien años!\"[nolr][p]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "44332",
+      "original": "\"Taiga! [hffacechg chara=ブルマイリヤ face=感動 layer=1 left=7 top=397 time=200][l][say storage=HSTRE2_BIR_0320 _name=ブルマイリヤ]Thank goodness, you woke up!\"",
+      "traduccion": "\"¡Taiga! [hffacechg chara=ブルマイリヤ face=感動 layer=1 left=7 top=397 time=200][l][say storage=HSTRE2_BIR_0320 _name=ブルマイリヤ]¡Menos mal que despertaste!\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "44333",
+      "original": "\"Guagh! Is this some next-generation natural disaster!?\"",
+      "traduccion": "\"¡Guaaj! ¿¡Es una catástrofe natural de nueva generación!?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "44334",
+      "original": "\"[hfwww layer=0]The first thing I see when I wake up is Gym Shorts elbowing me in the stomach!\"",
+      "traduccion": "\"[hfwww layer=0]¡Lo primero que veo al despertar es a Pantalones de Gimnasia dándome un codazo en el estómago!\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "44335",
+      "original": "\"Oh, sorry. I tripped and my elbow just ended up there.\"",
+      "traduccion": "\"Ah, perdón. Me tropecé y el codo terminó ahí.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "44336",
+      "original": "\"...You did that on purpose. [l][hfchance layer=0][say storage=HSTRE2_TIG_0190 _name=藤ねえ]Totally.\"",
+      "traduccion": "\"...Lo hiciste a propósito. [l][hfchance layer=0][say storage=HSTRE2_TIG_0190 _name=藤ねえ]Seguro.\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "44337",
+      "original": "\"Yeah. It's a little punishment for a Servant who went AWOL.\"",
+      "traduccion": "\"Sí. Un pequeño castigo para una Servant que desertó.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "44338",
+      "original": "\"I have a lot of words for you, but that makes us even, my meat cushion.\"",
+      "traduccion": "\"Tengo mucho que decirte, pero con esto estamos a mano, mi cojín de carne.\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "44339",
+      "original": "\"Hmm. This feels familiar.[lr]",
+      "traduccion": "\"Mmm. Esto me suena de algo.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "44340",
+      "original": "But I'm happy, so I won't use the Bear Claw on you.\"",
+      "traduccion": "Pero estoy contenta, así que te voy a perdonar la Bear Claw.\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "44341",
+      "original": "\"Then I'll treat you like a bed pillow and look up at the stars while hugging you.\"",
+      "traduccion": "\"Entonces te usaré de almohada y miraré las estrellas mientras te abrazo.\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "44342",
+      "original": "\"Yeah. The sky's so big.[lr]",
+      "traduccion": "\"Sí. El cielo es inmenso.[lr]"
+    }
+  ]
+}

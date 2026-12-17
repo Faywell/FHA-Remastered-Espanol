@@ -1,0 +1,378 @@
+{
+  "sha256_origen": "45072ddad1451692e9d63febb25f1306e1135dea4ac87feceb7bbdace389ac54",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1an2vbtsqk1u99gc804lq9ij22.epk",
+  "entradas": [
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "19940",
+      "original": "That seems to surprise her, as the conversation halts.",
+      "traduccion": "Mi respuesta parece sorprenderla. La conversación se detiene."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "19941",
+      "original": "\"...So, uh, should I start?\"",
+      "traduccion": "\"...Entonces, eh, ¿empiezo?\""
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "19942",
+      "original": "\"...Yes. If you have a question, please ask it.[lr]",
+      "traduccion": "\"...Sí. Si tienes una pregunta, hazla.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "19943",
+      "original": "I have nothing to ask you.[lr]",
+      "traduccion": "Yo no tengo nada que preguntarte.[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "19944",
+      "original": "...Well, there is one thing now, but it doesn't matter.\"",
+      "traduccion": "...Bueno, ahora se me ocurre algo, pero no importa.\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "19945",
+      "original": "\"Okay. Then I'll get this over with. I'm tired of wondering.\"[lr]",
+      "traduccion": "\"Bien. Terminemos con esto. Ya me cansé de darle vueltas.\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "19946",
+      "original": "I have three questions. I'll start with the most basic one.",
+      "traduccion": "Tengo tres preguntas. Empezaré por la más básica."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "19947",
+      "original": "\"Here's my first question.[lr]",
+      "traduccion": "\"Esta es mi primera pregunta.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "19948",
+      "original": "You said you're Caren, right? Who exactly are you?[lr]",
+      "traduccion": "Dijiste que te llamas Caren, ¿no? ¿Quién eres exactamente?[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "19949",
+      "original": "Where did you come from, and why are you in Fuyuki? Don't tell me you're just a tourist.\"",
+      "traduccion": "¿De dónde vienes y qué haces en Fuyuki? No me digas que estás de turismo.\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "19950",
+      "original": "\"I am the new minister of this church. Normally, they would never send someone of my station to take over, but in this case they've temporarily assigned me here.[lr]",
+      "traduccion": "\"Soy la nueva encargada de esta iglesia. En circunstancias normales jamás enviarían a alguien de mi rango a hacerse cargo, pero esta vez me asignaron aquí de forma temporal.[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "19951",
+      "original": "Perhaps you mages would understand if I referred to myself as an acting representative of the Holy Church.\"",
+      "traduccion": "Tal vez a ustedes, los magos, les quede más claro si digo que soy representante interina de la Holy Church.\""
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "19952",
+      "original": "\"Like an Executor, from the Church's combat teams? Those killers who unilaterally censure and dispose of heretics and mages?\"",
+      "traduccion": "\"¿Como un Executor, de los equipos de combate de la Iglesia? ¿Esos asesinos que condenan y eliminan a herejes y magos por su cuenta?\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "19953",
+      "original": "\"No, I meant that I am literally here to carry out the Church's will. I lack the abilities of an Executor.[lr]",
+      "traduccion": "\"No. Quise decir que estoy aquí para cumplir literalmente la voluntad de la Iglesia. Carezco de las capacidades de un Executor.[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "19954",
+      "original": "I've heard that my predecessor was a capable Executor, but I lack the authority and power to judge heresy.[lr]",
+      "traduccion": "Tengo entendido que quien me precedió era un Executor competente, pero yo carezco de autoridad y poder para juzgar la herejía.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "19955",
+      "original": "I am but an apprentice, here to investigate this city on Church orders.\"",
+      "traduccion": "Solo soy una aprendiz. La Iglesia me ordenó investigar esta ciudad.\""
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "19956",
+      "original": "\"An apprentice. Is the Church really that shorthanded?[lr]",
+      "traduccion": "\"¿Una aprendiz? ¿Tan corta de personal está la Iglesia?[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "19957",
+      "original": "...And on such a minor errand, too. If they just needed someone to take a look, they could've just as well sent a dog[line len=2]ngh!?\"",
+      "traduccion": "...Y para un encargo tan sencillo. Si solo querían que alguien echara un vistazo, hasta podrían haber mandado a un perro[line len=2]¡¿ah?!\""
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "19958",
+      "original": "\"They simply sent the person most suited to the task. I may be a humble sister, but I was chosen because I have the appropriate skills.[lr]",
+      "traduccion": "\"Enviaron a la persona más apta para el trabajo. Tal vez solo sea una humilde hermana, pero me eligieron porque tengo las habilidades necesarias.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "19959",
+      "original": "[chgfg textoff=0 time=300 storage=カレン修道服無帽02a(近)]My task is to investigate the Holy Grail, now that it has been observed once again.[lr]",
+      "traduccion": "[chgfg textoff=0 time=300 storage=カレン修道服無帽02a(近)]Mi tarea es investigar el Holy Grail, ahora que se ha vuelto a detectar.[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "19960",
+      "original": "I am to personally verify the state of the existence of the Holy Grail, which reportedly disappeared in the Fifth Holy Grail War. It is not something just anyone can do.\"",
+      "traduccion": "Debo verificar personalmente en qué estado se encuentra el Holy Grail, que según los informes desapareció en la Fifth Holy Grail War. No es algo que pueda hacer cualquiera.\""
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "19961",
+      "original": "\"...All right, so you're an apprentice with an eye for detail.[lr]",
+      "traduccion": "\"...De acuerdo. Eres una aprendiz con buen ojo para los detalles.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "19962",
+      "original": "...I get it, so mind letting me go?\"",
+      "traduccion": "...Ya entendí, ¿me sueltas?\""
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "19963",
+      "original": "\"Your manner of speech is honest, if vulgar. That is good... [cacheimage storage=カレン修道服無帽04k(近)][wvl][chgfg textoff=0 time=300 storage=カレン修道服無帽04k(近)]Very well. I forgive you.\"",
+      "traduccion": "\"Hablas con franqueza, aunque seas vulgar. Eso está bien... [cacheimage storage=カレン修道服無帽04k(近)][wvl][chgfg textoff=0 time=300 storage=カレン修道服無帽04k(近)]Muy bien. Te perdono.\""
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "19964",
+      "original": "Caren drops her hands and takes a step back.[lr]",
+      "traduccion": "Caren baja las manos y da un paso atrás.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "19965",
+      "original": "That surprised me.[lr]",
+      "traduccion": "Eso me tomó por sorpresa.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "19966",
+      "original": "She suddenly grabbed my face with both hands, her own expression completely deadpan all the while.[lr]",
+      "traduccion": "De pronto me había agarrado la cara con las dos manos sin que se le moviera un solo músculo del rostro.[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "19967",
+      "original": "If I had kept belittling her like that, she might have violently headbutted me.",
+      "traduccion": "Si hubiera seguido menospreciándola, quizás me habría dado un buen cabezazo."
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "19968",
+      "original": "\"The Holy Grail was observed... Well, that's a job for the Church, all right, so I'll leave it at that.[lr]",
+      "traduccion": "\"Detectaron el Holy Grail... Bueno, eso sí es asunto de la Iglesia. Lo dejaré ahí.[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "19969",
+      "original": "The problem is that they sent you at all. This proves the Holy Grail is back.[lr]",
+      "traduccion": "El problema es que te hayan enviado. Eso confirma que el Holy Grail regresó.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "19970",
+      "original": "...So, you find it yet?\"",
+      "traduccion": "...Entonces, ¿ya lo encontraste?\""
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "19971",
+      "original": "\"I have verified that something is active which resembles the Holy Grail, but it is not in my custody.[lr]",
+      "traduccion": "\"Comprobé que hay algo activo que se parece al Holy Grail, pero no está bajo mi custodia.[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "19972",
+      "original": "My role is only to investigate. Anything more would exceed my station.\"",
+      "traduccion": "Mi función se limita a investigar. Ir más allá excedería mis atribuciones.\""
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "19973",
+      "original": "\"Huh... Then you aren't going to try and take it for yourself.[lr]",
+      "traduccion": "\"Ah... Entonces no vas a intentar quedártelo.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "19974",
+      "original": "Hm? Wait, if you're just checking whether the Grail is here or not, aren't you already done?\"",
+      "traduccion": "¿Eh? Un momento. Si solo querías comprobar que el Holy Grail estuviera aquí, ¿no has terminado ya?\""
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "19975",
+      "original": "\"I've accomplished the mission I was sent to do.[lr]",
+      "traduccion": "\"Cumplí la misión para la que me enviaron.[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "19976",
+      "original": "However, I was still sent to represent this church, if only in name.[lr]",
+      "traduccion": "Sin embargo, también me enviaron a representar a esta iglesia, aunque solo sea de nombre.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "19977",
+      "original": "The strange events in Fuyuki must be laid to rest.\"",
+      "traduccion": "Hay que poner fin a los extraños sucesos de Fuyuki.\""
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "19978",
+      "original": "\"...You're contradicting yourself.[lr]",
+      "traduccion": "\"...Te contradices.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "19979",
+      "original": "You just said that you're not going after the Holy Grail, but you want to solve the problems it's causing.\"",
+      "traduccion": "Acabas de decir que no vas a ir tras el Holy Grail, pero quieres resolver los problemas que está causando.\""
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "19980",
+      "original": "\"Not to the same extent that you do.[lr]",
+      "traduccion": "\"No hasta el punto en que lo harías tú.[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "19981",
+      "original": "To be clear, I have two roles.[lr]",
+      "traduccion": "Para que quede claro, tengo dos funciones.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "19982",
+      "original": "Investigating the Holy Grail, and serving as this ministry's acting prelate.[lr]",
+      "traduccion": "Debo investigar el Holy Grail y servir como prelada interina de esta iglesia.[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "19983",
+      "original": "I must carry out both duties I've been charged with.\"",
+      "traduccion": "Tengo que cumplir con los dos deberes que me encomendaron.\""
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "19984",
+      "original": "\"Yeah? So it's just a job, whether you want it or not. Is that why you called me here?[lr]",
+      "traduccion": "\"¿Ah, sí? Entonces es tu trabajo, quieras o no. ¿Para eso me llamaste?[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "19985",
+      "original": "Great. I'm all for keeping this businesslike. I'll take that over cheap righteousness any day.[lr]",
+      "traduccion": "Genial. Prefiero que esto sea un asunto de trabajo. Me quedo con eso antes que con los discursos de justicia barata.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "19986",
+      "original": "...So, where's the Holy Grail? I bet you know exactly where.\"",
+      "traduccion": "...Bueno, ¿dónde está el Holy Grail? Seguro que sabes exactamente dónde.\""
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "19987",
+      "original": "\"I sense malice in that remark. [cacheimage storage=カレン修道服無帽05e(中)][wvl][chgfg textoff=0 time=300 storage=カレン修道服無帽05e(中)]I can't tell you.\"[lr]",
+      "traduccion": "\"Percibo malicia en ese comentario. [cacheimage storage=カレン修道服無帽05e(中)][wvl][chgfg textoff=0 time=300 storage=カレン修道服無帽05e(中)]No puedo decírtelo.\"[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "19988",
+      "original": "Caren turns away sulkily.[lr]",
+      "traduccion": "Caren se vuelve hacia otro lado con aire hosco.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "19989",
+      "original": "I seem to have gotten on her bad side.",
+      "traduccion": "Parece que la hice enojar."
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "19990",
+      "original": "\"...Fine, whatever.[lr]",
+      "traduccion": "\"...Bueno, como quieras.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "19991",
+      "original": "Here's my second question.[lr]",
+      "traduccion": "Aquí va mi segunda pregunta.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "19992",
+      "original": "What are those monsters? Do they have anything to do with the Holy Grail reappearing and the things happening around town?\"",
+      "traduccion": "¿Qué son esos monstruos? ¿Tienen algo que ver con el regreso del Holy Grail y con lo que está pasando en la ciudad?\""
+    }
+  ]
+}

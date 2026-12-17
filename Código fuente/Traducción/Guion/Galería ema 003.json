@@ -1,0 +1,42 @@
+{
+  "sha256_origen": "5a8c2362f55af19d6968805d73a3064e1c11c2e077a6efac0f2b1e54d5515a90",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/186gs3ujhhipvjn13d1c42g8j0.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41393",
+      "original": "\"This is the eighth Master,[br]Bazett Fraga McRemitz.\"",
+      "traduccion": "\"Esta es la octava Master,[br] Bazett Fraga McRemitz.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41394",
+      "original": "\"She's so handsome. The very picture of a cross-dressing beauty.\"",
+      "traduccion": "\"Qué guapa. Vestida de hombre se ve de maravilla.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41395",
+      "original": "\"Yeah. But there are parts about her that are more glamorous than you, in a way.\"",
+      "traduccion": "\"Sí. Aunque hay partes en las que, por decirlo de algún modo, tiene más encanto que tú.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41396",
+      "original": "\"What parts...?[lr]",
+      "traduccion": "\"¿Qué partes...?[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41397",
+      "original": "As a Master, I'd like you to pay more attention to my effort (skill) and talent (magical energy), and bluffing. [wvl canskip=0 time=400]Not my parts!\"",
+      "traduccion": "Como Master, preferiría que prestaras más atención a mi empeño (habilidad), mi talento (energía mágica) y mis faroles. [wvl canskip=0 time=400]¡No a mis partes!\""
+    }
+  ]
+}

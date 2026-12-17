@@ -1,0 +1,308 @@
+{
+  "sha256_origen": "39742e7a9cd38b08918c05c228b07eb9ce7631e221c79ca9ec6999622e7e6e01",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/067tpscq984p7bo0k3dllg93v2.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "19599",
+      "original": "\"The hell?[lr]",
+      "traduccion": "\"¿Qué demonios?[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "19600",
+      "original": "Oi, the hot springs are in the mountains. What are we going to the temple for?\"",
+      "traduccion": "Oye, las aguas termales están en las montañas. ¿Para qué vamos al templo?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "19601",
+      "original": "\"The hot springs are important, but there is something I must attend to here.\"",
+      "traduccion": "\"Las aguas termales son importantes, pero aquí tengo un asunto que atender.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "19602",
+      "original": "\"Terminate your next opponent with extreme prejudice, Lancer, Archer.\"",
+      "traduccion": "\"Lancer, Archer, aniquilen sin piedad a su próximo oponente.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "19604",
+      "original": "\"Is there a problem?\"",
+      "traduccion": "\"¿Hay algún problema?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "19605",
+      "original": "\"Well, you being batshit crazy is nothing new, so I won't pry.[lr]",
+      "traduccion": "\"Bueno, que estés loca de remate no es ninguna novedad, así que no te preguntaré por eso.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "19606",
+      "original": "But what's so special about this one?\"",
+      "traduccion": "Pero ¿qué tiene este de especial?\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "19607",
+      "original": "\"It's just that they've looked so terribly happy lately.\"",
+      "traduccion": "\"Es que últimamente se les ve tan insoportablemente felices.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "19608",
+      "original": "\"Ahh, so that's it.[lr]",
+      "traduccion": "\"Aaah, conque era eso.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "41713",
+      "original": "...Good grief, you truly are a devil.\"",
+      "traduccion": "...Por el amor de Dios, eres un demonio.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "41714",
+      "original": "\"Souichirou... Are you going to work even on your day off...?\"",
+      "traduccion": "\"Souichirou... ¿Vas a trabajar incluso en tu día libre...?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "41715",
+      "original": "\"Yes. The principal asked me to fill in during winter break.\"",
+      "traduccion": "\"Sí. El director me pidió que hiciera una suplencia durante las vacaciones de invierno.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "41716",
+      "original": "\"I-[wait canskip=0 time=300]I see... [wait canskip=0 time=200][hffacechg chara=キャスター face=喜 layer=0 time=200]Yes, [hfsweat layer=0]I understand, of course! [hfwww leyer=0]I'm not against it. I'm a good wife, after all!\"",
+      "traduccion": "\"Y-[wait canskip=0 time=300]ya veo... [wait canskip=0 time=200][hffacechg chara=キャスター face=喜 layer=0 time=200]Sí, [hfsweat layer=0]lo entiendo, ¡por supuesto! [hfwww leyer=0]No me opongo. ¡Después de todo, soy una buena esposa!\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "41717",
+      "original": "\"If your workplace needs you, then I should support you [hfchance layer=0]as your wife... [wait canskip=0 time=300][hffacechg chara=キャスター face=哀 layer=0 time=200][hfsigh layer=0]I should...[wait canskip=0 time=500][hffacechg chara=キャスター face=哀2 layer=0 time=200][se storage=se422.wav][hfangry layer=0] Waaaaahhhhh!\"",
+      "traduccion": "\"Si te necesitan en el trabajo, debo apoyarte [hfchance layer=0]como tu esposa... [wait canskip=0 time=300][hffacechg chara=キャスター face=哀 layer=0 time=200][hfsigh layer=0]Debo...[wait canskip=0 time=500][hffacechg chara=キャスター face=哀2 layer=0 time=200][se storage=se422.wav][hfangry layer=0] ¡Buaaaaa!\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "41719",
+      "original": "\"Hm, hm. Caster's grown a bit.\"",
+      "traduccion": "\"Mmm, mmm. Caster ha madurado un poco.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "41720",
+      "original": "\"Last summer, she would've been tempted to lay waste to the school, but look how calm she is now. I think this might end in her merely cursing the principal, Souichirou.\"",
+      "traduccion": "\"El verano pasado habría pensado en arrasar la escuela, pero mira qué tranquila está ahora. Creo que se conformará con maldecir al director, Souichirou.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "41722",
+      "original": "Yes, maybe I'll do that now.\"",
+      "traduccion": "Sí, quizás lo haga ahora mismo.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "41723",
+      "original": "\"Watch this, Master. I learned a few Japanese-style curses recently.\"",
+      "traduccion": "\"Mira, Master. Hace poco aprendí unas maldiciones de estilo japonés.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "41724",
+      "original": "\"First, you take a straw effigy and inscribe [se storage=se048.wav][se storage=se313.wav]your impudent target's name on it...\"",
+      "traduccion": "\"Primero, tomas un muñeco de paja y le escribes [se storage=se048.wav][se storage=se313.wav]el nombre del insolente...\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "41725",
+      "original": "\"Hm? Well, you don't see that every day.[lr]",
+      "traduccion": "\"¿Mmm? Bueno, eso no se ve todos los días.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "41726",
+      "original": "Souichirou, it appears your principal and I share the same[line len=2]\"",
+      "traduccion": "Souichirou, parece que tu director y yo tenemos el mismo[line len=2]\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "41727",
+      "original": "\"All finished.[lr]",
+      "traduccion": "\"Listo.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "41728",
+      "original": "Voila, [wait canskip=0 time=200][hffacechg chara=キャスター face=やっておしまい layer=0 time=200][se storage=se041.wav][se storage=se150.wav][se storage=se265.wav][hfstamp layer=0]divine punishment.\"",
+      "traduccion": "Aquí tienen, [wait canskip=0 time=200][hffacechg chara=キャスター face=やっておしまい layer=0 time=200][se storage=se041.wav][se storage=se150.wav][se storage=se265.wav][hfstamp layer=0]castigo divino.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "41729",
+      "original": "\"It's Tsuda Kojirou!\"[nolr]",
+      "traduccion": "\"¡Es Tsuda Kojirou!\"[nolr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "41730",
+      "original": "\"Oh, my mistake. I've mastered Japanese curses, but my grasp of your language could still use some work. I missed one character.\"[nolr]",
+      "traduccion": "\"Ah, me equivoqué. Ya domino las maldiciones japonesas, pero todavía tengo que mejorar mi japonés. Me faltó un carácter.\"[nolr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "41731",
+      "original": "\"...Caster. I wasn't finished speaking.[lr]",
+      "traduccion": "\"...Caster. No había terminado.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "41732",
+      "original": "While it was a rare invitation, I declined.\"",
+      "traduccion": "Aunque era una invitación poco común, la rechacé.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "41733",
+      "original": "\"Eh? Souichirou...?\"",
+      "traduccion": "\"¿Eh? ¿Souichirou...?\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "41734",
+      "original": "\"I turned the principal down.[lr]",
+      "traduccion": "\"Le dije al director que no.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "41735",
+      "original": "Few students visit the school during the new year. They can do without me.\"",
+      "traduccion": "Pocos estudiantes van a la escuela en Año Nuevo. Pueden arreglárselas sin mí.\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "41736",
+      "original": "\"I have permission to go on leave.\"",
+      "traduccion": "\"Tengo permiso para tomarme unos días libres.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "41737",
+      "original": "\"When I told the principal that I wanted to spend time with my wife, he recommended a resort we could stay at.\"",
+      "traduccion": "\"Cuando le dije al director que quería pasar tiempo con mi esposa, me recomendó un hotel donde podríamos alojarnos.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "41738",
+      "original": "\"We'll be traveling to Hokuriku. That isn't a problem, I take it?\"",
+      "traduccion": "\"Viajaremos a Hokuriku. Supongo que no te causa ningún problema, ¿verdad?\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "41739",
+      "original": "\"N-no, not at all![wait canskip=0 time=400][lr]",
+      "traduccion": "\"¡N-no, ninguno![wait canskip=0 time=400][lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "41740",
+      "original": "In fact, I'm ecstatic! [hfpop layer=0]Principal Goroumaru, I'm sorry for trying to curse you!\"",
+      "traduccion": "¡Al contrario, estoy encantada! [hfpop layer=0]¡Director Goroumaru, perdón por intentar maldecirlo!\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "41741",
+      "original": "\"Hehe, hehehe...our names...aren't the same at all...\"[nolr]",
+      "traduccion": "\"Je, je, je... Nuestros nombres... no se parecen en nada...\"[nolr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "41742",
+      "original": "\"...Wait.[lr]",
+      "traduccion": "\"...Un momento.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "41743",
+      "original": "Caster, outside.\"",
+      "traduccion": "Caster, afuera.\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "41745",
+      "original": "(Way to spoil the mood! What's this spooky, gloomy aura that's ruining the moment!?)\"",
+      "traduccion": "\"(¡Qué manera de arruinar el momento! ¿¡Qué es esta presencia tan siniestra y lúgubre!?)\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "41746",
+      "original": "\"Who's there!?[lr]",
+      "traduccion": "\"¿¡Quién anda ahí!?[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "41747",
+      "original": "The newspaper delivery already came today!\"[nolr]",
+      "traduccion": "¡Hoy ya trajeron el periódico!\"[nolr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "41748",
+      "original": "\"My name is hardly worthy of introductions.[lr]",
+      "traduccion": "\"Mi nombre no merece la pena mencionarlo.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "41749",
+      "original": "If I had to say, I'm simply an ordinary debt collector, here to collect my due on your happiness.\"",
+      "traduccion": "Si tengo que decir algo, soy una simple cobradora que viene a cobrar lo que me deben por tanta felicidad.\""
+    }
+  ]
+}

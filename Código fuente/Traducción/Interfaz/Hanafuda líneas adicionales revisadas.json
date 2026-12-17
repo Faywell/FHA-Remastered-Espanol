@@ -1,0 +1,77 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 3969,
+      "columna": "string",
+      "id": "321827",
+      "original": "Boop.",
+      "traduccion": "Bip."
+    },
+    {
+      "linea": 3970,
+      "columna": "string",
+      "id": "321828",
+      "original": "Booong.",
+      "traduccion": "Booom."
+    },
+    {
+      "linea": 4433,
+      "columna": "string",
+      "id": "322302",
+      "original": "Here goes! Super Duper Ultra Ultimate Final Secret Technique!!!",
+      "traduccion": "¡Allá voy! ¡¡¡Super Duper Ultra Ultimate Final Secret Technique!!!"
+    },
+    {
+      "linea": 4511,
+      "columna": "string",
+      "id": "324024",
+      "original": "This is harder than I thought.",
+      "traduccion": "Esto es más difícil de lo que esperaba."
+    },
+    {
+      "linea": 4512,
+      "columna": "string",
+      "id": "324025",
+      "original": "I'll lose if I panic.",
+      "traduccion": "Si entro en pánico, perderé."
+    },
+    {
+      "linea": 4513,
+      "columna": "string",
+      "id": "324026",
+      "original": "Next time, definitely!",
+      "traduccion": "¡La próxima vez, seguro!"
+    },
+    {
+      "linea": 4514,
+      "columna": "string",
+      "id": "324027",
+      "original": "Huh? That didn't work?",
+      "traduccion": "¿Eh? ¿No funcionó?"
+    },
+    {
+      "linea": 4515,
+      "columna": "string",
+      "id": "324028",
+      "original": "This was unexpected.",
+      "traduccion": "No me esperaba esto."
+    },
+    {
+      "linea": 4516,
+      "columna": "string",
+      "id": "324029",
+      "original": "Oh, dear.",
+      "traduccion": "Ay, caray."
+    },
+    {
+      "linea": 4517,
+      "columna": "string",
+      "id": "324030",
+      "original": "Is this my chance?",
+      "traduccion": "¿Es mi oportunidad?"
+    }
+  ]
+}

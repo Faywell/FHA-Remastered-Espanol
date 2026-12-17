@@ -1,0 +1,497 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5801,
+      "columna": "string",
+      "id": "325316",
+      "original": "ジャンヌゥゥゥゥゥッ！！",
+      "traduccion": "¡Jeaaaaaaanne!"
+    },
+    {
+      "linea": 5802,
+      "columna": "string",
+      "id": "325317",
+      "original": "あれ？　ねえ、これ、ナニ？",
+      "traduccion": "¿Eh? Oye, ¿qué es esto?"
+    },
+    {
+      "linea": 5803,
+      "columna": "string",
+      "id": "325318",
+      "original": "おのれえええええええええ！",
+      "traduccion": "¡Malditooooo!"
+    },
+    {
+      "linea": 5804,
+      "columna": "string",
+      "id": "325319",
+      "original": "ひっでぇことするなぁ、こんちくしょう！",
+      "traduccion": "¡Qué cruel eres, desgraciado!"
+    },
+    {
+      "linea": 5805,
+      "columna": "string",
+      "id": "325320",
+      "original": "無駄な足掻きを……！",
+      "traduccion": "Qué resistencia tan inútil... ¡Tsk!"
+    },
+    {
+      "linea": 5806,
+      "columna": "string",
+      "id": "325321",
+      "original": "あいたたた……",
+      "traduccion": "Ay, ay, ay..."
+    },
+    {
+      "linea": 5807,
+      "columna": "string",
+      "id": "325322",
+      "original": "トドメを刺すぞ、ライダー！",
+      "traduccion": "¡Demos el golpe final, Rider!"
+    },
+    {
+      "linea": 5808,
+      "columna": "string",
+      "id": "325323",
+      "original": "坊主、もう一押しだ！",
+      "traduccion": "¡Un empujón más, muchacho!"
+    },
+    {
+      "linea": 5809,
+      "columna": "string",
+      "id": "325324",
+      "original": "その程度の力で、余の覇道を邪魔立てできると思うか！",
+      "traduccion": "¡¿Crees que con esa fuerza podrás estorbar mi conquista?!"
+    },
+    {
+      "linea": 5810,
+      "columna": "string",
+      "id": "325325",
+      "original": "くそ、こんなんじゃ……！",
+      "traduccion": "Maldición, así no vamos a..."
+    },
+    {
+      "linea": 5811,
+      "columna": "string",
+      "id": "325326",
+      "original": "しょげるな、坊主！　我らは生きている、ならば次こそは栄えある勝利を掴むこともできよう！",
+      "traduccion": "¡No te desanimes, muchacho! Seguimos vivos, ¡y mientras lo estemos, podremos alcanzar la gloriosa victoria en el próximo combate!"
+    },
+    {
+      "linea": 5812,
+      "columna": "string",
+      "id": "325327",
+      "original": "はっはっは！　負けた負けた！",
+      "traduccion": "¡Ja, ja, ja! ¡Perdimos, perdimos!"
+    },
+    {
+      "linea": 5813,
+      "columna": "string",
+      "id": "325328",
+      "original": "何がおかしいんだよ、まったく……",
+      "traduccion": "¿Qué te causa tanta gracia? En serio..."
+    },
+    {
+      "linea": 5814,
+      "columna": "string",
+      "id": "325329",
+      "original": "うぬぬ……納得いかん！",
+      "traduccion": "Grr... ¡Esto no me convence!"
+    },
+    {
+      "linea": 5815,
+      "columna": "string",
+      "id": "325330",
+      "original": "認めろ、ボクたちの負けだよ",
+      "traduccion": "Admítelo: perdimos."
+    },
+    {
+      "linea": 5816,
+      "columna": "string",
+      "id": "325331",
+      "original": "余の力、思い知ったか！",
+      "traduccion": "¡¿Ya conoces mi poder?!"
+    },
+    {
+      "linea": 5817,
+      "columna": "string",
+      "id": "325332",
+      "original": "行くぞ、ライダー！",
+      "traduccion": "¡Vamos, Rider!"
+    },
+    {
+      "linea": 5818,
+      "columna": "string",
+      "id": "325333",
+      "original": "降伏するなら今の内、だな",
+      "traduccion": "Si quieren rendirse, es ahora."
+    },
+    {
+      "linea": 5819,
+      "columna": "string",
+      "id": "325334",
+      "original": "いいぞ、ライダー！",
+      "traduccion": "¡Muy bien, Rider!"
+    },
+    {
+      "linea": 5820,
+      "columna": "string",
+      "id": "325335",
+      "original": "まだまだいくぞ！",
+      "traduccion": "¡No hemos acabado!"
+    },
+    {
+      "linea": 5821,
+      "columna": "string",
+      "id": "325336",
+      "original": "まだまだ！",
+      "traduccion": "¡Todavía falta!"
+    },
+    {
+      "linea": 5822,
+      "columna": "string",
+      "id": "325337",
+      "original": "ぐ、ぅっ……やるな",
+      "traduccion": "Ugh... Nada mal."
+    },
+    {
+      "linea": 5823,
+      "columna": "string",
+      "id": "325338",
+      "original": "苦しいな……",
+      "traduccion": "Esto se pone difícil..."
+    },
+    {
+      "linea": 5824,
+      "columna": "string",
+      "id": "325339",
+      "original": "見事な一撃だ。余の配下になる気はあるか？",
+      "traduccion": "Un golpe magnífico. ¿Te gustaría unirte a mis filas?"
+    },
+    {
+      "linea": 5825,
+      "columna": "string",
+      "id": "325340",
+      "original": "ライダー、まだいけるだろ？",
+      "traduccion": "Rider, todavía puedes seguir, ¿verdad?"
+    },
+    {
+      "linea": 5826,
+      "columna": "string",
+      "id": "325341",
+      "original": "ふふん、こそばゆいわ！",
+      "traduccion": "¡Je, je! ¡Eso me hace cosquillas!"
+    },
+    {
+      "linea": 5827,
+      "columna": "string",
+      "id": "325342",
+      "original": "このくらいなら、問題ないな",
+      "traduccion": "Si es solo eso, estamos bien."
+    },
+    {
+      "linea": 5828,
+      "columna": "string",
+      "id": "325343",
+      "original": "余は楽しい！",
+      "traduccion": "¡Yo me estoy divirtiendo!"
+    },
+    {
+      "linea": 5829,
+      "columna": "string",
+      "id": "325344",
+      "original": "急所を重点的にたたきますっ！",
+      "traduccion": "¡Golpearé sobre todo en los puntos vitales!"
+    },
+    {
+      "linea": 5830,
+      "columna": "string",
+      "id": "325345",
+      "original": "悪いな、派手にいくぞ！",
+      "traduccion": "¡Perdón, pero voy a hacer un espectáculo!"
+    },
+    {
+      "linea": 5831,
+      "columna": "string",
+      "id": "325346",
+      "original": "歓声をあげよ！",
+      "traduccion": "¡Vitoreen!"
+    },
+    {
+      "linea": 5832,
+      "columna": "string",
+      "id": "325347",
+      "original": "歯を食いしばってくださいます？",
+      "traduccion": "¿Podrías apretar los dientes?"
+    },
+    {
+      "linea": 5833,
+      "columna": "string",
+      "id": "325348",
+      "original": "まだ立てるか？",
+      "traduccion": "¿Todavía puedes levantarte?"
+    },
+    {
+      "linea": 5834,
+      "columna": "string",
+      "id": "325349",
+      "original": "つまらぬ役よな……",
+      "traduccion": "Qué combinación tan aburrida..."
+    },
+    {
+      "linea": 5835,
+      "columna": "string",
+      "id": "325350",
+      "original": "ではでは、失礼♪",
+      "traduccion": "Bueno, con permiso♪"
+    },
+    {
+      "linea": 5836,
+      "columna": "string",
+      "id": "325351",
+      "original": "こんなところか",
+      "traduccion": "Con esto basta."
+    },
+    {
+      "linea": 5837,
+      "columna": "string",
+      "id": "325352",
+      "original": "倍にして返すからなっ！",
+      "traduccion": "¡Te lo devolveré por partida doble!"
+    },
+    {
+      "linea": 5838,
+      "columna": "string",
+      "id": "325353",
+      "original": "動物虐待、はんたーい！",
+      "traduccion": "¡Abajo el maltrato animal!"
+    },
+    {
+      "linea": 5839,
+      "columna": "string",
+      "id": "325354",
+      "original": "くっ、立て直せるか……！？",
+      "traduccion": "Tsk, ¿podré remontar...?"
+    },
+    {
+      "linea": 5840,
+      "columna": "string",
+      "id": "325355",
+      "original": "程度があろう！",
+      "traduccion": "¡Todo tiene un límite!"
+    },
+    {
+      "linea": 5841,
+      "columna": "string",
+      "id": "325356",
+      "original": "みこーん！？",
+      "traduccion": "¡¿Mikon?!"
+    },
+    {
+      "linea": 5842,
+      "columna": "string",
+      "id": "325357",
+      "original": "油断したか",
+      "traduccion": "¿Bajaste la guardia?"
+    },
+    {
+      "linea": 5843,
+      "columna": "string",
+      "id": "325358",
+      "original": "ふん、小さいな！",
+      "traduccion": "¡Bah! ¡Eso fue poca cosa!"
+    },
+    {
+      "linea": 5844,
+      "columna": "string",
+      "id": "325359",
+      "original": "あいたっ！？",
+      "traduccion": "¡¿Ay?!"
+    },
+    {
+      "linea": 5845,
+      "columna": "string",
+      "id": "325360",
+      "original": "効かんよ",
+      "traduccion": "No hace efecto."
+    },
+    {
+      "linea": 5846,
+      "columna": "string",
+      "id": "325361",
+      "original": "お願い！",
+      "traduccion": "¡Por favor!"
+    },
+    {
+      "linea": 5847,
+      "columna": "string",
+      "id": "325362",
+      "original": "いまよ！",
+      "traduccion": "¡Ahora!"
+    },
+    {
+      "linea": 5848,
+      "columna": "string",
+      "id": "325363",
+      "original": "やっちゃってください！",
+      "traduccion": "¡Acaba con ellos!"
+    },
+    {
+      "linea": 5849,
+      "columna": "string",
+      "id": "325364",
+      "original": "とっておき……！",
+      "traduccion": "¡Mi mejor jugada...!"
+    },
+    {
+      "linea": 5850,
+      "columna": "string",
+      "id": "325365",
+      "original": "ごめんあそばせ♪",
+      "traduccion": "Con su permiso♪"
+    },
+    {
+      "linea": 5851,
+      "columna": "string",
+      "id": "325366",
+      "original": "はーーーーあ！",
+      "traduccion": "¡Aaaaaah!"
+    },
+    {
+      "linea": 5852,
+      "columna": "string",
+      "id": "325367",
+      "original": "おらよ、出直してきな！",
+      "traduccion": "¡Toma! ¡Vuelve cuando estés listo!"
+    },
+    {
+      "linea": 5853,
+      "columna": "string",
+      "id": "325368",
+      "original": "ふふ……はは、はーはっはっはっ！",
+      "traduccion": "Je, je... ¡Ja, ja! ¡Ja, ja, ja, ja!"
+    },
+    {
+      "linea": 5854,
+      "columna": "string",
+      "id": "325369",
+      "original": "あれ……私、いけてない？",
+      "traduccion": "Un momento... ¿No estuve a la altura?"
+    },
+    {
+      "linea": 5855,
+      "columna": "string",
+      "id": "325370",
+      "original": "勝負……！",
+      "traduccion": "¡A luchar...!"
+    },
+    {
+      "linea": 5856,
+      "columna": "string",
+      "id": "325371",
+      "original": "ちぃと重いぜ？",
+      "traduccion": "Pesa un poco, ¿eh?"
+    },
+    {
+      "linea": 5857,
+      "columna": "string",
+      "id": "325372",
+      "original": "苦痛にあがく時だ！",
+      "traduccion": "¡Es hora de retorcerte de dolor!"
+    },
+    {
+      "linea": 5858,
+      "columna": "string",
+      "id": "325373",
+      "original": "はいっ！",
+      "traduccion": "¡Sí!"
+    },
+    {
+      "linea": 5859,
+      "columna": "string",
+      "id": "325374",
+      "original": "ふっ！",
+      "traduccion": "¡Ja!"
+    },
+    {
+      "linea": 5860,
+      "columna": "string",
+      "id": "325375",
+      "original": "軽い軽い",
+      "traduccion": "Qué ligero, qué ligero."
+    },
+    {
+      "linea": 5861,
+      "columna": "string",
+      "id": "325376",
+      "original": "賜るがよい",
+      "traduccion": "Recíbelo."
+    },
+    {
+      "linea": 5862,
+      "columna": "string",
+      "id": "325377",
+      "original": "な、なにするんですかっ！？",
+      "traduccion": "¡¿Q-qué haces?!"
+    },
+    {
+      "linea": 5863,
+      "columna": "string",
+      "id": "325378",
+      "original": "いいのをもらったな……！",
+      "traduccion": "Me diste un buen golpe... ¡Tsk!"
+    },
+    {
+      "linea": 5864,
+      "columna": "string",
+      "id": "325379",
+      "original": "うお、いてぇじゃねえか！",
+      "traduccion": "¡Uf, eso duele!"
+    },
+    {
+      "linea": 5865,
+      "columna": "string",
+      "id": "325380",
+      "original": "慢心した訳ではないぞ！",
+      "traduccion": "¡No es que me haya confiado!"
+    },
+    {
+      "linea": 5866,
+      "columna": "string",
+      "id": "325381",
+      "original": "いたたたた！？",
+      "traduccion": "¡¿Ay, ay, ay?!"
+    },
+    {
+      "linea": 5867,
+      "columna": "string",
+      "id": "325382",
+      "original": "まだまだ",
+      "traduccion": "Aún queda más."
+    },
+    {
+      "linea": 5868,
+      "columna": "string",
+      "id": "325383",
+      "original": "いいぜ、殴り合いといこうか",
+      "traduccion": "Está bien, vayamos a los golpes."
+    },
+    {
+      "linea": 5869,
+      "columna": "string",
+      "id": "325384",
+      "original": "不敬者！",
+      "traduccion": "¡Insolente!"
+    },
+    {
+      "linea": 5870,
+      "columna": "string",
+      "id": "325385",
+      "original": "きゃっ！？",
+      "traduccion": "¡¿Ay?!"
+    }
+  ]
+}

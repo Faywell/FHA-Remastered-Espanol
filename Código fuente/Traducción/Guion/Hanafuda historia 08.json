@@ -1,0 +1,252 @@
+{
+  "sha256_origen": "2c00301e944dbbbbbe1492d81592e8f452e0c31a31479f6d892e4b6ac92d8400",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1uo1ne3t3aunusbajtuad55vtm.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44160",
+      "original": "\"The seven stars are together at last.[lr]",
+      "traduccion": "\"Por fin están reunidas las siete estrellas.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44161",
+      "original": "When the seven north stars are assembled, the seven sages shall revive the ancient sealed evil...\"",
+      "traduccion": "Cuando las siete estrellas del norte se reúnan, los siete sabios devolverán la vida al antiguo mal sellado...\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44162",
+      "original": "\"But know this, beloved Gym Shorts. Thy foe stands beside thee. TAIGA MUST DIE. TAIGA MUST DIE![nolr] The thorns of war yet flourish...!\"",
+      "traduccion": "\"Pero has de saber esto, amado Pantalón de Gimnasia. Tu enemiga está a tu lado. ¡TAIGA DEBE MORIR! ¡TAIGA DEBE MORIR![nolr] ¡Las espinas de la guerra aún florecen...!\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "44163",
+      "original": "\"Ahhh, why do humans betray each other?[lr]",
+      "traduccion": "\"Ah... ¿Por qué se traicionan los humanos entre sí?[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "44164",
+      "original": "[movefg textoff=0 opacity=255 left=0 top=0 time=2000 accel=0 storage=hf_ぞうけんくん星]How tragic. Why can't we live [se storage=se452.wav]pure and noble lives?\"",
+      "traduccion": "[movefg textoff=0 opacity=255 left=0 top=0 time=2000 accel=0 storage=hf_ぞうけんくん星]Qué trágico. ¿Por qué no podemos vivir [se storage=se452.wav]vidas puras y nobles?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "44165",
+      "original": "\"So it's the hills all the way in the back.[lr]",
+      "traduccion": "\"Entonces son las colinas del fondo.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "44166",
+      "original": "We're almost there, Taiga. Now we can grant our... [wait canskip=0 time=400][l][hffacechg chara=ブルマイリヤ face=うーん layer=1 time=200][say storage=HSTR8_BIR_0030 _name=ブルマイリヤ]Taiga?\"",
+      "traduccion": "Ya casi llegamos, Taiga. Ahora podremos cumplir nuestro... [wait canskip=0 time=400][l][hffacechg chara=ブルマイリヤ face=うーん layer=1 time=200][say storage=HSTR8_BIR_0030 _name=ブルマイリヤ]¿Taiga?\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "44167",
+      "original": "\"...[hfchance layer=0]Hmph. This farce is over.\"",
+      "traduccion": "\"...[hfchance layer=0]Hum. Se acabó esta farsa.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "44168",
+      "original": "\"Illya, it's time to stop pretending to be friends. Give me all the stars if you want to live.\"",
+      "traduccion": "\"Illya, ya es hora de dejar de fingir que somos amigas. Dame todas las estrellas si quieres vivir.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "44169",
+      "original": "\"Huh...? [l][hffacechg chara=ブルマイリヤ face=哀2 layer=1 time=200][say storage=HSTR8_BIR_0060 _name=ブルマイリヤ]W-what is this, some new bit?[lr]",
+      "traduccion": "\"¿Eh...? [l][hffacechg chara=ブルマイリヤ face=哀2 layer=1 time=200][say storage=HSTR8_BIR_0060 _name=ブルマイリヤ]¿Q-qué es esto? ¿Una broma nueva?[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "44170",
+      "original": "[hffacechg chara=ブルマイリヤ face=楽3 layer=1 time=200][hfchance layer=1]You gotta do better, Taiga. That wasn't funny[line len=2]\"",
+      "traduccion": "[hffacechg chara=ブルマイリヤ face=楽3 layer=1 time=200][hfchance layer=1]Tienes que esforzarte más, Taiga. Eso no tuvo gracia[line len=2]\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "44171",
+      "original": "\"Ah...!?\"",
+      "traduccion": "\"¡¿Ah...?!\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "44172",
+      "original": "\"You're a joke, Illya. Honestly, how long do you plan on acting like a Master?\"",
+      "traduccion": "\"Eres un chiste, Illya. En serio, ¿hasta cuándo piensas seguir actuando como una Master?\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "44173",
+      "original": "\"You've already used all of your Command Spells that were binding me.\"",
+      "traduccion": "\"Ya gastaste todos los Command Spells que me tenían atada.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "44174",
+      "original": "\"Huh...? No way.[lr]",
+      "traduccion": "\"¿Eh...? No puede ser.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "44175",
+      "original": "Y-[l][hfchance layer=1][say storage=HSTR8_BIR_0130 _name=ブルマイリヤ]you're kidding, right, Taiga...?\"",
+      "traduccion": "E-[l][hfchance layer=1][say storage=HSTR8_BIR_0130 _name=ブルマイリヤ]estás bromeando, ¿verdad, Taiga...?\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "44176",
+      "original": "\"We've fought together this entire time, and became master and apprentice...\"",
+      "traduccion": "\"Luchamos juntas todo este tiempo y nos hicimos maestra y aprendiz...\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "44177",
+      "original": "\"Kek kek kek kek.[lr]",
+      "traduccion": "\"Je, je, je, je.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "44178",
+      "original": "[hffacechg chara=藤ねえ face=真剣 layer=0 time=200]You're naïve. So naïve, little lady. That explains how you got kicked out of your old world.\"",
+      "traduccion": "[hffacechg chara=藤ねえ face=真剣 layer=0 time=200]Ingenua. Qué ingenua eres, señorita. Eso explica por qué te echaron de tu mundo.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "44179",
+      "original": "\"I'm the only one who's getting her wish granted. It's been a single winner-takes-all from the beginning.\"",
+      "traduccion": "\"La única que va a cumplir su deseo soy yo. Desde el principio había una sola ganadora que se quedaba con todo.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "44180",
+      "original": "\"No... I can't believe you're going to betray me[l][hffacechg chara=ブルマイリヤ face=哀 layer=1 time=200][say storage=HSTR8_BIR_0170 _name=ブルマイリヤ] at the very end, Taiga...\"",
+      "traduccion": "\"No... No puedo creer que me traiciones[l][hffacechg chara=ブルマイリヤ face=哀 layer=1 time=200][say storage=HSTR8_BIR_0170 _name=ブルマイリヤ] justo al final, Taiga...\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "44181",
+      "original": "\"Heh heh heh. Ah, sweet despair.\"",
+      "traduccion": "\"Je, je, je. Ah, dulce desesperación.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "44182",
+      "original": "\"You've lost the will to fight, so I'll take my time hurting[line len=2]\"",
+      "traduccion": "\"Ya perdiste las ganas de pelear, así que me tomaré mi tiempo para hacerte da[line len=2]\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "44183",
+      "original": "\"I expected this from the very start.\"[nolr][p]",
+      "traduccion": "\"Me lo esperaba desde el primer momento.\"[nolr][p]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "44184",
+      "original": "\"Huh? Is something burning? Like during the final showdown of [font italic=true]Fate/stay night[font italic=false]?\"",
+      "traduccion": "\"¿Eh? ¿Se está quemando algo? ¿Como en el enfrentamiento final de [font italic=true]Fate/stay night[font italic=false]?\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "44185",
+      "original": "\"Heh. I set up a Bounded Field when we came to Ryudou Temple, thinking this might happen.\"",
+      "traduccion": "\"Je. Instalé un Bounded Field cuando llegamos al templo Ryudou porque pensé que esto podía pasar.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "44186",
+      "original": "\"I had a hunch that some misguided soul would try to backstab me at the last minute!\"",
+      "traduccion": "\"¡Me imaginé que algún alma descarriada intentaría apuñalarme por la espalda en el último momento!\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "44187",
+      "original": "\"...(Aw, crap.)[lr]",
+      "traduccion": "\"...(Ay, rayos).\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "44188",
+      "original": "[hffacechg chara=藤ねえ face=楽2 layer=0 time=200][hfpop layer=0]Umm, Illya? Can we say we were just kidding after all?\"",
+      "traduccion": "[hffacechg chara=藤ねえ face=楽2 layer=0 time=200][hfpop layer=0]Eh, ¿Illya? ¿Podemos decir que al final estábamos bromeando?\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "44189",
+      "original": "\"No! I'm the idiot for thinking a little better of you and changing my plans!\"",
+      "traduccion": "\"¡No! ¡La idiota fui yo por tenerte en mejor concepto y cambiar mis planes!\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "44190",
+      "original": "\"[hffacechg chara=ブルマイリヤ face=ふっ layer=1 time=200][hfwww layer=1]The very first thing I planned was to beat you black and blue, and I'm going to make good on that!\"",
+      "traduccion": "\"[hffacechg chara=ブルマイリヤ face=ふっ layer=1 time=200][hfwww layer=1]¡Lo primero que pensé fue darte una paliza y lo voy a cumplir!\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "44191",
+      "original": "\"...Heh. I knew we were two peas in a pod as Servant and Master, but you're even more like me than I thought.\"",
+      "traduccion": "\"...Je. Sabía que como Servant y Master éramos dos gotas de agua, pero te pareces a mí más de lo que pensaba.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "44192",
+      "original": "\"Count me in. I'll smack some sense into your rotten core!\"",
+      "traduccion": "\"Cuenta conmigo. ¡Te voy a quitar lo podrido a golpes!\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "44193",
+      "original": "\"That's my line! Let's do this, Taigaaaa!\"",
+      "traduccion": "\"¡Eso me toca decirlo a mí! ¡Vamos, Taigaaaa!\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "44194",
+      "original": "\"Waaaah! I know you're all fired up, but don't stretch my name out like that!\"[nolr][p]",
+      "traduccion": "\"¡Buaaaah! ¡Sé que estás encendida, pero no alargues así mi nombre!\"[nolr][p]"
+    }
+  ]
+}

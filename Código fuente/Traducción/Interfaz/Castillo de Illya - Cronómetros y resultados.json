@@ -1,0 +1,133 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1934,
+      "columna": "string",
+      "id": "220047",
+      "original": "TIME",
+      "traduccion": "TIEMPO"
+    },
+    {
+      "linea": 1947,
+      "columna": "string",
+      "id": "220060",
+      "original": "TIME LIMIT",
+      "traduccion": "LÍMITE DE TIEMPO"
+    },
+    {
+      "linea": 1948,
+      "columna": "string",
+      "id": "220061",
+      "original": "COMPLETION TIME",
+      "traduccion": "TIEMPO TOTAL"
+    },
+    {
+      "linea": 1949,
+      "columna": "string",
+      "id": "220062",
+      "original": "COMPLETION TIME",
+      "traduccion": "TIEMPO TOTAL"
+    },
+    {
+      "linea": 1950,
+      "columna": "string",
+      "id": "220063",
+      "original": "TIME",
+      "traduccion": "TIEMPO"
+    },
+    {
+      "linea": 1963,
+      "columna": "string",
+      "id": "220076",
+      "original": "TIME LIMIT",
+      "traduccion": "LÍMITE DE TIEMPO"
+    },
+    {
+      "linea": 1964,
+      "columna": "string",
+      "id": "220077",
+      "original": "TIME",
+      "traduccion": "TIEMPO"
+    },
+    {
+      "linea": 1977,
+      "columna": "string",
+      "id": "220090",
+      "original": "TIME LIMIT",
+      "traduccion": "LÍMITE DE TIEMPO"
+    },
+    {
+      "linea": 1978,
+      "columna": "string",
+      "id": "220093",
+      "original": "LOSE WIN",
+      "traduccion": "DERROTA VICTORIA"
+    },
+    {
+      "linea": 1979,
+      "columna": "string",
+      "id": "220094",
+      "original": "FAILED SUCCESS",
+      "traduccion": "FALLO ÉXITO"
+    },
+    {
+      "linea": 1980,
+      "columna": "string",
+      "id": "220095",
+      "original": "SUCCESS",
+      "traduccion": "ÉXITO"
+    },
+    {
+      "linea": 1981,
+      "columna": "string",
+      "id": "220096",
+      "original": "FAILED",
+      "traduccion": "FALLO"
+    },
+    {
+      "linea": 1982,
+      "columna": "string",
+      "id": "220097",
+      "original": "Illya's Castle\t-Assule EINZBERN-\tDemo Mode",
+      "traduccion": "Illya's Castle\t-Assule EINZBERN-\tModo de demostración"
+    },
+    {
+      "linea": 1983,
+      "columna": "string",
+      "id": "220098",
+      "original": "PLAYER",
+      "traduccion": "JUGADOR"
+    },
+    {
+      "linea": 1987,
+      "columna": "string",
+      "id": "220102",
+      "original": "Player",
+      "traduccion": "Jugador"
+    },
+    {
+      "linea": 1988,
+      "columna": "string",
+      "id": "220103",
+      "original": "TOP RUNNER",
+      "traduccion": "LÍDER"
+    },
+    {
+      "linea": 1989,
+      "columna": "string",
+      "id": "220104",
+      "original": "GOAL!",
+      "traduccion": "¡META!"
+    },
+    {
+      "linea": 1990,
+      "columna": "string",
+      "id": "220105",
+      "original": "GOAL!",
+      "traduccion": "¡META!"
+    }
+  ]
+}

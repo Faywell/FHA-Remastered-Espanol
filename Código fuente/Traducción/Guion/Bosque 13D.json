@@ -1,0 +1,434 @@
+{
+  "sha256_origen": "c1aaccfbf3fd090805cea5bcc835a68dc619336237a76824ba3e74e6183b2e4c",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2p3kqd7jp84hli8gboc9unme2n.epk",
+  "entradas": [
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "18706",
+      "original": "\"I ran into her in the lobby on the way back.[lr]",
+      "traduccion": "\"Me la encontré en el vestíbulo de regreso.[lr]"
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "18707",
+      "original": "She got mad at me because I was running in the halls, as always.\"",
+      "traduccion": "Como siempre, se enojó conmigo porque estaba corriendo por los pasillos.\""
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "18708",
+      "original": "\"Oh. Sella's always mad.\"",
+      "traduccion": "\"Ah. Sella siempre está enojada.\""
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "18709",
+      "original": "Leys believes me without question.[lr]",
+      "traduccion": "Leys me cree sin dudar.[lr]"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "18710",
+      "original": "Sorry, Leys. I did promise Sella not to talk about it to anyone.",
+      "traduccion": "Perdón, Leys. Le prometí a Sella no contárselo a nadie."
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "18711",
+      "original": "\"...Ahem. As Master Emiya said, I was about to head down to the cellar myself. I didn't expect that you would also be there.[lr]",
+      "traduccion": "\"...Ejem. Como dijo Master Emiya, yo misma estaba a punto de bajar a la bodega. No esperaba encontrarte allí también.[lr]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "18712",
+      "original": "More importantly, Leysritt, did you find anything down there?\"",
+      "traduccion": "Más importante, Leysritt: ¿encontraste algo allá abajo?\""
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "18713",
+      "original": "\"Nothing. Shirou came in and ran away. That's all.\"[lr]",
+      "traduccion": "\"Nada. Shirou entró y salió corriendo. Eso es todo.\"[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "18714",
+      "original": "\"...I see. I thought that perhaps Lady Illyasviel witnessed something abnormal, rather than just an intruder...\"[lr]",
+      "traduccion": "\"...Ya veo. Pensé que tal vez Lady Illyasviel había visto algo anormal, más que un simple intruso...\"[lr]"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "18715",
+      "original": "\"...But there was nothing there. I don't think the ghosts in the forest are in the castle.\"",
+      "traduccion": "\"...Pero no había nada. No creo que los fantasmas del bosque estén dentro del castillo.\""
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "18716",
+      "original": "\"Of course not. Such feeble entities could never enter the Einzbern Castle.[lr]",
+      "traduccion": "\"Por supuesto. Unas entidades tan débiles jamás podrían entrar al castillo de los Einzbern.[lr]"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "18717",
+      "original": "Only spirits of high spiritual caliber can enter this castle. Things that can only turn into black shades would not stand a chance.\"[lr]",
+      "traduccion": "Solo pueden entrar los espíritus de gran poder espiritual. Los que apenas pueden manifestarse como sombras negras no tienen ninguna posibilidad.\"[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "18719",
+      "original": "What a curious person.[lr]",
+      "traduccion": "Qué persona tan curiosa.[lr]"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "18720",
+      "original": "She's afraid of ghosts, but she doesn't reject them outright.",
+      "traduccion": "Les tiene miedo a los fantasmas, pero acepta que existen."
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "18721",
+      "original": "\"What, Master Emiya? You look like you have something to say.\"[lr]",
+      "traduccion": "\"¿Qué sucede, Master Emiya? Parece que tienes algo que decir.\"[lr]"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "18722",
+      "original": "\"Nah, just thinking to myself.[lr]",
+      "traduccion": "\"Nada, solo estaba pensando.[lr]"
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "18723",
+      "original": "Sella, you said that the ghosts in the forest can't enter the castle?\"",
+      "traduccion": "Sella, ¿dijiste que los fantasmas del bosque no pueden entrar al castillo?\""
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "18724",
+      "original": "\"They cannot. The castle boasts comprehensive spiritual defenses. Spirits would flock from throughout the woods otherwise.\"[lr]",
+      "traduccion": "\"Así es. El castillo cuenta con defensas espirituales integrales. De lo contrario, los espíritus de todo el bosque se agolparían aquí.\"[lr]"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "18725",
+      "original": "\"Ah-ha. And you mentioned that Illya saw a suspicious shadow underground. By the way, Leys, how long have you been doing what you just did earlier?\"",
+      "traduccion": "\"Ajá. También mencionaste que Illya vio una sombra sospechosa en el sótano. A propósito, Leys, ¿desde cuándo haces lo que acabas de hacer?\""
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "18726",
+      "original": "\"Um...\"[lr]",
+      "traduccion": "\"Eh...\"[lr]"
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "18727",
+      "original": "\"We rotate guard duty once every three days.[lr]",
+      "traduccion": "\"Nos turnamos la guardia cada tres días.[lr]"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "18728",
+      "original": "But we don't patrol underground like we did tonight. Leysritt has superior mobility, but her operating time is brief. She would collapse if she had to work every day without rest.\"[lr]",
+      "traduccion": "Pero normalmente no patrullamos el sótano como esta noche. Leysritt tiene una movilidad superior, pero su tiempo de actividad es breve. Si trabajara todos los días sin descansar, se desplomaría.\"[lr]"
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "18729",
+      "original": "\"......Y-yeah. I would.\"",
+      "traduccion": "\"......S-sí. Me desplomaría.\""
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "18730",
+      "original": "\"...Leysritt? Don't tell me...\"[lr]",
+      "traduccion": "\"...¿Leysritt? No me digas que...\"[lr]"
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "18731",
+      "original": "\"...Sorry, Sella.[lr]",
+      "traduccion": "\"...Perdón, Sella.[lr]"
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "18732",
+      "original": "I've been doing more patrols lately because Illya's scared.\"[lr]",
+      "traduccion": "Últimamente hago más rondas porque Illya tiene miedo.\"[lr]"
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "18733",
+      "original": "\"Wha...!? Then the shadow Lady Illyasviel saw was you!?\"[lr]",
+      "traduccion": "\"¡¿Qué...?! ¡¿Entonces tú eras la sombra que vio Lady Illyasviel?!\"[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "18734",
+      "original": "\"...Yeah. If it scared Shirou too, then it was probably me.\"",
+      "traduccion": "\"...Sí. Si también asusté a Shirou, seguramente era yo.\""
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "18735",
+      "original": "...Heck yeah, I was scared.[lr]",
+      "traduccion": "...Vaya que me asusté.[lr]"
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "18736",
+      "original": "Even Illya would be surprised if Leys rounded a corner carrying that massive weapon in the middle of the night.",
+      "traduccion": "Hasta Illya se llevaría un susto si Leys doblara una esquina en plena noche cargando semejante arma."
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "18737",
+      "original": "\"Leysritt, you...!\"[lr]",
+      "traduccion": "\"¡Leysritt, tú...!\"[lr]"
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "18738",
+      "original": "I can understand why Sella's upset. Leys could have chosen a more peaceable way to patrol at night.",
+      "traduccion": "Entiendo que Sella esté molesta. Leys podría haber elegido una forma menos aparatosa de patrullar de noche."
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "18739",
+      "original": "\"Why would you do this?[lr]",
+      "traduccion": "\"¿Por qué haces esto?[lr]"
+    },
+    {
+      "linea": 224,
+      "columna": "text",
+      "id": "18740",
+      "original": "You should understand your own abilities.\"[lr]",
+      "traduccion": "Deberías conocer tus propios límites.\"[lr]"
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "18741",
+      "original": "\"...Yeah. But I have to work hard for Illya. [cacheimage storage=リズ01d(中)][wvl canskip=0 time=400][chgfg time=300 storage=リズ01d(中)]She'll be happy if the castle's warm.\"",
+      "traduccion": "\"...Sí. Pero tengo que esforzarme por Illya. [cacheimage storage=リズ01d(中)][wvl canskip=0 time=400][chgfg time=300 storage=リズ01d(中)]Estará contenta si el castillo es acogedor.\""
+    },
+    {
+      "linea": 226,
+      "columna": "text",
+      "id": "18742",
+      "original": "Such admirable loyalty.[lr]",
+      "traduccion": "Qué lealtad tan admirable.[lr]"
+    },
+    {
+      "linea": 227,
+      "columna": "text",
+      "id": "18743",
+      "original": "Leys has been going on patrol every night to make Illya more comfortable.",
+      "traduccion": "Leys ha estado patrullando todas las noches para que Illya se sienta más a gusto."
+    },
+    {
+      "linea": 228,
+      "columna": "text",
+      "id": "18744",
+      "original": "\"You did good. You really do love Illya, Leys.\"[lr]",
+      "traduccion": "\"Bien hecho. De verdad quieres mucho a Illya, Leys.\"[lr]"
+    },
+    {
+      "linea": 229,
+      "columna": "text",
+      "id": "18745",
+      "original": "\"Yeah. I'm happy when she's happy.\"[lr]",
+      "traduccion": "\"Sí. Soy feliz cuando ella es feliz.\"[lr]"
+    },
+    {
+      "linea": 230,
+      "columna": "text",
+      "id": "18746",
+      "original": "Wow...what a paragon of a maid. I have a sudden urge to pat her on the head.",
+      "traduccion": "Vaya... Qué ejemplo de sirvienta. De pronto me dan ganas de acariciarle la cabeza."
+    },
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "18747",
+      "original": "\"...I understand the situation now. [cacheimage storage=セラ01c(中)][wvl][chgfg textoff=0 time=300 storage=セラ01c(中)]Out of respect for your love for our mistress, I will overlook tonight's incident.\"[lr]",
+      "traduccion": "\"...Ahora entiendo la situación. [cacheimage storage=セラ01c(中)][wvl][chgfg textoff=0 time=300 storage=セラ01c(中)]Por respeto al cariño que le tienes a nuestra señora, pasaré por alto el incidente de esta noche.\"[lr]"
+    },
+    {
+      "linea": 232,
+      "columna": "text",
+      "id": "18748",
+      "original": "\"...Are you mad, Sella?\"",
+      "traduccion": "\"...¿Estás enojada, Sella?\""
+    },
+    {
+      "linea": 233,
+      "columna": "text",
+      "id": "18749",
+      "original": "\"Of course I am. If you don't want to anger me any further, then go back to your room this instant and rest.[lr]",
+      "traduccion": "\"Por supuesto. Si no quieres que me enoje aún más, vuelve ahora mismo a tu habitación y descansa.[lr]"
+    },
+    {
+      "linea": 234,
+      "columna": "text",
+      "id": "18750",
+      "original": "Your health does not only belong to you. I'm sure you understand my meaning, Leysritt.\"",
+      "traduccion": "Tu salud no te pertenece solo a ti. Estoy segura de que entiendes lo que quiero decir, Leysritt.\""
+    },
+    {
+      "linea": 235,
+      "columna": "text",
+      "id": "18751",
+      "original": "\"...I'm sorry, Sella. [l][say storage=makyo13_riz_0141 name=リズ]I'll go back now.\"[lr]",
+      "traduccion": "\"...Perdón, Sella. [l][say storage=makyo13_riz_0141 name=リズ]Ya me voy.\"[lr]"
+    },
+    {
+      "linea": 236,
+      "columna": "text",
+      "id": "18752",
+      "original": "Leys plods out of the courtyard[lr]",
+      "traduccion": "Leys sale del patio con paso lento[lr]"
+    },
+    {
+      "linea": 237,
+      "columna": "text",
+      "id": "18753",
+      "original": "like an abandoned puppy.",
+      "traduccion": "como un cachorro abandonado."
+    },
+    {
+      "linea": 238,
+      "columna": "text",
+      "id": "18754",
+      "original": "\"...That was a little harsh, Sella.[lr]",
+      "traduccion": "\"...Fuiste un poco dura, Sella.[lr]"
+    },
+    {
+      "linea": 239,
+      "columna": "text",
+      "id": "18755",
+      "original": "Leys said she did all those patrols for Illya.\"",
+      "traduccion": "Leys dijo que hacía todas esas rondas por Illya.\""
+    },
+    {
+      "linea": 240,
+      "columna": "text",
+      "id": "18756",
+      "original": "\"That is the problem.[lr]",
+      "traduccion": "\"Ese es el problema.[lr]"
+    },
+    {
+      "linea": 241,
+      "columna": "text",
+      "id": "18757",
+      "original": "Leysritt cannot alter her operational time on a whim, like you and I can.[lr]",
+      "traduccion": "Leysritt no puede alterar su tiempo de actividad a voluntad, como tú y yo.[lr]"
+    },
+    {
+      "linea": 242,
+      "columna": "text",
+      "id": "18758",
+      "original": "She is strictly limited to twelve hours of activity a day. If she exceeds this, it will shorten her lifespan.[lr]",
+      "traduccion": "Tiene un límite estricto de doce horas de actividad al día. Si se excede, acortará su vida.[lr]"
+    },
+    {
+      "linea": 243,
+      "columna": "text",
+      "id": "18759",
+      "original": "Knowing this, would you still ask me to forgive her actions tonight?\"",
+      "traduccion": "Ahora que lo sabes, ¿todavía me pedirías que le perdonara lo de esta noche?\""
+    },
+    {
+      "linea": 244,
+      "columna": "text",
+      "id": "18760",
+      "original": "\"...So that's how it is.[lr]",
+      "traduccion": "\"...Conque así es.[lr]"
+    },
+    {
+      "linea": 245,
+      "columna": "text",
+      "id": "18761",
+      "original": "...Sorry. I was acting like a know-it-all without knowing the situation at all.\"[lr]",
+      "traduccion": "...Perdón. Hablé como si lo supiera todo sin entender nada de la situación.\"[lr]"
+    },
+    {
+      "linea": 246,
+      "columna": "text",
+      "id": "18762",
+      "original": "\"Hmph. At least now you understand that you are nothing but a layman. Use this lesson to inform your words in the future.\"[lr]",
+      "traduccion": "\"Hum. Al menos ya entiendes lo poco que sabes del tema. Que esta lección te sirva para medir tus palabras en el futuro.\"[lr]"
+    },
+    {
+      "linea": 247,
+      "columna": "text",
+      "id": "18763",
+      "original": "Can't argue with that.[lr]",
+      "traduccion": "No puedo discutir eso.[lr]"
+    },
+    {
+      "linea": 248,
+      "columna": "text",
+      "id": "18764",
+      "original": "It's true that I've been interacting with these two without thinking about their position lately.",
+      "traduccion": "Es verdad que últimamente me he relacionado con las dos sin pensar en su situación."
+    },
+    {
+      "linea": 249,
+      "columna": "text",
+      "id": "18765",
+      "original": "\"...There was no helping it, I suppose.[lr]",
+      "traduccion": "\"...Supongo que no podías evitarlo.[lr]"
+    },
+    {
+      "linea": 250,
+      "columna": "text",
+      "id": "18766",
+      "original": "You are unaware of what we are capable of.[lr]",
+      "traduccion": "No sabes de qué somos capaces.[lr]"
+    },
+    {
+      "linea": 251,
+      "columna": "text",
+      "id": "18767",
+      "original": "Physical weakness is unavoidable, but ignorance can be overcome with effort. If you wish to make amends, then you should learn from this feeling.\"",
+      "traduccion": "La debilidad física es inevitable, pero la ignorancia se supera con esfuerzo. Si quieres enmendarlo, aprende de lo que sientes ahora.\""
+    }
+  ]
+}

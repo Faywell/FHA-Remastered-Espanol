@@ -1,0 +1,356 @@
+{
+  "sha256_origen": "944fa21780673e43fb84986dd830a1bcc50ee2d5e1ad62d2e6bc0a642b1f8a6e",
+  "ruta_interna": "root/data/locale/us/epk/5o4tci0s1o1pmih8j941acjgsq.epk",
+  "entradas": [
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "22566",
+      "original": "Where is your legend from? What Heroic Spirit are you?\"[lr]",
+      "traduccion": "¿De dónde viene tu leyenda? ¿Qué Heroic Spirit eres?»[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "22567",
+      "original": "\"I told you that right away.[l][say storage=snplg02_anr_0251 name=アンリ] It's your fault for not remembering, but oh yeah, your memory is still foggy.\"",
+      "traduccion": "«Te lo dije enseguida.[l][say storage=snplg02_anr_0251 name=アンリ] Es culpa tuya que no te acuerdes. Ah, cierto, tus recuerdos siguen borrosos»."
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "22568",
+      "original": "\"I... Yes, I may as well admit it.[lr]",
+      "traduccion": "«Yo… Sí, mejor lo admito.[lr]"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "22569",
+      "original": "Avenger, I don't remember making a pact with you. I thought my memory would recover given time, but the situation appears to be worse than I thought. I don't know how long it will take for my memories to return.\"",
+      "traduccion": "Avenger, no recuerdo haber hecho un pacto contigo. Pensé que recuperaría la memoria con el tiempo, pero parece que la situación es peor de lo que creía. No sé cuánto tardaré en recordar»."
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "22570",
+      "original": "\"So you want me to explain again.[lr]",
+      "traduccion": "«Así que quieres que te lo explique otra vez.[lr]"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "22571",
+      "original": "Still, I don't know much.[lr]",
+      "traduccion": "De todos modos, no sé mucho.[lr]"
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "22572",
+      "original": "You summoned me as a Servant and made a pact with me.[lr]",
+      "traduccion": "Me invocaste como Servant e hiciste un pacto conmigo.[lr]"
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "22573",
+      "original": "When I came to, I was in the mansion, and you had me collared and doing your bidding.[lr]",
+      "traduccion": "Cuando recobré el sentido, estaba en la mansión. Ya me habías puesto el collar y tenía que hacer lo que tú quisieras.[lr]"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "22574",
+      "original": "That's when I told you my True Name... Well, it's not like it matters if you ask.\"",
+      "traduccion": "Fue entonces cuando te dije mi True Name… Bueno, da igual que preguntes»."
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "22575",
+      "original": "\"Not like it matters? What do you mean[line len=2]\"[lr]",
+      "traduccion": "«¿Qué da igual? ¿Qué quieres decir[line len=2]?»[lr]"
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "22576",
+      "original": "\"I don't have a name of my own. I don't know what my name was when I was alive.\"",
+      "traduccion": "«No tengo un nombre propio. No sé cómo me llamaba cuando estaba vivo»."
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "22577",
+      "original": "\"That's absurd! You're a Servant, so you must be a Heroic Spirit! There's no such thing as a nameless hero!\"[lr]",
+      "traduccion": "«¡Es absurdo! ¡Eres un Servant, así que tienes que ser un Heroic Spirit! ¡No existen los héroes sin nombre!»[lr]"
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "22578",
+      "original": "\"Yeah. So I have a name, but it wasn't my name as a human. I can tell you what people called me, if you want.\"",
+      "traduccion": "«Sí, tengo un nombre, pero no era el que tenía como humano. Si quieres, puedo decirte cómo me llamaba la gente»."
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "22579",
+      "original": "\"...Of course I want that. I should have heard your name when we made the contract.[lr]",
+      "traduccion": "«…Por supuesto que quiero saberlo. Debí de oír tu nombre cuando hicimos el contrato.[lr]"
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "22580",
+      "original": "That's why I trust... No, that's how I decided that you were suitable to help me win the Holy Grail War.[lr]",
+      "traduccion": "Por eso confío en… No, por eso decidí que eras adecuado para ayudarme a ganar la Holy Grail War.[lr]"
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "22581",
+      "original": "So, what name did you give me?\"[lr]",
+      "traduccion": "Entonces, ¿qué nombre me diste?»[lr]"
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "22582",
+      "original": "\"Aŋra Mainiiu. It's a name from an old tradition, in some faraway land.\"[cacheimage storage=バゼット02b(中)][wvs][chgfg textoff=0 time=300 storage=バゼット02b(中)]",
+      "traduccion": "«Aŋra Mainiiu. Es un nombre de una tradición antigua, de una tierra lejana».[cacheimage storage=バゼット02b(中)][wvs][chgfg textoff=0 time=300 storage=バゼット02b(中)]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "22583",
+      "original": "No point hiding it.[lr]",
+      "traduccion": "No tiene sentido ocultarlo.[lr]"
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "22584",
+      "original": "It's nothing to be pretentious about, so I just tell her.",
+      "traduccion": "Tampoco es algo de lo que presumir, así que se lo digo sin más."
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "22585",
+      "original": "\"Aŋra Mainiiu... That name is...\"[lr]",
+      "traduccion": "«Aŋra Mainiiu… Ese nombre es…»[lr]"
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "22586",
+      "original": "That isn't a hero's name.[lr]",
+      "traduccion": "No es el nombre de un héroe.[lr]"
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "22587",
+      "original": "It isn't worthy of a hero.[lr]",
+      "traduccion": "No es digno de un héroe.[lr]"
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "22588",
+      "original": "It isn't even something you should call a person.[lr]",
+      "traduccion": "Ni siquiera es algo con lo que se deba llamar a una persona.[lr]"
+    },
+    {
+      "linea": 224,
+      "columna": "text",
+      "id": "22589",
+      "original": "Her face says it all, and more.[lr]",
+      "traduccion": "Su expresión lo dice todo y más.[lr]"
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "22590",
+      "original": "I know how my noble Master must feel right now. I totally fail to live up to my name.",
+      "traduccion": "Sé cómo debe de sentirse mi noble Master. No estoy para nada a la altura de mi nombre."
+    },
+    {
+      "linea": 226,
+      "columna": "text",
+      "id": "22591",
+      "original": "Aŋra Mainiiu is the name of one of the greatest devils of ancient Persia.[lr]",
+      "traduccion": "Aŋra Mainiiu es el nombre de uno de los mayores demonios de la antigua Persia.[lr]"
+    },
+    {
+      "linea": 227,
+      "columna": "text",
+      "id": "22592",
+      "original": "It was the biggest antagonist of Zoroastrianism, an advocate of evil said to be fighting the light god and guardian of human benevolence for nine thousand years.[lr]",
+      "traduccion": "Era el gran adversario del zoroastrismo, un defensor del mal del que se dice que combatió durante nueve mil años al dios de la luz, guardián de la bondad humana.[lr]"
+    },
+    {
+      "linea": 228,
+      "columna": "text",
+      "id": "22593",
+      "original": "In short, a god of evil.[lr]",
+      "traduccion": "En pocas palabras, un dios del mal.[lr]"
+    },
+    {
+      "linea": 229,
+      "columna": "text",
+      "id": "22594",
+      "original": "On top of that, its domain encompasses half of the entire world. Just the fact that I was named thusly invites trouble.[lr]",
+      "traduccion": "Y, para colmo, su dominio abarca la mitad del mundo entero. Solo por llevar ese nombre ya me busco problemas.[lr]"
+    },
+    {
+      "linea": 230,
+      "columna": "text",
+      "id": "22595",
+      "original": "...Honestly, I'd feel a lot less inadequate if it was something more modest, like the god of desks or jars.",
+      "traduccion": "…La verdad, me sentiría mucho menos fuera de lugar si fuera algo más modesto, como el dios de los escritorios o de los frascos."
+    },
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "22596",
+      "original": "Zoroastrianism revolves around the conflict between the gods of good and evil. It's one of the world's first religions which inspired the duality between angels and demons.[lr]",
+      "traduccion": "El zoroastrismo gira en torno a la lucha entre los dioses del bien y del mal. Es una de las primeras religiones del mundo que inspiró la oposición entre ángeles y demonios.[lr]"
+    },
+    {
+      "linea": 232,
+      "columna": "text",
+      "id": "22597",
+      "original": "Of course, I've never seen any angels or known any demons.[lr]",
+      "traduccion": "Claro que yo nunca he visto a un ángel ni conocido a un demonio.[lr]"
+    },
+    {
+      "linea": 233,
+      "columna": "text",
+      "id": "22598",
+      "original": "I was just one person in a village of people who got all hot and bothered about those teachings. They treated me as a hero for just a bit of sin and salvation, and apparently, enshrined me as a Heroic Spirit after I died.[wt canskip=0][wm canskip=0][stopdash][current withback=false]",
+      "traduccion": "Solo era una persona más en una aldea donde todos estaban exaltados con esas enseñanzas. Por un poco de pecado y redención, me trataron como a un héroe y, por lo visto, me consagraron como Heroic Spirit después de mi muerte.[wt canskip=0][wm canskip=0][stopdash][current withback=false]"
+    },
+    {
+      "linea": 234,
+      "columna": "text",
+      "id": "22599",
+      "original": "\"Don't get the wrong idea. I'm not an actual god.[lr]",
+      "traduccion": "«No te hagas una idea equivocada. No soy un dios de verdad.[lr]"
+    },
+    {
+      "linea": 235,
+      "columna": "text",
+      "id": "22600",
+      "original": "I probably just happened to have a similar attribute to it, so they gave me that name.[lr]",
+      "traduccion": "Lo más probable es que tuviera algún atributo parecido al suyo y por eso me dieron ese nombre.[lr]"
+    },
+    {
+      "linea": 236,
+      "columna": "text",
+      "id": "22601",
+      "original": "I'm a low-caliber Heroic Spirit, and as you know, a useless third-rate Servant.\"",
+      "traduccion": "Soy un Heroic Spirit de poca categoría y, como sabes, un Servant inútil de tercera»."
+    },
+    {
+      "linea": 237,
+      "columna": "text",
+      "id": "22602",
+      "original": "\"I'm well aware. I won't ask you to defend yourself now.\"[lr]",
+      "traduccion": "«Lo sé muy bien. No voy a pedirte que te justifiques ahora».[lr]"
+    },
+    {
+      "linea": 238,
+      "columna": "text",
+      "id": "22603",
+      "original": "Hahaha. You really are a tough audience, Master.",
+      "traduccion": "Ja, ja, ja. Sí que eres un público difícil, Master."
+    },
+    {
+      "linea": 239,
+      "columna": "text",
+      "id": "22604",
+      "original": "\"Still...Aŋra Mainiiu. No, I'm sure the Servant I meant to summon was...\"[lr]",
+      "traduccion": "«Aun así… Aŋra Mainiiu. No, estoy segura de que el Servant que quería invocar era…»[lr]"
+    },
+    {
+      "linea": 240,
+      "columna": "text",
+      "id": "22605",
+      "original": "She mumbles about how it feels like someone that was important to her.[lr]",
+      "traduccion": "Murmura que tiene la sensación de que era alguien importante para ella.[lr]"
+    },
+    {
+      "linea": 241,
+      "columna": "text",
+      "id": "22606",
+      "original": "Bazett Fraga McRemitz questions herself.",
+      "traduccion": "Bazett Fraga McRemitz duda de sí misma."
+    },
+    {
+      "linea": 242,
+      "columna": "text",
+      "id": "22607",
+      "original": "\"Hmm. Someone dear to you.[lr]",
+      "traduccion": "«Mmm. Alguien querido.[lr]"
+    },
+    {
+      "linea": 243,
+      "columna": "text",
+      "id": "22608",
+      "original": "Were you trying to call some other Heroic Spirit? Not me, but some really strong, magnificent hero?\"",
+      "traduccion": "¿Intentabas invocar a otro Heroic Spirit? ¿A un héroe magnífico y muy poderoso en vez de a mí?»"
+    },
+    {
+      "linea": 244,
+      "columna": "text",
+      "id": "22609",
+      "original": "\"Huh...? [cacheimage storage=バゼット04g(中)][wvl canskip=0 time=500][chgfg textoff=0 time=300 storage=バゼット04g(中)]N-no, not really...\"[lr]",
+      "traduccion": "«¿Eh…? [cacheimage storage=バゼット04g(中)][wvl canskip=0 time=500][chgfg textoff=0 time=300 storage=バゼット04g(中)]N-no, no exactamente…»[lr]"
+    },
+    {
+      "linea": 245,
+      "columna": "text",
+      "id": "22610",
+      "original": "I hear her whisper \"...well.\"[lr]",
+      "traduccion": "La oigo susurrar: «…Bueno».[lr]"
+    },
+    {
+      "linea": 246,
+      "columna": "text",
+      "id": "22611",
+      "original": "Wow, that tells me everything I need to know. She's got someone else on her mind...which I knew, but who knew she'd be this picky about Servants![lr]",
+      "traduccion": "Vaya, con eso ya me lo dijo todo. Tiene a otro en mente… Eso ya lo sabía, ¡pero quién iba a pensar que sería tan exigente con los Servants![lr]"
+    },
+    {
+      "linea": 247,
+      "columna": "text",
+      "id": "22612",
+      "original": "Tch. So she compromised to get me. [l]And here I was pretty serious. [l]Well, whatever.",
+      "traduccion": "Tch. Así que se conformó conmigo. [l]Y yo que me lo estaba tomando bastante en serio. [l]En fin, da igual."
+    },
+    {
+      "linea": 248,
+      "columna": "text",
+      "id": "22613",
+      "original": "\"That's a funny face. You can look like that too, huh? It's kinda a let down, but I expected this.[lr]",
+      "traduccion": "«Qué cara tan curiosa. Así que también sabes poner esa cara, ¿eh? Es un poco decepcionante, pero ya me lo esperaba.[lr]"
+    },
+    {
+      "linea": 249,
+      "columna": "text",
+      "id": "22614",
+      "original": "So, what kind of guy is your type?\"[lr]",
+      "traduccion": "Entonces, ¿qué clase de hombre es tu tipo?»[lr]"
+    },
+    {
+      "linea": 250,
+      "columna": "text",
+      "id": "22615",
+      "original": "\"W-what are you talking about? We aren't discussing my taste in men! I was just thinking that you're different from the hero I had in mind.\"",
+      "traduccion": "«¿D-de qué estás hablando? ¡No estamos hablando de mis gustos en hombres! Solo pensaba que eres distinto del héroe que tenía en mente»."
+    }
+  ]
+}

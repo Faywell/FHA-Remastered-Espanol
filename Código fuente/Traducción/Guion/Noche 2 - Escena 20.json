@@ -1,0 +1,49 @@
+{
+  "sha256_origen": "09ecb337b1770bfb2d8805004c29932da056921ea5eb03c2bda11f8fffc3b672",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/67ukb7lmhr8mvvtetd4im0aa1p.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "32256",
+      "original": "No matter how many times I've been here, the church never changes.[lr]",
+      "traduccion": "Por muchas veces que venga, la iglesia sigue igual.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "32257",
+      "original": "Saber doesn't notice anything untoward, either.[lr]",
+      "traduccion": "Saber tampoco nota nada fuera de lugar.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "32258",
+      "original": "There's nothing here anymore.[lr]",
+      "traduccion": "Aquí ya no queda nada.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "32259",
+      "original": "We should move on.[lr]",
+      "traduccion": "Deberíamos seguir.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "32260",
+      "original": "I hope I have a concrete reason for coming here next time.",
+      "traduccion": "Ojalá la próxima vez tenga un motivo concreto para venir."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "932256",
+      "original": "No matter how many times I've been here, the church never changes.[r]",
+      "traduccion": "Por muchas veces que venga, la iglesia sigue igual.[r]"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "ec879b6fedf8234fc5caf7f6ef34e2700838535690d0650666c4968afaea13fa",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/36urv8g12tm753ftibckd7su1c.epk",
+  "entradas": [
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "8388",
+      "original": "\"Darn. I would be grounded if my father found out that I blew my money on sweets. It can't be helped; Emiya, help me out.\"[lr]",
+      "traduccion": "\"Rayos. Mi padre me castigaría si se enterara de que me gasté el dinero en dulces. No queda otra. Échame una mano, Emiya.\"[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "8389",
+      "original": "\"Wait, are we going to eat them up here...? Okay fine, I could use some tea...\"[lr]",
+      "traduccion": "\"Espera, ¿nos los vamos a terminar aquí arriba?... Está bien. La verdad, me vendría bien un té...\"[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "8390",
+      "original": "\"Yes, I'm scared of steamed buns and tea at the mountain.\"[lr]",
+      "traduccion": "\"Sí, en la montaña me dan miedo los bollos al vapor y el té.\"[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "8391",
+      "original": "\"...I'll bring you refreshments, Issei.\"",
+      "traduccion": "\"...Te llevaré algo para merendar, Issei.\""
+    }
+  ]
+}

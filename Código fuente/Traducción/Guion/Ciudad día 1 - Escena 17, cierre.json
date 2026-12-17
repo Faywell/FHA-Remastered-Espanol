@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "6357f8e6a4f38196010dfd92914f338b5db09cb2d1603d7db450ac5edc3f7db1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/56sdivtk8g7955i8k0jntde0ce.epk",
+  "entradas": [
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "12361",
+      "original": "...Khh, I'm gonna get her back then.",
+      "traduccion": "...Ghh, ya se la devolveré entonces."
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "12362",
+      "original": "\"...Thanks again.\"[lr]",
+      "traduccion": "\"...Gracias otra vez.\"[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "12363",
+      "original": "\"You're welcome, Shirou.\"",
+      "traduccion": "\"De nada, Shirou.\""
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "912277",
+      "original": "Those who are mages do not want to be chased down by the Association over just one careless mistake. ",
+      "traduccion": "Ningún mago quiere que la Asociación le pise los talones por un solo descuido. "
+    }
+  ]
+}

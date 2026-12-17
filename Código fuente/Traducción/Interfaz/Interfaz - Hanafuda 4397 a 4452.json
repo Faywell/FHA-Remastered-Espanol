@@ -1,0 +1,322 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4397,
+      "columna": "string",
+      "id": "322255",
+      "original": "Shirou, make me some tea!",
+      "traduccion": "¡Shirou, prepárame té!"
+    },
+    {
+      "linea": 4398,
+      "columna": "string",
+      "id": "322256",
+      "original": "...Should I?",
+      "traduccion": "...¿Lo hago?"
+    },
+    {
+      "linea": 4399,
+      "columna": "string",
+      "id": "322257",
+      "original": "Taking a long time doesn't make you an expert, ya know.",
+      "traduccion": "Tardarte más no te hace experto, ¿sabes?"
+    },
+    {
+      "linea": 4400,
+      "columna": "string",
+      "id": "322258",
+      "original": "O-ver-kill! O-ver-kill!",
+      "traduccion": "¡Ex-ce-so! ¡Ex-ce-so!"
+    },
+    {
+      "linea": 4401,
+      "columna": "string",
+      "id": "322259",
+      "original": "Hahaha, bring it on!",
+      "traduccion": "¡Ja, ja, ja! ¡Ven por mí!"
+    },
+    {
+      "linea": 4402,
+      "columna": "string",
+      "id": "322260",
+      "original": "This match goes to me!",
+      "traduccion": "¡Esta partida es mía!"
+    },
+    {
+      "linea": 4403,
+      "columna": "string",
+      "id": "322261",
+      "original": "Heheh. Behold my skills!",
+      "traduccion": "Je, je. ¡Contempla mi destreza!"
+    },
+    {
+      "linea": 4404,
+      "columna": "string",
+      "id": "322262",
+      "original": "Um, gotta collect the same cards...",
+      "traduccion": "Eh, tengo que reunir las cartas iguales..."
+    },
+    {
+      "linea": 4405,
+      "columna": "string",
+      "id": "322263",
+      "original": "Lucky!",
+      "traduccion": "¡Qué suerte!"
+    },
+    {
+      "linea": 4406,
+      "columna": "string",
+      "id": "322264",
+      "original": "Huh, I can't take it?",
+      "traduccion": "Ah, ¿no puedo llevármela?"
+    },
+    {
+      "linea": 4407,
+      "columna": "string",
+      "id": "322265",
+      "original": "But they called me the emperor!",
+      "traduccion": "¡Pero me llamaban la Emperatriz!"
+    },
+    {
+      "linea": 4408,
+      "columna": "string",
+      "id": "322266",
+      "original": "It won't happen again!",
+      "traduccion": "¡No volverá a pasar!"
+    },
+    {
+      "linea": 4409,
+      "columna": "string",
+      "id": "322267",
+      "original": "Mrgh, I'm getting an ultra rare premonition...",
+      "traduccion": "Mmm, presiento que me saldrá una ultrarrara..."
+    },
+    {
+      "linea": 4410,
+      "columna": "string",
+      "id": "322268",
+      "original": "It's an ultra rare!!!",
+      "traduccion": "¡Es una ultrarrara!"
+    },
+    {
+      "linea": 4411,
+      "columna": "string",
+      "id": "322269",
+      "original": "MINE!!!",
+      "traduccion": "¡MÍA!"
+    },
+    {
+      "linea": 4412,
+      "columna": "string",
+      "id": "322270",
+      "original": "You grabbed that one!? Are you psychic!?",
+      "traduccion": "¡¿Te llevaste esa?! ¡¿Eres vidente?!"
+    },
+    {
+      "linea": 4413,
+      "columna": "string",
+      "id": "322271",
+      "original": "I-I'm not salty about it!",
+      "traduccion": "¡N-no estoy resentida!"
+    },
+    {
+      "linea": 4414,
+      "columna": "string",
+      "id": "322272",
+      "original": "Now's my chance!",
+      "traduccion": "¡Es mi oportunidad!"
+    },
+    {
+      "linea": 4415,
+      "columna": "string",
+      "id": "322273",
+      "original": "That's an instant pickup for me!",
+      "traduccion": "¡Esa me la llevo ya mismo!"
+    },
+    {
+      "linea": 4416,
+      "columna": "string",
+      "id": "322274",
+      "original": "It was there, right!?",
+      "traduccion": "¡¿Estaba ahí, verdad?!"
+    },
+    {
+      "linea": 4417,
+      "columna": "string",
+      "id": "322275",
+      "original": "I'm gonna win this!",
+      "traduccion": "¡Voy a ganar!"
+    },
+    {
+      "linea": 4418,
+      "columna": "string",
+      "id": "322276",
+      "original": "Oh, crap. For real.",
+      "traduccion": "Ay, rayos. En serio."
+    },
+    {
+      "linea": 4419,
+      "columna": "string",
+      "id": "322277",
+      "original": "The tables turn!",
+      "traduccion": "¡Se dieron vuelta las cosas!"
+    },
+    {
+      "linea": 4420,
+      "columna": "string",
+      "id": "322278",
+      "original": "The time has finally come!",
+      "traduccion": "¡Por fin llegó la hora!"
+    },
+    {
+      "linea": 4421,
+      "columna": "string",
+      "id": "322279",
+      "original": "This is me when I'm serious!",
+      "traduccion": "¡Así soy cuando voy en serio!"
+    },
+    {
+      "linea": 4432,
+      "columna": "string",
+      "id": "322299",
+      "original": "You've left yourself vulnerable.",
+      "traduccion": "Bajaste la guardia."
+    },
+    {
+      "linea": 4434,
+      "columna": "string",
+      "id": "322303",
+      "original": "Heh. I was hoping I wouldn't have to use this.",
+      "traduccion": "Je. Esperaba no tener que usar esto."
+    },
+    {
+      "linea": 4435,
+      "columna": "string",
+      "id": "322304",
+      "original": "So you've made me get serious.",
+      "traduccion": "Así que conseguiste que me pusiera en serio."
+    },
+    {
+      "linea": 4436,
+      "columna": "string",
+      "id": "322305",
+      "original": "Can you take this!?",
+      "traduccion": "¡¿Puedes con esto?!"
+    },
+    {
+      "linea": 4437,
+      "columna": "string",
+      "id": "322306",
+      "original": "This match is mine!",
+      "traduccion": "¡Esta partida es mía!"
+    },
+    {
+      "linea": 4438,
+      "columna": "string",
+      "id": "322307",
+      "original": "My turn.",
+      "traduccion": "Mi turno."
+    },
+    {
+      "linea": 4439,
+      "columna": "string",
+      "id": "322308",
+      "original": "All forces, charge.",
+      "traduccion": "Todas las fuerzas, a la carga."
+    },
+    {
+      "linea": 4440,
+      "columna": "string",
+      "id": "322309",
+      "original": "Hand it over, Sasaki...",
+      "traduccion": "Entrégamelo, Sasaki..."
+    },
+    {
+      "linea": 4441,
+      "columna": "string",
+      "id": "322310",
+      "original": "The Holy Grail is a load of rubbish!",
+      "traduccion": "¡El Holy Grail es pura basura!"
+    },
+    {
+      "linea": 4442,
+      "columna": "string",
+      "id": "322311",
+      "original": "Taste my spear!",
+      "traduccion": "¡Prueba mi lanza!"
+    },
+    {
+      "linea": 4443,
+      "columna": "string",
+      "id": "322312",
+      "original": "Call me B-Black... Um, never mind.",
+      "traduccion": "Llámame N-Negro... Eh, olvídalo."
+    },
+    {
+      "linea": 4444,
+      "columna": "string",
+      "id": "322313",
+      "original": "Th-that didn't work.",
+      "traduccion": "E-eso no funcionó."
+    },
+    {
+      "linea": 4445,
+      "columna": "string",
+      "id": "322400",
+      "original": "Hammurabi!?",
+      "traduccion": "¡¿Hammurabi?!"
+    },
+    {
+      "linea": 4446,
+      "columna": "string",
+      "id": "322401",
+      "original": "Hey, no fair!",
+      "traduccion": "¡Oye, no es justo!"
+    },
+    {
+      "linea": 4447,
+      "columna": "string",
+      "id": "322402",
+      "original": "Okay, prepare to intercept missiles!",
+      "traduccion": "¡Bien, prepárense para interceptar misiles!"
+    },
+    {
+      "linea": 4448,
+      "columna": "string",
+      "id": "322403",
+      "original": "It's no use, Master!",
+      "traduccion": "¡No sirve, Master!"
+    },
+    {
+      "linea": 4449,
+      "columna": "string",
+      "id": "322404",
+      "original": "Say what!?",
+      "traduccion": "¡¿Cómo dices?!"
+    },
+    {
+      "linea": 4450,
+      "columna": "string",
+      "id": "322405",
+      "original": "Master, we're stuck between death and a hard place!",
+      "traduccion": "¡Master, estamos entre la espada y la muerte!"
+    },
+    {
+      "linea": 4451,
+      "columna": "string",
+      "id": "322406",
+      "original": "Heh! You reap what you sow!",
+      "traduccion": "¡Je! ¡Cosechas lo que siembras!"
+    },
+    {
+      "linea": 4452,
+      "columna": "string",
+      "id": "322407",
+      "original": "Oh... It's back to normal.",
+      "traduccion": "Ah... Volvió a la normalidad."
+    }
+  ]
+}

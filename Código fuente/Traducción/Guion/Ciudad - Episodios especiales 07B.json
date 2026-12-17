@@ -1,0 +1,518 @@
+{
+  "sha256_origen": "b0c433ece913530eb0dc7c60dbb9ce96cb63d57c1711843b3a11b3e54301f6d6",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6p8vogp2hpbq8qhs1p122jq51e.epk",
+  "entradas": [
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "39475",
+      "original": "There's no way I can say that it's because I wanted to see Saber in a swimsuit at this point.",
+      "traduccion": "A estas alturas no puedo decirle que es porque quería verla en traje de baño."
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "39476",
+      "original": "\"What happened, Shirou? Your face is red.\"[lr]",
+      "traduccion": "\"¿Qué te pasa, Shirou? Tienes la cara roja\".[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "39477",
+      "original": "\"No, it's nothing.\"[lr]",
+      "traduccion": "\"No, no es nada\".[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "39478",
+      "original": "\"That is not good, what if that means you are not feeling well? Illness infiltrates from letting your guard down.\"[lr]",
+      "traduccion": "\"Eso no está bien. ¿Y si significa que no te sientes bien? Las enfermedades se cuelan en cuanto bajas la guardia\".[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "39479",
+      "original": "Oh, no, if you get that close, my feelings that just calmed down will flare right back up...!",
+      "traduccion": "Ay, no. ¡Si te acercas tanto, todo lo que acabo de calmar se me va a encender de nuevo...!"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "39480",
+      "original": "\"N-[shock vmax=20 time=500 count=-4]n-no, I'm really fine!\"[lr]",
+      "traduccion": "\"N-[shock vmax=20 time=500 count=-4]n-no, ¡estoy bien de verdad!\"[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "39481",
+      "original": "\"...I am glad.\"[lr]",
+      "traduccion": "\"...Me alegra\".[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "39482",
+      "original": "I take a deep breath and calm myself down.[lr]",
+      "traduccion": "Respiro hondo y me tranquilizo.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "39483",
+      "original": "But... If she doesn't know what kind of place the pool is, then won't she be unprepared?[lr]",
+      "traduccion": "Pero... Si no sabe qué clase de lugar es la piscina, ¿no irá sin prepararse?[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "39484",
+      "original": "She's carrying a big bag in one hand that she usually doesn't have, so I figured she has towels and her swimsuit in there.",
+      "traduccion": "Lleva en una mano un bolso grande que normalmente no trae, así que imaginé que dentro tenía las toallas y el traje de baño."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "39485",
+      "original": "\"Saber, what's in that bag?\"[lr]",
+      "traduccion": "\"Saber, ¿qué llevas en ese bolso?\"[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "39486",
+      "original": "\"It's for the pool, of course.\"[lr]",
+      "traduccion": "\"Lo que necesito para la piscina, por supuesto\".[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "39487",
+      "original": "\"What?\"[lr]",
+      "traduccion": "\"¿Qué?\"[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "39488",
+      "original": "Didn't she just ask what kind of place the pool is?",
+      "traduccion": "¿No acaba de preguntar qué clase de lugar es una piscina?"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "39489",
+      "original": "\"Shirou, it seems as though there has been some kind of misunderstanding.[lr]",
+      "traduccion": "\"Shirou, parece que ha habido un malentendido.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "39490",
+      "original": "Even I understand what a pool is. I meant that I do not know much about the place that you are taking me to.\"[lr]",
+      "traduccion": "Hasta yo sé qué es una piscina. Me refería a que no conozco bien el lugar al que me llevas\".[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "39491",
+      "original": "Oh, I see. I finally get it now.",
+      "traduccion": "Ah, ya veo. Por fin lo entiendo."
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "39492",
+      "original": "\"Hm... Do you know what an indoor pool is?\"[lr]",
+      "traduccion": "\"Mmm... ¿Sabes qué es una piscina cubierta?\"[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "39493",
+      "original": "\"Does that mean that there is a pool inside a building?\"[lr]",
+      "traduccion": "\"¿Significa que hay una piscina dentro de un edificio?\"[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "39494",
+      "original": "\"Yeah. A really big one... I think even the Einzbern Castle would fit inside.\"[lr]",
+      "traduccion": "\"Sí. Una muy grande... Creo que hasta el castillo de los Einzbern cabría dentro\".[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "39495",
+      "original": "\"T-there is a facility like that? And just for recreational purposes?\"[lr]",
+      "traduccion": "\"¿E-existe un lugar así? ¿Solo para divertirse?\"[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "39496",
+      "original": "\"Yeah. People here go all out for stuff like that.\"[lr]",
+      "traduccion": "\"Sí. Aquí la gente se esfuerza al máximo para esas cosas\".[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "39497",
+      "original": "\"Mrgh... [cacheimage storage=セイバーfd特殊04g(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=セイバーfd特殊04g(中)]I must set my heart on it then.\"",
+      "traduccion": "\"Mmm... [cacheimage storage=セイバーfd特殊04g(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=セイバーfd特殊04g(中)]Entonces tendré que entregarme por completo\"."
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "39498",
+      "original": "We get to Shinto by bus.[lr]",
+      "traduccion": "Vamos a Shinto en autobús.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "39499",
+      "original": "Saber was acting strange the last time we came, but not today.",
+      "traduccion": "La última vez que vinimos, Saber se comportaba de forma extraña, pero hoy no."
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "39500",
+      "original": "\"Oh yeah. By the way, what kind of swimsuit did you buy, Saber?\"[lr]",
+      "traduccion": "\"Ah, cierto. Por cierto, Saber, ¿qué clase de traje de baño te compraste?\"[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "39501",
+      "original": "\"Wha[line len=2][cacheimage storage=セイバーfd特殊04d(中)][wvl canskip=0 time=500][chgfg textoff=0 storage=セイバーfd特殊04d(中) time=300]No, I was told to keep it a secret until I actually wear it.\"[lr]",
+      "traduccion": "\"Qué[line len=2][cacheimage storage=セイバーfd特殊04d(中)][wvl canskip=0 time=500][chgfg textoff=0 storage=セイバーfd特殊04d(中) time=300]No, me dijeron que lo mantuviera en secreto hasta que me lo pusiera\".[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "39502",
+      "original": "\"I see. I have a hunch, but by who?\"[lr]",
+      "traduccion": "\"Ya veo. Creo saberlo, pero ¿quién te lo dijo?\"[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "39503",
+      "original": "\"Taiga. She said to surprise you and enjoy your reaction.\"",
+      "traduccion": "\"Taiga. Dijo que te sorprendiera y disfrutara de tu reacción\"."
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "39505",
+      "original": "Well, that's just rude.[lr]",
+      "traduccion": "Bueno, eso ya es pasarse.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "39506",
+      "original": "Whether it's a surprise or direct confrontation, I'm no match for Saber's swimsuit.",
+      "traduccion": "Sea una sorpresa o un ataque de frente, estoy indefenso ante Saber en traje de baño."
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "39507",
+      "original": "In front of the locker room...[lr]",
+      "traduccion": "Frente a los vestidores...[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "39508",
+      "original": "I part with Saber, filled with high expectations.[lr]",
+      "traduccion": "Me separo de Saber, lleno de expectativas.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "39509",
+      "original": "Of course I finish changing first since I'm a guy, and now I'm here waiting, but...",
+      "traduccion": "Como soy hombre, por supuesto termino de cambiarme primero. Ahora estoy aquí esperando, pero..."
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "39510",
+      "original": "\"...I wonder if Saber is okay.\"[lr]",
+      "traduccion": "\"...Me pregunto si Saber estará bien\".[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "39511",
+      "original": "Saber is of course valiant, but I get worried when I leave her alone in places like this.[lr]",
+      "traduccion": "Saber es valiente, claro, pero me preocupa dejarla sola en sitios como este.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "39512",
+      "original": "I wonder if I should've had someone come along with us like Tohsaka, Sakura, or Fuji-nee. It'd be a bit of a step back from what was promised, though.",
+      "traduccion": "Quizá debí haber invitado a alguien a acompañarnos. A Tohsaka, a Sakura o a Fuji-nee. Aunque eso habría sido dar marcha atrás con la promesa."
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "39513",
+      "original": "\"...No, it would be more than worrisome if they came along... It's much more carefree with just the two of us.\"[lr]",
+      "traduccion": "\"...No, sería peor si vinieran... Es mucho más tranquilo si estamos solos\".[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "39514",
+      "original": "The Waku Waku Zabuun information board is in front of me.[lr]",
+      "traduccion": "Tengo delante el panel informativo de Waku Waku Zabuun.[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "39515",
+      "original": "A whirlpool, a wave pool, a big water slide, a super high diving board, a pool for swimming races, and even a pool attraction that I couldn't begin to describe.",
+      "traduccion": "Una piscina con remolinos, una de olas, un tobogán enorme, un trampolín altísimo, una piscina para carreras y hasta una atracción acuática que no sabría describir."
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "39516",
+      "original": "\"There's a lot to do here.\"[lr]",
+      "traduccion": "\"Hay mucho que hacer\".[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "39517",
+      "original": "We shouldn't get bored even if I take Saber around for the whole day.[lr]",
+      "traduccion": "Aunque lleve a Saber a recorrer el lugar todo el día, no deberíamos aburrirnos.[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "39518",
+      "original": "\"Saber's taking a while... I think.\"[lr]",
+      "traduccion": "\"Saber está tardando... creo\".[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "39519",
+      "original": "I don't really come to the pool often, so I don't really know how long it takes for girls to get ready.",
+      "traduccion": "No suelo venir a la piscina, así que no sé cuánto tardan las chicas en prepararse."
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "39520",
+      "original": "[font italic=true]...Hm?[font italic=false][lr]",
+      "traduccion": "[font italic=true]...¿Mmm?[font italic=false][lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "39521",
+      "original": "I feel like I just saw a familiar figure out of the corner of my eye.[lr]",
+      "traduccion": "Me parece haber visto de reojo una figura conocida.[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "39522",
+      "original": "No, there's no way he would be in a place like this. I must be seeing things.",
+      "traduccion": "No, no hay manera de que él esté en un sitio así. Debo de estar viendo cosas."
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "39523",
+      "original": "When I look around again, I see Saber hiding in the shadows.[lr]",
+      "traduccion": "Cuando vuelvo a mirar, veo a Saber escondida en la sombra.[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "39524",
+      "original": "She's peering over here while attempting to hide half her body.",
+      "traduccion": "Se asoma hacia aquí mientras intenta ocultar medio cuerpo."
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "39525",
+      "original": "\"What are you doing, Saber?\"[lr]",
+      "traduccion": "\"¿Qué haces, Saber?\"[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "39526",
+      "original": "\"Nothing, Shirou... Um.\"[lr]",
+      "traduccion": "\"Nada, Shirou... Eh\".[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "39527",
+      "original": "\"You can't do anything from over there. Come over here.\"",
+      "traduccion": "\"Desde ahí no puedes hacer nada. Ven aquí\"."
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "39528",
+      "original": "Saber is hiding near the entrance of the girls' locker room, so people would think I'm a weirdo if I stared over there.[lr]",
+      "traduccion": "Saber se esconde cerca de la entrada al vestidor de mujeres. Si me quedo mirando hacia ahí, van a pensar que soy un raro.[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "39529",
+      "original": "Saber comes walking over timidly...[lr]",
+      "traduccion": "Saber se acerca con timidez...[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "39531",
+      "original": "She walks...over.",
+      "traduccion": "Se acerca... caminando."
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "39532",
+      "original": "I completely assumed that Saber would be wearing a one-piece swimsuit.[lr]",
+      "traduccion": "Estaba convencido de que llevaría un traje de baño de una sola pieza.[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "39533",
+      "original": "I thought that she had chosen a modest swimsuit that matched her style.[lr]",
+      "traduccion": "Creí que elegiría uno discreto, acorde con su estilo.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "39534",
+      "original": "But, what appears is a provocative bikini that is the complete opposite of what I was expecting.[lr]",
+      "traduccion": "Pero aparece con un bikini atrevido, completamente distinto de lo que esperaba.[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "39535",
+      "original": "To be honest, there's so much skin showing, I don't know where to look.",
+      "traduccion": "Para ser sincero, muestra tanta piel que no sé adónde mirar."
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "39536",
+      "original": "\"Um, Shirou. Is there something weird after all?\"[lr]",
+      "traduccion": "\"Eh, Shirou. ¿Al final sí hay algo raro?\"[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "39538",
+      "original": "\"Um, I have never worn something like this before, so I don't think it suits me.\"",
+      "traduccion": "\"Eh, nunca me había puesto nada así, así que no creo que me quede bien\"."
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "39539",
+      "original": "\"...It's not weird. It suits you so well I can't even explain.\"[lr]",
+      "traduccion": "\"...No se ve raro. Te queda tan bien que no sé ni cómo explicarlo\".[lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "39540",
+      "original": "That was the best that I could say.[lr]",
+      "traduccion": "Fue lo mejor que pude decir.[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "39541",
+      "original": "I want to say something more sensible, but I can only let out what I'm thinking.",
+      "traduccion": "Quiero decir algo más sensato, pero solo me sale lo que estoy pensando."
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "39542",
+      "original": "\"...I am glad. If that is what you think, then I am not bothered by others looking.\"[lr]",
+      "traduccion": "\"...Me alegra. Si eso es lo que piensas, no me importa que los demás miren\".[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "39544",
+      "original": "\"Hm? What is wrong, Shirou?\"[lr]",
+      "traduccion": "\"¿Mmm? ¿Qué ocurre, Shirou?\"[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "39545",
+      "original": "\"Well...it's nothing, really.\"[lr]",
+      "traduccion": "\"Bueno... No es nada, de verdad\".[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "39546",
+      "original": "I'm about to pass out from the way that she is as bright as the sun.",
+      "traduccion": "Brilla como el sol, y estoy a punto de desmayarme."
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "39547",
+      "original": "\"Is that so? I hope it is not anemia.\"[lr]",
+      "traduccion": "\"¿De verdad? Espero que no sea anemia\".[lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "39548",
+      "original": "\"Uh... No, I'll do my best. I can't quit just yet.\"",
+      "traduccion": "\"Eh... No, haré lo que pueda. Todavía no puedo rendirme\"."
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "39549",
+      "original": "\"Shirou?\"[lr]",
+      "traduccion": "\"¿Shirou?\"[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "39550",
+      "original": "\"No, don't worry about me.[lr]",
+      "traduccion": "\"No, no te preocupes por mí.[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "39551",
+      "original": "By the way, Saber, did you pick that swimsuit out yourself?\"[lr]",
+      "traduccion": "Por cierto, Saber, ¿tú misma elegiste ese traje de baño?\"[lr]"
+    }
+  ]
+}

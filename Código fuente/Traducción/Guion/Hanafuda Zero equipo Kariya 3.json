@@ -1,0 +1,357 @@
+{
+  "sha256_origen": "1ce155dcf7421177b03b968f1a1891b6c19aafbfbf6ef1724c626732ad4cbe80",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2st7ie527ied3ul6cd496oad47.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45563",
+      "original": "\"We've made it this far... Are you okay, Sakura?\"",
+      "traduccion": "\"Llegamos hasta aquí... ¿Estás bien, Sakura?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45564",
+      "original": "\"...Yeah. But you look more tired than me, Uncle.\"",
+      "traduccion": "\"...Sí. Pero tú pareces más cansado que yo, tío.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "45566",
+      "original": "\"Hahaha. I'm doing fine. The bugs are just going a little wild and tearing up my blood vessels and organs.\"",
+      "traduccion": "\"Ja, ja, ja. Estoy bien. Solo que los bichos andan algo alborotados y me están destrozando los vasos sanguíneos y los órganos.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "45567",
+      "original": "\"That's right. You lose this much blood every day. You'll live, Kariya.\"",
+      "traduccion": "\"Así es. Pierdes esta cantidad de sangre todos los días. Sobrevivirás, Kariya.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "45568",
+      "original": "\"I wish [font italic=true]you'd[font italic=false] be more considerate, though! When you act thoughtlessly like that, my blood starts to boil, you know!\"",
+      "traduccion": "\"¡Aunque me gustaría que [font italic=true]tú[font italic=false] fueras un poco más considerado! Cuando actúas sin pensar de esa manera, me hierve la sangre, ¿sabes?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "45569",
+      "original": "\"I'm terribly sorry. I'm trying to manage my pacing, but Kariya's mana supply is utterly pitiful; it falls short of my expectations.\"",
+      "traduccion": "\"Lo siento muchísimo. Intento moderar el ritmo, pero el maná de Kariya es tan escaso que no llega a lo que esperaba.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "45570",
+      "original": "\"That's not even an apology![wvl canskip=false time=100][hffgchg2 chara=雁夜 face=吐血 pos=left time=300 twno=1][se storage=se05053.wav][hfangry layer=0] Agh, urk, I get dizzy when I shout... Th-the wind hurts... The sunlight burns...\"",
+      "traduccion": "\"¡Eso ni siquiera es una disculpa![wvl canskip=false time=100][hffgchg2 chara=雁夜 face=吐血 pos=left time=300 twno=1][se storage=se05053.wav][hfangry layer=0] Ay, urgh, me mareo cuando grito... E-el viento duele... El sol quema...\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "45572",
+      "original": "\"Hey, Saber, don't those people seem a little strange? Are they zombies? They kinda look like zombies.\"",
+      "traduccion": "\"Oye, Saber, ¿no te parecen raras esas personas? ¿Son zombis? Se parecen un poco a los zombis.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "45573",
+      "original": "\"Now that you mention it, they are utterly bizarre. That hooded man...is he a Master? And the man in a suit next to him is...[wvl canskip=false time=400][playstop time=3000 storage=bgm07.ogg][hffgchg2 chara=セイバー4th face=呆れ pos=right time=300 twno=1] Wait...that's...\"",
+      "traduccion": "\"Ahora que lo dices, son de lo más extrañas. Ese hombre con capucha... ¿será un Master? Y el hombre de traje que está a su lado es...[wvl canskip=false time=400][playstop time=3000 storage=bgm07.ogg][hffgchg2 chara=セイバー4th face=呆れ pos=right time=300 twno=1] Espera... ese es...\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "45574",
+      "original": "\"...![wm canskip=0][wvl canskip=false time=400][hfangry layer=0][se storage=se05013.wav] K-K-Kariya, let us move on! This position is tactically unsound!\"",
+      "traduccion": "\"¡...![wm canskip=0][wvl canskip=false time=400][hfangry layer=0][se storage=se05013.wav] ¡K-K-Kariya, sigamos! ¡Esta posición es tácticamente insostenible!\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "45575",
+      "original": "\"Sorry, Berserker. I need a time out. I think I'll barf if I move...\"",
+      "traduccion": "\"Perdón, Berserker. Necesito una pausa. Creo que voy a vomitar si me muevo...\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "45576",
+      "original": "\"Stay where you are. I can see that you are a Master seeking the onsen. Let us face one another.\"",
+      "traduccion": "\"No se muevan. Veo que eres un Master en busca del onsen. Enfrentémonos.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "45577",
+      "original": "\"By the way, you with the long hair. Have we met somewhere?\"",
+      "traduccion": "\"Por cierto, tú, el de cabello largo. ¿Nos hemos visto en algún sitio?\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "45579",
+      "original": "\"I said, have we met?\"",
+      "traduccion": "\"Te pregunté si nos hemos visto.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "45580",
+      "original": "\"N-no, I just have one of those faces. I am a Fuyuki native. My name is Ransurouto.\"",
+      "traduccion": "\"N-no, es que tengo una cara común. Soy de Fuyuki. Me llamo Ransurouto.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "45581",
+      "original": "\"Oh? So you were born and raised in Japan?\"",
+      "traduccion": "\"¿Ah, sí? ¿Naciste y creciste en Japón?\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "45583",
+      "original": "\"Indeed, and I've never met a woman as beautiful as you. I had a rough upbringing, you see.\"",
+      "traduccion": "\"Así es, y jamás he conocido a una mujer tan hermosa como usted. Tuve una infancia difícil, ¿sabe?\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "45584",
+      "original": "\"By the way, what's your favorite lake? Lake Suwa? Lake Chuuzenji? Or perhaps... Nimue?\"",
+      "traduccion": "\"Por cierto, ¿cuál es tu lago favorito? ¿El lago Suwa? ¿El lago Chuuzenji? ¿O quizá... Nimue?\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "45585",
+      "original": "\"I-I've never heard of such a lake fairy. Almost all lakes are cursed places, after all.\"",
+      "traduccion": "\"J-jamás he oído hablar de un hada del lago con ese nombre. Casi todos los lagos están malditos, al fin y al cabo.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "45586",
+      "original": "\"Why are you avoiding eye contact?\"",
+      "traduccion": "\"¿Por qué evitas mirarme a los ojos?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "45587",
+      "original": "\"I, uh, I'm shy around new people. Eye contact makes me uncomfortable.\"",
+      "traduccion": "\"Eh, me da vergüenza con gente que no conozco. Mirar a los ojos me incomoda.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "45588",
+      "original": "\"What is your opinion on cuckoldry?\"",
+      "traduccion": "\"¿Qué opinas de la infidelidad?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "45589",
+      "original": "\"Well, um...\"",
+      "traduccion": "\"Bueno, eh...\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "45590",
+      "original": "\"Do you think that stalking is appropriate behavior for a knight?\"",
+      "traduccion": "\"¿Te parece propio de un caballero espiar y acosar a alguien?\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "45591",
+      "original": "\"No, er...\"",
+      "traduccion": "\"No, eh...\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "45592",
+      "original": "\"Remind me what your name was again, Mister Whatsalot?\"",
+      "traduccion": "\"Recuérdame tu nombre, señor ¿Cómo Era?\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "45593",
+      "original": "\"Eeeep! H-help, Kariya! My king is terrifying!\"",
+      "traduccion": "\"¡Aaay! ¡A-ayúdame, Kariya! ¡Mi rey me aterra!\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "45594",
+      "original": "\"It's unusual to see Saber acting this cold-blooded... She must be [font italic=true]really[font italic=false] upset with him.\"",
+      "traduccion": "\"Es raro ver a Saber actuar con tanta frialdad... Debe estar [font italic=true]muy[font italic=false] molesta con él.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "45596",
+      "original": "\"Oh, dear. I should stay on my guard, too. Are you Berserker's Master? We haven't met before, but I'm pretty good at hanafuda...[wvl canskip=false time=300][hffgchg2 chara=アイリ face=驚き pos=right time=300 twno=1] What's wrong?\"",
+      "traduccion": "\"Ay, será mejor que yo también esté alerta. ¿Eres el Master de Berserker? No nos conocemos, pero se me da bastante bien el Hanafuda...[wvl canskip=false time=300][hffgchg2 chara=アイリ face=驚き pos=right time=300 twno=1] ¿Qué te pasa?\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "45597",
+      "original": "(That's nice... Her long hair, graceful demeanor, bountiful bosoms, and sweet voice... She's like a European Aoi, no, an Aoi from another dimension!)",
+      "traduccion": "(Qué bien... Su cabello largo, sus modales elegantes, su busto generoso y su voz dulce... ¡Es como una Aoi europea! No, ¡una Aoi de otra dimensión!)"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "45598",
+      "original": "(Could this be a fateful encounter...!? Maybe the Grail is telling me to give up on Aoi and start over with someone new!)",
+      "traduccion": "(¿¡Será un encuentro del destino...!? ¡Quizá el Grial me esté diciendo que renuncie a Aoi y empiece de nuevo con alguien más!)"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "45600",
+      "original": "\"Yeowch! W-what are you doing, Sakura!? Don't use bug spray around me! I'll die!\"",
+      "traduccion": "\"¡Ay! ¿¡Q-qué haces, Sakura!? ¡No eches insecticida cerca de mí! ¡Me voy a morir!\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "45602",
+      "original": "\"Calm down, Uncle. ...She's your enemy. I think she's the kind of person you hate most: a normie living a fulfilled life.\"",
+      "traduccion": "\"Cálmate, tío. ...Es tu enemiga. Creo que es el tipo de persona que más odias: alguien normal con una vida plena.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "45603",
+      "original": "\"W-what!? She's a married woman!? Even better!\"",
+      "traduccion": "\"¿¡Q-qué!? ¿¡Está casada!? ¡Mejor todavía!\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "45604",
+      "original": "\"...DIE.\"",
+      "traduccion": "\"...MUERE.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "45605",
+      "original": "\"Jet!?\"",
+      "traduccion": "\"¿¡Jet!?\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "45606",
+      "original": "\"What is the matter with this sad Master-Servant team... The only one with any sense seems to be that girl...\"",
+      "traduccion": "\"Qué le pasa a este triste dúo de Master y Servant... Parece que la única sensata es esa niña...\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "45607",
+      "original": "\"Hello, Kiritsugu? We just ran into Berserker's Master. What should we do?\"",
+      "traduccion": "\"¿Hola, Kiritsugu? Acabamos de cruzarnos con el Master de Berserker. ¿Qué hacemos?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "45608",
+      "original": "\"I have eyes on them, Iri. I know what's happening.\"",
+      "traduccion": "\"Los tengo a la vista, Iri. Sé lo que está ocurriendo.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "45609",
+      "original": "\"I guess Saber [font italic=true]can[font italic=false] be ruthless when she feels like it... Going after his weaknesses with no mercy... I like it.\"",
+      "traduccion": "\"Supongo que Saber [font italic=true]sí[font italic=false] sabe ser despiadada cuando quiere... Ataca sus debilidades sin piedad. Me gusta.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "45610",
+      "original": "\"Maybe I'll adjust my opinion of her a little...[wvl][hfwww layer=0] If only she could be this much of a warmonger all the time, we could trade dark battlefield jokes and make Lancer suffer...\"",
+      "traduccion": "\"Quizá cambie un poco mi opinión de ella...[wvl][hfwww layer=0] Si siempre le gustara tanto la guerra, podríamos contarnos chistes de humor negro y hacer sufrir a Lancer...\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "45611",
+      "original": "\"Kiritsugu? Are you still with me? Earth to Kiritsugu...\"",
+      "traduccion": "\"¿Kiritsugu? ¿Sigues ahí? Tierra llamando a Kiritsugu...\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "45613",
+      "original": "\"Whoops. Sorry, Iri.[wvl canskip=false time=200][hffgchg2 chara=切嗣 face=喜 pos=left time=300 twno=1] Leave Kariya Matou be. He'll go challenge Tokiomi Tohsaka and self-destruct if we leave him alone.\"",
+      "traduccion": "\"Uy. Perdón, Iri.[wvl canskip=false time=200][hffgchg2 chara=切嗣 face=喜 pos=left time=300 twno=1] Deja a Kariya Matou en paz. Si lo dejamos, irá a desafiar a Tokiomi Tohsaka y se destruirá solo.\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "45614",
+      "original": "\"All right. Then, I'll call Saber back...[wvl canskip=false time=200][hffgchg2 chara=アイリ face=驚き pos=right time=300 twno=1] Oh? Something's coming out of the hooded man's body...\"",
+      "traduccion": "\"Está bien. Entonces llamaré a Saber...[wvl canskip=false time=200][hffgchg2 chara=アイリ face=驚き pos=right time=300 twno=1] Ah, ¿sale algo del cuerpo del hombre con capucha...?\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "45615",
+      "original": "\"Are those...insects? Such unusual familiars. He's turned his body into a nest of hornets.\"",
+      "traduccion": "\"¿Son... insectos? Qué familiares tan raros. Ha convertido su cuerpo en un nido de avispones.\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "45616",
+      "original": "\"...Wait. Hornets. Hornet familiars! That means...\"",
+      "traduccion": "\"...Espera. Avispones. ¡Avispones como familiares! Eso significa...\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "45617",
+      "original": "\"Oh... Ohh... Ohhhhh! Maiya, the Stinger! Bring me the Stinger!\"",
+      "traduccion": "\"Ah... Oh... ¡Ooooh! ¡Maiya, el Stinger! ¡Tráeme el Stinger!\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "45618",
+      "original": "\"Huh, we don't have it? It's not in the trunk? Then I'll use my rifle![wvl][se storage=SE_0011.wav] Die, you bee bastard!\"",
+      "traduccion": "\"¿Eh? ¿No lo tenemos? ¿No está en la cajuela? ¡Entonces usaré el rifle![wvl][se storage=SE_0011.wav] ¡Muere, abeja desgraciada!\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "45619",
+      "original": "\"Whoa! Is someone shooting at me!?[wm canskip=0][wvl canskip=false time=400][hffgchg2 chara=雁夜 face=真剣2 pos=center time=500 twno=1][hfsweat layer=2 ox=-90 oy=0][hfangry layer=2] Damn it, way to spoil our meeting! Looks like I've got no choice!\"",
+      "traduccion": "\"¡Vaya! ¿¡Alguien me está disparando!?[wm canskip=0][wvl canskip=false time=400][hffgchg2 chara=雁夜 face=真剣2 pos=center time=500 twno=1][hfsweat layer=2 ox=-90 oy=0][hfangry layer=2] Maldición, ¡qué forma de arruinar el encuentro! ¡Parece que no tengo opción!\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "45620",
+      "original": "\"Go, Berserker! It's time to play hanafuda!\"",
+      "traduccion": "\"¡Vamos, Berserker! ¡Es hora de jugar al Hanafuda!\""
+    }
+  ]
+}

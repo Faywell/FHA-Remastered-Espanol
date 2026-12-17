@@ -1,0 +1,196 @@
+{
+  "sha256_origen": "6786456750737fb84f632c3d5997fd04f9f1617e2924a881df1ceeefafb95c5f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2hv5f4rgqh3e39l537ap9q4s37.epk",
+  "entradas": [
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "25686",
+      "original": "\"Okay. If that's what my Master wants, then I have no choice but to continue the pact. But that means you'll end up actually winning the Holy Grail War, and then you'll have to destroy the Grail itself.\"",
+      "traduccion": "\"Está bien. Si eso quiere mi Master, no me queda más remedio que mantener el pacto. Pero eso significa que acabarás ganando de verdad la Holy Grail War y entonces tendrás que destruir el Grial\"."
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "25687",
+      "original": "\"Wha... How could I do that!?\"[lr]",
+      "traduccion": "\"¿Qu...? ¡¿Cómo voy a hacer eso?!\"[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "25688",
+      "original": "\"You can. He did it once already.[lr]",
+      "traduccion": "\"Puedes hacerlo. Él ya lo hizo una vez.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "25689",
+      "original": "I told you, this is a reenactment of the Fifth Holy Grail War. It shouldn't come as a surprise that the person who destroyed the Holy Grail would do that once they reach the Holy Grail.\"",
+      "traduccion": "Te lo dije: esta es una recreación de la Fifth Holy Grail War. No tiene nada de raro que quien destruyó el Holy Grail vuelva a hacerlo cuando llegue al Holy Grail\"."
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "25690",
+      "original": "\"...I see. So that's...\"[lr]",
+      "traduccion": "\"...Entiendo. Así que ese es...\"[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "25691",
+      "original": "Avenger's final trump card.[lr]",
+      "traduccion": "El último recurso de Avenger.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "25692",
+      "original": "No, it's the way he intended to end this all along.",
+      "traduccion": "No. Es la forma en que siempre pensó terminar todo esto."
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "25693",
+      "original": "\"Avenger.\"[lr]",
+      "traduccion": "\"Avenger\".[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "25694",
+      "original": "\"Hm?\"[lr]",
+      "traduccion": "\"¿Mmm?\"[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "25695",
+      "original": "The black shadow sticks to the wall.[wait canskip=0 time=300][se storage=se067.wav][quake vmax=30 hmax=10 time=500][lr]",
+      "traduccion": "La sombra negra se pega a la pared.[wait canskip=0 time=300][se storage=se067.wav][quake vmax=30 hmax=10 time=500][lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "25696",
+      "original": "\"...I wish we'd done this sooner.[lr]",
+      "traduccion": "\"...Deberíamos haber hecho esto antes.[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "25697",
+      "original": "You're my Servant, but you're far too disobedient.\"",
+      "traduccion": "Eres mi Servant, pero desobedeces demasiado\"."
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "25698",
+      "original": "I won't give him a chance to fight back.[lr]",
+      "traduccion": "No le daré ocasión de defenderse.[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "25699",
+      "original": "Maybe if I use a Command Spell[line len=2]oh, there's no cage here to trap him in[line len=2]okay, then I'll...[lr]",
+      "traduccion": "Tal vez si uso un Command Spell[line len=2]ah, aquí no hay ninguna jaula para encerrarlo[line len=2]bien, entonces voy a...[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "25700",
+      "original": "\"You're going to [font italic=true]become my left arm.[font italic=false]\"",
+      "traduccion": "\"Vas a [font italic=true]convertirte en mi brazo izquierdo.[font italic=false]\""
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "25701",
+      "original": "\"Ha... Haah, hah, hah...\"[lr]",
+      "traduccion": "\"Ja... Ja, ja, ja...\"[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "25702",
+      "original": "With this, he can't go see the victory of the Holy Grail War on his own anymore.[lr]",
+      "traduccion": "Así ya no podrá ir por su cuenta a ver quién gana la Holy Grail War.[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "25703",
+      "original": "I don't want to die.[lr]",
+      "traduccion": "No quiero morir.[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "25704",
+      "original": "I don't want to kill him.[lr]",
+      "traduccion": "No quiero matarlo.[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "25705",
+      "original": "In that case...I just need to protect the Holy Grail.",
+      "traduccion": "En ese caso... solo tengo que proteger el Holy Grail."
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "25706",
+      "original": "\"Hah... Haah, hah... I won't dissolve our pact.[lr]",
+      "traduccion": "\"Ja... Ja, ja... No disolveré nuestro pacto.[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "25707",
+      "original": "...Aŋra. If you're aiming to end this world, then that makes you my enemy.\"[lr]",
+      "traduccion": "...Aŋra. Si pretendes acabar con este mundo, entonces eres mi enemigo\".[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "25708",
+      "original": "Now, let the Holy Grail War continue.[lr]",
+      "traduccion": "Que siga la Holy Grail War.[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "25709",
+      "original": "The Holy Grail is mine.[lr]",
+      "traduccion": "El Holy Grail es mío.[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "25710",
+      "original": "This wish is mine.[lr]",
+      "traduccion": "Este deseo es mío.[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "25711",
+      "original": "I won't let anyone break it.",
+      "traduccion": "No dejaré que nadie lo destruya."
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "925642",
+      "original": "So many blanks are filled in.[r]",
+      "traduccion": "Se llenan tantos espacios en blanco.[r]"
+    }
+  ]
+}

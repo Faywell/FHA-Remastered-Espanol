@@ -1,0 +1,91 @@
+{
+  "sha256_origen": "f6a28d9a6c2996dad2d18c8bab12877bc81925b1834f6e4db3310301a5809d15",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6iquraajscmahj0csqc0op9ebf.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41684",
+      "original": "\"This is a movie poster for a film getting rave reviews at the Fuyuki box office.[br][cacheimage storage=凛巫女服01e(中)][wvl][chgfg time=300 storage=凛巫女服01e(中)] I can't believe they went to all this trouble...\"",
+      "traduccion": "\"Este es el cartel de una película que está recibiendo críticas entusiastas en los cines de Fuyuki.[br][cacheimage storage=凛巫女服01e(中)][wvl][chgfg time=300 storage=凛巫女服01e(中)] No puedo creer que se hayan tomado tantas molestias...\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41685",
+      "original": "\"Movies are fearsome, are they not?\"",
+      "traduccion": "\"El cine es algo temible, ¿verdad?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41686",
+      "original": "\"Who are you again?\"",
+      "traduccion": "\"¿Y tú quién eras?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41687",
+      "original": "\"Another movie poster from Fuyuki...[br][cacheimage storage=凛巫女服02e(中)][wvl canskip=0 time=400][chgfg time=400 storage=凛巫女服02e(中)] That said...\"",
+      "traduccion": "\"Otro cartel de cine de Fuyuki...[br][cacheimage storage=凛巫女服02e(中)][wvl canskip=0 time=400][chgfg time=400 storage=凛巫女服02e(中)] Dicho eso...\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41688",
+      "original": "\"It first showed up as part of a nightmarish April Fools' prank.[br][cacheimage storage=凛巫女服01c(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(中)] Some of our newer staff even made hoax pamphlets to give out for Summer Comiket.\"",
+      "traduccion": "\"Salió por primera vez como parte de una pesadilla de broma del primero de abril.[br][cacheimage storage=凛巫女服01c(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服01c(中)] Hasta hubo gente recién incorporada al equipo que hizo folletos falsos para repartir en el Comiket de verano.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "41689",
+      "original": "\"Koume Keito, who handled a portion of the pamphlet visuals, commented, 'I don't really get it, but I'm satisfied that I got to draw cat ears.'\"",
+      "traduccion": "\"Koume Keito, que se encargó de parte de las ilustraciones del folleto, comentó: «No lo entiendo muy bien, pero con haber dibujado orejas de gato me doy por satisfecho».\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "41690",
+      "original": "\"He's being tricked. [cacheimage storage=凛巫女服01i(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服01i(中)]That's just the creature called Neco-Arc. It's neither cat nor loli, nor does it have ears.\"",
+      "traduccion": "\"Lo están engañando. [cacheimage storage=凛巫女服01i(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛巫女服01i(中)]Esa es solo la criatura llamada Neco-Arc. No es ni gato ni loli y ni siquiera tiene orejas.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "41691",
+      "original": "\"Hrm...[br]I would like to test my mettle against it someday.\"",
+      "traduccion": "\"Mmm...[br]Me gustaría poner a prueba mi destreza contra esa criatura algún día.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "41692",
+      "original": "\"They even showed this kind of movie.[br][wvl][move textoff=0 spread=1 mx=312 magnify=1 time=200 my=81 path=(318,72,255,1.361)(312,81,255,1) storage=はてなb accel=-2][wm canskip=0] ...Zero?\"",
+      "traduccion": "\"Hasta proyectaron esta clase de películas.[br][wvl][move textoff=0 spread=1 mx=312 magnify=1 time=200 my=81 path=(318,72,255,1.361)(312,81,255,1) storage=はてなb accel=-2][wm canskip=0] ...¿Zero?\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "41693",
+      "original": "\"Doesn't it feel more like a trailer to you?\"",
+      "traduccion": "\"¿No te parece más bien un avance?\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "41694",
+      "original": "\"They all look rather entertaining.[br]Let us go see a movie sometime.\"",
+      "traduccion": "\"Todas parecen muy entretenidas.[br]Vayamos al cine algún día.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "41695",
+      "original": "\"Ooh, sure.[br]Let's dress up and go on a date.\"",
+      "traduccion": "\"Ah, claro.[br]Pongámonos elegantes y salgamos en una cita.\""
+    }
+  ]
+}

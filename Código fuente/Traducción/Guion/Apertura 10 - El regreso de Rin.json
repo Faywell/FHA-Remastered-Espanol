@@ -1,0 +1,336 @@
+{
+  "sha256_origen": "f084059cf6c7e59bc6e3440b6127424ee5ffde68bc383a998bcf0b6b15a4882a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7acs0i2c3fepkf2ggrb2fkeuho.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "25221",
+      "original": "  I had[wait canskip=0 time=400] a completely disconnected [wait canskip=0 time=400]dream.",
+      "traduccion": "  Tuve[wait canskip=0 time=400] un sueño que no tenía [wait canskip=0 time=400]nada que ver."
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "25222",
+      "original": "\"...Ngh...\"[lr]",
+      "traduccion": "\"...Mmm...\"[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "25223",
+      "original": "I have a migraine. Maybe it's because of my irregular sleep schedule.[lr]",
+      "traduccion": "Tengo migraña. Tal vez sea por dormir a deshoras.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "25224",
+      "original": "It's not yet 6:00 AM.[lr]",
+      "traduccion": "Todavía no son las seis de la mañana.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "25225",
+      "original": "The sunlight is somewhat strong through my window, and the air seeping through the cracks is somewhat cold.",
+      "traduccion": "El sol entra con cierta fuerza por la ventana, y el aire que se cuela por las rendijas está algo frío."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "25227",
+      "original": "There's another Holy Grail War happening at night.[lr]",
+      "traduccion": "Hay otra Holy Grail War que se libra de noche.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "25228",
+      "original": "A Fuyuki that ends on the fourth day.[lr]",
+      "traduccion": "Un Fuyuki que llega a su fin al cuarto día.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "25229",
+      "original": "A visitor that didn't exist before.[lr]",
+      "traduccion": "Una visita que antes no existía.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "25230",
+      "original": "Incoherent words go through my head, disappearing without a trace.[lr]",
+      "traduccion": "Palabras inconexas me cruzan la cabeza y desaparecen sin dejar rastro.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "25231",
+      "original": "I don't remember seeing or hearing them, but the runner next to me insists that they're fiction, and that they're real.",
+      "traduccion": "No recuerdo haberlas visto ni oído, pero quien corre a mi lado insiste en que son ficción y en que son reales."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "25232",
+      "original": "\"Okay, better go make breakfast.\"[lr]",
+      "traduccion": "\"Bueno, será mejor que prepare el desayuno\".[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "25233",
+      "original": "I shake off the delusions.[lr]",
+      "traduccion": "Me sacudo esas fantasías.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "25234",
+      "original": "The dream I had today was of getting ready for the cultural festival.[lr]",
+      "traduccion": "Hoy soñé con los preparativos del festival cultural.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "25235",
+      "original": "It wasn't a strange dream at all.[lr]",
+      "traduccion": "No fue un sueño raro.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "25236",
+      "original": "The weather is clear and pleasant.[lr]",
+      "traduccion": "El día está despejado y agradable.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "25237",
+      "original": "I'll just spend my time taking it easy in one of the empty rooms.",
+      "traduccion": "Me tomaré las cosas con calma en alguna de las habitaciones vacías."
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "25238",
+      "original": "\"I'm heading out![lr]",
+      "traduccion": "\"¡Ya me voy![lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "25239",
+      "original": "Shirou, Sakura, don't be late!\"",
+      "traduccion": "¡Shirou, Sakura, no lleguen tarde!\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "25240",
+      "original": "Fuji-nee races off to work.[lr]",
+      "traduccion": "Fuji-nee sale disparada al trabajo.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "25241",
+      "original": "It's past 7:00 AM.[lr]",
+      "traduccion": "Ya pasaron las siete de la mañana.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "25242",
+      "original": "The mood around the dining table becomes more relaxing after Fuji-nee leaves, but today, someone brings up an ominous topic.[wm canskip=0][clfg textoff=0 time=100 storage=藤09a腕b(中)]",
+      "traduccion": "El ambiente en la mesa se relaja cuando se va Fuji-nee, pero hoy alguien saca un tema inquietante.[wm canskip=0][clfg textoff=0 time=100 storage=藤09a腕b(中)]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "25243",
+      "original": "\"Um, Senpai. Lately, something has felt strange about the town. Could this be...\"[lr]",
+      "traduccion": "\"Eh, Senpai. Últimamente se siente algo raro en la ciudad. ¿Podría ser...?\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "25244",
+      "original": "\"I told you, it's the same atmosphere as the Holy Grail War. Shirou knows that already.\"",
+      "traduccion": "\"Ya te dije que se siente lo mismo que durante la Holy Grail War. Shirou ya lo sabe\"."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "25245",
+      "original": "The strange atmosphere that's been looming over the town for the past few days.[lr]",
+      "traduccion": "Esa extraña sensación que se cierne sobre la ciudad desde hace unos días.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "25246",
+      "original": "Saber and Rider's unexplained battle lust.[lr]",
+      "traduccion": "Las ganas de pelear de Saber y Rider, sin motivo aparente.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "25247",
+      "original": "None of us know much, and we've all decided to look into it at our own pace.",
+      "traduccion": "Nadie sabe gran cosa. Decidimos averiguarlo cada uno a su ritmo."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "25248",
+      "original": "\"Sakura, it's almost time to leave for school.\"[lr]",
+      "traduccion": "\"Sakura, ya casi es hora de que salgas para la escuela\".[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "25249",
+      "original": "\"Oh, you're right. Thanks, Rider. I'll clean up soon.\"[lr]",
+      "traduccion": "\"Ah, tienes razón. Gracias, Rider. Ahora recojo\".[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "25250",
+      "original": "\"No. Shirou and I can handle that. Sakura, you should...\"",
+      "traduccion": "\"No. Shirou y yo podemos encargarnos. Tú, Sakura, deberías...\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "25251",
+      "original": "\"I think there's a visitor. I'll go check.\"[wm canskip=0][lr]",
+      "traduccion": "\"Creo que tenemos visita. Voy a ver quién es\".[wm canskip=0][lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "25252",
+      "original": "\"Don't tell me it's another newspaper salesman. That will be hard for her to handle.\"",
+      "traduccion": "\"No me digas que es otro vendedor de suscripciones al periódico. Le va a costar quitárselo de encima\"."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "25253",
+      "original": "Rider stands up, slowly but threateningly.[lr]",
+      "traduccion": "Rider se pone de pie, despacio, con aire amenazante.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "25254",
+      "original": "Sounds like the door-to-door salespeople here can be pretty pushy.",
+      "traduccion": "Por lo visto, los vendedores a domicilio de por aquí pueden ser bastante insistentes."
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "25255",
+      "original": "\"No, you don't need to, Rider. If it's a newspaper salesman, Sakura's got this. She's got a knack of chasing them off. You could even say you'd just be getting in her way.\"[lr]",
+      "traduccion": "\"No hace falta, Rider. Si es uno de esos vendedores, Sakura sabe qué hacer. Tiene un don para quitárselos de encima. Hasta podrías estorbarle\".[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "25256",
+      "original": "\"Huh... If you say so, Shirou... Is Sakura good at dealing with such people?\"",
+      "traduccion": "\"Ah... Si tú lo dices, Shirou... ¿Sakura sabe tratar con esa gente?\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "25257",
+      "original": "\"Ridiculously good. Like, champion-level. She told me that it's harder if someone she knows is nearby, so don't even go watch her.[lr]",
+      "traduccion": "\"Es ridículamente buena. De campeonato. Me dijo que le cuesta más si tiene a alguien conocido cerca, así que ni se te ocurra ir a mirar.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "25258",
+      "original": "Until she gets back, let's just[wvl][seloop time=4000 storage=se373.wav][line len=2]\"",
+      "traduccion": "Mientras regresa, podemos[wvl][seloop time=4000 storage=se373.wav][line len=2]\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "25259",
+      "original": "There isn't even enough time to finish my sentence.[lr]",
+      "traduccion": "No me da tiempo ni de terminar la frase.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "25260",
+      "original": "It literally took her thirty seconds.[lr]",
+      "traduccion": "Se demoró treinta segundos, literalmente.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "25261",
+      "original": "Our champ easily chased off the annoying salesman, and[line len=2][lr]",
+      "traduccion": "Nuestra campeona se deshizo del vendedor sin el menor esfuerzo y[line len=2][lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "25262",
+      "original": "\"I'm home. Looks like you all haven't changed.\"[cacheimage storage=凛私服コート01b(近)][wvs][fg left=608 opacity=0 textoff=0 index=5000 top=11 time=100 storage=凛私服コート01b(近)][lr]",
+      "traduccion": "\"Ya volví. Veo que siguen como siempre\".[cacheimage storage=凛私服コート01b(近)][wvs][fg left=608 opacity=0 textoff=0 index=5000 top=11 time=100 storage=凛私服コート01b(近)][lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "25263",
+      "original": "\"...Huh?\"[rf][wvs][clfg textoff=0 time=100 storage=凛私服コート01b(中)][lr]",
+      "traduccion": "\"...¿Eh?\"[rf][wvs][clfg textoff=0 time=100 storage=凛私服コート01b(中)][lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "25264",
+      "original": "...Our champ is back.",
+      "traduccion": "...Volvió nuestra campeona."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "25265",
+      "original": "\"Why'd you freeze?[lr]",
+      "traduccion": "\"¿Por qué se quedaron congelados?[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "25266",
+      "original": "...Oh, is there some nasty ghost haunting me?\"",
+      "traduccion": "...Ah, ¿se me pegó algún fantasma desagradable?\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "25267",
+      "original": "\"Aw man, I knew I should've gotten myself cleansed before I flew home... That's what I get for being cheap and asking a freshman.\"[lr]",
+      "traduccion": "\"Rayos, sabía que debía haberme hecho una purificación antes de tomar el avión de vuelta... Eso me pasa por ahorrarme dinero y pedírselo a un alumno de primero\".[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "25268",
+      "original": "Rin Tohsaka mutters something ominous.[lr]",
+      "traduccion": "Rin Tohsaka murmura algo inquietante.[lr]"
+    }
+  ]
+}

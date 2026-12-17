@@ -1,0 +1,518 @@
+{
+  "sha256_origen": "a2dad5dc3c26bee45fdbccdb0e48e59c5fefa767934de31791b92ef539d6de1c",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5knkbk3mojgc50o4nq5jcsspab.epk",
+  "entradas": [
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "29477",
+      "original": "\"You're actually enjoying this.\"[lr]",
+      "traduccion": "\"En realidad estás disfrutando esto\".[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "29478",
+      "original": "(You're enjoying murder.)[rf][lr]",
+      "traduccion": "(Disfrutas matando.)[rf][lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "29479",
+      "original": "\"You simply...\"[lr]",
+      "traduccion": "\"Sencillamente...\".[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "29480",
+      "original": "(For no reason whatsoever...)[rf][lr]",
+      "traduccion": "(Sin razón alguna...)[rf][lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "29481",
+      "original": "\"...care about this more than you do about the person you claim to value.\"",
+      "traduccion": "\"...esto te importa más que la persona a la que dices apreciar\"."
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "29482",
+      "original": "The girl doesn't fall.[lr]",
+      "traduccion": "La chica no cae.[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "29483",
+      "original": "The purple snakes are drenched black in blood.",
+      "traduccion": "La sangre ennegrece las serpientes violetas."
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "29484",
+      "original": "\"You may act like a machine, but the weight of the lives you've taken stays the same.[lr]",
+      "traduccion": "\"Puedes actuar como una máquina, pero las vidas que has quitado pesan lo mismo.[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "29485",
+      "original": "The lost lives will not disappear [wvl][se storage=se290.wav]just because you avoid looking at them.[lr]",
+      "traduccion": "Las vidas perdidas no desaparecerán [wvl][se storage=se290.wav]solo porque evites mirarlas.[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "29486",
+      "original": "If you keep living with all that bottled up inside you...there will come a day when you can't even recognize what you've become on the inside.\"",
+      "traduccion": "Si sigues viviendo con todo eso encerrado en tu interior... llegará un día en el que ni siquiera reconocerás en qué te has convertido por dentro\"."
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "29488",
+      "original": "What an eyesore.[lr]",
+      "traduccion": "Qué desagradable tenerla a la vista.[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "29489",
+      "original": "The assailant doesn't even care what this human is anymore. She's just an eyesore.[lr]",
+      "traduccion": "A la agresora ya ni siquiera le importa qué sea esa humana. Le basta con no querer verla.[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "29490",
+      "original": "So, she'll kill her until she shuts up.[lr]",
+      "traduccion": "Así que la matará hasta que se calle.[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "29491",
+      "original": "She rips open her lukewarm belly and tears out the entrails.[lr]",
+      "traduccion": "Le abre el vientre tibio y le arranca las entrañas.[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "29492",
+      "original": "She wants to shout for joy.[lr]",
+      "traduccion": "Quiere gritar de alegría.[lr]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "29493",
+      "original": "She's never felt better about taking her anger out on this girl compared to all the other humans she's killed before!",
+      "traduccion": "¡Jamás había sentido tanto alivio al descargar su rabia como ahora con esta chica, ni siquiera con todos los demás humanos que ha matado!"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "29494",
+      "original": "She dismantles the body starting from the stomach until only the head remains.[lr]",
+      "traduccion": "Desarma el cuerpo desde el abdomen hasta que solo queda la cabeza.[lr]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "29495",
+      "original": "Now the girl won't talk anymore.[lr]",
+      "traduccion": "Ahora la chica ya no hablará.[lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "29496",
+      "original": "She feels a wave of relief, mixed with disappointment that she can't kill the girl again.[lr]",
+      "traduccion": "Siente una oleada de alivio, mezclado con la decepción de no poder matarla otra vez.[lr]"
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "29497",
+      "original": "\"...Surely you understand now.[lr]",
+      "traduccion": "\"...Seguro que ahora lo entiendes.[lr]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "29498",
+      "original": "Monsters should go back to where they belong.\"[lr]",
+      "traduccion": "Los monstruos deberían volver al lugar al que pertenecen\".[lr]"
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "29500",
+      "original": "Finally.[lr]",
+      "traduccion": "Por fin.[lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "29501",
+      "original": "She finally realizes her true feelings, her yearning to kill humans so badly it hurts.",
+      "traduccion": "Por fin reconoce lo que siente de verdad. Las ganas de matar humanos son tan intensas que duelen."
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "29502",
+      "original": "Once upon a time...[lr]",
+      "traduccion": "Érase una vez...[lr]"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "29503",
+      "original": "...there was a princess who one day came to be hated by the people who once loved her. They exiled her to a faraway island.",
+      "traduccion": "...una princesa a la que un día empezó a odiar la gente que antes la quería. La desterraron a una isla lejana."
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "29504",
+      "original": "Nothing was on this island. It was a far cry from her colorful life from before.[lr]",
+      "traduccion": "En aquella isla no había nada. Poco tenía que ver con la vida llena de color que llevaba antes.[lr]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "29505",
+      "original": "The princess was so scared of the people who got angry at her for no reason, she wished that no one else would ever come to the island.[lr]",
+      "traduccion": "La princesa temía tanto a la gente que se enfadaba con ella sin motivo que deseaba que nadie más llegara nunca a la isla.[lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "29506",
+      "original": "But she was so very lonely and sad. She didn't know what she'd done wrong.",
+      "traduccion": "Pero se sentía muy sola y triste. No sabía qué había hecho mal."
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "29507",
+      "original": "\"Medusa, you would cry if you were all alone.[lr]",
+      "traduccion": "\"Medusa, llorarías si estuvieras sola.[lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "29508",
+      "original": "As your family, we will never forgive this disgrace.\"[lr]",
+      "traduccion": "Como tu familia, jamás perdonaremos esta afrenta\".[lr]"
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "29509",
+      "original": "After a while, her older sisters came to the island.[lr]",
+      "traduccion": "Al cabo de un tiempo, sus hermanas mayores llegaron a la isla.[lr]"
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "29510",
+      "original": "\"I don't care what happens to you, Medusa...but I do need a servant.\"",
+      "traduccion": "\"Me da igual lo que te pase, Medusa... pero sí necesito una sirvienta\"."
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "29511",
+      "original": "How wonderful.[lr]",
+      "traduccion": "Qué maravilla.[lr]"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "29512",
+      "original": "The princess's sisters were loved by all, but they still chose to live with her on the island.",
+      "traduccion": "Todo el mundo quería a las hermanas de la princesa, pero aun así ellas decidieron vivir con ella en la isla."
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "29513",
+      "original": "Her loneliness faded.[lr]",
+      "traduccion": "Se le fue la soledad.[lr]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "29514",
+      "original": "The island was still empty, but that was fine, as long as her sisters were here.",
+      "traduccion": "La isla seguía vacía, pero no importaba mientras sus hermanas estuvieran allí."
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "29515",
+      "original": "Now she only feared the humans.[lr]",
+      "traduccion": "Ahora solo temía a los humanos.[lr]"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "29516",
+      "original": "Kill. Kill. Kill the monster.[rf][lr]",
+      "traduccion": "Maten. Maten. Maten al monstruo.[rf][lr]"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "29517",
+      "original": "They bravely came to drive the princess away.[lr]",
+      "traduccion": "Armados de valor, iban a expulsar a la princesa.[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "29518",
+      "original": "Take. Take. Take the goddesses.[rf][lr]",
+      "traduccion": "Tomen. Tomen. Llévense a las diosas.[rf][lr]"
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "29519",
+      "original": "As if that weren't enough, they even threatened her two sisters.[lr]",
+      "traduccion": "Por si fuera poco, amenazaban hasta a sus dos hermanas.[lr]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "29520",
+      "original": "The princess decided to retaliate, in order to protect her sisters.",
+      "traduccion": "La princesa decidió devolverles el golpe para proteger a sus hermanas."
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "29521",
+      "original": "What a wonderful act of love.[lr]",
+      "traduccion": "Qué maravilloso acto de amor.[lr]"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "29522",
+      "original": "Yes. This time, [font italic=true]she would do to the humans what they did to her...![font italic=false]",
+      "traduccion": "Sí. ¡Esta vez, [font italic=true]ella les haría a los humanos lo que le habían hecho a ella...![font italic=false]"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "29523",
+      "original": "SHe kilLED manY HUMANs.[sestop time=100 nowait=1][fadebgm time=100 volume=100][lr]",
+      "traduccion": "mAtÓ A MucHoS HuMaNoS.[sestop time=100 nowait=1][fadebgm time=100 volume=100][lr]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "29524",
+      "original": "After all, [fadebgm time=100 volume=40][seloop storage=se407.wav]the princess had no place else to go.[lr]",
+      "traduccion": "Al fin y al cabo, [fadebgm time=100 volume=40][seloop storage=se407.wav]la princesa no tenía otro lugar al que ir.[lr]"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "29525",
+      "original": "She didn't want anyone to come.[lr]",
+      "traduccion": "No quería que viniera nadie.[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "29526",
+      "original": "She didn't want anyone to come.[lr]",
+      "traduccion": "No quería que viniera nadie.[lr]"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "29527",
+      "original": "She just wanted them to leave her alone with her sisters, [sestop time=100 nowait=1][fadebgm time=100 volume=100]but...",
+      "traduccion": "Solo quería que la dejaran en paz con sus hermanas, [sestop time=100 nowait=1][fadebgm time=100 volume=100]pero..."
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "29528",
+      "original": "\"Stop it, Medusa.[lr]",
+      "traduccion": "\"Basta, Medusa.[lr]"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "29529",
+      "original": "It's the humans' own fault for showing up here to die.[lr]",
+      "traduccion": "Los humanos tienen la culpa de venir aquí a morir.[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "29530",
+      "original": "But you mustn't take pleasure in killing them.\"[lr]",
+      "traduccion": "Pero no debes disfrutar matándolos\".[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "29531",
+      "original": "THeY kePt COminG, ONE AFtER AnoThEr.[lr]",
+      "traduccion": "sEgUÍan LLegaNDo, uNo TraS OtRo.[lr]"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "29532",
+      "original": "ThERE WAs No end TO THEM, [fadebgm time=100 volume=40][seloop storage=se407.wav]SO SHe sTARtED FIGurING oUt hOW tO kiLL theM FASteR, thrOUGh TrIal AND ERROr.[lr]",
+      "traduccion": "NO Se ACaBAbaN NUncA, [fadebgm time=100 volume=40][seloop storage=se407.wav]aSí QUe aPREnDIó a MAtARLoS MáS RÁpIDo, A FueRZa DE PrUeBA Y ErROr.[lr]"
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "29533",
+      "original": "Once the traps she invented started working well, she started to feel a little strange.[rf]",
+      "traduccion": "Una vez que sus trampas empezaron a funcionar bien, empezó a sentirse un poco extraña.[rf]"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "29534",
+      "original": "\"Your Mystic Eyes carry the power of prohibition itself.[lr]",
+      "traduccion": "\"Tus Mystic Eyes encierran el poder mismo de la prohibición.[lr]"
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "29535",
+      "original": "They were never meant to induce terror.\"[lr]",
+      "traduccion": "Nunca estuvieron destinados a causar terror\".[lr]"
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "29536",
+      "original": "But the people who always criticized the princess...[lr]",
+      "traduccion": "Pero la gente que siempre criticaba a la princesa...[lr]"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "29537",
+      "original": "began to rightfully fear her.[rf]",
+      "traduccion": "empezó, con razón, a temerle.[rf]"
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "29538",
+      "original": "\"...Do not put that in your mouth.[lr]",
+      "traduccion": "\"...No te metas eso en la boca.[lr]"
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "29539",
+      "original": "You're starting to scare us lately.\"[lr]",
+      "traduccion": "Últimamente nos estás dando miedo\".[lr]"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "29540",
+      "original": "No matter how infamous she grew, there was no end to the humans' tenacity.[lr]",
+      "traduccion": "Por muy temible que fuera su fama, la obstinación de los humanos no tenía fin.[lr]"
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "29541",
+      "original": "The princess's sisters scolded her,[lr]",
+      "traduccion": "Las hermanas de la princesa la reprendían,[lr]"
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "29542",
+      "original": "and the princess began to grow ashamed of what she now looked like,[lr]",
+      "traduccion": "y la princesa empezó a avergonzarse de su propio aspecto,[lr]"
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "29543",
+      "original": "so she kept her distance from her beloved sisters...[rf]",
+      "traduccion": "así que se apartó de sus queridas hermanas...[rf]"
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "29544",
+      "original": "until she ended up all alone once again.[lr]",
+      "traduccion": "hasta que volvió a quedarse completamente sola.[lr]"
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "29545",
+      "original": "She was so lonely, so sad, [fadebgm time=100 volume=100][sestop time=100 nowait=1]that she began to crave a new sacrifice.[lr]",
+      "traduccion": "Estaba tan sola y triste [fadebgm time=100 volume=100][sestop time=100 nowait=1]que empezó a ansiar un nuevo sacrificio.[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "29546",
+      "original": "Come to think of it...[lr]",
+      "traduccion": "Ahora que lo piensa...[lr]"
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "29547",
+      "original": "...they were the first sacrifices. The thought made her blush and laugh.[rf][playstop time=3000 nowait=1]",
+      "traduccion": "...ellas fueron los primeros sacrificios. La idea la hizo ruborizarse y reírse.[rf][playstop time=3000 nowait=1]"
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "29549",
+      "original": "She swings her daggers in ecstasy.[lr]",
+      "traduccion": "Blande las dagas, extasiada.[lr]"
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "29550",
+      "original": "She crushes them, laughing contemptuously.[lr]",
+      "traduccion": "Los aplasta entre risas de desprecio.[lr]"
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "29551",
+      "original": "She runs as if fleeing something. There's no stopping her feet or her breathing now.",
+      "traduccion": "Corre como si huyera de algo. Ya nada puede frenar sus pasos ni su respiración."
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "29553",
+      "original": "She feels dizzy every time she crushes one.[lr]",
+      "traduccion": "Cada vez que aplasta a uno, siente un mareo.[lr]"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 2414,
+      "columna": "string",
+      "id": "301026",
+      "original": "Doubled at 7+ points",
+      "traduccion": "Se duplica a partir de 7 puntos"
+    },
+    {
+      "linea": 2418,
+      "columna": "string",
+      "id": "301030",
+      "original": "Duplicate Akatan/Aotan",
+      "traduccion": "Akatan/Aotan simultáneos"
+    },
+    {
+      "linea": 2420,
+      "columna": "string",
+      "id": "301032",
+      "original": "Points",
+      "traduccion": "Puntos"
+    },
+    {
+      "linea": 2431,
+      "columna": "string",
+      "id": "301043",
+      "original": "Total\tPoints",
+      "traduccion": "Total\tPuntos"
+    },
+    {
+      "linea": 2432,
+      "columna": "string",
+      "id": "301044",
+      "original": "Points",
+      "traduccion": "Puntos"
+    }
+  ]
+}

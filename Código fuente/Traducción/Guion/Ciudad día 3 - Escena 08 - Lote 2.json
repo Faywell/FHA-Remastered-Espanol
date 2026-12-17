@@ -1,0 +1,126 @@
+{
+  "sha256_origen": "46b566ee96ce7870b0cd84f22946c195932f06c42ef3417091c354706752b011",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6shr98doje71in3s6j5u8enp4m.epk",
+  "entradas": [
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "15450",
+      "original": "\"Sounds luxurious. This is because we're on a budget, huh?\"",
+      "traduccion": "\"Suena lujoso. Será que ahora estamos cortos de dinero, ¿verdad?\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "15451",
+      "original": "\"Maybe. Let's cut down and endure a frugal life until then.[lr]",
+      "traduccion": "\"Tal vez. Hasta entonces, habrá que recortar gastos y apretarse el cinturón.[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "15452",
+      "original": "[chgfg storage=凛私服04c(中) time=300 textoff=0]Imagining that we're going to hang out under the Caribbean sun in seats that make our legs go numb.\"[lr]",
+      "traduccion": "[chgfg storage=凛私服04c(中) time=300 textoff=0]Y en esos asientos que nos dejan las piernas dormidas, imaginaremos que tomamos el sol del Caribe.\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "15453",
+      "original": "What a dream.[lr]",
+      "traduccion": "Menudo sueño.[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "15454",
+      "original": "A luxurious liner, sailing on a massive yacht and resort... To be honest, it's too luxurious to even imagine.",
+      "traduccion": "Un transatlántico de lujo, como un yate gigantesco con un hotel de vacaciones a bordo... La verdad, es tanto lujo que ni siquiera me lo imagino."
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "15455",
+      "original": "\"We can only work hard now for that, Emiya.\"[lr]",
+      "traduccion": "\"Por ahora solo nos queda esforzarnos para conseguirlo, Emiya.\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "15456",
+      "original": "\"Got it, I'll do my best so that I can take you on a vacation.\"[lr]",
+      "traduccion": "\"Entendido. Daré lo mejor de mí para poder llevarte de vacaciones.\"[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "15457",
+      "original": "\"Well, I'll probably be taking you before that.\"[lr]",
+      "traduccion": "\"Bueno, seguramente yo te lleve primero.\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "15458",
+      "original": "It's a difficult task, but it's worth the effort...huh.[lr]",
+      "traduccion": "Es una meta difícil, pero vale la pena el esfuerzo... ¿no?[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "15459",
+      "original": "[se volume=60 storage=se545.wav]In the middle of talking about such a dream, the sea breeze starts blowing.",
+      "traduccion": "[se volume=60 storage=se545.wav]En medio de la conversación sobre ese sueño, empieza a soplar la brisa del mar."
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "15460",
+      "original": "\"The wind is getting strong again.[lr]",
+      "traduccion": "\"El viento está arreciando otra vez.[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "15461",
+      "original": "...I just came here to hang out, but what about you? Are you going to fish or something?\"[lr]",
+      "traduccion": "...Yo vine a pasar el rato. ¿Y tú? ¿Vas a pescar o algo así?\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "15462",
+      "original": "\"No, I don't have any reason to be here. Why don't we go back to Shinto?\"[lr]",
+      "traduccion": "\"No, no vine por nada en particular. ¿Por qué no volvemos a Shinto?\"[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "15463",
+      "original": "\"Yeah... Oh, I have some shopping to do. [cacheimage storage=凛私服03g(中)][wvl][chgfg storage=凛私服03g(中) time=300 textoff=0]Keep me company, Emiya.\"",
+      "traduccion": "\"Sí... Ah, tengo que hacer unas compras. [cacheimage storage=凛私服03g(中)][wvl][chgfg storage=凛私服03g(中) time=300 textoff=0]Acompáñame, Emiya.\""
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "15464",
+      "original": "By keeping her company, does she mean holding her things at Shinto?[lr]",
+      "traduccion": "¿Con acompañarla querrá decir cargar sus compras en Shinto?[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "15465",
+      "original": "That much is a piece of cake.[lr]",
+      "traduccion": "Eso es pan comido.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "15466",
+      "original": "\"Got it, [cacheimage storage=凛私服01b(中)][wvl][chgfg time=300 storage=凛私服01b(中) textoff=0]I'll keep you company no matter where we go...\"",
+      "traduccion": "\"Entendido. [cacheimage storage=凛私服01b(中)][wvl][chgfg time=300 storage=凛私服01b(中) textoff=0]Te acompañaré adonde sea...\""
+    }
+  ]
+}

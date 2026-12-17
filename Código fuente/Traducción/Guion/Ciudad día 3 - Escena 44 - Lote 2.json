@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "003ca85edd54d8ec2e69fb597ced6f383da5ac7d51e99d5a58aa467f3c8356bd",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3uboilfq09jq35v4a2sljpi6j0.epk",
+  "entradas": [
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "16063",
+      "original": "\"...No, like DIY stuff or cooking magazines.\"[lr]",
+      "traduccion": "\"...No, revistas de bricolaje o de cocina.\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "16064",
+      "original": "\"You're awfully domestic after all.\"[lr]",
+      "traduccion": "\"Al final sí que eres hogareño.\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "16065",
+      "original": "Leave me alone.[lr]",
+      "traduccion": "Déjame en paz.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "16066",
+      "original": "[clfg textoff=0 rule=シャッター左から time=300 pos=all]...Of course I used to read specialized magazines like Makidera before, but it didn't reach the point of having a subscription.",
+      "traduccion": "[clfg textoff=0 rule=シャッター左から time=300 pos=all]...Claro que antes leía revistas especializadas, igual que Makidera, pero nunca llegué a suscribirme a ninguna."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "16067",
+      "original": "\"Ugh, Emiya, go away. You're distracting me.\"[lr]",
+      "traduccion": "\"Uf, Emiya, vete. Me distraes.\"[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "16068",
+      "original": "\"That's mean. Anyway, I didn't mean to interrupt your book search.\"[lr]",
+      "traduccion": "\"Qué mala. En fin, no quería interrumpirte mientras buscabas.\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "16069",
+      "original": "\"...Coincidences do overlap. To think that Emiya and Makidera would meet again.\"",
+      "traduccion": "\"...Una casualidad tras otra. Quién diría que Emiya y Makidera se volverían a encontrar.\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "16070",
+      "original": "Before I can leave, Himuro notices me. As I stop in my tracks since it's weird to leave right away, Saegusa also comes. [fg opacity=0 index=1000 time=100 left=183 top=71 storage=由紀香私服01a(中) textoff=0]",
+      "traduccion": "Antes de que pueda irme, Himuro me ve. Me detengo porque quedaría raro marcharme de golpe, y Saegusa también se acerca. [fg opacity=0 index=1000 time=100 left=183 top=71 storage=由紀香私服01a(中) textoff=0]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "16071",
+      "original": "\"Oh, we're at the same place as Emiya again.\"[lr]",
+      "traduccion": "\"Ah, coincidimos otra vez con Emiya.\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "16072",
+      "original": "\"Heheh. It seems like this guy can't help but be curious about us.\"[lr]",
+      "traduccion": "\"Je, je. Parece que este chico no puede evitar sentir curiosidad por nosotras.\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "16073",
+      "original": "\"Makino-G. By that logic, you're the number one candidate.\"[lr]",
+      "traduccion": "\"Makino-G. Según esa lógica, tú eres la candidata principal.\"[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "16074",
+      "original": "Himuro makes a sharp remark.[lr]",
+      "traduccion": "Himuro suelta el comentario con toda agudeza.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "16075",
+      "original": "[chgfg time=300 storage=氷室私服01a(中) textoff=0]Heheheh, what a bizarre joke.",
+      "traduccion": "[chgfg time=300 storage=氷室私服01a(中) textoff=0]Je, je, je, qué broma tan disparatada."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "16076",
+      "original": "\"What, you like Emiya, Maki!?\"[lr]",
+      "traduccion": "\"¡¿Cómo?! ¿Te gusta Emiya, Maki?\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "16077",
+      "original": "\"It's the other way around! [cacheimage storage=蒔寺私服03b(中)][wvl][chgfg time=300 storage=蒔寺私服03b(中) textoff=0]There's no way there would be such a hilarious situation!\"[lr]",
+      "traduccion": "\"¡Es al revés! [cacheimage storage=蒔寺私服03b(中)][wvl][chgfg time=300 storage=蒔寺私服03b(中) textoff=0]¡Imposible que pase algo tan absurdo!\"[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "16078",
+      "original": "\"Say there is. Then Emiya, who approached Makidera first and foremost, would have a crush on her.\"[lr]",
+      "traduccion": "\"Supongamos que sí. Entonces a Emiya, que se acercó primero a Makidera, tendría que gustarle ella.\"[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "16079",
+      "original": "[move time=350 path=(-72,38,255)(-65,31,255)(-100,39,255)(-94,30,255) storage=蒔寺私服01g(中) accel=0 textoff=0]That's really funny![wm canskip=0][lr]",
+      "traduccion": "[move time=350 path=(-72,38,255)(-65,31,255)(-100,39,255)(-94,30,255) storage=蒔寺私服01g(中) accel=0 textoff=0]¡Eso sí que es gracioso![wm canskip=0][lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "16080",
+      "original": "[chgfg time=300 storage=蒔寺私服02a(中) textoff=0]But, Saegusa is blushing. She must not get the joke, being an innocent girl.",
+      "traduccion": "[chgfg time=300 storage=蒔寺私服02a(中) textoff=0]Pero Saegusa se sonroja. Es tan inocente que seguramente no entendió la broma."
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "16081",
+      "original": "\"No! Negative zero chance! Look, Emiya's eyes are saying that there's no way! So much that beams might shoot out!\"[lr]",
+      "traduccion": "\"¡No! ¡Menos que ninguna posibilidad! ¡Mira, los ojos de Emiya también dicen que es imposible! ¡Les falta poco para lanzar rayos!\"[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "16082",
+      "original": "...First of all. Aren't you more Emiya's type, Kane?\"[lr]",
+      "traduccion": "...Para empezar, ¿no eres tú más del tipo de Emiya, Kane?\"[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "16083",
+      "original": "\"...Possibly.[lr]",
+      "traduccion": "\"...Es posible.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "16084",
+      "original": "If so, you have good taste in women, Emiya.\"",
+      "traduccion": "En ese caso, tienes buen gusto para las mujeres, Emiya.\""
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "16085",
+      "original": "\"Wait, r-really!?[lr]",
+      "traduccion": "\"Un momento, ¿d-de verdad?[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "16086",
+      "original": "[chgfg storage=由紀香私服02c(中) time=300 textoff=0]I-It's not me, right...!?\"[lr]",
+      "traduccion": "[chgfg storage=由紀香私服02c(中) time=300 textoff=0]¡¿N-no soy yo, verdad...?!\"[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "16087",
+      "original": "[chgfg time=300 storage=蒔寺私服01g(中) textoff=0][r]",
+      "traduccion": "[chgfg time=300 storage=蒔寺私服01g(中) textoff=0][r]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "16088",
+      "original": "It's hard to tell if she's relieved or flustered.",
+      "traduccion": "Cuesta decir si está aliviada o nerviosa."
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "16089",
+      "original": "\"No, if you want to shoot the general, you must first shoot the horse. If he follows the proverb, then Emiya's aim might be you, Yukika.\"[wm canskip=0][lr]",
+      "traduccion": "\"Bueno, para acertarle al general, primero debes derribar al caballo. Si Emiya sigue el proverbio, tal vez tú seas su objetivo, Yukika.\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "16090",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "16091",
+      "original": "\"Am I the horse!? [cacheimage storage=蒔寺私服04e(中)][wvl][chgfg storage=蒔寺私服04e(中) time=300 textoff=0]Emiya! If you make Yukika cry, I'll make you regret that you were born with any sensation of pain!\"[lr]",
+      "traduccion": "\"¡¿Yo soy el caballo?! [cacheimage storage=蒔寺私服04e(中)][wvl][chgfg storage=蒔寺私服04e(中) time=300 textoff=0]¡Emiya! ¡Si haces llorar a Yukika, te haré lamentar haber nacido con la capacidad de sentir dolor!\"[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "16092",
+      "original": "[chgfg time=300 storage=氷室私服02c(中) textoff=0]The three get heated up while I keep quiet.[lr]",
+      "traduccion": "[chgfg time=300 storage=氷室私服02c(中) textoff=0]Las tres se encienden mientras yo me quedo callado.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "16093",
+      "original": "...I see. These three might be a well-balanced party.",
+      "traduccion": "...Ya veo. Puede que las tres formen un equipo bastante equilibrado."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "16094",
+      "original": "\"But this must be a mere coincidence. [cacheimage storage=氷室私服01a(中)][wvl][chgfg time=300 storage=氷室私服01a(中) textoff=0]Look, Emiya looks like he's about to cry.\"[lr]",
+      "traduccion": "\"Pero seguro que es una mera casualidad. [cacheimage storage=氷室私服01a(中)][wvl][chgfg time=300 storage=氷室私服01a(中) textoff=0]Miren, Emiya parece a punto de llorar.\"[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "16095",
+      "original": "\"Y-Yeah, [cacheimage storage=由紀香私服01h(中)][wvl][chgfg storage=由紀香私服01h(中) time=300 textoff=0]ahaha...\"[lr]",
+      "traduccion": "\"S-sí, [cacheimage storage=由紀香私服01h(中)][wvl][chgfg storage=由紀香私服01h(中) time=300 textoff=0]ja, ja, ja...\"[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "16096",
+      "original": "\"Ugh... Geez, you scared me to death.\"[lr]",
+      "traduccion": "\"Uf... Caray, me asustaste de muerte.\"[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "16097",
+      "original": "[clfg textoff=0 time=400 pos=all][lr]",
+      "traduccion": "[clfg textoff=0 time=400 pos=all][lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "16098",
+      "original": "That's my line, but silence is golden.",
+      "traduccion": "Eso me toca decirlo a mí, pero el silencio vale oro."
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "16099",
+      "original": "\"...Ooh, so this frame is mainstream for long distance after all. I wonder if the lenses are laser red.\"[lr]",
+      "traduccion": "\"...Oh, así que este armazón sí es el más común para carreras de fondo. ¿Serán de color rojo láser las lentes?\"[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "16100",
+      "original": "\"Oh, the sunglasses?\"[lr]",
+      "traduccion": "\"Ah, ¿las gafas de sol?\"[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "16101",
+      "original": "\"I see, a lot of athletes at this level have them. Although they're inconvenient for me.\"",
+      "traduccion": "\"Ya veo, muchos atletas de este nivel las usan. Aunque a mí no me resultarían prácticas.\""
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "16102",
+      "original": "The three of them are peering into the track and field magazine that Makidera is holding and each of them are talking.[lr]",
+      "traduccion": "Las tres se asoman a la revista de atletismo que sostiene Makidera y comentan lo que ven.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "16103",
+      "original": "When I take a peek, I see various kinds of eyewear that the running athletes have on their eyes.",
+      "traduccion": "Al mirar, veo que los corredores llevan todo tipo de gafas."
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "16104",
+      "original": "\"Yeah, since you have glasses, Kane.\"[lr]",
+      "traduccion": "\"Claro, como ya usas gafas, Kane.\"[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "16105",
+      "original": "\"I guess you would have to get prescription sunglasses...[cacheimage storage=蒔寺私服01e(中)][wvl canskip=false time=300][chgfg time=300 storage=蒔寺私服01e(中) textoff=0]those are expensive.\"[lr]",
+      "traduccion": "\"Supongo que tendrías que conseguir unas gafas de sol graduadas...[cacheimage storage=蒔寺私服01e(中)][wvl canskip=false time=300][chgfg time=300 storage=蒔寺私服01e(中) textoff=0]y esas son caras.\"[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "16106",
+      "original": "Prescription sunglasses, huh? They must be expensive, especially if they're for sports.",
+      "traduccion": "¿Gafas de sol graduadas? Sí que deben costar, sobre todo si son para hacer deporte."
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "16107",
+      "original": "[clfg textoff=0 time=300 pos=all]I feel like track has technological advancements for tools, but kyudo is fixed in the past... But, it's not something that can be explained in one sentence. Both bows and carbon manufacturing are evolving.[lr]",
+      "traduccion": "[clfg textoff=0 time=300 pos=all]Parece que en atletismo el equipo se beneficia de los avances técnicos y que el kyudo se quedó en el pasado... Aunque es más complicado de lo que se puede decir en una frase. Tanto los arcos como la fabricación en fibra de carbono siguen evolucionando.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "16108",
+      "original": "As I'm lost in thought, Saegusa says happily...",
+      "traduccion": "Mientras estoy perdido en mis pensamientos, Saegusa dice, alegre..."
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "16109",
+      "original": "\"This would look good on you, Maki.\"[lr]",
+      "traduccion": "\"Estas te quedarían bien, Maki.\"[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "16110",
+      "original": "\"R-Really? [cacheimage storage=蒔寺私服03c(中)][wvl][chgfg time=300 storage=蒔寺私服03c(中) textoff=0]What do you think, Himuro?\"[lr]",
+      "traduccion": "\"¿D-de verdad? [cacheimage storage=蒔寺私服03c(中)][wvl][chgfg time=300 storage=蒔寺私服03c(中) textoff=0]¿Qué opinas, Himuro?\"[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "16111",
+      "original": "\"Hm, that's hard to say. [cacheimage storage=氷室私服02a(中)][wvl][chgfg time=300 storage=氷室私服02a(中) textoff=0]What about you, Emiya?\"[lr]",
+      "traduccion": "\"Mmm, es difícil decirlo. [cacheimage storage=氷室私服02a(中)][wvl][chgfg time=300 storage=氷室私服02a(中) textoff=0]¿Y tú qué crees, Emiya?\"[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "16112",
+      "original": "\"Wait, me?\"[lr]",
+      "traduccion": "\"Un momento, ¿yo?\"[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "16113",
+      "original": "[chgfg time=300 storage=蒔寺私服01e(中),由紀香私服01a(中) textoff=0]Sunglasses on Makidera? Try to imagine it, that is...",
+      "traduccion": "[chgfg time=300 storage=蒔寺私服01e(中),由紀香私服01a(中) textoff=0]¿Makidera con gafas de sol? A ver, me la imagino..."
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "16114",
+      "original": "\"...You would look just like a villainess from an American comic book.\"[lr]",
+      "traduccion": "\"...Parecerías una villana de cómic estadounidense.\"[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "16115",
+      "original": "\"......\"[lr]",
+      "traduccion": "\"......\"[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "16116",
+      "original": "It seems like that conclusion was too accurate.",
+      "traduccion": "Parece que di demasiado en el blanco."
+    }
+  ]
+}

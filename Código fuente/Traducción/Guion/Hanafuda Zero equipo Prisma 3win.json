@@ -1,0 +1,28 @@
+{
+  "sha256_origen": "fef797f6670fd60c2bc2307c2d8f05144163fa54251ac48fd0ad9f99203bbd9a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4dduvse49lmggmi9f2hqihqejp.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45264",
+      "original": "\"Th-that was terrifying... I've heard there are unique people out there who get excited by small children... So this is what they're like.\"",
+      "traduccion": "\"E-eso fue aterrador... Oí que hay gente muy peculiar a la que le entusiasman los niños pequeños... Así que son así.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45265",
+      "original": "\"I don't think they count...\"",
+      "traduccion": "\"No creo que estos cuenten...\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "45266",
+      "original": "\"KIDS, GOOD! TOUCH, BAD!\"",
+      "traduccion": "\"¡NIÑOS, BIEN! ¡TOCAR, MAL!\""
+    }
+  ]
+}

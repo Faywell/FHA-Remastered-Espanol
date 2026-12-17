@@ -1,0 +1,462 @@
+{
+  "sha256_origen": "46ad7a63c1ddc5eae848c78dd94cba92d33c27bb1791b2e97722cdfc94c50223",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2taf5u7puaf6ebp7mmmkhem2l4.epk",
+  "entradas": [
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "11421",
+      "original": "\"Oh... This is our most expensive item in our store...\"[lr]",
+      "traduccion": "\"Ah... Este es el artículo más caro que tenemos en la tienda...\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "11422",
+      "original": "\"Then, I decline! [lr]",
+      "traduccion": "\"¡Entonces no me lo llevo! [lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "11423",
+      "original": "Why do I have to do such a thing... This is all because of that duo with superhuman strength that breaks plates like they're eggshells![lr]",
+      "traduccion": "Por qué tendré que hacer esto... ¡Todo por culpa de ese par con fuerza sobrehumana que rompe los platos como si fueran cáscaras de huevo![lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "11424",
+      "original": "...Ahhhhhhhhhhhhhhh.\"[wvs][wm canskip=0][se storage=se548.wav]",
+      "traduccion": "...Aaaaaaaaaaah\".[wvs][wm canskip=0][se storage=se548.wav]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "11425",
+      "original": "\"...I wonder why someone who's serving such a noble household is at such an ordinary shopping district.\"[lr]",
+      "traduccion": "\"...Me pregunto qué hace en un barrio comercial tan corriente alguien al servicio de una familia tan noble\".[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "11426",
+      "original": "\"Well, even the former princess comes here.\"[lr]",
+      "traduccion": "\"Bueno, hasta la antigua princesa viene por aquí\".[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "11427",
+      "original": "\"Come to think of it, the former king does come to buy sweets too.\"[lr]",
+      "traduccion": "\"Ahora que lo pienso, el antiguo rey también viene a comprar dulces\".[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "11428",
+      "original": "\"That is not all. There are other troubling customers...\"",
+      "traduccion": "\"Y eso no es todo. Hay otros clientes problemáticos...\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "11429",
+      "original": "\"Excuse me? I think that incense burner is a celadon from the Meiji era, but do you think it's real? I wonder if there is a certificate of authenticity.\"[lr]",
+      "traduccion": "\"¿Disculpe? Creo que ese incensario es una pieza de celadón de la era Meiji. ¿Usted cree que es auténtico? Me pregunto si tendrá un certificado de autenticidad\".[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "11430",
+      "original": "\"...U-Um...\"",
+      "traduccion": "\"...E-eh...\""
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "11431",
+      "original": "\"I don't think so. It's probably a replica from a later period.[lr]",
+      "traduccion": "\"No lo creo. Seguramente es una copia posterior.[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "11432",
+      "original": "Besides, whoever fixed it with gold paint has bad taste, and incense burners don't go for as much nowadays. Although we still use one for work.\"",
+      "traduccion": "Además, quien lo reparó con pintura dorada tenía mal gusto. Y hoy los incensarios ya no valen tanto. Aunque en el trabajo todavía usamos uno\"."
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "11433",
+      "original": "\"You are slightly superior when it comes to this. I won't lose when it comes to paintings...[lr]",
+      "traduccion": "\"En esto me llevas algo de ventaja. En pintura no voy a perder...[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "11434",
+      "original": "I see, interesting. I feel like I can enjoy myself for a while just by researching the authenticity and origin of these items.\"",
+      "traduccion": "Ya veo, qué interesante. Creo que voy a entretenerme un rato investigando la autenticidad y la procedencia de estas piezas\"."
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "11435",
+      "original": "\"Ah, that is[line len=2][lr]",
+      "traduccion": "\"Ah, eso es[line len=2][lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "11436",
+      "original": "M-Miss, please do not do that!\"[lr]",
+      "traduccion": "¡S-señorita, por favor, no haga eso!\"[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "11437",
+      "original": "\"Well, what did you do while I wasn't watching?\"[lr]",
+      "traduccion": "\"Bueno, ¿qué hiciste mientras no miraba?\"[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "11438",
+      "original": "\"Guh... I-I'm not hiding anything.\"",
+      "traduccion": "\"Agh... N-no estoy escondiendo nada\"."
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "11439",
+      "original": "\"What did you put into the drawer of that dresser?\"[lr]",
+      "traduccion": "\"¿Qué metiste en el cajón de esa cómoda?\"[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "11440",
+      "original": "\"Tsk, [cacheimage storage=蒔寺私服03c(遠)][wvl canskip=0 time=300][chgfg textoff=0 storage=蒔寺私服03c(遠) time=200]isn't it fine to keep it a little longer?[lr]",
+      "traduccion": "\"Tsk, [cacheimage storage=蒔寺私服03c(遠)][wvl canskip=0 time=300][chgfg textoff=0 storage=蒔寺私服03c(遠) time=200]¿no puedo dejarlo ahí un poco más?[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "11441",
+      "original": "Right, clerk? You'll forgive my mischief 'cause I'm cute, right?\"[lr]",
+      "traduccion": "¿Verdad, señorita? Me perdonará la travesura porque soy linda, ¿no?\"[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "11442",
+      "original": "\"No... That is...\"",
+      "traduccion": "\"No... Es que...\""
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "11443",
+      "original": "\"Hey, don't trouble the clerk. You should just ask her to put it on hold for you.\"[lr]",
+      "traduccion": "\"Oye, no molestes a la dependienta. Solo tienes que pedirle que te lo reserve\".[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "11444",
+      "original": "\"But...if she sees it, I bet she'd spend like 500,000 yen just to snatch it away.[lr]",
+      "traduccion": "\"Pero... si ella lo ve, apuesto a que se gasta quinientos mil yenes con tal de quitármelo.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "11445",
+      "original": "Geez, rich people are so open about what they do.\"[wvs][se storage=se548.wav]",
+      "traduccion": "Vaya, los ricos ni siquiera disimulan\".[wvs][se storage=se548.wav]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "11446",
+      "original": "\"...And so on.\"[lr]",
+      "traduccion": "\"...Y así sucesivamente\".[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "11447",
+      "original": "\"Wow, you've got some odd customers. I wonder who they could be.\"[lr]",
+      "traduccion": "\"Vaya, sí que tienes clientes raros. Me pregunto quiénes serán\".[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "11448",
+      "original": "\"Well, you are surprisingly dull-witted.\"",
+      "traduccion": "\"Bueno, eres sorprendentemente lento para captar las cosas\"."
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "11449",
+      "original": "\"Customer service is rough, but it's all a matter of getting used to it.[lr]",
+      "traduccion": "\"Atender al público es duro, pero todo es cuestión de acostumbrarse.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "11450",
+      "original": "You just have to endure it, Rider.\"[lr]",
+      "traduccion": "Solo tienes que aguantar, Rider\".[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "11451",
+      "original": "\"Yes...\"[lr]",
+      "traduccion": "\"Sí...\"[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "11452",
+      "original": "I want to pat her on the shoulder to make her feel better, but I can't quite pull it off since she's tall.",
+      "traduccion": "Quiero darle una palmada en el hombro para animarla, pero, como es tan alta, no me sale muy bien."
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "11453",
+      "original": "\"Heheheh, I'm glad I'm a customer.\"[lr]",
+      "traduccion": "\"Je, je, je. Qué bien que yo sea clienta\".[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "11454",
+      "original": "\"Yes, you have it good, Caster.\"[lr]",
+      "traduccion": "\"Sí, tú la tienes fácil, Caster\".[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "11455",
+      "original": "Her reproachful glare goes past me and digs into Caster.",
+      "traduccion": "Su mirada de reproche pasa de largo y se clava en Caster."
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "11456",
+      "original": "\"The way that you say that bothers me.\"[lr]",
+      "traduccion": "\"No me gusta cómo lo dices\".[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "11457",
+      "original": "\"I said you need to endure troubling customers, Ri[line len=2][cacheimage storage=キャスターローブ無し02g(中)][wvl canskip=0 time=400][textoff][chgfg time=200 storage=キャスターローブ無し02g(中)][wait canskip=0 time=300][se storage=se350.wav][quake vmax=15 hmax=15 time=2000][sestop storage=se350.wav time=2000 nowait=1]mrrghgrblrghlrmrhliblrgh!?\"[se volume=60 storage=se072.wav][wait canskip=0 time=600][stopquake][shock vmax=30 time=600 count=6][se storage=se211.wav]",
+      "traduccion": "\"Dije que tienes que aguantar a los clientes difíciles, Ri[line len=2][cacheimage storage=キャスターローブ無し02g(中)][wvl canskip=0 time=400][textoff][chgfg time=200 storage=キャスターローブ無し02g(中)][wait canskip=0 time=300][se storage=se350.wav][quake vmax=15 hmax=15 time=2000][sestop storage=se350.wav time=2000 nowait=1]¡¿mrrghgrblrghlrmrhliblrgh?!\"[se volume=60 storage=se072.wav][wait canskip=0 time=600][stopquake][shock vmax=30 time=600 count=6][se storage=se211.wav]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "11458",
+      "original": "\"You must have an elegant life as a housewife watching reruns of shows while eating rice crackers and going to the tennis club.\"[lr]",
+      "traduccion": "\"Seguro que llevas una vida muy elegante como ama de casa, viendo repeticiones mientras comes galletas de arroz y vas al club de tenis\".[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "11459",
+      "original": "\"...What a way to say it.\"",
+      "traduccion": "\"...Vaya forma de decirlo\"."
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "11460",
+      "original": "\"It's spot on, right?\"[lr]",
+      "traduccion": "\"Di en el blanco, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "11461",
+      "original": "\"No, I am more jealous of you from hearing what you said.[lr]",
+      "traduccion": "\"No. Al oírte, la que te tiene más envidia soy yo.[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "11462",
+      "original": "You can just rely on the manager if something happens.\"",
+      "traduccion": "Si pasa algo, siempre puedes recurrir al encargado\"."
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "11463",
+      "original": "\"Hm.\"[lr]",
+      "traduccion": "\"Mmm\".[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "11464",
+      "original": "\"On the other hand, all the responsibility falls onto the housewife.[lr]",
+      "traduccion": "\"En cambio, toda la responsabilidad recae sobre el ama de casa.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "11465",
+      "original": "Ugh, it really isn't easy...\"",
+      "traduccion": "Uf, de verdad que no es fácil...\""
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "11466",
+      "original": "\"Does Mr. Kuzuki have a lot of requests at home?\"[lr]",
+      "traduccion": "\"¿El señor Kuzuki le exige muchas cosas en casa?\"[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "11467",
+      "original": "\"Souichirou is fine.[lr]",
+      "traduccion": "\"Souichirou no es el problema.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "11468",
+      "original": "That person is self-possessed and is dependable as a partner.\"[lr]",
+      "traduccion": "Él es dueño de sí mismo y se puede contar con él como pareja\".[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "11469",
+      "original": "\"...I would like for you to take your bragging elsewhere... What is the problem then?\"",
+      "traduccion": "\"...Me gustaría que fueras a presumir a otra parte... Entonces, ¿cuál es el problema?\""
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "11470",
+      "original": "\"...............[wait canskip=0 time=500][say storage=cty0104_cas_0180 name=キャスター]My sister-in-law.\"",
+      "traduccion": "\"...............[wait canskip=0 time=500][say storage=cty0104_cas_0180 name=キャスター]Mi cuñada\"."
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "11471",
+      "original": "\"Ahh, so Mr. Kuzuki has a mother and older sister.\"[lr]",
+      "traduccion": "\"Ah, así que el señor Kuzuki tiene madre y hermana mayor\".[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "11472",
+      "original": "\"An older sister... That is not appealing.\"[lr]",
+      "traduccion": "\"Una hermana mayor... Eso no suena bien\".[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "11473",
+      "original": "\"No, Souichirou has no family.[lr]",
+      "traduccion": "\"No, Souichirou no tiene familia.[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "11474",
+      "original": "But it's similar to a sister-in-law...\"",
+      "traduccion": "Pero es algo parecido a una cuñada...\""
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "11475",
+      "original": "\"Ms. Caster, do you have a moment?\"[lr]",
+      "traduccion": "\"Señorita Caster, ¿tiene un momento?\"[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "11476",
+      "original": "\"Yes, what is it?\"[lr]",
+      "traduccion": "\"Sí, ¿qué pasa?\"[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "11477",
+      "original": "\"There is dust piling up on the frame of this door. I would like for you to thoroughly clean here as well.[lr]",
+      "traduccion": "\"Se está acumulando polvo en el marco de esta puerta. Me gustaría que también limpiara aquí a fondo.[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "11478",
+      "original": "I am leaving Souichirou's area up to you, so I shall be respectful. If Emiya had cleaned this, there would be no such oversight.\"[lr]",
+      "traduccion": "Le he confiado el espacio de Souichirou, así que guardaré las formas. Si hubiera limpiado Emiya, esto no se le habría pasado por alto\".[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "11479",
+      "original": "\"...Yes.\"",
+      "traduccion": "\"...Sí\"."
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "11480",
+      "original": "\"What is this miso soup, Ms. Caster!?\"[lr]",
+      "traduccion": "\"¡¿Qué es esta sopa de miso, señorita Caster?!\"[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "11481",
+      "original": "\"W-What was wrong with it!?\"[lr]",
+      "traduccion": "\"¡¿Q-qué tenía de malo?!\"[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "11482",
+      "original": "\"Souichirou's miso soup has to be white miso and soup stock made from kelp.[lr]",
+      "traduccion": "\"La sopa de miso de Souichirou lleva miso blanco y caldo de kombu.[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "11483",
+      "original": "The vulgar taste of red miso and soup stock made from dried sardines without the insides removed? Are you thinking of having Souichirou drink such a thing!?\"[lr]",
+      "traduccion": "¿Ese sabor vulgar del miso rojo y del caldo de sardinas secas sin limpiar? ¡¿Piensa darle a Souichirou algo así?!\"[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "11484",
+      "original": "\"Eek, I am sorry!\"",
+      "traduccion": "\"¡Ah, perdón!\""
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "11485",
+      "original": "\"Geez, compared to Emiya's, your miso soup is like a weird Westernized imitation![lr]",
+      "traduccion": "\"Uf, comparada con la de Emiya, su sopa de miso parece una extraña imitación occidental.[lr]"
+    }
+  ]
+}

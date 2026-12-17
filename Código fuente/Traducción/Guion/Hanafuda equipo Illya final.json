@@ -1,0 +1,70 @@
+{
+  "sha256_origen": "5efb6d26565095b0efcf44084b4003542b1a7a676f04001590deaa97fed2a757",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7ogt46tbheo24jfnhnmc8d15c1.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "19533",
+      "original": "\"Ahhh. That was a nice bath. [hffacechg chara=イリヤ face=楽 layer=1 time=200][l][say storage=HIRIE_IRI_0020 _name=イリヤ]What's wrong, Shirou? You look tired.\"",
+      "traduccion": "\"Aaah. Qué buen baño. [hffacechg chara=イリヤ face=楽 layer=1 time=200][l][say storage=HIRIE_IRI_0020 _name=イリヤ]¿Qué pasa, Shirou? Pareces cansado.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "19534",
+      "original": "\"Um, Illya? Anyone would be exhausted having to bathe next to Berserker[line len=2][hffacechg chara=士郎 face=バッテン layer=1 time=200][hfchance layer=1][l][say storage=HIRIE_SHI_0020 _name=士郎]wagh!\"",
+      "traduccion": "\"Eh, ¿Illya? Cualquiera terminaría hecho polvo si tuviera que bañarse al lado de Berserker[line len=2][hffacechg chara=士郎 face=バッテン layer=1 time=200][hfchance layer=1][l][say storage=HIRIE_SHI_0020 _name=士郎] ¡Aaah!\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "19535",
+      "original": "\"Ahahahaha. This is called a 'pillow fight,' isn't it? Here, have another!\"",
+      "traduccion": "\"Ja, ja, ja, ja. A esto le dicen «guerra de almohadas», ¿verdad? ¡Toma otra!\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "19536",
+      "original": "\"Argh! Did Fuji-nee teach you this!? I thought I told you not to throw things.\"",
+      "traduccion": "\"¡Argh! ¿¡Te enseñó Fuji-nee!? Creí haberte dicho que no lanzaras cosas.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "19537",
+      "original": "\"Ahahaha, surrendering already? Patheeetic.\"",
+      "traduccion": "\"Ja, ja, ja. ¿Ya te rindes? Qué patééético.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "19538",
+      "original": "\"Darn it! You're not used to wearing a bathrobe yet! If you jump around like that, it'll...\"",
+      "traduccion": "\"¡Maldición! ¡Todavía no te acostumbras a usar bata! Si saltas así, se te va a...\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "19541",
+      "original": "\"Hehehe. That's why you shouldn't let your guard down, Shirou. [hffacechg chara=イリヤ face=喜 layer=1 time=200][hfwww layer=1][l][say storage=HIRIE_IRI_0070 _name=イリヤ]All right, get him, Berserker!\"",
+      "traduccion": "\"Je, je, je. Por eso no debes bajar la guardia, Shirou. [hffacechg chara=イリヤ face=喜 layer=1 time=200][hfwww layer=1][l][say storage=HIRIE_IRI_0070 _name=イリヤ]¡Muy bien, atrápalo, Berserker!\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "19543",
+      "original": "\"Illya, wait! That'll kill m[hffacechg chara=士郎 face=バッテン layer=1 time=200][hfangry layer=1][line len=2]\"",
+      "traduccion": "\"¡Illya, espera! ¡Eso me va a mata[hffacechg chara=士郎 face=バッテン layer=1 time=200][hfangry layer=1][line len=2]\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "19544",
+      "original": "\"Ahahahahahaha! This is so much fun, Shirou![humming]\"[wm canskip=0]",
+      "traduccion": "\"¡Ja, ja, ja, ja, ja! ¡Esto es muy divertido, Shirou![humming]\"[wm canskip=0]"
+    }
+  ]
+}

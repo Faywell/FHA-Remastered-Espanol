@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "c4a8a0deaf17f70f477ff781a57d689c228d9a493b7f4da1d56b8d1c38dc6f7b",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4uni4t43ijkm18mkqv5aipmv42.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "32128",
+      "original": "We'll cross the bridge into Shinto.[lr]",
+      "traduccion": "Cruzaremos el puente hacia Shinto.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "32129",
+      "original": "Nobody uses the pedestrian walkway at this time of night.[lr]",
+      "traduccion": "A estas horas de la noche, nadie usa el paso peatonal.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "32130",
+      "original": "There aren't any cars tonight, either. I can clearly hear the sea breeze.",
+      "traduccion": "Esta noche tampoco pasan autos. Puedo oír con claridad la brisa del mar."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "32131",
+      "original": "\"This takes me back. Remember that time we walked to the church together?\"",
+      "traduccion": "\"Qué recuerdos. ¿Te acuerdas de aquella vez que fuimos juntos a la iglesia?\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "32132",
+      "original": "\"Yes. You still didn't know what it meant to be a Master, I hadn't quite accepted being your Servant, and Rin was still our enemy.[lr]",
+      "traduccion": "\"Sí. Tú todavía no sabías qué significaba ser un Master. Yo aún no aceptaba del todo ser tu Servant y Rin todavía era nuestra enemiga.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "32133",
+      "original": "In hindsight, we made an odd trio indeed.\"",
+      "traduccion": "Visto en retrospectiva, realmente formábamos un trío extraño.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "32134",
+      "original": "Saber chuckles.[lr]",
+      "traduccion": "Saber se ríe por lo bajo.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "32135",
+      "original": "Like me, she seems to look back fondly on what happened half a year ago.[lr]",
+      "traduccion": "Igual que yo, parece recordar con cariño lo que pasó hace medio año.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "32136",
+      "original": "I still remember it well, and I always will.[lr]",
+      "traduccion": "Todavía lo recuerdo bien y siempre lo recordaré.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "32137",
+      "original": "That night was special.[lr]",
+      "traduccion": "Aquella noche fue especial.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "32138",
+      "original": "Of course, all the time I spent with Saber during the war was special, but everything began that night.",
+      "traduccion": "Claro que todo el tiempo que pasé con Saber durante la guerra fue especial, pero todo empezó esa noche."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "32139",
+      "original": "\"You were pretty grumpy at first.[lr]",
+      "traduccion": "\"Al principio estabas de bastante mal humor.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "32140",
+      "original": "We didn't have much chance to talk that night, but you were completely silent on the way to the church.\"",
+      "traduccion": "No pudimos hablar mucho aquella noche, pero durante todo el camino a la iglesia no dijiste ni una palabra.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "32141",
+      "original": "\"I had reason to be upset. I can say this now, but I was angry at the way you treated me.[lr]",
+      "traduccion": "\"Tenía motivos para estar molesta. Ahora puedo decirlo. Estaba enojada por cómo me trataste.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "32142",
+      "original": "Surely there was a better way to disguise me!\"",
+      "traduccion": "¡Seguro que había una manera mejor de disfrazarme!\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "32143",
+      "original": "Oh. She didn't like the yellow raincoat, huh?[lr]",
+      "traduccion": "Ah. No le gustó el impermeable amarillo, ¿eh?[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "32144",
+      "original": "I see her wearing the raincoat pretty often, despite that. Maybe it's her way of getting back at me.",
+      "traduccion": "Y aun así, la veo ponérselo bastante seguido. Quizá sea su forma de desquitarse conmigo."
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "32145",
+      "original": "\"Mrgh. You look like you have something to say. [wvl][move textoff=0 both=1 opacity=0 base=027_アチャ光点 cx=55 storage=027_アチャ光点 py=180 px=275 affine=(275,180,-45,0.5,55,55,55)(275,180,-90,0.6,155,55,55)(275,180,-135,0.7,0,55,55)(275,180,-180,0.7,200,55,55)(275,180,-225,0.7,155,55,55) time=1200 cy=55 mag=0.4 deg=+0.0 accel=-2]Very well. Let us settle the matter here, and I expect your apology for[line len=2][cacheimage storage=セイバー鎧08a(中)][wvl canskip=0 time=500][chgfg textoff=0 time=200 storage=セイバー鎧08a(中)]Shirou!\"[wm canskip=0]",
+      "traduccion": "\"Mmm. Parece que quieres decir algo. [wvl][move textoff=0 both=1 opacity=0 base=027_アチャ光点 cx=55 storage=027_アチャ光点 py=180 px=275 affine=(275,180,-45,0.5,55,55,55)(275,180,-90,0.6,155,55,55)(275,180,-135,0.7,0,55,55)(275,180,-180,0.7,200,55,55)(275,180,-225,0.7,155,55,55) time=1200 cy=55 mag=0.4 deg=+0.0 accel=-2]Muy bien. Resolvamos esto aquí mismo. Espero que te disculpes por[line len=2][cacheimage storage=セイバー鎧08a(中)][wvl canskip=0 time=500][chgfg textoff=0 time=200 storage=セイバー鎧08a(中)]¡Shirou!\"[wm canskip=0]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "32146",
+      "original": "\"Wha[line len=2]\"[lr]",
+      "traduccion": "\"Qué[line len=2]\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "32147",
+      "original": "Saber blocks a bolt of light with her sword.[lr]",
+      "traduccion": "Saber bloquea un proyectil de luz con la espada.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "32148",
+      "original": "The shockwave sends shudders through the bridge supports.",
+      "traduccion": "La onda expansiva hace temblar los soportes del puente."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "32149",
+      "original": "\"Get back! An enemy Servant is attacking...!\"[lr]",
+      "traduccion": "\"¡Atrás! ¡Un Servant enemigo nos ataca...!\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "32150",
+      "original": "A second attack...![lr]",
+      "traduccion": "¡Un segundo ataque...![lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "32151",
+      "original": "I can't figure out exactly what's happening.[lr]",
+      "traduccion": "No logro entender exactamente qué pasa.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "32152",
+      "original": "Saber stands in front of me, repelling bolts of light with her sword.",
+      "traduccion": "Saber se planta delante de mí y repele los proyectiles de luz con su espada."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "32153",
+      "original": "\"An enemy Servant!?[lr]",
+      "traduccion": "\"¡¿Un Servant enemigo?![lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "32154",
+      "original": "Damn, who? Where!?\"[lr]",
+      "traduccion": "Maldición, ¡¿quién?! ¡¿Dónde?!\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "32155",
+      "original": "The third attack comes. [lr]",
+      "traduccion": "Llega el tercer ataque. [lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "32156",
+      "original": "Saber fends it off again.[lr]",
+      "traduccion": "Saber lo rechaza de nuevo.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "32157",
+      "original": "...This is bad. They're clearly getting stronger.[lr]",
+      "traduccion": "...Esto va mal. Es evidente que los ataques son cada vez más fuertes.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "32158",
+      "original": "Saber can still block them, but I don't know how long she can hold out if these strikes keep increasing in number and ferocity.",
+      "traduccion": "Saber todavía puede bloquearlos, pero no sé cuánto aguantará si siguen aumentando en número y ferocidad."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "32159",
+      "original": "If Saber were alone, she might be able to protect herself long enough to advance on and defeat the attacker.[lr]",
+      "traduccion": "Si Saber estuviera sola, quizá podría defenderse lo suficiente para avanzar y derrotar a quien la ataca.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "32160",
+      "original": "But I'm the one being targeted right now.[lr]",
+      "traduccion": "Pero ahora mismo el blanco soy yo.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "32161",
+      "original": "The instant Saber leaves my side, those projectiles will hit me.[lr]",
+      "traduccion": "En cuanto Saber se aparte de mi lado, esos proyectiles me alcanzarán.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "32162",
+      "original": "She can't advance as long as she has me to worry about.[lr]",
+      "traduccion": "No puede avanzar mientras tenga que preocuparse por mí.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "32163",
+      "original": "No...[lr]",
+      "traduccion": "No...[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "32164",
+      "original": "In the worst case, we might not even be able to retreat to Miyama, and she might get hit by the bolts of light and go down because of me...[fg textoff=0 opacity=0 left=0 index=5000 top=0 time=100 storage=red2]",
+      "traduccion": "En el peor de los casos, ni siquiera podremos retirarnos a Miyama. Por mi culpa, esos proyectiles de luz podrían alcanzar y derribar a Saber...[fg textoff=0 opacity=0 left=0 index=5000 top=0 time=100 storage=red2]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "32165",
+      "original": "\"Shirou, I will block the enemy attacks! Please stay where you are!\"[lr]",
+      "traduccion": "\"¡Shirou, yo bloquearé los ataques enemigos! ¡Por favor, quédate donde estás!\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "32166",
+      "original": "A fourth attack.[lr]",
+      "traduccion": "Un cuarto ataque.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "32167",
+      "original": "I can hear the worry in Saber's voice.[lr]",
+      "traduccion": "Oigo la preocupación en la voz de Saber.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "32168",
+      "original": "The enemy attacks are focused on me; they know that I'm the weak link. Saber has to force herself on the defensive to cover me.[wm canskip=0]",
+      "traduccion": "Los ataques van dirigidos a mí. Saben que soy el eslabón débil. Saber tiene que ponerse a la defensiva para cubrirme.[wm canskip=0]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "32169",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "32170",
+      "original": "...At this rate, Saber will lose.[lr]",
+      "traduccion": "...A este paso, Saber perderá.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "32171",
+      "original": "It's clear what I have to do.[lr]",
+      "traduccion": "Está claro lo que debo hacer.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "32172",
+      "original": "Basically, I need to protect myself.[clfg textoff=0 pos=all time=100]",
+      "traduccion": "En pocas palabras, tengo que protegerme solo.[clfg textoff=0 pos=all time=100]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "32173",
+      "original": "I concentrate my nerves.[lr]",
+      "traduccion": "Concentro mis sentidos.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "32174",
+      "original": "I can see the bolts of light, which means I can defend myself against them.[lr]",
+      "traduccion": "Puedo ver los proyectiles de luz. Eso significa que puedo defenderme de ellos.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "32175",
+      "original": "In the past, I wouldn't have known what to do.[lr]",
+      "traduccion": "Antes no habría sabido qué hacer.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "32176",
+      "original": "But the Shirou Emiya who survived the Holy Grail War has the experience and skill to make it possible.",
+      "traduccion": "Pero el Shirou Emiya que sobrevivió a la Holy Grail War tiene la experiencia y la habilidad para lograrlo."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "32177",
+      "original": "The fifth and final attack comes.[lr]",
+      "traduccion": "Llega el quinto y último ataque.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "32178",
+      "original": "\"Nngh...!!!\"[lr]",
+      "traduccion": "\"¡Nngh...!\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "32179",
+      "original": "Saber is knocked severely off balance.[wdash canskip=0][lr]",
+      "traduccion": "El impacto hace que Saber pierda el equilibrio por completo.[wdash canskip=0][lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "32180",
+      "original": "...There's no doubt about it.[lr]",
+      "traduccion": "...No hay duda.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "32181",
+      "original": "These long-range attacks are from a Noble Phantasm.",
+      "traduccion": "Estos ataques a distancia provienen de un Noble Phantasm."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "sha256_origen": "6d639570241d94aa302daf1b487e27d4d8a4901d6c1fc5a887f95987b13d754b",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2lprnbvgvfdhg3128jn8588js2.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45665",
+      "original": "\"I did it... I won... I actually beat Tokiomi...! I don't have to have a stable job to be happy![wait canskip=false time=100][hffacechg2 chara=雁夜 face=吐血 pos=winner time=300 textclear=0][hfchance layer=2] Guogh! (Cough! Hack! Cough!)\"",
+      "traduccion": "\"Lo logré... Gané... ¡De verdad vencí a Tokiomi...! ¡No necesito tener un trabajo estable para ser feliz![wait canskip=false time=100][hffacechg2 chara=雁夜 face=吐血 pos=winner time=300 textclear=0][hfchance layer=2] ¡Guaaj! (Tose, carraspea y vuelve a toser).\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45666",
+      "original": "\"You're a poor learner. The stimulation shortens your life, Kariya. You should harden your heart, let me knock you out with a gut punch, and... Sakura?\"",
+      "traduccion": "\"Te cuesta aprender. Tanta agitación te acorta la vida, Kariya. Deberías endurecer el corazón, dejar que te noquee de un golpe al estómago y... ¿Sakura?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "45667",
+      "original": "\"Just let him be...for now. Uncle looks really happy.\"",
+      "traduccion": "\"Déjalo en paz... por ahora. El tío se ve muy feliz.\""
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "sha256_origen": "6d125de3dc871ffb5fb7e1a06f207776b5c7c76f52aaaafcb7e458bd48b5429d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0t30elgo81ssm8dhe4d5ls5kro.epk",
+  "entradas": [
+    {
+      "linea": 377,
+      "columna": "text",
+      "id": "36160",
+      "original": "\"...Very well. We got off topic, but let's proceed to my second topic.[lr]",
+      "traduccion": "\"...Muy bien. Nos desviamos del tema, pero pasemos al segundo asunto.[lr]"
+    },
+    {
+      "linea": 378,
+      "columna": "text",
+      "id": "36161",
+      "original": "This is the main topic.\"",
+      "traduccion": "Es el principal.\""
+    },
+    {
+      "linea": 379,
+      "columna": "text",
+      "id": "36162",
+      "original": "The Emiya household collectively gulps again.[lr]",
+      "traduccion": "Todos en la casa Emiya vuelven a tragar saliva.[lr]"
+    },
+    {
+      "linea": 380,
+      "columna": "text",
+      "id": "36163",
+      "original": "Bazett adjusts her necktie, as if about to make a public statement.",
+      "traduccion": "Bazett se acomoda la corbata como si estuviera a punto de hacer una declaración pública."
+    },
+    {
+      "linea": 381,
+      "columna": "text",
+      "id": "36164",
+      "original": "\"Out of food, clothing, and shelter, I am lacking in shelter.[lr]",
+      "traduccion": "\"De las tres cosas, comida, ropa y techo, me falta el techo.[lr]"
+    },
+    {
+      "linea": 382,
+      "columna": "text",
+      "id": "36165",
+      "original": "To be honest, I have no place to live. I was hoping to rent a room here.\"",
+      "traduccion": "La verdad, no tengo dónde vivir. Esperaba poder alquilar una habitación aquí.\""
+    },
+    {
+      "linea": 383,
+      "columna": "text",
+      "id": "36166",
+      "original": "\"What...\"[wm canskip=0]",
+      "traduccion": "\"Qué...\"[wm canskip=0]"
+    },
+    {
+      "linea": 384,
+      "columna": "text",
+      "id": "36167",
+      "original": "\"The...\"",
+      "traduccion": "\"De...\""
+    },
+    {
+      "linea": 385,
+      "columna": "text",
+      "id": "36168",
+      "original": "\"Heck...\"",
+      "traduccion": "\"Mones...\""
+    },
+    {
+      "linea": 386,
+      "columna": "text",
+      "id": "36169",
+      "original": "\"Are you talking about[quake vmax=10 hmax=0]!?!?!?\"",
+      "traduccion": "\"¡¿Estás diciendo[quake vmax=10 hmax=0] eso en serio?!\""
+    },
+    {
+      "linea": 387,
+      "columna": "text",
+      "id": "36170",
+      "original": "\"...I don't think I said anything to warrant such an outburst.[lr]",
+      "traduccion": "\"...No creo haber dicho nada que merezca semejante reacción.[lr]"
+    },
+    {
+      "linea": 388,
+      "columna": "text",
+      "id": "36171",
+      "original": "I heard that this is a refuge for Masters.\"",
+      "traduccion": "Oí que este es un refugio para Masters.\""
+    },
+    {
+      "linea": 389,
+      "columna": "text",
+      "id": "36172",
+      "original": "\"I-it isn't possible! We do have plenty of rooms, but they're all for men!\"",
+      "traduccion": "\"¡N-no se puede! Nos sobran habitaciones, ¡pero todas son para hombres!\""
+    },
+    {
+      "linea": 390,
+      "columna": "text",
+      "id": "36173",
+      "original": "\"...I agree. I shouldn't make claims about someone else's house, but there are already too many mages here. As Fuyuki's administrator, I can't allow that much martial strength to concentrate in one place.\"",
+      "traduccion": "\"...Estoy de acuerdo. No debería decidir sobre la casa ajena, pero aquí ya hay demasiados magos. Como administradora de Fuyuki, no puedo permitir que se concentre tanta fuerza de combate en un solo lugar.\""
+    },
+    {
+      "linea": 391,
+      "columna": "text",
+      "id": "36174",
+      "original": "\"Oh? Then either of you could go home.\"",
+      "traduccion": "\"¿Ah, sí? Entonces cualquiera de las dos podría volver a su casa.\""
+    },
+    {
+      "linea": 392,
+      "columna": "text",
+      "id": "36175",
+      "original": "\"N-never mind me and Sakura![lr]",
+      "traduccion": "\"¡N-no metas a Sakura ni a mí en esto![lr]"
+    },
+    {
+      "linea": 393,
+      "columna": "text",
+      "id": "36176",
+      "original": "We do go home every couple of days, and we pay rent and food expenses!\"",
+      "traduccion": "Volvemos a casa cada dos días, ¡y pagamos el alojamiento y la comida!\""
+    },
+    {
+      "linea": 394,
+      "columna": "text",
+      "id": "36177",
+      "original": "\"I can pay for lodging.[lr]",
+      "traduccion": "\"Puedo pagar por la habitación.[lr]"
+    },
+    {
+      "linea": 395,
+      "columna": "text",
+      "id": "36178",
+      "original": "...How about 30,000 yen per night?\"",
+      "traduccion": "...¿Qué tal 30.000 yenes por noche?\""
+    },
+    {
+      "linea": 396,
+      "columna": "text",
+      "id": "36179",
+      "original": "\"Argh, [wvl canskip=0 time=400]so that's how it's going to be... Oh no, it's too tempting... Now I want to let her move into my place... [cacheimage storage=凛私服06e(遠)][wvl canskip=0 time=600][chgfg time=300 storage=凛私服06e(遠)]Wait, Saber, why have you been quiet this whole time?\"",
+      "traduccion": "\"Uf, [wvl canskip=0 time=400]así es como vamos a jugar... Ay, no, es demasiado tentador... Ahora quiero que se mude a mi casa... [cacheimage storage=凛私服06e(遠)][wvl canskip=0 time=600][chgfg time=300 storage=凛私服06e(遠)]Espera, Saber, ¿por qué no has dicho nada?\""
+    },
+    {
+      "linea": 397,
+      "columna": "text",
+      "id": "36180",
+      "original": "\"You should speak up, tell her how much you're against this.\"",
+      "traduccion": "\"Di algo. Dile lo mucho que te opones.\""
+    },
+    {
+      "linea": 398,
+      "columna": "text",
+      "id": "36181",
+      "original": "\"...Haah. I do not particularly mind.[lr]",
+      "traduccion": "\"...Ah. A mí no me molesta en particular.[lr]"
+    },
+    {
+      "linea": 399,
+      "columna": "text",
+      "id": "36182",
+      "original": "We have vacant rooms, and I think we could let her live here if Shirou is amenable to it.\"",
+      "traduccion": "Hay habitaciones libres y, si a Shirou le parece bien, creo que podríamos dejarla vivir aquí.\""
+    },
+    {
+      "linea": 400,
+      "columna": "text",
+      "id": "36183",
+      "original": "\"...Um, Saber?[lr]",
+      "traduccion": "\"...Eh, ¿Saber?[lr]"
+    },
+    {
+      "linea": 401,
+      "columna": "text",
+      "id": "36184",
+      "original": "If she lives here, you know her job is going to be...\"",
+      "traduccion": "Si vive aquí, ya sabes de qué podría trabajar...\""
+    },
+    {
+      "linea": 402,
+      "columna": "text",
+      "id": "36185",
+      "original": "\"...I see. I am suited to being Shirou's bodyguard. I won't let you down in a fight.\"",
+      "traduccion": "\"...Ya veo. Yo soy la persona indicada para proteger a Shirou. No te fallaré en combate.\""
+    },
+    {
+      "linea": 403,
+      "columna": "text",
+      "id": "36186",
+      "original": "\"I am against this, Shirou![wvl][lquake vmax=5 hmax=5 storage=saberガビーン] There is no room for her under our roof!\"",
+      "traduccion": "\"¡Me opongo, Shirou![wvl][lquake vmax=5 hmax=5 storage=saberガビーン] ¡No hay sitio para ella bajo nuestro techo!\""
+    },
+    {
+      "linea": 404,
+      "columna": "text",
+      "id": "36187",
+      "original": "Saber adds her objection to the storm of protests,[lr]",
+      "traduccion": "Saber suma su objeción a la tormenta de protestas,[lr]"
+    },
+    {
+      "linea": 405,
+      "columna": "text",
+      "id": "36188",
+      "original": "drowning out Bazett's proposal.",
+      "traduccion": "y la propuesta de Bazett queda ahogada entre las voces."
+    },
+    {
+      "linea": 406,
+      "columna": "text",
+      "id": "36189",
+      "original": "\"...I understand your opinions now.[lr]",
+      "traduccion": "\"...Ya entiendo qué opinan.[lr]"
+    },
+    {
+      "linea": 407,
+      "columna": "text",
+      "id": "36190",
+      "original": "But Shirou is the head of this household. The decision is his to make. [cacheimage storage=バゼットイヤリング02a(中)][wvl canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング02a(中)]You know that as well as I do, Saber.\"",
+      "traduccion": "Pero Shirou está a cargo de esta casa. A él le corresponde decidir. [cacheimage storage=バゼットイヤリング02a(中)][wvl canskip=0 time=400][chgfg time=300 storage=バゼットイヤリング02a(中)]Lo sabes tan bien como yo, Saber.\""
+    },
+    {
+      "linea": 408,
+      "columna": "text",
+      "id": "36191",
+      "original": "\"I'm well aware that Shirou isn't part of any faction.[wm canskip=0]",
+      "traduccion": "\"Sé muy bien que Shirou no pertenece a ninguna facción.[wm canskip=0]"
+    },
+    {
+      "linea": 409,
+      "columna": "text",
+      "id": "36192",
+      "original": "If anything, I'd say that he's the lord of this estate, to put it in your terms.\"[wm canskip=0]",
+      "traduccion": "En todo caso, en sus términos, diría que es el señor de esta propiedad.\"[wm canskip=0]"
+    },
+    {
+      "linea": 410,
+      "columna": "text",
+      "id": "36193",
+      "original": "[large]\"Well said. That's correct, mage.\"[rf]",
+      "traduccion": "[large]\"Bien dicho. Así es, maga.\"[rf]"
+    },
+    {
+      "linea": 412,
+      "columna": "text",
+      "id": "36195",
+      "original": "\"Oh, what a thing to say.[lr]",
+      "traduccion": "\"Vaya, qué cosas dices.[lr]"
+    },
+    {
+      "linea": 413,
+      "columna": "text",
+      "id": "36196",
+      "original": "If Saber, the only one who can beat Bazett in strength, admits defeat, then none of the others stand a chance.\"",
+      "traduccion": "Si Saber, la única que supera a Bazett en fuerza, admite la derrota, ninguna de las demás tiene la menor posibilidad.\""
+    },
+    {
+      "linea": 414,
+      "columna": "text",
+      "id": "36197",
+      "original": "Caren adopts a posture of sorrowful prayer.[lr]",
+      "traduccion": "Caren adopta una postura de oración afligida,[lr]"
+    },
+    {
+      "linea": 415,
+      "columna": "text",
+      "id": "36198",
+      "original": "But she is chuckling gleefully.",
+      "traduccion": "pero se ríe por lo bajo, encantada."
+    },
+    {
+      "linea": 416,
+      "columna": "text",
+      "id": "36199",
+      "original": "\"No... S-Senpai, what are you going to do...?\"",
+      "traduccion": "\"No... S-Senpai, ¿qué vas a hacer...?\""
+    },
+    {
+      "linea": 418,
+      "columna": "text",
+      "id": "36201",
+      "original": "...It's a difficult question.[lr]",
+      "traduccion": "...Es una pregunta difícil.[lr]"
+    },
+    {
+      "linea": 419,
+      "columna": "text",
+      "id": "36202",
+      "original": "I should refuse for Fuji-nee's sake, and having this many people in one house would make the neighbors think something is going on.",
+      "traduccion": "Por Fuji-nee debería negarme. Además, con tanta gente viviendo en una sola casa, los vecinos van a sospechar que pasa algo."
+    },
+    {
+      "linea": 420,
+      "columna": "text",
+      "id": "36203",
+      "original": "But...",
+      "traduccion": "Pero..."
+    },
+    {
+      "linea": 421,
+      "columna": "text",
+      "id": "36204",
+      "original": "\"Oh. Are you going to abandon someone in her time of need?\"",
+      "traduccion": "\"Vaya. ¿Vas a abandonar a alguien justo cuando necesita ayuda?\""
+    },
+    {
+      "linea": 422,
+      "columna": "text",
+      "id": "36205",
+      "original": "\"Ergh.\"",
+      "traduccion": "\"Uf.\""
+    },
+    {
+      "linea": 423,
+      "columna": "text",
+      "id": "36206",
+      "original": "...She's right.[lr]",
+      "traduccion": "...Tiene razón.[lr]"
+    },
+    {
+      "linea": 424,
+      "columna": "text",
+      "id": "36207",
+      "original": "It's true that Bazett is homeless, unfamiliar with the area, and doesn't have the backing of the Mage's Association anymore...",
+      "traduccion": "La verdad es que Bazett no tiene casa, no conoce la zona y ya no cuenta con el respaldo de la Mage's Association..."
+    },
+    {
+      "linea": 425,
+      "columna": "text",
+      "id": "36208",
+      "original": "\"Time out. Give us about ten minutes to decide.[lr]",
+      "traduccion": "\"Pausa. Dennos unos diez minutos para decidir.[lr]"
+    },
+    {
+      "linea": 426,
+      "columna": "text",
+      "id": "36209",
+      "original": "Sakura, Saber, come with me.\"",
+      "traduccion": "Sakura, Saber, vengan conmigo.\""
+    },
+    {
+      "linea": 427,
+      "columna": "text",
+      "id": "36210",
+      "original": "\"Emiya, whatever you do, do NOT make a decision until we come back.\"",
+      "traduccion": "\"Emiya, hagas lo que hagas, NO decidas nada hasta que volvamos.\""
+    },
+    {
+      "linea": 428,
+      "columna": "text",
+      "id": "36211",
+      "original": "\"Wha... Hey, Tohsaka!?\"",
+      "traduccion": "\"Qué... ¡¿Tohsaka?!\""
+    },
+    {
+      "linea": 429,
+      "columna": "text",
+      "id": "36212",
+      "original": "\"Hang in there, Emiya![lr]",
+      "traduccion": "\"¡Resiste, Emiya![lr]"
+    },
+    {
+      "linea": 430,
+      "columna": "text",
+      "id": "36213",
+      "original": "Ten minutes! We'll only be ten minutes!\"",
+      "traduccion": "¡Diez minutos! ¡Solo tardaremos diez minutos!\""
+    },
+    {
+      "linea": 431,
+      "columna": "text",
+      "id": "36214",
+      "original": "The trio run off toward the dojo.",
+      "traduccion": "Las tres salen corriendo hacia el dojo."
+    },
+    {
+      "linea": 432,
+      "columna": "text",
+      "id": "36215",
+      "original": "[small]\"...Hey...\"[rf]",
+      "traduccion": "[small]\"...Oigan...\"[rf]"
+    },
+    {
+      "linea": 433,
+      "columna": "text",
+      "id": "36216",
+      "original": "\"...They must be holding a strategy meeting.[lr]",
+      "traduccion": "\"...Deben de estar trazando una estrategia.[lr]"
+    },
+    {
+      "linea": 434,
+      "columna": "text",
+      "id": "36217",
+      "original": "I thought they would give no quarter, but my guess was off.\"",
+      "traduccion": "Creí que se negarían de plano, pero me equivoqué.\""
+    },
+    {
+      "linea": 435,
+      "columna": "text",
+      "id": "36218",
+      "original": "\"...It seems so, but I wonder what caused the change of heart.[lr]",
+      "traduccion": "\"...Eso parece, aunque me pregunto qué les hizo cambiar de idea.[lr]"
+    },
+    {
+      "linea": 436,
+      "columna": "text",
+      "id": "36219",
+      "original": "I never thought you'd be on my side, Caren.\"",
+      "traduccion": "Jamás pensé que estarías de mi lado, Caren.\""
+    },
+    {
+      "linea": 437,
+      "columna": "text",
+      "id": "36220",
+      "original": "\"I always help the weak.\"",
+      "traduccion": "\"Siempre ayudo a los débiles.\""
+    },
+    {
+      "linea": 438,
+      "columna": "text",
+      "id": "36221",
+      "original": "\"Liar. [font italic=true]I'm[font italic=false] obviously the weak one here.[lr]",
+      "traduccion": "\"Mentirosa. [font italic=true]Yo[font italic=false] soy el más débil aquí. Es evidente.[lr]"
+    },
+    {
+      "linea": 439,
+      "columna": "text",
+      "id": "36222",
+      "original": "No matter how you look at it, you're all ganging up on me.\"",
+      "traduccion": "Por donde lo mires, todos se han puesto en mi contra.\""
+    },
+    {
+      "linea": 440,
+      "columna": "text",
+      "id": "36223",
+      "original": "I space out, sitting cross-legged.[lr]",
+      "traduccion": "Me quedo absorto, sentado con las piernas cruzadas.[lr]"
+    },
+    {
+      "linea": 441,
+      "columna": "text",
+      "id": "36224",
+      "original": "Even I want to make a snide remark or two after getting pushed around this much.",
+      "traduccion": "Después de que me arrastraran de un lado para otro, hasta a mí me dan ganas de soltar algún comentario mordaz."
+    }
+  ]
+}

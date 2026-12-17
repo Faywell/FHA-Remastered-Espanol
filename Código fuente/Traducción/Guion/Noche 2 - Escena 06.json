@@ -1,0 +1,56 @@
+{
+  "sha256_origen": "19d1f39366d5d251cb37f8be3136fe77a34acc744e84b1aa00d82702640142a0",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2ti3kf2bpmscb2u1qli6sfpiej.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "31941",
+      "original": "Let's go back.[lr]",
+      "traduccion": "Regresemos.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "31942",
+      "original": "There will be other nights. We can come back tomorrow.",
+      "traduccion": "Habrá otras noches. Podemos volver mañana."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "31943",
+      "original": "\"Let's leave it here for tonight. I'll come get you when I plan to go patrol again. Thanks, Saber.\"[lr]",
+      "traduccion": "\"Dejémoslo aquí por hoy. Te buscaré cuando quiera salir a patrullar otra vez. Gracias, Saber.\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "31944",
+      "original": "\"All right. I'm happy to help.\"",
+      "traduccion": "\"De acuerdo. Me alegra poder ayudar.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "31945",
+      "original": "We go home together.[lr]",
+      "traduccion": "Volvemos juntos a casa.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "31946",
+      "original": "There's still plenty of time until tomorrow.",
+      "traduccion": "Todavía falta mucho para mañana."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "931943",
+      "original": "\"Let's leave it here for tonight. I'll come get you when I plan to go patrol again. Thanks, Saber.\"[r]",
+      "traduccion": "\"Dejémoslo aquí por hoy. Te buscaré cuando quiera salir a patrullar otra vez. Gracias, Saber.\"[r]"
+    }
+  ]
+}

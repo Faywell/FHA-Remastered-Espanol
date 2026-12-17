@@ -1,0 +1,504 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 6065,
+      "columna": "string",
+      "id": "325620",
+      "original": "あいよ、あがっとく？",
+      "traduccion": "Muy bien, ¿cerramos la mano?"
+    },
+    {
+      "linea": 6066,
+      "columna": "string",
+      "id": "325621",
+      "original": "ついてるじゃん、マスター！",
+      "traduccion": "¡Tienes suerte, Master!"
+    },
+    {
+      "linea": 6067,
+      "columna": "string",
+      "id": "325622",
+      "original": "こ、これで一役ですよね、アヴェンジャー？",
+      "traduccion": "C-con esto ya tenemos una combinación, ¿verdad, Avenger?"
+    },
+    {
+      "linea": 6068,
+      "columna": "string",
+      "id": "325623",
+      "original": "うん。まあ、普通わかるよね",
+      "traduccion": "Sí. Bueno, era bastante evidente."
+    },
+    {
+      "linea": 6069,
+      "columna": "string",
+      "id": "325624",
+      "original": "多いのは一まとめ……あ",
+      "traduccion": "Las que sobran, todas juntas... Ah."
+    },
+    {
+      "linea": 6070,
+      "columna": "string",
+      "id": "325625",
+      "original": "はいそこ、フダ折らないようにね",
+      "traduccion": "Eh, tú, con cuidado. No dobles las cartas."
+    },
+    {
+      "linea": 6071,
+      "columna": "string",
+      "id": "325626",
+      "original": "いい調子です",
+      "traduccion": "Vamos bien."
+    },
+    {
+      "linea": 6072,
+      "columna": "string",
+      "id": "325627",
+      "original": "いただいておきましょう",
+      "traduccion": "Mejor tomémosla."
+    },
+    {
+      "linea": 6073,
+      "columna": "string",
+      "id": "325628",
+      "original": "ま、こんなもんか",
+      "traduccion": "Bueno, con eso basta."
+    },
+    {
+      "linea": 6074,
+      "columna": "string",
+      "id": "325629",
+      "original": "しっかし、何してんのかねぇオレは",
+      "traduccion": "Pero, en serio, ¿qué estoy haciendo?"
+    },
+    {
+      "linea": 6075,
+      "columna": "string",
+      "id": "325630",
+      "original": "楽しいですね、アヴェンジャー",
+      "traduccion": "Esto es divertido, Avenger."
+    },
+    {
+      "linea": 6076,
+      "columna": "string",
+      "id": "325631",
+      "original": "取れません……でした",
+      "traduccion": "No pude... tomarla."
+    },
+    {
+      "linea": 6077,
+      "columna": "string",
+      "id": "325632",
+      "original": "くっ……イライラする……",
+      "traduccion": "Tsk... Qué frustración..."
+    },
+    {
+      "linea": 6078,
+      "columna": "string",
+      "id": "325633",
+      "original": "マスター、引き弱ぇなあ",
+      "traduccion": "Master, qué mala suerte tienes al robar."
+    },
+    {
+      "linea": 6079,
+      "columna": "string",
+      "id": "325634",
+      "original": "次だ次、あんま気にすんな！",
+      "traduccion": "¡La próxima, la próxima! ¡No le des tanta importancia!"
+    },
+    {
+      "linea": 6080,
+      "columna": "string",
+      "id": "325635",
+      "original": "……不正は……していないな？",
+      "traduccion": "...No habrás... hecho trampa, ¿verdad?"
+    },
+    {
+      "linea": 6081,
+      "columna": "string",
+      "id": "325636",
+      "original": "いや、ショボいねお互い！",
+      "traduccion": "¡Qué flojos somos los dos!"
+    },
+    {
+      "linea": 6082,
+      "columna": "string",
+      "id": "325637",
+      "original": "不幸中の幸いでした",
+      "traduccion": "Dentro de lo malo, tuvimos suerte."
+    },
+    {
+      "linea": 6083,
+      "columna": "string",
+      "id": "325638",
+      "original": "……仕掛け時を見誤るとは……",
+      "traduccion": "...Me equivoqué de momento para atacar..."
+    },
+    {
+      "linea": 6084,
+      "columna": "string",
+      "id": "325639",
+      "original": "なに、自滅？　笑えねえなそりゃ",
+      "traduccion": "¿Cómo? ¿Te hundiste tú sola? Eso no tiene gracia."
+    },
+    {
+      "linea": 6085,
+      "columna": "string",
+      "id": "325640",
+      "original": "……（もう死にたい……）",
+      "traduccion": "...(Ya me quiero morir...)"
+    },
+    {
+      "linea": 6086,
+      "columna": "string",
+      "id": "325641",
+      "original": "一撃で決めようとするクセ、直そうね",
+      "traduccion": "Deberías quitarte la costumbre de querer decidir todo de un golpe."
+    },
+    {
+      "linea": 6087,
+      "columna": "string",
+      "id": "325642",
+      "original": "よしっ！",
+      "traduccion": "¡Bien!"
+    },
+    {
+      "linea": 6088,
+      "columna": "string",
+      "id": "325643",
+      "original": "見直しましたか、アヴェンジャー？",
+      "traduccion": "¿Cambió tu opinión de mí, Avenger?"
+    },
+    {
+      "linea": 6089,
+      "columna": "string",
+      "id": "325644",
+      "original": "おう、かっこいいじゃんマスター！",
+      "traduccion": "¡Sí, qué genial, Master!"
+    },
+    {
+      "linea": 6091,
+      "columna": "string",
+      "id": "325646",
+      "original": "……と、仕方ありませんね",
+      "traduccion": "...Bueno, no hay remedio."
+    },
+    {
+      "linea": 6092,
+      "columna": "string",
+      "id": "325647",
+      "original": "そろそろ決着をつけましょう",
+      "traduccion": "Ya es hora de resolverlo."
+    },
+    {
+      "linea": 6093,
+      "columna": "string",
+      "id": "325648",
+      "original": "―――仕留める",
+      "traduccion": "...Voy a rematarte."
+    },
+    {
+      "linea": 6094,
+      "columna": "string",
+      "id": "325649",
+      "original": "注意しろよ？",
+      "traduccion": "Ten cuidado, ¿sí?"
+    },
+    {
+      "linea": 6095,
+      "columna": "string",
+      "id": "325650",
+      "original": "でかいのいただき～♪",
+      "traduccion": "¡Me llevo la grande~♪"
+    },
+    {
+      "linea": 6096,
+      "columna": "string",
+      "id": "325651",
+      "original": "あ……",
+      "traduccion": "Ah..."
+    },
+    {
+      "linea": 6097,
+      "columna": "string",
+      "id": "325652",
+      "original": "また、持っていかれた……",
+      "traduccion": "Otra vez se la llevaron..."
+    },
+    {
+      "linea": 6098,
+      "columna": "string",
+      "id": "325653",
+      "original": "私のだと……思ったのに……",
+      "traduccion": "Y yo que pensaba... que era mía..."
+    },
+    {
+      "linea": 6099,
+      "columna": "string",
+      "id": "325654",
+      "original": "それ、欲しいんですけどね",
+      "traduccion": "Esa es la que quiero."
+    },
+    {
+      "linea": 6100,
+      "columna": "string",
+      "id": "325655",
+      "original": "ま、そんなモンだわな",
+      "traduccion": "Bueno, así son las cosas."
+    },
+    {
+      "linea": 6101,
+      "columna": "string",
+      "id": "325656",
+      "original": "よくもまあ、人の欲しいもんを",
+      "traduccion": "Qué descaro llevarte justo la que quería otro."
+    },
+    {
+      "linea": 6102,
+      "columna": "string",
+      "id": "325657",
+      "original": "いい反応です",
+      "traduccion": "Buenos reflejos."
+    },
+    {
+      "linea": 6103,
+      "columna": "string",
+      "id": "325658",
+      "original": "手が早いね、どうも",
+      "traduccion": "Vaya, qué rápido eres con las manos."
+    },
+    {
+      "linea": 6104,
+      "columna": "string",
+      "id": "325659",
+      "original": "……甘く見ましたか",
+      "traduccion": "...Tal vez lo subestimé."
+    },
+    {
+      "linea": 6105,
+      "columna": "string",
+      "id": "325660",
+      "original": "取られたか……",
+      "traduccion": "Conque se la llevaron..."
+    },
+    {
+      "linea": 6106,
+      "columna": "string",
+      "id": "325661",
+      "original": "……後に響かなければいいが……",
+      "traduccion": "...Espero que no nos pase factura..."
+    },
+    {
+      "linea": 6107,
+      "columna": "string",
+      "id": "325662",
+      "original": "あー、なんか鳥葬思い出してきたー",
+      "traduccion": "Ah, me estoy acordando de los entierros celestes..."
+    },
+    {
+      "linea": 6108,
+      "columna": "string",
+      "id": "325663",
+      "original": "遠慮なくいただきましょう",
+      "traduccion": "Tomémosla sin reparos."
+    },
+    {
+      "linea": 6109,
+      "columna": "string",
+      "id": "325664",
+      "original": "いっただきー♪",
+      "traduccion": "¡Me la lleeevo~♪"
+    },
+    {
+      "linea": 6110,
+      "columna": "string",
+      "id": "325665",
+      "original": "それは見逃せません",
+      "traduccion": "Eso no puedo dejarlo pasar."
+    },
+    {
+      "linea": 6111,
+      "columna": "string",
+      "id": "325666",
+      "original": "へぇ、いいフダ持ってんじゃん、アンタ",
+      "traduccion": "Vaya, vaya, qué buena carta tienes."
+    },
+    {
+      "linea": 6112,
+      "columna": "string",
+      "id": "325667",
+      "original": "ま、アルコールは毒ですし",
+      "traduccion": "Bueno, el alcohol es veneno."
+    },
+    {
+      "linea": 6113,
+      "columna": "string",
+      "id": "325668",
+      "original": "ああ。飲むと手ぇつけられねえしな",
+      "traduccion": "Sí. Cuando bebes no hay quién pueda contigo."
+    },
+    {
+      "linea": 6114,
+      "columna": "string",
+      "id": "325669",
+      "original": "やってくれるねぇ",
+      "traduccion": "Sí que te atreves."
+    },
+    {
+      "linea": 6115,
+      "columna": "string",
+      "id": "325670",
+      "original": "そちらにあったのか……",
+      "traduccion": "Así que estaba de tu lado..."
+    },
+    {
+      "linea": 6116,
+      "columna": "string",
+      "id": "325671",
+      "original": "アヴェンジャー、次もこの調子でいきますよ",
+      "traduccion": "Avenger, mantengamos el ritmo en la próxima."
+    },
+    {
+      "linea": 6117,
+      "columna": "string",
+      "id": "325672",
+      "original": "アンタこそな、マスター",
+      "traduccion": "Lo mismo digo, Master."
+    },
+    {
+      "linea": 6118,
+      "columna": "string",
+      "id": "325673",
+      "original": "では、ネクストラウンドです",
+      "traduccion": "Bien, siguiente ronda."
+    },
+    {
+      "linea": 6119,
+      "columna": "string",
+      "id": "325674",
+      "original": "続けていきますかね",
+      "traduccion": "Sigamos, entonces."
+    },
+    {
+      "linea": 6120,
+      "columna": "string",
+      "id": "325675",
+      "original": "実にいい勝負でした",
+      "traduccion": "Fue una partida excelente."
+    },
+    {
+      "linea": 6121,
+      "columna": "string",
+      "id": "325676",
+      "original": "私には……向いてないのでしょうか……",
+      "traduccion": "Quizá... esto no se me da bien..."
+    },
+    {
+      "linea": 6122,
+      "columna": "string",
+      "id": "325677",
+      "original": "あ、向いてると思ってたんだ",
+      "traduccion": "Ah, ¿creías que sí?"
+    },
+    {
+      "linea": 6123,
+      "columna": "string",
+      "id": "325678",
+      "original": "くっ……！",
+      "traduccion": "¡Tsk...!"
+    },
+    {
+      "linea": 6124,
+      "columna": "string",
+      "id": "325679",
+      "original": "……痛みのない負けってのは、不思議だな",
+      "traduccion": "...Qué raro se siente perder sin que duela."
+    },
+    {
+      "linea": 6125,
+      "columna": "string",
+      "id": "325680",
+      "original": "つ、次こそは……",
+      "traduccion": "L-la próxima vez sí..."
+    },
+    {
+      "linea": 6126,
+      "columna": "string",
+      "id": "325681",
+      "original": "ちっ……！",
+      "traduccion": "¡Tsk...!"
+    },
+    {
+      "linea": 6127,
+      "columna": "string",
+      "id": "325682",
+      "original": "なんて間の悪さだ……！",
+      "traduccion": "¡Qué mal momento...!"
+    },
+    {
+      "linea": 6128,
+      "columna": "string",
+      "id": "325683",
+      "original": "そりゃねえぜ、ゴッド",
+      "traduccion": "Así no se vale, God."
+    },
+    {
+      "linea": 6129,
+      "columna": "string",
+      "id": "325684",
+      "original": "私に宝具とは……！",
+      "traduccion": "¡¿Usas un Noble Phantasm contra mí...?!"
+    },
+    {
+      "linea": 6130,
+      "columna": "string",
+      "id": "325685",
+      "original": "チ、厄介なモン持ってんなテメェ……！",
+      "traduccion": "¡Tsk, tenías guardado algo problemático...!"
+    },
+    {
+      "linea": 6131,
+      "columna": "string",
+      "id": "325686",
+      "original": "踏み込みがまだまだですね",
+      "traduccion": "Te faltó decisión al atacar."
+    },
+    {
+      "linea": 6132,
+      "columna": "string",
+      "id": "325687",
+      "original": "テメェ、危ねぇじゃねえか！",
+      "traduccion": "¡Oye, eso fue peligroso!"
+    },
+    {
+      "linea": 6133,
+      "columna": "string",
+      "id": "325688",
+      "original": "舐められたものですね",
+      "traduccion": "Parece que me subestimaron."
+    },
+    {
+      "linea": 6134,
+      "columna": "string",
+      "id": "325689",
+      "original": "いいじゃんいいじゃん、殺してやるよ！",
+      "traduccion": "¡Bien, bien, te voy a matar!"
+    },
+    {
+      "linea": 6135,
+      "columna": "string",
+      "id": "325690",
+      "original": "ああ、バラバラになろうじゃないか！",
+      "traduccion": "¡Sí, acabemos hechos pedazos!"
+    },
+    {
+      "linea": 6136,
+      "columna": "string",
+      "id": "325691",
+      "original": "―――アンサラー―――",
+      "traduccion": "―――Answerer―――"
+    }
+  ]
+}

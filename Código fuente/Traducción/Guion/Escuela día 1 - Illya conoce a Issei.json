@@ -1,0 +1,469 @@
+{
+  "sha256_origen": "5de3e17f9b5ecf6cdb101b0e27c2d0042e6d44fcd199a2d426a36266a5ead12e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3kvkspdcultmus5d1frsbgvehn.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "10279",
+      "original": "Class ended and it's almost time to leave.[lr]",
+      "traduccion": "Las clases terminaron y ya casi es hora de irse.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "10280",
+      "original": "There's time until work, so I'll ask Issei if there's anything to do.[lr]",
+      "traduccion": "Todavía tengo tiempo antes de ir al trabajo. Le preguntaré a Issei si hay algo que hacer.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "10281",
+      "original": "Usually there's always something or another that he hasn't gotten around to yet.",
+      "traduccion": "Casi siempre tiene alguna cosa pendiente."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "10282",
+      "original": "\"Oh, Shirou!\"[rf][lr]",
+      "traduccion": "\"¡Ah, Shirou!\"[rf][lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "10283",
+      "original": "[font italic=true]...[wait canskip=0 time=800]The hell?[font italic=false][lr]",
+      "traduccion": "[font italic=true]...[wait canskip=0 time=800]¿Qué rayos?[font italic=false][lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "10284",
+      "original": "[font italic=true]I can't help but rub my eyes. Has Illya really snuck in? And not even in the range?[font italic=false]",
+      "traduccion": "[font italic=true]No puedo evitar frotarme los ojos. ¿De verdad se coló Illya? ¿Y ni siquiera estamos en el campo de tiro?[font italic=false]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "10285",
+      "original": "\"I-Illya! What are you doing here?\"[play storage=bgm105.ogg][lr]",
+      "traduccion": "\"¡I-Illya! ¿Qué haces aquí?\"[play storage=bgm105.ogg][lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "10286",
+      "original": "\"I came to hang out with my big brother.\"[lr]",
+      "traduccion": "\"Vine a pasar el rato con mi hermano mayor\".[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "10287",
+      "original": "Illya laughs as she clings onto me.[lr]",
+      "traduccion": "Illya se ríe y se aferra a mí.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "10288",
+      "original": "When I look around, I find everyone's eyes on me like I'm a criminal. I'm being hugged by a small silver-haired girl with scarlet eyes[line len=2]",
+      "traduccion": "Al mirar alrededor, me parece que todos me miran como a un delincuente. Tengo a una niña de cabello plateado y ojos escarlata abrazándome[line len=2]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "10289",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "10290",
+      "original": "No one has realized.[lr]",
+      "traduccion": "Nadie se ha dado cuenta.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "10291",
+      "original": "The underclassmen won't even look at me despite my panic, nor at Illya, standing a little below chest-height before me.",
+      "traduccion": "Los alumnos de los cursos inferiores no miran ni hacia mí, por mucho que me asuste, ni a Illya, que no me llega al pecho."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "10292",
+      "original": "\"...What's going on?\"[lr]",
+      "traduccion": "\"...¿Qué está pasando?\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "10293",
+      "original": "\"It's easy, I'm just diverting the passing students' field of vision. When you occupy their field of vision and show them something else entirely, a contradiction will occur like this[line len=2]\"[lr]",
+      "traduccion": "\"Es fácil. Solo desvío el campo visual de los estudiantes que pasan. Cuando ocupas su campo visual y les muestras otra cosa por completo, se produce una contradicción como esta[line len=2]\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "10294",
+      "original": "Illya turns her face and eyes away and shows me.",
+      "traduccion": "Illya gira la cara y aparta la mirada para mostrármelo."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "10295",
+      "original": "\"You shift their line of sight away and around. You can do this easily even when dealing with many targets.\"[lr]",
+      "traduccion": "\"Desvías su mirada y haces que se mueva a otro sitio. Es fácil aunque tengas muchos objetivos\".[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "10296",
+      "original": "\"They can't help but look somewhere else, so nobody notices...\"[lr]",
+      "traduccion": "\"No pueden evitar mirar a otro lado, así que nadie se da cuenta...\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "10297",
+      "original": "I see, it's a magecraft skill. It's just like Illya to do something of the sort.[lr]",
+      "traduccion": "Entiendo, es una técnica de hechicería. Muy propio de Illya hacer algo así.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "10298",
+      "original": "There's no problem if she's hanging out at the kyudo club, but she would need the approval of the faculty or admin in the school building[line len=2]",
+      "traduccion": "Si estuviera en el club de kyudo no habría problema, pero para estar dentro del edificio necesita el permiso de los profesores o de la administración[line len=2]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "10299",
+      "original": "\"What is it, Emiya? You're causing a commotion in front of the door[line len=2]\"[lr]",
+      "traduccion": "\"¿Qué pasa, Emiya? Estás armando alboroto delante de la puerta[line len=2]\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "10300",
+      "original": "[chgfg time=300 storage=イリヤ06d(中) textoff=0 last=イリヤ01f(中)]Issei, the boss of the student council room, makes a sudden appearance.[lr]",
+      "traduccion": "[chgfg time=300 storage=イリヤ06d(中) textoff=0 last=イリヤ01f(中)]Aparece de repente Issei, el que manda en la sala del consejo estudiantil.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "10301",
+      "original": "And instead of me, he's looking straight at Illya.[lr]",
+      "traduccion": "Y, en vez de mirarme a mí, mira directamente a Illya.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "10302",
+      "original": "...Is the spell not working?",
+      "traduccion": "...¿No funciona el hechizo?"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "10303",
+      "original": "\"...Uhh, hey, Issei...\"[lr]",
+      "traduccion": "\"...Eh, hola, Issei...\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "10305",
+      "original": "Just when I thought Illya's magecraft had activated, and Issei was deceived by an illusion[line len=2][lr]",
+      "traduccion": "Justo cuando pensé que la hechicería de Illya se había activado y que una ilusión había engañado a Issei[line len=2][lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "10306",
+      "original": "Illya bows gracefully.",
+      "traduccion": "Illya hace una reverencia elegante."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "10307",
+      "original": "\"I'm sorry for making a scene.[lr]",
+      "traduccion": "\"Disculpe el alboroto.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "10308",
+      "original": "I am Illyasviel. Please forgive me for any inconvenience caused by my sudden visit.\"[lr]",
+      "traduccion": "Soy Illyasviel. Le ruego que me perdone por cualquier inconveniente que haya causado mi visita repentina\".[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "10309",
+      "original": "\"...My, what a polite greeting. I am Issei Ryudou, and I have the honor of being this school's student council president.\"",
+      "traduccion": "\"...Vaya, qué saludo tan cortés. Soy Issei Ryudou y tengo el honor de presidir el consejo estudiantil de esta escuela\"."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "10310",
+      "original": "\"Yes, I have heard from Shirou.[lr]",
+      "traduccion": "\"Sí, Shirou me ha hablado de usted.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "10311",
+      "original": "[chgfg storage=イリヤ10a(中) pos=r time=300 textoff=0 last=イリヤ06e(中)]Right? Big Brother?\"[lr]",
+      "traduccion": "[chgfg storage=イリヤ10a(中) pos=r time=300 textoff=0 last=イリヤ06e(中)]¿Verdad, hermano mayor?\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "10312",
+      "original": "In a blink of an eye, she goes from making a polite introduction to reversing her tone straight to the usual, impish Illya.[lr]",
+      "traduccion": "En un abrir y cerrar de ojos pasa de presentarse con toda cortesía a volver al tono travieso de siempre.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "10313",
+      "original": "And then she even throws her arms around my waist!",
+      "traduccion": "¡Y hasta me rodea la cintura con los brazos!"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "10314",
+      "original": "The suspicion doubled at once.[lr]",
+      "traduccion": "Las sospechas se duplican de golpe.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "10315",
+      "original": "While Illya clings to me, I feel a cold sweat start to form.[lr]",
+      "traduccion": "Mientras Illya sigue aferrada a mí, empiezo a sudar frío.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "10317",
+      "original": "\"Issei, um, it's a long story, see, uh...\"[lr]",
+      "traduccion": "\"Issei, eh, es una larga historia, verás...\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "10318",
+      "original": "\"That's right, Issei. Shirou is my big brother, okay?\"",
+      "traduccion": "\"Así es, Issei. Shirou es mi hermano mayor. ¿Está claro?\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "10319",
+      "original": "[chgfg time=300 storage=イリヤ06e(近) textoff=0]Issei's cold stare is in direct contrast to Illya's warmth.[lr]",
+      "traduccion": "[chgfg time=300 storage=イリヤ06e(近) textoff=0]La mirada fría de Issei contrasta con la calidez de Illya.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "10320",
+      "original": "And I'm caught in the middle, at danger of collapse from the extreme temperatures to either side...",
+      "traduccion": "Y yo estoy atrapado en el medio, a punto de venirme abajo por el contraste extremo..."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "10321",
+      "original": "\"Big brother, huh, Emiya?\"[lr]",
+      "traduccion": "\"¿Hermano mayor, eh, Emiya?\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "10322",
+      "original": "\"...Yeah, that's...\"[lr]",
+      "traduccion": "\"...Sí, es que...\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "10323",
+      "original": "\"...Emiya, come here real quick.\"[cacheimage storage=イリヤ07a(近)][wvs][chgfg time=300 storage=イリヤ07a(近) textoff=0][lr]",
+      "traduccion": "\"...Emiya, ven un momento\".[cacheimage storage=イリヤ07a(近)][wvs][chgfg time=300 storage=イリヤ07a(近) textoff=0][lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "10324",
+      "original": "This time, I'm pulled away from Illya and brought to the corner of the student council room.",
+      "traduccion": "Esta vez me separa de Illya y me lleva a un rincón de la sala del consejo estudiantil."
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "10325",
+      "original": "\"Emiya, this Miss Illyasviel looks a bit too foreign to be your younger sister...\"[lr]",
+      "traduccion": "\"Emiya, esa señorita Illyasviel parece un poco demasiado extranjera para ser tu hermana menor...\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "10326",
+      "original": "\"Well, she's actually the daughter of my old man.[lr]",
+      "traduccion": "\"Bueno, en realidad es hija de mi padre.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "10327",
+      "original": "You remember that I'm adopted, right, Issei?\"[lr]",
+      "traduccion": "Recuerdas que soy adoptado, ¿verdad, Issei?\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "10328",
+      "original": "\"Oh right, sorry.\"[lr]",
+      "traduccion": "\"Ah, es cierto. Perdón\".[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "10329",
+      "original": "He must've thought he'd overstepped into my private life. The Emiya family's relations are definitely more complex than most.",
+      "traduccion": "Seguramente pensó que se había metido en mi vida privada. Los vínculos de la familia Emiya son más complicados que los de la mayoría."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "10330",
+      "original": "\"So she would be your adoptive sister, and therefore you are her big brother.\"[lr]",
+      "traduccion": "\"Así que sería tu hermana adoptiva y, por tanto, tú eres su hermano mayor\".[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "10331",
+      "original": "\"...That's how it is. Unfortunately.\"[lr]",
+      "traduccion": "\"...Así es. Por desgracia\".[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "10332",
+      "original": "\"No, it makes sense. It is hard to imagine you committing a crime. [cacheimage storage=一成02c(近)][wvl][chgfg time=300 storage=一成02c(近) textoff=0]Good, good.\"[lr]",
+      "traduccion": "\"Entiendo. Cuesta imaginarte cometiendo un delito. [cacheimage storage=一成02c(近)][wvl][chgfg time=300 storage=一成02c(近) textoff=0]Bien, bien\".[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "10333",
+      "original": "\"A crime, huh... Well, I can't deny that it's suspicious for Illya to be around calling me 'big brother.'\"",
+      "traduccion": "\"¿Un delito, eh...? Bueno, no puedo negar que suena sospechoso que Illya ande por aquí llamándome ‘hermano mayor’\"."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "10334",
+      "original": "\"However, Emiya, be careful.[lr]",
+      "traduccion": "\"Aun así, Emiya, ten cuidado.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "10335",
+      "original": "I sense something similar to Tohsaka from that sister of yours.\"[lr]",
+      "traduccion": "Percibo en esa hermana tuya algo parecido a Tohsaka\".[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "10336",
+      "original": "...He's oddly sharp.[lr]",
+      "traduccion": "...Es extrañamente perspicaz.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "10337",
+      "original": "It isn't that he can sense spirits, it's like he has an eye for observation that he has developed over many years.",
+      "traduccion": "No es que pueda sentir espíritus. Parece más bien que ha desarrollado un gran ojo para observar a la gente con los años."
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "10338",
+      "original": "\"Tohsaka is enough of a headache for you, yet that sister of yours probably preoccupies you as well.[lr]",
+      "traduccion": "\"Tohsaka ya te da suficientes dolores de cabeza, pero esa hermana tuya de seguro también te quita el sueño.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "10339",
+      "original": "That's not good, Emiya. If you lose sight of the right path, it is like walking in a dark and foggy night; it is easy to fall in the gaps in your delusions, [cacheimage storage=一成01b腕(近)][wvl][chgfg time=300 storage=一成01b腕(近) textoff=0]so maintain the purification of the six roots of perception[line len=2]\"[lr]",
+      "traduccion": "Eso no está bien, Emiya. Perder de vista el buen camino es como andar en una noche oscura y brumosa. Es fácil caer por las grietas de tus ilusiones, [cacheimage storage=一成01b腕(近)][wvl][chgfg time=300 storage=一成01b腕(近) textoff=0]así que mantén puras las seis raíces de la percepción[line len=2]\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "10340",
+      "original": "\"He's saying some rude things, Shirou.\"[lr]",
+      "traduccion": "\"Está diciendo cosas muy groseras, Shirou\".[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "10341",
+      "original": "[chgfg time=300 storage=一成03b(近) textoff=0]Illya comes out of nowhere. And in a bad mood too.[lr]",
+      "traduccion": "[chgfg time=300 storage=一成03b(近) textoff=0]Illya aparece de la nada. Y encima está de mal humor.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "10342",
+      "original": "She must be more angry at the fact that she was called the same kind as Tohsaka, rather than me being warned of my slipping path.",
+      "traduccion": "Le habrá molestado más que la comparara con Tohsaka que la advertencia sobre mi supuesta pérdida del rumbo."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "10343",
+      "original": "\"Besides, Issei, you misunderstand.[lr]",
+      "traduccion": "\"Además, Issei, te equivocas.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "10344",
+      "original": "Rin isn't special. Girls are all devilish creatures.\"[lr]",
+      "traduccion": "Rin no tiene nada de especial. Todas las chicas somos criaturas diabólicas\".[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "10345",
+      "original": "\"J-just when I was wondering what you were going to say...\"[lr]",
+      "traduccion": "\"Y-yo que me preguntaba qué ibas a decir...\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "10346",
+      "original": "\"That Kuzuki you respect is also being deceived by an evil witch, you know? [cacheimage storage=イリヤ02b(中)][wvl canskip=0 time=300][chgfg time=300 storage=イリヤ02b(中) textoff=0]Muahahahaha.\"[lr]",
+      "traduccion": "\"El señor Kuzuki, a quien tanto respetas, también vive engañado por una bruja malvada, ¿sabías? [cacheimage storage=イリヤ02b(中)][wvl canskip=0 time=300][chgfg time=300 storage=イリヤ02b(中) textoff=0]¡Muajajaja!\"[lr]"
+    }
+  ]
+}

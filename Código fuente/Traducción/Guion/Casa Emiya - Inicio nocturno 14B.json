@@ -1,0 +1,350 @@
+{
+  "sha256_origen": "d4df6f203ba10b68521a60f20d5c2db2affb9e178ee5f5bf1e13249419eac426",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/54pegp8npa73k3qfgmmth9vh23.epk",
+  "entradas": [
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "30698",
+      "original": "Is it because you'll be saved if you stay here?\"[lr]",
+      "traduccion": "¿Es porque crees que te salvarás si te quedas aquí?\"[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "30700",
+      "original": "She doesn't answer.[lr]",
+      "traduccion": "Ella no responde.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "30701",
+      "original": "Of course she doesn't. She wouldn't want salvation if she could answer that question right away.",
+      "traduccion": "Claro que no responde. Si pudiera contestar enseguida, no querría salvarse."
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "30702",
+      "original": "\"...I-I do have a reason. As long as I stay here, I can still exist.\"[lr]",
+      "traduccion": "\"...T-tengo mis razones. Mientras me quede aquí, puedo seguir existiendo\".[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "30703",
+      "original": "\"It just means you won't die. That isn't the same as being saved.\"[lr]",
+      "traduccion": "\"Eso solo significa que no morirás. Salvarse es otra cosa\".[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "30704",
+      "original": "\"B-but...it's comfortable here. At least, compared to the outside, which is only suffering...\"[lr]",
+      "traduccion": "\"P-pero... aquí estoy cómoda. Al menos en comparación con lo que hay afuera, donde solo se sufre...\".[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "30705",
+      "original": "\"That won't change. I've known you long enough. I know how clumsy you are. [l][say storage=eming14_anr_0121 name=アンリ]You're just going to keep suffering if you stay here.\"",
+      "traduccion": "\"Eso no cambiará. Te conozco desde hace tiempo. Sé lo torpe que eres. [l][say storage=eming14_anr_0121 name=アンリ]Si te quedas aquí, seguirás sufriendo\"."
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "30706",
+      "original": "She doesn't trust herself.[lr]",
+      "traduccion": "No confía en sí misma.[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "30707",
+      "original": "She feels guilty.[lr]",
+      "traduccion": "Se siente culpable.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "30708",
+      "original": "She's proud at being better at one thing than anyone else, but she remains convinced that she won't accomplish anything with it.[lr]",
+      "traduccion": "Le enorgullece ser mejor que nadie en una cosa, pero sigue convencida de que no le servirá para lograr nada.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "30709",
+      "original": "The more she trains...[lr]",
+      "traduccion": "Cuanto más entrena...[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "30710",
+      "original": "The harder she tries, the more people around her will give up on her.[lr]",
+      "traduccion": "Cuanto más se esfuerza, más gente a su alrededor pierde la fe en ella.[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "30711",
+      "original": "The feeling of failure has left an emotional scar on her that's lasted throughout her life.",
+      "traduccion": "La sensación de fracaso le dejó una herida que la ha acompañado toda su vida."
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "30712",
+      "original": "\"But the only way is to keep trying. [l][say storage=eming14_anr_0131 name=アンリ]The disgrace of not trying will be even more unbearable to you than the shame of being alone.[lr]",
+      "traduccion": "\"Pero lo único que puedes hacer es seguir intentándolo. [l][say storage=eming14_anr_0131 name=アンリ]Te será más insoportable la vergüenza de rendirte que la de quedarte sola.[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "30713",
+      "original": "If you stop trying, the humiliation of being at the bottom despite being strong will torment you.[lr]",
+      "traduccion": "Si dejas de intentarlo, te atormentará la humillación de haber acabado en lo más bajo pese a tu fuerza.[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "30714",
+      "original": "You never managed to overcome that, even in here.[lr]",
+      "traduccion": "Nunca lograste superarlo, ni siquiera aquí.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "30715",
+      "original": "Am I right? No matter how many times you won, no matter how many Masters you beat...[lr]",
+      "traduccion": "¿Me equivoco? Por más veces que ganaras, por muchos Masters a los que derrotaras...[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "30716",
+      "original": "...you never felt proud of yourself.\"",
+      "traduccion": "...nunca te sentiste orgullosa de ti misma\"."
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "30717",
+      "original": "\"...That goes for you, too.\"[lr]",
+      "traduccion": "\"...Lo mismo te digo\".[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "30718",
+      "original": "All you do is hate.[lr]",
+      "traduccion": "Lo único que haces es odiar.[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "30719",
+      "original": "All you [font italic=true]can[font italic=false] do is devour those you love.",
+      "traduccion": "Solo [font italic=true]puedes[font italic=false] devorar a tus seres queridos."
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "30720",
+      "original": "\"Let me just say that it's impossible no matter where you are. You'll never get rid of that miserable feeling. It's something people have to deal with their whole lives.[lr]",
+      "traduccion": "\"Te diré una cosa. No importa dónde estés. Nunca te librarás de esa miserable sensación. Es algo con lo que la gente carga toda la vida.[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "30721",
+      "original": "You were just unlucky that you met someone you could leave that burden with.\"[lr]",
+      "traduccion": "Tuviste la mala suerte de encontrarte con alguien en quien pudiste descargar ese peso\".[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "30722",
+      "original": "She really has terrible luck with men.[lr]",
+      "traduccion": "De verdad tiene una suerte terrible con los hombres.[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "30723",
+      "original": "The priest was a mirror who took people's burdens and dealt back twice as much.[lr]",
+      "traduccion": "El sacerdote era un espejo que recibía las cargas ajenas y las devolvía por partida doble.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "30724",
+      "original": "It wasn't his fault.[lr]",
+      "traduccion": "Él no tuvo la culpa.[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "30725",
+      "original": "Bazett's weakness that led her to trust him with her burdens is what defeated her.",
+      "traduccion": "Lo que acabó con Bazett fue la debilidad que la llevó a confiarle sus cargas."
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "30726",
+      "original": "\"No one else can take that burden for you. You have to bear it yourself. [l][say storage=eming14_anr_0151 name=アンリ]People can't support each other with their baggage. They can only do it with the bodies that struggle under that baggage.\"[lr]",
+      "traduccion": "\"Nadie más puede cargar con ese peso por ti. Debes llevarlo tú misma. [l][say storage=eming14_anr_0151 name=アンリ]La gente no puede sostenerse con sus cargas. Solo puede hacerlo con el cuerpo que se esfuerza por soportarlas\".[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "30727",
+      "original": "And even more unluckily, she was obsessed with training herself to bear everything on her own.[lr]",
+      "traduccion": "Y para colmo de males, se obsesionó con entrenar para soportarlo todo sola.[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "30728",
+      "original": "That's why she never experienced failure.[lr]",
+      "traduccion": "Por eso nunca experimentó el fracaso.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "30729",
+      "original": "She mistook anguish for something that can be supported by someone else.",
+      "traduccion": "Confundió la angustia con un peso que otra persona puede sostener."
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "30730",
+      "original": "\"No one else can understand your anguish. That's true whether you're out there or in here.[lr]",
+      "traduccion": "\"Nadie más puede entender tu angustia. Eso vale tanto afuera como aquí.[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "30731",
+      "original": "Listen to me. There's no salvation here, just suffering.[lr]",
+      "traduccion": "Escúchame. Aquí solo te espera el sufrimiento.[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "30732",
+      "original": "Wake up, Master. Are you going to suffer here forever in exchange for never dying?\"",
+      "traduccion": "Despierta, Master. ¿Vas a sufrir aquí para siempre a cambio de no morir nunca?\""
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "30733",
+      "original": "\"...Ha. Then, what?[lr]",
+      "traduccion": "\"...Ja. ¿Y entonces qué?[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "30734",
+      "original": "Should I just live like a loser for the rest of my life?\"[lr]",
+      "traduccion": "¿Se supone que debo vivir como una fracasada el resto de mi vida?\"[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "30735",
+      "original": "\"Not [font italic=true]like[font italic=false] a loser. That's what you are.[lr]",
+      "traduccion": "\"No [font italic=true]como[font italic=false] una fracasada. Eso es lo que eres.[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "30736",
+      "original": "You got stabbed in the back, so you locked yourself in here. As long as you can't let go of that, it'll nag at you forever.\"",
+      "traduccion": "Te apuñalaron por la espalda y por eso te encerraste aquí. Mientras no seas capaz de dejarlo atrás, te perseguirá para siempre\"."
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "30737",
+      "original": "\"Aarrgh, enough! You traitor! Traitor! Traitor![lr]",
+      "traduccion": "\"¡Aaah, basta! ¡Traidor! ¡Traidor! ¡Traidor![lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "30738",
+      "original": "This is your wish, right!? So you shouldn't care whether I suffer or not![lr]",
+      "traduccion": "¡¿Este es tu deseo, verdad?! ¡Así que no debería importarte si sufro o no![lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "30739",
+      "original": "Outside, inside, it's all the same to me...\"",
+      "traduccion": "Afuera o aquí dentro, me da igual...\""
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "30740",
+      "original": "All the same, she says.[lr]",
+      "traduccion": "Dice que le da igual.[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "30741",
+      "original": "She said that living is difficult.",
+      "traduccion": "Dijo que vivir es difícil."
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "30742",
+      "original": "\"Not true.[lr]",
+      "traduccion": "\"Te equivocas.[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "30743",
+      "original": "You've known your entire life how hard living is.\"",
+      "traduccion": "Sabes lo difícil que es vivir desde que naciste\"."
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "30744",
+      "original": "What I supported was her state of being.[lr]",
+      "traduccion": "Lo que sostuve fue su propia existencia.[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "30745",
+      "original": "This woman is weak. Her abilities are nothing to sneeze at, but her existence was too weak. It was her critical flaw that made me wonder how she even lived.[lr]",
+      "traduccion": "Esta mujer es débil. Sus habilidades son formidables, pero su existencia era demasiado frágil. Era una debilidad tan grave que me preguntaba cómo había llegado siquiera a vivir.[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "30746",
+      "original": "Her mental state is so fragile that I have no doubt it could lead her to death anytime, even now.[lr]",
+      "traduccion": "Su estado mental es tan frágil que no me cabe duda de que podría llevarla a la muerte en cualquier momento, incluso ahora.[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "30747",
+      "original": "She's so pessimistic that she might slit her wrists at any moment.[lr]",
+      "traduccion": "Es tan pesimista que podría cortarse las venas en cualquier momento.[lr]"
+    }
+  ]
+}

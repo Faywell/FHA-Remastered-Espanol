@@ -1,0 +1,476 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 2996,
+      "columna": "string",
+      "id": "320001",
+      "original": "\"Match set! [br]\tHanafuda sure is fun!\"",
+      "traduccion": "\"¡Se acabó la partida! [br]\t¡Qué divertido es el hanafuda!\""
+    },
+    {
+      "linea": 2997,
+      "columna": "string",
+      "id": "320002",
+      "original": "\"Heh. You'll need more than that, whippersnapper! [br]\tHide under the kotatsu next New Year's Day and tremble!\"",
+      "traduccion": "\"Je. Hará falta más que eso, mocoso. [br]\t¡El próximo Año Nuevo, escóndete bajo el kotatsu y ponte a temblar!\""
+    },
+    {
+      "linea": 2998,
+      "columna": "string",
+      "id": "320003",
+      "original": "\"Huh, did I win? [br]\tSorry I'm too strong, big brother.[heart]\"",
+      "traduccion": "\"¿Eh? ¿Gané? [br]\tPerdón por ser tan fuerte, hermano mayor.[heart]\""
+    },
+    {
+      "linea": 2999,
+      "columna": "string",
+      "id": "320004",
+      "original": "\"Huh, did I win? [br]\tSorry I'm too strong, big sister.[heart]\"",
+      "traduccion": "\"¿Eh? ¿Gané? [br]\tPerdón por ser tan fuerte, hermana mayor.[heart]\""
+    },
+    {
+      "linea": 3000,
+      "columna": "string",
+      "id": "320005",
+      "original": "\"That's enough for now. [br]\tI hope you have better cards next time.[heart]\"",
+      "traduccion": "\"Por ahora es suficiente. [br]\tOjalá te toquen mejores cartas la próxima vez.[heart]\""
+    },
+    {
+      "linea": 3001,
+      "columna": "string",
+      "id": "320006",
+      "original": "\"That worked up a good sweat! [br]\tMy old man trained me not to lose at hanafuda.\"",
+      "traduccion": "\"¡Vaya, hasta sudé! [br]\tMi viejo me entrenó para no perder al hanafuda.\""
+    },
+    {
+      "linea": 3002,
+      "columna": "string",
+      "id": "320007",
+      "original": "\"Good work, Saber. [br]\tThat went well. Let's stop by the shops on the way home.\"",
+      "traduccion": "\"Bien hecho, Saber. [br]\tNos fue bien. Pasemos por las tiendas de camino a casa.\""
+    },
+    {
+      "linea": 3003,
+      "columna": "string",
+      "id": "320008",
+      "original": "\"Heh. You're still too naïve. [br]\tI have the advantage in contests of luck.\"",
+      "traduccion": "\"Je. Todavía te falta mucho. [br]\tEn los juegos de azar tengo ventaja.\""
+    },
+    {
+      "linea": 3004,
+      "columna": "string",
+      "id": "320009",
+      "original": "\"Well done, Shirou. [br]\tSince we earned some travel funds, might we make a quick detour...?\"",
+      "traduccion": "\"Bien hecho, Shirou. [br]\tYa que conseguimos dinero para el viaje, ¿podríamos desviarnos un momento...?\""
+    },
+    {
+      "linea": 3005,
+      "columna": "string",
+      "id": "320010",
+      "original": "\"And here's my victory pose! I've never played it before, but hanafuda sure is fun![humming]\"",
+      "traduccion": "\"¡Y aquí va mi pose de victoria! Nunca había jugado, ¡pero el hanafuda es divertidísimo![humming]\""
+    },
+    {
+      "linea": 3006,
+      "columna": "string",
+      "id": "320011",
+      "original": "\"Yay, that was a total victory, Archer! [br]\tI knew my Servant could do it! You're great at little parlor tricks!\"",
+      "traduccion": "\"¡Bien, fue una victoria aplastante, Archer! [br]\t¡Sabía que mi Servant podía hacerlo! ¡Qué bien se te dan los trucos de salón!\""
+    },
+    {
+      "linea": 3007,
+      "columna": "string",
+      "id": "320012",
+      "original": "\"Hmph. Is that all? [br]\tSorry, I've got some hanafuda experience. I won't lose so easily.\"",
+      "traduccion": "\"Hum. ¿Eso es todo? [br]\tLo siento, tengo experiencia en hanafuda. No voy a perder tan fácilmente.\""
+    },
+    {
+      "linea": 3008,
+      "columna": "string",
+      "id": "320013",
+      "original": "\"That was a good draw, Rin. I wish I could say it's because you're my Master... [br]\tBut you still neglect the finishing stroke, as always.\"",
+      "traduccion": "\"Bien robado, Rin. Ojalá pudiera decir que es porque eres mi Master... [br]\tPero sigues descuidando el golpe de gracia, como siempre.\""
+    },
+    {
+      "linea": 3009,
+      "columna": "string",
+      "id": "320014",
+      "original": "\"H-huh? Is it over? [br]\tI thought I still had cards left. What...?\"",
+      "traduccion": "\"¿E-Eh? ¿Ya acabó? [br]\tCreí que aún me quedaban cartas. ¿Qué...?\""
+    },
+    {
+      "linea": 3010,
+      "columna": "string",
+      "id": "320015",
+      "original": "\"Eh? Did we win, Rider? [br]\tO-oh. I don't really get it, but thanks! Please keep helping me.\"",
+      "traduccion": "\"¿Eh? ¿Ganamos, Rider? [br]\tA-Ah. No entiendo muy bien, ¡pero gracias! Sigue ayudándome, por favor.\""
+    },
+    {
+      "linea": 3011,
+      "columna": "string",
+      "id": "320016",
+      "original": "\"All bark, no bite. [br]\tTo think you'd challenge Sakura with so little luck and skill... You should be thankful this was only hanafuda.\"",
+      "traduccion": "\"Mucho ruido y pocas nueces. [br]\tDesafiar a Sakura con tan poca suerte y tan poca habilidad... Da gracias de que solo fuera hanafuda.\""
+    },
+    {
+      "linea": 3012,
+      "columna": "string",
+      "id": "320017",
+      "original": "\"It's done, Sakura. [br]\tThe defeated don't deserve your pity. Let us move on.\"",
+      "traduccion": "\"Se acabó, Sakura. [br]\tLos derrotados no merecen tu compasión. Sigamos.\""
+    },
+    {
+      "linea": 3013,
+      "columna": "string",
+      "id": "320018",
+      "original": "\"That's all. [br]\tDo you understand that we're number one in hanafuda and everything else?\"",
+      "traduccion": "\"Eso es todo. [br]\t¿Ya entendiste que somos los mejores al hanafuda y en todo lo demás?\""
+    },
+    {
+      "linea": 3014,
+      "columna": "string",
+      "id": "320019",
+      "original": "\"That was fascinating, loser. [br]\tI'll play with you again if you want to keep going.\"",
+      "traduccion": "\"Fue fascinante, perdedor. [br]\tSi quieres seguir, volveré a jugar contigo.\""
+    },
+    {
+      "linea": 3015,
+      "columna": "string",
+      "id": "320020",
+      "original": "\"Hehe. No one can beat me and Berserker. Right, Berserker...? [br]\tHuh? He seems different somehow...\"",
+      "traduccion": "\"Je, je. Nadie puede con Berserker y conmigo. ¿Verdad, Berserker...? [br]\t¿Eh? Hay algo distinto en él...\""
+    },
+    {
+      "linea": 3016,
+      "columna": "string",
+      "id": "320021",
+      "original": "\"We win. [br]\tIt was a good match.\"",
+      "traduccion": "\"Ganamos. [br]\tFue una buena partida.\""
+    },
+    {
+      "linea": 3017,
+      "columna": "string",
+      "id": "320022",
+      "original": "\"Well done, Caster. [br]\tI just followed your commands. I hope that's fine.\"",
+      "traduccion": "\"Bien hecho, Caster. [br]\tSolo seguí tus órdenes. Espero que haya estado bien.\""
+    },
+    {
+      "linea": 3018,
+      "columna": "string",
+      "id": "320023",
+      "original": "\"I'm sorry for the trouble my wife caused. She doesn't know how to hold back. I'll warn her once we're home.\"",
+      "traduccion": "\"Lamento las molestias que causó mi esposa. No sabe contenerse. Hablaré con ella cuando lleguemos a casa.\""
+    },
+    {
+      "linea": 3019,
+      "columna": "string",
+      "id": "320024",
+      "original": "\"I've annihilated the nuisance, Souichirou! [br]\tAhh, so this is how it feels to be happy...\"",
+      "traduccion": "\"¡Acabé con el estorbo, Souichirou! [br]\tAh, así se siente la felicidad...\""
+    },
+    {
+      "linea": 3020,
+      "columna": "string",
+      "id": "320025",
+      "original": "\"Did I go overboard...? I'm terribly sorry. I'll be more careful next time, Master. Oh, this is wonderful![heart]\"",
+      "traduccion": "\"¿Exageré...? Lo lamento muchísimo. Tendré más cuidado la próxima vez, Master. ¡Ah, qué maravilla![heart]\""
+    },
+    {
+      "linea": 3021,
+      "columna": "string",
+      "id": "320026",
+      "original": "\"That didn't even serve as a joke. Victory or loss, I suppose it's all the same. [br]\tWhat a bother for both sides.\"",
+      "traduccion": "\"Ni como chiste sirvió. Ganar o perder, supongo que da lo mismo. [br]\tQué fastidio para los dos bandos.\""
+    },
+    {
+      "linea": 3022,
+      "columna": "string",
+      "id": "320027",
+      "original": "\"Hello, Lady Yukika? This is Kojirou. Would you like to come over if you have time? [br]\tI can't bear to look at this any longer. I'd like to stretch my wings...\"",
+      "traduccion": "\"¿Hola, señorita Yukika? Soy Kojirou. ¿Le gustaría venir si tiene tiempo? [br]\tNo soporto seguir viendo esto. Me gustaría estirar un poco las alas...\""
+    },
+    {
+      "linea": 3023,
+      "columna": "string",
+      "id": "320028",
+      "original": "\"Well played. [br]\tCare to join me for a meal to relieve the stress of this match?\"",
+      "traduccion": "\"Bien jugado. [br]\t¿Quieres comer algo conmigo para sacudirte la tensión de la partida?\""
+    },
+    {
+      "linea": 3024,
+      "columna": "string",
+      "id": "320029",
+      "original": "\"Haha. Splendidly done, Gilgamesh. [br]\tYour lavish tactics are, I must say, utterly to my liking.\"",
+      "traduccion": "\"Ja, ja. Magnífico, Gilgamesh. [br]\tDebo decir que tus tácticas ostentosas son totalmente de mi agrado.\""
+    },
+    {
+      "linea": 3025,
+      "columna": "string",
+      "id": "320030",
+      "original": "\"Haha. How unsightly, Lancer. [br]\tThat Noble Phantasm of yours, I must say, is as weak and flimsy as ever.\"",
+      "traduccion": "\"Ja, ja. Qué espectáculo tan lamentable, Lancer. [br]\tDebo decir que ese Noble Phantasm tuyo sigue siendo tan frágil y flojo como siempre.\""
+    },
+    {
+      "linea": 3026,
+      "columna": "string",
+      "id": "320031",
+      "original": "\"What a farce! [br]\tBring three times as much if you want to beat me!\"",
+      "traduccion": "\"¡Qué farsa! [br]\t¡Trae el triple si quieres vencerme!\""
+    },
+    {
+      "linea": 3027,
+      "columna": "string",
+      "id": "320032",
+      "original": "\"Hahaha, praise me more, Kotomine! [br]\tWealth is power. Here, cannon fodder, take this money and go buy out a magazine stand!\"",
+      "traduccion": "\"¡Ja, ja, ja! ¡Sigue alabándome, Kotomine! [br]\tLa riqueza es poder. Toma, carne de cañón. ¡Llévate este dinero y compra todas las revistas de un quiosco!\""
+    },
+    {
+      "linea": 3028,
+      "columna": "string",
+      "id": "320033",
+      "original": "\"That's about it. [br]\tSorry, I'll hear no end of it if I keep gambling.\"",
+      "traduccion": "\"Hasta aquí llego. [br]\tLo siento. Si sigo apostando, no acabarán de regañarme.\""
+    },
+    {
+      "linea": 3029,
+      "columna": "string",
+      "id": "320034",
+      "original": "\"Huh! Think I'm getting used to this! [br]\tC'mon, Fake Priest and Prince New Money! Time to hunt the next mark!\"",
+      "traduccion": "\"¡Ja! ¡Creo que ya le estoy tomando el gusto! [br]\t¡Vamos, cura de pega y príncipe nuevo rico! ¡A buscar la próxima presa!\""
+    },
+    {
+      "linea": 3030,
+      "columna": "string",
+      "id": "320035",
+      "original": "\"...Why is this happening? [br]\tWe are ancient and noble Einzbern homunculi.\"",
+      "traduccion": "\"...¿Por qué estamos haciendo esto? [br]\tSomos homúnculos antiguos y nobles de los Einzbern.\""
+    },
+    {
+      "linea": 3031,
+      "columna": "string",
+      "id": "320036",
+      "original": "\"Prove we won...? [br]\tG-goodness, Leysritt, don't ask me to do something so eccentric.\"",
+      "traduccion": "\"¿Demostrar que ganamos?... [br]\tP-Por favor, Leysritt, no me pidas que haga algo tan extravagante.\""
+    },
+    {
+      "linea": 3032,
+      "columna": "string",
+      "id": "320037",
+      "original": "\"We win. [br]\tBut I hope we can still be friends.\"",
+      "traduccion": "\"Ganamos. [br]\tPero espero que podamos seguir siendo amigos.\""
+    },
+    {
+      "linea": 3033,
+      "columna": "string",
+      "id": "320038",
+      "original": "\"Sella, we need to prove we won! [br]\tC'mon, gotta do a cool pose like Shirou.\"",
+      "traduccion": "\"¡Sella, tenemos que demostrar que ganamos! [br]\tVamos, hay que hacer una pose genial, como Shirou.\""
+    },
+    {
+      "linea": 3034,
+      "columna": "string",
+      "id": "320039",
+      "original": "\"Do you appreciate my skills now? [br]\tI'll wipe the floor with you next time too, so don't forget to put on a good show for me.\"",
+      "traduccion": "\"¿Ahora aprecias mi habilidad? [br]\tLa próxima vez también te haré morder el polvo, así que no te olvides de darme un buen espectáculo.\""
+    },
+    {
+      "linea": 3035,
+      "columna": "string",
+      "id": "320040",
+      "original": "\"S-so beautiful... [br]\tHeh. I think I'm gonna make all the heroines cry in the next popularity poll...\"",
+      "traduccion": "\"Q-Qué belleza... [br]\tJe. Creo que voy a hacer llorar a todas las heroínas en la próxima encuesta de popularidad...\""
+    },
+    {
+      "linea": 3036,
+      "columna": "string",
+      "id": "320041",
+      "original": "\"I'm recruiting for my harem! [br]\t...By the way, you got any plans tonight?\"",
+      "traduccion": "\"¡Estoy reclutando gente para mi harén! [br]\t...Por cierto, ¿tienes planes para esta noche?\""
+    },
+    {
+      "linea": 3037,
+      "columna": "string",
+      "id": "320042",
+      "original": "\"Wa ha ha! [br]\tTaiga Fujimura won't lose to the young'uns yet!\"",
+      "traduccion": "\"¡Ja, ja, ja! [br]\t¡Taiga Fujimura todavía no va a perder contra los jovencitos!\""
+    },
+    {
+      "linea": 3038,
+      "columna": "string",
+      "id": "320043",
+      "original": "\"Tee-hee! An easy win! [br]\t...Wait, am I stronger when Master isn't around?\"",
+      "traduccion": "\"¡Je, je! ¡Qué fácil fue ganar! [br]\t...Espera, ¿soy más fuerte cuando mi Master no está cerca?\""
+    },
+    {
+      "linea": 3039,
+      "columna": "string",
+      "id": "320044",
+      "original": "\"Wahahahaha, behold the Black Panther of Homurahara plus Nice Tactician and Cinnamon Roll Normie! The track and field club has proven its mettle in the hanafuda world!\"",
+      "traduccion": "\"¡Ja, ja, ja, ja! ¡Contemplen a la Pantera Negra de Homurahara, junto a la Gran Estratega y la Dulzura del Montón! ¡El club de atletismo ha demostrado su valía en el mundo del hanafuda!\""
+    },
+    {
+      "linea": 3040,
+      "columna": "string",
+      "id": "320045",
+      "original": "\"Congratulations, me! I knew you could do it, Kane, Yukicchi! [br]\tWuh, all this excitement is giving me a nosebleed, blargh!\"",
+      "traduccion": "\"¡Felicidades a mí misma! ¡Sabía que podían, Kane y Yukicchi! [br]\tUf, de tanta emoción me sangra la nariz. ¡Blargh!\""
+    },
+    {
+      "linea": 3041,
+      "columna": "string",
+      "id": "320046",
+      "original": "\"Whew, that was exciting. [br]\tUm... Can we play again sometime?\"",
+      "traduccion": "\"Uf, qué emocionante. [br]\tEh... ¿Podemos volver a jugar algún día?\""
+    },
+    {
+      "linea": 3042,
+      "columna": "string",
+      "id": "320047",
+      "original": "\"Maki-chan, Kane-chan, we did it! [br]\t...Ah, I need to let Kojirou know. Hehe.\"",
+      "traduccion": "\"¡Maki-chan, Kane-chan, lo conseguimos! [br]\t...Ah, tengo que avisarle a Kojirou. Je, je.\""
+    },
+    {
+      "linea": 3043,
+      "columna": "string",
+      "id": "320048",
+      "original": "\"'The bell tolls to grant a wish, that her friends may weep...' [br]\tSorry. I got a little too serious.\"",
+      "traduccion": "\"'Dobla la campana para conceder un deseo, y que sus amigas lloren...' [br]\tPerdón. Me lo tomé demasiado en serio.\""
+    },
+    {
+      "linea": 3044,
+      "columna": "string",
+      "id": "320049",
+      "original": "\"Hm. Let's accept this victory with grace. You know how it is. I'd appreciate it if you would play with us again, despite a certain idiot not learning her lesson.\"",
+      "traduccion": "\"Mmm. Aceptemos la victoria con elegancia. Ya sabes cómo es. Te agradecería que volvieras a jugar con nosotras, aunque cierta idiota siga sin aprender la lección.\""
+    },
+    {
+      "linea": 3045,
+      "columna": "string",
+      "id": "320050",
+      "original": "\"I-I'm sorry for making you suffer... [br]\tIt would've ended sooner if I wasn't such dead weight...\"",
+      "traduccion": "\"S-Siento haberte hecho sufrir... [br]\tHabría terminado antes si yo no hubiera sido un estorbo...\""
+    },
+    {
+      "linea": 3046,
+      "columna": "string",
+      "id": "320051",
+      "original": "\"E-eek! Huh...? No one's going to hit me...? [br]\tW-w-we won! Life can go on!\"",
+      "traduccion": "\"¡A-Ay! ¿Eh...? ¿Nadie me va a pegar...? [br]\t¡G-G-Ganamos! ¡Puedo seguir con mi vida!\""
+    },
+    {
+      "linea": 3047,
+      "columna": "string",
+      "id": "320052",
+      "original": "\"Ho-nya-nya-nya-nya![whitestar] Human misfortune tastes like sin! [br]\tYour defeat shows the limits of the original, incapable of innovation while you're still smothered in pride.\"",
+      "traduccion": "\"¡Jo, nya, nya, nya, nya![whitestar] ¡La desgracia humana sabe a pecado! [br]\tTu derrota muestra los límites del original. Con tanto orgullo encima, eres incapaz de innovar.\""
+    },
+    {
+      "linea": 3048,
+      "columna": "string",
+      "id": "320053",
+      "original": "\"Can't reinitialize? That's self-evident, unfortunately. Now, girls! [br]\tTime to enjoy Kawasaki's barbecue garden on Maki's dime!\"",
+      "traduccion": "\"¿No puedes reiniciar? Por desgracia, eso salta a la vista. ¡Ahora, chicas! [br]\t¡A disfrutar de la parrillada al aire libre en Kawasaki, por cuenta de Maki!\""
+    },
+    {
+      "linea": 3049,
+      "columna": "string",
+      "id": "320054",
+      "original": "\"...Calculations complete. That play reversed my brain age by a decade. [br]\tMy mental age dropped a bit, too.\"",
+      "traduccion": "\"...Cálculos completos. Esa jugada rejuveneció mi cerebro una década. [br]\tY mi edad mental también bajó un poco.\""
+    },
+    {
+      "linea": 3050,
+      "columna": "string",
+      "id": "320055",
+      "original": "\"It isn't skill or luck that decides a true contest... [br]\tIt's glasses!\"",
+      "traduccion": "\"La habilidad y la suerte no deciden un verdadero duelo... [br]\t¡Lo deciden los anteojos!\""
+    },
+    {
+      "linea": 3051,
+      "columna": "string",
+      "id": "320101",
+      "original": "\"All right, that tactic was more effective than I thought. It'll help me take down as many enemy teams as I can.\"",
+      "traduccion": "\"Bien, esa táctica fue más eficaz de lo que esperaba. Me ayudará a eliminar a todos los equipos enemigos que pueda.\""
+    },
+    {
+      "linea": 3052,
+      "columna": "string",
+      "id": "320102",
+      "original": "\"Situation, all clear. Maiya, move to the next point and stand by. I'll be in position soon.\"",
+      "traduccion": "\"Situación despejada. Maiya, avanza al próximo punto y espera. Estaré en posición pronto.\""
+    },
+    {
+      "linea": 3053,
+      "columna": "string",
+      "id": "320103",
+      "original": "\"If hot springs really grant wishes, then I don't need to be a vessel anymore. Oh, do I sense a happy ending?\"",
+      "traduccion": "\"Si las aguas termales conceden deseos de verdad, ya no tengo que ser un recipiente. Oh, ¿será que se acerca un final feliz?\""
+    },
+    {
+      "linea": 3054,
+      "columna": "string",
+      "id": "320104",
+      "original": "\"There are so many fascinating games in the outside world. I'm glad Kiritsugu taught me the rules!\"",
+      "traduccion": "\"Hay tantos juegos fascinantes en el mundo exterior. ¡Me alegra que Kiritsugu me enseñara las reglas!\""
+    },
+    {
+      "linea": 3055,
+      "columna": "string",
+      "id": "320105",
+      "original": "\"No matter the circumstance or strategy, I will always fulfill my duty as a knight.\"",
+      "traduccion": "\"Sean cuales sean las circunstancias o la estrategia, siempre cumpliré con mi deber de caballero.\""
+    },
+    {
+      "linea": 3056,
+      "columna": "string",
+      "id": "320106",
+      "original": "\"Perhaps this conflict can help bridge the gap between me and Kiritsugu... No, I suppose it's futile.\"",
+      "traduccion": "\"Quizá este conflicto pueda acortar la distancia entre Kiritsugu y yo... No, supongo que es inútil.\""
+    },
+    {
+      "linea": 3057,
+      "columna": "string",
+      "id": "320107",
+      "original": "\"Always carry yourself with poise and elegance... If you wish to overcome the Tohsaka magecraft, then heed these words well and challenge me again.\"",
+      "traduccion": "\"Compórtate siempre con aplomo y elegancia... Si quieres superar la hechicería de los Tohsaka, grábate bien estas palabras y vuelve a desafiarme.\""
+    },
+    {
+      "linea": 3058,
+      "columna": "string",
+      "id": "320108",
+      "original": "\"Your defeat was assured. No need to feel frustrated or ashamed. There is dignity even in defeat.\"",
+      "traduccion": "\"Tu derrota estaba asegurada. No tienes por qué sentir frustración ni vergüenza. Hasta en la derrota hay dignidad.\""
+    },
+    {
+      "linea": 3059,
+      "columna": "string",
+      "id": "320109",
+      "original": "\"If you don't even know to get on your knees and worship me, then it will do to crawl in the dirt like the scum you are. Begone, mongrel.\"",
+      "traduccion": "\"Si ni siquiera sabes arrodillarte y adorarme, arrástrate por el suelo como la escoria que eres. Lárgate, perro mestizo.\""
+    },
+    {
+      "linea": 3060,
+      "columna": "string",
+      "id": "320110",
+      "original": "\"You should have known to fight with all your might against the primordial Heroic Spirit. Then at least you wouldn't regret this loss.\"",
+      "traduccion": "\"Debiste saber que tenías que luchar con todas tus fuerzas contra el Heroic Spirit primordial. Al menos así no lamentarías esta derrota.\""
+    },
+    {
+      "linea": 3061,
+      "columna": "string",
+      "id": "320111",
+      "original": "\"...How absurd. What was I even expecting? I gained nothing from this victory...\"",
+      "traduccion": "\"...Qué absurdo. ¿Qué esperaba yo? No gané nada con esta victoria...\""
+    },
+    {
+      "linea": 3062,
+      "columna": "string",
+      "id": "320112",
+      "original": "\"It must feel so frustrating to be thwarted by the likes of me. I'm sure you stepped into this war with a considerable wish in mind...\"",
+      "traduccion": "\"Debe de ser frustrante que alguien como yo te haya arruinado los planes. Seguro que entraste en esta guerra con un gran deseo en mente...\""
+    }
+  ]
+}

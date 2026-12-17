@@ -1,0 +1,567 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1131,
+      "columna": "string",
+      "id": "150030",
+      "original": "Fate: Flawed",
+      "traduccion": "Destino: Imperfecto"
+    },
+    {
+      "linea": 1132,
+      "columna": "string",
+      "id": "150031",
+      "original": "Fate: Bad",
+      "traduccion": "Destino: Malo"
+    },
+    {
+      "linea": 1133,
+      "columna": "string",
+      "id": "150032",
+      "original": "Fate: Missed opportunity",
+      "traduccion": "Destino: Oportunidad perdida"
+    },
+    {
+      "linea": 1134,
+      "columna": "string",
+      "id": "150033",
+      "original": "Fate: Strong position",
+      "traduccion": "Destino: Posición favorable"
+    },
+    {
+      "linea": 1135,
+      "columna": "string",
+      "id": "150034",
+      "original": "Fate: Lucky break",
+      "traduccion": "Destino: Golpe de suerte"
+    },
+    {
+      "linea": 1136,
+      "columna": "string",
+      "id": "150035",
+      "original": "Fate: Bolt out of the blue",
+      "traduccion": "Destino: Rayo en cielo despejado"
+    },
+    {
+      "linea": 1137,
+      "columna": "string",
+      "id": "150036",
+      "original": "Fate: Unpredictable",
+      "traduccion": "Destino: Impredecible"
+    },
+    {
+      "linea": 1138,
+      "columna": "string",
+      "id": "150037",
+      "original": "Fate: Luck has run out",
+      "traduccion": "Destino: Se te acabó la suerte"
+    },
+    {
+      "linea": 1139,
+      "columna": "string",
+      "id": "150038",
+      "original": "Fate: On a knife's edge",
+      "traduccion": "Destino: En el filo de la navaja"
+    },
+    {
+      "linea": 1140,
+      "columna": "string",
+      "id": "150039",
+      "original": "Fate: Listen to the oracle",
+      "traduccion": "Destino: Escucha al oráculo"
+    },
+    {
+      "linea": 1141,
+      "columna": "string",
+      "id": "150040",
+      "original": "Fate: Karmic justice",
+      "traduccion": "Destino: Justicia del karma"
+    },
+    {
+      "linea": 1142,
+      "columna": "string",
+      "id": "150041",
+      "original": "Fate: Good things come to those who wait",
+      "traduccion": "Destino: Lo bueno llega a quien sabe esperar"
+    },
+    {
+      "linea": 1143,
+      "columna": "string",
+      "id": "150042",
+      "original": "Fate: Silver lining",
+      "traduccion": "Destino: Un lado bueno"
+    },
+    {
+      "linea": 1144,
+      "columna": "string",
+      "id": "150043",
+      "original": "Fate: It's destiny",
+      "traduccion": "Destino: Es el destino"
+    },
+    {
+      "linea": 1145,
+      "columna": "string",
+      "id": "150044",
+      "original": "Fate: Serendipitous",
+      "traduccion": "Destino: Casualidad afortunada"
+    },
+    {
+      "linea": 1146,
+      "columna": "string",
+      "id": "150045",
+      "original": "Fate: UNLIMITED",
+      "traduccion": "Destino: SIN LÍMITES"
+    },
+    {
+      "linea": 1147,
+      "columna": "string",
+      "id": "150046",
+      "original": "Fate: They've activated your trap card",
+      "traduccion": "Destino: Activaron tu carta trampa"
+    },
+    {
+      "linea": 1148,
+      "columna": "string",
+      "id": "150047",
+      "original": "Fate: Good enough",
+      "traduccion": "Destino: Lo bastante bueno"
+    },
+    {
+      "linea": 1149,
+      "columna": "string",
+      "id": "150048",
+      "original": "Course: Don't be reckless",
+      "traduccion": "Camino: No seas imprudente"
+    },
+    {
+      "linea": 1150,
+      "columna": "string",
+      "id": "150049",
+      "original": "Course: Seize the day",
+      "traduccion": "Camino: Aprovecha el día"
+    },
+    {
+      "linea": 1151,
+      "columna": "string",
+      "id": "150050",
+      "original": "Course: We're all in the same boat",
+      "traduccion": "Camino: Estamos todos en el mismo barco"
+    },
+    {
+      "linea": 1152,
+      "columna": "string",
+      "id": "150051",
+      "original": "Course: Stay the course",
+      "traduccion": "Camino: Mantén el rumbo"
+    },
+    {
+      "linea": 1153,
+      "columna": "string",
+      "id": "150052",
+      "original": "Course: Go straight",
+      "traduccion": "Camino: Ve derecho"
+    },
+    {
+      "linea": 1154,
+      "columna": "string",
+      "id": "150053",
+      "original": "Course: Take the hard path",
+      "traduccion": "Camino: Toma el camino difícil"
+    },
+    {
+      "linea": 1155,
+      "columna": "string",
+      "id": "150054",
+      "original": "Course: Overconfidence will be your doom",
+      "traduccion": "Camino: El exceso de confianza será tu perdición"
+    },
+    {
+      "linea": 1156,
+      "columna": "string",
+      "id": "150055",
+      "original": "Course: Grit your teeth and go",
+      "traduccion": "Camino: Aprieta los dientes y sigue"
+    },
+    {
+      "linea": 1157,
+      "columna": "string",
+      "id": "150056",
+      "original": "Course: Run away",
+      "traduccion": "Camino: Sal corriendo"
+    },
+    {
+      "linea": 1158,
+      "columna": "string",
+      "id": "150057",
+      "original": "Course: Nigerundayo!",
+      "traduccion": "Camino: ¡Nigerundayo!"
+    },
+    {
+      "linea": 1159,
+      "columna": "string",
+      "id": "150058",
+      "original": "Course: Panzer Vor!",
+      "traduccion": "Camino: ¡Panzer Vor!"
+    },
+    {
+      "linea": 1160,
+      "columna": "string",
+      "id": "150059",
+      "original": "Course: Stoy",
+      "traduccion": "Camino: Stoy"
+    },
+    {
+      "linea": 1161,
+      "columna": "string",
+      "id": "150060",
+      "original": "Course: Proceed to 14",
+      "traduccion": "Camino: Ve al 14"
+    },
+    {
+      "linea": 1162,
+      "columna": "string",
+      "id": "150061",
+      "original": "Course: Guruguru Dokkan!",
+      "traduccion": "Camino: ¡Guruguru Dokkan!"
+    },
+    {
+      "linea": 1163,
+      "columna": "string",
+      "id": "150062",
+      "original": "Course: Begin the operation",
+      "traduccion": "Camino: Inicia la operación"
+    },
+    {
+      "linea": 1164,
+      "columna": "string",
+      "id": "150063",
+      "original": "Course: Illya route",
+      "traduccion": "Camino: Ruta de Illya"
+    },
+    {
+      "linea": 1165,
+      "columna": "string",
+      "id": "150064",
+      "original": "Course: To the Fuji-nee route",
+      "traduccion": "Camino: Hacia la ruta de Fuji-nee"
+    },
+    {
+      "linea": 1166,
+      "columna": "string",
+      "id": "150065",
+      "original": "Direction: East OK",
+      "traduccion": "Dirección: El este está bien"
+    },
+    {
+      "linea": 1167,
+      "columna": "string",
+      "id": "150066",
+      "original": "Direction: West OK",
+      "traduccion": "Dirección: El oeste está bien"
+    },
+    {
+      "linea": 1168,
+      "columna": "string",
+      "id": "150067",
+      "original": "Direction: South OK",
+      "traduccion": "Dirección: El sur está bien"
+    },
+    {
+      "linea": 1169,
+      "columna": "string",
+      "id": "150068",
+      "original": "Direction: North OK",
+      "traduccion": "Dirección: El norte está bien"
+    },
+    {
+      "linea": 1170,
+      "columna": "string",
+      "id": "150069",
+      "original": "Direction: Center, at home",
+      "traduccion": "Dirección: Al centro, en casa"
+    },
+    {
+      "linea": 1171,
+      "columna": "string",
+      "id": "150070",
+      "original": "Direction: Everything East is lucky",
+      "traduccion": "Dirección: Todo lo que quede al este da suerte"
+    },
+    {
+      "linea": 1172,
+      "columna": "string",
+      "id": "150071",
+      "original": "Direction: Everything West is lucky",
+      "traduccion": "Dirección: Todo lo que quede al oeste da suerte"
+    },
+    {
+      "linea": 1173,
+      "columna": "string",
+      "id": "150072",
+      "original": "Direction: Everything South is lucky",
+      "traduccion": "Dirección: Todo lo que quede al sur da suerte"
+    },
+    {
+      "linea": 1174,
+      "columna": "string",
+      "id": "150073",
+      "original": "Direction: Everything North is lucky",
+      "traduccion": "Dirección: Todo lo que quede al norte da suerte"
+    },
+    {
+      "linea": 1175,
+      "columna": "string",
+      "id": "150074",
+      "original": "Direction: Southeast, lucky",
+      "traduccion": "Dirección: Sudeste, buena suerte"
+    },
+    {
+      "linea": 1176,
+      "columna": "string",
+      "id": "150075",
+      "original": "Direction: Southwest, lucky",
+      "traduccion": "Dirección: Sudoeste, buena suerte"
+    },
+    {
+      "linea": 1177,
+      "columna": "string",
+      "id": "150076",
+      "original": "Direction: Northeast, lucky",
+      "traduccion": "Dirección: Nordeste, buena suerte"
+    },
+    {
+      "linea": 1178,
+      "columna": "string",
+      "id": "150077",
+      "original": "Direction: Northwest, lucky",
+      "traduccion": "Dirección: Noroeste, buena suerte"
+    },
+    {
+      "linea": 1179,
+      "columna": "string",
+      "id": "150078",
+      "original": "Direction: Unlucky, between you and the sky",
+      "traduccion": "Dirección: Mala suerte entre tú y el cielo"
+    },
+    {
+      "linea": 1180,
+      "columna": "string",
+      "id": "150079",
+      "original": "Direction: East",
+      "traduccion": "Dirección: Este"
+    },
+    {
+      "linea": 1181,
+      "columna": "string",
+      "id": "150080",
+      "original": "Direction: West",
+      "traduccion": "Dirección: Oeste"
+    },
+    {
+      "linea": 1182,
+      "columna": "string",
+      "id": "150081",
+      "original": "Direction: South",
+      "traduccion": "Dirección: Sur"
+    },
+    {
+      "linea": 1183,
+      "columna": "string",
+      "id": "150082",
+      "original": "Direction: North",
+      "traduccion": "Dirección: Norte"
+    },
+    {
+      "linea": 1184,
+      "columna": "string",
+      "id": "150083",
+      "original": "Direction: Center, on the bridge",
+      "traduccion": "Dirección: Al centro, en el puente"
+    },
+    {
+      "linea": 1185,
+      "columna": "string",
+      "id": "150084",
+      "original": "Direction: Center, park",
+      "traduccion": "Dirección: Al centro, en el parque"
+    },
+    {
+      "linea": 1186,
+      "columna": "string",
+      "id": "150085",
+      "original": "Direction: Northwest, forest",
+      "traduccion": "Dirección: Noroeste, bosque"
+    },
+    {
+      "linea": 1187,
+      "columna": "string",
+      "id": "150086",
+      "original": "Direction: Southwest, haunted house",
+      "traduccion": "Dirección: Sudoeste, casa embrujada"
+    },
+    {
+      "linea": 1188,
+      "columna": "string",
+      "id": "150087",
+      "original": "Direction: Up, rooftop is lucky",
+      "traduccion": "Dirección: Arriba, la azotea da suerte"
+    },
+    {
+      "linea": 1189,
+      "columna": "string",
+      "id": "150088",
+      "original": "Direction: Up, climb the stone steps",
+      "traduccion": "Dirección: Arriba, sube los escalones de piedra"
+    },
+    {
+      "linea": 1190,
+      "columna": "string",
+      "id": "150089",
+      "original": "Direction: Up, climb the hill",
+      "traduccion": "Dirección: Arriba, sube la colina"
+    },
+    {
+      "linea": 1191,
+      "columna": "string",
+      "id": "150090",
+      "original": "Direction: In the dark, shed is lucky",
+      "traduccion": "Dirección: En la oscuridad, el cobertizo da suerte"
+    },
+    {
+      "linea": 1192,
+      "columna": "string",
+      "id": "150091",
+      "original": "Direction: West, London",
+      "traduccion": "Dirección: Oeste, Londres"
+    },
+    {
+      "linea": 1193,
+      "columna": "string",
+      "id": "150092",
+      "original": "Direction: West, England",
+      "traduccion": "Dirección: Oeste, Inglaterra"
+    },
+    {
+      "linea": 1194,
+      "columna": "string",
+      "id": "150093",
+      "original": "Direction: Ireland, lucky",
+      "traduccion": "Dirección: Irlanda, buena suerte"
+    },
+    {
+      "linea": 1195,
+      "columna": "string",
+      "id": "150094",
+      "original": "Direction: Finland, lucky",
+      "traduccion": "Dirección: Finlandia, buena suerte"
+    },
+    {
+      "linea": 1196,
+      "columna": "string",
+      "id": "150095",
+      "original": "Direction: Deutschland",
+      "traduccion": "Dirección: Deutschland"
+    },
+    {
+      "linea": 1197,
+      "columna": "string",
+      "id": "150096",
+      "original": "Direction: Down the River Rhine",
+      "traduccion": "Dirección: Río Rin abajo"
+    },
+    {
+      "linea": 1198,
+      "columna": "string",
+      "id": "150097",
+      "original": "Direction: Greece",
+      "traduccion": "Dirección: Grecia"
+    },
+    {
+      "linea": 1199,
+      "columna": "string",
+      "id": "150098",
+      "original": "Direction: Vatican, unlucky",
+      "traduccion": "Dirección: Vaticano, mala suerte"
+    },
+    {
+      "linea": 1200,
+      "columna": "string",
+      "id": "150099",
+      "original": "Direction: Ganryuu Island in the Kanmon Straits",
+      "traduccion": "Dirección: Isla Ganryuu, en el estrecho de Kanmon"
+    },
+    {
+      "linea": 1201,
+      "columna": "string",
+      "id": "150100",
+      "original": "Direction: Until Babylon",
+      "traduccion": "Dirección: Hasta Babilonia"
+    },
+    {
+      "linea": 1202,
+      "columna": "string",
+      "id": "150101",
+      "original": "Direction: Akihabara Impure Thoughts Squad",
+      "traduccion": "Dirección: Escuadrón de pensamientos impuros de Akihabara"
+    },
+    {
+      "linea": 1203,
+      "columna": "string",
+      "id": "150102",
+      "original": "Direction: Want to see the sea?",
+      "traduccion": "Dirección: ¿Quieres ver el mar?"
+    },
+    {
+      "linea": 1204,
+      "columna": "string",
+      "id": "150103",
+      "original": "Direction: Find Saga",
+      "traduccion": "Dirección: Encuentra Saga"
+    },
+    {
+      "linea": 1205,
+      "columna": "string",
+      "id": "150104",
+      "original": "Direction: SAGA Saga",
+      "traduccion": "Dirección: SAGA Saga"
+    },
+    {
+      "linea": 1206,
+      "columna": "string",
+      "id": "150105",
+      "original": "Direction: Chiba Shiga Saga",
+      "traduccion": "Dirección: Chiba Shiga Saga"
+    },
+    {
+      "linea": 1207,
+      "columna": "string",
+      "id": "150106",
+      "original": "Direction: Welcome to Kyoto",
+      "traduccion": "Dirección: Bienvenido a Kioto"
+    },
+    {
+      "linea": 1208,
+      "columna": "string",
+      "id": "150107",
+      "original": "Direction: Raining again today in Nagasaki",
+      "traduccion": "Dirección: Hoy vuelve a llover en Nagasaki"
+    },
+    {
+      "linea": 1209,
+      "columna": "string",
+      "id": "150108",
+      "original": "Direction: Saitama, land of color",
+      "traduccion": "Dirección: Saitama, tierra de color"
+    },
+    {
+      "linea": 1210,
+      "columna": "string",
+      "id": "150109",
+      "original": "Direction: Koriyama in body and mind",
+      "traduccion": "Dirección: Koriyama en cuerpo y alma"
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "c213003cd26f945f5728607eb047a9202cb9d7bf81f20c052f9a19a5c8a9ab24",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4uetii6o8186sa36djeh3a07bk.epk",
+  "entradas": [
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "32558",
+      "original": "Looks like they've reserved the whole bridge for us tonight. How considerate.\"[wdash canskip=0]",
+      "traduccion": "Parece que nos reservaron todo el puente esta noche. Qué considerados.\"[wdash canskip=0]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "32559",
+      "original": "\"There should be better footing and visibility up here on the vehicle path...\"[lr]",
+      "traduccion": "\"Aquí, en la calzada, deberíamos tener mejor apoyo y visibilidad...\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "32560",
+      "original": "\"Saber, 10 o'clock! Spot the target!\"",
+      "traduccion": "\"¡Saber, a las diez! ¡Localiza al objetivo!\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "32561",
+      "original": "The second attack comes.[lr]",
+      "traduccion": "Llega el segundo ataque.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "32562",
+      "original": "Twenty seconds between each shot. A memory surfaces in the back of my mind, telling me there are three more to come.",
+      "traduccion": "Veinte segundos entre cada disparo. En el fondo de mi mente aflora un recuerdo que me dice que vienen tres más."
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "32563",
+      "original": "\"Found them![lr]",
+      "traduccion": "\"¡Lo encontré![lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "32564",
+      "original": "I can't see their exact position, but the shooter is on the roof of the Center Building...!\"[lr]",
+      "traduccion": "No veo su posición exacta, pero el tirador está en la azotea del Edificio Central...!\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "32565",
+      "original": "I expected no less of Saber.[lr]",
+      "traduccion": "No esperaba menos de Saber.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "32566",
+      "original": "The fact that she figured out where he was from a single shot is impressive.",
+      "traduccion": "Es impresionante que haya averiguado dónde estaba con un solo disparo."
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "32567",
+      "original": "\"What's going on!? That was[line len=2]no, only one person could have managed such an ambush![lr]",
+      "traduccion": "\"¡¿Qué pasa?! Eso fue[line len=2]no, ¡solo una persona podría tender semejante emboscada![lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "32568",
+      "original": "Why is he targeting us!? Don't tell me Archer of all people has decided to fight in the Holy Grail War again!\"",
+      "traduccion": "¡¿Por qué nos ataca?! ¡No me digas que justo Archer ha decidido volver a luchar en la Holy Grail War!\""
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "32569",
+      "original": "\"I don't know. All I do know is that he's serious. He's here to settle the score with us once and for all.[lr]",
+      "traduccion": "\"No lo sé. Lo único que sé es que va en serio. Vino a ajustar cuentas con nosotros de una vez por todas.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "32570",
+      "original": "Do we need to know anything more than that?\"",
+      "traduccion": "¿Necesitamos saber algo más?\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "32571",
+      "original": "\"You're right, Shirou. We can point fingers later. Right now, we will meet his challenge with our full strength[wvl][se storage=se083.wav][clfg textoff=0 time=300 rule=走る感じ(右から) storage=セイバー鎧06c(中)]...!\"",
+      "traduccion": "\"Tienes razón, Shirou. Ya habrá tiempo de buscar culpables. Ahora tenemos que responder a su desafío con todas nuestras fuerzas[wvl][se storage=se083.wav][clfg textoff=0 time=300 rule=走る感じ(右から) storage=セイバー鎧06c(中)]...!\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "32572",
+      "original": "The third shot.[lr]",
+      "traduccion": "El tercer disparo.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "32573",
+      "original": "Two left.[lr]",
+      "traduccion": "Quedan dos.[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "32574",
+      "original": "The fifth shot will knock Saber off balance, and the sixth will kill me.[lr]",
+      "traduccion": "El quinto hará que Saber pierda el equilibrio y el sexto me matará.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "32575",
+      "original": "With our current tactics, that outcome is inevitable.",
+      "traduccion": "Con nuestra táctica actual, ese desenlace es inevitable."
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "32576",
+      "original": "Archer's attacks grow more powerful with each shot.[lr]",
+      "traduccion": "Los ataques de Archer ganan potencia con cada disparo.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "32577",
+      "original": "Maybe he charges them with more magical energy each time Saber manages to defend against one.[lr]",
+      "traduccion": "Tal vez los cargue con más energía mágica cada vez que Saber logra defenderse de uno.[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "32578",
+      "original": "It took him 25 seconds to make this shot. The next one will probably take 30.[lr]",
+      "traduccion": "Tardó veinticinco segundos en hacer este disparo. El siguiente probablemente le lleve treinta.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "32579",
+      "original": "That delay is a weakness we can exploit.[lr]",
+      "traduccion": "Podemos aprovechar ese retraso.[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "32580",
+      "original": "After Saber blocks a shot, we can avoid the same fate as before if we close in before he finishes loading the next attack.",
+      "traduccion": "Si nos acercamos después de que Saber bloquee un disparo y antes de que cargue el siguiente, podemos evitar que se repita lo de antes."
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "32581",
+      "original": "...But how can I make that happen?[lr]",
+      "traduccion": "...¿Pero cómo lo hago?[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "32582",
+      "original": "He's four kilometers away as the crow flies. Double that if we have to navigate through the streets to get to him.[lr]",
+      "traduccion": "Está a cuatro kilómetros en línea recta. El doble si tenemos que ir por las calles.[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "32583",
+      "original": "Saber could strike back with her Noble Phantasm, but Excalibur's area of effect is too wide.",
+      "traduccion": "Saber podría responder con su Noble Phantasm, pero Excalibur cubre demasiada superficie."
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "32584",
+      "original": "She could wipe out the entire area around the Center Building. Plus, this is Archer we're talking about.[lr]",
+      "traduccion": "Podría arrasar toda la zona alrededor del Edificio Central. Además, estamos hablando de Archer.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "32585",
+      "original": "Someone who knows Saber well could come up with countermeasures against Excalibur.",
+      "traduccion": "Alguien que conoce bien a Saber puede tener preparado algo para contrarrestar Excalibur."
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "32586",
+      "original": "The obvious tactic to use against a capable sniper is to force him into close combat.[lr]",
+      "traduccion": "La táctica obvia contra un tirador hábil es obligarlo a luchar cuerpo a cuerpo.[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "32587",
+      "original": "But it's impossible to close in without him noticing.[lr]",
+      "traduccion": "Pero es imposible acercarnos sin que lo note.[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "32588",
+      "original": "In that case...we need to get into sword range at super-speed, before the sniper can react!",
+      "traduccion": "En ese caso... ¡tenemos que ponernos al alcance de la espada a toda velocidad, antes de que el tirador pueda reaccionar!"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "32589",
+      "original": "\"Saber!\"[lr]",
+      "traduccion": "\"¡Saber!\"[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "32590",
+      "original": "I shoot Saber a knowing gaze.[lr]",
+      "traduccion": "Le lanzo una mirada cómplice.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "32591",
+      "original": "Archer's eagle-eyed enough to read my lips.[lr]",
+      "traduccion": "Archer tiene vista de águila. Podría leerme los labios.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "32592",
+      "original": "This battle will be won or lost in an instant. We can't have him figuring out our next move.",
+      "traduccion": "Esta batalla se gana o se pierde en un instante. No podemos permitir que adivine nuestro próximo movimiento."
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "32593",
+      "original": "\"...It's possible, but I lack the magical energy to do so.[lr]",
+      "traduccion": "\"...Es posible, pero no tengo la energía mágica necesaria.[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "32594",
+      "original": "It pains me to say that even your full power is inadeq[line len=2]\"[lr]",
+      "traduccion": "Me duele decirlo, pero ni toda tu fuerza basta[line len=2]\"[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "32595",
+      "original": "\"It's enough. We have this.\"[lr]",
+      "traduccion": "\"Es suficiente. Tenemos esto.\"[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "32596",
+      "original": "The last Command Spell on my left hand.",
+      "traduccion": "El último Command Spell de mi mano izquierda."
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "32597",
+      "original": "\"Shirou! No, that is a last resort![lr]",
+      "traduccion": "\"¡Shirou! ¡No, eso es un último recurso![lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "32598",
+      "original": "Even if all goes well, who will be left to protect you!?\"",
+      "traduccion": "Aunque todo salga bien, ¡¿quién quedará para protegerte?!\""
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "32599",
+      "original": "\"I cannot agree to this proposal. We should retreat and regroup...!\"[lr]",
+      "traduccion": "\"No puedo aceptar esa propuesta. ¡Deberíamos retirarnos y reagruparnos...!\"[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "32600",
+      "original": "\"That's off the table. In fact, we tried that already.\"",
+      "traduccion": "\"Eso queda descartado. De hecho, ya lo intentamos.\""
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "32601",
+      "original": "If Saber was alone, she could retreat.[lr]",
+      "traduccion": "Si Saber estuviera sola, podría retirarse.[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "32602",
+      "original": "But if I'm here, Archer will take us both down.[lr]",
+      "traduccion": "Pero, si estoy aquí, Archer nos derribará a los dos.[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "32603",
+      "original": "The only way to cross this bridge is to bet everything on this opportunity, this fleeting chance.[lr]",
+      "traduccion": "La única forma de cruzar el puente es apostarlo todo a esta oportunidad fugaz.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "32604",
+      "original": "Even if we redid this battle over from the beginning, we wouldn't be able to redo [font italic=true]this[font italic=false].",
+      "traduccion": "Aunque repitiéramos el combate desde el principio, no podríamos repetir [font italic=true]esto[font italic=false]."
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "32605",
+      "original": "That's why we have to go in, all or nothing.[lr]",
+      "traduccion": "Por eso tenemos que lanzarnos. Todo o nada.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "32606",
+      "original": "[chgfg textoff=0 time=300 storage=セイバー鎧17a(遠)][move textoff=0 time=80 path=(263,165,255)(250,146,255)(246,176,255)(246,176,255)(246,176,255)(246,176,255)(246,176,255)(246,176,255)(246,176,255)(246,176,255)(105,159,0) storage=セイバー鎧17a(遠) accel=2 spline=1]It's no big deal to lose my Command Spell.[lr]",
+      "traduccion": "[chgfg textoff=0 time=300 storage=セイバー鎧17a(遠)][move textoff=0 time=80 path=(263,165,255)(250,146,255)(246,176,255)(246,176,255)(246,176,255)(246,176,255)(246,176,255)(246,176,255)(246,176,255)(246,176,255)(105,159,0) storage=セイバー鎧17a(遠) accel=2 spline=1]No pasa nada si pierdo mi Command Spell.[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "32607",
+      "original": "The only thing that matters is that we can beat him this once.[wm canskip=0][wm canskip=0][clfg textoff=0 time=300 storage=027_アチャ光点]",
+      "traduccion": "Lo único que importa es que podamos vencerlo esta vez.[wm canskip=0][wm canskip=0][clfg textoff=0 time=300 storage=027_アチャ光点]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "32608",
+      "original": "...The fourth shot.[lr]",
+      "traduccion": "...El cuarto disparo.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "32609",
+      "original": "Saber's reached the limit of her ability to fend off the attacks.",
+      "traduccion": "Saber ha llegado al límite de lo que puede resistir."
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "32610",
+      "original": "\"I'll back you up with a Command Spell. Can you make it there, Saber?\"[lr]",
+      "traduccion": "\"Te apoyaré con un Command Spell. ¿Puedes llegar hasta allá, Saber?\"[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "32611",
+      "original": "There's no time left.[lr]",
+      "traduccion": "Ya no queda tiempo.[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "32612",
+      "original": "This is the fastest I can manage, no matter how many times we repeat this.",
+      "traduccion": "Es lo más rápido que puedo hacerlo, por más veces que lo repitamos."
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "32613",
+      "original": "\"...Honestly, you always make such rash decisions.\"[wm canskip=0][lr]",
+      "traduccion": "\"...De verdad, siempre tomas decisiones tan precipitadas.\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "32614",
+      "original": "Saber makes a show of lowering her guard.[lr]",
+      "traduccion": "Saber baja la guardia de forma ostensible.[lr]"
+    }
+  ]
+}

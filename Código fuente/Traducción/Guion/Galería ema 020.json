@@ -1,0 +1,63 @@
+{
+  "sha256_origen": "737d495480125a5e2038fc288e72d57571e72fbab6f3db9e2ac73c097b118c04",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2aeeq51gheproei4n32m5mqv2a.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41523",
+      "original": "\"...Magical Girl Kaleido Ruby (Left).[br]...Zhuge Rin (Right).\"",
+      "traduccion": "\"...Magical Girl Kaleido Ruby (izquierda).[br]... Zhuge Rin (derecha).\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41525",
+      "original": "\"...Should we move on?\"",
+      "traduccion": "\"...¿Pasamos a la siguiente?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41526",
+      "original": "\"...Okay.\"",
+      "traduccion": "\"...Está bien.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41527",
+      "original": "\"...There's a comment, though.\"",
+      "traduccion": "\"...Aunque hay un comentario.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "41528",
+      "original": "\"Just kill me now.\"",
+      "traduccion": "\"Que alguien me mate de una vez.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "41529",
+      "original": "\"The character artist says,[lr]",
+      "traduccion": "\"El ilustrador de personajes dice:[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "41530",
+      "original": "'I feel like Rin is becoming the comic relief character.'\"",
+      "traduccion": "«Me parece que Rin se está convirtiendo en el alivio cómico».\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "41531",
+      "original": "\"...Comic[wvl canskip=0 time=400]...re[wvl canskip=0 time=400]...[cacheimage storage=凛巫女服01f頬(中)][wvl][movefg textoff=0 opacity=0 left=454 top=309 time=2000 accel=0 storage=凛巫女服01f頬(中)]relief[wvl canskip=0 time=400]...\"",
+      "traduccion": "\"...Ali[wvl canskip=0 time=400]... vio[wvl canskip=0 time=400]...[cacheimage storage=凛巫女服01f頬(中)][wvl][movefg textoff=0 opacity=0 left=454 top=309 time=2000 accel=0 storage=凛巫女服01f頬(中)]cómico[wvl canskip=0 time=400]...\""
+    }
+  ]
+}

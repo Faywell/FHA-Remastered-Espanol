@@ -1,0 +1,21 @@
+{
+  "sha256_origen": "a7b2c8138c6eabe6c6c006d68bc550683396421ba8a7fa326a90051f20a39bba",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2sgmt5d3qpn5idt4mtad3r6a3f.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45795",
+      "original": "\"All right, we won! Man, I'm beat! That guy using guns just has no style.\"",
+      "traduccion": "\"¡Bien, ganamos! Uf, estoy hecho polvo. El tipo de las armas no tiene nada de estilo.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45796",
+      "original": "\"Ahhh, Jeanne! I, Gilles de Rais, am ready to get on my knees and receive your sermon...\"",
+      "traduccion": "\"¡Aaah, Jeanne! Yo, Gilles de Rais, estoy listo para arrodillarme y recibir tu sermón...\""
+    }
+  ]
+}

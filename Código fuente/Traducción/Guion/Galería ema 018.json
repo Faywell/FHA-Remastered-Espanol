@@ -1,0 +1,63 @@
+{
+  "sha256_origen": "60d093410ff687318277d6806a9d383912cbaf8494ee7860dca8db5708611214",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4iumc74uh80i06ft0nlsncd43p.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41509",
+      "original": "\"Mitsuzuri Ayako's Personal Outfit (Left), [br]Kyudo outfit variations (Center), [br]and Issei Ryudou's Personal Outfit (Right), eh?\"",
+      "traduccion": "\"La ropa de calle de Mitsuzuri Ayako (izquierda), [br]las variantes de su atuendo de kyudo (centro) [br]y la ropa de calle de Issei Ryudou (derecha), ¿eh?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41510",
+      "original": "\"It wouldn't look out of place at all if they traded clothes.\"",
+      "traduccion": "\"Si se intercambiaran la ropa, no desentonarían para nada.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41511",
+      "original": "\"That could be interpreted as a compliment.\"",
+      "traduccion": "\"Eso podría interpretarse como un cumplido.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41512",
+      "original": "\"Then I take it back![lr]",
+      "traduccion": "\"¡Entonces me retracto![lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41513",
+      "original": "Clothes for slender people wouldn't look good at all on Ryudou, also his skin isn't pretty, [cacheimage storage=凛巫女服01i(中)][wvl][chgfg time=300 storage=凛巫女服01i(中)]all soft and smooth without a single blemish, grrr!\"",
+      "traduccion": "¡A Ryudou no le quedaría nada bien la ropa para gente delgada, y su piel tampoco es bonita, [cacheimage storage=凛巫女服01i(中)][wvl][chgfg time=300 storage=凛巫女服01i(中)]tan suave y tersa y sin una sola imperfección, grrr!\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "41514",
+      "original": "\"Mitsuzuri's kyudo outfit always suits her so well...\"",
+      "traduccion": "\"El atuendo de kyudo siempre le queda muy bien a Mitsuzuri...\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "41515",
+      "original": "\"Yeah, [wvl canskip=0 time=400]it's good. [wvl canskip=0 time=400]Real good.[br][wvl canskip=0 time=400]There's also one bow-related Servant who may or may not look good in it? Oh come on, gimme a break.\"[wvs][move textoff=0 time=220 path=(107,136,255)(94,145,255)(64,160,0) storage=020_溜息 accel=-2 spline=1][wm canskip=0]",
+      "traduccion": "\"Sí, [wvl canskip=0 time=400]le queda bien. [wvl canskip=0 time=400]Muy bien.[br][wvl canskip=0 time=400]¿Y también hay un Servant que usa arco al que quizá le quedaría bien? Vamos, dame un respiro.\"[wvs][move textoff=0 time=220 path=(107,136,255)(94,145,255)(64,160,0) storage=020_溜息 accel=-2 spline=1][wm canskip=0]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "41516",
+      "original": "\"So it did bother you.\"",
+      "traduccion": "\"Así que sí te molestó.\""
+    }
+  ]
+}

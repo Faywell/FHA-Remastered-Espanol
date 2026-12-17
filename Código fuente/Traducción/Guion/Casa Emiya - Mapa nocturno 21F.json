@@ -1,0 +1,511 @@
+{
+  "sha256_origen": "41c5f9220c6acec71cbefc4d808ced31c3955c2f51ca36228b5947b403297026",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/53162fvbon0ffb02noqp8d80mg.epk",
+  "entradas": [
+    {
+      "linea": 336,
+      "columna": "text",
+      "id": "28557",
+      "original": "\"Huh, what do you mean?\"",
+      "traduccion": "\"¿Eh? ¿Qué quieres decir?\""
+    },
+    {
+      "linea": 337,
+      "columna": "text",
+      "id": "28558",
+      "original": "\"When we dueled with practice swords, it always ended in verbal arguments. And when we faced each other in competitions, even if I bested him, I was never formally recognized as the winner by him.[lr]",
+      "traduccion": "\"Cuando nos batíamos con espadas de práctica, siempre acabábamos discutiendo. Y cuando nos enfrentábamos en un torneo, aunque yo lo venciera, jamás me reconocía formalmente como ganadora.[lr]"
+    },
+    {
+      "linea": 338,
+      "columna": "text",
+      "id": "28559",
+      "original": "[chgfg mono=1 fliplr=0 color=0xBB464646 time=300 storage=藤02a腕a(中)]Not once did I ever have a clear victory where I could shout in joy.\"",
+      "traduccion": "[chgfg mono=1 fliplr=0 color=0xBB464646 time=300 storage=藤02a腕a(中)]Ni una sola vez pude celebrar una victoria indiscutible\"."
+    },
+    {
+      "linea": 339,
+      "columna": "text",
+      "id": "28560",
+      "original": "\"Like telling you that you lost because you threw away your sheath or that you shouldn't consider it a win since you didn't finish him off?\"[lr]",
+      "traduccion": "\"¿Te decía que habías perdido por tirar la vaina o que no contaba como victoria porque no lo habías rematado?\"[lr]"
+    },
+    {
+      "linea": 340,
+      "columna": "text",
+      "id": "28561",
+      "original": "\"That was only the beginning of it.[lr]",
+      "traduccion": "\"Eso era solo el principio.[lr]"
+    },
+    {
+      "linea": 341,
+      "columna": "text",
+      "id": "28562",
+      "original": "\"...Uh-huh. You really were at odds with each other.\"",
+      "traduccion": "\"...Ya veo. Sí que se llevaban la contraria\"."
+    },
+    {
+      "linea": 342,
+      "columna": "text",
+      "id": "28563",
+      "original": "\"No one could beat my brother in debate.[lr]",
+      "traduccion": "\"Nadie podía ganarle a mi hermano en una discusión.[lr]"
+    },
+    {
+      "linea": 343,
+      "columna": "text",
+      "id": "28564",
+      "original": "He's the most articulate knight I know.\"[lr]",
+      "traduccion": "Es el caballero más elocuente que conozco\".[lr]"
+    },
+    {
+      "linea": 344,
+      "columna": "text",
+      "id": "28565",
+      "original": "\"Is that supposed to impress us?\"[lr]",
+      "traduccion": "\"¿Se supone que eso debe impresionarnos?\"[lr]"
+    },
+    {
+      "linea": 345,
+      "columna": "text",
+      "id": "28566",
+      "original": "\"...Ahaha. I'm getting déjà vu, somehow.\"[lr]",
+      "traduccion": "\"...Ja, ja. Por algún motivo siento un déjà vu\".[lr]"
+    },
+    {
+      "linea": 346,
+      "columna": "text",
+      "id": "28567",
+      "original": "\"Me too. Does he have curly hair?\"[lr]",
+      "traduccion": "\"Yo también. ¿Tiene el cabello rizado?\"[lr]"
+    },
+    {
+      "linea": 347,
+      "columna": "text",
+      "id": "28568",
+      "original": "\"I see. You picked up your eloquence from your brother.\"",
+      "traduccion": "\"Ya veo. Aprendiste a expresarte de tu hermano\"."
+    },
+    {
+      "linea": 348,
+      "columna": "text",
+      "id": "28569",
+      "original": "\"No, I can't even compare to him.[lr]",
+      "traduccion": "\"No, ni siquiera puedo compararme con él.[lr]"
+    },
+    {
+      "linea": 349,
+      "columna": "text",
+      "id": "28570",
+      "original": "[chgfg textoff=0 mono=1 fliplr=1 color=0xBB464646 time=200 storage=桜私服08a(中)]Sir Kay was so talkative that people said even a fire drake would flee from his rhetoric.\"[lr]",
+      "traduccion": "[chgfg textoff=0 mono=1 fliplr=1 color=0xBB464646 time=200 storage=桜私服08a(中)]Sir Kay hablaba tanto que, según decían, hasta un dragón de fuego huiría ante su retórica\".[lr]"
+    },
+    {
+      "linea": 350,
+      "columna": "text",
+      "id": "28571",
+      "original": "\"...Yeah. Good thing he didn't rub off on you too much, then.\"",
+      "traduccion": "\"...Sí. Menos mal que no se te pegó demasiado, entonces\"."
+    },
+    {
+      "linea": 351,
+      "columna": "text",
+      "id": "28572",
+      "original": "\"What are you saying, Shirou?[lr]",
+      "traduccion": "\"¿Qué dices, Shirou?[lr]"
+    },
+    {
+      "linea": 352,
+      "columna": "text",
+      "id": "28573",
+      "original": "Such talents are indispensable in politics, as I would later learn to my great regret.[lr]",
+      "traduccion": "Esas aptitudes son indispensables en la política, como luego aprendería para mi pesar.[lr]"
+    },
+    {
+      "linea": 353,
+      "columna": "text",
+      "id": "28574",
+      "original": "[chgfg textoff=0 mono=1 fliplr=0 color=0xBB464646 time=300 storage=藤02a腕a(中)]He only ever gave me his most candid counsel.\"",
+      "traduccion": "[chgfg textoff=0 mono=1 fliplr=0 color=0xBB464646 time=300 storage=藤02a腕a(中)]Siempre me dio sus consejos más sinceros\"."
+    },
+    {
+      "linea": 354,
+      "columna": "text",
+      "id": "28575",
+      "original": "\"He didn't let it get to his head, then.\"[lr]",
+      "traduccion": "\"Entonces no dejó que se le subiera a la cabeza\".[lr]"
+    },
+    {
+      "linea": 355,
+      "columna": "text",
+      "id": "28576",
+      "original": "\"Correct.[lr]",
+      "traduccion": "\"Así es.[lr]"
+    },
+    {
+      "linea": 356,
+      "columna": "text",
+      "id": "28577",
+      "original": "I was never much good at the minutiae of military logistics.[lr]",
+      "traduccion": "Nunca fui buena con los pormenores de la logística militar.[lr]"
+    },
+    {
+      "linea": 357,
+      "columna": "text",
+      "id": "28578",
+      "original": "But he missed no detail. Not even a single tent stake was unaccounted for under his watch.[lr]",
+      "traduccion": "Pero a él no se le escapaba nada. Bajo su supervisión no se perdía ni una estaca de tienda.[lr]"
+    },
+    {
+      "linea": 358,
+      "columna": "text",
+      "id": "28579",
+      "original": "Sir Kay is the only man whom I would place my full trust in to command a rear guard.\"",
+      "traduccion": "Sir Kay es el único hombre en quien confiaría plenamente para comandar la retaguardia\"."
+    },
+    {
+      "linea": 359,
+      "columna": "text",
+      "id": "28580",
+      "original": "\"So he's foul-mouthed, cheap, and weak to boot.\"[lr]",
+      "traduccion": "\"Así que es malhablado, tacaño y, para colmo, débil\".[lr]"
+    },
+    {
+      "linea": 361,
+      "columna": "text",
+      "id": "28582",
+      "original": "He was eloquent, an excellent governor, and had a strong understanding of his own capabilities!\"[lr]",
+      "traduccion": "¡Era elocuente, un excelente administrador y conocía bien sus propias capacidades!\"[lr]"
+    },
+    {
+      "linea": 362,
+      "columna": "text",
+      "id": "28583",
+      "original": "\"Aren't you lying through your teeth?\"[lr]",
+      "traduccion": "\"¿No estarás mintiendo descaradamente?\"[lr]"
+    },
+    {
+      "linea": 363,
+      "columna": "text",
+      "id": "28584",
+      "original": "\"Where might is the master, justice is its servant.\"[lr]",
+      "traduccion": "\"Donde manda la fuerza, la justicia está a su servicio\".[lr]"
+    },
+    {
+      "linea": 364,
+      "columna": "text",
+      "id": "28585",
+      "original": "Rin whispers into Saber's ear.",
+      "traduccion": "Rin le susurra al oído a Saber."
+    },
+    {
+      "linea": 365,
+      "columna": "text",
+      "id": "28586",
+      "original": "\"Hey, did Kay know you were a girl?\"[lr]",
+      "traduccion": "\"Oye, ¿Kay sabía que eras una chica?\"[lr]"
+    },
+    {
+      "linea": 366,
+      "columna": "text",
+      "id": "28587",
+      "original": "\"Of course. We ate and slept together.[lr]",
+      "traduccion": "\"Por supuesto. Comíamos y dormíamos juntos.[lr]"
+    },
+    {
+      "linea": 367,
+      "columna": "text",
+      "id": "28588",
+      "original": "But Merlin sternly warned him not to tell anyone, and he kept the secret for the rest of his life.\"",
+      "traduccion": "Pero Merlin le advirtió con severidad que no se lo contara a nadie, y guardó el secreto el resto de su vida\"."
+    },
+    {
+      "linea": 368,
+      "columna": "text",
+      "id": "28589",
+      "original": "\"Though, there was just one time when Kay...[lr]",
+      "traduccion": "\"Aunque hubo una vez que Kay...[lr]"
+    },
+    {
+      "linea": 369,
+      "columna": "text",
+      "id": "28590",
+      "original": "I mean, my brother...[lr]",
+      "traduccion": "Quiero decir, mi hermano...[lr]"
+    },
+    {
+      "linea": 370,
+      "columna": "text",
+      "id": "28591",
+      "original": "was taking care of me when I was ill with a cold...\"",
+      "traduccion": "me cuidó cuando estaba resfriada...\"."
+    },
+    {
+      "linea": 372,
+      "columna": "text",
+      "id": "28593",
+      "original": "\"It's a nursing event!\"[lr]",
+      "traduccion": "\"¡Una escena de cuidados!\"[lr]"
+    },
+    {
+      "linea": 373,
+      "columna": "text",
+      "id": "28594",
+      "original": "[se volume=40 storage=se075.wav]The girls huddle around Saber.[lr]",
+      "traduccion": "[se volume=40 storage=se075.wav]Las chicas se apiñan alrededor de Saber.[lr]"
+    },
+    {
+      "linea": 374,
+      "columna": "text",
+      "id": "28595",
+      "original": "What is this feeling of alienation?",
+      "traduccion": "¿Por qué siento que me están dejando de lado?"
+    },
+    {
+      "linea": 375,
+      "columna": "text",
+      "id": "28596",
+      "original": "\"Our mother was out of the house, and it was raining, so my brother and I were alone together.\"[lr]",
+      "traduccion": "\"Nuestra madre había salido y llovía, así que mi hermano y yo nos quedamos solos\".[lr]"
+    },
+    {
+      "linea": 376,
+      "columna": "text",
+      "id": "28597",
+      "original": "\"And?\"[lr]",
+      "traduccion": "\"¿Y?\"[lr]"
+    },
+    {
+      "linea": 377,
+      "columna": "text",
+      "id": "28598",
+      "original": "\"Go on.\"",
+      "traduccion": "\"Sigue\"."
+    },
+    {
+      "linea": 378,
+      "columna": "text",
+      "id": "28599",
+      "original": "\"He did something dirty, right?\"[lr]",
+      "traduccion": "\"Hizo algo indecente, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 379,
+      "columna": "text",
+      "id": "28600",
+      "original": "\"Huh?\"",
+      "traduccion": "\"¿Eh?\""
+    },
+    {
+      "linea": 380,
+      "columna": "text",
+      "id": "28601",
+      "original": "\"What sort of behavior do you mean?\"[lr]",
+      "traduccion": "\"¿A qué clase de cosas te refieres?\"[lr]"
+    },
+    {
+      "linea": 381,
+      "columna": "text",
+      "id": "28602",
+      "original": "\"U-um...like a kiss.\"[lr]",
+      "traduccion": "\"E-eh... un beso, por ejemplo\".[lr]"
+    },
+    {
+      "linea": 382,
+      "columna": "text",
+      "id": "28603",
+      "original": "\"I see.[lr]",
+      "traduccion": "\"Ya veo.[lr]"
+    },
+    {
+      "linea": 383,
+      "columna": "text",
+      "id": "28604",
+      "original": "If I asked him that, he would probably tell me that the kiss of a caterpillar would make me feel better.\"[lr]",
+      "traduccion": "Si le hubiera pedido eso, seguramente me habría dicho que un beso de oruga me haría sentir mejor\".[lr]"
+    },
+    {
+      "linea": 384,
+      "columna": "text",
+      "id": "28605",
+      "original": "\"...Oh. I think I have an idea of what he was like now.\"",
+      "traduccion": "\"...Ah. Creo que ya me hago una idea de cómo era\"."
+    },
+    {
+      "linea": 385,
+      "columna": "text",
+      "id": "28606",
+      "original": "\"Kay said this: [lr]",
+      "traduccion": "\"Kay me dijo: [lr]"
+    },
+    {
+      "linea": 386,
+      "columna": "text",
+      "id": "28607",
+      "original": "'If you die now, it'll be all kinds of trouble for me.[lr]",
+      "traduccion": "'Si te mueres ahora, me vas a causar toda clase de problemas.[lr]"
+    },
+    {
+      "linea": 387,
+      "columna": "text",
+      "id": "28608",
+      "original": "So hurry up and get better. In return, I'll do anything you want today.'\"",
+      "traduccion": "Así que apúrate y ponte bien. A cambio, hoy haré lo que tú quieras'\"."
+    },
+    {
+      "linea": 388,
+      "columna": "text",
+      "id": "28609",
+      "original": "\"I told him there was nothing I wanted, but he was insistent, so I told him that I wanted to have a dream.[lr]",
+      "traduccion": "\"Le dije que no quería nada, pero insistió. Así que le dije que quería tener un sueño.[lr]"
+    },
+    {
+      "linea": 389,
+      "columna": "text",
+      "id": "28610",
+      "original": "A dream of a lion running in a meadow...\"[lr]",
+      "traduccion": "Soñar con un león que corriera por una pradera...\".[lr]"
+    },
+    {
+      "linea": 390,
+      "columna": "text",
+      "id": "28611",
+      "original": "\"That's a big ask.\"",
+      "traduccion": "\"Vaya petición\"."
+    },
+    {
+      "linea": 391,
+      "columna": "text",
+      "id": "28612",
+      "original": "\"But my brother just said, 'all right,' and left the room.\"",
+      "traduccion": "\"Pero mi hermano solo dijo 'está bien' y salió del cuarto\"."
+    },
+    {
+      "linea": 392,
+      "columna": "text",
+      "id": "28613",
+      "original": "\"The next day, I found a handcarved wooden doll under my pillow.[lr]",
+      "traduccion": "\"Al día siguiente encontré bajo la almohada una figura de madera tallada a mano.[lr]"
+    },
+    {
+      "linea": 393,
+      "columna": "text",
+      "id": "28614",
+      "original": "It looked more like a cross between a cat and dog than a lion, but it made me very happy.\"",
+      "traduccion": "Parecía más un cruce de perro y gato que un león, pero me hizo muy feliz\"."
+    },
+    {
+      "linea": 394,
+      "columna": "text",
+      "id": "28615",
+      "original": "\"Once I got better, I made sure to thank my brother.[lr]",
+      "traduccion": "\"Cuando me recuperé, me aseguré de darle las gracias a mi hermano.[lr]"
+    },
+    {
+      "linea": 395,
+      "columna": "text",
+      "id": "28616",
+      "original": "I told him that I got to see that dream, thanks to him.\"",
+      "traduccion": "Le dije que, gracias a él, había tenido ese sueño\"."
+    },
+    {
+      "linea": 396,
+      "columna": "text",
+      "id": "28617",
+      "original": "\"By the way, he reacted with extreme skepticism.[lr]",
+      "traduccion": "\"Por cierto, reaccionó con mucho escepticismo.[lr]"
+    },
+    {
+      "linea": 397,
+      "columna": "text",
+      "id": "28618",
+      "original": "I was worried that my clumsy flattery angered him, but he was more shocked by his own wood carving.\"",
+      "traduccion": "Temí que mi torpe halago lo hubiera molestado, pero estaba más impresionado con su propia talla\"."
+    },
+    {
+      "linea": 398,
+      "columna": "text",
+      "id": "28619",
+      "original": "\"He said this, sadly: [lr]",
+      "traduccion": "\"Me dijo con tristeza: [lr]"
+    },
+    {
+      "linea": 399,
+      "columna": "text",
+      "id": "28620",
+      "original": "'There's no way. The lion I carved couldn't kill a mouse. It's an old lion that's about to kick the bucket.'\"[lr]",
+      "traduccion": "'No puede ser. El león que tallé no podría matar ni un ratón. Es un león viejo al que le queda poco de vida'\".[lr]"
+    },
+    {
+      "linea": 401,
+      "columna": "text",
+      "id": "28622",
+      "original": "Tohsaka is rolling on the floor, clutching her stomach.[wshock canskip=0][chgfg textoff=0 mono=1 fliplr=1 color=0xBB464646 time=300 storage=イリヤ10a(中)] She's taking this with way too much good humor.",
+      "traduccion": "Tohsaka rueda por el suelo, agarrándose el estómago.[wshock canskip=0][chgfg textoff=0 mono=1 fliplr=1 color=0xBB464646 time=300 storage=イリヤ10a(中)] Se lo está tomando con demasiado buen humor."
+    },
+    {
+      "linea": 402,
+      "columna": "text",
+      "id": "28623",
+      "original": "\"Was he afraid that the lion he carved might attack you in your dreams?\"[lr]",
+      "traduccion": "\"¿Tenía miedo de que el león que talló te atacara en sueños?\"[lr]"
+    },
+    {
+      "linea": 403,
+      "columna": "text",
+      "id": "28624",
+      "original": "\"Most likely.\"[lr]",
+      "traduccion": "\"Seguramente\".[lr]"
+    },
+    {
+      "linea": 404,
+      "columna": "text",
+      "id": "28625",
+      "original": "\"Your brother sounds adorable.\"",
+      "traduccion": "\"Tu hermano parece adorable\"."
+    },
+    {
+      "linea": 405,
+      "columna": "text",
+      "id": "28626",
+      "original": "\"Hee...hee...hilarious...[lr]",
+      "traduccion": "\"Je... je... Qué divertido...[lr]"
+    },
+    {
+      "linea": 406,
+      "columna": "text",
+      "id": "28627",
+      "original": "S-Sakura? What should I carve you the next time you catch a cold? A dying cat? Or a pig?\"[lr]",
+      "traduccion": "¿S-Sakura? ¿Qué quieres que te talle la próxima vez que te resfríes? ¿Un gato moribundo? ¿O un cerdo?\"[lr]"
+    },
+    {
+      "linea": 407,
+      "columna": "text",
+      "id": "28628",
+      "original": "\"Carve yourself. (mumbling)\"",
+      "traduccion": "\"Tállate a ti misma. (murmura)\""
+    },
+    {
+      "linea": 408,
+      "columna": "text",
+      "id": "28629",
+      "original": "\"H-hmph. I guess they couldn't even buy you a stuffed animal.\"[lr]",
+      "traduccion": "\"E-eh. Supongo que ni siquiera podían comprarte un peluche\".[lr]"
+    },
+    {
+      "linea": 409,
+      "columna": "text",
+      "id": "28630",
+      "original": "\"Yes. We were a family of knights who contented ourselves with honorable poverty.\"",
+      "traduccion": "\"Así es. Éramos una familia de caballeros que se conformaba con una pobreza honrada\"."
+    },
+    {
+      "linea": 410,
+      "columna": "text",
+      "id": "28631",
+      "original": "\"Okay, I'll go next.[lr]",
+      "traduccion": "\"Bien, yo voy después.[lr]"
+    }
+  ]
+}

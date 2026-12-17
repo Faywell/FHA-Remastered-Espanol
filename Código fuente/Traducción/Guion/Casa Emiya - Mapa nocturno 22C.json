@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "4b29d0360f6964fcc2b074a75aeb800a344f5750cd1b599e03ee4d8c25b0bca4",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4h3qkekrle62nckfhkn4eu02mc.epk",
+  "entradas": [
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "29076",
+      "original": "\"Meow? [cacheimage storage=凛私服10e頬(近)][wvl canskip=false time=400][chgfg time=300 storage=凛私服10e頬(近) textoff=0]What're you meowing about, Meowsviel? I didn't even meow anything...\"",
+      "traduccion": "\"¿Miau? [cacheimage storage=凛私服10e頬(近)][wvl canskip=false time=400][chgfg time=300 storage=凛私服10e頬(近) textoff=0]¿De qué estás miaublando, Miausviel? Yo no maullé nada...\"."
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "29077",
+      "original": "You're cat-talking all of your words, [chgfg time=300 storage=イリヤ07b(近),凛私服12c(近) textoff=0]Tohsaka. Also, that was a very unique way of saying Illya's name.[lr]",
+      "traduccion": "Estás maullando cada palabra, [chgfg time=300 storage=イリヤ07b(近),凛私服12c(近) textoff=0]Tohsaka. Y esa fue una forma bastante peculiar de decir el nombre de Illya.[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "29078",
+      "original": "While I look on, impressed, Illya is giving Rin a dubious expression. She doesn't like felines.",
+      "traduccion": "Mientras miro, impresionado, Illya observa a Rin con recelo. No le gustan los felinos."
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "29079",
+      "original": "\"Ahah, hoo, meow. Something feels meowy good, [cacheimage storage=凛私服13b頬(近)][wvl][chgfg time=300 storage=凛私服13b頬(近) textoff=0]so why aren't you drinking meowr, Shirou?\"",
+      "traduccion": "\"Ajá, uf, miau. Esto se siente miauravilloso, [cacheimage storage=凛私服13b頬(近)][wvl][chgfg time=300 storage=凛私服13b頬(近) textoff=0]¿por qué no bebes un poquito más, Shirou?\""
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "29080",
+      "original": "Something is clearly wrong with Tohsaka now.[lr]",
+      "traduccion": "Está claro que a Tohsaka le pasa algo.[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "29081",
+      "original": "[chgfg time=300 storage=凛私服05g(近) textoff=0]Could it be that she's actually completely mentally sound, but the elixir has applied some weird cat filter to her behavior?",
+      "traduccion": "[chgfg time=300 storage=凛私服05g(近) textoff=0]¿Será que en realidad está en sus cabales y el elixir le ha puesto una especie de filtro de gato a todo lo que hace?"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "29082",
+      "original": "Saber is still silent.[wm canskip=0][wm canskip=0][wm canskip=0][lr]",
+      "traduccion": "Saber sigue en silencio.[wm canskip=0][wm canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "29083",
+      "original": "\"[movefg opacity=255 left=-523 top=70 time=300 accel=2 storage=セイバー私服01e(近) textoff=0][movefg opacity=255 time=400 pos=c accel=-2 storage=イリヤ07b(近) textoff=0]Hey Illya, are you sure this elixir is safe?\"[wm canskip=0][wm canskip=0][lr]",
+      "traduccion": "\"[movefg opacity=255 left=-523 top=70 time=300 accel=2 storage=セイバー私服01e(近) textoff=0][movefg opacity=255 time=400 pos=c accel=-2 storage=イリヤ07b(近) textoff=0]Oye, Illya, ¿segura de que podemos tomar este elixir?\"[wm canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "29084",
+      "original": "\"Huh? That's weird... Don't tell me...\"",
+      "traduccion": "\"¿Eh? Qué raro... No me digas...\"."
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "29085",
+      "original": "[chgfg time=300 storage=イリヤ10c(近) textoff=0]Perplexed, Illya uncorks the bottle and takes a whiff of its contents...[lr]",
+      "traduccion": "[chgfg time=300 storage=イリヤ10c(近) textoff=0]Desconcertada, Illya descorcha la botella y huele el contenido...[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "29086",
+      "original": "\"Ah... Ah, aha...\"[lr]",
+      "traduccion": "\"Ah... Ah, ajá...\".[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "29087",
+      "original": "\"Hey! What's the matter, Illya!?\"[lr]",
+      "traduccion": "\"¡Oye! ¿¡Qué pasa, Illya!?\"[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "29088",
+      "original": "\"Oh, Leys must have added some test samples into this bottle because they all look the same. I was bound to mix them up.\"",
+      "traduccion": "\"Ah, Leys debe de haber puesto unas muestras experimentales en esta botella. Como todas las botellas son iguales, era cuestión de tiempo que las confundiera\"."
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "29089",
+      "original": "[chgfg time=300 storage=イリヤ06e(近) textoff=0]Illya says \"tee-hee\" and mockingly bops herself on the head.[lr]",
+      "traduccion": "[chgfg time=300 storage=イリヤ06e(近) textoff=0]Illya suelta un «je, je» y se da un golpecito en la cabeza, como si fuera una broma.[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "29090",
+      "original": "She's complaining about Leys, who isn't here.",
+      "traduccion": "Le está echando la culpa a Leys, que ni siquiera está aquí."
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "29091",
+      "original": "\"I never thought this would happen when I snuck this out from under Sella's nose...\"[lr]",
+      "traduccion": "\"Nunca imaginé que pasaría esto cuando se lo saqué a Sella delante de sus narices...\".[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "29092",
+      "original": "\"Did you just say 'test samples'?\"[lr]",
+      "traduccion": "\"¿Dijiste 'muestras experimentales'?\"[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "29093",
+      "original": "\"Yeah. They cause funny things to happen, but they're basically harmless. Now Rin's reaction makes sense.\"",
+      "traduccion": "\"Sí. Hacen que pasen cosas raras, pero son prácticamente inofensivas. Ahora entiendo lo de Rin\"."
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "29094",
+      "original": "\"Well, stop beating around the bush, Meowsviel, [cacheimage storage=イリヤ07d(近)][wvl][chgfg time=300 storage=イリヤ07d(近) textoff=0]and tell us what you kneow!\"[lr]",
+      "traduccion": "\"Pues déjate de rodeos, Miausviel, [cacheimage storage=イリヤ07d(近)][wvl][chgfg time=300 storage=イリヤ07d(近) textoff=0]¡y dime lo que sabemiaus!\"[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "29095",
+      "original": "[move time=150 path=(123,30,255)(149,23,255)(124,30,255)(153,23,255) storage=凛私服05g(近) accel=0 spline=1 textoff=0][move time=180 path=(9,211,255)(21,200,255)(9,209,255)(24,201,255) storage=イリヤ07d(近) accel=0 spline=1 textoff=0]...So this is the effect of the test sample.[lr]",
+      "traduccion": "[move time=150 path=(123,30,255)(149,23,255)(124,30,255)(153,23,255) storage=凛私服05g(近) accel=0 spline=1 textoff=0][move time=180 path=(9,211,255)(21,200,255)(9,209,255)(24,201,255) storage=イリヤ07d(近) accel=0 spline=1 textoff=0]...Así que este es el efecto de la muestra.[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "29096",
+      "original": "Is it a drug that jumbles your senses and speech?[wm canskip=0][wm canskip=0]",
+      "traduccion": "¿Es una droga que confunde los sentidos y el habla?[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "29097",
+      "original": "\"It has a hallucinogenic effect. Some of your senses become more susceptible to possession or hypnosis... It probably manifested that way because you like cats.\"[lr]",
+      "traduccion": "\"Tiene un efecto alucinógeno. Algunos sentidos se vuelven más susceptibles a la posesión o la hipnosis... Seguro que te dio así porque te gustan los gatos\".[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "29098",
+      "original": "\"Myay... [cacheimage storage=凛私服13c(近)][wvl canskip=false time=400][chgfg time=200 storage=凛私服13c(近) textoff=0]Myay whaaaat!?\"",
+      "traduccion": "\"Miau... [cacheimage storage=凛私服13c(近)][wvl canskip=false time=400][chgfg time=200 storage=凛私服13c(近) textoff=0]¿¡Miau quée!?\""
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "29099",
+      "original": "\"So stop meowing, Rin. You know I don't like it.\"[lr]",
+      "traduccion": "\"Entonces deja de maullar, Rin. Sabes que no me gusta\".[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "29100",
+      "original": "[move time=150 path=(123,30,255)(149,23,255)(124,30,255)(153,23,255) storage=凛私服05g(近) accel=0 spline=1 textoff=0][move time=170 path=(-8,215,255)(4,208,255)(-7,216,255)(5,207,255) storage=イリヤ08b(近) accel=0 spline=1 textoff=0]Tohsaka smirks at Illya with undisguised glee.[wm canskip=0][wm canskip=0]",
+      "traduccion": "[move time=150 path=(123,30,255)(149,23,255)(124,30,255)(153,23,255) storage=凛私服05g(近) accel=0 spline=1 textoff=0][move time=170 path=(-8,215,255)(4,208,255)(-7,216,255)(5,207,255) storage=イリヤ08b(近) accel=0 spline=1 textoff=0]Tohsaka le sonríe con malicia, sin el menor disimulo.[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "29101",
+      "original": "[chgfg time=200 storage=凛私服06b(近) textoff=0]Thank goodness I got a bad feeling and didn't drink any more than I already have. Yeah, [chgfg time=200 storage=凛私服10e頬(近) textoff=0]there's something wrong with anyone who would chug down a whole glass after smelling that.[chgfg time=200 storage=凛私服09d(近) textoff=0][lr]",
+      "traduccion": "[chgfg time=200 storage=凛私服06b(近) textoff=0]Menos mal que me dio mala espina y no tomé más. Sí, [chgfg time=200 storage=凛私服10e頬(近) textoff=0]algo no anda bien en quien se toma un vaso entero después de oler eso.[chgfg time=200 storage=凛私服09d(近) textoff=0][lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "29102",
+      "original": "Hm?",
+      "traduccion": "¿Mmm?"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "29103",
+      "original": "\"Now that it's come to this, Meowsviel... [cacheimage storage=イリヤ06d(近),凛私服01a(近)][wvl][chgfg time=200 storage=イリヤ06d(近),凛私服01a(近) textoff=0][cacheimage storage=イリヤ08e(近),凛私服17a頬(近)][wvl canskip=false time=600][chgfg time=200 storage=イリヤ08e(近),凛私服17a頬(近) textoff=0][shock vmax=20 time=1000 count=-12]Meowmeowmeowmeow!\"[lr]",
+      "traduccion": "\"Ya que hemos llegado a esto, Miausviel... [cacheimage storage=イリヤ06d(近),凛私服01a(近)][wvl][chgfg time=200 storage=イリヤ06d(近),凛私服01a(近) textoff=0][cacheimage storage=イリヤ08e(近),凛私服17a頬(近)][wvl canskip=false time=600][chgfg time=200 storage=イリヤ08e(近),凛私服17a頬(近) textoff=0][shock vmax=20 time=1000 count=-12]¡Miaumiaumiaumiau!\"[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "29104",
+      "original": "\"[move time=100 path=(-187,220,255)(-118,192,255)(-55,177,255)(-1,196,255)(8,204,255)(174,158,255)(233,193,255)(248,213,255)(392,154,255)(426,192,255)(434,198,255)(563,156,255)(696,156,255)(884,173,255) storage=イリヤ08a(中) accel=0 spline=1 textoff=0][resumevoice]Hyah! [cacheimage storage=イリヤ08a(近),凛私服09d(近)][wait time=300 canskip=0][move time=200 path=(-167,119,255)(89,57,255)(386,86,255)(408,98,255)(1002,48,255) storage=凛私服08e頬(中) accel=0 spline=1 textoff=0]Shirou, help!\"[wm canskip=0][wm canskip=0][chgfg time=100 storage=イリヤ08a(近),凛私服09d(近) textoff=0]",
+      "traduccion": "\"[move time=100 path=(-187,220,255)(-118,192,255)(-55,177,255)(-1,196,255)(8,204,255)(174,158,255)(233,193,255)(248,213,255)(392,154,255)(426,192,255)(434,198,255)(563,156,255)(696,156,255)(884,173,255) storage=イリヤ08a(中) accel=0 spline=1 textoff=0][resumevoice]¡Aaah! [cacheimage storage=イリヤ08a(近),凛私服09d(近)][wait time=300 canskip=0][move time=200 path=(-167,119,255)(89,57,255)(386,86,255)(408,98,255)(1002,48,255) storage=凛私服08e頬(中) accel=0 spline=1 textoff=0]¡Shirou, ayuda!\"[wm canskip=0][wm canskip=0][chgfg time=100 storage=イリヤ08a(近),凛私服09d(近) textoff=0]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "29105",
+      "original": "\"[move time=150 path=(629,156,255)(328,182,255)(-103,171,255)(-153,191,255)(-92,203,255)(-36,147,255)(31,210,255)(64,150,255)(102,206,255)(155,153,255)(177,180,255)(189,213,255)(185,322,0) storage=イリヤ08a(近) accel=-3 spline=1 textoff=0]...[wait canskip=false time=200][resumevoice]Didn't you check [cacheimage storage=凛私服14d頬(近)][wvl][move time=350 path=(145,96,255)(223,43,255)(162,34,255) storage=凛私服09d(近) accel=-2 spline=1 textoff=0]what was in the bottle first?\"[wm canskip=0][wm canskip=0][chgfg time=200 storage=凛私服14d頬(近) textoff=0][lr]",
+      "traduccion": "\"[move time=150 path=(629,156,255)(328,182,255)(-103,171,255)(-153,191,255)(-92,203,255)(-36,147,255)(31,210,255)(64,150,255)(102,206,255)(155,153,255)(177,180,255)(189,213,255)(185,322,0) storage=イリヤ08a(近) accel=-3 spline=1 textoff=0]...[wait canskip=false time=200][resumevoice]¿No revisaste [cacheimage storage=凛私服14d頬(近)][wvl][move time=350 path=(145,96,255)(223,43,255)(162,34,255) storage=凛私服09d(近) accel=-2 spline=1 textoff=0]qué había en la botella primero?\"[wm canskip=0][wm canskip=0][chgfg time=200 storage=凛私服14d頬(近) textoff=0][lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "29106",
+      "original": "[move time=260 path=(153,20,255)(153,39,255)(153,23,255)(153,33,255)(153,20,255)(153,39,255) storage=凛私服14d頬(近) accel=-2 spline=1 textoff=0]As I ask, I place Illya behind my back to protect her.[lr]",
+      "traduccion": "[move time=260 path=(153,20,255)(153,39,255)(153,23,255)(153,33,255)(153,20,255)(153,39,255) storage=凛私服14d頬(近) accel=-2 spline=1 textoff=0]Mientras pregunto, pongo a Illya a mi espalda para protegerla.[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "29107",
+      "original": "Tohsaka is panting and baring her fangs, like she's about to engage in a turf war.[wm canskip=0]",
+      "traduccion": "Tohsaka jadea y enseña los colmillos, como si estuviera a punto de pelear por su territorio.[wm canskip=0]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "29108",
+      "original": "\"I did, and I even had Taiga try some just in case.\"[lr]",
+      "traduccion": "\"Sí, y hasta le di a probar un poco a Taiga por si acaso\".[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "29109",
+      "original": "\"Oh. Did she turn into a tiger?\"[lr]",
+      "traduccion": "\"Ah. ¿Se volvió una tigresa?\"[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "29110",
+      "original": "\"She didn't seem any different from usual, so I thought it was safe.\"",
+      "traduccion": "\"No se veía distinta a como es siempre, así que pensé que no pasaba nada\"."
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "29111",
+      "original": "I guess Fuji-nee is pretty much a tiger normally.[lr]",
+      "traduccion": "Supongo que Fuji-nee ya es prácticamente una tigresa.[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "29112",
+      "original": "The drug isn't effective on Illya, or maybe it's so effective that nothing changed...[lr]",
+      "traduccion": "La droga no funciona con Illya, o quizá funciona tan bien que no se nota la diferencia...[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "29113",
+      "original": "...Wait, Saber drank it, too.",
+      "traduccion": "...Un momento. Saber también tomó."
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "29114",
+      "original": "\"Saber... Are you okay?\"[lr]",
+      "traduccion": "\"Saber... ¿Estás bien?\"[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "29116",
+      "original": "Saber's been looking at the floor silently this entire time.[lr]",
+      "traduccion": "Saber ha estado mirando al suelo en silencio todo este tiempo.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "29117",
+      "original": "I hope there weren't any adverse side effects.",
+      "traduccion": "Espero que no haya tenido ningún efecto secundario grave."
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "29118",
+      "original": "\"I... I'm all right, rawrrrr...\"[lr]",
+      "traduccion": "\"E-estoy bien, grrrrr...\".[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "29121",
+      "original": "\"Meowhahahaha!\"[lr]",
+      "traduccion": "\"¡Miaujajajaja!\"[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "29122",
+      "original": "\"Pfft! [wvl][shock vmax=10 time=400 count=-4]Hehehehe, what was that, Saber!? That's so funny!\"",
+      "traduccion": "\"¡Pff! [wvl][shock vmax=10 time=400 count=-4]Je, je, je, ¿¡qué fue eso, Saber!? ¡Qué gracioso!\""
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "29123",
+      "original": "\"R...r...[cacheimage storage=セイバー私服10d(中)][wvl canskip=false time=400][shock vmax=15 time=1000 count=12][chgfg time=300 storage=セイバー私服10d(中) pos=c textoff=0]rawwwwrrr!\"",
+      "traduccion": "\"G... g...[cacheimage storage=セイバー私服10d(中)][wvl canskip=false time=400][shock vmax=15 time=1000 count=12][chgfg time=300 storage=セイバー私服10d(中) pos=c textoff=0]¡Graaaarrr!\""
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "29124",
+      "original": "Uh-huh, I see, Saber's a lion now.[lr]",
+      "traduccion": "Ajá, ya veo. Ahora Saber es un león.[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "29125",
+      "original": "I thought maybe she turned into a puppy, but she does like stuffed lion dolls and stuff...[lr]",
+      "traduccion": "Creí que quizá se convertiría en una perrita, pero sí que le gustan los leones de peluche y esas cosas...[lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "29126",
+      "original": "\"Grrr, rawr! Shirou, you drank it toorrrgh!\"[lr]",
+      "traduccion": "\"¡Grrr, graur! ¡Shirou, tú también bebiste, grrr!\"[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "29127",
+      "original": "\"Myeah! How come meowthing ever happens to you, but always meowpens to us!?\"[lr]",
+      "traduccion": "\"¡Miausí! ¿¡Cómo es que a ti nunca te pasa miaunada y a nosotras siempre!?\"[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "29128",
+      "original": "\"Then get mad at Illya first! She'd probably turn into a fox or something!\"",
+      "traduccion": "\"¡Entonces enójense primero con Illya! ¡Seguro que ella se convertiría en un zorro o algo así!\""
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "29129",
+      "original": "The two wild animals turn on us.[lr]",
+      "traduccion": "Los dos animales salvajes se vuelven contra nosotros.[lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "29130",
+      "original": "But the pale little imp is sticking her tongue out at them and laughing.",
+      "traduccion": "Pero la diablilla de piel pálida se burla de ellas, sacándoles la lengua entre risas."
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "29131",
+      "original": "\"I guess they're too young to be drinking, right, Big Brother?\"[lr]",
+      "traduccion": "\"Todavía son muy jóvenes para beber, ¿verdad, hermanito mayor?\"[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "29132",
+      "original": "\"Don't play innocent. And you two, calm down. It wouldn't be funny if I started barking,[lr]",
+      "traduccion": "\"No te hagas la inocente. Y ustedes dos, cálmense. No tendría gracia que yo empezara a ladrar,[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "29133",
+      "original": "WAAAAAHHHH!\"[rf]",
+      "traduccion": "¡AAAAAHHHH!\"[rf]"
+    }
+  ]
+}

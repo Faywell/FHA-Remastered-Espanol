@@ -1,0 +1,420 @@
+{
+  "sha256_origen": "df19c84d9bd8d3b0890ed8bfe8f01b6bddea0dae8aa618ce0e0381115807ddd0",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/32t1uok6j51j49q6irug6ahjva.epk",
+  "entradas": [
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "2530",
+      "original": "\"It's okay... [cacheimage storage=イリヤ10c(遠)][wvl][chgfg time=200 storage=イリヤ10c(遠) textoff=0 last=イリヤ11d(遠)]Oooh, [cacheimage storage=イリヤ10c(遠)][wvl canskip=false time=300][movefg opacity=255 left=379 top=202 time=300 accel=3 storage=イリヤ10c(遠) textoff=0]what's this?[wm canskip=0]\"",
+      "traduccion": "\"No hace falta... [cacheimage storage=イリヤ10c(遠)][wvl][chgfg time=200 storage=イリヤ10c(遠) textoff=0 last=イリヤ11d(遠)]Oooh, [cacheimage storage=イリヤ10c(遠)][wvl canskip=false time=300][movefg opacity=255 left=379 top=202 time=300 accel=3 storage=イリヤ10c(遠) textoff=0]¿qué es esto?[wm canskip=0]\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "2531",
+      "original": "[move time=200 path=(348,240,255)(321,345,255) accel=-2 storage=イリヤ10c(遠) spline=1 textoff=0]With a \"heave-[wm canskip=0][movefg opacity=0 left=379 top=202 time=300 accel=3 storage=イリヤ10c(遠) textoff=0][movefg opacity=255 left=369 top=172 time=300 accel=4 storage=イリヤ08d(遠) textoff=0]ho,\" [wm canskip=0][wm canskip=0]Illya pulls out something round.",
+      "traduccion": "[move time=200 path=(348,240,255)(321,345,255) accel=-2 storage=イリヤ10c(遠) spline=1 textoff=0]Con un «¡a-[wm canskip=0][movefg opacity=0 left=379 top=202 time=300 accel=3 storage=イリヤ10c(遠) textoff=0][movefg opacity=255 left=369 top=172 time=300 accel=4 storage=イリヤ08d(遠) textoff=0]rriba!», [wm canskip=0][wm canskip=0]Illya saca algo redondo."
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "2532",
+      "original": "\"It's a shichirin... Why would Fuji-nee put this here?\"[lr]",
+      "traduccion": "\"Es un shichirin... ¿Por qué habrá puesto esto aquí Fuji-nee?\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "2533",
+      "original": "\"A shichirin? [cacheimage storage=イリヤ02a(遠)][wvl canskip=false time=400][chgfg time=300 storage=イリヤ02a(遠) textoff=0]Is that like a stove?\"[lr]",
+      "traduccion": "\"¿Un shichirin? [cacheimage storage=イリヤ02a(遠)][wvl canskip=false time=400][chgfg time=300 storage=イリヤ02a(遠) textoff=0]¿Es como una estufa?\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "2534",
+      "original": "\"Yeah. You burn charcoal inside, then cover it with a grill and cook on that. I don't own any charcoal, though.\"",
+      "traduccion": "\"Sí. Pones carbón a arder dentro, lo cubres con una parrilla y cocinas encima. Aunque no tengo carbón\"."
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "2535",
+      "original": "[chgfg time=300 storage=イリヤ06d(遠) textoff=0]She was probably thinking we could grill some squid on it.[lr]",
+      "traduccion": "[chgfg time=300 storage=イリヤ06d(遠) textoff=0]Seguro que pensó que así podríamos asar unos calamares.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "2536",
+      "original": "Well...it isn't broken so we could use it any time. And it's fall right now. Pacific saury might be a better idea than squid.",
+      "traduccion": "Bueno... No está roto, así que podemos usarlo cuando sea. Y ahora es otoño. Quizá sea mejor hacer paparda del Pacífico en vez de calamares."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "2537",
+      "original": "\"Hmm... [cacheimage storage=イリヤ06g(遠)][wvl][chgfg time=300 storage=イリヤ06g(遠) textoff=0]Woooow, [cacheimage storage=イリヤ04a(遠)][wvl canskip=false time=400][chgfg time=300 storage=イリヤ04a(遠) textoff=0]there's so much stuff here.\"",
+      "traduccion": "\"Mmm... [cacheimage storage=イリヤ06g(遠)][wvl][chgfg time=300 storage=イリヤ06g(遠) textoff=0]Vaaaya, [cacheimage storage=イリヤ04a(遠)][wvl canskip=false time=400][chgfg time=300 storage=イリヤ04a(遠) textoff=0]hay muchísimas cosas aquí\"."
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "2538",
+      "original": "[clfg time=300 rule=シャッター左から storage=イリヤ04a(遠) textoff=0]Illya puts down the shichirin [se storage=se422.wav]and resumes exploring the shed.[lr]",
+      "traduccion": "[clfg time=300 rule=シャッター左から storage=イリヤ04a(遠) textoff=0]Illya deja el shichirin [se storage=se422.wav]y sigue explorando el cobertizo.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "2539",
+      "original": "...A hot water bottle, the heater portion of a kotatsu, [se storage=se300.wav]a vacuum cleaner nozzle... Even I'm impressed at the sheer variety of random junk.",
+      "traduccion": "...Una bolsa de agua caliente, la resistencia de un kotatsu, [se storage=se300.wav]una boquilla de aspiradora... Hasta a mí me sorprende semejante variedad de cachivaches."
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "2540",
+      "original": "\"Do you fix and use everything here?\"[lr]",
+      "traduccion": "\"¿Arreglas y usas todo lo que hay aquí?\"[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "2541",
+      "original": "\"Not necessarily...but I want to try to repurpose as much as possible.\"[lr]",
+      "traduccion": "\"No necesariamente... pero trato de darle un nuevo uso a todo lo que puedo\".[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "2542",
+      "original": "\"Whew... Still, though.\"",
+      "traduccion": "\"Uf... Aun así...\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "2543",
+      "original": "\"So this is your workshop... Hmm.\"[lr]",
+      "traduccion": "\"Así que este es tu taller... Mmm\".[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "2544",
+      "original": "Illya walks around, examining everything.[lr]",
+      "traduccion": "Illya recorre el lugar, examinándolo todo.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "2545",
+      "original": "Complicated emotions flash across her face; at times she seems dissatisfied, other times she looks as if she wants to complain, but then becomes emotional.",
+      "traduccion": "Varias emociones se le cruzan por la cara. A ratos parece descontenta, luego como si quisiera quejarse y, de pronto, se conmueve."
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "2546",
+      "original": "\"What's this feeling... It isn't like her at all, but at the same time, it's really similar... Could it be...\"[lr]",
+      "traduccion": "\"¿Qué es esta sensación...? No se parece nada a ella, pero al mismo tiempo se parece mucho... ¿Será que...?\"[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "2547",
+      "original": "\"Illya...? Did you find something odd?\"[lr]",
+      "traduccion": "\"¿Illya...? ¿Encontraste algo raro?\"[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "2548",
+      "original": "\"...I don't know.[lr]",
+      "traduccion": "\"...No sé.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "2549",
+      "original": "Hey Shirou, what happened here? Did some big magecraft take place here?\"",
+      "traduccion": "Oye, Shirou, ¿qué pasó aquí? ¿Se hizo algún hechizo importante en este lugar?\""
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "2550",
+      "original": "\"...? I practice Strengthening here, but I've never done anything big.[lr]",
+      "traduccion": "\"¿...? Aquí practico Strengthening, pero nunca he hecho nada importante.[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "2551",
+      "original": "If I had to say... Oh right, I think this is where Saber first showed up.\"",
+      "traduccion": "Si tuviera que mencionar algo... Ah, claro, creo que Saber apareció aquí por primera vez\"."
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "2552",
+      "original": "\"So you summoned Saber here.[lr]",
+      "traduccion": "\"Conque invocaste a Saber aquí.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "2553",
+      "original": "...That makes sense. You would be able to summon her here. Either the shed was built on top of a summoning circle, or it was placed here away from prying eyes. Only the previous summoner would know for sure, though.\"[lr]",
+      "traduccion": "...Eso tiene sentido. Habrías podido invocarla en este sitio. O el cobertizo se construyó sobre un círculo de invocación, o alguien lo colocó aquí a salvo de miradas indiscretas. Solo la persona que invocó antes lo sabría con certeza\".[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "2554",
+      "original": "\"...?\"[lr]",
+      "traduccion": "\"...¿?\"[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "2555",
+      "original": "Illya sighs and mumbles in a quiet voice.",
+      "traduccion": "Illya suspira y murmura en voz baja."
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "2556",
+      "original": "\"Well, it happened a long time ago. It doesn't matter now.[lr]",
+      "traduccion": "\"Bueno, pasó hace mucho. Ya da igual.[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "2557",
+      "original": "As for your grade... I'll give it a 10 out of 100.[lr]",
+      "traduccion": "En cuanto a tu nota... Te doy diez de cien.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "2558",
+      "original": "It's an interesting place, but you need to build up your workshop properly. Right now it's just a storage room.\"[lr]",
+      "traduccion": "El lugar es interesante, pero tienes que montar tu taller como debes. Ahora solo es un depósito\".[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "2559",
+      "original": "\"Ugh, I know... It's just an old habit, but I think I've always thought training room and storage just go together.\"",
+      "traduccion": "\"Uf, lo sé... Es una vieja costumbre. Supongo que siempre me pareció natural que la sala de entrenamiento y el depósito fueran el mismo lugar\"."
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "2560",
+      "original": "\"Haah, that sounds like you, Shirou... Maybe I'll give you a hand.\"[lr]",
+      "traduccion": "\"Ay, eso es muy propio de ti, Shirou... Tal vez te eche una mano\".[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "2561",
+      "original": "\"...Wait, [cacheimage storage=イリヤ11a(遠)][wvl][chgfg time=300 storage=イリヤ11a(遠) textoff=0]you mean to renovate it?\"",
+      "traduccion": "\"...Espera, [cacheimage storage=イリヤ11a(遠)][wvl][chgfg time=300 storage=イリヤ11a(遠) textoff=0]¿te refieres a remodelarlo?\""
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "2562",
+      "original": "\"Yeah. We'll have to move a lot of stuff around, but I can at least make it like my bedroom.\"[lr]",
+      "traduccion": "\"Sí. Habrá que mover muchas cosas, pero al menos puedo dejarlo como mi habitación\".[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "2563",
+      "original": "Illya sounds confident.[lr]",
+      "traduccion": "Illya suena muy segura de sí misma.[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "2564",
+      "original": "But her bedroom would mean...[lr]",
+      "traduccion": "Pero su habitación sería...[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "2565",
+      "original": "Um, that bedroom?",
+      "traduccion": "Eh, ¿esa habitación?"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "2566",
+      "original": "\"I'll call Sella and Leys here to clean the place up and refurnish it. Yeah, it should take about three days...\"[lr]",
+      "traduccion": "\"Llamaré a Sella y Leys para que limpien y cambien los muebles. Sí, tardarán unos tres días...\"[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "2567",
+      "original": "\"Hold on. [cacheimage storage=イリヤ07a(遠)][wvl][chgfg time=300 storage=イリヤ07a(遠) textoff=0]If we make this place look like your castle, I won't be able to relax.\"",
+      "traduccion": "\"Un momento. [cacheimage storage=イリヤ07a(遠)][wvl][chgfg time=300 storage=イリヤ07a(遠) textoff=0]Si este sitio termina pareciéndose a tu castillo, no voy a poder relajarme\"."
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "2568",
+      "original": "It would be surreal to have the inside of this shed become all European, in the middle of a traditional Japanese mansion.[lr]",
+      "traduccion": "Sería surrealista que el interior del cobertizo acabara con un estilo europeo en medio de una residencia japonesa tradicional.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "2569",
+      "original": "Imagine opening the shed door and being greeted with carpeting...",
+      "traduccion": "Me imagino abrir la puerta del cobertizo y que me reciba una alfombra..."
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "2570",
+      "original": "\"I'll take that into account, of course. [cacheimage storage=イリヤ10b(遠)][wvl][chgfg time=300 storage=イリヤ10b(遠) textoff=0]But first!\"[lr]",
+      "traduccion": "\"Lo tendré en cuenta, por supuesto. [cacheimage storage=イリヤ10b(遠)][wvl][chgfg time=300 storage=イリヤ10b(遠) textoff=0]¡Pero antes!\"[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "2571",
+      "original": "\"Yes, ma'am.\"[lr]",
+      "traduccion": "\"Sí, señora\".[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "2572",
+      "original": "I reflexively bob my head at her lecturing tone.",
+      "traduccion": "Inclino la cabeza por reflejo ante su tono de maestra."
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "2573",
+      "original": "\"If you want to be a full-fledged mage, then you need to organize your own environment. Building a workshop is a fundamental step of being a mage.\"[lr]",
+      "traduccion": "\"Si quieres convertirte en un mago de verdad, tienes que poner orden en tu entorno. Montar un taller es un paso fundamental para un mago\".[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "2574",
+      "original": "\"I'm very sorry, I'll take that to heart...\"",
+      "traduccion": "\"Lo siento mucho. Lo tendré muy presente...\""
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "2575",
+      "original": "\"What has Rin been teaching you? [cacheimage storage=イリヤ07d(遠)][wvl canskip=false time=400][chgfg time=300 storage=イリヤ07d(遠) textoff=0]Honestly, I'm not sure if Tohsaka respects your autonomy too much, or if she's just going hands-off.\"[lr]",
+      "traduccion": "\"¿Qué te ha estado enseñando Rin? [cacheimage storage=イリヤ07d(遠)][wvl canskip=false time=400][chgfg time=300 storage=イリヤ07d(遠) textoff=0]En serio, no sé si Tohsaka respeta demasiado tu autonomía o si sencillamente se desentiende\".[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "2576",
+      "original": "Illya is unhappy with what she sees as Tohsaka's negligence. It's true that she's my current mentor, but...",
+      "traduccion": "Illya está molesta con lo que considera descuido de Tohsaka. Es cierto que ahora es mi mentora, pero..."
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "2577",
+      "original": "\"No, I don't think that has anything [cacheimage storage=イリヤ01a(遠)][wvl][chgfg time=300 storage=イリヤ01a(遠) textoff=0]to do with...\"[lr]",
+      "traduccion": "\"No, no creo que eso tenga nada [cacheimage storage=イリヤ01a(遠)][wvl][chgfg time=300 storage=イリヤ01a(遠) textoff=0]que ver con...\"[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "2578",
+      "original": "\"Of course it does. [cacheimage storage=イリヤ10b(遠)][wvl canskip=false time=200][chgfg time=300 storage=イリヤ10b(遠) textoff=0]If the master doesn't monitor the way her apprentice builds his workshop, how is she going to know if he goes down the wrong path? [cacheimage storage=イリヤ02a(遠),イリヤ02b(遠)][wvl canskip=false time=400][chgfg storage=イリヤ02a(遠) time=400 textoff=0][wvl canskip=false time=800][chgfg storage=イリヤ02b(遠) time=400 textoff=0]Hmm?\"[lr]",
+      "traduccion": "\"Claro que tiene que ver. [cacheimage storage=イリヤ10b(遠)][wvl canskip=false time=200][chgfg time=300 storage=イリヤ10b(遠) textoff=0]Si la maestra no vigila cómo monta su taller el aprendiz, ¿cómo sabrá si se desvía del camino? [cacheimage storage=イリヤ02a(遠),イリヤ02b(遠)][wvl canskip=false time=400][chgfg storage=イリヤ02a(遠) time=400 textoff=0][wvl canskip=false time=800][chgfg storage=イリヤ02b(遠) time=400 textoff=0]¿Mmm?\"[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "2579",
+      "original": "...I have a strange hunch about all this.",
+      "traduccion": "...Todo esto me da un presentimiento extraño."
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "2580",
+      "original": "\"Yeah, I'll have to keep an eye on you.[lr]",
+      "traduccion": "\"Sí, voy a tener que vigilarte.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "2581",
+      "original": "I can't leave my big brother to the likes of Rin.\"",
+      "traduccion": "No puedo dejar a mi hermano mayor en manos de alguien como Rin\"."
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "2582",
+      "original": "[noise opacity=130]She's wearing a broad, smug, impish grin[stopnoise].[lr]",
+      "traduccion": "[noise opacity=130]En su rostro hay una sonrisa ancha, satisfecha y traviesa[stopnoise].[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "2583",
+      "original": "[noise opacity=200]Her red eyes [stopnoise]start creeping toward me.[lr]",
+      "traduccion": "[noise opacity=200]Sus ojos rojos [stopnoise]empiezan a acercarse a mí.[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "2584",
+      "original": "[noise opacity=80]...A strong, musky scent [stopnoise]fills the dark shed...",
+      "traduccion": "[noise opacity=80]...Un fuerte aroma almizclado [stopnoise]llena el cobertizo oscuro..."
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "2585",
+      "original": "Steadily, a mirage begins to infiltrate my brain.[lr]",
+      "traduccion": "Poco a poco, un espejismo se me mete en la cabeza.[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "2586",
+      "original": "...I'm like a moth drawn to flame.[lr]",
+      "traduccion": "...Soy como una polilla atraída por el fuego.[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "2587",
+      "original": "I could move whatever part of my body I want, [noise opacity=128]but I feel tense, like lifting even a finger will cause something big to fall apart...[stopnoise]",
+      "traduccion": "Podría mover cualquier parte del cuerpo, [noise opacity=128]pero estoy tan tenso que siento que levantar un dedo bastaría para desbaratar algo importante...[stopnoise]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "2588",
+      "original": "\"Heheh... Hey, [cacheimage storage=イリヤ06b(近)][wvl][chgfg time=300 opacity=60 storage=イリヤ06b(近) textoff=0]Shi[wvl][noise opacity=150]rou?[lr]",
+      "traduccion": "\"Je, je... Oye, [cacheimage storage=イリヤ06b(近)][wvl][chgfg time=300 opacity=60 storage=イリヤ06b(近) textoff=0]Shi[wvl][noise opacity=150]rou. ¿Sí?[lr]"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 2283,
+      "columna": "string",
+      "id": "250007",
+      "original": "Correct",
+      "traduccion": "Correcto"
+    },
+    {
+      "linea": 2284,
+      "columna": "string",
+      "id": "250008",
+      "original": "Incorrect",
+      "traduccion": "Incorrecto"
+    },
+    {
+      "linea": 2285,
+      "columna": "string",
+      "id": "260001",
+      "original": "Normal Mode",
+      "traduccion": "Modo normal"
+    },
+    {
+      "linea": 2286,
+      "columna": "string",
+      "id": "260002",
+      "original": "Spectator Mode",
+      "traduccion": "Modo espectador"
+    },
+    {
+      "linea": 2287,
+      "columna": "string",
+      "id": "260003",
+      "original": "Stage Select",
+      "traduccion": "Seleccionar nivel"
+    },
+    {
+      "linea": 2288,
+      "columna": "string",
+      "id": "260004",
+      "original": "Who will you play as?",
+      "traduccion": "¿Con quién vas a jugar?"
+    },
+    {
+      "linea": 2289,
+      "columna": "string",
+      "id": "260005",
+      "original": "pick a",
+      "traduccion": "elige un"
+    },
+    {
+      "linea": 2290,
+      "columna": "string",
+      "id": "260006",
+      "original": "character",
+      "traduccion": "personaje"
+    }
+  ]
+}

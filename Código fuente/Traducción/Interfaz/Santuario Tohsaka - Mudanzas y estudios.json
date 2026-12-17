@@ -1,0 +1,357 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1651,
+      "columna": "string",
+      "id": "150550",
+      "original": "Moving: So-so",
+      "traduccion": "Mudanza: Regular"
+    },
+    {
+      "linea": 1652,
+      "columna": "string",
+      "id": "150551",
+      "original": "Moving: No issues, lucky",
+      "traduccion": "Mudanza: Sin contratiempos, buena suerte"
+    },
+    {
+      "linea": 1653,
+      "columna": "string",
+      "id": "150552",
+      "original": "Moving: Good, make it quick",
+      "traduccion": "Mudanza: Buen momento, hazlo pronto"
+    },
+    {
+      "linea": 1654,
+      "columna": "string",
+      "id": "150553",
+      "original": "Moving: Lucky but far",
+      "traduccion": "Mudanza: Buena suerte, pero queda lejos"
+    },
+    {
+      "linea": 1655,
+      "columna": "string",
+      "id": "150554",
+      "original": "Moving: Be careful of peer pressure",
+      "traduccion": "Mudanza: Cuidado con la presión de los demás"
+    },
+    {
+      "linea": 1656,
+      "columna": "string",
+      "id": "150555",
+      "original": "Moving: Any time works",
+      "traduccion": "Mudanza: Cualquier momento es bueno"
+    },
+    {
+      "linea": 1657,
+      "columna": "string",
+      "id": "150556",
+      "original": "Moving: Long-laid plans fall apart",
+      "traduccion": "Mudanza: Los planes de larga data se desmoronan"
+    },
+    {
+      "linea": 1658,
+      "columna": "string",
+      "id": "150557",
+      "original": "Moving: Surprise discovery",
+      "traduccion": "Mudanza: Descubrimiento inesperado"
+    },
+    {
+      "linea": 1659,
+      "columna": "string",
+      "id": "150558",
+      "original": "Moving: Unexpected trouble",
+      "traduccion": "Mudanza: Problemas inesperados"
+    },
+    {
+      "linea": 1660,
+      "columna": "string",
+      "id": "150559",
+      "original": "Moving: Best be prompt",
+      "traduccion": "Mudanza: Conviene actuar pronto"
+    },
+    {
+      "linea": 1661,
+      "columna": "string",
+      "id": "150560",
+      "original": "Moving: Will find a good house",
+      "traduccion": "Mudanza: Encontrarás una buena casa"
+    },
+    {
+      "linea": 1662,
+      "columna": "string",
+      "id": "150561",
+      "original": "Moving: Good place to the east",
+      "traduccion": "Mudanza: Hay un buen lugar al este"
+    },
+    {
+      "linea": 1663,
+      "columna": "string",
+      "id": "150562",
+      "original": "Moving: Good place to the west",
+      "traduccion": "Mudanza: Hay un buen lugar al oeste"
+    },
+    {
+      "linea": 1664,
+      "columna": "string",
+      "id": "150563",
+      "original": "Moving: Good place to the south",
+      "traduccion": "Mudanza: Hay un buen lugar al sur"
+    },
+    {
+      "linea": 1665,
+      "columna": "string",
+      "id": "150564",
+      "original": "Moving: Good place to the north",
+      "traduccion": "Mudanza: Hay un buen lugar al norte"
+    },
+    {
+      "linea": 1666,
+      "columna": "string",
+      "id": "150565",
+      "original": "Moving: South to west is best",
+      "traduccion": "Mudanza: Del sur al oeste es lo mejor"
+    },
+    {
+      "linea": 1667,
+      "columna": "string",
+      "id": "150566",
+      "original": "Moving: North to west is best",
+      "traduccion": "Mudanza: Del norte al oeste es lo mejor"
+    },
+    {
+      "linea": 1668,
+      "columna": "string",
+      "id": "150567",
+      "original": "Moving: South to east is best",
+      "traduccion": "Mudanza: Del sur al este es lo mejor"
+    },
+    {
+      "linea": 1669,
+      "columna": "string",
+      "id": "150568",
+      "original": "Moving: North to east is best",
+      "traduccion": "Mudanza: Del norte al este es lo mejor"
+    },
+    {
+      "linea": 1670,
+      "columna": "string",
+      "id": "150569",
+      "original": "Moving: Avoid it",
+      "traduccion": "Mudanza: Evítala"
+    },
+    {
+      "linea": 1671,
+      "columna": "string",
+      "id": "150570",
+      "original": "Moving: Rushing leads to mistakes",
+      "traduccion": "Mudanza: La prisa lleva a errores"
+    },
+    {
+      "linea": 1672,
+      "columna": "string",
+      "id": "150571",
+      "original": "Moving: Any direction is lucky",
+      "traduccion": "Mudanza: Cualquier dirección trae suerte"
+    },
+    {
+      "linea": 1673,
+      "columna": "string",
+      "id": "150572",
+      "original": "Moving: Wait for good luck",
+      "traduccion": "Mudanza: Espera la buena suerte"
+    },
+    {
+      "linea": 1674,
+      "columna": "string",
+      "id": "150573",
+      "original": "Moving: Starting now would be a good time",
+      "traduccion": "Mudanza: Ahora es un buen momento para empezar"
+    },
+    {
+      "linea": 1675,
+      "columna": "string",
+      "id": "150574",
+      "original": "Education: Give it everything you got",
+      "traduccion": "Estudios: Dalo todo"
+    },
+    {
+      "linea": 1676,
+      "columna": "string",
+      "id": "150575",
+      "original": "Education: Pray",
+      "traduccion": "Estudios: Reza"
+    },
+    {
+      "linea": 1677,
+      "columna": "string",
+      "id": "150576",
+      "original": "Education: Admissions good",
+      "traduccion": "Estudios: Buen augurio para el ingreso"
+    },
+    {
+      "linea": 1678,
+      "columna": "string",
+      "id": "150577",
+      "original": "Education: Lucky if you put in the effort",
+      "traduccion": "Estudios: Tendrás suerte si te esfuerzas"
+    },
+    {
+      "linea": 1679,
+      "columna": "string",
+      "id": "150578",
+      "original": "Education: Consult your elders",
+      "traduccion": "Estudios: Consulta a tus mayores"
+    },
+    {
+      "linea": 1680,
+      "columna": "string",
+      "id": "150579",
+      "original": "Education: Difficult, but do your best",
+      "traduccion": "Estudios: Será difícil, pero haz tu mejor esfuerzo"
+    },
+    {
+      "linea": 1681,
+      "columna": "string",
+      "id": "150580",
+      "original": "Education: A spurt of effort will bring success",
+      "traduccion": "Estudios: Un esfuerzo extra te dará el éxito"
+    },
+    {
+      "linea": 1682,
+      "columna": "string",
+      "id": "150581",
+      "original": "Education: Unprepared",
+      "traduccion": "Estudios: Te falta preparación"
+    },
+    {
+      "linea": 1683,
+      "columna": "string",
+      "id": "150582",
+      "original": "Education: Work hard until the end",
+      "traduccion": "Estudios: Esfuérzate hasta el final"
+    },
+    {
+      "linea": 1684,
+      "columna": "string",
+      "id": "150583",
+      "original": "Education: Weak at Japanese and math",
+      "traduccion": "Estudios: Te cuestan el japonés y las matemáticas"
+    },
+    {
+      "linea": 1685,
+      "columna": "string",
+      "id": "150584",
+      "original": "Education: Just keep working at it",
+      "traduccion": "Estudios: Solo sigue trabajando"
+    },
+    {
+      "linea": 1686,
+      "columna": "string",
+      "id": "150585",
+      "original": "Education: Need to review",
+      "traduccion": "Estudios: Necesitas repasar"
+    },
+    {
+      "linea": 1687,
+      "columna": "string",
+      "id": "150586",
+      "original": "Education: Unexpected failure",
+      "traduccion": "Estudios: Fracaso inesperado"
+    },
+    {
+      "linea": 1688,
+      "columna": "string",
+      "id": "150587",
+      "original": "Education: Discard carelessness",
+      "traduccion": "Estudios: Pon más cuidado"
+    },
+    {
+      "linea": 1689,
+      "columna": "string",
+      "id": "150588",
+      "original": "Education: Not far enough",
+      "traduccion": "Estudios: Aún no has llegado lo bastante lejos"
+    },
+    {
+      "linea": 1690,
+      "columna": "string",
+      "id": "150589",
+      "original": "Education: Effort will save you",
+      "traduccion": "Estudios: Tu esfuerzo te salvará"
+    },
+    {
+      "linea": 1691,
+      "columna": "string",
+      "id": "150590",
+      "original": "Education: Skills are lacking",
+      "traduccion": "Estudios: Te falta destreza"
+    },
+    {
+      "linea": 1692,
+      "columna": "string",
+      "id": "150591",
+      "original": "Education: Develop your skills",
+      "traduccion": "Estudios: Desarrolla tus habilidades"
+    },
+    {
+      "linea": 1693,
+      "columna": "string",
+      "id": "150592",
+      "original": "Education: Don't leave it to chance",
+      "traduccion": "Estudios: No lo dejes al azar"
+    },
+    {
+      "linea": 1694,
+      "columna": "string",
+      "id": "150593",
+      "original": "Education: Study quietly",
+      "traduccion": "Estudios: Estudia en silencio"
+    },
+    {
+      "linea": 1695,
+      "columna": "string",
+      "id": "150594",
+      "original": "Education: Relief is complacence",
+      "traduccion": "Estudios: El alivio lleva al exceso de confianza"
+    },
+    {
+      "linea": 1696,
+      "columna": "string",
+      "id": "150595",
+      "original": "Education: Bitter defeat",
+      "traduccion": "Estudios: Derrota amarga"
+    },
+    {
+      "linea": 1697,
+      "columna": "string",
+      "id": "150596",
+      "original": "Education: You will pass",
+      "traduccion": "Estudios: Aprobarás"
+    },
+    {
+      "linea": 1698,
+      "columna": "string",
+      "id": "150597",
+      "original": "Education: Efforts will be rewarded",
+      "traduccion": "Estudios: Tu esfuerzo tendrá recompensa"
+    },
+    {
+      "linea": 1699,
+      "columna": "string",
+      "id": "150598",
+      "original": "Education: Don't underestimate yourself",
+      "traduccion": "Estudios: No te subestimes"
+    },
+    {
+      "linea": 1700,
+      "columna": "string",
+      "id": "150599",
+      "original": "Education: Take time to go over the details again",
+      "traduccion": "Estudios: Dedica tiempo a repasar los detalles"
+    }
+  ]
+}

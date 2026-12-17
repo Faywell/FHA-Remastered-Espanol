@@ -1,0 +1,399 @@
+{
+  "sha256_origen": "c8e47c0db4427d8cd7cd3b2b7ad1512836b5b31abae22d0640dfeedf19fa8cfd",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/10vasogs1b64puhqe74bo3vbao.epk",
+  "entradas": [
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "6006",
+      "original": "\"Thanks, Caster. She's stubborn.\"[lr]",
+      "traduccion": "\"Gracias, Caster. Es muy terca.\"[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "6007",
+      "original": "\"Saber is being reasonable. You're the strange one here, boy.[lr]",
+      "traduccion": "\"Saber está siendo razonable. El raro aquí eres tú, muchacho.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "6008",
+      "original": "It's hard to believe you're being this sincere with me after our previous history.\"",
+      "traduccion": "Cuesta creer que seas tan sincero conmigo después de todo lo que pasó entre nosotros.\""
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "6009",
+      "original": "\"Mrgh. If you want to go there, Rider lives with us, too.\"[lr]",
+      "traduccion": "\"Mmm. Si vamos a hablar de eso, Rider también vive con nosotros.\"[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "6010",
+      "original": "\"Heh. So she does. She's tried to kill you quite a few times.\"[lr]",
+      "traduccion": "\"Je. Es verdad. Ha intentado matarte unas cuantas veces.\"[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "6011",
+      "original": "Caster snickers.[lr]",
+      "traduccion": "Caster se ríe por lo bajo.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "6012",
+      "original": "I'm not quite sure if it's mirth or resentment I hear.",
+      "traduccion": "No sé bien si oigo diversión o resentimiento."
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "6013",
+      "original": "\"Look, it's all in the past now.[lr]",
+      "traduccion": "\"Mira, todo eso ya pasó.[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "6014",
+      "original": "Lancer said it too; there's no reason to hate someone just because you're enemies. And we aren't even enemies right now, so we can relax the way we think.\"",
+      "traduccion": "Lancer también lo dijo. Ser enemigos no es motivo para odiarse. Y ahora ni siquiera somos enemigos, así que podemos bajar un poco la guardia.\""
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "6015",
+      "original": "\"...You could say that.[lr]",
+      "traduccion": "\"...Podría decirse así.[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "6016",
+      "original": "For example, you can't tell Sakura what I did to you.\"",
+      "traduccion": "Por ejemplo, no puedes contarle a Sakura lo que te hice.\""
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "6017",
+      "original": "\"It's all right. You're only here learning from me because you're able to switch your mindset.\"[lr]",
+      "traduccion": "\"Está bien. Si estás aquí aprendiendo de mí, es porque puedes cambiar de actitud.\"[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "6018",
+      "original": "\"...Not quite. I came because Souichirou suggested it.[lr]",
+      "traduccion": "\"...No exactamente. Vine porque Souichirou me lo sugirió.[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "6019",
+      "original": "I would even study under Berserker if it was for Souichirou.\"[lr]",
+      "traduccion": "Hasta estudiaría con Berserker si fuera por Souichirou.\"[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "6020",
+      "original": "...Hearing how easily she admits it makes me blush, instead.",
+      "traduccion": "...Al oírla admitirlo con tanta facilidad, soy yo quien se sonroja."
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "6021",
+      "original": "\"You're really serious when it comes to Mr. Kuzuki.\"[lr]",
+      "traduccion": "\"Te tomas muy en serio todo lo que tiene que ver con el señor Kuzuki.\"[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "6022",
+      "original": "\"Sakura's the same way, you know.\"[lr]",
+      "traduccion": "\"Sakura es igual, ¿sabes?\"[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "6023",
+      "original": "\"Mrgh. What's that supposed to mean?\"",
+      "traduccion": "\"Mmm. ¿Qué se supone que significa eso?\""
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "6024",
+      "original": "\"Oh, poor Sakura... Besides, it's not as if I dislike cooking.[cacheimage storage=キャスターローブ無し02c(中)][wvs][chgfg time=200 storage=キャスターローブ無し02c(中) textoff=0][lr]",
+      "traduccion": "\"Ah, pobre Sakura... Además, cocinar sí me gusta.[cacheimage storage=キャスターローブ無し02c(中)][wvs][chgfg time=200 storage=キャスターローブ無し02c(中) textoff=0][lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "6025",
+      "original": "I'm willing to lie in order to live with the person I love. But cooking I can be pure and genuine about.",
+      "traduccion": "Estoy dispuesta a mentir para vivir con la persona que amo. Pero al cocinar puedo ser pura y sincera."
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "6026",
+      "original": "Caster gently seasons the food, as if to dissolve her own emotions in it.[lr]",
+      "traduccion": "Caster condimenta el guiso con cuidado, como si disolviera en él sus propios sentimientos.[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "6027",
+      "original": "It's pleasant watching her serene expression.[wm canskip=0][wm canskip=0][stopdash]",
+      "traduccion": "Da gusto verla con esa expresión serena.[wm canskip=0][wm canskip=0][stopdash]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "6028",
+      "original": "\"...I wish I could let Sakura see this.\"[lr]",
+      "traduccion": "\"...Ojalá Sakura pudiera ver esto.\"[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "6029",
+      "original": "\"What are you saying? We're supposed to keep this a secret from[wvl][playstop time=2000 nowait=1][se storage=se396.wav]...............!\"",
+      "traduccion": "\"¿Qué dices? Se supone que hay que ocultárselo a[wvl][playstop time=2000 nowait=1][se storage=se396.wav]...............!\""
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "6030",
+      "original": "\"Shirou!\"[lr]",
+      "traduccion": "\"¡Shirou!\"[lr]"
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "6031",
+      "original": "\"Oh, it's just you, Saber.\"[lr]",
+      "traduccion": "\"Ah, solo eres tú, Saber.\"[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "6032",
+      "original": "\"Phew, don't scare us like that.\"[lr]",
+      "traduccion": "\"Uf, no nos asustes así.\"[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "6033",
+      "original": "\"Shirou, [cacheimage storage=セイバー私服08a(近),キャスターローブ無し03b(中),i衛宮邸台所(FD)][wvl canskip=0 time=400][clfg][delay speed=160][dash textoff=0 page=back mx=-746 opacity=200 layer=base irot=-0.0 cx=759 imag=1.2 time=4000 cy=16 mag=1.2 my=0 storage=i衛宮邸台所(FD) rot=-0.0 accel=0][fg left=-158 index=2000 top=115 storage=セイバー私服08a(近)][fg left=360 index=1000 top=97 storage=キャスターローブ無し03b(中)][movefg textoff=0 page=back opacity=255 left=0 top=115 time=4000 accel=0 storage=セイバー私服08a(近)][movefg textoff=0 page=back opacity=255 left=400 top=97 time=4000 accel=0 storage=キャスターローブ無し03b(中)][fadein textoff=0 time=300 storage=i衛宮邸台所(FD) noclear=1][wvl]Rin has returned.\"[delay speed=user]",
+      "traduccion": "\"Shirou, [cacheimage storage=セイバー私服08a(近),キャスターローブ無し03b(中),i衛宮邸台所(FD)][wvl canskip=0 time=400][clfg][delay speed=160][dash textoff=0 page=back mx=-746 opacity=200 layer=base irot=-0.0 cx=759 imag=1.2 time=4000 cy=16 mag=1.2 my=0 storage=i衛宮邸台所(FD) rot=-0.0 accel=0][fg left=-158 index=2000 top=115 storage=セイバー私服08a(近)][fg left=360 index=1000 top=97 storage=キャスターローブ無し03b(中)][movefg textoff=0 page=back opacity=255 left=0 top=115 time=4000 accel=0 storage=セイバー私服08a(近)][movefg textoff=0 page=back opacity=255 left=400 top=97 time=4000 accel=0 storage=キャスターローブ無し03b(中)][fadein textoff=0 time=300 storage=i衛宮邸台所(FD) noclear=1][wvl]Rin ha regresado.\"[delay speed=user]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "6034",
+      "original": "\"Tohsaka...!?\"[lr]",
+      "traduccion": "\"¡¿Tohsaka...?!\"[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "6035",
+      "original": "\"That savage, monkey-like girl?[lr]",
+      "traduccion": "\"¿Esa chica salvaje que parece una mona?[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "6036",
+      "original": "...This isn't good. [cacheimage storage=キャスターローブ無し01d(中)][wvl][chgfg time=400 storage=キャスターローブ無し01d(中) textoff=0]I have the most trouble dealing with brutes like that girl or Berserker. I doubt we'll be able to resolve this through peaceful dialogue like we did with Saber.\"[lr]",
+      "traduccion": "...Esto no es bueno. [cacheimage storage=キャスターローブ無し01d(中)][wvl][chgfg time=400 storage=キャスターローブ無し01d(中) textoff=0]Lo que más me cuesta es tratar con brutos como esa chica o Berserker. Dudo que podamos resolverlo dialogando con calma como hicimos con Saber.\"[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "6037",
+      "original": "\"Yes, she's a difficult opponent.\"",
+      "traduccion": "\"Sí, es una rival difícil.\""
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "6038",
+      "original": "...Yet another surprise from Caster.[lr]",
+      "traduccion": "...Otra sorpresa de Caster.[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "6039",
+      "original": "She apparently considers Rin an even more unreasonable opponent than Saber.",
+      "traduccion": "Por lo visto, Rin le parece una adversaria aún menos razonable que Saber."
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "6040",
+      "original": "\"Well, she is hard to please, but...\"[lr]",
+      "traduccion": "\"Bueno, sí que cuesta complacerla, pero...\"[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "6041",
+      "original": "\"It isn't about being easy or hard to please.[l][say storage=emi0441_cas_0321 name=キャスター] I'll have you know, she's the first person to ever attempt to fistfight me in a duel between mages.\"[lr]",
+      "traduccion": "\"Esto no tiene que ver con lo fácil o difícil que sea complacerla.[l][say storage=emi0441_cas_0321 name=キャスター] Para que lo sepas, es la primera persona que intenta pelear conmigo a puñetazos en un duelo de magos.\"[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "6042",
+      "original": "\"Yes, such mages never existed in the past. They are a modern development.\"",
+      "traduccion": "\"Sí, antes no existían magos así. Es una novedad de esta época.\""
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "6043",
+      "original": "\"Ha...haha.\"[lr]",
+      "traduccion": "\"Ja... ja, ja.\"[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "6044",
+      "original": "Oh...I can't back her up on this one. Her bare-knuckled strategy bothered me that time, too.[lr]",
+      "traduccion": "Ah... En esto no puedo defenderla. En su momento, a mí también me inquietó que decidiera pelear a mano limpia.[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "6045",
+      "original": "Wait, now's not the time for that.[lr]",
+      "traduccion": "Un momento, ahora no es hora de pensar en eso.[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "6046",
+      "original": "Tohsaka's footsteps are gradually getting closer.",
+      "traduccion": "Los pasos de Tohsaka se acercan cada vez más."
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "6047",
+      "original": "\"Caster, do you have any convenient spells you can use to conceal us or teleport us away?\"[lr]",
+      "traduccion": "\"Caster, ¿no tienes algún hechizo práctico para ocultarnos o teletransportarnos?\"[lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "6048",
+      "original": "\"No. Using magecraft now would be akin to setting off a smoke bomb.\"[lr]",
+      "traduccion": "\"No. Usar hechicería ahora sería como lanzar una bomba de humo.\"[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "6049",
+      "original": "Damn it, she's close...",
+      "traduccion": "Maldición, ya está cerca..."
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "6050",
+      "original": "\"Here she comes!\"[lr]",
+      "traduccion": "\"¡Ahí viene!\"[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "6051",
+      "original": "\"...Fuh!\"",
+      "traduccion": "\"...¡Fuh!\""
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "6052",
+      "original": "\"Hey, Emiya...[cacheimage storage=凛私服03d(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛私服03d(中) textoff=0]Hm?\"[lr]",
+      "traduccion": "\"Oye, Emiya...[cacheimage storage=凛私服03d(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛私服03d(中) textoff=0]¿Hm?\"[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "6053",
+      "original": "\"H-[wvl][shock vmax=25 time=400 count=-3]hey there. Welcome home, Tohsaka.\"[lr]",
+      "traduccion": "\"H-[wvl][shock vmax=25 time=400 count=-3]hola. Bienvenida, Tohsaka.\"[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "6054",
+      "original": "\"What are [font italic=true]you[font italic=false] doing there?\"[lr]",
+      "traduccion": "\"¿Qué haces [font italic=true]tú[font italic=false] ahí?\"[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "6055",
+      "original": "Upon entering the living room, Tohsaka frowns.",
+      "traduccion": "Al entrar en la sala, Tohsaka frunce el ceño."
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "6056",
+      "original": "Figures. Saber standing there stirring the pot with sweat running down her forehead is just too strange a sight.",
+      "traduccion": "Era de esperar. Ver a Saber removiendo la olla con el sudor cayéndole por la frente es demasiado extraño."
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "6057",
+      "original": "\"Hell must have frozen over if Saber's cooking. Are you getting ready for dinner?\"[lr]",
+      "traduccion": "\"El infierno se habrá congelado si Saber está cocinando. ¿Estás preparando la cena?\"[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "6058",
+      "original": "\"Yeah, I was teaching her to cook. Meat and potato stew is pretty versatile, right?\"",
+      "traduccion": "\"Sí, le estaba enseñando a cocinar. El guiso de carne y papas da mucho juego, ¿verdad?\""
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "6059",
+      "original": "\"Hmm...? [cacheimage storage=凛私服06c(中)][wvl][chgfg time=300 storage=凛私服06c(中) textoff=0][se storage=se683.wav][move textoff=0 time=120 path=(-22,72,255)(23,72,255)(-22,72,255)(26,72,255)(26,72,255)(26,72,255)(-25,72,255)(22,72,255)(-23,72,255)(-23,72,255)(27,72,255)(-22,72,255)(-22,72,255)(-22,72,255)(-16,110,255)(-8,72,255)(-5,108,255)(-1,72,255) storage=セイバー私服_鍋持ち開09a(中) accel=0]Hold on, Saber. You're not stir-frying right now.[lr]",
+      "traduccion": "\"¿Mmm...? [cacheimage storage=凛私服06c(中)][wvl][chgfg time=300 storage=凛私服06c(中) textoff=0][se storage=se683.wav][move textoff=0 time=120 path=(-22,72,255)(23,72,255)(-22,72,255)(26,72,255)(26,72,255)(26,72,255)(-25,72,255)(22,72,255)(-23,72,255)(-23,72,255)(27,72,255)(-22,72,255)(-22,72,255)(-22,72,255)(-16,110,255)(-8,72,255)(-5,108,255)(-1,72,255) storage=セイバー私服_鍋持ち開09a(中) accel=0]Un momento, Saber. No estás salteando nada.[lr]"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "6060",
+      "original": "Saber makes a show of whipping the stew around with her ladle[line len=2]it brings to mind her country's less-than-stellar culinary character.",
+      "traduccion": "Saber hace aspavientos con el cucharón y remueve el guiso con toda energía[line len=2]me recuerda a la poca fama que tiene la cocina de su país."
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "6061",
+      "original": "\"So as you can see, we're a little busy right now. If you need something, we can talk later.\"[lr]",
+      "traduccion": "\"Como ves, ahora estamos un poco ocupados. Si necesitas algo, hablamos luego.\"[lr]"
+    }
+  ]
+}

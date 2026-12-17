@@ -1,0 +1,280 @@
+{
+  "sha256_origen": "0dbe8249e230de2a99a67286e7b98f3f5f0de011247bdd78156c80458b6ee518",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4nhcjicj1imu5v85f74t8uj3fs.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "12364",
+      "original": "...This is a sudden question, but...[lr]",
+      "traduccion": "...Es una pregunta que se me acaba de ocurrir, pero...[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "12365",
+      "original": "I wonder how the Matou family is doing, having their excellent housekeeper's time taken up by the Emiya household.",
+      "traduccion": "Me pregunto cómo se las arregla la familia Matou ahora que esa excelente ama de casa dedica tanto tiempo a los Emiya."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "12366",
+      "original": "\"So, what do you usually eat?\"[lr]",
+      "traduccion": "\"Bueno, ¿qué suelen comer?\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "12367",
+      "original": "\"Ahahaha. You're asking quite the question coming here without an appointment, mister.[lr]",
+      "traduccion": "\"Ja, ja, ja. Vaya pregunta para alguien que se presenta sin cita, caballero.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "12368",
+      "original": "I would've hung you if you weren't an old childhood friend.\"",
+      "traduccion": "Si no fueras un amigo de la infancia, te habría mandado a la horca.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "12369",
+      "original": "Shinji Matou breaks into a broad smile, like a gentleman.[lr]",
+      "traduccion": "Shinji Matou esboza una amplia sonrisa, como todo un caballero.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "12370",
+      "original": "As expected of a pampered, bourgeois boy.",
+      "traduccion": "Era de esperar de un niño rico y consentido."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "12371",
+      "original": "\"So. What are you actually here for, Emiya? You didn't come here to ask something that doesn't matter like that, right?\"[lr]",
+      "traduccion": "\"Y bien, Emiya, ¿para qué viniste en realidad? No habrás venido a preguntar una tontería como esa, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "12372",
+      "original": "\"It doesn't not matter. Since Sakura helps us make dinner, I can't find the words to apologize if your family's dinner is being neglected.\"",
+      "traduccion": "\"No es una tontería. Sakura nos ayuda a preparar la cena. Si por eso descuida las cenas de tu familia, no sé cómo disculparme.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "12373",
+      "original": "\"Ah, I see. You always seem to worry about unnecessary things.\"[lr]",
+      "traduccion": "\"Ah, ya veo. Siempre te preocupas por cosas que no vienen al caso.\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "12374",
+      "original": "Shinji laughs dryly.[lr]",
+      "traduccion": "Shinji suelta una risa seca.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "12375",
+      "original": "His cynicism doesn't have its usual kick.",
+      "traduccion": "A su cinismo le falta el filo de siempre."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "12376",
+      "original": "\"You don't seem like yourself today, Shinji. Are you not eating meals properly without Sakura after all?\"[lr]",
+      "traduccion": "\"Hoy no pareces tú, Shinji. ¿Será que sin Sakura no estás comiendo bien?\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "12377",
+      "original": "\"Yeah right. We have a hired housekeeper cooking our meals. [cacheimage storage=慎二制服01c(中)][wvl canskip=0 time=300][chgfg textoff=0 time=200 storage=慎二制服01c(中)]Well, I was mostly eating out, and the housekeeper was looking after our grandfather.\"",
+      "traduccion": "\"Sí, claro. Contratamos a una empleada doméstica para que cocine. [cacheimage storage=慎二制服01c(中)][wvl canskip=0 time=300][chgfg textoff=0 time=200 storage=慎二制服01c(中)]Bueno, yo casi siempre comía fuera y ella se ocupaba de nuestro abuelo.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "12378",
+      "original": "\"Wow. You had a housekeeper?\"[lr]",
+      "traduccion": "\"Vaya. ¿Tenían una empleada doméstica?\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "12379",
+      "original": "\"...Yeah. Our mansion is bigger than Tohsaka's. We can't manage the entire place without one or two housekeepers.[wvs][wait canskip=0 time=300][lr]",
+      "traduccion": "\"...Sí. Nuestra mansión es más grande que la de Tohsaka. No podemos mantenerla entera sin una o dos empleadas.[wvs][wait canskip=0 time=300][lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "12380",
+      "original": "Sakura also was leaving all the housework up to the housekeepers until she started going to your place.\"",
+      "traduccion": "Hasta que empezó a ir a tu casa, Sakura también les dejaba a ellas todos los quehaceres.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "12381",
+      "original": "Hm, that's unexpected... Well actually, I guess not.[lr]",
+      "traduccion": "Mmm, no me lo esperaba... Bueno, en realidad sí tiene sentido.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "12382",
+      "original": "She only learned how to cook once she got to the Emiya household.[lr]",
+      "traduccion": "Solo aprendió a cocinar cuando empezó a venir a casa de los Emiya.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "12383",
+      "original": "I remember she used to cry, not being able to make rice balls well at first.",
+      "traduccion": "Recuerdo que al principio lloraba porque no le salían las bolas de arroz."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "12384",
+      "original": "\"But, that was until recently, right? Sakura can make anything. She's better than me when it comes to laundry and cooking.[lr]",
+      "traduccion": "\"Pero eso fue hasta hace poco, ¿verdad? Sakura sabe preparar de todo. Me gana en la cocina y con la ropa.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "12385",
+      "original": "She goes home sometimes, so doesn't she cook then?\"[lr]",
+      "traduccion": "A veces viene a su casa. ¿No cocina entonces?\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "12387",
+      "original": "His right to remain silent is activated.[lr]",
+      "traduccion": "Se acoge a su derecho a guardar silencio.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "12388",
+      "original": "Shinji goes silent, like a criminal who was cornered.[lr]",
+      "traduccion": "Shinji se queda callado, como un delincuente acorralado.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "12389",
+      "original": "Like he wants to confess and feel better, but he's scared about what's to follow if he says it.",
+      "traduccion": "Como si quisiera confesar y quitarse un peso de encima, pero le diera miedo lo que pasaría después."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "12390",
+      "original": "\"...That bothers me.[lr]",
+      "traduccion": "\"...Eso me preocupa.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "12391",
+      "original": "Well, that's fine if you're eating meals properly. Where is that housekeeper?\"[lr]",
+      "traduccion": "Bueno, mientras comas bien, no hay problema. ¿Dónde está esa empleada?\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "12392",
+      "original": "\"She quit. Freaking Sakura made her quit, saying that we aren't kids anymore so we don't need her.\"",
+      "traduccion": "\"Renunció. La condenada de Sakura hizo que se fuera. Dijo que ya no somos niños y que no la necesitamos.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "12394",
+      "original": "Sakura's point is true.[lr]",
+      "traduccion": "Sakura tiene razón en eso.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "12395",
+      "original": "Sakura is correct, but the Sakura that Shinji describes is making me apprehensive.",
+      "traduccion": "Tiene razón, pero la Sakura que describe Shinji me está empezando a inquietar."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "12396",
+      "original": "\"...Hey, Shinji. Could it be that Sakura doesn't cook here?\"[lr]",
+      "traduccion": "\"...Oye, Shinji. ¿Es posible que Sakura no cocine aquí?\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "12397",
+      "original": "\"...Heh. What an amateur. That's the naïvety of someone who has never seen hell before. Did you know that real fear isn't taking away, but giving?\"[lr]",
+      "traduccion": "\"...Je. Qué novato. Solo alguien que nunca ha visto el infierno puede ser tan ingenuo. ¿Sabías que el verdadero miedo está en que te den algo, no en que te lo quiten?\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "12398",
+      "original": "\"...I don't really get it, or like don't really want to think about it deeply, but can I assume that Sakura does all the housework?\"",
+      "traduccion": "\"...No lo entiendo muy bien. O, mejor dicho, prefiero no pensarlo demasiado. ¿Puedo dar por hecho que Sakura hace todos los quehaceres?\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "12399",
+      "original": "\"On a rate of once every two days. When it's the days that you're in charge of meals, she makes meals and does the laundry here. Since she's making dinner, I'm waiting at home.\"[lr]",
+      "traduccion": "\"Cada dos días. Los días en que te toca cocinar, ella prepara la comida y lava la ropa aquí. Como hoy le toca hacer la cena, la estoy esperando en casa.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "12400",
+      "original": "\"Huh??? That makes even less sense. Isn't that a good thing? Why have you been trembling, Shinji?\"",
+      "traduccion": "\"¿¿¿Eh??? Eso tiene todavía menos sentido. ¿No es algo bueno? ¿Por qué llevas rato temblando, Shinji?\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "12401",
+      "original": "\"It goes without saying![cacheimage storage=慎二制服03a(中)][wvl][shock vmax=10 time=400 count=-3][chgfg textoff=0 pos=c time=300 storage=慎二制服03a(中)] I'm trembling because I'm scared! It's terrifying! Aren't you scared, Emiya!? It's Sakura! It's eating the food that Sakura made!\"[lr]",
+      "traduccion": "\"¡Es obvio![cacheimage storage=慎二制服03a(中)][wvl][shock vmax=10 time=400 count=-3][chgfg textoff=0 pos=c time=300 storage=慎二制服03a(中)] ¡Tiemblo de miedo! ¡Es aterrador! ¡¿A ti no te da miedo, Emiya?! ¡Es Sakura! ¡Es comerte la comida que hizo Sakura!\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "12403",
+      "original": "Hmmm. If it was my usual self, I would've punched him, telling him, \"Don't say something rude like that, stupid brother!\" But Shinji's fear is 100% that of a victim's.",
+      "traduccion": "Mmm. En circunstancias normales le habría dado un golpe y le habría dicho: \"¡No digas groserías, hermano idiota!\". Pero el miedo de Shinji es, sin duda, el de una víctima."
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "12404",
+      "original": "\"...What? Is Sakura's food not good?\"[lr]",
+      "traduccion": "\"...¿Qué? ¿La comida de Sakura no está buena?\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "12405",
+      "original": "\"No, it's not bad. I don't say it in front of her face, but it tastes better than some random family restaurant.\"",
+      "traduccion": "\"No está mal. No se lo digo a la cara, pero se come mejor que en cualquier restaurante familiar de por aquí.\""
+    }
+  ]
+}

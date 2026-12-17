@@ -1,0 +1,784 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 6201,
+      "columna": "string",
+      "id": "325756",
+      "original": "You whippersnapper!",
+      "traduccion": "¡Mocoso!"
+    },
+    {
+      "linea": 6202,
+      "columna": "string",
+      "id": "325757",
+      "original": "Huh, you're going to take that!?",
+      "traduccion": "¿Eh? ¿¡Te vas a llevar esa!?"
+    },
+    {
+      "linea": 6203,
+      "columna": "string",
+      "id": "325758",
+      "original": "...I wanted that.",
+      "traduccion": "...Yo quería esa."
+    },
+    {
+      "linea": 6204,
+      "columna": "string",
+      "id": "325759",
+      "original": "Tsk, they took it...",
+      "traduccion": "Tsk, se la llevaron..."
+    },
+    {
+      "linea": 6205,
+      "columna": "string",
+      "id": "325760",
+      "original": "It's all right, you can have it.",
+      "traduccion": "Está bien, puedes quedártela."
+    },
+    {
+      "linea": 6206,
+      "columna": "string",
+      "id": "325761",
+      "original": "Ah, go ahead.",
+      "traduccion": "Ah, adelante."
+    },
+    {
+      "linea": 6207,
+      "columna": "string",
+      "id": "325762",
+      "original": "This isn't very fun...",
+      "traduccion": "Esto no tiene mucha gracia..."
+    },
+    {
+      "linea": 6208,
+      "columna": "string",
+      "id": "325763",
+      "original": "Heh. Just getting rid of extra stock.",
+      "traduccion": "Je. Solo estoy liquidando lo que me sobra."
+    },
+    {
+      "linea": 6209,
+      "columna": "string",
+      "id": "325764",
+      "original": "My card... I hope you take good care of it.",
+      "traduccion": "Mi carta... Espero que la cuides bien."
+    },
+    {
+      "linea": 6211,
+      "columna": "string",
+      "id": "325766",
+      "original": "Haha! You're still young!",
+      "traduccion": "¡Ja, ja! ¡Todavía eres joven!"
+    },
+    {
+      "linea": 6212,
+      "columna": "string",
+      "id": "325767",
+      "original": "This is an opportunity. Pick it up, Assassin.",
+      "traduccion": "Es una oportunidad. Levántala, Assassin."
+    },
+    {
+      "linea": 6213,
+      "columna": "string",
+      "id": "325768",
+      "original": "You dropped this.",
+      "traduccion": "Se te cayó esto."
+    },
+    {
+      "linea": 6214,
+      "columna": "string",
+      "id": "325769",
+      "original": "Your negligence won't go unpunished!",
+      "traduccion": "¡Tu negligencia no quedará impune!"
+    },
+    {
+      "linea": 6215,
+      "columna": "string",
+      "id": "325770",
+      "original": "Oh, where is my sake?",
+      "traduccion": "Ah, ¿dónde está mi sake?"
+    },
+    {
+      "linea": 6216,
+      "columna": "string",
+      "id": "325771",
+      "original": "It flowed away. Because of the rain.",
+      "traduccion": "Se lo llevó la corriente. Por la lluvia."
+    },
+    {
+      "linea": 6217,
+      "columna": "string",
+      "id": "325772",
+      "original": "My fun...",
+      "traduccion": "Se acabó mi diversión..."
+    },
+    {
+      "linea": 6218,
+      "columna": "string",
+      "id": "325773",
+      "original": "You tricked me...!",
+      "traduccion": "¡Me engañaste...!"
+    },
+    {
+      "linea": 6219,
+      "columna": "string",
+      "id": "325774",
+      "original": "Hm. Doughy.",
+      "traduccion": "Mmm. Qué pastoso."
+    },
+    {
+      "linea": 6220,
+      "columna": "string",
+      "id": "325775",
+      "original": "Ah, so you had it.",
+      "traduccion": "Ah, así que la tenías tú."
+    },
+    {
+      "linea": 6221,
+      "columna": "string",
+      "id": "325776",
+      "original": "Call it the wisdom of age.",
+      "traduccion": "Llámalo la sabiduría de los años."
+    },
+    {
+      "linea": 6222,
+      "columna": "string",
+      "id": "325777",
+      "original": "Haha, I'm just getting started!",
+      "traduccion": "¡Ja, ja! ¡Apenas estoy empezando!"
+    },
+    {
+      "linea": 6223,
+      "columna": "string",
+      "id": "325778",
+      "original": "Looks like we had the upper hand.",
+      "traduccion": "Parece que teníamos la ventaja."
+    },
+    {
+      "linea": 6224,
+      "columna": "string",
+      "id": "325779",
+      "original": "Victory goes to the lord mage.",
+      "traduccion": "La victoria es para mi señor."
+    },
+    {
+      "linea": 6225,
+      "columna": "string",
+      "id": "325780",
+      "original": "I feel weak...",
+      "traduccion": "Me siento débil..."
+    },
+    {
+      "linea": 6226,
+      "columna": "string",
+      "id": "325781",
+      "original": "Oh, congratulations.",
+      "traduccion": "Ah, felicidades."
+    },
+    {
+      "linea": 6227,
+      "columna": "string",
+      "id": "325782",
+      "original": "One more time.",
+      "traduccion": "Una vez más."
+    },
+    {
+      "linea": 6228,
+      "columna": "string",
+      "id": "325783",
+      "original": "How disappointing...",
+      "traduccion": "Qué decepción..."
+    },
+    {
+      "linea": 6229,
+      "columna": "string",
+      "id": "325784",
+      "original": "I've decided that you're going to die tomorrow.",
+      "traduccion": "Ya decidí que vas a morir mañana."
+    },
+    {
+      "linea": 6230,
+      "columna": "string",
+      "id": "325785",
+      "original": "W-wait! Take something else!",
+      "traduccion": "¡E-espera! ¡Toma otra cosa!"
+    },
+    {
+      "linea": 6231,
+      "columna": "string",
+      "id": "325786",
+      "original": "Time to kill youuu!",
+      "traduccion": "¡Hora de matarteee!"
+    },
+    {
+      "linea": 6232,
+      "columna": "string",
+      "id": "325787",
+      "original": "Now, then...",
+      "traduccion": "Veamos..."
+    },
+    {
+      "linea": 6233,
+      "columna": "string",
+      "id": "325788",
+      "original": "Block it, Assassin!",
+      "traduccion": "¡Bloquéalo, Assassin!"
+    },
+    {
+      "linea": 6234,
+      "columna": "string",
+      "id": "325789",
+      "original": "I don't have a dashing Noble Phantasm like that.",
+      "traduccion": "Yo no tengo un Noble Phantasm tan elegante."
+    },
+    {
+      "linea": 6235,
+      "columna": "string",
+      "id": "325790",
+      "original": "Go do that somewhere else!",
+      "traduccion": "¡Ve a hacer eso a otro lado!"
+    },
+    {
+      "linea": 6236,
+      "columna": "string",
+      "id": "325791",
+      "original": "Hmm, what just happened?",
+      "traduccion": "Mmm, ¿qué acaba de pasar?"
+    },
+    {
+      "linea": 6237,
+      "columna": "string",
+      "id": "325792",
+      "original": "Keep up the good fight.",
+      "traduccion": "Sigue dando pelea."
+    },
+    {
+      "linea": 6238,
+      "columna": "string",
+      "id": "325793",
+      "original": "You're the one crying, not me.",
+      "traduccion": "Tú eres quien llora."
+    },
+    {
+      "linea": 6239,
+      "columna": "string",
+      "id": "325794",
+      "original": "Very well. We're just getting started!",
+      "traduccion": "Muy bien. ¡Esto apenas empieza!"
+    },
+    {
+      "linea": 6241,
+      "columna": "string",
+      "id": "325796",
+      "original": "Still not enough, I see...",
+      "traduccion": "Ya veo que aún no basta..."
+    },
+    {
+      "linea": 6242,
+      "columna": "string",
+      "id": "325797",
+      "original": "Behold my ultimate secrets!",
+      "traduccion": "¡Contempla mis secretos definitivos!"
+    },
+    {
+      "linea": 6243,
+      "columna": "string",
+      "id": "325798",
+      "original": "Playtime is over!",
+      "traduccion": "¡Se acabó el recreo!"
+    },
+    {
+      "linea": 6244,
+      "columna": "string",
+      "id": "325799",
+      "original": "The tables turned again...",
+      "traduccion": "Se volvieron a invertir los papeles..."
+    },
+    {
+      "linea": 6245,
+      "columna": "string",
+      "id": "325800",
+      "original": "I'll tear out your beating heart myself!",
+      "traduccion": "¡Yo mismo te arrancaré el corazón aún palpitante!"
+    },
+    {
+      "linea": 6246,
+      "columna": "string",
+      "id": "325801",
+      "original": "Your tea, lord mage.",
+      "traduccion": "Su té, mi señor."
+    },
+    {
+      "linea": 6248,
+      "columna": "string",
+      "id": "325803",
+      "original": "Don't stare at me like that.",
+      "traduccion": "No me mires así."
+    },
+    {
+      "linea": 6249,
+      "columna": "string",
+      "id": "325804",
+      "original": "The silence is painful...",
+      "traduccion": "Este silencio duele..."
+    },
+    {
+      "linea": 6250,
+      "columna": "string",
+      "id": "325805",
+      "original": "Oh, are you taking a bathroom break?",
+      "traduccion": "Ah, ¿te tomaste una pausa para ir al baño?"
+    },
+    {
+      "linea": 6251,
+      "columna": "string",
+      "id": "325806",
+      "original": "What!?",
+      "traduccion": "¿¡Qué!?"
+    },
+    {
+      "linea": 6252,
+      "columna": "string",
+      "id": "325807",
+      "original": "Fry again, youngster!",
+      "traduccion": "¡Fríe otra vez, muchacho!"
+    },
+    {
+      "linea": 6253,
+      "columna": "string",
+      "id": "325808",
+      "original": "I think you meant \"try again,\" lord mage.",
+      "traduccion": "Creo que quiso decir «intenta otra vez», mi señor."
+    },
+    {
+      "linea": 6255,
+      "columna": "string",
+      "id": "325810",
+      "original": "(That's a nice illustration...!)",
+      "traduccion": "(Qué ilustración tan bonita...)"
+    },
+    {
+      "linea": 6256,
+      "columna": "string",
+      "id": "325811",
+      "original": "Just take it anyway, Assassin.",
+      "traduccion": "De todos modos, tómala, Assassin."
+    },
+    {
+      "linea": 6257,
+      "columna": "string",
+      "id": "325812",
+      "original": "It's not like I'm doing this for you!",
+      "traduccion": "¡Que conste que no lo hago por ti!"
+    },
+    {
+      "linea": 6259,
+      "columna": "string",
+      "id": "325814",
+      "original": "What!?",
+      "traduccion": "¿¡Qué!?"
+    },
+    {
+      "linea": 6260,
+      "columna": "string",
+      "id": "325815",
+      "original": "This is the problem with awesome Noble Phantasms!",
+      "traduccion": "¡Ese es el problema de los Noble Phantasms tan espectaculares!"
+    },
+    {
+      "linea": 6261,
+      "columna": "string",
+      "id": "325816",
+      "original": "Petty tricks...",
+      "traduccion": "Trucos mezquinos..."
+    },
+    {
+      "linea": 6262,
+      "columna": "string",
+      "id": "325817",
+      "original": "I thought we were friends!",
+      "traduccion": "¡Creí que éramos amigos!"
+    },
+    {
+      "linea": 6263,
+      "columna": "string",
+      "id": "325818",
+      "original": "Can't you go easy on an old man?",
+      "traduccion": "¿No puedes tenerle un poco de piedad a un viejo?"
+    },
+    {
+      "linea": 6264,
+      "columna": "string",
+      "id": "325819",
+      "original": "So this is the pain of an orphanage!",
+      "traduccion": "¡Conque así duele un orfanato!"
+    },
+    {
+      "linea": 6265,
+      "columna": "string",
+      "id": "325820",
+      "original": "Argh, this is nothing!",
+      "traduccion": "¡Argh, esto no es nada!"
+    },
+    {
+      "linea": 6266,
+      "columna": "string",
+      "id": "325821",
+      "original": "What was that!?",
+      "traduccion": "¿¡Qué fue eso!?"
+    },
+    {
+      "linea": 6267,
+      "columna": "string",
+      "id": "325822",
+      "original": "I'm dreaming. This is a dream, right?",
+      "traduccion": "Estoy soñando. Esto es un sueño, ¿verdad?"
+    },
+    {
+      "linea": 6268,
+      "columna": "string",
+      "id": "325823",
+      "original": "Hrm! Bring me a seat cushion, Assassin!",
+      "traduccion": "¡Hum! ¡Tráeme un cojín para sentarme, Assassin!"
+    },
+    {
+      "linea": 6269,
+      "columna": "string",
+      "id": "325824",
+      "original": "If only you were this passionate about other pursuits...",
+      "traduccion": "Ojalá pusiera este mismo entusiasmo en otras cosas..."
+    },
+    {
+      "linea": 6270,
+      "columna": "string",
+      "id": "325825",
+      "original": "Well played. Come out again tomorrow.",
+      "traduccion": "Bien jugado. Vuelve a salir mañana."
+    },
+    {
+      "linea": 6271,
+      "columna": "string",
+      "id": "322501",
+      "original": "...Are you ready?\tThen I'll begin the tutorial.",
+      "traduccion": "...¿Estás lista?\tEntonces comenzaré el tutorial."
+    },
+    {
+      "linea": 6273,
+      "columna": "string",
+      "id": "322503",
+      "original": "Choose a card from the field cards\tin the center.",
+      "traduccion": "Elige una carta de entre las que están\ten el centro de la mesa."
+    },
+    {
+      "linea": 6274,
+      "columna": "string",
+      "id": "322504",
+      "original": "Choose.",
+      "traduccion": "Elige."
+    },
+    {
+      "linea": 6275,
+      "columna": "string",
+      "id": "322505",
+      "original": "The card with the earliest month indicates the dealer.\tThe dealer goes first.",
+      "traduccion": "Quien saque la carta del mes más temprano reparte.\tEsa persona juega primero."
+    },
+    {
+      "linea": 6276,
+      "columna": "string",
+      "id": "322506",
+      "original": "You're the dealer.\tDeal the hand and field cards.",
+      "traduccion": "Tú repartes.\tReparte las cartas de las manos y de la mesa."
+    },
+    {
+      "linea": 6277,
+      "columna": "string",
+      "id": "322507",
+      "original": "I'm the dealer.\tI'll deal the hand and field cards.",
+      "traduccion": "Reparto yo.\tRepartiré las cartas de las manos y de la mesa."
+    },
+    {
+      "linea": 6278,
+      "columna": "string",
+      "id": "322508",
+      "original": "The cards have been dealt.[tefuda][bafuda]\tWe begin with your turn.",
+      "traduccion": "Ya se repartieron las cartas.[tefuda][bafuda]\tEmpiezas tú."
+    },
+    {
+      "linea": 6279,
+      "columna": "string",
+      "id": "322509",
+      "original": "The cards have been dealt.[tefuda][bafuda]\tWe begin with my turn.",
+      "traduccion": "Ya se repartieron las cartas.[tefuda][bafuda]\tEmpiezo yo."
+    },
+    {
+      "linea": 6280,
+      "columna": "string",
+      "id": "322510",
+      "original": "When there are 3 cards of the same month\ton the field, they are grouped together.",
+      "traduccion": "Si hay 3 cartas del mismo mes\ten la mesa, se agrupan."
+    },
+    {
+      "linea": 6281,
+      "columna": "string",
+      "id": "322511",
+      "original": "They group up?",
+      "traduccion": "¿Se agrupan?"
+    },
+    {
+      "linea": 6282,
+      "columna": "string",
+      "id": "322512",
+      "original": "And if you play a card of the same month,\tyou can take all 3.",
+      "traduccion": "Si juegas una carta del mismo mes,\tpuedes llevarte las 3."
+    },
+    {
+      "linea": 6283,
+      "columna": "string",
+      "id": "322513",
+      "original": "You'll gain 4 cards in total.",
+      "traduccion": "Conseguirás 4 cartas en total."
+    },
+    {
+      "linea": 6284,
+      "columna": "string",
+      "id": "322514",
+      "original": "Choose a hand card.\t[tefuda]Choose a card from the field, as well.[bafuda]",
+      "traduccion": "Elige una carta de tu mano.\t[tefuda]Elige también una de la mesa.[bafuda]"
+    },
+    {
+      "linea": 6285,
+      "columna": "string",
+      "id": "322515",
+      "original": "Okay. But which one?",
+      "traduccion": "Está bien. Pero ¿cuál?"
+    },
+    {
+      "linea": 6286,
+      "columna": "string",
+      "id": "322516",
+      "original": "Cards you can take are outlined\tin blue.",
+      "traduccion": "Las cartas que puedes tomar tienen un borde\tazul."
+    },
+    {
+      "linea": 6287,
+      "columna": "string",
+      "id": "322517",
+      "original": "Oh, they are.",
+      "traduccion": "Ah, es verdad."
+    },
+    {
+      "linea": 6288,
+      "columna": "string",
+      "id": "322518",
+      "original": "Cards that flash when your mouse cursor is\tover them are of the same month.",
+      "traduccion": "Si una carta parpadea al pasar el cursor sobre ella,\tes del mismo mes."
+    },
+    {
+      "linea": 6289,
+      "columna": "string",
+      "id": "322519",
+      "original": "The cards in your hand don't match the month of any of the field cards.\tYou still have to discard a card.",
+      "traduccion": "Ninguna carta de tu mano coincide en mes con las de la mesa.\tAun así, debes descartar una."
+    },
+    {
+      "linea": 6290,
+      "columna": "string",
+      "id": "322520",
+      "original": "Aw. Which one?",
+      "traduccion": "Ay. ¿Cuál?"
+    },
+    {
+      "linea": 6291,
+      "columna": "string",
+      "id": "322521",
+      "original": "I would suggest discarding\ta Kasu card, first.",
+      "traduccion": "Te sugiero descartar primero\tuna carta Kasu."
+    },
+    {
+      "linea": 6292,
+      "columna": "string",
+      "id": "322522",
+      "original": "The least valuable one?",
+      "traduccion": "¿La que vale menos?"
+    },
+    {
+      "linea": 6293,
+      "columna": "string",
+      "id": "322523",
+      "original": "Once you have a better grasp of\tthe cards and hands, you'll know\twhich cards to keep.",
+      "traduccion": "Cuando conozcas mejor\tlas cartas y las combinaciones, sabrás\tcuáles conviene guardar."
+    },
+    {
+      "linea": 6294,
+      "columna": "string",
+      "id": "322524",
+      "original": "Have you noticed?\tThere's a card of the same month on the field.",
+      "traduccion": "¿Lo notaste?\tHay una carta del mismo mes en la mesa."
+    },
+    {
+      "linea": 6295,
+      "columna": "string",
+      "id": "322525",
+      "original": "I see it.",
+      "traduccion": "Ya la vi."
+    },
+    {
+      "linea": 6296,
+      "columna": "string",
+      "id": "322526",
+      "original": "There are 2 cards of the same month on the field.\tChoose one of them.[bafuda]",
+      "traduccion": "Hay 2 cartas del mismo mes en la mesa.\tElige una.[bafuda]"
+    },
+    {
+      "linea": 6298,
+      "columna": "string",
+      "id": "322528",
+      "original": "This card is yours.\tYou now own it.",
+      "traduccion": "Esta carta es tuya.\tYa te pertenece."
+    },
+    {
+      "linea": 6299,
+      "columna": "string",
+      "id": "322529",
+      "original": "I'll take it.",
+      "traduccion": "Me la llevo."
+    },
+    {
+      "linea": 6300,
+      "columna": "string",
+      "id": "322530",
+      "original": "There are no cards of the same month on the field,\tso your hand card will stay on the field.",
+      "traduccion": "No hay cartas del mismo mes en la mesa,\tasí que la carta que jugaste se queda ahí."
+    },
+    {
+      "linea": 6301,
+      "columna": "string",
+      "id": "322531",
+      "original": "Can't take it...",
+      "traduccion": "No puedo llevármela..."
+    },
+    {
+      "linea": 6302,
+      "columna": "string",
+      "id": "322532",
+      "original": "There are two cards.\tChoose one.[tefuda]",
+      "traduccion": "Hay dos cartas.\tElige una.[tefuda]"
+    },
+    {
+      "linea": 6303,
+      "columna": "string",
+      "id": "322533",
+      "original": "Choose.",
+      "traduccion": "Elige."
+    },
+    {
+      "linea": 6304,
+      "columna": "string",
+      "id": "322534",
+      "original": "Draw a card from the deck.[yamafuda]\tThis card must be played on the field.",
+      "traduccion": "Roba una carta del mazo.[yamafuda]\tDebes jugarla en la mesa."
+    },
+    {
+      "linea": 6305,
+      "columna": "string",
+      "id": "322535",
+      "original": "There is a card on the field of the same month as your drawn card.",
+      "traduccion": "En la mesa hay una carta del mismo mes que la que robaste."
+    },
+    {
+      "linea": 6306,
+      "columna": "string",
+      "id": "322536",
+      "original": "There are 2 cards of the same month.\tChoose one.",
+      "traduccion": "Hay 2 cartas del mismo mes.\tElige una."
+    },
+    {
+      "linea": 6307,
+      "columna": "string",
+      "id": "322537",
+      "original": "Choose.",
+      "traduccion": "Elige."
+    },
+    {
+      "linea": 6308,
+      "columna": "string",
+      "id": "322538",
+      "original": "This card is yours.",
+      "traduccion": "Esta carta es tuya."
+    },
+    {
+      "linea": 6310,
+      "columna": "string",
+      "id": "322540",
+      "original": "There are no cards of the same month on the field.\tThis card is discarded onto the field.",
+      "traduccion": "No hay cartas del mismo mes en la mesa.\tEsta carta se descarta y queda en la mesa."
+    },
+    {
+      "linea": 6311,
+      "columna": "string",
+      "id": "322541",
+      "original": "Can't take it...",
+      "traduccion": "No puedo llevármela..."
+    },
+    {
+      "linea": 6312,
+      "columna": "string",
+      "id": "322542",
+      "original": "Is that all?\tSo far, it has been your turn.",
+      "traduccion": "¿Eso es todo?\tHasta ahora era tu turno."
+    },
+    {
+      "linea": 6314,
+      "columna": "string",
+      "id": "322544",
+      "original": "If you have trouble remembering the card types or hands, you can review them from the View Hands and View Cards buttons to the left.[list]",
+      "traduccion": "Si te cuesta recordar los tipos de cartas o las combinaciones, consúltalos con los botones Ver combinaciones y Ver cartas de la izquierda.[list]"
+    },
+    {
+      "linea": 6315,
+      "columna": "string",
+      "id": "322545",
+      "original": "Roger.",
+      "traduccion": "Entendido."
+    },
+    {
+      "linea": 6316,
+      "columna": "string",
+      "id": "322546",
+      "original": "You need one more card to build a hand.",
+      "traduccion": "Te falta una carta para formar una combinación."
+    },
+    {
+      "linea": 6317,
+      "columna": "string",
+      "id": "322547",
+      "original": "I need one more card to build a hand.",
+      "traduccion": "Me falta una carta para formar una combinación."
+    },
+    {
+      "linea": 6318,
+      "columna": "string",
+      "id": "322548",
+      "original": "The hand icon has appeared.",
+      "traduccion": "Apareció el icono de la combinación."
+    },
+    {
+      "linea": 6319,
+      "columna": "string",
+      "id": "322549",
+      "original": "Select the hand icon under your cards\tto see which cards you still need.\tMake good use of it.\t",
+      "traduccion": "Selecciona el icono de combinación debajo de tus cartas\tpara ver cuáles te faltan.\tAprovéchalo.\t"
+    },
+    {
+      "linea": 6320,
+      "columna": "string",
+      "id": "322550",
+      "original": "Very kind of you.",
+      "traduccion": "Qué amable."
+    }
+  ]
+}

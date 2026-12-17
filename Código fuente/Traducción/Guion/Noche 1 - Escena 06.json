@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "2604464bd2a209cd02c57bed8b0281adc5de458459dd001e144dc956b4a4e804",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/16t3at7bfdfsju7kmmtufii1uv.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "31260",
+      "original": "It's about time to head back.[lr]",
+      "traduccion": "Ya va siendo hora de volver.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "31261",
+      "original": "I don't necessarily need to turn up anything tonight. There's always tomorrow.",
+      "traduccion": "Tampoco tengo que encontrar algo esta noche. Siempre queda mañana."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "31262",
+      "original": "I return to the Emiya house.[lr]",
+      "traduccion": "Vuelvo a la casa Emiya.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "31263",
+      "original": "There's still some time before the night is over.",
+      "traduccion": "Todavía queda un rato antes de que se acabe la noche."
+    }
+  ]
+}

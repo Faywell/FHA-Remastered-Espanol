@@ -1,0 +1,441 @@
+{
+  "sha256_origen": "46d39cb8f06f79021801a6561f6a5b73f5a81db4e717976daf7f22666a26bc7d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3nti3r3srrg1ufsmtps4lc01ag.epk",
+  "entradas": [
+    {
+      "linea": 256,
+      "columna": "text",
+      "id": "19144",
+      "original": "Now... Cheers.\"",
+      "traduccion": "Y ahora... Salud.\""
+    },
+    {
+      "linea": 257,
+      "columna": "text",
+      "id": "19145",
+      "original": "Dinner begins.[lr]",
+      "traduccion": "Empieza la cena.[lr]"
+    },
+    {
+      "linea": 258,
+      "columna": "text",
+      "id": "19146",
+      "original": "Elegant dishes and rich-tasting wine come out one after another.[lr]",
+      "traduccion": "Los platos refinados y el vino de sabor intenso llegan uno tras otro.[lr]"
+    },
+    {
+      "linea": 259,
+      "columna": "text",
+      "id": "19147",
+      "original": "Illya looks on in satisfaction, while Leys and Sella respectfully serve us.[lr]",
+      "traduccion": "Illya observa satisfecha mientras Leys y Sella nos sirven con deferencia.[lr]"
+    },
+    {
+      "linea": 260,
+      "columna": "text",
+      "id": "19148",
+      "original": "Sakura is smiling shyly.[lr]",
+      "traduccion": "Sakura sonríe con timidez.[lr]"
+    },
+    {
+      "linea": 261,
+      "columna": "text",
+      "id": "19149",
+      "original": "She's on the verge of tears, soaking in the simple happiness.",
+      "traduccion": "Está a punto de llorar, sumida en esa felicidad tan sencilla."
+    },
+    {
+      "linea": 262,
+      "columna": "text",
+      "id": "19150",
+      "original": "\"Ahh... That was delicious. I'm so impressed by the food of Illya's house.\"[lr]",
+      "traduccion": "\"Ah... Estaba delicioso. Me impresionó mucho la comida en casa de Illya.\"[lr]"
+    },
+    {
+      "linea": 263,
+      "columna": "text",
+      "id": "19151",
+      "original": "It's after dinner.[lr]",
+      "traduccion": "La cena ha terminado.[lr]"
+    },
+    {
+      "linea": 264,
+      "columna": "text",
+      "id": "19152",
+      "original": "After having dessert, I ended up escorting Sakura here.",
+      "traduccion": "Después del postre, terminé acompañando a Sakura hasta aquí."
+    },
+    {
+      "linea": 265,
+      "columna": "text",
+      "id": "19153",
+      "original": "\"That surprised me, too. I didn't know Leys and Sella were so good at cooking.\"[lr]",
+      "traduccion": "\"A mí también me sorprendió. No sabía que Leys y Sella cocinaban tan bien.\"[lr]"
+    },
+    {
+      "linea": 266,
+      "columna": "text",
+      "id": "19154",
+      "original": "\"Do you think it was Sella? Or was there a chef? I wonder if it's better to learn traditional French cooking here... Hmm.\"",
+      "traduccion": "\"¿Crees que fue Sella? ¿O habrá un chef? Me pregunto si convendría aprender aquí cocina francesa tradicional... Mmm.\""
+    },
+    {
+      "linea": 267,
+      "columna": "text",
+      "id": "19155",
+      "original": "We can't help but talk about cooking.[lr]",
+      "traduccion": "No podemos evitar hablar de cocina.[lr]"
+    },
+    {
+      "linea": 268,
+      "columna": "text",
+      "id": "19156",
+      "original": "...I feel silly.[lr]",
+      "traduccion": "...Me siento ridículo.[lr]"
+    },
+    {
+      "linea": 269,
+      "columna": "text",
+      "id": "19157",
+      "original": "Sakura wearing a dress is in the garden alone with me, so I should say something more thoughtful.",
+      "traduccion": "Estoy a solas en el jardín con Sakura en vestido de gala. Debería decirle algo más considerado."
+    },
+    {
+      "linea": 271,
+      "columna": "text",
+      "id": "19159",
+      "original": "\"Senpai, you're the one who granted my wish today, right?\"[lr]",
+      "traduccion": "\"Senpai, tú fuiste quien hizo realidad mi deseo hoy, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 272,
+      "columna": "text",
+      "id": "19160",
+      "original": "Just as I was about to speak, she says that.",
+      "traduccion": "Justo cuando iba a hablar, me dice eso."
+    },
+    {
+      "linea": 273,
+      "columna": "text",
+      "id": "19161",
+      "original": "\"...Well, yeah. I just happened to remember, and Illya helped me out.[lr]",
+      "traduccion": "\"...Bueno, sí. Por casualidad me acordé e Illya me ayudó.[lr]"
+    },
+    {
+      "linea": 274,
+      "columna": "text",
+      "id": "19162",
+      "original": "The result exceeded my expectations, though.\"",
+      "traduccion": "Aunque el resultado superó mis expectativas.\""
+    },
+    {
+      "linea": 275,
+      "columna": "text",
+      "id": "19163",
+      "original": "\"Yes. It was something I said on a whim without thinking, but you actually remembered.\"",
+      "traduccion": "\"Sí. Lo dije por impulso, sin pensarlo mucho, y aun así te acordaste.\""
+    },
+    {
+      "linea": 276,
+      "columna": "text",
+      "id": "19164",
+      "original": "That was on the usual way back home.[lr]",
+      "traduccion": "Fue en el camino de siempre, de regreso a casa.[lr]"
+    },
+    {
+      "linea": 277,
+      "columna": "text",
+      "id": "19165",
+      "original": "After buying and eating food with Sakura, I held onto that secret and wanted to grant that little wish.",
+      "traduccion": "Después de comprar algo de comer y compartirlo con Sakura, me guardé aquel secreto y quise cumplirle ese pequeño deseo."
+    },
+    {
+      "linea": 278,
+      "columna": "text",
+      "id": "19166",
+      "original": "\"I was surprised at first.[lr]",
+      "traduccion": "\"Al principio me sorprendí.[lr]"
+    },
+    {
+      "linea": 279,
+      "columna": "text",
+      "id": "19167",
+      "original": "Illya and the maids came, and while I was still surprised, they prepared a dress and told me I was invited to the dinner party tonight.\"",
+      "traduccion": "Llegaron Illya y las criadas, y antes de que se me pasara la sorpresa, ya habían preparado un vestido y me habían dicho que estaba invitada a cenar esta noche.\""
+    },
+    {
+      "linea": 280,
+      "columna": "text",
+      "id": "19168",
+      "original": "\"Ah... That would be surprising. Sorry, I should've told you beforehand.\"[lr]",
+      "traduccion": "\"Ah... Eso sí que sorprende. Perdón, debí avisarte antes.\"[lr]"
+    },
+    {
+      "linea": 281,
+      "columna": "text",
+      "id": "19169",
+      "original": "\"Hehe. I didn't know what was going on at all at first, but once I found out that you were also coming, I thought... Oh, it's that.",
+      "traduccion": "\"Je, je. Al principio no entendía nada, pero cuando me enteré de que tú también venías, pensé... Ah, es por eso."
+    },
+    {
+      "linea": 282,
+      "columna": "text",
+      "id": "19170",
+      "original": "It was quite sudden.[lr]",
+      "traduccion": "Todo fue muy repentino.[lr]"
+    },
+    {
+      "linea": 283,
+      "columna": "text",
+      "id": "19171",
+      "original": "But, had Illya not arranged everything, it most likely wouldn't have turned out this way.",
+      "traduccion": "Pero si Illya no hubiera organizado todo, seguramente no habría salido así."
+    },
+    {
+      "linea": 284,
+      "columna": "text",
+      "id": "19172",
+      "original": "\"Well, it was a lot for me too. I didn't think that even I was going to dress up.[lr]",
+      "traduccion": "\"Bueno, para mí también fue demasiado. No pensé que hasta yo acabaría arreglándome.[lr]"
+    },
+    {
+      "linea": 285,
+      "columna": "text",
+      "id": "19173",
+      "original": "Ugh, this too[line len=2]Well, whatever.\"[lr]",
+      "traduccion": "Uf, y esto[line len=2]Bueno, no importa.\"[lr]"
+    },
+    {
+      "linea": 286,
+      "columna": "text",
+      "id": "19174",
+      "original": "During the dinner, I thought of taking off the bow tie choking my neck, but I didn't.[lr]",
+      "traduccion": "Durante la cena pensé en quitarme el corbatín que me estrangula, pero lo dejé donde estaba.[lr]"
+    },
+    {
+      "linea": 287,
+      "columna": "text",
+      "id": "19175",
+      "original": "If Sakura is still dressed up, her wish isn't over yet.",
+      "traduccion": "Si Sakura sigue vestida de gala, su deseo todavía no ha terminado."
+    },
+    {
+      "linea": 288,
+      "columna": "text",
+      "id": "19176",
+      "original": "\"I'm glad I asked Illya. I wouldn't have been able to keep this promise on my own.\"[lr]",
+      "traduccion": "\"Me alegra habérselo pedido a Illya. Por mi cuenta no habría podido cumplir esta promesa.\"[lr]"
+    },
+    {
+      "linea": 289,
+      "columna": "text",
+      "id": "19177",
+      "original": "\"...Yes. I never dreamed that I'd get to wear a dress like this.\"",
+      "traduccion": "\"...Sí. Nunca soñé que llegaría a ponerme un vestido así.\""
+    },
+    {
+      "linea": 290,
+      "columna": "text",
+      "id": "19178",
+      "original": "Sakura holds up the hem of her dress and twirls in place.[lr]",
+      "traduccion": "Sakura levanta el borde del vestido y da una vuelta sobre sí misma.[lr]"
+    },
+    {
+      "linea": 291,
+      "columna": "text",
+      "id": "19179",
+      "original": "She's a cherry blossom dancing in the moonlit garden.",
+      "traduccion": "Es una flor de cerezo que baila en el jardín a la luz de la luna."
+    },
+    {
+      "linea": 292,
+      "columna": "text",
+      "id": "19180",
+      "original": "\"It really is like a fairy tale.[lr]",
+      "traduccion": "\"De verdad parece un cuento de hadas.[lr]"
+    },
+    {
+      "linea": 293,
+      "columna": "text",
+      "id": "19181",
+      "original": "I get invited to a dinner party at this castle wearing a dress, you come pick me up, and now we're talking in the garden at night.\"[lr]",
+      "traduccion": "Me invitan a cenar a este castillo vestida de gala, tú vienes a buscarme y ahora hablamos en el jardín de noche.\"[lr]"
+    },
+    {
+      "linea": 294,
+      "columna": "text",
+      "id": "19182",
+      "original": "\"...Yeah. It's a little too good to be true.\"",
+      "traduccion": "\"...Sí. Es un poco demasiado bueno para ser verdad.\""
+    },
+    {
+      "linea": 295,
+      "columna": "text",
+      "id": "19183",
+      "original": "\"Hehe. Illya may actually be a wonderful witch who cast a lovely spell on us.\"",
+      "traduccion": "\"Je, je. Quizá Illya sí sea una bruja maravillosa y nos haya lanzado un hechizo encantador.\""
+    },
+    {
+      "linea": 296,
+      "columna": "text",
+      "id": "19184",
+      "original": "That's a good way to put it.[lr]",
+      "traduccion": "Es una buena forma de decirlo.[lr]"
+    },
+    {
+      "linea": 297,
+      "columna": "text",
+      "id": "19185",
+      "original": "But, this kind of fairy tale tends to end by going back to the way things were before.",
+      "traduccion": "Pero, en esta clase de cuentos, las cosas suelen volver a ser como antes."
+    },
+    {
+      "linea": 298,
+      "columna": "text",
+      "id": "19186",
+      "original": "\"If this is magic, then it's going to end, isn't it?\"[lr]",
+      "traduccion": "\"Si es magia, terminará en algún momento, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 299,
+      "columna": "text",
+      "id": "19187",
+      "original": "\"Yeah. I'd expect it to wear off once the clock strikes twelve.\"[lr]",
+      "traduccion": "\"Sí. Imagino que se desvanecerá cuando el reloj dé las doce.\"[lr]"
+    },
+    {
+      "linea": 300,
+      "columna": "text",
+      "id": "19188",
+      "original": "\"Then I would forget my glass slipper on the staircase, and you would pick that up and look for me.[lr]",
+      "traduccion": "\"Entonces olvidaría mi zapatilla de cristal en la escalera y tú la recogerías para buscarme.[lr]"
+    },
+    {
+      "linea": 301,
+      "columna": "text",
+      "id": "19189",
+      "original": "But even then, I would no longer come back dressed up.\"",
+      "traduccion": "Pero, aunque volvieras a encontrarme, ya no estaría vestida de gala.\""
+    },
+    {
+      "linea": 302,
+      "columna": "text",
+      "id": "19190",
+      "original": "\"...Why is that?\"[lr]",
+      "traduccion": "\"...¿Por qué?\"[lr]"
+    },
+    {
+      "linea": 303,
+      "columna": "text",
+      "id": "19191",
+      "original": "\"Because...it's better if it stays a beautiful memory.[lr]",
+      "traduccion": "\"Porque... es mejor que siga siendo un recuerdo hermoso.[lr]"
+    },
+    {
+      "linea": 304,
+      "columna": "text",
+      "id": "19192",
+      "original": "Besides, instead of being with you dressed up... [cacheimage storage=桜fd特殊03j(中)][wvl canskip=false time=400][chgfg time=300 storage=桜fd特殊03j(中) textoff=0]I want to be by your side, as my normal self, forever.\"",
+      "traduccion": "Además, más que estar contigo vestida de gala... [cacheimage storage=桜fd特殊03j(中)][wvl canskip=false time=400][chgfg time=300 storage=桜fd特殊03j(中) textoff=0]Quiero estar siempre a tu lado, siendo yo misma.\""
+    },
+    {
+      "linea": 306,
+      "columna": "text",
+      "id": "19194",
+      "original": "...That wish, no matter how small, is a certain one.[lr]",
+      "traduccion": "...Ese deseo, por pequeño que sea, es firme.[lr]"
+    },
+    {
+      "linea": 307,
+      "columna": "text",
+      "id": "19195",
+      "original": "She's no fairy-tale princess.[lr]",
+      "traduccion": "Ella no es una princesa de cuento.[lr]"
+    },
+    {
+      "linea": 308,
+      "columna": "text",
+      "id": "19196",
+      "original": "How blind of me. It was never something that could be quick and easy.",
+      "traduccion": "Qué ciego fui. Nunca fue algo que pudiera hacerse de forma rápida y sencilla."
+    },
+    {
+      "linea": 309,
+      "columna": "text",
+      "id": "19197",
+      "original": "Without either of us meaning to, our bodies touch.[lr]",
+      "traduccion": "Sin que ninguno de los dos lo busque, nuestros cuerpos se rozan.[lr]"
+    },
+    {
+      "linea": 310,
+      "columna": "text",
+      "id": "19198",
+      "original": "Sensing Sakura's slim body and the scent of her hair close to me, our fingers naturally intertwine.",
+      "traduccion": "Siento cerca su figura esbelta y el aroma de su cabello. Nuestros dedos se entrelazan con naturalidad."
+    },
+    {
+      "linea": 312,
+      "columna": "text",
+      "id": "19200",
+      "original": "I'm still the Sakura that you've always known, even now.\"[lr]",
+      "traduccion": "Aun ahora, sigo siendo la Sakura de siempre.\"[lr]"
+    },
+    {
+      "linea": 313,
+      "columna": "text",
+      "id": "19201",
+      "original": "\"Yeah. You're you.[lr]",
+      "traduccion": "\"Sí. Eres tú.[lr]"
+    },
+    {
+      "linea": 314,
+      "columna": "text",
+      "id": "19202",
+      "original": "...Sorry. I was so blinded by your dress that I got dumb ideas.\"",
+      "traduccion": "...Perdón. Tu vestido me deslumbró tanto que se me ocurrieron puras tonterías.\""
+    },
+    {
+      "linea": 315,
+      "columna": "text",
+      "id": "19203",
+      "original": "\"Ah[line len=2]yes...!\"[lr]",
+      "traduccion": "\"Ah[line len=2]¡sí...!\"[lr]"
+    },
+    {
+      "linea": 316,
+      "columna": "text",
+      "id": "19204",
+      "original": "There's a strong sense of acceptance in her voice.[lr]",
+      "traduccion": "En su voz se oye una aceptación firme.[lr]"
+    },
+    {
+      "linea": 317,
+      "columna": "text",
+      "id": "19205",
+      "original": "Not the Sakura that's like a princess.[lr]",
+      "traduccion": "No es una Sakura de cuento.[lr]"
+    },
+    {
+      "linea": 318,
+      "columna": "text",
+      "id": "19206",
+      "original": "The one that's in front of me is the usual Sakura simply dressed up as a princess.[lr]",
+      "traduccion": "La que tengo enfrente es Sakura, la de siempre, vestida de princesa.[lr]"
+    },
+    {
+      "linea": 319,
+      "columna": "text",
+      "id": "19207",
+      "original": "Sakura had not mistaken that from the start.",
+      "traduccion": "Ella lo tuvo claro desde el principio."
+    },
+    {
+      "linea": 320,
+      "columna": "text",
+      "id": "19208",
+      "original": "\"...Senpai, is it okay?\"[lr]",
+      "traduccion": "\"...Senpai, ¿puedo?\"[lr]"
+    }
+  ]
+}

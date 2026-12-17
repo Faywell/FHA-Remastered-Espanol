@@ -1,0 +1,357 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4284,
+      "columna": "string",
+      "id": "322142",
+      "original": "Why!?",
+      "traduccion": "¡¿Por qué?!"
+    },
+    {
+      "linea": 4285,
+      "columna": "string",
+      "id": "322143",
+      "original": "...Hmph, fine.",
+      "traduccion": "...Hum, está bien."
+    },
+    {
+      "linea": 4286,
+      "columna": "string",
+      "id": "322144",
+      "original": "By the way, what are you doing tonight?",
+      "traduccion": "Por cierto, ¿qué haces esta noche?"
+    },
+    {
+      "linea": 4287,
+      "columna": "string",
+      "id": "322145",
+      "original": "Nice, dodged a hag!",
+      "traduccion": "¡Genial, esquivé a la bruja!"
+    },
+    {
+      "linea": 4288,
+      "columna": "string",
+      "id": "322146",
+      "original": "Sh-sh-show meeee!",
+      "traduccion": "¡E-enséñameee!"
+    },
+    {
+      "linea": 4289,
+      "columna": "string",
+      "id": "322147",
+      "original": "I told you I'd hold back.",
+      "traduccion": "Te dije que me contendría."
+    },
+    {
+      "linea": 4290,
+      "columna": "string",
+      "id": "322148",
+      "original": "...Why me?",
+      "traduccion": "...¿Por qué a mí?"
+    },
+    {
+      "linea": 4291,
+      "columna": "string",
+      "id": "322149",
+      "original": "Kuh, together, huh.",
+      "traduccion": "Grr, ¿conque juntos?"
+    },
+    {
+      "linea": 4293,
+      "columna": "string",
+      "id": "322151",
+      "original": "Don't let it get to your head.",
+      "traduccion": "Que no se te suba a la cabeza."
+    },
+    {
+      "linea": 4294,
+      "columna": "string",
+      "id": "322152",
+      "original": "Just sit back and let me win.",
+      "traduccion": "Tú ponte cómodo y déjame ganar."
+    },
+    {
+      "linea": 4295,
+      "columna": "string",
+      "id": "322153",
+      "original": "You didn't score? That's just sad.",
+      "traduccion": "¿No conseguiste puntos? Qué triste."
+    },
+    {
+      "linea": 4296,
+      "columna": "string",
+      "id": "322154",
+      "original": "Huh.",
+      "traduccion": "Ah."
+    },
+    {
+      "linea": 4297,
+      "columna": "string",
+      "id": "322155",
+      "original": "So, whatcha gonna do?",
+      "traduccion": "¿Y ahora qué vas a hacer?"
+    },
+    {
+      "linea": 4298,
+      "columna": "string",
+      "id": "322156",
+      "original": "I'll take that.",
+      "traduccion": "Me llevo eso."
+    },
+    {
+      "linea": 4299,
+      "columna": "string",
+      "id": "322157",
+      "original": "This one's right for me.",
+      "traduccion": "Esta es para mí."
+    },
+    {
+      "linea": 4300,
+      "columna": "string",
+      "id": "322158",
+      "original": "It isn't right for you.",
+      "traduccion": "Para ti no es."
+    },
+    {
+      "linea": 4301,
+      "columna": "string",
+      "id": "322159",
+      "original": "Huh, pretty gutsy.",
+      "traduccion": "Vaya, tienes agallas."
+    },
+    {
+      "linea": 4302,
+      "columna": "string",
+      "id": "322160",
+      "original": "You think you've won?",
+      "traduccion": "¿Crees que ganaste?"
+    },
+    {
+      "linea": 4303,
+      "columna": "string",
+      "id": "322161",
+      "original": "You like picking up trash, huh?",
+      "traduccion": "Te gusta recoger basura, ¿eh?"
+    },
+    {
+      "linea": 4304,
+      "columna": "string",
+      "id": "322162",
+      "original": "Sure, don't hold back on my account.",
+      "traduccion": "Claro, no te contengas por mí."
+    },
+    {
+      "linea": 4305,
+      "columna": "string",
+      "id": "322163",
+      "original": "Hmph. Take it.",
+      "traduccion": "Hum. Tómala."
+    },
+    {
+      "linea": 4306,
+      "columna": "string",
+      "id": "322164",
+      "original": "Ahaha, yeah right!",
+      "traduccion": "¡Ja, ja, ja! ¡Sí, claro!"
+    },
+    {
+      "linea": 4307,
+      "columna": "string",
+      "id": "322165",
+      "original": "Wait, why isn't it coming to me!?",
+      "traduccion": "¡Espera! ¡¿Por qué no me sale?!"
+    },
+    {
+      "linea": 4308,
+      "columna": "string",
+      "id": "322166",
+      "original": "Argh. Not bad.",
+      "traduccion": "Argh. Nada mal."
+    },
+    {
+      "linea": 4309,
+      "columna": "string",
+      "id": "322167",
+      "original": "That's mine!",
+      "traduccion": "¡Esa es mía!"
+    },
+    {
+      "linea": 4310,
+      "columna": "string",
+      "id": "322168",
+      "original": "I'm just confident, that's all.",
+      "traduccion": "Es que tengo confianza, eso es todo."
+    },
+    {
+      "linea": 4311,
+      "columna": "string",
+      "id": "322169",
+      "original": "Uh-huh. Pretty confident, aren't you?",
+      "traduccion": "Ajá. Tienes mucha confianza, ¿no?"
+    },
+    {
+      "linea": 4312,
+      "columna": "string",
+      "id": "322170",
+      "original": "...Don't push your luck.",
+      "traduccion": "...No tientes a la suerte."
+    },
+    {
+      "linea": 4313,
+      "columna": "string",
+      "id": "322171",
+      "original": "Huh, I guess that can happen.",
+      "traduccion": "Ah, supongo que puede pasar."
+    },
+    {
+      "linea": 4315,
+      "columna": "string",
+      "id": "322173",
+      "original": "Hmph. Fine.",
+      "traduccion": "Hum. Está bien."
+    },
+    {
+      "linea": 4316,
+      "columna": "string",
+      "id": "322174",
+      "original": "Well, aren't you happy?",
+      "traduccion": "Vaya, ¿no estás feliz?"
+    },
+    {
+      "linea": 4317,
+      "columna": "string",
+      "id": "322175",
+      "original": "You trying to show off?",
+      "traduccion": "¿Intentas presumir?"
+    },
+    {
+      "linea": 4319,
+      "columna": "string",
+      "id": "322177",
+      "original": "Figures.",
+      "traduccion": "Ya me lo imaginaba."
+    },
+    {
+      "linea": 4320,
+      "columna": "string",
+      "id": "322178",
+      "original": "Haha, you're so unlucky.",
+      "traduccion": "Ja, ja, tienes muy mala suerte."
+    },
+    {
+      "linea": 4321,
+      "columna": "string",
+      "id": "322179",
+      "original": "That was no big deal.",
+      "traduccion": "No fue gran cosa."
+    },
+    {
+      "linea": 4322,
+      "columna": "string",
+      "id": "322180",
+      "original": "Why...me...",
+      "traduccion": "Por qué... yo..."
+    },
+    {
+      "linea": 4323,
+      "columna": "string",
+      "id": "322181",
+      "original": "That was a fluke, obviously.",
+      "traduccion": "Obviamente fue de casualidad."
+    },
+    {
+      "linea": 4324,
+      "columna": "string",
+      "id": "322182",
+      "original": "Don't get used to it.",
+      "traduccion": "No te acostumbres."
+    },
+    {
+      "linea": 4325,
+      "columna": "string",
+      "id": "322183",
+      "original": "A fluke.",
+      "traduccion": "Pura casualidad."
+    },
+    {
+      "linea": 4326,
+      "columna": "string",
+      "id": "322184",
+      "original": "You were lucky.",
+      "traduccion": "Tuviste suerte."
+    },
+    {
+      "linea": 4327,
+      "columna": "string",
+      "id": "322185",
+      "original": "Dammit! You're actually trying!?",
+      "traduccion": "¡Rayos! ¡¿Te lo estás tomando en serio?!"
+    },
+    {
+      "linea": 4328,
+      "columna": "string",
+      "id": "322186",
+      "original": "Well, aren't you popular!?",
+      "traduccion": "¡Vaya, sí que tienes éxito!"
+    },
+    {
+      "linea": 4329,
+      "columna": "string",
+      "id": "322187",
+      "original": "Wow, so brave.",
+      "traduccion": "Vaya, qué valiente."
+    },
+    {
+      "linea": 4330,
+      "columna": "string",
+      "id": "322188",
+      "original": "Sure, let's keep going.",
+      "traduccion": "Claro, sigamos."
+    },
+    {
+      "linea": 4331,
+      "columna": "string",
+      "id": "322189",
+      "original": "You're always so indecisive.",
+      "traduccion": "Siempre estás dudando."
+    },
+    {
+      "linea": 4332,
+      "columna": "string",
+      "id": "322190",
+      "original": "Hurry up.",
+      "traduccion": "Date prisa."
+    },
+    {
+      "linea": 4333,
+      "columna": "string",
+      "id": "322191",
+      "original": "Can't believe you're making me wait.",
+      "traduccion": "No me puedo creer que me hagas esperar."
+    },
+    {
+      "linea": 4335,
+      "columna": "string",
+      "id": "322193",
+      "original": "Y-you aren't cheating, right!?",
+      "traduccion": "¡¿N-no estás haciendo trampa, verdad?!"
+    },
+    {
+      "linea": 4337,
+      "columna": "string",
+      "id": "322195",
+      "original": "...Did I get that wrong!?",
+      "traduccion": "...¡¿Me equivoqué?!"
+    },
+    {
+      "linea": 4338,
+      "columna": "string",
+      "id": "322196",
+      "original": "I won. I won!",
+      "traduccion": "Gané. ¡Gané!"
+    }
+  ]
+}

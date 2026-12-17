@@ -1,0 +1,77 @@
+{
+  "sha256_origen": "65bf4ccc92e5817b6b754c5a2c4ac7b96311b7b7fe9fdf1f50f2fc902f7dd000",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2qvsopnkeguojcs9nrlvlfq11a.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "19793",
+      "original": "\"Tawakya! I have no more supplies to spare thee![lr]",
+      "traduccion": "\"¡Tawakya! ¡No me quedan más provisiones para darte![lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "19794",
+      "original": "'Tis with great regret I must declare that that's all for today![lr]",
+      "traduccion": "¡Con gran pesar, declaro que por hoy se acabó![lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "19795",
+      "original": "Come back and challenge me again when you feel like it!\"",
+      "traduccion": "¡Vuelve a desafiarme cuando se te antoje!\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "19796",
+      "original": "\"...She's gone.\"[lr]",
+      "traduccion": "\"...Se fue.\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "19797",
+      "original": "The Quiz Fiend vanishes into thin air.[lr]",
+      "traduccion": "La Demonio de las Preguntas se desvanece en el aire.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "19798",
+      "original": "What fearsome divine power.[lr]",
+      "traduccion": "Qué temible poder divino.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "19799",
+      "original": "[se volume=50 storage=se073.wav]She's probably just hiding in the ruins, but I'll leave it at that.",
+      "traduccion": "[se volume=50 storage=se073.wav]Probablemente solo se esconde en las ruinas, pero mejor lo dejo ahí."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "19800",
+      "original": "I look up and see red above.[lr]",
+      "traduccion": "Levanto la vista y veo el cielo rojo.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "19801",
+      "original": "With regret, I trudge back to the castle. I've never wasted this much time before.",
+      "traduccion": "Regreso al castillo arrastrando los pies, arrepentido. Nunca había perdido tanto el tiempo."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "919793",
+      "original": "\"Tawakya! I have no more supplies to spare thee!\"[r]",
+      "traduccion": "\"¡Tawakya! ¡No me quedan más provisiones para darte!\"[r]"
+    }
+  ]
+}

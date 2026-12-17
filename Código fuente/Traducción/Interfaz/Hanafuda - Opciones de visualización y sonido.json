@@ -1,0 +1,182 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 2666,
+      "columna": "string",
+      "id": "302001",
+      "original": "Auto-Play",
+      "traduccion": "Reproducción automática"
+    },
+    {
+      "linea": 2667,
+      "columna": "string",
+      "id": "302002",
+      "original": "Log",
+      "traduccion": "Registro"
+    },
+    {
+      "linea": 2668,
+      "columna": "string",
+      "id": "302003",
+      "original": "Toggle Text",
+      "traduccion": "Mostrar u ocultar texto"
+    },
+    {
+      "linea": 2669,
+      "columna": "string",
+      "id": "302004",
+      "original": "Return to title",
+      "traduccion": "Volver al título"
+    },
+    {
+      "linea": 2670,
+      "columna": "string",
+      "id": "302005",
+      "original": "Back to game",
+      "traduccion": "Volver a la partida"
+    },
+    {
+      "linea": 2671,
+      "columna": "string",
+      "id": "302006",
+      "original": "Rules",
+      "traduccion": "Reglas"
+    },
+    {
+      "linea": 2672,
+      "columna": "string",
+      "id": "304001",
+      "original": "On",
+      "traduccion": "Sí"
+    },
+    {
+      "linea": 2673,
+      "columna": "string",
+      "id": "304002",
+      "original": "Windowed",
+      "traduccion": "En ventana"
+    },
+    {
+      "linea": 2674,
+      "columna": "string",
+      "id": "304003",
+      "original": "Resume game",
+      "traduccion": "Reanudar partida"
+    },
+    {
+      "linea": 2675,
+      "columna": "string",
+      "id": "304004",
+      "original": "Return to title",
+      "traduccion": "Volver al título"
+    },
+    {
+      "linea": 2676,
+      "columna": "string",
+      "id": "304005",
+      "original": "Off",
+      "traduccion": "No"
+    },
+    {
+      "linea": 2677,
+      "columna": "string",
+      "id": "304006",
+      "original": "Fullscreen",
+      "traduccion": "Pantalla completa"
+    },
+    {
+      "linea": 2678,
+      "columna": "string",
+      "id": "304007",
+      "original": "View cards",
+      "traduccion": "Ver cartas"
+    },
+    {
+      "linea": 2679,
+      "columna": "string",
+      "id": "304008",
+      "original": "Screen size",
+      "traduccion": "Tamaño de pantalla"
+    },
+    {
+      "linea": 2680,
+      "columna": "string",
+      "id": "304009",
+      "original": "Show dialogue",
+      "traduccion": "Mostrar diálogos"
+    },
+    {
+      "linea": 2681,
+      "columna": "string",
+      "id": "304010",
+      "original": "Show character conversations in game",
+      "traduccion": "Muestra las conversaciones de los personajes durante la partida"
+    },
+    {
+      "linea": 2682,
+      "columna": "string",
+      "id": "304011",
+      "original": "Show related hands",
+      "traduccion": "Mostrar combinaciones relacionadas"
+    },
+    {
+      "linea": 2683,
+      "columna": "string",
+      "id": "304012",
+      "original": "Right click over a card to show related hands",
+      "traduccion": "Haz clic derecho en una carta para ver las combinaciones relacionadas"
+    },
+    {
+      "linea": 2684,
+      "columna": "string",
+      "id": "304013",
+      "original": "Volume",
+      "traduccion": "Volumen"
+    },
+    {
+      "linea": 2685,
+      "columna": "string",
+      "id": "304014",
+      "original": "Master",
+      "traduccion": "General"
+    },
+    {
+      "linea": 2686,
+      "columna": "string",
+      "id": "304015",
+      "original": "Very",
+      "traduccion": "Mucho"
+    },
+    {
+      "linea": 2687,
+      "columna": "string",
+      "id": "304016",
+      "original": "Slightly",
+      "traduccion": "Poco"
+    },
+    {
+      "linea": 2688,
+      "columna": "string",
+      "id": "304017",
+      "original": "Music",
+      "traduccion": "Música"
+    },
+    {
+      "linea": 2689,
+      "columna": "string",
+      "id": "304018",
+      "original": "Sound Effects",
+      "traduccion": "Efectos de sonido"
+    },
+    {
+      "linea": 2690,
+      "columna": "string",
+      "id": "304019",
+      "original": "Close",
+      "traduccion": "Cerrar"
+    }
+  ]
+}

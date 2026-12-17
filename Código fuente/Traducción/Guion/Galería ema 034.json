@@ -1,0 +1,49 @@
+{
+  "sha256_origen": "7700b0df04caf323e432183b85824e888d03bb17f8ccdc0bedc75eb906926a51",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5t0ah2uius8ss481i5oq055u3q.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41653",
+      "original": "\"This is Avenger, the eighth Servant.[lr]",
+      "traduccion": "\"Este es Avenger, el octavo Servant.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41654",
+      "original": "The Servant of vengeance. After taking a serious look at him...[br]...I can't find the right words.\"",
+      "traduccion": "El Servant de la venganza. Ahora que lo miro bien...[br]...no encuentro las palabras.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41655",
+      "original": "\"'His concept was a dark Shirou. We started with him wearing Shirou as an outer shell, and then adjusted him to be somewhat more Japanese,' says the character artist.\"",
+      "traduccion": "\"«El concepto era un Shirou oscuro. Empezamos usando a Shirou como envoltura y luego ajustamos el diseño para darle un aspecto algo más japonés», dice el ilustrador de personajes.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41656",
+      "original": "\"The silhouette on the left looks simple at a glance, but it has a rather meandering outline.\"[skip_next_tag][br]",
+      "traduccion": "\"La silueta de la izquierda parece sencilla a primera vista, pero tiene un contorno bastante sinuoso.\"[skip_next_tag][br]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41657",
+      "original": "\"The design incorporates both a lack of individuality that makes it hard to identify and a bizarreness that can't be ignored. Add on some space alien horns and kaiju dorsal fins, and it becomes awfully...\"",
+      "traduccion": "\"El diseño combina una falta de individualidad que hace difícil identificarlo y una rareza imposible de ignorar. Si le añades cuernos de extraterrestre y aletas dorsales de kaiju, queda terriblemente...\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "41658",
+      "original": "\"So don't get me wrong[line len=2][br][cacheimage storage=アーチャー神主01h(中),凛巫女服01i(中)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01h(中),凛巫女服01i(中)] They didn't cut any corners, [wvl canskip=0 time=400]not at all![br][wwvlait canskip=0 time=400] You hear me!?\"",
+      "traduccion": "\"Así que no me malinterpreten.[line len=2][br][cacheimage storage=アーチャー神主01h(中),凛巫女服01i(中)][wvl canskip=0 time=400][chgfg time=300 storage=アーチャー神主01h(中),凛巫女服01i(中)] ¡Se esmeraron muchísimo, [wvl canskip=0 time=400]de verdad que sí[br][wwvlait canskip=0 time=400]! ¿Me oyeron?\""
+    }
+  ]
+}

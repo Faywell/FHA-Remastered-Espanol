@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "97b4aa2b19ff25a7b39532a5741607ee7d262883d537eff23e032b88bcfe9de4",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4vkqcs5c1tnk1jdpfa9co6ovq2.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "7447",
+      "original": "Nestled in a mountain, the gate to Ryudou Temple lies at the top of a long, stone stairway.[lr]",
+      "traduccion": "Enclavada en la montaña, la entrada al templo Ryudou está al final de una larga escalera de piedra.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "7448",
+      "original": "It's guarded by a fickle gatekeeper. Not like the usual deva king or lion-dog statues, though...[lr]",
+      "traduccion": "La custodia un guardián caprichoso. No es como las típicas estatuas de reyes deva o perros león...[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "7449",
+      "original": "\"He's here today.\"[lr]",
+      "traduccion": "\"Hoy está aquí.\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "7450",
+      "original": "I spot Assassin, Sasaki Kojirou. I've never seen him in town, and lately, he hasn't even shown up much around the gate.",
+      "traduccion": "Veo a Assassin, Sasaki Kojirou. Nunca me lo he cruzado en la ciudad y últimamente ni siquiera parece dejarse ver mucho en la entrada."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "7451",
+      "original": "Of course, he's dressed like this even when pilgrims come during the day. Definitely a suspicious character.[lr]",
+      "traduccion": "Por supuesto, lleva esas ropas incluso cuando vienen peregrinos de día. Sin duda parece sospechoso.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "7452",
+      "original": "[clfg textoff=0 pos=all time=300]Fortunately for the visiting public, only people with spiritual senses can see him. I think.",
+      "traduccion": "[clfg textoff=0 pos=all time=300]Por fortuna para los visitantes, solo puede verlo la gente con sensibilidad espiritual. Creo."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "7453",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "7454",
+      "original": "I just ended up here on one of my daily walks. I wonder why. Issei's at school on the weekends, too.[lr]",
+      "traduccion": "Simplemente acabé aquí en uno de mis paseos diarios. No sé muy bien por qué. Issei está en la escuela, incluso los fines de semana.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "7455",
+      "original": "I usually give him a forced, cheerful greeting, but I can't see me and Kojirou having a real conversation.[lr]",
+      "traduccion": "Siempre lo saludo con una alegría un poco forzada, pero no me imagino teniendo una conversación de verdad con Kojirou.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "7456",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "7457",
+      "original": "Kojirou doesn't spare me more than a glance, either.[lr]",
+      "traduccion": "Kojirou tampoco me dedica más que una mirada.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "7458",
+      "original": "Once he knows I'm not hostile, he looks past me.[lr]",
+      "traduccion": "En cuanto comprueba que no soy hostil, sigue mirando al frente.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "7459",
+      "original": "[clfg textoff=0 pos=all time=300]Still...he's gotta be bored, standing here day in, day out.",
+      "traduccion": "[clfg textoff=0 pos=all time=300]Aun así... debe de aburrirse de estar aquí plantado día tras día."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "7460",
+      "original": "It's literally his job to do nothing[line len=2]Okay, that's an overstatement, but I can't imagine the utter tedium. I feel bad for him.",
+      "traduccion": "Su trabajo consiste literalmente en no hacer nada[line len=2]Bueno, exagero, pero no me imagino un aburrimiento semejante. Me da pena."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "7461",
+      "original": "\"Maybe I'll bring him some refreshments next time...\"[lr]",
+      "traduccion": "\"Tal vez le traiga algo de beber la próxima vez...\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "7462",
+      "original": "He doesn't look like he'd turn down liquor. Should I bring him something from the temple cellar?",
+      "traduccion": "No parece de los que rechazarían un trago. ¿Le traigo algo de la bodega del templo?"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "7463",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "7464",
+      "original": "Kojirou abruptly stands up straight.[lr]",
+      "traduccion": "De pronto, Kojirou se endereza.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "7465",
+      "original": "I notice after him the sound of someone climbing the stone steps. The climber stops several times to catch their breath.[lr]",
+      "traduccion": "Después de él, oigo a alguien subir los escalones de piedra. Se detiene varias veces para recuperar el aliento.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "7466",
+      "original": "I wonder who it is. I hide behind the gate and watch the stairs.[lr]",
+      "traduccion": "Me pregunto quién será. Me escondo detrás de la puerta y observo la escalera.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "7467",
+      "original": "Wait. There's no reason for me to hide. I just went with the flow.",
+      "traduccion": "Un momento. No tengo por qué esconderme. Me dejé llevar."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "7468",
+      "original": "\"Haah, haah, haah...\"[lr]",
+      "traduccion": "\"Ja, ja, ja...\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "7469",
+      "original": "The climber rests again, a few steps away from the top. I recognize her face. It's Saegusa. Did she come alone?[lr]",
+      "traduccion": "A unos escalones de la cima, la persona vuelve a detenerse. Le reconozco la cara. Es Saegusa. ¿Vino sola?[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "7470",
+      "original": "[clfg textoff=0 rule=シャッター左から pos=all time=300]She ascends the last few steps after she finally recovers her strength.",
+      "traduccion": "[clfg textoff=0 rule=シャッター左から pos=all time=300]Cuando por fin recupera las fuerzas, sube los últimos escalones."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "7471",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "7472",
+      "original": "Kojirou stares at her quietly.[lr]",
+      "traduccion": "Kojirou la mira en silencio.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "7473",
+      "original": "Once she's past the stairs, Saegusa gives Kojirou a timid look. She hasn't noticed me.[lr]",
+      "traduccion": "Una vez arriba, Saegusa le lanza una mirada tímida a Kojirou. No se ha dado cuenta de que estoy aquí.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "7474",
+      "original": "...She can see him.[lr]",
+      "traduccion": "...Puede verlo.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "7475",
+      "original": "I think I heard about this before.",
+      "traduccion": "Creo que ya me habían hablado de eso."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "7476",
+      "original": "\"U-um...\"[lr]",
+      "traduccion": "\"E-eh...\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "7477",
+      "original": "Saegusa fearfully breaks the silence.[lr]",
+      "traduccion": "Saegusa rompe el silencio con temor.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "7478",
+      "original": "I'd be scared, too. Some swordsman in a historical costume is just standing here without any TV crew or prank signboard around.",
+      "traduccion": "A mí también me daría miedo. Ahí está un espadachín vestido de época, y no hay equipo de televisión ni un cartel que anuncie una broma."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "7479",
+      "original": "\"Excuse me...a-are you from the temple?\"[lr]",
+      "traduccion": "\"Disculpe... ¿e-es usted del templo?\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "7480",
+      "original": "\"...Indeed.\"",
+      "traduccion": "\"...Así es.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "7481",
+      "original": "\"U-um, this might be rude of me to ask... [cacheimage storage=由紀香私服01l(中)][wvl][chgfg time=300 storage=由紀香私服01l(中) textoff=0]But is there a festival going on?\"[lr]",
+      "traduccion": "\"E-eh, quizá sea descortés preguntar... [cacheimage storage=由紀香私服01l(中)][wvl][chgfg time=300 storage=由紀香私服01l(中) textoff=0]¿Pero hay algún festival?\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "7482",
+      "original": "Straightforward. How very like Saegusa.[lr]",
+      "traduccion": "Directa. Muy propio de Saegusa.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "7483",
+      "original": "She must be curious about his anachronistic clothing.",
+      "traduccion": "Debe de intrigarle que él vaya vestido como en otra época."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "7484",
+      "original": "\"A festival...? I believe this temple does have such a history. [cacheimage storage=由紀香私服01c(中)][wvl][chgfg time=300 storage=由紀香私服01c(中) textoff=0]Caster said as much, though sadly, I know little else.\"[lr]",
+      "traduccion": "\"¿Un festival...? Creo que el templo tiene una tradición así. [cacheimage storage=由紀香私服01c(中)][wvl][chgfg time=300 storage=由紀香私服01c(中) textoff=0]Caster mencionó algo, aunque por desgracia no sé mucho más.\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "7485",
+      "original": "   Saegusa tilts her head, bemused.",
+      "traduccion": "   Saegusa ladea la cabeza, desconcertada."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "7486",
+      "original": "\"Huh.[lr]",
+      "traduccion": "\"Ah.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "7487",
+      "original": "Caster is Mr. Kuzuki's wife...right?\"[lr]",
+      "traduccion": "Caster es la esposa del señor Kuzuki... ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "7488",
+      "original": "\"She is now. How vexing.\"[lr]",
+      "traduccion": "\"Ahora sí. Qué fastidio.\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "7489",
+      "original": "His blunt replies throw Saegusa off even more.[lr]",
+      "traduccion": "Sus respuestas tajantes desconciertan aún más a Saegusa.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "7490",
+      "original": "Thinking this might be a good time to mediate, I peek out from my hiding spot, but stop when I see how hard Saegusa is trying to keep Kojirou engaged. There's no room in this conversation for me.",
+      "traduccion": "Pienso que tal vez sea buen momento para intervenir y me asomo desde mi escondite. Pero me detengo al ver cuánto se esfuerza Saegusa por mantener la conversación con Kojirou. Aquí no hay lugar para mí."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "7491",
+      "original": "\"I think Mrs. Caster and Mr. Kuzuki suit each other well, though... Um, what's your name?\"[lr]",
+      "traduccion": "\"A mí me parece que la señora Caster y el señor Kuzuki hacen buena pareja, pero... Eh, ¿cómo se llama usted?\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "7492",
+      "original": "\"Kojirou Tsuda.\"[lr]",
+      "traduccion": "\"Kojirou Tsuda.\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "7493",
+      "original": "\"Do you think they suit each other, Kojirou?\"[lr]",
+      "traduccion": "\"¿Le parece que hacen buena pareja, Kojirou?\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "7494",
+      "original": "Tsuda? Where'd you get that weird name from?[lr]",
+      "traduccion": "¿Tsuda? ¿De dónde sacaste ese nombre tan raro?[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "7495",
+      "original": "Maybe he thinks that calling himself Sasaki while wearing that outfit would invite suspicion.",
+      "traduccion": "Tal vez cree que llamarse Sasaki con esa ropa despertaría sospechas."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "7496",
+      "original": "\"What is your name?\"[lr]",
+      "traduccion": "\"¿Cómo se llama usted?\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "7497",
+      "original": "\"Ah, [cacheimage storage=由紀香私服01b(中)][wvl canskip=0 time=300][chgfg time=300 storage=由紀香私服01b(中) textoff=0]I'm Yukika Saegusa.\"[lr]",
+      "traduccion": "\"Ah, [cacheimage storage=由紀香私服01b(中)][wvl canskip=0 time=300][chgfg time=300 storage=由紀香私服01b(中) textoff=0]soy Yukika Saegusa.\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "7498",
+      "original": "\"Then, Yukika Saegusa...the sight of that woman's envy when her husband's attention is elsewhere was one of my precious few pleasures, once. [cacheimage storage=小次郎03b(中)][wvl][chgfg time=300 storage=小次郎03b(中) textoff=0]Lately, however, it's lost its luster.\"[lr]",
+      "traduccion": "\"Bien, Yukika Saegusa... Ver la envidia de esa mujer cuando su marido ponía su atención en otra parte era uno de mis contados placeres. [cacheimage storage=小次郎03b(中)][wvl][chgfg time=300 storage=小次郎03b(中) textoff=0]Últimamente, sin embargo, ha perdido su encanto.\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "7499",
+      "original": "[chgfg time=300 storage=由紀香私服01m(中)]That's...pretty spiteful, Kojirou.[lr]",
+      "traduccion": "[chgfg time=300 storage=由紀香私服01m(中)]Eso es... bastante malicioso, Kojirou.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "7500",
+      "original": "I can relate, though. He must not be very happy stuck on guard duty all day while Caster frolics around town.",
+      "traduccion": "Aunque lo entiendo. No debe de hacerle gracia quedarse todo el día de guardia mientras Caster se divierte en la ciudad."
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "7501",
+      "original": "\"Really...\"[lr]",
+      "traduccion": "\"¿De verdad...?\"[lr]"
+    }
+  ]
+}

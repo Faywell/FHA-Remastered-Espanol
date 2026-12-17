@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "c5beba73bca192450d77c79a59a02ce8574da42caeec1167dd8da5374931ba2f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2jsue4q2c68lulb3d73rnk4gd9.epk",
+  "entradas": [
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "9558",
+      "original": "This is off topic, but is the bag that you are holding what you call lunch?\"",
+      "traduccion": "Esto no viene al caso, pero ¿lo que llevas en esa bolsa es lo que llaman almuerzo?\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "9559",
+      "original": "That's way off topic.[lr]",
+      "traduccion": "No viene al caso para nada.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "9560",
+      "original": "That aside, what I'm holding is unmistakably a lunch box. I made it on a whim before leaving the house and ended up bringing it with me.",
+      "traduccion": "En fin, lo que llevo es, sin duda, una caja de almuerzo. La preparé por capricho antes de salir de casa y terminé trayéndola."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "9561",
+      "original": "\"Lunch...? Sella, is Shirou yummy?\"[lr]",
+      "traduccion": "\"¿Almuerzo...? Sella, ¿Shirou rico?\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "9562",
+      "original": "\"According to the Mistress, it is something irreplaceable.[lr]",
+      "traduccion": "\"Según la señorita, es algo insustituible.[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "9563",
+      "original": "The Mistress who is particular about food says so, so there must be no doubt that it is superb.\"[lr]",
+      "traduccion": "Y si lo dice ella, que es tan exigente con la comida, no cabe duda de que es excelente.\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "9564",
+      "original": "\"...[rep fliplr=0 storages=セラ01a(中),リズ01a(近) time=300 flipud=0 poss=c,r bg=o屋上-(昼) indexes=1000,2000][say storage=sch0414_riz_0060 name=リズ]Shirou, eat.\"",
+      "traduccion": "\"...[rep fliplr=0 storages=セラ01a(中),リズ01a(近) time=300 flipud=0 poss=c,r bg=o屋上-(昼) indexes=1000,2000][say storage=sch0414_riz_0060 name=リズ]Shirou, comer.\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "9565",
+      "original": "\"Woah woah woah, back up...!\"[lr]",
+      "traduccion": "\"¡Eh, eh, eh, para ahí...!\"[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "9566",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "9567",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "9568",
+      "original": "...Um.[lr]",
+      "traduccion": "...Eh.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "9569",
+      "original": "They're staring over here for some reason.[lr]",
+      "traduccion": "Por algún motivo se me quedan mirando.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "9570",
+      "original": "Leys is...just after my lunch.[lr]",
+      "traduccion": "Leys... solo va tras mi almuerzo.[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "9571",
+      "original": "On the other hand, Sella's gaze has some evil mysteriousness. Those are a rival's eyes that are trying to corner me the moment she finds an opening.",
+      "traduccion": "La mirada de Sella, en cambio, tiene algo siniestro y misterioso. Son los ojos de una rival que pretende acorralarme en cuanto vea una oportunidad."
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "9572",
+      "original": "\"A-Anyway, see ya! I'll go to the castle soon, so I'll see you then!\"",
+      "traduccion": "\"¡E-en fin, nos vemos! Iré pronto al castillo, así que las veré allá.\""
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "9573",
+      "original": "\"...Phew.\"[lr]",
+      "traduccion": "\"...Uf.\"[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "9574",
+      "original": "I escape to the classroom and catch my breath.[lr]",
+      "traduccion": "Me refugio en el aula y recupero el aliento.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "9575",
+      "original": "There was no need to run away, but the rooftop is not the most effective topography wise.[lr]",
+      "traduccion": "No tenía por qué huir, pero, por su terreno, la azotea no es el lugar más favorable.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "9576",
+      "original": "That is a demon's gate for Shirou Emiya.[lr]",
+      "traduccion": "Para Shirou Emiya es la puerta del demonio.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "9577",
+      "original": "I've gotten into the habit of losing because I'm always teased by Tohsaka.",
+      "traduccion": "Me he acostumbrado a perder ahí, porque Tohsaka siempre se burla de mí."
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "9578",
+      "original": "\"In that regard, this is my territory.\"[lr]",
+      "traduccion": "\"En cambio, este sí es mi territorio.\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "9579",
+      "original": "After all, this is my own classroom that I'm familiar with.[lr]",
+      "traduccion": "Al fin y al cabo, es mi propia aula. La conozco bien.[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "9580",
+      "original": "As long as I'm here, no one is my enemy, whether it's Tohsaka, or the double power sisters duo, or the maid duo with unknown intentions.[lr]",
+      "traduccion": "Aquí nadie puede conmigo, ni Tohsaka, ni el dúo de hermanas poderosas, ni el par de doncellas de intenciones desconocidas.[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "9581",
+      "original": "Let's see, if you ask me how much my fighting strength will go up, I can somehow make it at least neck and neck.",
+      "traduccion": "A ver, si me preguntan cuánto aumenta mi fuerza de combate, diría que aquí, por lo menos, puedo darles pelea."
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "9582",
+      "original": "\"...Now.\"[lr]",
+      "traduccion": "\"...Bien.\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "9583",
+      "original": "I sit at my seat and take a breath.[lr]",
+      "traduccion": "Me siento en mi lugar y respiro.[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "9584",
+      "original": "Once I calm down, I'll leave the classroom and have lunch at the deserted kyudo club...[lr]",
+      "traduccion": "Cuando me calme, saldré del aula e iré a almorzar donde practica el club de kyudo, que está desierto...[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "9585",
+      "original": "...What's their problem?",
+      "traduccion": "...¿Qué les pasa?"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "9586",
+      "original": "\"Hello? What are you guys doing there?\"[lr]",
+      "traduccion": "\"¿Hola? ¿Qué hacen ustedes ahí?\"[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "9587",
+      "original": "I kick the desk and ask.[lr]",
+      "traduccion": "Le doy una patada al pupitre y pregunto.[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "9588",
+      "original": "\"...That is odd. Are you not going to look for a recorder from a female student's desk?\"[lr]",
+      "traduccion": "\"...Qué extraño. ¿No vas a buscar una flauta dulce en el pupitre de alguna alumna?\"[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "9589",
+      "original": "\"Why would I look for such a thing!?\"[lr]",
+      "traduccion": "\"¡¿Por qué iba a buscar algo así?!\"[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "9590",
+      "original": "The maid in blue clicks her tongue.",
+      "traduccion": "La doncella de azul chasquea la lengua."
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "9591",
+      "original": "\"...I wonder why. An adolescent boy is coming to school on a weekend.[cacheimage storage=セラ01e(遠)][wvl][chgfg textoff=0 time=200 storage=セラ01e(遠)] That should be the only objective there is.\"[lr]",
+      "traduccion": "\"...¿Y por qué será? Un adolescente viene a la escuela un fin de semana.[cacheimage storage=セラ01e(遠)][wvl][chgfg textoff=0 time=200 storage=セラ01e(遠)] No puede tener otro objetivo.\"[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "9592",
+      "original": "\"Ugh, where did you get such knowledge? You should cast aside such a wrong way of thinking.\"",
+      "traduccion": "\"Uf, ¿de dónde sacaste eso? Deberías dejar de pensar así. No tiene sentido.\""
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "9593",
+      "original": "\"Wrong...?[cacheimage storage=セラ01a(遠)][wvl][chgfg time=200 textoff=0 storage=セラ01a(遠)] However, among the books that Leysritt purchased, there was such a depiction in about a third of the books...\"[lr]",
+      "traduccion": "\"¿No tiene sentido...?[cacheimage storage=セラ01a(遠)][wvl][chgfg time=200 textoff=0 storage=セラ01a(遠)] Pero en alrededor de un tercio de los libros que compró Leysritt se describía esa situación...\"[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "9594",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "9595",
+      "original": "It's devastatingly wrong.[lr]",
+      "traduccion": "Está completamente equivocada.[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "9596",
+      "original": "There is no common sense in that thing that Leys bought.",
+      "traduccion": "Lo que compró Leys no tiene nada de sentido común."
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "9597",
+      "original": "\"...Understood. So it is wrong to get sexually aroused by a close female student's instrument.[lr]",
+      "traduccion": "\"...Entiendo. Así que está mal excitarse con el instrumento de una compañera de clases.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "9598",
+      "original": "...That is unfortunate. I was slightly impressed in the preference to favor an instrument itself, rather than a female student's body.\"[lr]",
+      "traduccion": "...Es una lástima. Me sorprendió un poco que alguien prefiriera un instrumento al cuerpo de una estudiante.\"[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "9599",
+      "original": "Sella drops her shoulders in disappointment.[lr]",
+      "traduccion": "Sella deja caer los hombros, decepcionada.[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "9600",
+      "original": "Leys has been staring at my lunch the whole time.",
+      "traduccion": "Leys no ha dejado de mirar mi almuerzo."
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "9601",
+      "original": "\"...Um. If you don't have any business here, can you go somewhere else?\"[lr]",
+      "traduccion": "\"...Eh. Si no tienen nada que hacer aquí, ¿pueden ir a otro sitio?\"[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "9602",
+      "original": "I came to school to take it easy, let me rest for a bit.",
+      "traduccion": "Vine a la escuela a tomarme las cosas con calma. Déjenme descansar un poco."
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "9603",
+      "original": "\"No, please do not mind us. We are just observing your school life. Please spend your weekend as you usually do. Such as looking through a female student's locker, wallowing in your imagination at your favorite female student's desk, and so on.\"[lr]",
+      "traduccion": "\"No, no nos hagas caso. Solo observamos tu vida escolar. Pasa el fin de semana como de costumbre. Revisando el casillero de una alumna, dejando volar tu imaginación en el pupitre de tu compañera favorita y cosas así.\"[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "9604",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "9605",
+      "original": "In conclusion.[lr]",
+      "traduccion": "En conclusión.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "9606",
+      "original": "If I don't escape from these two, a peaceful morning will not come.",
+      "traduccion": "Si no escapo de estas dos, nunca tendré una mañana tranquila."
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "9607",
+      "original": "\"All right.\"[wvs][shock vmax=20 time=800 count=2][se storage=se308.wav][lr]",
+      "traduccion": "\"Muy bien.\"[wvs][shock vmax=20 time=800 count=2][se storage=se308.wav][lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "9608",
+      "original": "I get up.[lr]",
+      "traduccion": "Me levanto.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "9609",
+      "original": "\"Master Emiya? Are you going to look for a recorder after all?\"[lr]",
+      "traduccion": "\"¿Master Emiya? ¿Al final sí vas a buscar una flauta dulce?\"[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "9610",
+      "original": "\"Oh, Fleur's monster-class extra-large jumbo strawberry cake in the schoolyard!?\"",
+      "traduccion": "\"¡¿Ahí en el patio está el pastel de fresa extragrande de Fleur, de tamaño monstruoso?!\""
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "9611",
+      "original": "\"Monster-class extra-large cake...!? [wvl][move textoff=0 time=120 path=(306,93,255)(306,74,255)(306,99,255)(306,75,255) storage=セラ01f(近) accel=0]Could it be the legendary creature that attacked the town of Athens!?\"[wm canskip=0][lr]",
+      "traduccion": "\"¡¿Un pastel tamaño monstruoso...?! [wvl][move textoff=0 time=120 path=(306,93,255)(306,74,255)(306,99,255)(306,75,255) storage=セラ01f(近) accel=0]¡¿Será la criatura legendaria que atacó la ciudad de Atenas?!\"[wm canskip=0][lr]"
+    }
+  ]
+}

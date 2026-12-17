@@ -1,0 +1,308 @@
+{
+  "sha256_origen": "e6ce22987759637bd4416cf9c6851f323df4448766f4d501917696f605c4597d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/30inc5kcdr5jrh02neqks1pfcq.epk",
+  "entradas": [
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "2033",
+      "original": "Intolerable. Hatred blazes in the woman's eyes.[clfg textoff=0 pos=all time=300]",
+      "traduccion": "Intolerable. El odio arde en los ojos de la mujer.[clfg textoff=0 pos=all time=300]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "2034",
+      "original": "It lasts a few seconds.[lr]",
+      "traduccion": "Solo dura unos segundos.[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "2035",
+      "original": "Tohsaka takes a step between us.[lr]",
+      "traduccion": "Tohsaka da un paso y se interpone entre nosotros.[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "2036",
+      "original": "\"Hey. Do you mind if I ask something I've been wondering for a while?[lr]",
+      "traduccion": "\"Oiga. ¿Le molesta si le pregunto algo que me intriga desde hace rato?[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "2037",
+      "original": "...What happened to your arm?\"[lr]",
+      "traduccion": "...¿Qué le pasó en el brazo?\"[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "2038",
+      "original": "That's an odd question.",
+      "traduccion": "Qué pregunta tan extraña."
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "2039",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "\"...¿Eh?\"[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "2040",
+      "original": "There are two surprised voices.[lr]",
+      "traduccion": "Dos voces se alzan, sorprendidas.[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "2041",
+      "original": "The woman touches her left arm with her right hand, as if she just remembered it was there. She looks completely dejected now.",
+      "traduccion": "La mujer se toca el brazo izquierdo con la mano derecha, como si acabara de recordar que está ahí. Ahora parece completamente abatida."
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "2042",
+      "original": "\"Ah...\"[lr]",
+      "traduccion": "\"Ah...\"[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "2043",
+      "original": "There isn't even time to stop her.[lr]",
+      "traduccion": "Ni siquiera tengo tiempo de detenerla.[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "2044",
+      "original": "She runs off as fast as her legs can carry her, looking as if she's just seen a ghost.[sestop time=2000 nowait=true][lr]",
+      "traduccion": "Sale corriendo tan rápido como puede, con cara de haber visto un fantasma.[sestop time=2000 nowait=true][lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "2045",
+      "original": "If anything, [font italic=true]she[font italic=false] seemed more like a ghost to me.",
+      "traduccion": "A mí, en todo caso, [font italic=true]ella[font italic=false] me pareció más un fantasma."
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "2046",
+      "original": "\"...The Association must be shorthanded. I wonder if they forgot to tie up a loose end.\"[lr]",
+      "traduccion": "\"...A la Asociación debe de faltarle gente. Me pregunto si se olvidaron de atar algún cabo suelto\".[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "2047",
+      "original": "I'm not sure if it just doesn't feel right to go after her, or if we're actively going to avoid doing so...[lr]",
+      "traduccion": "No sé si nos parece mal ir tras ella o si estamos evitando hacerlo a propósito...[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "2048",
+      "original": "Tohsaka turns to me. Like you'd expect in a movie or theater production, the line is obvious.",
+      "traduccion": "Tohsaka se vuelve hacia mí. Como en una película o en una obra de teatro, lo que viene es predecible."
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "2049",
+      "original": "\"...Well, she probably won't be back for the time being.[lr]",
+      "traduccion": "\"...Bueno, no creo que regrese por ahora.[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "2050",
+      "original": "She seems kinda mentally unstable, but her skills are the real deal. She would've beaten us if we fought her alone, so consider us lucky that she just left on her own.\"",
+      "traduccion": "Parece algo inestable, pero de verdad es hábil. Nos habría vencido si peleábamos contra ella por nuestra cuenta. Tuvimos suerte de que se fuera sola\"."
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "2051",
+      "original": "\"So, do you know her? I've never seen her before.\"[lr]",
+      "traduccion": "\"Entonces, ¿la conoces? Nunca la había visto\".[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "2052",
+      "original": "\"No, it's my first time meeting her, too.\"[lr]",
+      "traduccion": "\"No, también es la primera vez que la veo\".[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "2053",
+      "original": "\"Okay. She sure went out of her way to ignore you.[lr]",
+      "traduccion": "\"Entiendo. Sí que se esforzó por ignorarte.[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "2054",
+      "original": "She's a capable mage, but it's like she didn't even realize you're a mage, too.\"",
+      "traduccion": "Es una maga capaz, pero parece que ni siquiera se dio cuenta de que tú también eres mago\"."
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "2055",
+      "original": "\"No, it's more like she didn't even notice I was there.\"[lr]",
+      "traduccion": "\"No, más bien parece que ni siquiera se dio cuenta de que yo estaba ahí\".[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "2056",
+      "original": "The difference in our power must be so great that I didn't even register on her radar. [shock vmax=20 time=600 count=-2]It really hammers home how much I still have to learn.",
+      "traduccion": "La diferencia de poder debe de ser tan grande que ni me registró. [shock vmax=20 time=600 count=-2]Eso deja bien claro cuánto me falta por aprender."
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "2057",
+      "original": "\"Still, that's tough. I'm sure she'll be your enemy.[lr]",
+      "traduccion": "\"Aun así, es complicado. Estoy segura de que será tu enemiga.[lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "2058",
+      "original": "If you want to do something about her, then get Saber to help,\"[lr]",
+      "traduccion": "Si quieres hacer algo al respecto, pídele ayuda a Saber\",[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "2059",
+      "original": "she warns.[lr]",
+      "traduccion": "me advierte.[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "2060",
+      "original": "Tohsaka gives me a pointed glance, her earlier cheer nowhere to be found.",
+      "traduccion": "Tohsaka me mira con intención. Ya no queda rastro de la alegría de antes."
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "2061",
+      "original": "\"I'm not sure what you're trying to say.[lr]",
+      "traduccion": "\"No sé muy bien qué quieres decir.[lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "2062",
+      "original": "...You're telling me to go together with Saber if I were to fight her?\"[lr]",
+      "traduccion": "...¿Me estás diciendo que vaya con Saber si decido pelear contra ella?\"[lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "2063",
+      "original": "\"Yeah. If that doesn't work, then ask Lancer. I bet he knows what she's up to.\"[lr]",
+      "traduccion": "\"Sí. Y si eso no funciona, pregúntale a Lancer. Seguro que sabe qué está tramando\".[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "2064",
+      "original": "It only took one encounter.[lr]",
+      "traduccion": "Bastó un solo encuentro.[lr]"
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "2065",
+      "original": "Tohsaka figured out what was going on after only a few minutes' conversation.[lr]",
+      "traduccion": "Tohsaka entendió lo que pasaba con unos minutos de conversación.[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "2066",
+      "original": "But that's all.[lr]",
+      "traduccion": "Pero eso es todo.[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "2067",
+      "original": "She neither offers nor recommends a solution.",
+      "traduccion": "No propone ni recomienda ninguna solución."
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "2068",
+      "original": "\"I'm heading back home.[lr]",
+      "traduccion": "\"Me vuelvo a casa.[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "2069",
+      "original": "...I'm going hands-off this time. If you want to solve this, then do it yourself.\"[lr]",
+      "traduccion": "...Esta vez no voy a intervenir. Si quieres resolverlo, hazlo tú mismo\".[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "2070",
+      "original": "Tohsaka leaves me with that cold remark.",
+      "traduccion": "Tohsaka me deja con esas palabras frías."
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "2071",
+      "original": "\"...She sure is kind...\"[lr]",
+      "traduccion": "\"...Sí que es amable...\"[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "2072",
+      "original": "I murmur for some reason.[lr]",
+      "traduccion": "Por alguna razón lo murmuro.[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "2073",
+      "original": "Tohsaka hasn't abandoned me.[lr]",
+      "traduccion": "Tohsaka no me ha abandonado.[lr]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "2074",
+      "original": "If anything, I feel like she's giving me the greatest concession she can. She's given me a chance.",
+      "traduccion": "Más bien siento que me está haciendo la mayor concesión posible. Me ha dado una oportunidad."
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "901972",
+      "original": "\"Hello. What business do you have here on this fine day, mage from the Mage's Association?\"[r]",
+      "traduccion": "\"Hola. ¿Qué la trae por aquí en este día tan agradable, maga de la Asociación de Magos?\"[r]"
+    }
+  ]
+}

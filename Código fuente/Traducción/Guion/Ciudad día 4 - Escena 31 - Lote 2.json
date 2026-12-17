@@ -1,0 +1,210 @@
+{
+  "sha256_origen": "9723c6edf9674e1e8ebc06a910768f70257d5c03957b414a5622b08a0aacf5b1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0dhgobg01e0kkkskbsm08mtlhq.epk",
+  "entradas": [
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "17981",
+      "original": "Umm, if you were to say that the me until now was a seedless watermelon, the me from now is a seedless melon![lr]",
+      "traduccion": "Eh, si hasta ahora era una sandía sin semillas, ¡a partir de ahora soy un melón sin semillas![lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "17982",
+      "original": "No, if I was a caterpillar that was waiting to grow wings back then, now I'm a cocoon after it's shed its skin!\"",
+      "traduccion": "No, si antes era una oruga que esperaba que le salieran alas, ¡ahora soy el capullo que quedó después de la muda!\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "17983",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "17984",
+      "original": "So is he basically empty inside?[lr]",
+      "traduccion": "¿O sea que por dentro está vacío?[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "17985",
+      "original": "Also, I want him to at least listen to my reactions.",
+      "traduccion": "Y me gustaría que al menos escuchara lo que le contesto."
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "17986",
+      "original": "\"Whatever.[lr]",
+      "traduccion": "\"Como sea.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "17987",
+      "original": "Anyway, we're warriors chosen by the cards, right!? We're fated rivals, right!?[wvl][se storage=se023.wav] I'm going to fight for everyone, while you're going to fight to destroy the world, right!?\"",
+      "traduccion": "En fin, somos guerreros elegidos por las cartas, ¿verdad? ¡¿Somos rivales por obra del destino?![wvl][se storage=se023.wav] Yo lucho por todos los demás, y tú luchas para destruir el mundo, ¿no?\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "17988",
+      "original": "\"Nice reaction! You get it, Emiya! You must like this kind of stuff, don't you!?\"[lr]",
+      "traduccion": "\"¡Buena reacción! ¡Lo entendiste, Emiya! ¡Esto te gusta, ¿a que sí?!\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "17989",
+      "original": "\"Yeah! This is getting pretty insane, but I love winning, losing, crying, showing off, and getting canceled after ten [wvl][se storage=se545.wav]episodes![lr]",
+      "traduccion": "\"¡Sí! Esto se está volviendo una locura, ¡pero me encanta ganar, perder, llorar, presumir y que cancelen mi serie después de diez [wvl][se storage=se545.wav]episodios![lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "17990",
+      "original": "So, let's go, Shinji...![lr]",
+      "traduccion": "¡Así que vamos, Shinji...![lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "17991",
+      "original": "I WILL NEVER FORGIVE YOU!!!!!\"",
+      "traduccion": "¡JAMÁS TE PERDONARÉ!\""
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "17992",
+      "original": "\"Khh...you sure can howl, protagonist.[lr]",
+      "traduccion": "\"Grr... Sí que sabes aullar, protagonista.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "17993",
+      "original": "But today, I'm stronger than you. You should realize your rival's awakened powers...![lr]",
+      "traduccion": "Pero hoy soy más fuerte que tú. ¡Ya verás el poder que ha despertado en tu rival...![lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "17994",
+      "original": "Here I go, Emiya![lr]",
+      "traduccion": "¡Allá voy, Emiya![lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "17995",
+      "original": "I'll place this card face down, and end my turn...!!!\"[wvs][se storage=se023.wav]",
+      "traduccion": "¡Pongo esta carta boca abajo y termino mi turno...!\"[wvs][se storage=se023.wav]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "17996",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "17997",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "17998",
+      "original": "The storm passes.[lr]",
+      "traduccion": "La tormenta pasa.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "17999",
+      "original": "The weird hot air [se volume=70 storage=se545.wav]that was swirling disappears, and we become awfully calm.[sestop storage=se544.wav time=3000 nowait=true]",
+      "traduccion": "El extraño aire caliente [se volume=70 storage=se545.wav]que se arremolinaba desaparece y nos tranquilizamos de golpe.[sestop storage=se544.wav time=3000 nowait=true]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "18000",
+      "original": "\"Well, I'm going back to my usual spot.\"[lr]",
+      "traduccion": "\"Bueno, me vuelvo a mi sitio de siempre.\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "18001",
+      "original": "I just nod in response.[lr]",
+      "traduccion": "Me limito a asentir.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "18002",
+      "original": "There are times when you shouldn't say anything to men.",
+      "traduccion": "Hay momentos en los que es mejor no decirle nada a un hombre."
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "18003",
+      "original": "\"I'll give this to you then. Please feel free to play from the Special menu when you feel like it.\"[lr]",
+      "traduccion": "\"Entonces, te doy esto. Puedes jugar desde el menú Especial cuando te apetezca.\"[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "18004",
+      "original": "Shinji cheerfully goes to the side of the port.[lr]",
+      "traduccion": "Shinji se dirige alegremente a un costado del puerto.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "18005",
+      "original": "Oh, he put a cardboard box over his head.",
+      "traduccion": "Ah, se puso una caja de cartón en la cabeza."
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "18006",
+      "original": "\"...[se volume=60 storage=se544.wav]...[say storage=cty0431_shi_0140 name=士郎]I guess I should head home, too.\"[lr]",
+      "traduccion": "\"...[se volume=60 storage=se544.wav]...[say storage=cty0431_shi_0140 name=士郎]Supongo que yo también debería volver a casa.\"[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "18007",
+      "original": "I erase the last thirty minutes from my memory and leave the port.",
+      "traduccion": "Borro de mi memoria la última media hora y me voy del puerto."
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "18008",
+      "original": "As such, I was able to save the earth from destruction by Shinji-Oh, but his biggest performance and the story of the hero that prevented his plan would be forgotten, never to be spoken of again. The end.",
+      "traduccion": "Así conseguí evitar que Shinji-Oh destruyera la Tierra. Pero su mayor actuación y la historia del héroe que frustró su plan cayeron en el olvido, y nadie volvió a hablar de ellas. Fin."
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "917994",
+      "original": "\"Here I go, Emiya! I'll place this card face down, and end my turn...!!!\"[r]",
+      "traduccion": "\"¡Allá voy, Emiya! ¡Pongo esta carta boca abajo y termino mi turno...!\"[r]"
+    }
+  ]
+}

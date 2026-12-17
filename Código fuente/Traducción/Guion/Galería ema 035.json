@@ -1,0 +1,28 @@
+{
+  "sha256_origen": "117d725e78d105f22ab5cd54533cc5d2619ab6c19d14ceeb25f34ee27720c697",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5irc0h2n8obvbl6huv78bvtam4.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41659",
+      "original": "\"Character artist's cartoon series, #1[humming]\"",
+      "traduccion": "\"Serie de caricaturas del ilustrador, n.º 1[humming]\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41660",
+      "original": "\"I would love to see life-sized plushies of them!\"",
+      "traduccion": "\"¡Me encantaría ver peluches de tamaño real de estos!\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41661",
+      "original": "\"Are you crazy?\"",
+      "traduccion": "\"¿Estás loca?\""
+    }
+  ]
+}

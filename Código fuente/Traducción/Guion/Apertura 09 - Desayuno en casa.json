@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "c3217b94921c5d6b9eaedbf0602264f090f29847033d0fc1cb497069011cd403",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/21g878sude6q92jj5vn0p4kn5v.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "25010",
+      "original": "\"Let's eat!\"[lr]",
+      "traduccion": "\"¡A comer!\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "25011",
+      "original": "Everyone claps their hands, not quite in unison.[lr]",
+      "traduccion": "Todos juntan las manos, cada quien a su ritmo.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "25012",
+      "original": "The table is set with a grilled fish breakfast for six.",
+      "traduccion": "La mesa está servida con un desayuno de pescado a la parrilla para seis."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "25013",
+      "original": "\"All right, Sakura got up early to make us all breakfast. Make sure you savor the food and thank her.\"[lr]",
+      "traduccion": "\"Bien, Sakura se levantó temprano para prepararnos el desayuno. Disfruten la comida y no olviden darle las gracias\".[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "25014",
+      "original": "Two people nod at me seriously.[lr]",
+      "traduccion": "Dos personas asienten con toda seriedad.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "25015",
+      "original": "Uh, I'm not talking to you, but to Team Fujimura trying to trade their boiled spinach for the simmered chicken.",
+      "traduccion": "Eh, no se lo decía a ustedes, sino al equipo Fujimura, que intenta cambiar sus espinacas hervidas por el pollo guisado."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "25016",
+      "original": "\"Oh, there's natto again.[lr]",
+      "traduccion": "\"Ah, otra vez natto.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "25017",
+      "original": "I said I don't like it, but you never learn, Sakura.[lr]",
+      "traduccion": "Ya te dije que no me gusta, pero no aprendes, Sakura.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "25018",
+      "original": "Taiga, you can eat natto, right? I'll trade it for your rolled omelet.\"",
+      "traduccion": "Taiga, tú sí comes natto, ¿verdad? Te lo cambio por tu tortilla enrollada\"."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "25019",
+      "original": "\"I don't mind, but you still can't eat natto? You shouldn't be a picky eater. Having said that, I'm only willing to give up half of my omelet.[lr]",
+      "traduccion": "\"Por mí está bien, pero ¿todavía no puedes comer natto? No deberías ser tan quisquillosa con la comida. Dicho eso, solo estoy dispuesta a darte media tortilla.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "25020",
+      "original": "Mufufu, you're still a little hatchling if you can't comprehend how good natto and rice are.\"",
+      "traduccion": "Je, je, je. Todavía eres una pollita si no entiendes lo rico que es el natto con arroz\"."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "25021",
+      "original": "\"Only half... [cacheimage storage=イリヤ07d(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=イリヤ07d(中)]Fine, I'll settle for that exchange rate.[lr]",
+      "traduccion": "\"¿Solo la mitad...? [cacheimage storage=イリヤ07d(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=イリヤ07d(中)]Bueno, acepto el trato.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "25022",
+      "original": "I can't finish it all anyway. You'll get caught in Sakura's schemes before you know it.\"",
+      "traduccion": "Igual no puedo acabarme todo esto. Para cuando te des cuenta, ya habrás caído en las redes de Sakura\"."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "25023",
+      "original": "\"Yup, equivalent exchange. I got all of Illya's natto for half of my eggs![lr]",
+      "traduccion": "\"Sí, un intercambio equivalente. ¡Conseguí todo el natto de Illya por la mitad de mi tortilla![lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "25024",
+      "original": "...Also, what do you mean, Sakura's schemes?\"",
+      "traduccion": "...Por cierto, ¿cómo que las redes de Sakura?\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "25025",
+      "original": "\"It's okay, no need to worry.[lr]",
+      "traduccion": "\"No pasa nada, no te preocupes.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "25026",
+      "original": "I made sure to count the calories, so you won't gain any weight if you eat it all and get enough exercise![lr]",
+      "traduccion": "Conté todas las calorías. ¡No subirás de peso si te lo comes todo y haces suficiente ejercicio![lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "25027",
+      "original": "Right, Saber?\"",
+      "traduccion": "¿Verdad, Saber?\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "25028",
+      "original": "\"Sakura is correct.[lr]",
+      "traduccion": "\"Sakura tiene razón.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "25029",
+      "original": "I can't say for sure since you have a different physique, but I'm sure you won't be the only one to gain weight, Taiga.\"",
+      "traduccion": "No puedo asegurarlo, porque tienes una constitución diferente a la mía, pero seguro que no serás la única en subir de peso, Taiga\"."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "25030",
+      "original": "\"See? So go ahead and eat up! I have plenty left over for seconds.\"[lr]",
+      "traduccion": "\"¿Ves? ¡Así que a comer! Preparé de sobra para que puedan repetir\".[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "25031",
+      "original": "\"Of course... Sakura, I would like an extra large helping.\"",
+      "traduccion": "\"Por supuesto... Sakura, quisiera repetir con una porción extragrande\"."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "25034",
+      "original": "I meet Rider's eyes.[lr]",
+      "traduccion": "Me cruzo con la mirada de Rider.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "25035",
+      "original": "It looks like we're thinking the same thing, but silence is golden.",
+      "traduccion": "Parece que pensamos lo mismo, pero más vale quedarse callados."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "25036",
+      "original": "\"What about you, Rider? Your rice bowl is already empty.\"[wm canskip=0][wm canskip=0][smudgeoff textoff=0 time=200][lr]",
+      "traduccion": "\"¿Y tú, Rider? Ya te acabaste el tazón de arroz\".[wm canskip=0][wm canskip=0][smudgeoff textoff=0 time=200][lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "25037",
+      "original": "\"One bowl is enough for me. I don't have Saber's digestive system, nor am I as fuel-inefficient.[lr]",
+      "traduccion": "\"Con un tazón me basta. No tengo el sistema digestivo de Saber ni gasto el combustible con tanta ineficiencia.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "25038",
+      "original": "I'm going to have some tea, so please enjoy the rest of your meal.\"",
+      "traduccion": "Me serviré un té. Disfruten el resto del desayuno\"."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "25039",
+      "original": "Rider pours herself a cup of tea.[lr]",
+      "traduccion": "Rider se sirve una taza de té.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "25040",
+      "original": "The way she silently brings the cup to her lips is so elegant.",
+      "traduccion": "Se lleva la taza a los labios en silencio, con mucha elegancia."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "25041",
+      "original": "\"...I heard that, Rider. One bowl is enough for me if I'm only operating on minimum provisions.[lr]",
+      "traduccion": "\"...Te oí, Rider. Con un tazón me basta si tengo que funcionar con las provisiones mínimas.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "25042",
+      "original": "But seeing as we have so much food, we shouldn't leave any left over. Rations shouldn't go to waste, and moreover...\"[wm canskip=0][wm canskip=0][wm canskip=0]",
+      "traduccion": "Pero ya que hay tanta comida, no deberíamos dejar sobras. Las raciones no se desperdician y, además...\"[wm canskip=0][wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "25043",
+      "original": "\"Om nom, this boiled turnip's really good.[lr]",
+      "traduccion": "\"Ñam, este nabo hervido está buenísimo.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "25044",
+      "original": "Ah, I'll have yours if you aren't eating it, Saber.\"[wm canskip=0][wm canskip=0][wm canskip=0]",
+      "traduccion": "Ah, me comeré el tuyo si no lo quieres, Saber\".[wm canskip=0][wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "25045",
+      "original": "\"I must refuse.\"[lr]",
+      "traduccion": "\"Debo negarme\".[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "25046",
+      "original": "\"Gyah!?\"",
+      "traduccion": "\"¡¿Aaah?!\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "25047",
+      "original": "\"Moreover, Sakura went to the trouble of cooking this. I must take my time to enjoy it. [wvl][se volume=70 storage=se045.wav]Delicious food should be savored to the heart's content.\"",
+      "traduccion": "\"Además, Sakura se tomó la molestia de prepararlo. Debo darme tiempo para disfrutarlo. [wvl][se volume=70 storage=se045.wav]Hay que saborear la comida deliciosa hasta quedar satisfecho\"."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "25048",
+      "original": "Saber just voiced a wonderfully wise opinion.[lr]",
+      "traduccion": "Saber acaba de decir algo muy sensato.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "25049",
+      "original": "Or so I'd say, if she didn't just ask for a third serving.[lr]",
+      "traduccion": "O eso diría si no hubiera pedido una tercera porción.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "25050",
+      "original": "...Everything should be consumed in moderation.[smudgeoff textoff=0 time=100]",
+      "traduccion": "...Todo hay que consumirlo con moderación.[smudgeoff textoff=0 time=100]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "25051",
+      "original": "\"Huh? The miso soup today tastes different. You didn't help her make it, did you, Shirou? [cacheimage storage=イリヤ06d(中)][wvl][chgfg textoff=0 time=300 storage=イリヤ06d(中)]It's kinda messy. [cacheimage storage=ライダー私服01e(遠)][wvl][fg textoff=0 index=1000 time=300 pos=r storage=ライダー私服01e(遠)]The flavor is strong, but the potatoes are cut all thin and pretty. It's clumsy yet delicate. Like a sculpture carved by a novice.\"",
+      "traduccion": "\"¿Eh? La sopa de miso sabe diferente hoy. Tú no la ayudaste a prepararla, ¿verdad, Shirou? [cacheimage storage=イリヤ06d(中)][wvl][chgfg textoff=0 time=300 storage=イリヤ06d(中)]Está un poco despareja. [cacheimage storage=ライダー私服01e(遠)][wvl][fg textoff=0 index=1000 time=300 pos=r storage=ライダー私服01e(遠)]Tiene un sabor fuerte, pero las papas están cortadas en láminas finas y bonitas. Es torpe y delicada a la vez. Como una escultura tallada por un principiante\"."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "25052",
+      "original": "\"Ah... Well, she's still learning. I don't think there's anything wrong with it, though.\"[lr]",
+      "traduccion": "\"Ah... Bueno, todavía está aprendiendo. A mí me parece que está bien\".[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "25053",
+      "original": "\"Hmm, I liked how it was before, [cacheimage storage=イリヤ05a(中)][wvl][chgfg textoff=0 time=300 storage=イリヤ05a(中)]but I guess she has potential.[lr]",
+      "traduccion": "\"Mmm, antes me gustaba más, [cacheimage storage=イリヤ05a(中)][wvl][chgfg textoff=0 time=300 storage=イリヤ05a(中)]pero supongo que tiene potencial.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "25054",
+      "original": "This is more or less how Sella's Japanese cooking is.\"",
+      "traduccion": "A Sella le queda más o menos así la comida japonesa\"."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "25055",
+      "original": "Rider places a hand on her chest in relief.[lr]",
+      "traduccion": "Rider se lleva una mano al pecho, aliviada.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "25056",
+      "original": "...Hopefully she isn't lying.[lr]",
+      "traduccion": "...Espero que sea sincera.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "25057",
+      "original": "To tell you the truth, today's miso soup is Rider's careful work.",
+      "traduccion": "La verdad es que Rider preparó con mucho cuidado la sopa de miso de hoy."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "25058",
+      "original": "This morning, I overslept and found Sakura and Rider both in the kitchen.[lr]",
+      "traduccion": "Esta mañana me quedé dormido. Cuando me levanté, encontré a Sakura y a Rider en la cocina.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "25059",
+      "original": "Saber and I set the table, while keeping a watchful eye on Rider struggling with the soup pot.",
+      "traduccion": "Saber y yo pusimos la mesa sin quitarle el ojo a Rider, que batallaba con la olla de sopa."
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "25060",
+      "original": "\"Ah, Ms. Fujimura, it's almost time. The cultural festival planning committee meeting will start soon.\"[lr]",
+      "traduccion": "\"Ah, señorita Fujimura, ya casi es hora. La reunión del comité del festival cultural empieza pronto\".[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "25061",
+      "original": "\"Oh, dang. Ryudou will get mad at me if I show up late today.[lr]",
+      "traduccion": "\"Ay, rayos. Ryudou se va a enojar conmigo si llego tarde hoy.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "25062",
+      "original": "Ugh, that's the life of a teacher. I don't even have time to enjoy tea after breakfast.\"[lr]",
+      "traduccion": "Uf, así es la vida de una profesora. No tengo tiempo ni para tomar té después del desayuno\".[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "25063",
+      "original": "Fuji-nee gets up with her helmet in one hand, ready to ride her moped, the Tiger.",
+      "traduccion": "Fuji-nee se levanta con el casco en la mano, lista para subirse a Tiger, su ciclomotor."
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "25064",
+      "original": "\"See you there, Sakura. [cacheimage storage=藤09a腕b(中)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=藤09a腕b(中)]Make sure you aren't late either, Shirou. Just because you aren't going to college [cacheimage storage=桜制服03e(中)][wvl][chgfg textoff=0 time=300 storage=桜制服03e(中)]doesn't mean you can afford to slack off!\"[wvs][clfg textoff=0 rule=シャッター左から time=400 storage=藤09a腕b(中)]",
+      "traduccion": "\"Nos vemos allá, Sakura. [cacheimage storage=藤09a腕b(中)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=藤09a腕b(中)]Tú tampoco llegues tarde, Shirou. Que no vayas a entrar a la universidad [cacheimage storage=桜制服03e(中)][wvl][chgfg textoff=0 time=300 storage=桜制服03e(中)]no quiere decir que puedas tomártelo a la ligera\".[wvs][clfg textoff=0 rule=シャッター左から time=400 storage=藤09a腕b(中)]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "25065",
+      "original": "Our English teacher[line len=2]age twenty-____, single[line len=2]leaves with a smile and a wave.[lr]",
+      "traduccion": "Nuestra profesora de inglés[line len=2]veinti____ años, soltera[line len=2]se va sonriendo y agitando la mano.[lr]"
+    }
+  ]
+}

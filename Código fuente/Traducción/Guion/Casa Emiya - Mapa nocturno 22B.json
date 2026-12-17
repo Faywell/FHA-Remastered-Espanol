@@ -1,0 +1,469 @@
+{
+  "sha256_origen": "4b29d0360f6964fcc2b074a75aeb800a344f5750cd1b599e03ee4d8c25b0bca4",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4h3qkekrle62nckfhkn4eu02mc.epk",
+  "entradas": [
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "29008",
+      "original": "Hm? Are magical elixirs made in distilleries?",
+      "traduccion": "¿Mmm? ¿Los elixires mágicos se hacen en destilerías?"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "29009",
+      "original": "\"Indeed, a castle must not lack a brewery or distillery. My castles also had cellars for fine spirits. [cacheimage storage=セイバー私服07a(遠)][wvl][chgfg storage=セイバー私服07a(遠) time=300 textoff=0]Though, I was told that they could not compare to the Gallian wineries.\"[lr]",
+      "traduccion": "\"Así es. En un castillo no puede faltar una cervecería o destilería. Mis castillos también tenían bodegas para licores finos. [cacheimage storage=セイバー私服07a(遠)][wvl][chgfg storage=セイバー私服07a(遠) time=300 textoff=0]Aunque me dijeron que no se comparaban con las bodegas de la Galia\".[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "29010",
+      "original": "\"Huh... So you made this liquor at the Einzbern castle and brought it here today?\"",
+      "traduccion": "\"Vaya... ¿Hiciste este licor en el castillo de los Einzbern y hoy lo trajiste aquí?\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "29011",
+      "original": "[chgfg time=300 storage=凛私服08a(遠) textoff=0]Tohsaka readily accepts the bottle, unlike me.[lr]",
+      "traduccion": "[chgfg time=300 storage=凛私服08a(遠) textoff=0]Tohsaka acepta la botella sin titubear, a diferencia de mí.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "29012",
+      "original": "She must be used to handling expensive antiques... [lr]",
+      "traduccion": "Debe de estar acostumbrada a manejar antigüedades caras... [lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "29013",
+      "original": "Hm? Did she just say liquor?",
+      "traduccion": "¿Mmm? ¿Acaba de decir licor?"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "29014",
+      "original": "\"It's an elixir, not a liquor. One mouthful will restore a remarkable amount of magical energy, as well as physical stamina. I actually wanted to give this to you, Big Brother, [cacheimage storage=イリヤ06c(中)][wvl][chgfg storage=イリヤ06c(中) time=300 textoff=0]but today I'm generously allowing Rin to have some as well.\"[lr]",
+      "traduccion": "\"Es un elixir. Un solo trago restaura una cantidad considerable de energía mágica y de resistencia física. En realidad quería dártelo a ti, hermanito mayor, [cacheimage storage=イリヤ06c(中)][wvl][chgfg storage=イリヤ06c(中) time=300 textoff=0]pero hoy dejaré generosamente que Rin también lo pruebe\".[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "29015",
+      "original": "\"May I try some too, Illyasviel?\"",
+      "traduccion": "\"¿Puedo probarlo yo también, Illyasviel?\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "29016",
+      "original": "[chgfg time=300 storage=イリヤ01f(中) textoff=0]Saber cautiously asks Illya.[lr]",
+      "traduccion": "[chgfg time=300 storage=イリヤ01f(中) textoff=0]Saber se lo pregunta con cautela.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "29017",
+      "original": "She would normally hesitate to accept any charity from Illya, but right now, her interest is piqued.[lr]",
+      "traduccion": "Normalmente dudaría en aceptar la caridad de Illya, pero ahora siente curiosidad.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "29018",
+      "original": "...Is she curious about the elixir?[lr]",
+      "traduccion": "...¿Quiere saber cómo es el elixir?[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "29019",
+      "original": "She said that a single mouthful of the elixir is effective. It's a type of drug, supposedly, so it should be good for one's health. Probably.",
+      "traduccion": "Dijo que basta con un trago para que haga efecto. Se supone que es una especie de medicina, así que debería hacer bien. Probablemente."
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "29020",
+      "original": "\"I don't really like your tone, [cacheimage storage=凛私服05c(遠)][wvl canskip=false time=300][chgfg storage=凛私服05c(遠) time=300 textoff=0]but why don't we accept the gift, Shirou?\"[lr]",
+      "traduccion": "\"No me gusta mucho tu tono, [cacheimage storage=凛私服05c(遠)][wvl canskip=false time=300][chgfg storage=凛私服05c(遠) time=300 textoff=0]pero ¿qué tal si aceptamos el regalo, Shirou?\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "29021",
+      "original": "\"I'll bring some glasses... One for you too, right, Saber?\"[lr]",
+      "traduccion": "\"Traeré unos vasos... Uno para ti también, ¿verdad, Saber?\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "29022",
+      "original": "\"Yes, please.\"",
+      "traduccion": "\"Sí, por favor\"."
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "29023",
+      "original": "I feel bad that I don't have any fancy glasses that would match the bottle's classy vibe.",
+      "traduccion": "Me sabe mal no tener vasos elegantes que estén a la altura de la botella."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "29024",
+      "original": "\"I'm not sure what's best, so I just grabbed a bunch.\"[lr]",
+      "traduccion": "\"No sabía cuáles convenían, así que traje varios\".[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "29025",
+      "original": "I set the tray down, and Tohsaka nods.[lr]",
+      "traduccion": "Dejo la bandeja y Tohsaka asiente.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "29026",
+      "original": "Everyone looks eager. Are Einzbern elixirs that good?",
+      "traduccion": "Todas parecen ansiosas. ¿Tan buenos son los elixires de los Einzbern?"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "29027",
+      "original": "\"This is so thoughtful of you, Illya. I'll have some.\"[lr]",
+      "traduccion": "\"Qué detalle, Illya. Voy a probarlo\".[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "29028",
+      "original": "\"You're strong, Rin. Illyasviel, is there any harm in Servants consuming this?\"[lr]",
+      "traduccion": "\"Eres valiente, Rin. Illyasviel, ¿hay algún riesgo si lo toma un Servant?\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "29029",
+      "original": "\"I wonder... Hmm, I don't think it'll cause any strange effects.\"",
+      "traduccion": "\"Quién sabe... Mmm, no creo que cause efectos raros\"."
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "29030",
+      "original": "[chgfg time=300 storage=凛私服01b(中) textoff=0]Tohsaka uncorks the bottle with a \"pop\" while listening to Illya. [haze layer=all intime=800 waves=(2,0,5)]A strong, unique aroma wafts into the air.",
+      "traduccion": "[chgfg time=300 storage=凛私服01b(中) textoff=0]Mientras escucha a Illya, Tohsaka descorcha la botella con un «pop». [haze layer=all intime=800 waves=(2,0,5)]Un aroma fuerte e inconfundible se esparce por la sala."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "29031",
+      "original": "\"Oof... Hey, is this really all right?\"[lr]",
+      "traduccion": "\"Uf... Oye, ¿esto de verdad se puede tomar?\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "29032",
+      "original": "After being exposed to the scent for a few seconds, I involuntarily groan.[lr]",
+      "traduccion": "Después de unos segundos respirando ese aroma, se me escapa un gemido.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "29033",
+      "original": "This is...",
+      "traduccion": "Esto es..."
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "29034",
+      "original": "\"Wow, this looks like it could pack a real kick if I drank it.\"[lr]",
+      "traduccion": "\"Vaya. Tiene pinta de que pega fuerte al tomarlo\".[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "29035",
+      "original": "\"Oh? It has a strong scent, like a tonic. Shall we water it down?\"[lr]",
+      "traduccion": "\"¿Ah? Huele fuerte, como un tónico. ¿Lo diluimos con agua?\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "29036",
+      "original": "\"All right... Urgh... Oof.\"[lr]",
+      "traduccion": "\"Está bien... Uf... Ay\".[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "29037",
+      "original": "\"Here you go!\"",
+      "traduccion": "\"¡Aquí tienes!\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "29038",
+      "original": "I gingerly pick up the bottle and pour it into a glass filled with ice cubes that Illya offers me.[se storage=se561.wav][lr]",
+      "traduccion": "Tomo la botella con cautela y vierto un poco en el vaso con hielo que me ofrece Illya.[se storage=se561.wav][lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "29039",
+      "original": "I feel like I'm pouring some experimental drug into a beaker. I suppose that isn't wrong, since she must have used alchemy to create this elixir.[lr]",
+      "traduccion": "Siento que estoy vertiendo una droga experimental en un vaso de laboratorio. Supongo que no ando tan lejos, porque debió de usar alquimia para hacer el elixir.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "29040",
+      "original": "...Still, just pouring it is making my head spin.",
+      "traduccion": "...Pero ya me da vueltas la cabeza de solo servirlo."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "29041",
+      "original": "\"Ah-haa, just the smell alone is knocking you down, Emiya.\"[lr]",
+      "traduccion": "\"Ajá. Con el puro olor ya te tumbó, Emiya\".[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "29042",
+      "original": "\"I think this will be hard on you, Shirou. It's crucial not to push your limits with such tonics.\"[lr]",
+      "traduccion": "\"Creo que a ti te resultará fuerte, Shirou. Con estos tónicos es fundamental respetar tus límites\".[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "29043",
+      "original": "\"Rin, you add ice. [wvl][se storage=se560.wav]Saber, dilute it with water. [cacheimage storage=イリヤ04b(中)][wvl][chgfg time=300 storage=イリヤ04b(中) textoff=0]Heheheheheeeh.\"[wait canskip=0 time=800][se storage=se561.wav]",
+      "traduccion": "\"Rin, ponle hielo. [wvl][se storage=se560.wav]Saber, dilúyelo con agua. [cacheimage storage=イリヤ04b(中)][wvl][chgfg time=300 storage=イリヤ04b(中) textoff=0]Je, je, je, je, je\".[wait canskip=0 time=800][se storage=se561.wav]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "29044",
+      "original": "Illya handles the elixir with practiced ease. Now it really does look like she's stirring a beaker of chemicals.[lr]",
+      "traduccion": "Illya maneja el elixir con soltura. Ahora sí parece que está mezclando productos químicos.[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "29045",
+      "original": "...I start to feel uneasy. Maybe the smell is getting to me.",
+      "traduccion": "...Empiezo a inquietarme. Quizá me está afectando el olor."
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "29046",
+      "original": "\"What about you, Shirou?\"[lr]",
+      "traduccion": "\"¿Y tú, Shirou?\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "29047",
+      "original": "\"...You went to the trouble of bringing us this, [cacheimage storage=凛私服01e(中)][wvl][chgfg time=300 storage=凛私服01e(中) textoff=0]so I'll give it a sip, at least.\"[lr]",
+      "traduccion": "\"...Te tomaste la molestia de traerlo, [cacheimage storage=凛私服01e(中)][wvl][chgfg time=300 storage=凛私服01e(中) textoff=0]así que al menos tomaré un sorbo\".[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "29048",
+      "original": "\"Okay. Here you go.\"",
+      "traduccion": "\"Bien. Toma\"."
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "29049",
+      "original": "I pour some elixir into the offered glass.[lr]",
+      "traduccion": "Vierto un poco de elixir en el vaso que me ofrecen.[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "29050",
+      "original": "Illya's own glass only contains water. Huh, is she not going to have any?",
+      "traduccion": "En el vaso de Illya solo hay agua. ¿Eh? ¿Ella no va a tomar?"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "29051",
+      "original": "                         \"[movefg opacity=0 left=600 top=132 time=300 accel=2 storage=凛私服01e(中) textoff=0][movefg opacity=0 left=-54 top=141 time=300 accel=2 storage=セイバー私服06a腕b(中) textoff=0][movefg opacity=0 left=259 top=266 time=300 accel=2 storage=イリヤ01f(中) textoff=0][resumevoice]Everybody, [cacheimage storage=セイバー私服01b(近),イリヤ11d(近),凛私服05f(近)][wvl canskip=false time=100][movefg opacity=255 left=-86 top=70 time=300 accel=2 storage=セイバー私服01b(近) textoff=0][movefg opacity=255 left=211 top=155 time=300 accel=2 storage=イリヤ11d(近) textoff=0][movefg opacity=255 left=197 top=23 time=300 accel=2 storage=凛私服05f(近) textoff=0]cheers!\"[se storage=se562.wav][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][movefg opacity=255 left=219 top=38 time=500 accel=-2 storage=凛私服05f(近) textoff=0][movefg opacity=255 left=209 top=167 time=500 accel=-2 storage=イリヤ11d(近) textoff=0][movefg opacity=255 left=-106 top=79 time=500 accel=-2 storage=セイバー私服01b(近) textoff=0][wm canskip=0][wm canskip=0][wm canskip=0][rf]",
+      "traduccion": "                         \"[movefg opacity=0 left=600 top=132 time=300 accel=2 storage=凛私服01e(中) textoff=0][movefg opacity=0 left=-54 top=141 time=300 accel=2 storage=セイバー私服06a腕b(中) textoff=0][movefg opacity=0 left=259 top=266 time=300 accel=2 storage=イリヤ01f(中) textoff=0][resumevoice]¡A la [cacheimage storage=セイバー私服01b(近),イリヤ11d(近),凛私服05f(近)][wvl canskip=false time=100][movefg opacity=255 left=-86 top=70 time=300 accel=2 storage=セイバー私服01b(近) textoff=0][movefg opacity=255 left=211 top=155 time=300 accel=2 storage=イリヤ11d(近) textoff=0][movefg opacity=255 left=197 top=23 time=300 accel=2 storage=凛私服05f(近) textoff=0]salud de todos!\"[se storage=se562.wav][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][movefg opacity=255 left=219 top=38 time=500 accel=-2 storage=凛私服05f(近) textoff=0][movefg opacity=255 left=209 top=167 time=500 accel=-2 storage=イリヤ11d(近) textoff=0][movefg opacity=255 left=-106 top=79 time=500 accel=-2 storage=セイバー私服01b(近) textoff=0][wm canskip=0][wm canskip=0][wm canskip=0][rf]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "29052",
+      "original": "I softly clink the glass against the others' and bring it to my mouth...[lr]",
+      "traduccion": "Choco suavemente mi vaso con los demás y me lo llevo a la boca...[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "29053",
+      "original": "...I feel very reluctant to do this. I have a premonition that this is going to smash me hard. I remember all the stuff that Fuji-nee's mischief has tricked me into drinking over the years.[lr]",
+      "traduccion": "...No tengo ninguna gana de hacerlo. Presiento que esto me va a tumbar. Me acuerdo de todas las cosas que Fuji-nee me ha hecho beber con sus bromas a lo largo de los años.[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "29054",
+      "original": "Actually, it might all evaporate while I'm deciding whether to drink it.[lr]",
+      "traduccion": "A este paso, quizá se evapore todo antes de que me decida a tomarlo.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "29055",
+      "original": "This elixir sure is something. It becomes volatile as soon as it touches the air.[lr]",
+      "traduccion": "Vaya con el elixir. Se vuelve volátil en cuanto toca el aire.[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "29056",
+      "original": "Well, if Tohsaka and Saber are drinking it, then so will I...!",
+      "traduccion": "Bueno, si Tohsaka y Saber lo beben, ¡yo también...!"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "29057",
+      "original": "\"Gurgh! This is really strong, Illya.\"[lr]",
+      "traduccion": "\"¡Gurgh! Esto está muy fuerte, Illya\".[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "29058",
+      "original": "Illya cocks her head at me quizzically, while the other two...",
+      "traduccion": "Illya inclina la cabeza, desconcertada, mientras las otras dos..."
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "29059",
+      "original": "\"Hmm... It has a strange taste, but not bad.\"[lr]",
+      "traduccion": "\"Mmm... Sabe raro, pero no está mal\".[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "29060",
+      "original": "\"Yes. It doesn't resemble any elixir I can think of... It must have undergone a unique production method.\"[lr]",
+      "traduccion": "\"Sí. No se parece a ningún elixir que conozca... Deben de haberlo elaborado con un método singular\".[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "29061",
+      "original": "\"I'm curious what the ingredients were. [cacheimage storage=凛私服08b(中)][wvl canskip=false time=300][chgfg time=300 storage=凛私服08b(中) textoff=0]Hmm...\"",
+      "traduccion": "\"Tengo curiosidad por saber qué ingredientes usaron. [cacheimage storage=凛私服08b(中)][wvl canskip=false time=300][chgfg time=300 storage=凛私服08b(中) textoff=0]Mmm...\"."
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "29062",
+      "original": "[chgfg time=300 storage=イリヤ11a(中) textoff=0]Each of them are sharing their impressions of the drink.[lr]",
+      "traduccion": "[chgfg time=300 storage=イリヤ11a(中) textoff=0]Cada una da su opinión sobre la bebida.[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "29063",
+      "original": "They seem to like it. As for me, I don't really feel like pouring myself any more.[clfg textoff=0 time=300 pos=all rule=シャッター上から]",
+      "traduccion": "Parece que les gusta. A mí no me dan ganas de servirme más.[clfg textoff=0 time=300 pos=all rule=シャッター上から]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "29064",
+      "original": "Uegh, my tongue is still tingling.[stophaze time=400][lr]",
+      "traduccion": "Uf, me sigue hormigueando la lengua.[stophaze time=400][lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "29065",
+      "original": "I pour myself some water from the pitcher and swish it around in my mouth...[lr]",
+      "traduccion": "Me sirvo agua de la jarra y me enjuago la boca...[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "29066",
+      "original": "\"What the meowing...?\"[lr]",
+      "traduccion": "\"¿Pero qué miaudíablos...?\"[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "29068",
+      "original": "[rep fliplr=0 storages=凛私服05g(中),セイバー私服20c頬(中),イリヤ07a(中) time=400 flipudr=0 poss=r,l,c bg=i衛宮邸居間(fd)-(夜) indexes=1000,2000,3000 textoff=0]Saber and Tohsaka emit a disquieting sound and aura.[lr]",
+      "traduccion": "[rep fliplr=0 storages=凛私服05g(中),セイバー私服20c頬(中),イリヤ07a(中) time=400 flipudr=0 poss=r,l,c bg=i衛宮邸居間(fd)-(夜) indexes=1000,2000,3000 textoff=0]Saber y Tohsaka emiten un sonido inquietante y desprenden un aura igual de inquietante.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "29069",
+      "original": "I look to see what happened, [rep fliplr=0 storages=凛私服12b(中),セイバー私服01e(中),イリヤ07a(中) time=300 flipudr=0 poss=r,l,c bg=i衛宮邸居間(fd)-(夜) indexes=1000,2000,3000 textoff=0]and see them glaring in my direction, their glasses empty.",
+      "traduccion": "Miro para ver qué pasó [rep fliplr=0 storages=凛私服12b(中),セイバー私服01e(中),イリヤ07a(中) time=300 flipudr=0 poss=r,l,c bg=i衛宮邸居間(fd)-(夜) indexes=1000,2000,3000 textoff=0]y las encuentro fulminándome con la mirada, con los vasos vacíos."
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "29070",
+      "original": "\"Shirooou...[cacheimage storage=凛私服12a頬(近)][wvl canskip=false time=300][chgfg time=200 storage=凛私服12a頬(近) textoff=0]why is myour glass empty?\"[lr]",
+      "traduccion": "\"Shirooou...[cacheimage storage=凛私服12a頬(近)][wvl canskip=false time=300][chgfg time=200 storage=凛私服12a頬(近) textoff=0]¿por qué está miaucío mi vaso?\"[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "29072",
+      "original": "[chgfg time=100 storage=凛私服12c(近) textoff=0]Wow, something is definitely wrong with Tohsaka.[lr]",
+      "traduccion": "[chgfg time=100 storage=凛私服12c(近) textoff=0]Vaya, es evidente que a Tohsaka le pasa algo.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "29073",
+      "original": "Saber's face is bright red, but she hasn't said anything.[lr]",
+      "traduccion": "Saber tiene la cara roja como un tomate, pero sigue sin decir nada.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "29074",
+      "original": "Was it that powerful of an elixir? Did it oversupply her with magical energy?",
+      "traduccion": "¿Era tan potente el elixir? ¿Le dio demasiada energía mágica?"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "29075",
+      "original": "\"...Is that supposed to be an impression of a cat, Rin?\"[lr]",
+      "traduccion": "\"...¿Estás imitando a un gato, Rin?\"[lr]"
+    }
+  ]
+}

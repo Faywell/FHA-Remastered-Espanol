@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "a23c3cccb2018f21ea1f76851fa9622efc1945f3e38e1815471ed1f15d78234f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3edrn9f2pi5nqudbv9r02kp7i6.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "2723",
+      "original": "\"Huh. No one's here.\"[lr]",
+      "traduccion": "\"Vaya. No hay nadie.\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "2724",
+      "original": "The note on the message board is in Sakura's handwriting: \"I'm going back to my house for a bit.\"[lr]",
+      "traduccion": "En el tablero de mensajes hay una nota con la letra de Sakura: \"Vuelvo un rato a mi casa\".[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "2725",
+      "original": "Rider and Saber left a sticky note on the refrigerator that reads, \"going shopping in Shinto.\"[lr]",
+      "traduccion": "Rider y Saber dejaron una nota en el refrigerador: \"Fuimos de compras a Shinto\".[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "2726",
+      "original": "Everyone else seems to be out at the moment, leaving me alone in the house.",
+      "traduccion": "Parece que todos han salido, así que me quedé solo en casa."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "2727",
+      "original": "\"...Oh well. Not like I have work today, so I'll hold down the[wvl][se storage=se027.wav]...hm?\"[lr]",
+      "traduccion": "\"...Bueno. Hoy no trabajo, así que me quedaré cuidando la[wvl][se storage=se027.wav]... ¿mmm?\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "2728",
+      "original": "The doorbell rings.[lr]",
+      "traduccion": "Suena el timbre.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "2729",
+      "original": "I go to see who it is, and I am surprised[lr]",
+      "traduccion": "Voy a ver quién es y me sorprende[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "2730",
+      "original": "by an unusual guest.",
+      "traduccion": "encontrarme con una visita poco habitual."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "2733",
+      "original": "For a moment, we stare at each other without saying anything.[lr]",
+      "traduccion": "Nos quedamos mirándonos unos instantes, sin decir nada.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "2734",
+      "original": "The opportunity to greet each other passes, not that he seems willing to do that, to begin with.[lr]",
+      "traduccion": "Se nos pasa el momento de saludarnos, aunque para empezar él tampoco parece tener ganas.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "2735",
+      "original": "If this was a combat sport, each fighter would be waiting to see who makes the first move, but it's not like he came here picking a fight.",
+      "traduccion": "Si esto fuera un combate, los dos estaríamos esperando a ver quién da el primer paso. Pero no parece que haya venido a buscar pelea."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "2736",
+      "original": "\"Hey. Don't see you around every day. Are you here to check on Sakura?\"[lr]",
+      "traduccion": "\"Hola. No se te ve por aquí todos los días. ¿Viniste a ver cómo está Sakura?\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "2737",
+      "original": "\"Not really. I just had something to do in the area. I'm on the way home.\"",
+      "traduccion": "\"La verdad, no. Solo tenía algo que hacer por la zona. Ya iba de camino a casa.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "2738",
+      "original": "\"Okay. You might as well come in if you have time.[lr]",
+      "traduccion": "\"Bueno. Puedes pasar si tienes tiempo.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "2739",
+      "original": "Since it's you, you're probably on foot. The Matou house is pretty far, so have a cup of tea before you go.\"[lr]",
+      "traduccion": "Seguro vienes a pie. La casa Matou queda bastante lejos, así que toma un té antes de irte.\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "2740",
+      "original": "\"Tea? [cacheimage storage=慎二制服02a(中)][wvl canskip=0 time=400][chgfg time=300 storage=慎二制服02a(中)]...Well, I might as well. I'm not free, just so you know, but I'll stick around for a bit.\"[wvs][clfg textoff=0 pos=all time=400 rule=シャッター左から]",
+      "traduccion": "\"¿Té? [cacheimage storage=慎二制服02a(中)][wvl canskip=0 time=400][chgfg time=300 storage=慎二制服02a(中)]...Bueno, ya que estoy aquí. Que conste que no ando desocupado, pero me quedaré un rato.\"[wvs][clfg textoff=0 pos=all time=400 rule=シャッター左から]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "2741",
+      "original": "\"Yeah, do that.[lr]",
+      "traduccion": "\"Sí, pasa.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "2742",
+      "original": "Sakura's out right now, but she'll probably show up after a while. You can wait for her here.\"[lr]",
+      "traduccion": "Sakura salió, pero seguro volverá dentro de un rato. Puedes esperar aquí.\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "2743",
+      "original": "\"I told you, this doesn't involve her.[lr]",
+      "traduccion": "\"Ya te dije que esto no tiene nada que ver con ella.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "2744",
+      "original": "Where's the living room, anyway? Your house is weirdly built and way too big.\"",
+      "traduccion": "Y bien, ¿dónde está la sala? Tu casa tiene una distribución rara y es demasiado grande.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "2745",
+      "original": "\"Huh? Is this your first time in here?\"[lr]",
+      "traduccion": "\"¿Eh? ¿Es la primera vez que entras?\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "2746",
+      "original": "\"I've never been here before, so yeah. I was never interested in your house, Emiya.\"[lr]",
+      "traduccion": "\"Si nunca he entrado, pues sí. Tu casa nunca me dio curiosidad, Emiya.\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "2747",
+      "original": "\"I bet. We always used to hang out at your house. I felt bad asking you to come over here.\"[lr]",
+      "traduccion": "\"Ya me lo imaginaba. Siempre nos juntábamos en tu casa. Me daba cosa pedirte que vinieras hasta aquí.\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "2748",
+      "original": "\"Obviously. Why would we have to come all the way out to these backwoods?[lr]",
+      "traduccion": "\"Obvio. ¿Para qué íbamos a venir tan lejos, hasta este rincón perdido?[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "2749",
+      "original": "My house is closer to school.\"",
+      "traduccion": "Mi casa queda más cerca de la escuela.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "2750",
+      "original": "As you can see, Shinji has never been inside my house before.[lr]",
+      "traduccion": "Como se puede ver, Shinji nunca había entrado a mi casa.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "2751",
+      "original": "He came over to pick up Sakura once, but only came as far as the front door.",
+      "traduccion": "Una vez vino a buscar a Sakura, pero solo llegó hasta la entrada."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "2752",
+      "original": "\"Okay, this is the living room.[lr]",
+      "traduccion": "\"Bien, esta es la sala.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "2753",
+      "original": "The hallway earlier turns right to the dojo, and turns left to the guesthouse. Sakura uses one of the rooms there.\"[lr]",
+      "traduccion": "En el pasillo por el que pasamos, a la derecha está el dojo y a la izquierda el pabellón de invitados. Sakura usa una de sus habitaciones.\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "2754",
+      "original": "\"Huh. It's pretty far away.\"[lr]",
+      "traduccion": "\"Ah. Queda bastante lejos.\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "2755",
+      "original": "\"That's what it took to get Fuji-nee's permission.[lr]",
+      "traduccion": "\"Así fue como conseguimos que Fuji-nee diera permiso.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "2756",
+      "original": "So, you feel like your little sister's in safer hands yet?\"",
+      "traduccion": "Y bien, ¿te quedas más tranquilo sabiendo que tu hermana está en buenas manos?\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "2757",
+      "original": "\"How many times do you have to make me say it, Emiya? I don't care about Sakura.\"[lr]",
+      "traduccion": "\"¿Cuántas veces te lo tengo que repetir, Emiya? Sakura me da igual.\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "2758",
+      "original": "That said, I notice Shinji stealing glances in the direction of the guesthouse.[lr]",
+      "traduccion": "Aun así, noto que Shinji mira de reojo hacia el pabellón de invitados.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "2759",
+      "original": "He probably is curious about Sakura's recent living situation.",
+      "traduccion": "Seguramente siente curiosidad por saber cómo está viviendo Sakura últimamente."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "2760",
+      "original": "\"Hey, do you want black or green tea?\"[lr]",
+      "traduccion": "\"Oye, ¿quieres té negro o verde?\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "2761",
+      "original": "I call to him from the kitchen.",
+      "traduccion": "Se lo pregunto desde la cocina."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "2762",
+      "original": "\"Huh!? You drink black tea now, Emiya?\"[lr]",
+      "traduccion": "\"¡¿Eh?! ¿Ahora tomas té negro, Emiya?\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "2763",
+      "original": "\"Is that a surprise? ...Well, the majority of the residents here prefer black tea, so I have to deal with it.[lr]",
+      "traduccion": "\"¿Te sorprende?... Bueno, casi todos los que vivimos aquí prefieren el té negro, así que me toca acostumbrarme.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "2764",
+      "original": "So which do you want?\"",
+      "traduccion": "¿Cuál quieres?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "2765",
+      "original": "\"Hmm, I'm not interested in either.[lr]",
+      "traduccion": "\"Mmm, no me interesa ninguno.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "2766",
+      "original": "Anyway, where's your room? Let's go there first.\"[lr]",
+      "traduccion": "En fin, ¿dónde está tu cuarto? Vamos primero allí.\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "2767",
+      "original": "Shinji's voice is lively for some reason.[lr]",
+      "traduccion": "Por alguna razón, Shinji suena más animado.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "2768",
+      "original": "...Hm. It's not like there's anything interesting in my room.",
+      "traduccion": "...Mmm. Tampoco es que haya nada interesante en mi cuarto."
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "2769",
+      "original": "\"It's right over there. Not as interesting as yours, though.\"[lr]",
+      "traduccion": "\"Está ahí mismo. No es tan interesante como el tuyo.\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "2770",
+      "original": "\"I'll be the judge of that.[lr]",
+      "traduccion": "\"Eso lo decidiré yo.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "2771",
+      "original": "Come on, hurry up and show me. I came all this way, so I should get a look at my friend's bedroom.\"[lr]",
+      "traduccion": "Vamos, date prisa y enséñamelo. Ya que vine hasta aquí, bien puedo ver el dormitorio de mi amigo.\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "2772",
+      "original": "\"Sure. Don't complain later, though.\"",
+      "traduccion": "\"Claro. Luego no te quejes.\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "2773",
+      "original": "\"Here?[lr]",
+      "traduccion": "\"¿Aquí?[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "2774",
+      "original": "Cool! The innermost room of the house.\"[lr]",
+      "traduccion": "¡Genial! La habitación más al fondo de la casa.\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "2775",
+      "original": "\"Yeah, I guess. It has the best placement.\"",
+      "traduccion": "\"Sí, supongo. Es la mejor ubicada.\""
+    }
+  ]
+}

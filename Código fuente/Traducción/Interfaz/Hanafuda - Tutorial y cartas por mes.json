@@ -1,0 +1,427 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 2691,
+      "columna": "string",
+      "id": "304020",
+      "original": "NP Details",
+      "traduccion": "Detalles del Noble Phantasm"
+    },
+    {
+      "linea": 2692,
+      "columna": "string",
+      "id": "304021",
+      "original": "View hands",
+      "traduccion": "Ver combinaciones"
+    },
+    {
+      "linea": 2693,
+      "columna": "string",
+      "id": "305001",
+      "original": "Kasu    Adds one point for each card",
+      "traduccion": "Kasu    Suma un punto por cada carta"
+    },
+    {
+      "linea": 2694,
+      "columna": "string",
+      "id": "305002",
+      "original": "Kasu card",
+      "traduccion": "Carta Kasu"
+    },
+    {
+      "linea": 2695,
+      "columna": "string",
+      "id": "305003",
+      "original": "Kasu card",
+      "traduccion": "Carta Kasu"
+    },
+    {
+      "linea": 2698,
+      "columna": "string",
+      "id": "305006",
+      "original": "Ko card",
+      "traduccion": "Carta Ko"
+    },
+    {
+      "linea": 2699,
+      "columna": "string",
+      "id": "305007",
+      "original": "Ko card",
+      "traduccion": "Carta Ko"
+    },
+    {
+      "linea": 2700,
+      "columna": "string",
+      "id": "305009",
+      "original": "Tane (1 pt)",
+      "traduccion": "Tane (1 pto.)"
+    },
+    {
+      "linea": 2701,
+      "columna": "string",
+      "id": "305010",
+      "original": "Tane card",
+      "traduccion": "Carta Tane"
+    },
+    {
+      "linea": 2702,
+      "columna": "string",
+      "id": "305011",
+      "original": "Tane card",
+      "traduccion": "Carta Tane"
+    },
+    {
+      "linea": 2703,
+      "columna": "string",
+      "id": "305012",
+      "original": "Tan (1 pt)",
+      "traduccion": "Tan (1 pto.)"
+    },
+    {
+      "linea": 2704,
+      "columna": "string",
+      "id": "305013",
+      "original": "Tan card",
+      "traduccion": "Carta Tan"
+    },
+    {
+      "linea": 2705,
+      "columna": "string",
+      "id": "305014",
+      "original": "Tan card",
+      "traduccion": "Carta Tan"
+    },
+    {
+      "linea": 2706,
+      "columna": "string",
+      "id": "305015",
+      "original": "Tutorial",
+      "traduccion": "Tutorial"
+    },
+    {
+      "linea": 2707,
+      "columna": "string",
+      "id": "305016",
+      "original": "Tiger&Shorts Travel Journal",
+      "traduccion": "Diario de viaje de Tiger&Shorts"
+    },
+    {
+      "linea": 2709,
+      "columna": "string",
+      "id": "305018",
+      "original": "'=2 pts",
+      "traduccion": "'=2 ptos."
+    },
+    {
+      "linea": 2711,
+      "columna": "string",
+      "id": "305028",
+      "original": "Ko card",
+      "traduccion": "Carta Ko"
+    },
+    {
+      "linea": 2712,
+      "columna": "string",
+      "id": "305029",
+      "original": "Tane card",
+      "traduccion": "Carta Tane"
+    },
+    {
+      "linea": 2714,
+      "columna": "string",
+      "id": "305032",
+      "original": "Ko card",
+      "traduccion": "Carta Ko"
+    },
+    {
+      "linea": 2715,
+      "columna": "string",
+      "id": "305033",
+      "original": "Tane card",
+      "traduccion": "Carta Tane"
+    },
+    {
+      "linea": 2716,
+      "columna": "string",
+      "id": "305034",
+      "original": "Lastly...",
+      "traduccion": "Por último..."
+    },
+    {
+      "linea": 2717,
+      "columna": "string",
+      "id": "305035",
+      "original": "Deck",
+      "traduccion": "Mazo"
+    },
+    {
+      "linea": 2718,
+      "columna": "string",
+      "id": "305036",
+      "original": "Field",
+      "traduccion": "Mesa"
+    },
+    {
+      "linea": 2719,
+      "columna": "string",
+      "id": "305037",
+      "original": "Cards in Hand",
+      "traduccion": "Cartas en mano"
+    },
+    {
+      "linea": 2720,
+      "columna": "string",
+      "id": "305043",
+      "original": "Round Over!",
+      "traduccion": "¡Fin de la ronda!"
+    },
+    {
+      "linea": 2721,
+      "columna": "string",
+      "id": "305045",
+      "original": "May",
+      "traduccion": "Mayo"
+    },
+    {
+      "linea": 2722,
+      "columna": "string",
+      "id": "305046",
+      "original": "November",
+      "traduccion": "Noviembre"
+    },
+    {
+      "linea": 2723,
+      "columna": "string",
+      "id": "305047",
+      "original": "Choosing a Dealer",
+      "traduccion": "Elección de quién reparte"
+    },
+    {
+      "linea": 2725,
+      "columna": "string",
+      "id": "305049",
+      "original": "Tan card",
+      "traduccion": "Carta Tan"
+    },
+    {
+      "linea": 2727,
+      "columna": "string",
+      "id": "305051",
+      "original": "Tan card",
+      "traduccion": "Carta Tan"
+    },
+    {
+      "linea": 2729,
+      "columna": "string",
+      "id": "305054",
+      "original": "Tane card",
+      "traduccion": "Carta Tane"
+    },
+    {
+      "linea": 2730,
+      "columna": "string",
+      "id": "305057",
+      "original": "Hands and Cards",
+      "traduccion": "Combinaciones y cartas"
+    },
+    {
+      "linea": 2731,
+      "columna": "string",
+      "id": "305058",
+      "original": "Right click",
+      "traduccion": "Clic derecho"
+    },
+    {
+      "linea": 2732,
+      "columna": "string",
+      "id": "305060",
+      "original": "1 more card",
+      "traduccion": "1 carta más"
+    },
+    {
+      "linea": 2733,
+      "columna": "string",
+      "id": "305061",
+      "original": "Hand Complete",
+      "traduccion": "Combinación completa"
+    },
+    {
+      "linea": 2734,
+      "columna": "string",
+      "id": "305062",
+      "original": "Field Cards",
+      "traduccion": "Cartas en la mesa"
+    },
+    {
+      "linea": 2735,
+      "columna": "string",
+      "id": "305063",
+      "original": "Cards in Hand",
+      "traduccion": "Cartas en mano"
+    },
+    {
+      "linea": 2736,
+      "columna": "string",
+      "id": "305064",
+      "original": "Deck",
+      "traduccion": "Mazo"
+    },
+    {
+      "linea": 2737,
+      "columna": "string",
+      "id": "306001",
+      "original": "January",
+      "traduccion": "Enero"
+    },
+    {
+      "linea": 2738,
+      "columna": "string",
+      "id": "306002",
+      "original": "Pine with Crane",
+      "traduccion": "Pino con grulla"
+    },
+    {
+      "linea": 2739,
+      "columna": "string",
+      "id": "306003",
+      "original": "February",
+      "traduccion": "Febrero"
+    },
+    {
+      "linea": 2740,
+      "columna": "string",
+      "id": "306004",
+      "original": "Plum with Warbler",
+      "traduccion": "Ciruelo con ruiseñor"
+    },
+    {
+      "linea": 2741,
+      "columna": "string",
+      "id": "306005",
+      "original": "March",
+      "traduccion": "Marzo"
+    },
+    {
+      "linea": 2742,
+      "columna": "string",
+      "id": "306006",
+      "original": "Cherry and Curtain",
+      "traduccion": "Cerezo y cortina"
+    },
+    {
+      "linea": 2743,
+      "columna": "string",
+      "id": "306007",
+      "original": "April",
+      "traduccion": "Abril"
+    },
+    {
+      "linea": 2744,
+      "columna": "string",
+      "id": "306008",
+      "original": "Wisteria with Cuckoo",
+      "traduccion": "Glicina con cuco"
+    },
+    {
+      "linea": 2745,
+      "columna": "string",
+      "id": "306009",
+      "original": "May",
+      "traduccion": "Mayo"
+    },
+    {
+      "linea": 2746,
+      "columna": "string",
+      "id": "306010",
+      "original": "Iris with Yatsuhashi",
+      "traduccion": "Iris con Yatsuhashi"
+    },
+    {
+      "linea": 2747,
+      "columna": "string",
+      "id": "306011",
+      "original": "June",
+      "traduccion": "Junio"
+    },
+    {
+      "linea": 2748,
+      "columna": "string",
+      "id": "306012",
+      "original": "Peony with Butterfly",
+      "traduccion": "Peonía con mariposa"
+    },
+    {
+      "linea": 2749,
+      "columna": "string",
+      "id": "306013",
+      "original": "July",
+      "traduccion": "Julio"
+    },
+    {
+      "linea": 2750,
+      "columna": "string",
+      "id": "306014",
+      "original": "Clover with Boar",
+      "traduccion": "Trébol con jabalí"
+    },
+    {
+      "linea": 2751,
+      "columna": "string",
+      "id": "306015",
+      "original": "August",
+      "traduccion": "Agosto"
+    },
+    {
+      "linea": 2752,
+      "columna": "string",
+      "id": "306016",
+      "original": "Grass with Moon/Goose",
+      "traduccion": "Hierba con luna o ganso"
+    },
+    {
+      "linea": 2753,
+      "columna": "string",
+      "id": "306017",
+      "original": "September",
+      "traduccion": "Septiembre"
+    },
+    {
+      "linea": 2754,
+      "columna": "string",
+      "id": "306018",
+      "original": "Chrysanthemum with Cup",
+      "traduccion": "Crisantemo con copa"
+    },
+    {
+      "linea": 2755,
+      "columna": "string",
+      "id": "306019",
+      "original": "October",
+      "traduccion": "Octubre"
+    },
+    {
+      "linea": 2756,
+      "columna": "string",
+      "id": "306020",
+      "original": "Maple with Deer",
+      "traduccion": "Arce con ciervo"
+    },
+    {
+      "linea": 2757,
+      "columna": "string",
+      "id": "306021",
+      "original": "November",
+      "traduccion": "Noviembre"
+    },
+    {
+      "linea": 2758,
+      "columna": "string",
+      "id": "306022",
+      "original": "Ono-no-Toufuu with Frog",
+      "traduccion": "Ono-no-Toufuu con rana"
+    }
+  ]
+}

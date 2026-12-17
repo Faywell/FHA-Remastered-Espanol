@@ -1,0 +1,462 @@
+{
+  "sha256_origen": "6fab44e50dd3cb14965fb9fbaa074392f5bd9310266576ab930767e0e0f24dd3",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4srpcang4drd31p2frat56b4kl.epk",
+  "entradas": [
+    {
+      "linea": 441,
+      "columna": "text",
+      "id": "36830",
+      "original": "\"So, what about this couple? Do they make for a lovely picture?\"",
+      "traduccion": "\"¿Y qué tal esta pareja? ¿Quedarían bien en un cuadro?\""
+    },
+    {
+      "linea": 442,
+      "columna": "text",
+      "id": "36831",
+      "original": "It's clear who she's referring to: [lr]",
+      "traduccion": "Está claro de quién habla: [lr]"
+    },
+    {
+      "linea": 443,
+      "columna": "text",
+      "id": "36832",
+      "original": "Ayako Mitsuzuri and Shirou Emiya.",
+      "traduccion": "Ayako Mitsuzuri y Shirou Emiya."
+    },
+    {
+      "linea": 444,
+      "columna": "text",
+      "id": "36833",
+      "original": "\"Maki, do you mean...\"",
+      "traduccion": "\"Maki, ¿te refieres a...?\""
+    },
+    {
+      "linea": 445,
+      "columna": "text",
+      "id": "36834",
+      "original": "\"Yeah, Emiya and Mitsuzuri, right? [cacheimage storage=蒔寺制服01d(中)][wvl][chgfg time=300 storage=蒔寺制服01d(中) textoff=0]I had no idea they were that close.\"",
+      "traduccion": "\"Sí, a Emiya y Mitsuzuri. [cacheimage storage=蒔寺制服01d(中)][wvl][chgfg time=300 storage=蒔寺制服01d(中) textoff=0]No tenía idea de que se llevaran tan bien.\""
+    },
+    {
+      "linea": 446,
+      "columna": "text",
+      "id": "36835",
+      "original": "Makidera looks genuinely pleased.[lr]",
+      "traduccion": "Makidera parece sinceramente complacida.[lr]"
+    },
+    {
+      "linea": 447,
+      "columna": "text",
+      "id": "36836",
+      "original": "However, [chgfg time=300 storage=由紀香制服01b(中) textoff=0]I don't share her enthusiasm. This smells like trouble.[chgfg time=300 storage=由紀香制服01a(中) textoff=0]",
+      "traduccion": "Sin embargo, [chgfg time=300 storage=由紀香制服01b(中) textoff=0]no comparto su entusiasmo. Esto huele a problemas.[chgfg time=300 storage=由紀香制服01a(中) textoff=0]"
+    },
+    {
+      "linea": 448,
+      "columna": "text",
+      "id": "36837",
+      "original": "\"...I'm not sure. Emiya used to be in the kyudo club, and I've heard that Lady Mitsuzuri tried hard to persuade him to stay. [cacheimage storage=蒔寺制服01c(中)][wvl][chgfg time=300 storage=蒔寺制服01c(中) textoff=0]She's even been trying to get him to come back, apparently.\"",
+      "traduccion": "\"...No lo sé. Emiya pertenecía al club de kyudo y oí que Lady Mitsuzuri se esforzó mucho por convencerlo de que se quedara. [cacheimage storage=蒔寺制服01c(中)][wvl][chgfg time=300 storage=蒔寺制服01c(中) textoff=0]Al parecer, hasta ha intentado que regrese.\""
+    },
+    {
+      "linea": 449,
+      "columna": "text",
+      "id": "36838",
+      "original": "\"Yeah, Emiya's good at archery, apparently. I even heard Ms. Fujimura say that he could compete on the national level.\"",
+      "traduccion": "\"Sí, por lo visto, Emiya es bueno con el arco. Hasta oí decir a la profesora Fujimura que podría competir a nivel nacional.\""
+    },
+    {
+      "linea": 450,
+      "columna": "text",
+      "id": "36839",
+      "original": "\"But when Ms. Fujimura was a student... What was it again? Wasn't there some legend about the Fuyuki Tiger?\"",
+      "traduccion": "\"Pero cuando la profesora Fujimura era estudiante... ¿Cómo era? ¿No había una leyenda sobre el Tigre de Fuyuki?\""
+    },
+    {
+      "linea": 451,
+      "columna": "text",
+      "id": "36840",
+      "original": "The rumored Tiger of Fuyuki is more like an urban legend than a claim to fame, at this point.[lr]",
+      "traduccion": "A estas alturas, el supuesto Tigre de Fuyuki es más una leyenda urbana que un motivo de fama.[lr]"
+    },
+    {
+      "linea": 452,
+      "columna": "text",
+      "id": "36841",
+      "original": "Back to the subject at hand...",
+      "traduccion": "Volvamos al asunto..."
+    },
+    {
+      "linea": 453,
+      "columna": "text",
+      "id": "36842",
+      "original": "\"Anyway, this goes to show that Emiya is still in touch with Lady Mitsuzuri even after leaving the kyudo club.\"",
+      "traduccion": "\"En todo caso, esto demuestra que Emiya sigue en contacto con Lady Mitsuzuri aun después de dejar el club de kyudo.\""
+    },
+    {
+      "linea": 454,
+      "columna": "text",
+      "id": "36843",
+      "original": "\"Shinji was the vice-captain at the time. I would've done the same thing in Mitsuzuri's shoes, especially if Emiya was that good.\"",
+      "traduccion": "\"Shinji era el subcapitán en ese entonces. Yo habría hecho lo mismo en el lugar de Mitsuzuri, sobre todo si Emiya era tan bueno.\""
+    },
+    {
+      "linea": 455,
+      "columna": "text",
+      "id": "36844",
+      "original": "\"Yeah...\"",
+      "traduccion": "\"Sí...\""
+    },
+    {
+      "linea": 456,
+      "columna": "text",
+      "id": "36845",
+      "original": "Makidera agrees, while Yukika looks sad.[lr]",
+      "traduccion": "Makidera está de acuerdo, mientras Yukika parece triste.[lr]"
+    },
+    {
+      "linea": 457,
+      "columna": "text",
+      "id": "36846",
+      "original": "If Emiya and Mitsuzuri are dating, then that would leave Lady Tohsaka out in the cold. That would be a tough pill to swallow for Yukika, who's fond of Lady Tohsaka.",
+      "traduccion": "Si Emiya y Mitsuzuri están saliendo, Lady Tohsaka quedaría de lado. Sería difícil de aceptar para Yukika, que le tiene tanto cariño."
+    },
+    {
+      "linea": 458,
+      "columna": "text",
+      "id": "36847",
+      "original": "\"What if Mitsuzuri made advances on him, instead of trying to get him to stay in the club?\"",
+      "traduccion": "\"¿Y si Mitsuzuri estaba coqueteando con él cuando trataba de que se quedara en el club?\""
+    },
+    {
+      "linea": 459,
+      "columna": "text",
+      "id": "36848",
+      "original": "\"That doesn't make sense, Maki. It would've happened before he and Tohsaka were together...\"",
+      "traduccion": "\"Eso no tiene sentido, Maki. Habría pasado antes de que estuviera con Tohsaka...\""
+    },
+    {
+      "linea": 460,
+      "columna": "text",
+      "id": "36849",
+      "original": "Yukika's right. If Lady Mitsuzuri started dating Emiya after he quit the kyudo club, [chgfg time=300 storage=蒔寺制服01e(中) textoff=0]there would have been signs of that sooner.[lr]",
+      "traduccion": "Yukika tiene razón. Si Lady Mitsuzuri empezó a salir con Emiya después de que él dejara el club, [chgfg time=300 storage=蒔寺制服01e(中) textoff=0]habríamos visto indicios mucho antes.[lr]"
+    },
+    {
+      "linea": 461,
+      "columna": "text",
+      "id": "36850",
+      "original": "Furthermore, it would mean that Lady Tohsaka poached Emiya from Mitsuzuri, which would have severely damaged the relationship between the two[line len=2]no, all three of them.",
+      "traduccion": "Además, eso significaría que Lady Tohsaka le quitó a Emiya a Mitsuzuri y habría dañado seriamente la relación entre las dos[line len=2]mejor dicho, entre los tres."
+    },
+    {
+      "linea": 462,
+      "columna": "text",
+      "id": "36851",
+      "original": "However, the evidence indicates otherwise.[lr]",
+      "traduccion": "Sin embargo, los indicios apuntan a otra cosa.[lr]"
+    },
+    {
+      "linea": 463,
+      "columna": "text",
+      "id": "36852",
+      "original": "I haven't heard anything about Mitsuzuri and Tohsaka's friendship worsening, and if it had, then Mitsuzuri's behavior would have changed back in the spring.[lr]",
+      "traduccion": "No he oído que la amistad entre Mitsuzuri y Tohsaka haya empeorado. Si hubiera sido así, Mitsuzuri habría cambiado de actitud ya en primavera.[lr]"
+    },
+    {
+      "linea": 464,
+      "columna": "text",
+      "id": "36853",
+      "original": "In conclusion, Lady Tohsaka started dating Emiya first. That much seems certain.",
+      "traduccion": "En conclusión, Lady Tohsaka salió primero con Emiya. Eso parece claro."
+    },
+    {
+      "linea": 465,
+      "columna": "text",
+      "id": "36854",
+      "original": "\"Ah... Right. [cacheimage storage=蒔寺制服01a(中)][wvl canskip=false time=400][chgfg time=300 storage=蒔寺制服01a(中) textoff=0]So what's going on, exactly?\"",
+      "traduccion": "\"Ah... Cierto. [cacheimage storage=蒔寺制服01a(中)][wvl canskip=false time=400][chgfg time=300 storage=蒔寺制服01a(中) textoff=0]Entonces, ¿qué está pasando exactamente?\""
+    },
+    {
+      "linea": 466,
+      "columna": "text",
+      "id": "36855",
+      "original": "\"A difficult question, but there must be a logic to it. Let me think.\"",
+      "traduccion": "\"Es una pregunta difícil, pero debe de haber una explicación lógica. Déjenme pensar.\""
+    },
+    {
+      "linea": 467,
+      "columna": "text",
+      "id": "36856",
+      "original": "I beckon my friends into position.[lr]",
+      "traduccion": "Les indico a mis amigas dónde colocarse.[lr]"
+    },
+    {
+      "linea": 468,
+      "columna": "text",
+      "id": "36857",
+      "original": "[rep fliplr=1 tops=,59,75 storages=蒔寺制服01e(遠),氷室制服01a(中),由紀香制服02c(中) time=600 flipudr=0 lefts=,563,43 poss=c,, bg=i学園廊下 indexes=1000,2000,3000 textoff=0]The three of us form an equilateral triangle.",
+      "traduccion": "[rep fliplr=1 tops=,59,75 storages=蒔寺制服01e(遠),氷室制服01a(中),由紀香制服02c(中) time=600 flipudr=0 lefts=,563,43 poss=c,, bg=i学園廊下 indexes=1000,2000,3000 textoff=0]Las tres formamos un triángulo equilátero."
+    },
+    {
+      "linea": 469,
+      "columna": "text",
+      "id": "36858",
+      "original": "\"What you doing, Kane?\"",
+      "traduccion": "\"¿Qué haces, Kane?\""
+    },
+    {
+      "linea": 470,
+      "columna": "text",
+      "id": "36859",
+      "original": "\"I'm spacing us out evenly as an example. How about this?\"",
+      "traduccion": "\"Las separo a la misma distancia para darles un ejemplo. ¿Qué tal así?\""
+    },
+    {
+      "linea": 472,
+      "columna": "text",
+      "id": "36861",
+      "original": "\"I don't get it. What are we doing?\"",
+      "traduccion": "\"No entiendo. ¿Qué estamos haciendo?\""
+    },
+    {
+      "linea": 473,
+      "columna": "text",
+      "id": "36862",
+      "original": "The other two seem confused.",
+      "traduccion": "Las otras dos parecen confundidas."
+    },
+    {
+      "linea": 474,
+      "columna": "text",
+      "id": "36863",
+      "original": "\"Then, I'll do this.\"",
+      "traduccion": "\"Entonces haré esto.\""
+    },
+    {
+      "linea": 476,
+      "columna": "text",
+      "id": "36865",
+      "original": "I step sideways and get behind Yukika.[lr]",
+      "traduccion": "Doy un paso al costado y me coloco detrás de Yukika.[lr]"
+    },
+    {
+      "linea": 477,
+      "columna": "text",
+      "id": "36866",
+      "original": "Then, I suddenly wrap my arms around her waist.",
+      "traduccion": "De pronto le rodeo la cintura con los brazos."
+    },
+    {
+      "linea": 478,
+      "columna": "text",
+      "id": "36867",
+      "original": "\"W-what are you doing, Kane!? [large]Eee[rf]k!\"",
+      "traduccion": "\"¡¿Q-qué estás haciendo, Kane?! [large]¡Iii[rf]ih!\""
+    },
+    {
+      "linea": 479,
+      "columna": "text",
+      "id": "36868",
+      "original": "\"So, Makino-G. Tell me how this makes you feel.\"",
+      "traduccion": "\"Entonces, Makino-G. Dime qué sientes al ver esto.\""
+    },
+    {
+      "linea": 480,
+      "columna": "text",
+      "id": "36869",
+      "original": "\"...I feel really frustrated.\"",
+      "traduccion": "\"...Me da mucha rabia.\""
+    },
+    {
+      "linea": 481,
+      "columna": "text",
+      "id": "36870",
+      "original": "[movefg opacity=255 left=84 top=77 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]Yukika [movefg opacity=255 left=92 top=86 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]squirms [movefg opacity=255 left=113 top=71 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]in [movefg opacity=255 left=103 top=91 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]my arms. [movefg opacity=255 left=115 top=71 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]In my mind [movefg opacity=255 left=88 top=91 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]I [movefg opacity=255 left=70 top=76 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]apologize to her[movefg opacity=255 left=109 top=71 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0].[lr]",
+      "traduccion": "[movefg opacity=255 left=84 top=77 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]Yukika [movefg opacity=255 left=92 top=86 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]se retuerce [movefg opacity=255 left=113 top=71 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]entre [movefg opacity=255 left=103 top=91 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]mis brazos. [movefg opacity=255 left=115 top=71 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]En mi mente [movefg opacity=255 left=88 top=91 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]le [movefg opacity=255 left=70 top=76 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]pido perdón[movefg opacity=255 left=109 top=71 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0].[lr]"
+    },
+    {
+      "linea": 482,
+      "columna": "text",
+      "id": "36871",
+      "original": "I want [movefg opacity=255 left=92 top=88 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]to continue with [movefg opacity=255 left=65 top=71 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]the explanation, [movefg opacity=255 left=71 top=90 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]but I can't [movefg opacity=255 left=116 top=91 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]without attracting [movefg opacity=255 left=81 top=71 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]unwanted [movefg opacity=255 left=54 top=100 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]attention[movefg opacity=255 left=106 top=71 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0].[lr]",
+      "traduccion": "Quiero [movefg opacity=255 left=92 top=88 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]seguir con [movefg opacity=255 left=65 top=71 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]la explicación, [movefg opacity=255 left=71 top=90 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]pero no puedo [movefg opacity=255 left=116 top=91 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]sin atraer [movefg opacity=255 left=81 top=71 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]atención [movefg opacity=255 left=54 top=100 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0]indeseada[movefg opacity=255 left=106 top=71 time=100 rule=クロスフェード accel=0 storage=由紀香制服01d(中) textoff=0].[lr]"
+    },
+    {
+      "linea": 483,
+      "columna": "text",
+      "id": "36872",
+      "original": "I let Yukika go.",
+      "traduccion": "Suelto a Yukika."
+    },
+    {
+      "linea": 484,
+      "columna": "text",
+      "id": "36873",
+      "original": "\"Exactly. Sorry for being weird, Yukika.\"",
+      "traduccion": "\"Exacto. Perdona por hacer algo tan raro, Yukika.\""
+    },
+    {
+      "linea": 485,
+      "columna": "text",
+      "id": "36874",
+      "original": "\"Y-you surprised me... [cacheimage storage=由紀香制服02c頬(中)][wvl][chgfg time=300 storage=由紀香制服02c頬(中) textoff=0]Suddenly [clfg time=200 storage=蒔寺制服01e(遠) textoff=0]hugging me like that.[cacheimage storage=蒔寺制服01c(中)][wvl][fg index=2000 time=300 pos=r storage=蒔寺制服01c(中) textoff=0]\"",
+      "traduccion": "\"M-me asustaste... [cacheimage storage=由紀香制服02c頬(中)][wvl][chgfg time=300 storage=由紀香制服02c頬(中) textoff=0]Así, de golpe, [clfg time=200 storage=蒔寺制服01e(遠) textoff=0]me abrazaste.[cacheimage storage=蒔寺制服01c(中)][wvl][fg index=2000 time=300 pos=r storage=蒔寺制服01c(中) textoff=0]\""
+    },
+    {
+      "linea": 486,
+      "columna": "text",
+      "id": "36875",
+      "original": "\"...I'm not sure I totally get what you're saying, Himuro.\"",
+      "traduccion": "\"...No sé si entiendo del todo qué quieres decir, Himuro.\""
+    },
+    {
+      "linea": 487,
+      "columna": "text",
+      "id": "36876",
+      "original": "\"Think of it as if you're Lady Mitsuzuri, Yukika is Emiya, and I'm Lady Tohsaka.\"",
+      "traduccion": "\"Imagina que tú eres Lady Mitsuzuri, Yukika es Emiya y yo soy Lady Tohsaka.\""
+    },
+    {
+      "linea": 488,
+      "columna": "text",
+      "id": "36877",
+      "original": "\"At first, they were in a roughly equilateral triangle[line len=2][cacheimage storage=氷室制服01a(近)][wvl][chgfg time=300 storage=氷室制服01a(近) textoff=0]no, there was a large gap between Emiya and Tohsaka, making it an isosceles triangle. There's no discord between them, at this point.\"",
+      "traduccion": "\"Al principio formaban un triángulo más o menos equilátero[line len=2][cacheimage storage=氷室制服01a(近)][wvl][chgfg time=300 storage=氷室制服01a(近) textoff=0]No, había un gran espacio entre Emiya y Tohsaka, así que era isósceles. En ese momento no hay discordia entre ellos.\""
+    },
+    {
+      "linea": 489,
+      "columna": "text",
+      "id": "36878",
+      "original": "I use my fingers to imitate the shape.[lr]",
+      "traduccion": "Imito la forma con los dedos.[lr]"
+    },
+    {
+      "linea": 490,
+      "columna": "text",
+      "id": "36879",
+      "original": "[rep fliplr=1 storages=由紀香制服02c(近),蒔寺制服01c(近) time=300 flipudr=0 poss=l,r bg=i学園廊下 indexes=1000,2000 textoff=0]Makidera and Yukika nod along.",
+      "traduccion": "[rep fliplr=1 storages=由紀香制服02c(近),蒔寺制服01c(近) time=300 flipudr=0 poss=l,r bg=i学園廊下 indexes=1000,2000 textoff=0]Makidera y Yukika asienten."
+    },
+    {
+      "linea": 491,
+      "columna": "text",
+      "id": "36880",
+      "original": "\"They're just friends at that point, nothing special.\"",
+      "traduccion": "\"En ese momento solo eran amigos. Nada especial.\""
+    },
+    {
+      "linea": 492,
+      "columna": "text",
+      "id": "36881",
+      "original": "\"But if she did what Kane did...\"",
+      "traduccion": "\"Pero si ella hizo lo que hizo Kane...\""
+    },
+    {
+      "linea": 493,
+      "columna": "text",
+      "id": "36882",
+      "original": "\"Now, imagine if Lady Mitsuzuri's two friends started dating.\"",
+      "traduccion": "\"Ahora imaginen que los dos amigos de Lady Mitsuzuri empiezan a salir.\""
+    },
+    {
+      "linea": 494,
+      "columna": "text",
+      "id": "36883",
+      "original": "\"Lady Mitsuzuri, in Makidera's position, would slowly become isolated. And naturally, she'd start to feel...\"[lr]",
+      "traduccion": "\"Lady Mitsuzuri, en la posición de Makidera, poco a poco quedaría aislada. Y, naturalmente, empezaría a sentir...\"[lr]"
+    },
+    {
+      "linea": 495,
+      "columna": "text",
+      "id": "36884",
+      "original": "Makidera finishes my sentence.",
+      "traduccion": "Makidera termina mi frase."
+    },
+    {
+      "linea": 496,
+      "columna": "text",
+      "id": "36885",
+      "original": "\"Mitsuzuri would feel frustrated. Whether she liked Emiya in that way or not, she'd feel like he was taken from her.\"",
+      "traduccion": "\"Mitsuzuri sentiría rabia. Le guste Emiya de esa forma o no, sentiría que se lo quitaron.\""
+    },
+    {
+      "linea": 497,
+      "columna": "text",
+      "id": "36886",
+      "original": "\"Not just frustrated, she may have begun to see Emiya as a potential love interest.\"",
+      "traduccion": "\"Y, además de esa rabia, quizá empezara a ver a Emiya como una posible pareja.\""
+    },
+    {
+      "linea": 498,
+      "columna": "text",
+      "id": "36887",
+      "original": "\"If so, she would become conscious of Shirou Emiya, and it would begin to color her interactions with him. Therefore...\"",
+      "traduccion": "\"Si fuera así, empezaría a fijarse en Shirou Emiya y eso teñiría su manera de tratarlo. Por lo tanto...\""
+    },
+    {
+      "linea": 499,
+      "columna": "text",
+      "id": "36888",
+      "original": "I pause to let that sink in.[lr]",
+      "traduccion": "Hago una pausa para que lo asimilen.[lr]"
+    },
+    {
+      "linea": 500,
+      "columna": "text",
+      "id": "36889",
+      "original": "Once I'm sure Makidera and Yukika are on the same page, I continue.",
+      "traduccion": "Cuando veo que Makidera y Yukika me siguen, continúo."
+    },
+    {
+      "linea": 501,
+      "columna": "text",
+      "id": "36890",
+      "original": "\"You could even say that Lady Tohsaka's relationship opened the door for Lady Mitsuzuri to date Emiya.\"",
+      "traduccion": "\"Hasta podría decirse que la relación de Lady Tohsaka abrió la puerta a que Lady Mitsuzuri saliera con Emiya.\""
+    },
+    {
+      "linea": 502,
+      "columna": "text",
+      "id": "36891",
+      "original": "\"That's perfect. The most persuasive theory you've ever come up with, Himuro! That's some ice-cold logic![lr]",
+      "traduccion": "\"Perfecto. ¡Es la teoría más convincente que has propuesto, Himuro! ¡Eso sí que es lógica fría![lr]"
+    },
+    {
+      "linea": 503,
+      "columna": "text",
+      "id": "36892",
+      "original": "[chgfg time=300 storage=蒔寺制服02c(近) textoff=0]Someone give this woman three cushions!\"",
+      "traduccion": "[chgfg time=300 storage=蒔寺制服02c(近) textoff=0]¡Que alguien le dé tres cojines a esta mujer!\""
+    },
+    {
+      "linea": 504,
+      "columna": "text",
+      "id": "36893",
+      "original": "Makidera erupts in good cheer after my explanation.[lr]",
+      "traduccion": "Makidera estalla de alegría después de mi explicación.[lr]"
+    },
+    {
+      "linea": 505,
+      "columna": "text",
+      "id": "36894",
+      "original": "She just implied that my theories so far have been too far-fetched...and it pains me that I can't deny it.[lr]",
+      "traduccion": "Acaba de insinuar que todas mis teorías anteriores eran demasiado rebuscadas... y me duele no poder negarlo.[lr]"
+    },
+    {
+      "linea": 506,
+      "columna": "text",
+      "id": "36895",
+      "original": "Yukika's reaction is night and day to Makidera's exultation at having solved a riddle.[lr]",
+      "traduccion": "La reacción de Yukika es todo lo contrario a la euforia de Makidera por haber resuelto un misterio.[lr]"
+    },
+    {
+      "linea": 507,
+      "columna": "text",
+      "id": "36896",
+      "original": "It hurts to see that she isn't smiling at all.",
+      "traduccion": "Me duele ver que no sonríe en absoluto."
+    }
+  ]
+}

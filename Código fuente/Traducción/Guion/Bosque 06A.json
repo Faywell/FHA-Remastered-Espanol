@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "6d487b3ca202ca13afd73a4d7c25ccd189ca409174165e539a9bbfe216ca74c5",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/46vh72l0dcdigg6cq8ne82m58p.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "18170",
+      "original": "I'll check out the lobby.[lr]",
+      "traduccion": "Voy a echar un vistazo al vestíbulo.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "18171",
+      "original": "Leys and Sella should be there right now.",
+      "traduccion": "Leys y Sella deberían estar allí ahora."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "18172",
+      "original": "\"Leysritt, have you finished organizing the wine cellar!?[lr]",
+      "traduccion": "\"¡¿Leysritt, ya terminaste de ordenar la bodega?![lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "18173",
+      "original": "It hasn't been used for a decade, so it's too late to fix anything that goes wrong. You can repair the walls here later, so hurry up and attend to the cellar!\"",
+      "traduccion": "Lleva una década sin usarse. Si algo falla, ya será tarde para arreglarlo. Puedes reparar estas paredes después. ¡Apúrate y atiende la bodega!\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "18174",
+      "original": "\"...This takes priority. Nobody uses the wine cellar. It won't bother Illya that it's run-down.\"",
+      "traduccion": "\"...Esto tiene prioridad. Nadie usa la bodega. A Illya no le molestará que esté descuidada.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "18175",
+      "original": "\"D-did the mistress say that herself!? She told you to ignore the cellar!?\"[lr]",
+      "traduccion": "\"¡¿L-la señora te dijo eso en persona?! ¡¿Te ordenó que ignoraras la bodega?!\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "18176",
+      "original": "\"...Not really. I'm cleaning places that people can actually see. I think Illya will be sad if she sees the walls falling apart.\"",
+      "traduccion": "\"...En realidad, no. Estoy limpiando los sitios que la gente puede ver. Creo que Illya se pondrá triste si ve las paredes desmoronándose.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "18177",
+      "original": "\"That much is obvious. She's unhappy staying in this decrepit old castle to begin with.\"",
+      "traduccion": "\"Eso es evidente. Para empezar, no le gusta quedarse en este castillo viejo y decrépito.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "18178",
+      "original": "\"Oh, why must our mistress live in this backwater forest? [cacheimage storage=セラ02e(遠)][wvl][chgfg textoff=0 time=300 storage=セラ02e(遠)]You have much to answer for, Shirou Emiya!\"",
+      "traduccion": "\"Ay, ¿por qué tiene que vivir nuestra señora en este bosque perdido? [cacheimage storage=セラ02e(遠)][wvl][chgfg textoff=0 time=300 storage=セラ02e(遠)]¡Tienes mucho de lo que responder, Shirou Emiya!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "18179",
+      "original": "\"Huh? Me?\"[lr]",
+      "traduccion": "\"¿Eh? ¿Yo?\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "18180",
+      "original": "She's suddenly pointing at me.[lr]",
+      "traduccion": "De repente me señala.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "18181",
+      "original": "...I guess Sella noticed me here all along.",
+      "traduccion": "...Supongo que Sella me vio desde el principio."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "18182",
+      "original": "\"Shirou? Oh, it's really him.[lr]",
+      "traduccion": "\"¿Shirou? Ah, de verdad es él.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "18183",
+      "original": "Hello, Shirou. [cacheimage storage=リズ02a(近)][wvl][chgfg textoff=0 time=300 storage=リズ02a(近)]Guten Tag.\"[lr]",
+      "traduccion": "Hola, Shirou. [cacheimage storage=リズ02a(近)][wvl][chgfg textoff=0 time=300 storage=リズ02a(近)]Guten Tag.\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "18184",
+      "original": "\"Hello, Leys. [wvl][shock vmax=20 time=800 count=3]Guten Tag.\"",
+      "traduccion": "\"Hola, Leys. [wvl][shock vmax=20 time=800 count=3]Guten Tag.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "18185",
+      "original": "We exchange a leisurely greeting.[lr]",
+      "traduccion": "Nos saludamos con calma.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "18186",
+      "original": "It's a secret greeting between me and Leys,[lr]",
+      "traduccion": "Es nuestro saludo secreto, de Leys y mío,[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "18187",
+      "original": "but Sella does not look pleased.",
+      "traduccion": "pero Sella no parece contenta."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "18188",
+      "original": "\"Her name is Leysritt to you, Master Emiya. I must ask that you observe propriety and not abbreviate her name.[lr]",
+      "traduccion": "\"Para ti se llama Leysritt, Master Emiya. Te ruego que guardes las formas y no abrevies su nombre.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "18189",
+      "original": "Our and our mistress's names are special. It is terribly unpleasant to hear a commoner such as you call us by nicknames.\"[lr]",
+      "traduccion": "Nuestros nombres y el de nuestra señora son especiales. Resulta sumamente desagradable que un plebeyo como tú nos llame por apodos.\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "18190",
+      "original": "\"Don't mind her, Shirou. Sella's sad she got left out. She's jealous that her name is too short to have a nickname.\"",
+      "traduccion": "\"No le hagas caso, Shirou. Sella está triste porque quedó fuera. Tiene envidia porque su nombre es demasiado corto para ponerle un apodo.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "18191",
+      "original": "\"Hush, Leysritt...[cacheimage storage=セラ02a(遠)][wvl canskip=0 time=300][chgfg textoff=0 time=200 storage=セラ02a(遠)] Master Emiya. Leysritt was making a joke. Do not take her at her word.\"",
+      "traduccion": "\"Cállate, Leysritt...[cacheimage storage=セラ02a(遠)][wvl canskip=0 time=300][chgfg textoff=0 time=200 storage=セラ02a(遠)] Master Emiya. Leysritt solo bromeaba. No te lo tomes al pie de la letra.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "18192",
+      "original": "\"Really? Then maybe I should call you Ms. Sella. That sounds cuter.\"",
+      "traduccion": "\"¿En serio? Entonces quizá debería llamarte señorita Sella. Suena más lindo.\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "18193",
+      "original": "\"Be silent, Master Emiya.[lr]",
+      "traduccion": "\"Guarda silencio, Master Emiya.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "18194",
+      "original": "We are not well-acquainted enough for you to call me anything!\"",
+      "traduccion": "¡No tenemos la suficiente confianza para que me llames de ninguna manera!\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "18195",
+      "original": "I made her mad.[lr]",
+      "traduccion": "La hice enojar.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "18196",
+      "original": "I'm actually more comfortable being a little more polite to her, though.",
+      "traduccion": "Aunque, la verdad, me resulta más cómodo ser un poco más cortés con ella."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "18197",
+      "original": "\"...Ahem. [cacheimage storage=セラ01a(遠)][wvl][chgfg textoff=0 time=300 storage=セラ01a(遠)]Do pardon any offense, Master Emiya. We have been too preoccupied to give you a proper welcome.[lr]",
+      "traduccion": "\"...Ejem. [cacheimage storage=セラ01a(遠)][wvl][chgfg textoff=0 time=300 storage=セラ01a(遠)]Perdona si te hemos ofendido, Master Emiya. Estábamos demasiado ocupadas para darte una bienvenida adecuada.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "18198",
+      "original": "...May I ask what business you have here today?[lr]",
+      "traduccion": "...¿Puedo preguntar qué asunto te trae hoy por aquí?[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "18199",
+      "original": "I don't believe you have any appointments with my mistress.\"",
+      "traduccion": "No recuerdo que tengas cita con mi señora.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "18200",
+      "original": "\"I don't have an appointment, but I just came here to see what's going on.\"",
+      "traduccion": "\"No tengo cita. Solo me pasé a ver cómo iban las cosas.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "18201",
+      "original": "\"...Oh. Shirou, you're like a policeman on patrol to make sure Illya's safe?\"[lr]",
+      "traduccion": "\"...Ah. Shirou, ¿eres como un policía que patrulla para asegurarse de que Illya esté a salvo?\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "18202",
+      "original": "\"Hm... You could say that, but you already have Berserker here.[lr]",
+      "traduccion": "\"Mmm... Algo así, aunque ya tienen a Berserker.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "18203",
+      "original": "I know she's way safer here than in the city. I'm more here to hang out than to patrol the area.\"",
+      "traduccion": "Sé que está mucho más segura aquí que en la ciudad. Vine a pasar el rato más que a patrullar.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "18204",
+      "original": "\"Hmph. See, Leysritt? This is all humans amount to. They care about no one but each other. We can hardly expect one to show genuine concern for our mistress.\"[lr]",
+      "traduccion": "\"Hum. ¿Ves, Leysritt? A eso se reducen los humanos. Solo se preocupan por los suyos. Difícilmente podríamos esperar que uno se preocupara de verdad por nuestra señora.\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "18205",
+      "original": "\"...I think Shirou's shy. You're too mean to humans, Sella.\"",
+      "traduccion": "\"...Creo que Shirou es tímido. Eres demasiado cruel con los humanos, Sella.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "18206",
+      "original": "\"That is my job. Our duty is to protect the mistress, is it not? I defend her pride, while you guard her from physical threats.\"",
+      "traduccion": "\"Ese es mi trabajo. Nuestro deber es proteger a la señora, ¿no? Yo defiendo su orgullo y tú la proteges de amenazas físicas.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "18207",
+      "original": "\"How can you expect me to let down my guard around humans, much less exchange courtesies with the son of Kiritsugu Emiya? I thought you despised that villain.\"",
+      "traduccion": "\"¿Cómo esperas que baje la guardia ante los humanos, y mucho menos que intercambie cortesías con el hijo de Kiritsugu Emiya? Creí que despreciabas a ese villano.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "18208",
+      "original": "\"...I do. I hate Kiritsugu. Sorry, Shirou, but Kiritsugu was horrible.\"",
+      "traduccion": "\"...Y lo desprecio. Odio a Kiritsugu. Perdona, Shirou, pero Kiritsugu era horrible.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "18209",
+      "original": "I don't pick up any hatred from her faltering words.[lr]",
+      "traduccion": "No percibo odio en sus palabras entrecortadas.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "18210",
+      "original": "Leys only dislikes Kiritsugu Emiya because he made Illya cry.[lr]",
+      "traduccion": "A Leys solo le cae mal Kiritsugu Emiya porque hizo llorar a Illya.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "18211",
+      "original": "...I can't defend him for that. It makes me upset, too.",
+      "traduccion": "...Eso no se lo puedo defender. A mí también me molesta."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "18212",
+      "original": "\"It's okay, Leys. You're right to hold it against my old man, and it makes sense that you'd blame his son, too.\"[lr]",
+      "traduccion": "\"Está bien, Leys. Tienes razón en guardarle rencor a mi viejo. Y entiendo que también culpes a su hijo.\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "18213",
+      "original": "\"...Hmph. Perhaps you aren't as graceless as you look. I'm glad you're aware of that, at least.\"",
+      "traduccion": "\"...Hum. Quizá no seas tan torpe como pareces. Me alegra que al menos seas consciente de eso.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "18214",
+      "original": "\"Yeah. I'm my father's son. I have to carry on his responsibilities.[lr]",
+      "traduccion": "\"Sí. Soy hijo de mi padre. Me corresponde asumir sus responsabilidades.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "18215",
+      "original": "So I'll accept your dislike for him, too.[lr]",
+      "traduccion": "Así que aceptaré la antipatía que le tienen.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "18216",
+      "original": "But if you feel that way about all humans who have nothing to do with this...\"",
+      "traduccion": "Pero si sienten eso por todos los humanos que no tienen nada que ver con esto...\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "18217",
+      "original": "\"...If I feel that way about humans, then what? You won't allow it?\"[lr]",
+      "traduccion": "\"...¿Y si es así? ¿No me lo vas a permitir?\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "18218",
+      "original": "\"No. I guess I'd ask you to reconsider your opinion. It isn't like you.\"",
+      "traduccion": "\"No. Supongo que te pediría que lo reconsideraras. No es propio de ti.\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "18219",
+      "original": "\"How insincere. How is it not like me?\"[lr]",
+      "traduccion": "\"Qué falsedad. ¿Cómo es que no es propio de mí?\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "18220",
+      "original": "\"It just isn't. It's like saying you hate all fruits because you don't like apples. It's so extreme.\"",
+      "traduccion": "\"Pues no lo es. Es como decir que odias todas las frutas porque no te gustan las manzanas. Es muy extremo.\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "18221",
+      "original": "\"...Extreme, [cacheimage storage=リズ01e(近)][wvl][chgfg textoff=0 opacity=0 time=500 storage=リズ01e(近)]you say?\"[lr]",
+      "traduccion": "\"...¿Extremo, [cacheimage storage=リズ01e(近)][wvl][chgfg textoff=0 opacity=0 time=500 storage=リズ01e(近)]dices?\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "18222",
+      "original": "\"Yeah, Sella. You're extreme.\"[lr]",
+      "traduccion": "\"Sí, Sella. Eres extrema.\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "18223",
+      "original": "We both nod.",
+      "traduccion": "Los dos asentimos."
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "18224",
+      "original": "\"...I see. It does go against my sense of aesthetics, I suppose.[lr]",
+      "traduccion": "\"...Ya veo. Supongo que va en contra de mi sentido de la estética.[lr]"
+    }
+  ]
+}

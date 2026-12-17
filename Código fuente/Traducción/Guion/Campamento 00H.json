@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "37418721d7541c293d59575d6be68325d2540453978837abd8fa62803fc45382",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2n9mnjcc2ivubn8att4mp8ed0u.epk",
+  "entradas": [
+    {
+      "linea": 476,
+      "columna": "text",
+      "id": "474",
+      "original": "\"Mm, good. That should do it.[lr]",
+      "traduccion": "\"Mmm, bien. Con eso basta.[lr]"
+    },
+    {
+      "linea": 477,
+      "columna": "text",
+      "id": "475",
+      "original": "Just two boxes left. Here's the car key, Emiyan.[lr]",
+      "traduccion": "Solo quedan dos cajas. Toma, Emiyan, la llave del auto.[lr]"
+    },
+    {
+      "linea": 478,
+      "columna": "text",
+      "id": "476",
+      "original": "Sorry, but I'm short on time. Evening service is about to start at Copenhagen.\"[lr]",
+      "traduccion": "Perdona, pero tengo poco tiempo. El turno de la tarde está por empezar en Copenhagen.\"[lr]"
+    },
+    {
+      "linea": 479,
+      "columna": "text",
+      "id": "477",
+      "original": "\"Oh, it is that time, now that you mention it.\"",
+      "traduccion": "\"Ah, es verdad. Ya es la hora.\""
+    },
+    {
+      "linea": 480,
+      "columna": "text",
+      "id": "478",
+      "original": "\"Yeah.[lr]",
+      "traduccion": "\"Sí.[lr]"
+    },
+    {
+      "linea": 481,
+      "columna": "text",
+      "id": "479",
+      "original": "The customers will leave if there's only one person minding the place. That would make things easier for me, [wvl canskip=0 time=400]but whatever.[lr]",
+      "traduccion": "Los clientes se van a ir si solo hay una persona atendiendo. Eso me ahorraría trabajo, [wvl canskip=0 time=400]pero en fin.[lr]"
+    },
+    {
+      "linea": 482,
+      "columna": "text",
+      "id": "480",
+      "original": "I need to have a talk with Rei[line len=2]I mean, the acting head monk, too.\"[lr]",
+      "traduccion": "También tengo que hablar con Rei[line len=2]digo, con el monje que está a cargo.\"[lr]"
+    },
+    {
+      "linea": 483,
+      "columna": "text",
+      "id": "481",
+      "original": "She must mean Reikan.[lr]",
+      "traduccion": "Se refiere a Reikan.[lr]"
+    },
+    {
+      "linea": 484,
+      "columna": "text",
+      "id": "482",
+      "original": "Apparently, they know each other.",
+      "traduccion": "Por lo visto, se conocen."
+    },
+    {
+      "linea": 485,
+      "columna": "text",
+      "id": "483",
+      "original": "\"So this key is for the minivan?\"[lr]",
+      "traduccion": "\"¿Entonces esta es la llave de la camioneta?\"[lr]"
+    },
+    {
+      "linea": 486,
+      "columna": "text",
+      "id": "484",
+      "original": "\"Yeah. It's parked downstairs.[lr]",
+      "traduccion": "\"Sí. Está estacionada abajo.[lr]"
+    },
+    {
+      "linea": 487,
+      "columna": "text",
+      "id": "485",
+      "original": "Bring up the heavy things yourself. It's vegetables and rice and stuff.[lr]",
+      "traduccion": "Sube tú las cosas pesadas. Hay verduras, arroz y cosas así.[lr]"
+    },
+    {
+      "linea": 488,
+      "columna": "text",
+      "id": "486",
+      "original": "There's two boxes, so it'll take two trips. [cacheimage storage=ネコ01a(中)][wvl][chgfg time=300 storage=ネコ01a(中) textoff=0]Should I send the bill to the kyudo club?\"[lr]",
+      "traduccion": "Son dos cajas, así que te tocará hacer dos viajes. [cacheimage storage=ネコ01a(中)][wvl][chgfg time=300 storage=ネコ01a(中) textoff=0]¿Le mando la cuenta al club de kyudo?\"[lr]"
+    },
+    {
+      "linea": 489,
+      "columna": "text",
+      "id": "487",
+      "original": "\"Oh, I'll come settle it next time.\"[lr]",
+      "traduccion": "\"Ah, la próxima vez que vaya te pago.\"[lr]"
+    },
+    {
+      "linea": 490,
+      "columna": "text",
+      "id": "488",
+      "original": "\"Roger that!\"",
+      "traduccion": "\"¡Entendido!\""
+    },
+    {
+      "linea": 491,
+      "columna": "text",
+      "id": "489",
+      "original": "\"Neko!\"[lr]",
+      "traduccion": "\"¡Neko!\"[lr]"
+    },
+    {
+      "linea": 492,
+      "columna": "text",
+      "id": "490",
+      "original": "Despite being on the way up with the heavy load, I spot Neko gently walking as I reach the top of the stairs.[lr]",
+      "traduccion": "Voy subiendo con la carga a cuestas y, al llegar arriba, veo a Neko alejarse con paso tranquilo.[lr]"
+    },
+    {
+      "linea": 493,
+      "columna": "text",
+      "id": "491",
+      "original": "\"Thank you so much! We really appreciate it.\"[lr]",
+      "traduccion": "\"¡Muchas gracias! De verdad nos salvaste.\"[lr]"
+    },
+    {
+      "linea": 494,
+      "columna": "text",
+      "id": "492",
+      "original": "She gives me a casual \"fuggedaboutit\" without turning around. Yeah, she's pretty cool.",
+      "traduccion": "Sin darse vuelta, me suelta un «no es nada» como si tal cosa. Sí que es genial."
+    },
+    {
+      "linea": 495,
+      "columna": "text",
+      "id": "493",
+      "original": "The autumn sun sets quickly, plunging Ryudou Temple into darkness, without any nearby streetlights to offset the murk.",
+      "traduccion": "El sol de otoño se pone rápido. Sin farolas cerca que disipen la penumbra, el templo Ryudou queda sumido en la oscuridad."
+    },
+    {
+      "linea": 496,
+      "columna": "text",
+      "id": "494",
+      "original": "[se storage=se540.wav]Enticing aromas begin to waft out of the cookhouse.[lr]",
+      "traduccion": "[se storage=se540.wav]De la cocina empiezan a salir aromas deliciosos.[lr]"
+    },
+    {
+      "linea": 497,
+      "columna": "text",
+      "id": "495",
+      "original": "I hear a slight creaking of the floorboards, and then Saber appears.[sestop time=2000 nowait=1 storage=se540.wav]",
+      "traduccion": "Las tablas del piso crujen levemente y enseguida aparece Saber.[sestop time=2000 nowait=1 storage=se540.wav]"
+    },
+    {
+      "linea": 499,
+      "columna": "text",
+      "id": "497",
+      "original": "\"Yeah, we're almost done. Should be another ten minutes.\"[lr]",
+      "traduccion": "\"Sí, ya casi terminamos. En unos diez minutos estará listo.\"[lr]"
+    },
+    {
+      "linea": 500,
+      "columna": "text",
+      "id": "498",
+      "original": "\"I haven't even said anything yet.[lr]",
+      "traduccion": "\"Todavía no he dicho nada.[lr]"
+    },
+    {
+      "linea": 501,
+      "columna": "text",
+      "id": "499",
+      "original": "...[wait canskip=0 time=400]...[wait canskip=0 time=400][chgfg time=400 storage=セイバー私服04c頬(遠)][wait canskip=0 time=400][chgfg textoff=0 time=400 storage=セイバー私服05c(遠)][move time=180 path=(-30,153,255)(20,138,255)(40,155,255)(62,138,255)(75,155,255)(101,142,255)(120,155,255)(145,138,255) storage=セイバー私服05c(遠) accel=0 spline=1 textoff=0][say storage=camp_00_sav_0201 name=セイバー]But I will concede that these scents do whet my appetite.\"[wm canskip=0]",
+      "traduccion": "...[wait canskip=0 time=400]...[wait canskip=0 time=400][chgfg time=400 storage=セイバー私服04c頬(遠)][wait canskip=0 time=400][chgfg textoff=0 time=400 storage=セイバー私服05c(遠)][move time=180 path=(-30,153,255)(20,138,255)(40,155,255)(62,138,255)(75,155,255)(101,142,255)(120,155,255)(145,138,255) storage=セイバー私服05c(遠) accel=0 spline=1 textoff=0][say storage=camp_00_sav_0201 name=セイバー]Aunque debo admitir que estos aromas me abren el apetito.\"[wm canskip=0]"
+    },
+    {
+      "linea": 502,
+      "columna": "text",
+      "id": "500",
+      "original": "\"Haha, sorry.[lr]",
+      "traduccion": "\"Ja, ja, perdona.[lr]"
+    },
+    {
+      "linea": 503,
+      "columna": "text",
+      "id": "501",
+      "original": "I'm getting hungry, too. I was getting worried I wouldn't be able to make enough.\"[lr]",
+      "traduccion": "A mí también me está dando hambre. Me preocupaba que la comida no alcanzara para todos.\"[lr]"
+    },
+    {
+      "linea": 504,
+      "columna": "text",
+      "id": "502",
+      "original": "\"...Thank you for taking the time to cook for us.[lr]",
+      "traduccion": "\"...Gracias por tomarte el tiempo de cocinar para nosotros.[lr]"
+    },
+    {
+      "linea": 505,
+      "columna": "text",
+      "id": "503",
+      "original": "Everyone else is taking turns in the bath, and they should be done shortly.\"",
+      "traduccion": "Los demás se están turnando para bañarse. Pronto terminarán.\""
+    },
+    {
+      "linea": 506,
+      "columna": "text",
+      "id": "504",
+      "original": "\"Okay, good. I think I'll finish in time.\"[lr]",
+      "traduccion": "\"Qué bien. Creo que acabaré a tiempo.\"[lr]"
+    },
+    {
+      "linea": 507,
+      "columna": "text",
+      "id": "505",
+      "original": "\"Anyway...[lr]",
+      "traduccion": "\"En fin...[lr]"
+    },
+    {
+      "linea": 508,
+      "columna": "text",
+      "id": "506",
+      "original": "Thanks to you too, Saber. It must've been hard.\"[lr]",
+      "traduccion": "Gracias a ti también, Saber. Debió de ser difícil.\"[lr]"
+    },
+    {
+      "linea": 509,
+      "columna": "text",
+      "id": "507",
+      "original": "Saber answers with a mild shake of her head.",
+      "traduccion": "Saber responde con un leve movimiento de cabeza."
+    },
+    {
+      "linea": 510,
+      "columna": "text",
+      "id": "508",
+      "original": "\"My part wasn't hard at all, compared to the others'.[lr]",
+      "traduccion": "\"Lo mío fue fácil en comparación con lo de los demás.[lr]"
+    },
+    {
+      "linea": 511,
+      "columna": "text",
+      "id": "509",
+      "original": "I'd like to help you here if it isn't too much trouble.\"[lr]",
+      "traduccion": "Me gustaría ayudarte aquí, si no te molesta.\"[lr]"
+    },
+    {
+      "linea": 512,
+      "columna": "text",
+      "id": "510",
+      "original": "\"Thanks. In that case...\"[lr]",
+      "traduccion": "\"Gracias. En ese caso...\"[lr]"
+    },
+    {
+      "linea": 513,
+      "columna": "text",
+      "id": "511",
+      "original": "Actually, there isn't much left to do.[lr]",
+      "traduccion": "La verdad es que queda poco por hacer.[lr]"
+    },
+    {
+      "linea": 514,
+      "columna": "text",
+      "id": "512",
+      "original": "About the only thing I'd like her to do is to spare some time to chat with me.",
+      "traduccion": "Lo único que quisiera pedirle es que se quede a conversar un rato conmigo."
+    },
+    {
+      "linea": 515,
+      "columna": "text",
+      "id": "513",
+      "original": "\"...Okay, can I ask you to help with the plating?[lr]",
+      "traduccion": "\"...Bueno, ¿me ayudas a servir?[lr]"
+    },
+    {
+      "linea": 516,
+      "columna": "text",
+      "id": "514",
+      "original": "There's a big bowl with salad on the middle shelf of the fridge. Go ahead and portion it out.\"[lr]",
+      "traduccion": "En el estante del medio del refrigerador hay un tazón grande de ensalada. Repártela en porciones.\"[lr]"
+    },
+    {
+      "linea": 517,
+      "columna": "text",
+      "id": "515",
+      "original": "\"Understood. Should I use one plate per person?\"[lr]",
+      "traduccion": "\"Entendido. ¿Uso un plato por persona?\"[lr]"
+    },
+    {
+      "linea": 518,
+      "columna": "text",
+      "id": "516",
+      "original": "\"About ten is fine. There should be some wooden plates in that shelf.[lr]",
+      "traduccion": "\"Con unos diez basta. En ese estante debería haber platos de madera.[lr]"
+    },
+    {
+      "linea": 519,
+      "columna": "text",
+      "id": "517",
+      "original": "We're going to do this family-style, so people can just grab whatever they want.\"",
+      "traduccion": "Vamos a poner todo en la mesa para que cada quien se sirva lo que quiera.\""
+    },
+    {
+      "linea": 520,
+      "columna": "text",
+      "id": "518",
+      "original": "\"I see. That sounds familiar enough.\"[lr]",
+      "traduccion": "\"Ya veo. Eso me resulta familiar.\"[lr]"
+    },
+    {
+      "linea": 521,
+      "columna": "text",
+      "id": "519",
+      "original": "We don't have any tongs, so Saber uses the serving chopsticks to efficiently portion out the salad. She wields them expertly.",
+      "traduccion": "No tenemos pinzas, así que Saber reparte la ensalada con los palillos de servir. Los maneja con gran destreza."
+    },
+    {
+      "linea": 522,
+      "columna": "text",
+      "id": "520",
+      "original": "I find myself staring at her side profile.[lr]",
+      "traduccion": "Me descubro mirándola de perfil.[lr]"
+    },
+    {
+      "linea": 523,
+      "columna": "text",
+      "id": "521",
+      "original": "Maybe it's because this is a festive night, and not something we get to do often.[lr]",
+      "traduccion": "Tal vez sea porque esta noche estamos de fiesta y no solemos tener ocasiones así.[lr]"
+    },
+    {
+      "linea": 524,
+      "columna": "text",
+      "id": "522",
+      "original": "My heart's pounding and I can't stop it, just like the night we first met.[lr]",
+      "traduccion": "El corazón me late con fuerza y no puedo evitarlo, igual que la noche en que nos conocimos.[lr]"
+    },
+    {
+      "linea": 526,
+      "columna": "text",
+      "id": "524",
+      "original": "\"Huh...? [wvl canskip=0 time=200]Oh, [wvl canskip=0 time=400][shock vmax=25 time=300 count=3][se storage=se269.wav]crap.\"[lr]",
+      "traduccion": "\"¿Eh...? [wvl canskip=0 time=200]Ah, [wvl canskip=0 time=400][shock vmax=25 time=300 count=3][se storage=se269.wav]rayos.\"[lr]"
+    },
+    {
+      "linea": 527,
+      "columna": "text",
+      "id": "525",
+      "original": "I panic a little and return my attention to my cooking.",
+      "traduccion": "Me sobresalto un poco y vuelvo a concentrarme en la comida."
+    },
+    {
+      "linea": 528,
+      "columna": "text",
+      "id": "526",
+      "original": "\"There's something I feel I must tell you.\"[lr]",
+      "traduccion": "\"Hay algo que siento que debo decirte.\"[lr]"
+    }
+  ]
+}

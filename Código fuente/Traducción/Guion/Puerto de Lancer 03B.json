@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "8a1c1d0ab1e030a99132db5158236566d51cbe1c24d746891cb78b77fc8045f1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/43k475vnj8t61ns7qem0ka8u3q.epk",
+  "entradas": [
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "21786",
+      "original": "Those feelings and the battlefield are separate.[lr]",
+      "traduccion": "Esos sentimientos quedan fuera del campo de batalla.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "21787",
+      "original": "But, on the other hand...[lr]",
+      "traduccion": "Pero, por otra parte...[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "21788",
+      "original": "That means if Lancer were facing an opponent that was family or a loved one, he would still kill them without prejudice.",
+      "traduccion": "Eso significa que, si Lancer se enfrentara a un familiar o a alguien querido, lo mataría con la misma imparcialidad."
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "921728",
+      "original": "\"Don't try to copy Assassin, you're no good at it. And even if you try to steal some, I haven't gotten a single fish yet.\"[r]",
+      "traduccion": "\"No intentes imitar a Assassin. No se te da bien. Y aunque quisieras robarme algo, ni siquiera he pescado uno\".[r]"
+    }
+  ]
+}

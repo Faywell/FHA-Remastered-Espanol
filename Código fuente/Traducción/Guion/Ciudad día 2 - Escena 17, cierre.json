@@ -1,0 +1,294 @@
+{
+  "sha256_origen": "37ec4609cf9c20f356d0c577d947367dcdd7fa742b2dc65eb49d9fd875cedd0a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6o847t26icespmqajj6dbrb7vb.epk",
+  "entradas": [
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "14448",
+      "original": "\"There's no problem opening it from the outside, but it's hard to open it from the inside.[lr]",
+      "traduccion": "\"Desde fuera se abre sin problema, pero desde dentro cuesta abrirlo.[lr]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "14449",
+      "original": "It's the rules.\"",
+      "traduccion": "Así son las reglas.\""
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "14450",
+      "original": "\"Rules? Rules of the treasure box?\"[lr]",
+      "traduccion": "\"¿Reglas? ¿Las reglas del cofre?\"[lr]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "14451",
+      "original": "\"Of course. It's a treasure box, so it wouldn't be good if things came out on their own.[lr]",
+      "traduccion": "\"Claro. Es un cofre del tesoro. No conviene que las cosas se salgan por su cuenta.[lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "14452",
+      "original": "This is the treasure box that my grandmaster, Zelretch, cherished. It goes without saying that the condition of the inside is perfect, right?\"",
+      "traduccion": "Este es el cofre que tanto apreciaba mi gran maestro, Zelretch. Ni hace falta decirte que por dentro está en perfecto estado, ¿verdad?\""
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "14453",
+      "original": "\"Zelretch... So, the same kind as your Jeweled Sword?\"[lr]",
+      "traduccion": "\"Zelretch... Entonces, ¿es del mismo tipo que tu Jeweled Sword?\"[lr]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "14454",
+      "original": "\"Yeah. It's a magic box made by the 2nd True Magic.[lr]",
+      "traduccion": "\"Sí. Es un cofre mágico hecho con la 2nd True Magic.[lr]"
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "14455",
+      "original": "The volume of the box is the same, and instead of increasing the space inside, it can store things by increasing or decreasing the volume of things. It might be the effect of that randomness, but the internal time is different from the outside world.[lr]",
+      "traduccion": "El volumen del cofre no cambia. En lugar de ampliar el espacio interior, guarda cosas aumentando o reduciendo el volumen de lo que entra. Quizá sea un efecto secundario de esa irregularidad, pero por dentro el tiempo pasa de otro modo.[lr]"
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "14456",
+      "original": "One hour inside the box equals a day in the outside world. It's a weird comparison, but it's like cryosleep.\"",
+      "traduccion": "Una hora dentro del cofre equivale a un día fuera. Es una comparación rara, pero se parece a la criogenia.\""
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "14457",
+      "original": "\"O-[wvl][shock vmax=20 time=400 count=-4]One hour is one day...!?[lr]",
+      "traduccion": "\"¡¿U-[wvl][shock vmax=20 time=400 count=-4]Una hora equivale a un día...?![lr]"
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "14458",
+      "original": "So, if[line len=3]\"[lr]",
+      "traduccion": "Entonces, si[line len=3]\"[lr]"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "14459",
+      "original": "If we're in here for three hours, then it'll already be Sunday.",
+      "traduccion": "Si nos quedamos aquí tres horas, ya será domingo."
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "14460",
+      "original": "\"That's right. If you don't want to become like Rip Van Winkle, all we can do is get out right away.\"[lr]",
+      "traduccion": "\"Exacto. Si no quieres acabar como Rip Van Winkle, lo único que nos queda es salir cuanto antes.\"[lr]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "14461",
+      "original": "Tohsaka sighs.[lr]",
+      "traduccion": "Tohsaka suspira.[lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "14462",
+      "original": "It's only natural since she finally was able to get out, but she ended up right back to where she started because of my clumsiness.",
+      "traduccion": "Es comprensible. Por fin había logrado salir y, por mi torpeza, acabó justo donde estaba."
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "14463",
+      "original": "\"...I get that it's difficult to get out.[lr]",
+      "traduccion": "\"...Entiendo que cuesta salir.[lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "14464",
+      "original": "But, there's no security effect from the inside out, right? The box will break, but if we use offensive magecraft, then it might surprisingly[line len=3]\"",
+      "traduccion": "Pero desde dentro no habrá una defensa hacia fuera, ¿verdad? Puede que se rompa el cofre, pero si usamos hechicería ofensiva, a lo mejor[line len=3]\""
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "14465",
+      "original": "\"Look, Emiya.[lr]",
+      "traduccion": "\"Mira, Emiya.[lr]"
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "14466",
+      "original": "For example, if we were locked inside a safe, what do you think would happen if we tried to set dynamite from the inside to try to escape?\"[lr]",
+      "traduccion": "Por ejemplo, si estuviéramos encerrados en una caja fuerte, ¿qué crees que pasaría si hiciéramos explotar dinamita desde dentro para escapar?\"[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "14467",
+      "original": "\"Oh.\"[lr]",
+      "traduccion": "\"Ah.\"[lr]"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "14468",
+      "original": "It goes without saying that we'll die from the explosion before the box even breaks.",
+      "traduccion": "No hace falta decir que la explosión nos mataría antes siquiera de romper el cofre."
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "14469",
+      "original": "\"First of all, it's impossible to blow off the lid with my level of magecraft.[lr]",
+      "traduccion": "\"Para empezar, con mi nivel de hechicería es imposible volar la tapa.[lr]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "14470",
+      "original": "Although it would be different if we had my grandmaster's Jeweled Sword.\"[lr]",
+      "traduccion": "Otra cosa sería si tuviéramos la Jeweled Sword de mi gran maestro.\"[lr]"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "14471",
+      "original": "\"...Oh, okay. I see, that's why you've got those glasses.\"",
+      "traduccion": "\"...Ah, bueno. Ya entiendo por qué llevas esos anteojos.\""
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "14472",
+      "original": "\"What?\"[lr]",
+      "traduccion": "\"¿Qué?\"[lr]"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "14473",
+      "original": "\"They're a magecraft item, right?\"[lr]",
+      "traduccion": "\"Son un objeto de hechicería, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "14474",
+      "original": "\"No, they're just fake glasses.\"[lr]",
+      "traduccion": "\"No, son anteojos sin graduación.\"[lr]"
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "14475",
+      "original": "\"Huh? Then why did you[line len=2]\"",
+      "traduccion": "\"¿Eh? Entonces, ¿por qué[line len=2]?\""
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "14476",
+      "original": "\"Why? That makes me not want to explain.\"[lr]",
+      "traduccion": "\"¿Que por qué? Así ya no quiero explicártelo.\"[lr]"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "14477",
+      "original": "\"...It's not a key to escaping?\"[lr]",
+      "traduccion": "\"...¿No son la clave para escapar?\"[lr]"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "14478",
+      "original": "\"Of course not. If I had something like that, I would've gotten out on my own.\"[lr]",
+      "traduccion": "\"Claro que no. Si tuviera algo así, ya habría salido sola.\"[lr]"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "14479",
+      "original": "It's a hopeless situation, but she's rather calm and composed.",
+      "traduccion": "Estamos en una situación desesperada, pero ella parece bastante tranquila."
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "14480",
+      "original": "\"...So then...[lr]",
+      "traduccion": "\"...Entonces...[lr]"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "14481",
+      "original": "This is seriously[line len=2]\"[lr]",
+      "traduccion": "De verdad estamos[line len=2]\"[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "14482",
+      "original": "\"Yes.[lr]",
+      "traduccion": "\"Sí.[lr]"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "14483",
+      "original": "I don't want to say it, but we're seriously trapped.[lr]",
+      "traduccion": "No quiero decirlo, pero de verdad estamos atrapados.[lr]"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "14484",
+      "original": "It's not my fault, but sorry for getting you involved in this, Emiya.\"",
+      "traduccion": "No es culpa mía, pero lamento haberte metido en esto, Emiya.\""
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "14485",
+      "original": "Her apologizing voice is a bit feeble.[lr]",
+      "traduccion": "Su voz suena un poco débil al disculparse.[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "14486",
+      "original": "She groans at the crisis that has appeared out of nowhere.[lr]",
+      "traduccion": "Suelta un gemido ante la crisis que nos cayó encima de la nada.[lr]"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "14487",
+      "original": "We're in a confined, yet wide locked room.[lr]",
+      "traduccion": "Estamos en un recinto cerrado que resulta amplio y asfixiante a la vez.[lr]"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "14488",
+      "original": "Tohsaka and I are both greatly troubled, wondering what we should do.",
+      "traduccion": "Tohsaka y yo le damos vueltas, preocupadísimos, sin saber qué hacer."
+    }
+  ]
+}

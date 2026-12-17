@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "f918335b76ebc437a86523f06d2e3ea8d090222ae0d6497ce0ef97c4a2430752",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6m4v71sn3ank620lr3m5qkro58.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "3794",
+      "original": "I'll go talk to Sakura about lunch.[lr]",
+      "traduccion": "Voy a hablar con Sakura sobre el almuerzo.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "3795",
+      "original": "We have a big family to feed. It's a lot easier when we both work at it together.",
+      "traduccion": "Tenemos una familia numerosa que alimentar. Es más fácil cuando los dos nos ponemos a ello."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "3796",
+      "original": "Sakura normally lives at the Matou residence, but she stays at my house on weekends and long holidays.[lr]",
+      "traduccion": "Normalmente Sakura vive en la casa Matou, pero los fines de semana y durante los descansos largos se queda en mi casa.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "3797",
+      "original": "Rider and Saber prefer the Japanese-style rooms in the main building, while Sakura and Tohsaka prefer the Western-style rooms in the guesthouse.[lr]",
+      "traduccion": "Rider y Saber prefieren los cuartos de estilo japonés del edificio principal, mientras que Sakura y Tohsaka prefieren los de estilo occidental del pabellón de invitados.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "3798",
+      "original": "On top of that, Fuji-nee and Illya show up sometimes for meals, so the population of the Emiya household has exploded.",
+      "traduccion": "Además, Fuji-nee e Illya aparecen a veces a comer, así que la población de la casa Emiya se ha disparado."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "3799",
+      "original": "\"Sakura, you there?\"[lr]",
+      "traduccion": "\"Sakura, ¿estás ahí?\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "3800",
+      "original": "\"Huh? Ah, Senpai!?[lr]",
+      "traduccion": "\"¿Eh? ¡¿Ah, Senpai?![lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "3801",
+      "original": "Hold on, no, fine, yes!\"",
+      "traduccion": "¡Espera, no, está bien, sí!\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "3802",
+      "original": "[se storage=se422.wav]...I have no idea if it's okay to go in or not.[lr]",
+      "traduccion": "[se storage=se422.wav]...No tengo la menor idea de si puedo pasar.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "3803",
+      "original": "I think the \"fine\" gave me permission[se storage=se288.wav] to enter, or maybe she was telling me she's fine for now and I should come back later[se storage=se406.wav]...[se storage=se217.wav][lr]",
+      "traduccion": "Creo que con \"está bien\" me dio permiso[se storage=se288.wav] para pasar, aunque quizá quiso decir que por ahora está bien y que vuelva más tarde[se storage=se406.wav]...[se storage=se217.wav][lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "3804",
+      "original": "I did suddenly intrude on her, so maybe I should leave and come back after all.",
+      "traduccion": "La interrumpí sin avisar, así que quizá sí debería irme y volver luego."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "3805",
+      "original": "\"Hey, it can wait if you're busy.\"[lr]",
+      "traduccion": "\"Oye, puede esperar si estás ocupada.\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "3806",
+      "original": "\"I'm not busy! Please come in!\"[lr]",
+      "traduccion": "\"¡No estoy ocupada! ¡Pasa, por favor!\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "3807",
+      "original": "\"...All right, I will then.\"",
+      "traduccion": "\"...De acuerdo. Entro, entonces.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "3808",
+      "original": "\"S-sorry to keep you waiting![lr]",
+      "traduccion": "\"¡P-Perdón por hacerte esperar![lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "3809",
+      "original": "Um, what did you need, Senpai?\"",
+      "traduccion": "Eh, ¿qué necesitabas, Senpai?\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "3810",
+      "original": "\"I wanted to talk to you about lunch.[lr]",
+      "traduccion": "\"Quería hablar contigo del almuerzo.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "3811",
+      "original": "It's a little early, but I thought I could hang out with you for a little while first.\"[lr]",
+      "traduccion": "Es un poco temprano, pero pensé que antes podríamos pasar un rato juntos.\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "3812",
+      "original": "\"Ah...[wait canskip=false time=400][chgfg storage=桜私服10e(中) time=200 textoff=0][cacheimage storage=桜私服10b頬(中)][wvl canskip=false time=200][chgfg time=200 storage=桜私服10b頬(中) textoff=0] I-I appreciate that.\"[lr]",
+      "traduccion": "\"Ah...[wait canskip=false time=400][chgfg storage=桜私服10e(中) time=200 textoff=0][cacheimage storage=桜私服10b頬(中)][wvl canskip=false time=200][chgfg time=200 storage=桜私服10b頬(中) textoff=0] T-Te lo agradezco.\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "3813",
+      "original": "\"So... Wait, I haven't done anything for you to thank me yet.\"",
+      "traduccion": "\"Y bien... Espera, todavía no he hecho nada para que me des las gracias.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "3814",
+      "original": "I feel bashful now, too.[lr]",
+      "traduccion": "Ahora me da vergüenza a mí también.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "3815",
+      "original": "...How pathetic. I should be used to being around her, but I start to feel shy whenever we're alone together.",
+      "traduccion": "...Qué patético. Debería estar acostumbrado a estar con ella, pero cada vez que nos quedamos solos me entra la timidez."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "3816",
+      "original": "\"...Right. Then please make yourself at home.\"[lr]",
+      "traduccion": "\"...Cierto. Entonces ponte cómodo, por favor.\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "3817",
+      "original": "\"...Thanks. I feel like I'm imposing, though.\"",
+      "traduccion": "\"...Gracias. Aunque siento que me estoy imponiendo.\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "3818",
+      "original": "\"Ahaha, not at all. I actually slept in.[lr]",
+      "traduccion": "\"Ja, ja, para nada. La verdad es que me quedé dormida.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "3819",
+      "original": "But now I'm awake, thanks to you. I managed not to be lazy today![lr]",
+      "traduccion": "Pero ahora, gracias a ti, ya estoy despierta. ¡Conseguí no hacer pereza hoy![lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "3820",
+      "original": "...Um, that's what I wanted to thank you for...is that okay?\"[lr]",
+      "traduccion": "...Eh, era por eso que te quería dar las gracias... ¿Está bien?\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "3821",
+      "original": "\"Oh, that's what you mean. Then, don't mind if I do...\"",
+      "traduccion": "\"Ah, a eso te referías. Entonces, con tu permiso...\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "3822",
+      "original": "I have no reason to refuse now.[lr]",
+      "traduccion": "Ya no tengo por qué negarme.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "3823",
+      "original": "I enter and sit down in Sakura's bedroom. There's a faint, sweet aroma in the air.[lr]",
+      "traduccion": "Entro y me siento en el cuarto de Sakura. Hay un aroma dulce y tenue en el aire.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "3824",
+      "original": "Huh...is that perfume or air freshener?",
+      "traduccion": "Mmm... ¿Será perfume o aromatizante?"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "3825",
+      "original": "\"Ah... Is it too strong?\"[lr]",
+      "traduccion": "\"Ah... ¿Está demasiado fuerte?\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "3826",
+      "original": "\"Huh? I don't think the AC or heater are on...\"",
+      "traduccion": "\"¿Eh? No creo que estén encendidos el aire acondicionado ni la calefacción...\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "3827",
+      "original": "\"No, it seems like you noticed the scent... [cacheimage storage=桜私服02e頬(中)][wvl][chgfg storage=桜私服02e頬(中) time=300 textoff=0]I used a little bit of fragrance.\"",
+      "traduccion": "\"No, es que parece que notaste el aroma... [cacheimage storage=桜私服02e頬(中)][wvl][chgfg storage=桜私服02e頬(中) time=300 textoff=0]Me puse un poco de perfume.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "3828",
+      "original": "So it was perfume.[lr]",
+      "traduccion": "Así que era perfume.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "3829",
+      "original": "...I don't know what brand it is, but it smells good. So, Sakura uses it too.",
+      "traduccion": "...No sé de qué marca es, pero huele bien. Así que Sakura también usa."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "3830",
+      "original": "\"Um, I thought it would be good to put some on.\"[lr]",
+      "traduccion": "\"Eh, pensé que estaría bien ponerme un poco.\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "3831",
+      "original": "\"Well... I think it suits you.\"[lr]",
+      "traduccion": "\"Bueno... creo que va contigo.\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "3832",
+      "original": "[chgfg time=300 storage=桜私服10b頬(中) textoff=0]The person who uses perfume most often in our household is...[chgfg time=300 storage=桜私服02b頬(中) textoff=0]Tohsaka, I think. She's pretty conscious about using different scents for different situations.",
+      "traduccion": "[chgfg time=300 storage=桜私服10b頬(中) textoff=0]Quien más usa perfume en esta casa es...[chgfg time=300 storage=桜私服02b頬(中) textoff=0]Tohsaka, creo. Se fija mucho en qué aroma va con cada ocasión."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "3833",
+      "original": "\"Tohsaka uses perfume to hide the strange scent of the medicine she uses, but yours is different.\"[lr]",
+      "traduccion": "\"Tohsaka usa perfume para disimular el olor extraño de las medicinas que usa, pero el tuyo es distinto.\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "3834",
+      "original": "\"I just learned by watching others.[lr]",
+      "traduccion": "\"Aprendí mirando a los demás.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "3835",
+      "original": "My sister uses a lot of different products. It isn't easy.\"[lr]",
+      "traduccion": "Mi hermana usa muchos productos diferentes. No es fácil.\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "3836",
+      "original": "Huh... Have they been giving each other makeup lessons?[lr]",
+      "traduccion": "Mmm... ¿Habrán estado enseñándose a maquillar la una a la otra?[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "3837",
+      "original": "What a harmonious sibling relationship.",
+      "traduccion": "Qué bien se llevan estas hermanas."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "3838",
+      "original": "\"I see. I don't think it would be a good fit for me. It sounds really elegant, the way you two talk about it, though.\"[lr]",
+      "traduccion": "\"Ya veo. No creo que me quedara bien a mí. Aunque, cuando ustedes hablan de eso, suena muy elegante.\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "3839",
+      "original": "\"Really? I think it's wonderful when men use cologne effectively.\"[lr]",
+      "traduccion": "\"¿De verdad? A mí me encanta cuando los hombres saben usar colonia.\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "3840",
+      "original": "\"Oof... If I do, I feel like Saber or Mitsuzuri would get mad and call me weak for using perfume.\"",
+      "traduccion": "\"Uf... Si lo hago, me parece que Saber o Mitsuzuri se enojarían y dirían que soy un blando por ponerme perfume.\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "3841",
+      "original": "\"Mitsuzuri-senpai probably would be upset. She practically worships you.[lr]",
+      "traduccion": "\"Seguramente Mitsuzuri-senpai se molestaría. Te tiene en un pedestal.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "3842",
+      "original": "But I think cologne would suit you.[lr]",
+      "traduccion": "Pero creo que la colonia va contigo.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "3843",
+      "original": "...I'd like to buy some for Rider's personal use, but she doesn't seem interested...\"",
+      "traduccion": "...Me gustaría comprarle alguna a Rider para que la use, pero no parece interesada...\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "3844",
+      "original": "\"You've got a lot to worry about. But...\"[lr]",
+      "traduccion": "\"Tienes muchas cosas de las que preocuparte. Pero...\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "3845",
+      "original": "As I sit in Sakura's room, I remember.[lr]",
+      "traduccion": "Sentado en el cuarto de Sakura, me pongo a recordar[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "3846",
+      "original": "All the members of our household who came up as we were talking.",
+      "traduccion": "a todos los de la casa que mencionamos mientras hablábamos."
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "3847",
+      "original": "\"...A lot of people live in this house now.\"[lr]",
+      "traduccion": "\"...Ahora vive mucha gente en esta casa.\"[lr]"
+    }
+  ]
+}

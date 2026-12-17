@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "88c9c871fd81b1270522f2ab69076647a141d46574c8ce3a61cfea2cf41bcbbf",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1f6h5gti8kvklnc8nmiaruvj4r.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "8007",
+      "original": "I climb the stairs to the temple gate.[lr]",
+      "traduccion": "Subo la escalera hasta la entrada del templo.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "8008",
+      "original": "I've always been impressed that Issei and Kuzuki can go up and down these stairs every day.[lr]",
+      "traduccion": "Siempre me ha impresionado que Issei y Kuzuki puedan subir y bajar estos escalones todos los días.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "8009",
+      "original": "No wonder they say monks are good walkers. Just living here is a workout regimen.",
+      "traduccion": "Con razón dicen que los monjes son buenos caminantes. Vivir aquí ya es todo un entrenamiento."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "8010",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "\"...¿Eh?\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "8011",
+      "original": "Catching a flash of red, I blink.[lr]",
+      "traduccion": "Parpadeo al ver un destello rojo.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "8012",
+      "original": "I didn't expect to see her here.[lr]",
+      "traduccion": "No esperaba verla aquí.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "8013",
+      "original": "\"Oh, Emiya. Were you hanging out with Ryudou?\"[lr]",
+      "traduccion": "\"Ah, Emiya. ¿Estabas pasando el rato con Ryudou?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "8014",
+      "original": "\"I'm more surprised that you came into enemy territory. Playing as the away team, are we?\"[lr]",
+      "traduccion": "\"Más me sorprende que tú hayas venido a territorio enemigo. ¿Hoy juegas de visitante?\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "8015",
+      "original": "I greet Tohsaka.",
+      "traduccion": "Saludo a Tohsaka."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "8016",
+      "original": "\"Huh? Away team? That's silly. What is this, soccer?\"[lr]",
+      "traduccion": "\"¿Eh? ¿De visitante? Qué tontería. ¿Qué es esto, fútbol?\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "8017",
+      "original": "\"This is Issei's home base. He can't do much to you at school, but here, he's got the locals on his side.\"[lr]",
+      "traduccion": "\"Este es el terreno de Issei. En la escuela no puede hacerte mucho, pero aquí tiene a los suyos de su lado.\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "8018",
+      "original": "[chgfg time=300 storage=凛私服05d(中) textoff=0]The temple is literally Issei's house. Caster and Mr. Kuzuki are here, too.[lr]",
+      "traduccion": "[chgfg time=300 storage=凛私服05d(中) textoff=0]El templo es literalmente la casa de Issei. Aquí también están Caster y el señor Kuzuki.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "8019",
+      "original": "Caster and Issei don't quite see eye to eye, but they could team up against a common enemy.",
+      "traduccion": "Caster e Issei no se entienden del todo bien, pero podrían aliarse contra un enemigo común."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "8020",
+      "original": "\"A mage needs to be prepared for an overwhelming disadvantage and the risk of death when venturing into the enemy's home ground...[cacheimage storage=凛私服04c(中)][wvl][chgfg storage=凛私服04c(中) time=300 textoff=0] I'm glad you remembered what I taught you, Shirou.\"[lr]",
+      "traduccion": "\"Cuando un mago se aventura en el terreno del enemigo, debe estar preparado para una desventaja abrumadora y para el riesgo de morir...[cacheimage storage=凛私服04c(中)][wvl][chgfg storage=凛私服04c(中) time=300 textoff=0] Me alegra que recuerdes lo que te enseñé, Shirou.\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "8021",
+      "original": "Tohsaka nods, as if praising her studious pupil.",
+      "traduccion": "Tohsaka asiente como quien felicita a un alumno aplicado."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "8022",
+      "original": "\"I guess you're right, though.[lr]",
+      "traduccion": "\"Aunque supongo que tienes razón.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "8023",
+      "original": "It's not just Issei; the whole Ryudou clan aren't exactly fans of ours.[cacheimage storage=凛私服11f(中)][wvl][chgfg time=300 storage=凛私服11f(中) textoff=0] Grandfather and my dad always had trouble dealing with the folks here.\"[lr]",
+      "traduccion": "No es solo Issei. A todo el clan Ryudou le caemos bastante mal.[cacheimage storage=凛私服11f(中)][wvl][chgfg time=300 storage=凛私服11f(中) textoff=0] Mi abuelo y mi padre siempre tuvieron dificultades con la gente de aquí.\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "8024",
+      "original": "\"...Is it what I think it is?\"[lr]",
+      "traduccion": "\"...¿Es por lo que me imagino?\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "8025",
+      "original": "[chgfg time=300 storage=凛私服01e(中) textoff=0]It would be weirder for an old mage family to get along with the monks in charge of the local temple.",
+      "traduccion": "[chgfg time=300 storage=凛私服01e(中) textoff=0]Lo raro sería que una antigua familia de magos se llevara bien con los monjes a cargo del templo del lugar."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "8026",
+      "original": "\"We've been stuck with each other since before Homurahara. Maybe we were archenemies in a past life.\"[lr]",
+      "traduccion": "\"Estamos atados el uno al otro desde antes de entrar en Homurahara. Tal vez fuéramos enemigos mortales en otra vida.\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "8027",
+      "original": "\"Then now's as good a time as ever to put an end to that awful karmic relationship.\"[lr]",
+      "traduccion": "\"Entonces, no hay mejor momento para acabar con esa horrible relación kármica.\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "8028",
+      "original": "[chgfg time=300 storage=凛私服06d(中) textoff=0]Tohsaka seems to seriously consider him a rival, so I give her a warning. Knowing Tohsaka, if the two clans ever go to war, it can only end in the most...dynamic way possible.",
+      "traduccion": "[chgfg time=300 storage=凛私服06d(中) textoff=0]Tohsaka parece tomarse en serio lo de que es su rival, así que se lo advierto. Conociéndola, si los dos clanes entran en guerra, solo puede acabar de la forma más... agitada posible."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "8029",
+      "original": "\"It's rare to see you visiting shrines and temples to begin with. I thought you were part of the congregation at the church in the city.\"[lr]",
+      "traduccion": "\"Para empezar, es raro verte visitar santuarios y templos. Creí que eras de la congregación de la iglesia de la ciudad.\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "8030",
+      "original": "\"...You've got it all wrong, Emiya.[lr]",
+      "traduccion": "\"...Lo entendiste todo al revés, Emiya.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "8031",
+      "original": "The priest and I studied under the same mentor, but ever since I learned that he was supposed to be a representative of their god, I've had zero interest in worshipping at that church.\"",
+      "traduccion": "El sacerdote y yo estudiamos con el mismo maestro. Pero, desde que supe que se suponía que era un representante de su dios, perdí todo interés por ir a rezar a esa iglesia.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "8032",
+      "original": "So that's how it is.[lr]",
+      "traduccion": "Conque era eso.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "8033",
+      "original": "[chgfg storage=凛私服06d(中) time=400 textoff=0]Tohsaka lives a completely Western lifestyle, so I never questioned it. She lives in a European-style mansion, and she even went to study abroad after we graduated.[lr]",
+      "traduccion": "[chgfg storage=凛私服06d(中) time=400 textoff=0]Tohsaka lleva una vida completamente occidental, así que nunca me lo pregunté. Vive en una mansión de estilo europeo y hasta se fue a estudiar al extranjero al acabar los estudios.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "8034",
+      "original": "But if the local priest was Kirei Kotomine, then she wouldn't want to be a part of his religion. Even I'd think twice.",
+      "traduccion": "Pero si el sacerdote del lugar era Kirei Kotomine, no querría formar parte de su religión. Hasta yo me lo pensaría dos veces."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "8035",
+      "original": "\"It's true that in our trade, we can't accept any religions or sects, but going out of your way to insist that you're agnostic can invite unwanted attention, too.\"[lr]",
+      "traduccion": "\"Es cierto que en nuestro oficio no podemos aceptar ninguna religión ni secta. Aunque empeñarse en declarar que uno es agnóstico también puede atraer atención indeseada.\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "8036",
+      "original": "\"It's better not to stand out, then?\"[lr]",
+      "traduccion": "\"¿Entonces es mejor pasar desapercibido?\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "8037",
+      "original": "\"Luckily for us, it's easy to pretend to follow whatever religion you want in this country. Nobody will hassle you about it.\"[lr]",
+      "traduccion": "\"Por suerte, en este país es fácil fingir que sigues la religión que quieras. Nadie te va a dar problemas por eso.\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "8038",
+      "original": "It's true; citizens will visit a Shinto shrine for the New Year, hold Buddhist ceremonies for Obon and the equinox, and then celebrate Christmas.",
+      "traduccion": "Es verdad. La gente visita un santuario sintoísta en Año Nuevo, celebra ceremonias budistas en el Obon y el equinoccio, y luego festeja la Navidad."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "8039",
+      "original": "\"Of course, we can't let our guard down. You never know when some religious type with keen spiritual senses or dharmic power might try to look into us.\"[lr]",
+      "traduccion": "\"Eso sí, no podemos bajar la guardia. Nunca se sabe cuándo algún religioso con gran sensibilidad espiritual o poder dhármico querrá investigarnos.\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "8040",
+      "original": "\"Got it, I'll be careful... Still, the fact that you're at the temple is...\"[lr]",
+      "traduccion": "\"Entendido, tendré cuidado... Aun así, que tú estés en el templo es...\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "8041",
+      "original": "[chgfg time=300 storage=凛私服05b(中) textoff=0]Quite disconcerting, especially after hearing all that.[lr]",
+      "traduccion": "[chgfg time=300 storage=凛私服05b(中) textoff=0]Bastante desconcertante, sobre todo después de oír todo eso.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "8042",
+      "original": "Though, Sakura or Saber wouldn't seem out of place in this tranquil environment.",
+      "traduccion": "En cambio, Sakura o Saber no desentonarían en un lugar tan tranquilo."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "8043",
+      "original": "\"...You look like you've got something to say, Shirou.\"[lr]",
+      "traduccion": "\"...Parece que quieres decir algo, Shirou.\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "8044",
+      "original": "\"Can you blame me?\"[lr]",
+      "traduccion": "\"¿Puedes culparme?\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "8045",
+      "original": "\"I'll have you know that I serve as a shrine maiden during the New Year holidays.\"[lr]",
+      "traduccion": "\"Pues que sepas que trabajo de miko durante las fiestas de Año Nuevo.\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "8046",
+      "original": "......What?[lr]",
+      "traduccion": "......¿Qué?[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "8047",
+      "original": "Tohsaka is a shrine maiden? That's news to me.",
+      "traduccion": "¿Tohsaka es miko? Eso sí que no lo sabía."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "8048",
+      "original": "\"At Ryudou Temple!?\"[lr]",
+      "traduccion": "\"¡¿En el templo Ryudou?!\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "8049",
+      "original": "\"[font italic=true]Please.[font italic=false] Can you imagine if Ryudou saw me dressed as a shrine maiden? He'd throw a tantrum about an impure woman's spirit trespassing on sacred ground. [cacheimage storage=凛私服03a(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛私服03a(中) textoff=0]Obviously, it's at a Shinto shrine in the city.\"[lr]",
+      "traduccion": "\"[font italic=true]Por favor.[font italic=false] ¿Te imaginas si Ryudou me viera vestida de miko? Armaría un escándalo por el espíritu de una mujer impura profanando suelo sagrado. [cacheimage storage=凛私服03a(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛私服03a(中) textoff=0]Obviamente es en un santuario sintoísta de la ciudad.\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "8050",
+      "original": "Thank goodness for small mercies.[lr]",
+      "traduccion": "Menos mal.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "8051",
+      "original": "...But why a shrine maiden?",
+      "traduccion": "...Pero ¿por qué de miko?"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "8052",
+      "original": "\"Does it have something to do with your family, like you have to send one representative each year to help at the shrine?\"[lr]",
+      "traduccion": "\"¿Tiene que ver con tu familia? Algo así como tener que mandar a una representante cada año a ayudar en el santuario.\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "8053",
+      "original": "\"You make it sound like I'm some feudal hostage princess... [cacheimage storage=凛私服13a(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛私服13a(中) textoff=0]No, it's just a part-time gig that pays well around the holidays. I get treated favorably since I'm experienced.\"[lr]",
+      "traduccion": "\"Haces que suene como si fuera una princesa feudal tomada como rehén... [cacheimage storage=凛私服13a(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛私服13a(中) textoff=0]No, solo es un trabajo temporal que paga bien durante las fiestas. Me tratan bien porque ya tengo experiencia.\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "8054",
+      "original": "I brace myself for a dramatic explanation...only to be disappointed. That's right, I remember Issei mentioning that most of the shrine maidens working during the holidays are seasonal part-timers.",
+      "traduccion": "Me preparo para una explicación dramática... y me quedo con las ganas. Es cierto, recuerdo que Issei comentó que la mayoría de las miko que trabajan en las fiestas son empleadas de temporada."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "8055",
+      "original": "\"So yeah, it's not like I go out of my way to avoid temples or anything like that.\"[lr]",
+      "traduccion": "\"Así que sí, tampoco hago lo imposible por evitar templos ni nada de eso.\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "8056",
+      "original": "\"Huh...a part-time job. You must have it rough.\"[lr]",
+      "traduccion": "\"Vaya... Un trabajo de medio tiempo. Debe de ser duro.\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "8057",
+      "original": "I just say what I'm feeling.[lr]",
+      "traduccion": "Solo digo lo que pienso.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "8058",
+      "original": "[chgfg time=300 storage=凛私服06b(中) textoff=0]I didn't mean anything by it, but Tohsaka's eyebrows shoot up.",
+      "traduccion": "[chgfg time=300 storage=凛私服06b(中) textoff=0]No lo dije con ninguna intención, pero a Tohsaka se le disparan las cejas."
+    }
+  ]
+}

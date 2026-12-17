@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "421c26f2e27daab949c4407ae41b3e7c4abc41cf830e1484cbd6b73c95354b98",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6ki04e3j14a1llprjatdc9sqm6.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "4417",
+      "original": "Okay, I'll go check on the shed.[lr]",
+      "traduccion": "Bien, voy a echar un vistazo al cobertizo.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "4418",
+      "original": "I just organized it the other day, so it would be nice to work on some salvage for the first time in a while.",
+      "traduccion": "Lo ordené el otro día. Estaría bien volver a reparar algo por primera vez en mucho tiempo."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "4419",
+      "original": "\"Shirou, do you have a moment?\"[lr]",
+      "traduccion": "\"Shirou, ¿tienes un momento?\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "4420",
+      "original": "\"Hm? Wha... [cacheimage storage=o土蔵前(秋)-(昼),ライダー私服02a(近)][wvl][clfg][fg left=0 index=1000 top=0 storage=o土蔵前(秋)-(昼)][fg index=2000 pos=c storage=ライダー私服02a(近)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=-0.0 cx=400 imag=2 time=800 cy=628 mag=1.8 my=0 rot=-0.0 accel=-2][shock vmax=20 time=1000 count=-5][playstop time=200 nowait=1][se storage=se025.wav][se storage=se042.wav][transex textoff=0 time=200]Whoa!\"",
+      "traduccion": "\"¿Mmm? Qué... [cacheimage storage=o土蔵前(秋)-(昼),ライダー私服02a(近)][wvl][clfg][fg left=0 index=1000 top=0 storage=o土蔵前(秋)-(昼)][fg index=2000 pos=c storage=ライダー私服02a(近)][dash textoff=0 page=back mx=0 opacity=255 layer=all irot=-0.0 cx=400 imag=2 time=800 cy=628 mag=1.8 my=0 rot=-0.0 accel=-2][shock vmax=20 time=1000 count=-5][playstop time=200 nowait=1][se storage=se025.wav][se storage=se042.wav][transex textoff=0 time=200]¡Vaya!\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "4421",
+      "original": "\"Shirou? This seems broken. Would you mind taking a look at it for me?[lr]",
+      "traduccion": "\"¿Shirou? Esto parece estar roto. ¿Podrías echarle un vistazo?[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "4422",
+      "original": "It's loose somewhere, and won't stay steady even when I push it with my hands. Perhaps I've treated it too roughly in my excitement, because it only takes a slight touch to lose tension.\"",
+      "traduccion": "Hay algo suelto y no consigo que se mantenga firme ni presionándolo con las manos. Quizá me excedí al usarlo con tanto entusiasmo, porque basta con tocarlo un poco para que pierda la tensión.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "4423",
+      "original": "W-w-wait, that giant \"wall\" belonged to Rider... No, focus![lr]",
+      "traduccion": "E-E-Espera, esa \"pared\" enorme era de Rider... ¡No, concéntrate![lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "4424",
+      "original": "\"W-w-what [wvl][shock vmax=15 time=400 count=-3]do you want me to fix!?[lr]",
+      "traduccion": "\"¡¿Q-Q-Qué [wvl][shock vmax=15 time=400 count=-3]quieres que arregle?![lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "4425",
+      "original": "No way, I definitely can't fix that, it's way beyond anything I can handle...!\"[lr]",
+      "traduccion": "¡De ninguna manera! Eso sí que no puedo arreglarlo. Está muy por encima de lo que sé hacer...!\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "4426",
+      "original": "\"...?\"",
+      "traduccion": "\"...¿?\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "4427",
+      "original": "\"You should ask, um, Saber...who wouldn't know what it's like...nor Tohsaka...\"[lr]",
+      "traduccion": "\"Deberías preguntarle a, eh, Saber... que tampoco sabría cómo es... ni Tohsaka...\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "4429",
+      "original": "\"I know! [wvl][shock vmax=15 time=400 count=-3]Sakura! Sakura will know what to do![lr]",
+      "traduccion": "\"¡Ya sé! [wvl][shock vmax=15 time=400 count=-3]¡Sakura! ¡Sakura sabrá qué hacer![lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "4430",
+      "original": "She's the person you can rely on the most right now! Yeah, you've got to ask Sakura!\"",
+      "traduccion": "¡Es la persona en la que más puedes confiar ahora mismo! ¡Sí, tienes que preguntarle a Sakura!\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "4431",
+      "original": "\"...I was talking about my bicycle.[lr]",
+      "traduccion": "\"...Hablaba de mi bicicleta.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "4432",
+      "original": "Are you busy right now?\"[lr]",
+      "traduccion": "¿Estás ocupado ahora?\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "4433",
+      "original": "\"............[wvl][se storage=se247.wav][clfg][dash textoff=0 page=back mx=0 opacity=200 layer=base irot=-0.0 cx=830 imag=2.7 time=8000 cy=208 mag=2.7 my=-85 storage=o土蔵前(秋)-(昼) rot=-0.0 accel=0][transex textoff=0 time=400]Not as busy as Sakura, no.\"",
+      "traduccion": "\"............[wvl][se storage=se247.wav][clfg][dash textoff=0 page=back mx=0 opacity=200 layer=base irot=-0.0 cx=830 imag=2.7 time=8000 cy=208 mag=2.7 my=-85 storage=o土蔵前(秋)-(昼) rot=-0.0 accel=0][transex textoff=0 time=400]No tan ocupado como Sakura, no.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "4434",
+      "original": "\"The weather's gotten colder.\"[lr]",
+      "traduccion": "\"Ya hace más frío.\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "4435",
+      "original": "...I curse our height difference.[lr]",
+      "traduccion": "...Maldigo la diferencia de estatura.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "4436",
+      "original": "I wouldn't have made such an embarrassing misunderstanding if my eye level was higher.",
+      "traduccion": "Si mis ojos estuvieran un poco más arriba, no habría tenido un malentendido tan vergonzoso."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "4437",
+      "original": "When I walk next to Rider...[lr]",
+      "traduccion": "Cuando camino junto a Rider...[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "4438",
+      "original": "\"Shirou, isn't it about time you consider wearing something to warm your neck? Earlier, I saw the bite mark[line len=2][cacheimage storage=ライダー私服01f(中)][wvl canskip=0 time=500][chgfg textoff=0 time=200 storage=ライダー私服01f(中)]I mean, [cacheimage storage=ライダー私服02d(中)][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=ライダー私服02d(中)]you looked cold.\"[lr]",
+      "traduccion": "\"Shirou, ¿no va siendo hora de que pienses en abrigarte el cuello? Antes vi la marca de la mordida[line len=2][cacheimage storage=ライダー私服01f(中)][wvl canskip=0 time=500][chgfg textoff=0 time=200 storage=ライダー私服01f(中)]digo, [cacheimage storage=ライダー私服02d(中)][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=ライダー私服02d(中)]parecía que tenías frío.\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "4439",
+      "original": "...she has to look down like a kindergarten teacher when speaking to me, and it makes me conscious of my own height.",
+      "traduccion": "...tiene que mirar hacia abajo para hablarme, como una maestra de preescolar. Y eso me hace pensar en lo poco que mido."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "4440",
+      "original": "\"Rider, you're tall.\"[lr]",
+      "traduccion": "\"Rider, eres alta.\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "4441",
+      "original": "\"...Yes.\"[lr]",
+      "traduccion": "\"...Sí.\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "4442",
+      "original": "\"No, I'm jealous. I wish I was a little taller.\"",
+      "traduccion": "\"No, si lo digo por envidia. Me gustaría ser un poco más alto.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "4443",
+      "original": "\"You have an elegant figure, like a model. A charm that draws people's eyes to you just by being there.\"",
+      "traduccion": "\"Tienes una figura elegante, como de modelo. Tienes un encanto que atrae todas las miradas con solo estar ahí.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "4444",
+      "original": "\"But...\"[lr]",
+      "traduccion": "\"Pero...\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "4445",
+      "original": "\"Hm?\"[lr]",
+      "traduccion": "\"¿Mmm?\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "4446",
+      "original": "\"But...[cacheimage storage=ライダー私服04c(中)][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=ライダー私服04c(中)]I am not cute.\"[lr]",
+      "traduccion": "\"Pero...[cacheimage storage=ライダー私服04c(中)][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=ライダー私服04c(中)]no soy adorable.\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "4448",
+      "original": "...Cute?[sestop time=2000 nowait=true]",
+      "traduccion": "...¿Adorable?[sestop time=2000 nowait=true]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "4449",
+      "original": "\"That requires someone to be of small stature. There's nothing I can do about it.\"[lr]",
+      "traduccion": "\"Para eso hay que ser de baja estatura. No puedo hacer nada al respecto.\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "4450",
+      "original": "...It's true that the things we praise as \"cute\" tend to be small and delicate, while Rider's the complete opposite.",
+      "traduccion": "...Es verdad que lo que solemos llamar \"adorable\" tiende a ser pequeño y delicado, y Rider es todo lo contrario."
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "4451",
+      "original": "\"...You want people to think of you as cute, then.\"[lr]",
+      "traduccion": "\"...Entonces quieres que te vean como alguien adorable.\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "4452",
+      "original": "What would a cuter Rider look like?[lr]",
+      "traduccion": "¿Cómo sería una Rider más adorable?[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "4453",
+      "original": "Would she carry around a stuffed animal she talks to?[lr]",
+      "traduccion": "¿Llevaría un peluche a todas partes y hablaría con él?[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "4454",
+      "original": "Would she move the way I've seen in video games, clumsily bumping her head on things and fainting?[lr]",
+      "traduccion": "¿Se movería como en los videojuegos, tropezando con todo, golpeándose la cabeza y desmayándose?[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "4455",
+      "original": "Would she steal glances at the treats we get from Issei and grin at me, asking, \"what should we do about these, Shirou?\"",
+      "traduccion": "¿Miraría de reojo los dulces que nos da Issei y me preguntaría con una sonrisa: \"¿Qué hacemos con esto, Shirou?\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "4456",
+      "original": "...None of those things seem right for her.[lr]",
+      "traduccion": "...Nada de eso parece propio de ella.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "4457",
+      "original": "It's said that we long to be people that we aren't. Rider seems absolutely flawless from my perspective, but even she's no stranger to insecurity.",
+      "traduccion": "Dicen que queremos ser lo que no somos. A mí Rider me parece impecable, pero hasta ella tiene sus inseguridades."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "4458",
+      "original": "\"I guess there's no fixing that...[lr]",
+      "traduccion": "\"Supongo que eso no tiene arreglo...[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "4459",
+      "original": "I know. Why don't you think about the benefits of being taller?\"[lr]",
+      "traduccion": "Ya sé. ¿Por qué no piensas en las ventajas de ser alta?\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "4460",
+      "original": "\"There aren't really any.\"[lr]",
+      "traduccion": "\"No hay muchas, la verdad.\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "4461",
+      "original": "\"Hmm... For example, you can reach the highest items on the shop shelves, and you're easy to spot in a crowd.\"[lr]",
+      "traduccion": "\"Mmm... Por ejemplo, alcanzas lo que está más alto en los estantes y es fácil encontrarte entre la gente.\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "4462",
+      "original": "\"If you add them to the disadvantages, I'm still at a net negative.\"",
+      "traduccion": "\"Si las sumo a las desventajas, sigo saliendo perdiendo.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "4463",
+      "original": "\"Disadvantages...?\"[lr]",
+      "traduccion": "\"¿Desventajas...?\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "4465",
+      "original": "What are the disadvantages, then?[lr]",
+      "traduccion": "¿Cuáles son, entonces?[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "4466",
+      "original": "I look up at her. Judging from her grave, deeply worried expression, this must really bother her.[lr]",
+      "traduccion": "Levanto la vista. A juzgar por la expresión grave y preocupada que tiene, esto de verdad le molesta.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "4467",
+      "original": "There might be a lot of ugly truths Rider has to face that I'm unaware of because I'm short.",
+      "traduccion": "Quizá Rider tenga que afrontar muchas verdades desagradables que yo no conozco porque soy bajo."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "4468",
+      "original": "Still, I'm jealous of her height.[lr]",
+      "traduccion": "Aun así, envidio su estatura.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "4469",
+      "original": "I could forget my petty woes and feel like a bigger person.[lr]",
+      "traduccion": "Podría olvidarme de mis pequeñas preocupaciones y sentirme más grande.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "4470",
+      "original": "\"Yoo-hoo!\"[lr]",
+      "traduccion": "\"¡Holaaa!\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "4471",
+      "original": "...Just like that. When you're in a high place you naturally express yourself louder too.[lr]",
+      "traduccion": "...Justo así. Cuando estás en un lugar alto, también te sale alzar la voz.[lr]"
+    }
+  ]
+}

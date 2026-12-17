@@ -1,0 +1,518 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 596,
+      "columna": "string",
+      "id": "1000705",
+      "original": "October 11",
+      "traduccion": "11 de octubre"
+    },
+    {
+      "linea": 597,
+      "columna": "string",
+      "id": "1000706",
+      "original": "PM    Day 4",
+      "traduccion": "PM    Día 4"
+    },
+    {
+      "linea": 598,
+      "columna": "string",
+      "id": "1000707",
+      "original": "AM    Day 4",
+      "traduccion": "AM    Día 4"
+    },
+    {
+      "linea": 599,
+      "columna": "string",
+      "id": "1000756",
+      "original": "This year\tgotta\thave\tChinese meat buns",
+      "traduccion": "Este año\tno pueden\tfaltarme\tlos bollos chinos de carne"
+    },
+    {
+      "linea": 600,
+      "columna": "string",
+      "id": "1000757",
+      "original": "※Shinji Matou is intentionally uncolored.",
+      "traduccion": "※Shinji Matou está sin colorear a propósito."
+    },
+    {
+      "linea": 601,
+      "columna": "string",
+      "id": "1000758",
+      "original": "All of Shinto is within my range. Anyone who tries to enter...",
+      "traduccion": "Todo Shinto está a mi alcance. Cualquiera que intente entrar…"
+    },
+    {
+      "linea": 602,
+      "columna": "string",
+      "id": "1000759",
+      "original": "You're an exception. I'll shoot you between the eyes...",
+      "traduccion": "Tú eres la excepción. Te dispararé entre los ojos…"
+    },
+    {
+      "linea": 603,
+      "columna": "string",
+      "id": "1000760",
+      "original": "I'm dead serious.\tIf the Holy Grail War is back,\tthen I'll do whatever it takes to kill you both.",
+      "traduccion": "Lo digo muy en serio.\tSi ha vuelto la Holy Grail War,\tharé lo que sea para matarlos a los dos."
+    },
+    {
+      "linea": 604,
+      "columna": "string",
+      "id": "1000761",
+      "original": "I hear a beautiful silver song.",
+      "traduccion": "Oigo una hermosa canción plateada."
+    },
+    {
+      "linea": 605,
+      "columna": "string",
+      "id": "1000762",
+      "original": "I hear a beautiful silver song.",
+      "traduccion": "Oigo una hermosa canción plateada."
+    },
+    {
+      "linea": 606,
+      "columna": "string",
+      "id": "1000763",
+      "original": "...You damned devil...",
+      "traduccion": "…Maldito demonio…"
+    },
+    {
+      "linea": 607,
+      "columna": "string",
+      "id": "1000764",
+      "original": "...Take his eyes first...",
+      "traduccion": "…Primero, sáquenle los ojos…"
+    },
+    {
+      "linea": 608,
+      "columna": "string",
+      "id": "1000765",
+      "original": "...Hey, make sure you leave his left eye...",
+      "traduccion": "…Oigan, asegúrense de dejarle el ojo izquierdo…"
+    },
+    {
+      "linea": 609,
+      "columna": "string",
+      "id": "1000766",
+      "original": "...What a racket. Maybe we should crush his throat...",
+      "traduccion": "…Qué escándalo. Tal vez deberíamos aplastarle la garganta…"
+    },
+    {
+      "linea": 610,
+      "columna": "string",
+      "id": "1000767",
+      "original": "Yeah, as long as he's still breathing.",
+      "traduccion": "Sí, mientras siga respirando."
+    },
+    {
+      "linea": 611,
+      "columna": "string",
+      "id": "1000768",
+      "original": "I'll kill you.",
+      "traduccion": "Te mataré."
+    },
+    {
+      "linea": 612,
+      "columna": "string",
+      "id": "1000769",
+      "original": "Why?",
+      "traduccion": "¿Por qué?"
+    },
+    {
+      "linea": 613,
+      "columna": "string",
+      "id": "1000770",
+      "original": "A walled garden     Overlapping fingers     Sounds of discord",
+      "traduccion": "Un jardín cercado     Dedos entrelazados     Sonidos discordantes"
+    },
+    {
+      "linea": 614,
+      "columna": "string",
+      "id": "1000771",
+      "original": "A bitingly bitter dream     and a pale poison",
+      "traduccion": "Un sueño de amarga mordedura     y un veneno pálido"
+    },
+    {
+      "linea": 615,
+      "columna": "string",
+      "id": "1000772",
+      "original": "Alone in an untrodden land     counting the wind",
+      "traduccion": "A solas en una tierra sin pisar     contando el viento"
+    },
+    {
+      "linea": 616,
+      "columna": "string",
+      "id": "1000773",
+      "original": "This is a hollow sky     terribly far     and deep",
+      "traduccion": "Este es un cielo vacío     terriblemente lejano     y profundo"
+    },
+    {
+      "linea": 617,
+      "columna": "string",
+      "id": "1000774",
+      "original": "An excellently furnished dream, at that.",
+      "traduccion": "Y, además, un sueño magníficamente amueblado."
+    },
+    {
+      "linea": 618,
+      "columna": "string",
+      "id": "1000775",
+      "original": "Go round and round to bury the days.",
+      "traduccion": "Da vueltas y más vueltas para enterrar los días."
+    },
+    {
+      "linea": 619,
+      "columna": "string",
+      "id": "1000776",
+      "original": "An abyss of slumber before you sleep, a shrine to be built",
+      "traduccion": "Un abismo de letargo antes del sueño, un santuario por construir"
+    },
+    {
+      "linea": 620,
+      "columna": "string",
+      "id": "1000777",
+      "original": "I'll kill you.",
+      "traduccion": "Te mataré."
+    },
+    {
+      "linea": 621,
+      "columna": "string",
+      "id": "1000778",
+      "original": "I'll kill you.",
+      "traduccion": "Te mataré."
+    },
+    {
+      "linea": 622,
+      "columna": "string",
+      "id": "1000779",
+      "original": "I'll kill you.",
+      "traduccion": "Te mataré."
+    },
+    {
+      "linea": 623,
+      "columna": "string",
+      "id": "1000780",
+      "original": "I'll kill you.",
+      "traduccion": "Te mataré."
+    },
+    {
+      "linea": 625,
+      "columna": "string",
+      "id": "1000782",
+      "original": "\"...Please let me go home.\"",
+      "traduccion": "«…Por favor, déjenme volver a casa»."
+    },
+    {
+      "linea": 626,
+      "columna": "string",
+      "id": "1000783",
+      "original": "\"...In the end, I want to go back to my homeland.\"",
+      "traduccion": "«…Al final, quiero volver a mi tierra natal»."
+    },
+    {
+      "linea": 627,
+      "columna": "string",
+      "id": "1000784",
+      "original": "...I want to go home.",
+      "traduccion": "…Quiero volver a casa."
+    },
+    {
+      "linea": 628,
+      "columna": "string",
+      "id": "1000785",
+      "original": "...In the end, I want to go back to my homeland.",
+      "traduccion": "…Al final, quiero volver a mi tierra natal."
+    },
+    {
+      "linea": 629,
+      "columna": "string",
+      "id": "1000786",
+      "original": "※ \"Caught\" refers to a fish being caught. It is not unlike \"Hit,\" \"Bingo,\" or \"Cobra.\"",
+      "traduccion": "※«Picó» indica que un pez mordió el anzuelo. Es parecido a decir «¡Acerté!», «¡Bingo!» o «¡Cobra!»."
+    },
+    {
+      "linea": 630,
+      "columna": "string",
+      "id": "1000787",
+      "original": "Miss Illyasviel, here from Germany",
+      "traduccion": "La señorita Illyasviel, que viene de Alemania"
+    },
+    {
+      "linea": 631,
+      "columna": "string",
+      "id": "1000788",
+      "original": "Miss Altria, here from Britain",
+      "traduccion": "La señorita Altria, que viene de Gran Bretaña"
+    },
+    {
+      "linea": 632,
+      "columna": "string",
+      "id": "1000789",
+      "original": "Miss Sakura Matou, here from Miyama",
+      "traduccion": "La señorita Sakura Matou, que viene de Miyama"
+    },
+    {
+      "linea": 633,
+      "columna": "string",
+      "id": "1000790",
+      "original": "※This is an edited mock-up.",
+      "traduccion": "※Este es un montaje editado."
+    },
+    {
+      "linea": 634,
+      "columna": "string",
+      "id": "1000791",
+      "original": "DAY 1",
+      "traduccion": "DÍA 1"
+    },
+    {
+      "linea": 636,
+      "columna": "string",
+      "id": "1000793",
+      "original": "DAY 2",
+      "traduccion": "DÍA 2"
+    },
+    {
+      "linea": 638,
+      "columna": "string",
+      "id": "1000795",
+      "original": "DAY 3",
+      "traduccion": "DÍA 3"
+    },
+    {
+      "linea": 640,
+      "columna": "string",
+      "id": "1000797",
+      "original": "DAY 4",
+      "traduccion": "DÍA 4"
+    },
+    {
+      "linea": 642,
+      "columna": "string",
+      "id": "1000799",
+      "original": "...The girl fit snugly into the box.",
+      "traduccion": "…La chica cabía justo en la caja."
+    },
+    {
+      "linea": 643,
+      "columna": "string",
+      "id": "1000800",
+      "original": "...The girl fit despondently into the box.",
+      "traduccion": "…La chica se acomodó en la caja, abatida."
+    },
+    {
+      "linea": 644,
+      "columna": "string",
+      "id": "1000801",
+      "original": "I wonder how long I've been crouching.",
+      "traduccion": "Me pregunto cuánto tiempo llevo en cuclillas."
+    },
+    {
+      "linea": 645,
+      "columna": "string",
+      "id": "1000802",
+      "original": "I wonder how long I've been crouching.",
+      "traduccion": "Me pregunto cuánto tiempo llevo en cuclillas."
+    },
+    {
+      "linea": 646,
+      "columna": "string",
+      "id": "1000803",
+      "original": "Terribly far and deep.\tA brilliant paradise with no exit, like a cradle.",
+      "traduccion": "Terriblemente lejano y profundo.\tUn paraíso resplandeciente y sin salida, como una cuna."
+    },
+    {
+      "linea": 647,
+      "columna": "string",
+      "id": "1000804",
+      "original": "Terribly far and deep.\tA brilliant paradise with no exit, like a cradle.",
+      "traduccion": "Terriblemente lejano y profundo.\tUn paraíso resplandeciente y sin salida, como una cuna."
+    },
+    {
+      "linea": 648,
+      "columna": "string",
+      "id": "1000807",
+      "original": "...The time has come.",
+      "traduccion": "…Ha llegado el momento."
+    },
+    {
+      "linea": 649,
+      "columna": "string",
+      "id": "1000808",
+      "original": "Let the war between kings to conquer the Earth begin.",
+      "traduccion": "Que comience la guerra entre reyes por la conquista de la Tierra."
+    },
+    {
+      "linea": 650,
+      "columna": "string",
+      "id": "1000809",
+      "original": "You are the strongest, chosen hero, Gobatchnen.",
+      "traduccion": "Tú eres Gobatchnen, el héroe elegido y el más fuerte de todos."
+    },
+    {
+      "linea": 651,
+      "columna": "string",
+      "id": "1000810",
+      "original": "You've made it to the lair of the flame dragon Payapaya who's plotting to overthrow the kingdom,",
+      "traduccion": "Has llegado hasta la guarida de Payapaya, el dragón de fuego que planea derrocar al reino,"
+    },
+    {
+      "linea": 652,
+      "columna": "string",
+      "id": "1000811",
+      "original": "but the Sequel Curse has reset your level and all of your gear!",
+      "traduccion": "¡pero la Sequel Curse ha reiniciado tu nivel y borrado todo tu equipo!"
+    },
+    {
+      "linea": 653,
+      "columna": "string",
+      "id": "1000812",
+      "original": "Still, destiny waits for no one.",
+      "traduccion": "Aun así, el destino no espera a nadie."
+    },
+    {
+      "linea": 654,
+      "columna": "string",
+      "id": "1000813",
+      "original": "As you're overcome with grief,",
+      "traduccion": "Justo cuando la tristeza se apodera de ti,"
+    },
+    {
+      "linea": 655,
+      "columna": "string",
+      "id": "1000814",
+      "original": "Lord Goblin Peyang III appears before you, even though you beat him before!",
+      "traduccion": "¡Lord Goblin Peyang III aparece ante ti, aunque ya lo derrotaste una vez!"
+    },
+    {
+      "linea": 656,
+      "columna": "string",
+      "id": "1000815",
+      "original": "If you want to fight, go to 14. If you want to turn back, go to 14.",
+      "traduccion": "Si quieres luchar, ve al 14. Si quieres dar media vuelta, ve al 14."
+    },
+    {
+      "linea": 657,
+      "columna": "string",
+      "id": "1000816",
+      "original": "Hmm?",
+      "traduccion": "¿Mmm?"
+    },
+    {
+      "linea": 659,
+      "columna": "string",
+      "id": "1000818",
+      "original": "It's a magic cauldron that grants wishes.",
+      "traduccion": "Es un caldero mágico que concede deseos."
+    },
+    {
+      "linea": 660,
+      "columna": "string",
+      "id": "1000819",
+      "original": "The sky is high. The earth is vast. Sing life's praises.",
+      "traduccion": "El cielo es alto. La tierra es vasta. Canta alabanzas a la vida."
+    },
+    {
+      "linea": 661,
+      "columna": "string",
+      "id": "1000820",
+      "original": "A joyous, resounding ode,",
+      "traduccion": "Una oda alegre y resonante,"
+    },
+    {
+      "linea": 662,
+      "columna": "string",
+      "id": "1000821",
+      "original": "and a melody of prayer and love.",
+      "traduccion": "y una melodía de plegaria y amor."
+    },
+    {
+      "linea": 663,
+      "columna": "string",
+      "id": "1000822",
+      "original": "The world brims with beauty.",
+      "traduccion": "El mundo rebosa de belleza."
+    },
+    {
+      "linea": 664,
+      "columna": "string",
+      "id": "1000823",
+      "original": "Humans are full of beauty.",
+      "traduccion": "Los seres humanos rebosan de belleza."
+    },
+    {
+      "linea": 665,
+      "columna": "string",
+      "id": "1000824",
+      "original": "...I felt that they were beautiful...",
+      "traduccion": "…Me parecieron hermosos…"
+    },
+    {
+      "linea": 666,
+      "columna": "string",
+      "id": "1000825",
+      "original": "...thAt'S RIGHT, cOme bacK, coMe bACk, ComE BaCk...",
+      "traduccion": "…AsÍ Es, VUeLvE, vuELvE, VuelVE…"
+    },
+    {
+      "linea": 667,
+      "columna": "string",
+      "id": "1000826",
+      "original": "...MorE, MoRe, morE, mOrE...",
+      "traduccion": "…MáS, MÁs, máS, mÁs…"
+    },
+    {
+      "linea": 668,
+      "columna": "string",
+      "id": "1000827",
+      "original": "...go, DoN'T gO, StAy...",
+      "traduccion": "…veTe, NO Te VAYas, QuéDaTe…"
+    },
+    {
+      "linea": 669,
+      "columna": "string",
+      "id": "1000828",
+      "original": "...nO nO No nO...!",
+      "traduccion": "…¡nO nO No nO…!"
+    },
+    {
+      "linea": 670,
+      "columna": "string",
+      "id": "1000829",
+      "original": "...STay HErE, ForevER",
+      "traduccion": "…QUéDaTe AqUÍ, pAra SIEmPrE"
+    },
+    {
+      "linea": 671,
+      "columna": "string",
+      "id": "1000830",
+      "original": "......WhAt A teRrIBLe lie",
+      "traduccion": "……QUé MeNTiRa TAn tErrIBLe"
+    },
+    {
+      "linea": 672,
+      "columna": "string",
+      "id": "1000831",
+      "original": "...She was in a near-death state for a long time.",
+      "traduccion": "…Estuvo al borde de la muerte durante mucho tiempo."
+    },
+    {
+      "linea": 673,
+      "columna": "string",
+      "id": "1000840",
+      "original": "Japunika Assassination Manual",
+      "traduccion": "Manual de asesinato Japunika"
+    },
+    {
+      "linea": 674,
+      "columna": "string",
+      "id": "1000843",
+      "original": "Review / Revenge",
+      "traduccion": "Repaso / Venganza"
+    }
+  ]
+}

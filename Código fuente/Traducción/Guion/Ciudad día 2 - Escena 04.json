@@ -1,0 +1,350 @@
+{
+  "sha256_origen": "0f34047053bf1b9b65267c6e203accf01c3e962f3ee3f23bebdb654205a656a0",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1gfmn6a17p7tn37pcvucb8evo9.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "13064",
+      "original": "I stop by Mount Miyama on a whim.[lr]",
+      "traduccion": "Por un impulso, me paso por el monte Miyama.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "13065",
+      "original": "\"...Oh?\"[lr]",
+      "traduccion": "\"...¿Ah?\"[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "13066",
+      "original": "There's Rider. It doesn't seem like she has work today, but... She's acting weird.",
+      "traduccion": "Ahí está Rider. No parece que trabaje hoy, pero... se comporta raro."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "13068",
+      "original": "[font italic=true]...Is she buying groceries?[font italic=false][lr]",
+      "traduccion": "[font italic=true]...¿Está comprando comida?[font italic=false][lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "13069",
+      "original": "She's looking back and forth at the products at the storefront and the note in her hand and is scrunching her eyebrows.",
+      "traduccion": "Mira una y otra vez los productos del puesto y la nota que tiene en la mano, con el ceño fruncido."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "13070",
+      "original": "\"......Ahh.\"[lr]",
+      "traduccion": "\"......Aaah.\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "13071",
+      "original": "She's sighing.[lr]",
+      "traduccion": "Está suspirando.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "13072",
+      "original": "[chgfg time=300 storage=ライダー私服01e(遠) textoff=0]It seems like the lady can't help but be curious about Rider too.[lr]",
+      "traduccion": "[chgfg time=300 storage=ライダー私服01e(遠) textoff=0]Hasta la señora del puesto parece preguntarse qué hace Rider.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "13073",
+      "original": "I feel like Rider's shopping won't end until the sun sets at this rate.",
+      "traduccion": "A este paso, me parece que Rider seguirá haciendo la compra hasta que se ponga el sol."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "13074",
+      "original": "\"Hey. Rider, are you troubled by something?\"[lr]",
+      "traduccion": "\"Hola. Rider, ¿te preocupa algo?\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "13075",
+      "original": "\"Is that you, Shirou!?\"[lr]",
+      "traduccion": "\"¡¿Eres tú, Shirou?!\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "13076",
+      "original": "She must've really been focused on her note.[lr]",
+      "traduccion": "Debía de estar muy concentrada en la nota.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "13077",
+      "original": "For Rider, who usually notices if you enter within her five-meter radius, it's rare how she's surprised like this.",
+      "traduccion": "Rider suele notar hasta cuando te acercas a cinco metros de ella. Es raro que se sobresalte así."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "13078",
+      "original": "\"Oh... Are you shopping too, Shirou?\"[lr]",
+      "traduccion": "\"Ah... ¿Tú también estás de compras, Shirou?\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "13079",
+      "original": "\"Yeah. You're also shopping, right?\"[lr]",
+      "traduccion": "\"Sí. Tú también, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "13080",
+      "original": "[chgfg time=300 storage=ライダー私服01e(中) textoff=0]She seems to be disappointed that she's been caught.[lr]",
+      "traduccion": "[chgfg time=300 storage=ライダー私服01e(中) textoff=0]Parece contrariada porque la descubrí.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "13081",
+      "original": "She's acting so timid, which is hard to imagine from the usual dauntless Rider.",
+      "traduccion": "Está tan tímida que cuesta reconocer a la Rider intrépida de siempre."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "13082",
+      "original": "\"Shirou. May I ask you one thing?\"[lr]",
+      "traduccion": "\"Shirou. ¿Puedo preguntarte una cosa?\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "13083",
+      "original": "\"Hm?\"[lr]",
+      "traduccion": "\"¿Mmm?\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "13084",
+      "original": "\"Since when were you watching me?\"[lr]",
+      "traduccion": "\"¿Desde cuándo me estabas mirando?\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "13085",
+      "original": "\"Since you seemed to be troubled looking at the note here... Could it be that you're not good at shopping, Rider?\"",
+      "traduccion": "\"Desde que te vi preocupada mirando la nota... ¿Será que no se te da bien hacer la compra, Rider?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "13086",
+      "original": "You couldn't possibly say that she's good at it after watching her.[lr]",
+      "traduccion": "Después de verla, nadie diría que se le da bien.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "13087",
+      "original": "Rider stares at me and drops her shoulders.",
+      "traduccion": "Rider me mira fijamente y baja los hombros."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "13088",
+      "original": "\"No... It would be easy if it were just a lightbulb.\"[lr]",
+      "traduccion": "\"No... Si solo tuviera que comprar una bombilla sería fácil.\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "13089",
+      "original": "Come to think of it, when the light went out the day before yesterday, Rider went to go buy it at lightning speed.",
+      "traduccion": "Ahora que lo pienso, cuando se fundió la luz anteayer, Rider fue a comprar una a la velocidad del rayo."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "13090",
+      "original": "\"So it means you have a weak point... Could it be food ingredients?\"[lr]",
+      "traduccion": "\"Así que tienes un punto débil... ¿Son los ingredientes para cocinar?\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "13091",
+      "original": "\"...You saw right through me.\"[lr]",
+      "traduccion": "\"...Me has descubierto.\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "13092",
+      "original": "[chgfg time=300 storage=ライダー私服01e(中) textoff=0]Rider nods.[lr]",
+      "traduccion": "[chgfg time=300 storage=ライダー私服01e(中) textoff=0]Rider asiente.[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "13093",
+      "original": "I feel guilty for admiring such a beauty in the middle of the busy street.",
+      "traduccion": "Me da un poco de culpa quedarme admirando a una mujer tan hermosa en plena calle, con tanta gente alrededor."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "13094",
+      "original": "\"But, you have a list, right?\"[lr]",
+      "traduccion": "\"Pero tienes una lista, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "13095",
+      "original": "\"Yes, Sakura told me what I need to get.\"[lr]",
+      "traduccion": "\"Sí, Sakura me dijo qué tengo que comprar.\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "13096",
+      "original": "It shouldn't be hard if there's a shopping list that Sakura, the current leader of the kitchen, made.",
+      "traduccion": "No debería ser difícil con una lista de compras hecha por Sakura, que ahora lleva las riendas de la cocina."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "13097",
+      "original": "\"It is this, but...\"[lr]",
+      "traduccion": "\"Es esto, pero...\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "13098",
+      "original": "Rider shows me the list.[lr]",
+      "traduccion": "Rider me muestra la lista.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "13099",
+      "original": "It says, \"two heads of lettuce\" and \"chicken\" in Sakura's neat handwriting.",
+      "traduccion": "Dice \"dos cabezas de lechuga\" y \"pollo\" con la letra pulcra de Sakura."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "13100",
+      "original": "\"Oh. It's easy if you have this.\"[lr]",
+      "traduccion": "\"Ah. Con esto es fácil.\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "13101",
+      "original": "\"It must be easy for you since you cook.[lr]",
+      "traduccion": "\"Para ti debe de ser fácil, porque cocinas.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "13102",
+      "original": "However, it is too vague for someone like me who does not cook.\"[lr]",
+      "traduccion": "Sin embargo, para alguien como yo, que no cocina, es demasiado imprecisa.\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "13103",
+      "original": "[font italic=true]Huh...?[font italic=false][lr]",
+      "traduccion": "[font italic=true]¿Eh...?[font italic=false][lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "13104",
+      "original": "I don't get what she's trying to say.",
+      "traduccion": "No entiendo lo que quiere decir."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "13105",
+      "original": "\"...Well, for example, if it's a tomato...\"[lr]",
+      "traduccion": "\"...Bueno, por ejemplo, si se trata de tomates...\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "13106",
+      "original": "Rider points at bright red tomatoes that are 312 yen for three and 530 yen for six.[lr]",
+      "traduccion": "Rider señala unos tomates rojos y brillantes. Tres cuestan 312 yenes y seis, 530.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "13107",
+      "original": "...If I were to choose, then I think I would get the six-pack. There won't be enough for salad if I don't have that much...",
+      "traduccion": "...Yo me llevaría el paquete de seis. Con menos no nos alcanza para la ensalada..."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "13108",
+      "original": "\"There are differences in the producing area and price, but it is hard for me to decide which one Sakura would prefer.\"[lr]",
+      "traduccion": "\"Son de distintos lugares y tienen precios diferentes, pero me cuesta decidir cuáles preferiría Sakura.\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "13109",
+      "original": "\"...Isn't the one that's cheaper by unit fine?\"[lr]",
+      "traduccion": "\"...¿No basta con llevar los que salen más baratos por unidad?\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "13110",
+      "original": "We aren't that particular when it comes to tomatoes.[lr]",
+      "traduccion": "No somos tan exigentes con los tomates.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "13111",
+      "original": "Tohsaka seems to have her own opinion, but I bet Sakura isn't like that.",
+      "traduccion": "Tohsaka parece tener sus propias preferencias, pero seguro que a Sakura le da igual."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "13112",
+      "original": "\"Tomatoes and lettuce are still fine. When it comes to potatoes, there's baron potatoes and May Queen potatoes, so it makes me troubled not knowing which food she plans to use them for.\"",
+      "traduccion": "\"Con los tomates y la lechuga todavía me las arreglo. Pero con las papas hay de tipo Baron y de tipo May Queen. Si no sé qué plato piensa preparar, no sé cuáles elegir.\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "13113",
+      "original": "\"If this was meat, then there's home-grown and foreign-grown, even within home-grown there's wagyu and brand name, plus there are ones where the price per gram is mixed, and when there are sale items on top of that, I become stunned.\"[lr]",
+      "traduccion": "\"Si es carne, hay nacional e importada. Entre las nacionales están el wagyu y las de marca. También varía el precio por gramo y, si encima hay productos en oferta, me quedo en blanco.\"[lr]"
+    }
+  ]
+}

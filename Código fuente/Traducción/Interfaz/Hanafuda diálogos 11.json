@@ -1,0 +1,483 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5479,
+      "columna": "string",
+      "id": "324994",
+      "original": "旦那、イケるぜ！",
+      "traduccion": "¡Jefe, podemos hacerlo!"
+    },
+    {
+      "linea": 5480,
+      "columna": "string",
+      "id": "324995",
+      "original": "そっか、じゃあ勝てるよな旦那！",
+      "traduccion": "Ah, bueno. ¡Entonces podemos ganar, jefe!"
+    },
+    {
+      "linea": 5481,
+      "columna": "string",
+      "id": "324996",
+      "original": "楽しそうだなあ、旦那！",
+      "traduccion": "¡Esto pinta divertido, jefe!"
+    },
+    {
+      "linea": 5482,
+      "columna": "string",
+      "id": "324997",
+      "original": "あーあ……",
+      "traduccion": "Ay, ay..."
+    },
+    {
+      "linea": 5483,
+      "columna": "string",
+      "id": "324998",
+      "original": "あ、それ……",
+      "traduccion": "Ah, esa..."
+    },
+    {
+      "linea": 5484,
+      "columna": "string",
+      "id": "324999",
+      "original": "よし、調子いいな！",
+      "traduccion": "¡Bien, vamos de maravilla!"
+    },
+    {
+      "linea": 5485,
+      "columna": "string",
+      "id": "325000",
+      "original": "オーケー。ＣＯＯＬに決まった！",
+      "traduccion": "Bien. ¡Quedó COOL!"
+    },
+    {
+      "linea": 5486,
+      "columna": "string",
+      "id": "325001",
+      "original": "スパッと一振り。はいバラバラね♪",
+      "traduccion": "Un tajo rápido. Y listo, todo en pedacitos♪"
+    },
+    {
+      "linea": 5487,
+      "columna": "string",
+      "id": "325002",
+      "original": "それが……それが人間のやることかよォォォッ！！",
+      "traduccion": "¡¿Eso... eso es algo que haría un ser humaaaano?!"
+    },
+    {
+      "linea": 5488,
+      "columna": "string",
+      "id": "325003",
+      "original": "くそ、そんなんアリなのかよ！",
+      "traduccion": "¡Maldición! ¡¿Eso se vale?!"
+    },
+    {
+      "linea": 5489,
+      "columna": "string",
+      "id": "325004",
+      "original": "あいよ、旦那！",
+      "traduccion": "¡Entendido, jefe!"
+    },
+    {
+      "linea": 5490,
+      "columna": "string",
+      "id": "325005",
+      "original": "いくぜ、勝負！",
+      "traduccion": "¡Vamos, a la pelea!"
+    },
+    {
+      "linea": 5491,
+      "columna": "string",
+      "id": "325006",
+      "original": "旦那ァァァッ！　最高のＣｏｏｏｏＬを見せてくれェッ！！",
+      "traduccion": "¡Jefeee! ¡Demuéstrame lo más CooooL que tienes!"
+    },
+    {
+      "linea": 5492,
+      "columna": "string",
+      "id": "325007",
+      "original": "ははは、いいっていいって。\tこっちもこっちでテキトーに遊んでるからさ",
+      "traduccion": "Ja, ja, ja, está bien, en serio.\tNosotros también estamos jugando un poco al azar."
+    },
+    {
+      "linea": 5493,
+      "columna": "string",
+      "id": "325008",
+      "original": "ちぇっ……ＣＯＯＬじゃないなぁ、ＨＯＴでもない",
+      "traduccion": "Tsk... Eso no es COOL. Tampoco es HOT."
+    },
+    {
+      "linea": 5494,
+      "columna": "string",
+      "id": "325009",
+      "original": "あ、終わった？\tじゃ、続きやろーぜー",
+      "traduccion": "Ah, ¿ya terminó?\tBueno, sigamos jugando."
+    },
+    {
+      "linea": 5495,
+      "columna": "string",
+      "id": "325010",
+      "original": "いいねぇ、勝敗はコインの裏表！\t簡単に引っ繰り返るから面白いよなぁ！",
+      "traduccion": "¡Qué bien! Ganar y perder son las caras de una moneda.\t¡Lo divertido es lo fácil que se da vuelta!"
+    },
+    {
+      "linea": 5496,
+      "columna": "string",
+      "id": "325011",
+      "original": "あ、この怪魔ちゃんたちはこっちの武器だからノーカンで♪",
+      "traduccion": "Ah, estos monstruitos son nuestras armas, así que no cuentan♪"
+    },
+    {
+      "linea": 5497,
+      "columna": "string",
+      "id": "325012",
+      "original": "あいたたた……。",
+      "traduccion": "Ay, ay, ay..."
+    },
+    {
+      "linea": 5498,
+      "columna": "string",
+      "id": "325013",
+      "original": "おじさん、はじまるよ",
+      "traduccion": "Tío, ya empieza."
+    },
+    {
+      "linea": 5499,
+      "columna": "string",
+      "id": "325014",
+      "original": "五光か赤タン",
+      "traduccion": "Goko o Akatan."
+    },
+    {
+      "linea": 5500,
+      "columna": "string",
+      "id": "325015",
+      "original": "そ、それは厳しいなあ、はは、は……",
+      "traduccion": "E-eso va a estar difícil. Ja, ja..."
+    },
+    {
+      "linea": 5501,
+      "columna": "string",
+      "id": "325016",
+      "original": "ランスさん",
+      "traduccion": "Lance-san."
+    },
+    {
+      "linea": 5502,
+      "columna": "string",
+      "id": "325017",
+      "original": "……………",
+      "traduccion": "..."
+    },
+    {
+      "linea": 5503,
+      "columna": "string",
+      "id": "325018",
+      "original": "これで、あんしん",
+      "traduccion": "Así... ya estoy tranquila."
+    },
+    {
+      "linea": 5504,
+      "columna": "string",
+      "id": "325019",
+      "original": "……まわりには敵しかいないよ、おじさん",
+      "traduccion": "...Solo hay enemigos alrededor, tío."
+    },
+    {
+      "linea": 5505,
+      "columna": "string",
+      "id": "325020",
+      "original": "……はしゃがなくていいよ、おじさん",
+      "traduccion": "...No hace falta que te entusiasmes tanto, tío."
+    },
+    {
+      "linea": 5506,
+      "columna": "string",
+      "id": "325021",
+      "original": "多いから、まとめるね",
+      "traduccion": "Hay muchas, así que voy a juntarlas."
+    },
+    {
+      "linea": 5507,
+      "columna": "string",
+      "id": "325022",
+      "original": "……よかった",
+      "traduccion": "...Qué bien."
+    },
+    {
+      "linea": 5508,
+      "columna": "string",
+      "id": "325023",
+      "original": "にばい、にばい",
+      "traduccion": "El doble, el doble."
+    },
+    {
+      "linea": 5509,
+      "columna": "string",
+      "id": "325024",
+      "original": "よいしょっ、と……",
+      "traduccion": "A ver... así..."
+    },
+    {
+      "linea": 5510,
+      "columna": "string",
+      "id": "325025",
+      "original": "……それは麻雀だよ、おじさん",
+      "traduccion": "...Eso es mahjong, tío."
+    },
+    {
+      "linea": 5511,
+      "columna": "string",
+      "id": "325026",
+      "original": "…………ざんねんでした",
+      "traduccion": "...Qué pena."
+    },
+    {
+      "linea": 5512,
+      "columna": "string",
+      "id": "325027",
+      "original": "いまは現実をみて、おじさん",
+      "traduccion": "Mira la realidad, tío."
+    },
+    {
+      "linea": 5513,
+      "columna": "string",
+      "id": "325028",
+      "original": "いたくない、いたく、ない……",
+      "traduccion": "No duele, no... duele..."
+    },
+    {
+      "linea": 5514,
+      "columna": "string",
+      "id": "325029",
+      "original": "ねくすと、すぺーす",
+      "traduccion": "Next Space."
+    },
+    {
+      "linea": 5515,
+      "columna": "string",
+      "id": "325030",
+      "original": "……勝負は次にもちこしだね……",
+      "traduccion": "...Tendremos que decidirlo en la próxima mano..."
+    },
+    {
+      "linea": 5516,
+      "columna": "string",
+      "id": "325031",
+      "original": "おじさんが欲ばりだから……",
+      "traduccion": "Eso pasa por codicioso, tío..."
+    },
+    {
+      "linea": 5517,
+      "columna": "string",
+      "id": "325032",
+      "original": "……チェケラ",
+      "traduccion": "...Check it out."
+    },
+    {
+      "linea": 5518,
+      "columna": "string",
+      "id": "325033",
+      "original": "グレイト・いんせくと・おじさん！",
+      "traduccion": "¡Gran tío insecto!"
+    },
+    {
+      "linea": 5519,
+      "columna": "string",
+      "id": "325034",
+      "original": "ぴかぴか光る、きれいなお札",
+      "traduccion": "Una carta bonita que brilla mucho."
+    },
+    {
+      "linea": 5520,
+      "columna": "string",
+      "id": "325035",
+      "original": "あ……",
+      "traduccion": "Ah..."
+    },
+    {
+      "linea": 5521,
+      "columna": "string",
+      "id": "325036",
+      "original": "あとあと祟るよ、おじさん",
+      "traduccion": "Te va a pasar factura, tío."
+    },
+    {
+      "linea": 5522,
+      "columna": "string",
+      "id": "325037",
+      "original": "………………",
+      "traduccion": "..."
+    },
+    {
+      "linea": 5523,
+      "columna": "string",
+      "id": "325038",
+      "original": "持っていかれちゃったね……",
+      "traduccion": "Se la llevaron..."
+    },
+    {
+      "linea": 5524,
+      "columna": "string",
+      "id": "325039",
+      "original": "……ずるい、です",
+      "traduccion": "...Eso es trampa."
+    },
+    {
+      "linea": 5525,
+      "columna": "string",
+      "id": "325040",
+      "original": "おじさん、気をつけて",
+      "traduccion": "Tío, ten cuidado."
+    },
+    {
+      "linea": 5526,
+      "columna": "string",
+      "id": "325041",
+      "original": "ま、まかせて……",
+      "traduccion": "D-déjamelo a mí..."
+    },
+    {
+      "linea": 5527,
+      "columna": "string",
+      "id": "325042",
+      "original": "ま、まかせて……",
+      "traduccion": "D-déjamelo a mí..."
+    },
+    {
+      "linea": 5528,
+      "columna": "string",
+      "id": "325043",
+      "original": "お酒におぼれたね、おじさん",
+      "traduccion": "Te ahogaste en sake, tío."
+    },
+    {
+      "linea": 5529,
+      "columna": "string",
+      "id": "325044",
+      "original": "……おじさん、気を静めて",
+      "traduccion": "...Tío, cálmate."
+    },
+    {
+      "linea": 5530,
+      "columna": "string",
+      "id": "325045",
+      "original": "だいじょうぶ、雁夜おじさん？",
+      "traduccion": "¿Estás bien, Kariya-ojisan?"
+    },
+    {
+      "linea": 5531,
+      "columna": "string",
+      "id": "325046",
+      "original": "おじさん、輸血パック……！",
+      "traduccion": "¡Tío, la bolsa de sangre...!"
+    },
+    {
+      "linea": 5532,
+      "columna": "string",
+      "id": "325047",
+      "original": "やられちゃったね",
+      "traduccion": "Nos atraparon, ¿verdad?"
+    },
+    {
+      "linea": 5533,
+      "columna": "string",
+      "id": "325048",
+      "original": "……ほしかったんだけどな……",
+      "traduccion": "...Y yo que la quería..."
+    },
+    {
+      "linea": 5534,
+      "columna": "string",
+      "id": "325049",
+      "original": "……許せない",
+      "traduccion": "...No te lo perdono."
+    },
+    {
+      "linea": 5535,
+      "columna": "string",
+      "id": "325050",
+      "original": "おじさん、宝具も知らないんだね……",
+      "traduccion": "Tío, ni siquiera sabes qué es un Noble Phantasm..."
+    },
+    {
+      "linea": 5536,
+      "columna": "string",
+      "id": "325051",
+      "original": "ゴーゴー、虫おじさん",
+      "traduccion": "¡Vamos, vamos, tío insecto!"
+    },
+    {
+      "linea": 5537,
+      "columna": "string",
+      "id": "325052",
+      "original": "……はい、おじさん",
+      "traduccion": "...Sí, tío."
+    },
+    {
+      "linea": 5538,
+      "columna": "string",
+      "id": "325053",
+      "original": "……わたしのおじさんはわりとダニ。\t早く諦めればいいと思う……",
+      "traduccion": "...Mi tío es un ácaro, más o menos.\tCreo que debería rendirse de una vez..."
+    },
+    {
+      "linea": 5539,
+      "columna": "string",
+      "id": "325054",
+      "original": "ランスさん。おじさん、また息してないよ",
+      "traduccion": "Lance-san. El tío dejó de respirar otra vez."
+    },
+    {
+      "linea": 5540,
+      "columna": "string",
+      "id": "325055",
+      "original": "……おじさん、怖くないの……？",
+      "traduccion": "...Tío, ¿no tienes miedo...?"
+    },
+    {
+      "linea": 5541,
+      "columna": "string",
+      "id": "325056",
+      "original": "心得ました。アイリスフィール",
+      "traduccion": "Entendido, Irisviel."
+    },
+    {
+      "linea": 5542,
+      "columna": "string",
+      "id": "325057",
+      "original": "（何だ、この不吉な予感は……？）",
+      "traduccion": "(¿Qué es este presentimiento tan siniestro...?)"
+    },
+    {
+      "linea": 5543,
+      "columna": "string",
+      "id": "325058",
+      "original": "勝利をもって我が正道に証を立てる！",
+      "traduccion": "¡Mi victoria probará que mi camino es el justo!"
+    },
+    {
+      "linea": 5544,
+      "columna": "string",
+      "id": "325059",
+      "original": "勝機！",
+      "traduccion": "¡Es nuestra oportunidad!"
+    },
+    {
+      "linea": 5545,
+      "columna": "string",
+      "id": "325060",
+      "original": "そこだ！",
+      "traduccion": "¡Ahí!"
+    },
+    {
+      "linea": 5546,
+      "columna": "string",
+      "id": "325061",
+      "original": "陣形を組みます",
+      "traduccion": "Adoptaré una formación."
+    }
+  ]
+}

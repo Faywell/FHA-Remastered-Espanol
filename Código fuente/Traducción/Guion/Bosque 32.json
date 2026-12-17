@@ -1,0 +1,140 @@
+{
+  "sha256_origen": "a6a8bb1ef0bc9a298ef6ddc98b24ed1266199c4f583a7ac40aa3764ea8264378",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7boisehm98uumj8v7ngpr2jeb2.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "19846",
+      "original": "I'm happy Illya's thinking of me, but I should go back to the city.[lr]",
+      "traduccion": "Me alegra que Illya piense en mí, pero debo volver a la ciudad.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "19847",
+      "original": "The Holy Grail War is back.[lr]",
+      "traduccion": "La Holy Grail War regresó.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "19848",
+      "original": "I didn't tell anyone I was going to the castle. The others must be worried.",
+      "traduccion": "No le dije a nadie que venía al castillo. Los demás deben de estar preocupados."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "19849",
+      "original": "\"No, I'm going home today, Illya. Let's have a sleepover when I come back to play next time.\"[lr]",
+      "traduccion": "\"No, hoy me voy a casa, Illya. La próxima vez que venga a jugar, me quedo a dormir.\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "19850",
+      "original": "\"Aww. It's such a long way back, though.[lr]",
+      "traduccion": "\"Aay. Pero queda tan lejos...[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "19851",
+      "original": "You're still thinking about Sakura and the others even at a time like this.\"",
+      "traduccion": "Hasta en un momento como este sigues pensando en Sakura y los demás.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "19852",
+      "original": "\"Don't be unreasonable, Mistress.[lr]",
+      "traduccion": "\"No sea injusta, señora.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "19853",
+      "original": "Go, Leysritt. Master Emiya is departing. Escort him to the forest.\"[lr]",
+      "traduccion": "Ve, Leysritt. Master Emiya se marcha. Acompáñalo al bosque.\"[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "19854",
+      "original": "\"...Okay. Too bad. Shirou's leaving.\"[lr]",
+      "traduccion": "\"...Está bien. Qué lástima. Shirou se va.\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "19855",
+      "original": "That settles that.[lr]",
+      "traduccion": "Eso resuelve el asunto.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "19856",
+      "original": "It's a bummer, but we'll say goodbye for today.[wm canskip=0][clfg textoff=0 pos=all rule=シャッター左から time=400]",
+      "traduccion": "Es una pena, pero por hoy nos despedimos.[wm canskip=0][clfg textoff=0 pos=all rule=シャッター左から time=400]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "19857",
+      "original": "\"See you later, Illya! I'll come hang out another time!\"[lr]",
+      "traduccion": "\"¡Hasta luego, Illya! ¡Volveré otro día a pasar el rato!\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "19858",
+      "original": "I wave and say farewell.[lr]",
+      "traduccion": "Me despido con la mano.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "19859",
+      "original": "\"Oh, Shirou... Okay. I'll have you spend the night next time. It's a promise, Shirou!\"[lr]",
+      "traduccion": "\"Ay, Shirou... Bueno. La próxima vez haré que pases la noche. ¡Es una promesa, Shirou!\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "19860",
+      "original": "\"I am impressed by your decorum, Master Emiya.\"",
+      "traduccion": "\"Me impresiona tu decoro, Master Emiya.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "19861",
+      "original": "Leys walks me out of the lobby.[lr]",
+      "traduccion": "Leys me acompaña fuera del vestíbulo.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "19862",
+      "original": "It's going to be nighttime by the time I'm back in the city.[lr]",
+      "traduccion": "Será de noche cuando vuelva a la ciudad.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "19863",
+      "original": "Now...how should I spend the last night?",
+      "traduccion": "Ahora... ¿cómo pasaré la última noche?"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "919856",
+      "original": "It's a bummer, but we'll say goodbye for today.[r]",
+      "traduccion": "Es una pena, pero por hoy nos despedimos.[r]"
+    }
+  ]
+}

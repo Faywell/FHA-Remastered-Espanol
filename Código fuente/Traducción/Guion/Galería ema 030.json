@@ -1,0 +1,35 @@
+{
+  "sha256_origen": "36fc88fddc5b632417f06bfbc265beb26fe1a55dee81005bbdce12e2aad81a61",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0m2psfd8qvf06n9sja3e174cbe.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41633",
+      "original": "\"Promotional illustration #1. We'll call it promo art, for short.\"",
+      "traduccion": "\"Ilustración promocional n.º 1. Diremos «arte promocional» para abreviar.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41634",
+      "original": "\"It's rare to get a glimpse of Taiga Fujimura's feet.\"",
+      "traduccion": "\"Es raro llegar a verle los pies a Taiga Fujimura.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41635",
+      "original": "\"Huh? Loafers?[br]I always had the impression she wears slippers everywhere.\"",
+      "traduccion": "\"¿Eh? ¿Mocasines?[br]Siempre pensé que iba en pantuflas a todas partes.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41636",
+      "original": "\"Even she isn't that ill-mannered.\"",
+      "traduccion": "\"Ni ella tiene tan malos modales.\""
+    }
+  ]
+}

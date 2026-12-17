@@ -1,0 +1,455 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 6541,
+      "columna": "string",
+      "id": "323170",
+      "original": "バヴ＝イル",
+      "traduccion": "Bab-ilu"
+    },
+    {
+      "linea": 6542,
+      "columna": "string",
+      "id": "323171",
+      "original": "ポトニアテローン",
+      "traduccion": "Potnia Theron"
+    },
+    {
+      "linea": 6543,
+      "columna": "string",
+      "id": "323172",
+      "original": "ソドムズフォール",
+      "traduccion": "Sodom's Fall"
+    },
+    {
+      "linea": 6544,
+      "columna": "string",
+      "id": "323173",
+      "original": "カレイドスコープ",
+      "traduccion": "Kaleidoscope"
+    },
+    {
+      "linea": 6545,
+      "columna": "string",
+      "id": "323174",
+      "original": "ローアイアス",
+      "traduccion": "Rho Aias"
+    },
+    {
+      "linea": 6546,
+      "columna": "string",
+      "id": "323175",
+      "original": "全力砲撃",
+      "traduccion": "Bombardeo a máxima potencia"
+    },
+    {
+      "linea": 6547,
+      "columna": "string",
+      "id": "323176",
+      "original": "ゴモラズブレイズ",
+      "traduccion": "Gomorrah's Blaze"
+    },
+    {
+      "linea": 6548,
+      "columna": "string",
+      "id": "323177",
+      "original": "呪層界・胎蔵曼荼羅",
+      "traduccion": "Cursed Boundary: Womb Realm Mandala"
+    },
+    {
+      "linea": 6549,
+      "columna": "string",
+      "id": "323251",
+      "original": "劣勢の場合のみ、点差が半分(端数切り上げ)になるまで相手の持ち点を減少させる。",
+      "traduccion": "Solo cuando vas perdiendo, reduce los puntos del rival hasta dejar la diferencia en la mitad, redondeada hacia arriba."
+    },
+    {
+      "linea": 6550,
+      "columna": "string",
+      "id": "323252",
+      "original": "八月のコウ札「芒に月」を含む役であがった時、[sniping_damage]文の追加ダメージを与える。",
+      "traduccion": "Si cierras con una combinación que incluye Hierba de las pampas con luna, la carta Ko de agosto, infliges [sniping_damage] mon de daño adicional."
+    },
+    {
+      "linea": 6551,
+      "columna": "string",
+      "id": "323253",
+      "original": "敵味方とも役の文数を倍にする。",
+      "traduccion": "Duplica el valor en mon de las combinaciones de ambos bandos."
+    },
+    {
+      "linea": 6552,
+      "columna": "string",
+      "id": "323254",
+      "original": "[hakkyokuken_power]文以下のダメージを受けたときに、同じダメージを敵に与える。",
+      "traduccion": "Al sufrir [hakkyokuken_power] mon de daño o menos, infliges el mismo daño al rival."
+    },
+    {
+      "linea": 6553,
+      "columna": "string",
+      "id": "323255",
+      "original": "相手にそのターン「こいこい」させない(1文ダメージを負う)。",
+      "traduccion": "Impide que el rival elija Koi-Koi ese turno. Recibes 1 mon de daño."
+    },
+    {
+      "linea": 6554,
+      "columna": "string",
+      "id": "323256",
+      "original": "ランダムに役を成立させる(4文ダメージを負う)。",
+      "traduccion": "Completa una combinación al azar. Recibes 4 mon de daño."
+    },
+    {
+      "linea": 6555,
+      "columna": "string",
+      "id": "323257",
+      "original": "宝具の使用で受けた雁夜のダメージを回復する。",
+      "traduccion": "Cura el daño que Kariya recibió por usar un Noble Phantasm."
+    },
+    {
+      "linea": 6556,
+      "columna": "string",
+      "id": "323258",
+      "original": "け、毛が……。",
+      "traduccion": "E-el pelo..."
+    },
+    {
+      "linea": 6557,
+      "columna": "string",
+      "id": "323259",
+      "original": "[gei_jarg_life]文までのダメージを無効化する。",
+      "traduccion": "Anula hasta [gei_jarg_life] mon de daño."
+    },
+    {
+      "linea": 6558,
+      "columna": "string",
+      "id": "323260",
+      "original": "敵の一人の宝具を無効化する。",
+      "traduccion": "Anula el Noble Phantasm de un rival."
+    },
+    {
+      "linea": 6559,
+      "columna": "string",
+      "id": "323261",
+      "original": "敵に、強制的に「こいこい」させる。",
+      "traduccion": "Obliga al rival a elegir Koi-Koi."
+    },
+    {
+      "linea": 6560,
+      "columna": "string",
+      "id": "323262",
+      "original": "使ったラウンドであがると[via_expgnatio_power]文、次のラウンドでもあがると[via_expgnatio_power]文追加ダメージを与える。",
+      "traduccion": "Inflige [via_expgnatio_power] mon de daño adicional si cierras en esta ronda, y [via_expgnatio_power] más si también cierras en la siguiente."
+    },
+    {
+      "linea": 6561,
+      "columna": "string",
+      "id": "323263",
+      "original": "ラウンド終了時に[ironion_hetiroy_min]〜[ironion_hetiroy_max]文のダメージを与える。",
+      "traduccion": "Inflige de [ironion_hetiroy_min] a [ironion_hetiroy_max] mon de daño al final de la ronda."
+    },
+    {
+      "linea": 6562,
+      "columna": "string",
+      "id": "323264",
+      "original": "役によるダメージを半減させる。",
+      "traduccion": "Reduce a la mitad el daño de las combinaciones."
+    },
+    {
+      "linea": 6563,
+      "columna": "string",
+      "id": "323265",
+      "original": "背景が黄金劇場になり、薔薇が散るようになる。",
+      "traduccion": "El fondo se convierte en el teatro dorado y empiezan a caer rosas."
+    },
+    {
+      "linea": 6564,
+      "columna": "string",
+      "id": "323266",
+      "original": "役「月見で一杯」が成立していれば、[caradborg2_power]文の追加ダメージ。",
+      "traduccion": "Si la combinación Tsukimizake se completó, inflige [caradborg2_power] mon de daño adicional."
+    },
+    {
+      "linea": 6565,
+      "columna": "string",
+      "id": "323267",
+      "original": "2ターン以内にあがられた時、ダメージを半減させる。",
+      "traduccion": "Si el rival cierra en los dos turnos siguientes, reduce su daño a la mitad."
+    },
+    {
+      "linea": 6566,
+      "columna": "string",
+      "id": "323268",
+      "original": "[excalibur_proto_power]文の追加ダメージ。",
+      "traduccion": "Inflige [excalibur_proto_power] mon de daño adicional."
+    },
+    {
+      "linea": 6567,
+      "columna": "string",
+      "id": "323269",
+      "original": "[gob_min]〜[gob_max]枚のカス札をコウ札に変える。\t(同月のコウ札が山の中にあるときのみ)",
+      "traduccion": "Convierte de [gob_min] a [gob_max] cartas Kasu en cartas Ko.\t(Solo si quedan en el mazo cartas Ko de los mismos meses)"
+    },
+    {
+      "linea": 6568,
+      "columna": "string",
+      "id": "323270",
+      "original": "相手の役札を奪う。",
+      "traduccion": "Roba una carta capturada al rival."
+    },
+    {
+      "linea": 6569,
+      "columna": "string",
+      "id": "323271",
+      "original": "役のダメージを3倍にする。",
+      "traduccion": "Triplica el daño de las combinaciones."
+    },
+    {
+      "linea": 6570,
+      "columna": "string",
+      "id": "323272",
+      "original": "役のダメージを敵味方とも半分にする。",
+      "traduccion": "Reduce a la mitad el daño de las combinaciones de ambos bandos."
+    },
+    {
+      "linea": 6571,
+      "columna": "string",
+      "id": "323273",
+      "original": "あがった時に使用することで、役と同じダメージを与える。",
+      "traduccion": "Si lo usas al cerrar, infliges un daño igual al de tu combinación."
+    },
+    {
+      "linea": 6572,
+      "columna": "string",
+      "id": "323274",
+      "original": "相手の役をランダムに1つ破壊するが、[bestshelling_rate]%の確率で自分の役も1つ破壊される。",
+      "traduccion": "Destruye al azar una combinación del rival, con una probabilidad de [bestshelling_rate] % de perder también una propia."
+    },
+    {
+      "linea": 6573,
+      "columna": "string",
+      "id": "323275",
+      "original": "[rowaias_life]文までのダメージを無効化する。",
+      "traduccion": "Anula hasta [rowaias_life] mon de daño."
+    },
+    {
+      "linea": 6574,
+      "columna": "string",
+      "id": "323276",
+      "original": "相手の手札を[gommorrahs_blaze_min]〜[gommorrahs_blaze_max]枚ランダムに燃やす。",
+      "traduccion": "Quema al azar de [gommorrahs_blaze_min] a [gommorrahs_blaze_max] cartas de la mano rival."
+    },
+    {
+      "linea": 6575,
+      "columna": "string",
+      "id": "323277",
+      "original": "相手のMPを全て吸収する。(自軍が残り3文以下になったとき使用可能)",
+      "traduccion": "Absorbe todos los MP del rival. (Solo se puede usar cuando a tu equipo le quedan 3 mon o menos)"
+    },
+    {
+      "linea": 6576,
+      "columna": "string",
+      "id": "323500",
+      "original": "[name]([yaku_name]文)",
+      "traduccion": "[name] ([yaku_name] mon)"
+    },
+    {
+      "linea": 6577,
+      "columna": "string",
+      "id": "323501",
+      "original": "  11月のコウ札と、いずれかのコウ札を3枚集める。",
+      "traduccion": "Reúne la carta Ko de noviembre y otras tres cartas Ko cualesquiera."
+    },
+    {
+      "linea": 6578,
+      "columna": "string",
+      "id": "323502",
+      "original": "  [fuda_name]札を[yaku_num]枚集める。",
+      "traduccion": "Reúne [fuda_name]: [yaku_num] cartas."
+    },
+    {
+      "linea": 6579,
+      "columna": "string",
+      "id": "323503",
+      "original": "  (1枚増える毎に点数が1文あがる)",
+      "traduccion": "(Cada carta adicional suma 1 mon)"
+    },
+    {
+      "linea": 6580,
+      "columna": "string",
+      "id": "323504",
+      "original": "  下記の札をすべて集める",
+      "traduccion": "Reúne todas las cartas indicadas abajo."
+    },
+    {
+      "linea": 6581,
+      "columna": "string",
+      "id": "323505",
+      "original": "  下記の札を[yaku_num]枚集める",
+      "traduccion": "Reúne [yaku_num] de las cartas indicadas abajo."
+    },
+    {
+      "linea": 6582,
+      "columna": "string",
+      "id": "323506",
+      "original": "  (いずれかの代わりに11月のコウ札が入ると、",
+      "traduccion": "(Si sustituyes una de ellas por la carta Ko de noviembre,"
+    },
+    {
+      "linea": 6583,
+      "columna": "string",
+      "id": "323507",
+      "original": "  [ameshikou_name]となり[yaku_ten]文)",
+      "traduccion": "se convierte en [ameshikou_name] y vale [yaku_ten] mon)"
+    },
+    {
+      "linea": 6584,
+      "columna": "string",
+      "id": "323508",
+      "original": "  (他の[fuda_name]札が1枚増える毎に点数が1文あがる)",
+      "traduccion": "(Cada carta [fuda_name] adicional suma 1 mon)"
+    },
+    {
+      "linea": 6585,
+      "columna": "string",
+      "id": "323550",
+      "original": "五光",
+      "traduccion": "Goko"
+    },
+    {
+      "linea": 6586,
+      "columna": "string",
+      "id": "323551",
+      "original": "四光",
+      "traduccion": "Shiko"
+    },
+    {
+      "linea": 6587,
+      "columna": "string",
+      "id": "323552",
+      "original": "三光",
+      "traduccion": "Sanko"
+    },
+    {
+      "linea": 6588,
+      "columna": "string",
+      "id": "323553",
+      "original": "猪鹿蝶",
+      "traduccion": "Inoshikacho"
+    },
+    {
+      "linea": 6589,
+      "columna": "string",
+      "id": "323554",
+      "original": "赤短青短の重複",
+      "traduccion": "Akatan y Aotan"
+    },
+    {
+      "linea": 6590,
+      "columna": "string",
+      "id": "323555",
+      "original": "赤短",
+      "traduccion": "Akatan"
+    },
+    {
+      "linea": 6591,
+      "columna": "string",
+      "id": "323556",
+      "original": "青短",
+      "traduccion": "Aotan"
+    },
+    {
+      "linea": 6592,
+      "columna": "string",
+      "id": "323557",
+      "original": "タネ",
+      "traduccion": "Tane"
+    },
+    {
+      "linea": 6593,
+      "columna": "string",
+      "id": "323558",
+      "original": "タン",
+      "traduccion": "Tan"
+    },
+    {
+      "linea": 6594,
+      "columna": "string",
+      "id": "323559",
+      "original": "カス",
+      "traduccion": "Kasu"
+    },
+    {
+      "linea": 6595,
+      "columna": "string",
+      "id": "323560",
+      "original": "雨四光",
+      "traduccion": "Ame Shiko"
+    },
+    {
+      "linea": 6596,
+      "columna": "string",
+      "id": "323561",
+      "original": "花見酒",
+      "traduccion": "Hanamizake"
+    },
+    {
+      "linea": 6597,
+      "columna": "string",
+      "id": "323562",
+      "original": "月見酒",
+      "traduccion": "Tsukimizake"
+    },
+    {
+      "linea": 6598,
+      "columna": "string",
+      "id": "323563",
+      "original": "コウ",
+      "traduccion": "Ko"
+    },
+    {
+      "linea": 6599,
+      "columna": "string",
+      "id": "323564",
+      "original": "タネ",
+      "traduccion": "Tane"
+    },
+    {
+      "linea": 6600,
+      "columna": "string",
+      "id": "323565",
+      "original": "タン",
+      "traduccion": "Tan"
+    },
+    {
+      "linea": 6601,
+      "columna": "string",
+      "id": "323566",
+      "original": "カス",
+      "traduccion": "Kasu"
+    },
+    {
+      "linea": 6602,
+      "columna": "string",
+      "id": "323567",
+      "original": "消費MP",
+      "traduccion": "Costo en MP"
+    },
+    {
+      "linea": 6603,
+      "columna": "string",
+      "id": "323568",
+      "original": "相手が「勝負」の構え。宝具を使用しますか？",
+      "traduccion": "El rival se dispone a cerrar. ¿Usar un Noble Phantasm?"
+    },
+    {
+      "linea": 6604,
+      "columna": "string",
+      "id": "323569",
+      "original": "消費MP/現在MP",
+      "traduccion": "Costo en MP/MP actuales"
+    }
+  ]
+}

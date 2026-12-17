@@ -1,0 +1,665 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5301,
+      "columna": "string",
+      "id": "324815",
+      "original": "Leave this to me!",
+      "traduccion": "¡Déjamelo a mí!"
+    },
+    {
+      "linea": 5302,
+      "columna": "string",
+      "id": "324816",
+      "original": "An easy win, mongrel!",
+      "traduccion": "¡Una victoria fácil, mestizo!"
+    },
+    {
+      "linea": 5303,
+      "columna": "string",
+      "id": "324817",
+      "original": "This is going well. Not bad at all.",
+      "traduccion": "Esto va bien. Nada mal."
+    },
+    {
+      "linea": 5304,
+      "columna": "string",
+      "id": "324818",
+      "original": "It's what I want, of course. I'll stack them up.",
+      "traduccion": "Claro que es lo que quiero. Voy a apilarlas."
+    },
+    {
+      "linea": 5305,
+      "columna": "string",
+      "id": "324819",
+      "original": "As it should be!",
+      "traduccion": "¡Como debe ser!"
+    },
+    {
+      "linea": 5306,
+      "columna": "string",
+      "id": "324820",
+      "original": "You should praise my clean cardwork.",
+      "traduccion": "Deberías elogiar mi manejo impecable de las cartas."
+    },
+    {
+      "linea": 5307,
+      "columna": "string",
+      "id": "324821",
+      "original": "I demand a redo!",
+      "traduccion": "¡Exijo que se repita!"
+    },
+    {
+      "linea": 5308,
+      "columna": "string",
+      "id": "324822",
+      "original": "What...?",
+      "traduccion": "¿Qué...?"
+    },
+    {
+      "linea": 5309,
+      "columna": "string",
+      "id": "324823",
+      "original": "Ha! Gutless sacred sword wielder.",
+      "traduccion": "¡Ja! Portador de la espada sagrada sin agallas."
+    },
+    {
+      "linea": 5310,
+      "columna": "string",
+      "id": "324824",
+      "original": "Got a little greedy, there.",
+      "traduccion": "Ahí me ganó un poco la codicia."
+    },
+    {
+      "linea": 5311,
+      "columna": "string",
+      "id": "324825",
+      "original": "Why do you not call the match?",
+      "traduccion": "¿Por qué no declaras el cierre?"
+    },
+    {
+      "linea": 5312,
+      "columna": "string",
+      "id": "324826",
+      "original": "This is an opportunity for a king.",
+      "traduccion": "Esta es una oportunidad digna de un rey."
+    },
+    {
+      "linea": 5313,
+      "columna": "string",
+      "id": "324827",
+      "original": "You should feel honored. I really want that one.",
+      "traduccion": "Deberías sentirte honrado. Quiero esa de verdad."
+    },
+    {
+      "linea": 5314,
+      "columna": "string",
+      "id": "324828",
+      "original": "Hahahaha!",
+      "traduccion": "¡Ja, ja, ja, ja!"
+    },
+    {
+      "linea": 5315,
+      "columna": "string",
+      "id": "324829",
+      "original": "This usurpation will cost you dearly!",
+      "traduccion": "¡Esta usurpación te costará caro!"
+    },
+    {
+      "linea": 5316,
+      "columna": "string",
+      "id": "324830",
+      "original": "I hope you're prepared for the consequences of grave-robbing.",
+      "traduccion": "Espero que estés preparado para las consecuencias de saquear tumbas."
+    },
+    {
+      "linea": 5317,
+      "columna": "string",
+      "id": "324831",
+      "original": "I told you not to take that!",
+      "traduccion": "¡Te dije que no tomaras esa!"
+    },
+    {
+      "linea": 5318,
+      "columna": "string",
+      "id": "324832",
+      "original": "Your long-awaited card, my princess!",
+      "traduccion": "¡La carta que tanto esperabas, princesa mía!"
+    },
+    {
+      "linea": 5319,
+      "columna": "string",
+      "id": "324833",
+      "original": "Very good. Bring me the next one.",
+      "traduccion": "Muy bien. Tráeme la siguiente."
+    },
+    {
+      "linea": 5321,
+      "columna": "string",
+      "id": "324835",
+      "original": "The way you play... Ayaka might end up falling for you.",
+      "traduccion": "Con esa forma de jugar... Ayaka podría acabar enamorándose de ti."
+    },
+    {
+      "linea": 5322,
+      "columna": "string",
+      "id": "324836",
+      "original": "Are you unhurt, Ayaka?",
+      "traduccion": "¿Estás ilesa, Ayaka?"
+    },
+    {
+      "linea": 5323,
+      "columna": "string",
+      "id": "324837",
+      "original": "You lowly, common Heroic Spirit!",
+      "traduccion": "¡Espíritu Heroico vulgar e insignificante!"
+    },
+    {
+      "linea": 5324,
+      "columna": "string",
+      "id": "324838",
+      "original": "That won't be enough to finish this.",
+      "traduccion": "Eso no bastará para resolver esto."
+    },
+    {
+      "linea": 5325,
+      "columna": "string",
+      "id": "324839",
+      "original": "Come forth from the heavenly gate!",
+      "traduccion": "¡Sal por la puerta celestial!"
+    },
+    {
+      "linea": 5326,
+      "columna": "string",
+      "id": "324840",
+      "original": "Don't keep me waiting.",
+      "traduccion": "No me hagas esperar."
+    },
+    {
+      "linea": 5327,
+      "columna": "string",
+      "id": "324841",
+      "original": "That didn't seem like much of a move to me.",
+      "traduccion": "No me pareció gran cosa esa jugada."
+    },
+    {
+      "linea": 5328,
+      "columna": "string",
+      "id": "324842",
+      "original": "Are we starting, lass?",
+      "traduccion": "¿Empezamos, muchacha?"
+    },
+    {
+      "linea": 5329,
+      "columna": "string",
+      "id": "324843",
+      "original": "Sure. I'll match whatever you do.",
+      "traduccion": "Claro. Te seguiré el ritmo."
+    },
+    {
+      "linea": 5330,
+      "columna": "string",
+      "id": "324844",
+      "original": "I've got this!",
+      "traduccion": "¡Yo me encargo!"
+    },
+    {
+      "linea": 5331,
+      "columna": "string",
+      "id": "324845",
+      "original": "This is just the beginning.",
+      "traduccion": "Esto apenas comienza."
+    },
+    {
+      "linea": 5332,
+      "columna": "string",
+      "id": "324846",
+      "original": "Well, you're in a good mood.",
+      "traduccion": "Vaya, estás de buen humor."
+    },
+    {
+      "linea": 5333,
+      "columna": "string",
+      "id": "324847",
+      "original": "Are they not shuffled? I'll stack 'em up.",
+      "traduccion": "¿No están barajadas? Voy a apilarlas."
+    },
+    {
+      "linea": 5334,
+      "columna": "string",
+      "id": "324848",
+      "original": "This kills two birds with one stone.",
+      "traduccion": "Así mato dos pájaros de un tiro."
+    },
+    {
+      "linea": 5335,
+      "columna": "string",
+      "id": "324849",
+      "original": "No peeking, now.",
+      "traduccion": "Ahora no mires."
+    },
+    {
+      "linea": 5336,
+      "columna": "string",
+      "id": "324850",
+      "original": "Tch. Just my luck.",
+      "traduccion": "Tsk. Para variar, qué suerte la mía."
+    },
+    {
+      "linea": 5337,
+      "columna": "string",
+      "id": "324851",
+      "original": "Embarrassing.",
+      "traduccion": "Qué vergüenza."
+    },
+    {
+      "linea": 5338,
+      "columna": "string",
+      "id": "324852",
+      "original": "Yeah, like that. Let's stay calm, lass.",
+      "traduccion": "Sí, así. Mantén la calma, muchacha."
+    },
+    {
+      "linea": 5340,
+      "columna": "string",
+      "id": "324854",
+      "original": "One hell of a mudslinging match.",
+      "traduccion": "Una partida que fue un auténtico lodazal."
+    },
+    {
+      "linea": 5341,
+      "columna": "string",
+      "id": "324855",
+      "original": "Isn't this even more frustrating than losing!?",
+      "traduccion": "¿¡Esto no es todavía más frustrante que perder!?"
+    },
+    {
+      "linea": 5342,
+      "columna": "string",
+      "id": "324856",
+      "original": "Not bad, lass!",
+      "traduccion": "¡Nada mal, muchacha!"
+    },
+    {
+      "linea": 5343,
+      "columna": "string",
+      "id": "324857",
+      "original": "Winner takes all, is it!?",
+      "traduccion": "¿¡El ganador se lleva todo, eh!?"
+    },
+    {
+      "linea": 5344,
+      "columna": "string",
+      "id": "324858",
+      "original": "I don't let what I want slip through my fingers.",
+      "traduccion": "Lo que quiero no se me escapa de las manos."
+    },
+    {
+      "linea": 5345,
+      "columna": "string",
+      "id": "324859",
+      "original": "Me, right!?",
+      "traduccion": "¿¡Yo, verdad!?"
+    },
+    {
+      "linea": 5346,
+      "columna": "string",
+      "id": "324860",
+      "original": "You got me where it hurts.",
+      "traduccion": "Me diste donde duele."
+    },
+    {
+      "linea": 5347,
+      "columna": "string",
+      "id": "324861",
+      "original": "Sure, take it.",
+      "traduccion": "Claro, tómala."
+    },
+    {
+      "linea": 5348,
+      "columna": "string",
+      "id": "324862",
+      "original": "Time for payback, Master.",
+      "traduccion": "Hora de devolver el golpe, Master."
+    },
+    {
+      "linea": 5349,
+      "columna": "string",
+      "id": "324863",
+      "original": "Don't need to tell me twice! I'll take that!",
+      "traduccion": "¡No tienes que decírmelo dos veces! ¡Me la llevo!"
+    },
+    {
+      "linea": 5350,
+      "columna": "string",
+      "id": "324864",
+      "original": "Argh! My sake!",
+      "traduccion": "¡Argh! ¡Mi sake!"
+    },
+    {
+      "linea": 5351,
+      "columna": "string",
+      "id": "324865",
+      "original": "It's gone already, stupid.",
+      "traduccion": "Ya se fue, idiota."
+    },
+    {
+      "linea": 5352,
+      "columna": "string",
+      "id": "324866",
+      "original": "Oh yeah, I had that.",
+      "traduccion": "Ah, sí, esa la tenía yo."
+    },
+    {
+      "linea": 5353,
+      "columna": "string",
+      "id": "324867",
+      "original": "Not yet. We're just getting started, lass.",
+      "traduccion": "Todavía no. Apenas estamos empezando, muchacha."
+    },
+    {
+      "linea": 5354,
+      "columna": "string",
+      "id": "324868",
+      "original": "I bet you're seething.",
+      "traduccion": "Seguro que estás echando humo."
+    },
+    {
+      "linea": 5355,
+      "columna": "string",
+      "id": "324869",
+      "original": "Owww!",
+      "traduccion": "¡Ayyy!"
+    },
+    {
+      "linea": 5356,
+      "columna": "string",
+      "id": "324870",
+      "original": "Tsk. No openings.",
+      "traduccion": "Tsk. No hay huecos."
+    },
+    {
+      "linea": 5357,
+      "columna": "string",
+      "id": "324871",
+      "original": "What are you about to do!?",
+      "traduccion": "¿¡Qué estás a punto de hacer!?"
+    },
+    {
+      "linea": 5358,
+      "columna": "string",
+      "id": "324872",
+      "original": "I still haven't had my fill!",
+      "traduccion": "¡Todavía no me he saciado!"
+    },
+    {
+      "linea": 5359,
+      "columna": "string",
+      "id": "324873",
+      "original": "Here I come. Gáe Bolg!",
+      "traduccion": "Allá voy. ¡Gáe Bolg!"
+    },
+    {
+      "linea": 5360,
+      "columna": "string",
+      "id": "324874",
+      "original": "(yawn)",
+      "traduccion": "(Bosteza)."
+    },
+    {
+      "linea": 5361,
+      "columna": "string",
+      "id": "324875",
+      "original": "Bring it on.",
+      "traduccion": "Adelante."
+    },
+    {
+      "linea": 5362,
+      "columna": "string",
+      "id": "324876",
+      "original": "I like this, fighting with my back to the wall!",
+      "traduccion": "¡Me gusta esto de pelear entre la espada y la pared!"
+    },
+    {
+      "linea": 5363,
+      "columna": "string",
+      "id": "324877",
+      "original": "Yes. Let's go, Ayaka.",
+      "traduccion": "Sí. Vamos, Ayaka."
+    },
+    {
+      "linea": 5364,
+      "columna": "string",
+      "id": "324878",
+      "original": "Are you ready, Lancer?",
+      "traduccion": "¿Estás listo, Lancer?"
+    },
+    {
+      "linea": 5365,
+      "columna": "string",
+      "id": "324879",
+      "original": "We're pressing the attack, Archer.",
+      "traduccion": "Intensifiquemos el ataque, Archer."
+    },
+    {
+      "linea": 5366,
+      "columna": "string",
+      "id": "324880",
+      "original": "Let me handle this!",
+      "traduccion": "¡Déjamelo a mí!"
+    },
+    {
+      "linea": 5368,
+      "columna": "string",
+      "id": "324882",
+      "original": "We can rest easy now.",
+      "traduccion": "Ahora podemos quedarnos tranquilos."
+    },
+    {
+      "linea": 5369,
+      "columna": "string",
+      "id": "324883",
+      "original": "Okay, I'll collect them.",
+      "traduccion": "Bien, las recogeré."
+    },
+    {
+      "linea": 5370,
+      "columna": "string",
+      "id": "324884",
+      "original": "How about this?",
+      "traduccion": "¿Qué tal esto?"
+    },
+    {
+      "linea": 5371,
+      "columna": "string",
+      "id": "324885",
+      "original": "I'll take that.",
+      "traduccion": "Me llevo esa."
+    },
+    {
+      "linea": 5372,
+      "columna": "string",
+      "id": "324886",
+      "original": "I won't show any weakness.",
+      "traduccion": "No mostraré ninguna debilidad."
+    },
+    {
+      "linea": 5373,
+      "columna": "string",
+      "id": "324887",
+      "original": "You're doing well, Ayaka.",
+      "traduccion": "Vas bien, Ayaka."
+    },
+    {
+      "linea": 5374,
+      "columna": "string",
+      "id": "324888",
+      "original": "You didn't get a scratch, did you?",
+      "traduccion": "No te hiciste ni un rasguño, ¿verdad?"
+    },
+    {
+      "linea": 5375,
+      "columna": "string",
+      "id": "324889",
+      "original": "Sorry, Ayaka!",
+      "traduccion": "¡Perdón, Ayaka!"
+    },
+    {
+      "linea": 5376,
+      "columna": "string",
+      "id": "324890",
+      "original": "This is bad. They're pushing us.",
+      "traduccion": "Esto va mal. Nos están arrinconando."
+    },
+    {
+      "linea": 5377,
+      "columna": "string",
+      "id": "324891",
+      "original": "Ayaka, take a deep breath. The battle's only just begun.",
+      "traduccion": "Ayaka, respira hondo. La batalla apenas empieza."
+    },
+    {
+      "linea": 5378,
+      "columna": "string",
+      "id": "324892",
+      "original": "...We're not finished yet. Why are you acting so haughty?",
+      "traduccion": "...Todavía no acabamos. ¿Por qué te portas con tanta arrogancia?"
+    },
+    {
+      "linea": 5379,
+      "columna": "string",
+      "id": "324893",
+      "original": "This was peaceful, in a sense.",
+      "traduccion": "En cierto modo, esto fue tranquilo."
+    },
+    {
+      "linea": 5380,
+      "columna": "string",
+      "id": "324894",
+      "original": "Great job, Ayaka. High five!",
+      "traduccion": "¡Gran trabajo, Ayaka! ¡Choca esos cinco!"
+    },
+    {
+      "linea": 5381,
+      "columna": "string",
+      "id": "324895",
+      "original": "I'll match your pace, Lancer!",
+      "traduccion": "¡Te seguiré el ritmo, Lancer!"
+    },
+    {
+      "linea": 5382,
+      "columna": "string",
+      "id": "324896",
+      "original": "I'll take that.",
+      "traduccion": "Me llevo esa."
+    },
+    {
+      "linea": 5383,
+      "columna": "string",
+      "id": "324897",
+      "original": "Leave it to me!",
+      "traduccion": "¡Déjamelo a mí!"
+    },
+    {
+      "linea": 5384,
+      "columna": "string",
+      "id": "324898",
+      "original": "They took the initiative.",
+      "traduccion": "Tomaron la iniciativa."
+    },
+    {
+      "linea": 5385,
+      "columna": "string",
+      "id": "324899",
+      "original": "You were after that...",
+      "traduccion": "Querías esa..."
+    },
+    {
+      "linea": 5386,
+      "columna": "string",
+      "id": "324900",
+      "original": "Ah, wait!",
+      "traduccion": "¡Ah, espera!"
+    },
+    {
+      "linea": 5387,
+      "columna": "string",
+      "id": "324901",
+      "original": "That scared me a little.",
+      "traduccion": "Eso me asustó un poco."
+    },
+    {
+      "linea": 5388,
+      "columna": "string",
+      "id": "324902",
+      "original": "Yeah, stay calm, Ayaka.",
+      "traduccion": "Sí, mantén la calma, Ayaka."
+    },
+    {
+      "linea": 5389,
+      "columna": "string",
+      "id": "324903",
+      "original": "It's finally time to come out, eh?",
+      "traduccion": "Por fin es hora de salir, ¿eh?"
+    },
+    {
+      "linea": 5390,
+      "columna": "string",
+      "id": "324904",
+      "original": "It was my pleasure. You're a good leader, Master.",
+      "traduccion": "Fue un gusto. Sabes guiar bien, Master."
+    },
+    {
+      "linea": 5391,
+      "columna": "string",
+      "id": "324905",
+      "original": "We're going to press the attack, Ayaka.",
+      "traduccion": "Vamos a intensificar el ataque, Ayaka."
+    },
+    {
+      "linea": 5392,
+      "columna": "string",
+      "id": "324906",
+      "original": "It's just a scratch.",
+      "traduccion": "Es solo un rasguño."
+    },
+    {
+      "linea": 5393,
+      "columna": "string",
+      "id": "324907",
+      "original": "No time to catch our breath.",
+      "traduccion": "No hay tiempo para recuperar el aliento."
+    },
+    {
+      "linea": 5394,
+      "columna": "string",
+      "id": "324908",
+      "original": "Ayaka, stand back!",
+      "traduccion": "¡Ayaka, atrás!"
+    },
+    {
+      "linea": 5397,
+      "columna": "string",
+      "id": "324911",
+      "original": "Is it tea time?",
+      "traduccion": "¿Es la hora del té?"
+    },
+    {
+      "linea": 5399,
+      "columna": "string",
+      "id": "324913",
+      "original": "Relax. I made sure to do it right.",
+      "traduccion": "Tranquilidad. Me aseguré de hacerlo bien."
+    },
+    {
+      "linea": 5400,
+      "columna": "string",
+      "id": "324914",
+      "original": "Are you sure? There's no going back.",
+      "traduccion": "¿Seguro? Ya no hay vuelta atrás."
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "5bb0489a081fa8f98d07293b6bff59ebfa54a946d75a4f64e5f4a75cfd6362f3",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/62lrg06lge70sjk64fld535qb7.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44599",
+      "original": "\"I suggest we take a break! [wvl][hfwww layer=2]All this walking has me pooped! Is it lunchtime yet?\"",
+      "traduccion": "\"¡Propongo que hagamos una pausa! [wvl][hfwww layer=2]¡De tanto caminar estoy agotada! ¿Ya es hora de almorzar?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44600",
+      "original": "\"All right, let's rest here. I've more or less figured out where the mastermind is after walking around town. All we have to do is head to their base now.\"",
+      "traduccion": "\"Bien, descansemos aquí. Después de recorrer la ciudad, ya tengo una idea de dónde está quien organizó todo. Solo falta ir a su base.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44601",
+      "original": "\"Well done, sister-in-law. You've made it look like we're on a stroll, but you subtly used your magical energy to scan the area. I'm impressed, Archer.\"",
+      "traduccion": "\"Bien hecho, cuñado. Hiciste que pareciera un paseo, pero usaste tu energía mágica para examinar la zona con discreción. Me impresionas, Archer.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "44602",
+      "original": "\"I wonder if that's the case. While I'd like to return to SE.RA.PH as soon as possible, all this nostalgia is raising hairs on the back of my neck. My feelings towards this place are...complicated.\"",
+      "traduccion": "\"Quién sabe. Quiero volver a SE.RA.PH cuanto antes, pero esta nostalgia me eriza el pelo de la nuca. Lo que siento por este lugar es... complicado.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "44604",
+      "original": "\"I see. You're familiar with this town. Then let me ask you something: does something about it seem off to you?\"",
+      "traduccion": "\"Ya veo. Conoces la ciudad. Entonces, dime una cosa: ¿hay algo que te parezca raro?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "44605",
+      "original": "\"The people we've walked by all lack vigor. It's like looking into the eyes of a dead fish.\"",
+      "traduccion": "\"Toda la gente con la que nos hemos cruzado carece de vitalidad. Es como mirar a un pez muerto a los ojos.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "44606",
+      "original": "\"Don't tell me you and this seaside town are associated with some occult novel? The kind where you make sacrifices to a sea god and turn into a half-fish.\"",
+      "traduccion": "\"¿No me digas que tú y esta ciudad costera salen en una novela de ocultismo? Ya sabes, de las que haces sacrificios a un dios marino y te conviertes en medio pez.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "44607",
+      "original": "\"Please, it's not as if I'm the monster who attacked Andromeda. [wvl canskip=false time=300][hffgchg2 chara=アーチャーext face=ぐぬぬ pos=left time=400 twno=1]...Though I am acquainted with Heroic Spirits who have something to do with that...\"",
+      "traduccion": "\"Por favor, ni que yo fuera el monstruo que atacó a Andrómeda. [wvl canskip=false time=300][hffgchg2 chara=アーチャーext face=ぐぬぬ pos=left time=400 twno=1]...Aunque conozco Espíritus Heroicos que tienen que ver con eso...\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "44608",
+      "original": "\"Are you sure there aren't any octopus-like monsters? [wvl][hfwww layer=1]I really don't want to deal with any slimy, sticky, creatures from the '80s.\"",
+      "traduccion": "\"¿Seguro que no hay monstruos parecidos a pulpos? [wvl][hfwww layer=1]No tengo ninguna gana de lidiar con criaturas babosas y pegajosas de los años ochenta.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "44609",
+      "original": "\"There aren't any. Fuyuki is just an ordinary provincial city.\"",
+      "traduccion": "\"No hay ninguna. Fuyuki es una ciudad de provincia de lo más normal.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "44610",
+      "original": "\"It looks different from when I was here before, but I guarantee we won't run into any exploding buildings, mass child abductions, military deployments, or urban snipers...\"",
+      "traduccion": "\"Se ve distinta de cuando estuve antes, pero les garantizo que aquí no encontraremos edificios que exploten, secuestros masivos de niños, despliegues militares ni francotiradores urbanos...\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "44611",
+      "original": "\"What an interesting building... Hm? [wvl][hfpop layer=1](sniff, sniff) I sense treasure nearby! Time to take a look at this storehouse![humming]\"",
+      "traduccion": "\"Qué edificio tan interesante... ¿Mmm? [wvl][hfpop layer=1](Olisquea). ¡Siento que hay un tesoro cerca! ¡Hora de echar un vistazo al almacén![humming]\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "44612",
+      "original": "\"Hey, don't go rifling through people's sheds![wvl][hfwww layer=0] Sheds are crucibles of chaos. Who knows what could be inside!?\"",
+      "traduccion": "\"¡Oye, no te pongas a hurgar en los cobertizos ajenos![wvl][hfwww layer=0] Los cobertizos son un hervidero de caos. ¿¡Quién sabe qué puede haber ahí!?\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "44613",
+      "original": "\"Hehehe. Threats like that don't scare me. [wvl][hfpop layer=1]We've come all this way, so I should at least bring back a souvenir for Master...\"",
+      "traduccion": "\"Je, je, je. No me asustan esas amenazas. [wvl][hfpop layer=1]Ya que vinimos desde tan lejos, al menos debería llevarle un recuerdo a Master...\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "44614",
+      "original": "\"Good day to you, fair lady.\"",
+      "traduccion": "\"Buen día, bella dama.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "44615",
+      "original": "\"AAAAIIIIIEEEE! It's a fish ghost!\"",
+      "traduccion": "\"¡AAAAAAAAY! ¡Es un fantasma pez!\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "44616",
+      "original": "\"Oh, did I surprise you?\"",
+      "traduccion": "\"Ah, ¿la sorprendí?\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "44617",
+      "original": "\"Allow me to take your hand, madamoiselle. I sense that you're similar to me. I'm sure we have much in common.\"",
+      "traduccion": "\"Permítame tomarle la mano, mademoiselle. Presiento que se parece a mí. Seguro que tenemos mucho en común.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "44618",
+      "original": "\"No we don't! I'm sure I have nothing in common with weird creatures like you!\"",
+      "traduccion": "\"¡Claro que no! ¡Seguro que no tengo nada en común con una criatura rara como usted!\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "44619",
+      "original": "\"Oh, I believe differently.  [wvl][hfsigh layer=0]For example, we are both Servants of the Caster class.\"",
+      "traduccion": "\"Ah, no estoy de acuerdo.  [wvl][hfsigh layer=0]Para empezar, los dos somos Servants de clase Caster.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "44620",
+      "original": "\"What!?\"",
+      "traduccion": "\"¿¡Qué!?\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "44621",
+      "original": "\"Someone there, big man? [wvl canskip=false time=300][hffgchg2 chara=龍之介 face=喜2 pos=left time=300 twno=1][hfsigh layer=0]Whoa, who's that girl? She's super cute!\"",
+      "traduccion": "\"¿Hay alguien ahí, amigo? [wvl canskip=false time=300][hffgchg2 chara=龍之介 face=喜2 pos=left time=300 twno=1][hfsigh layer=0]Vaya, ¿quién es esa chica? ¡Es súper linda!\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "44622",
+      "original": "\"Way to bag her, Gilles de Rais! You even put fox ears on her as soon as you met her! I can't even deal with how cute that is!\"",
+      "traduccion": "\"¡Buena captura, Gilles de Rais! ¡Hasta le pusiste orejas de zorro en cuanto la conociste! ¡No puedo con tanta ternura!\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "44623",
+      "original": "\"That's just what my partner calls me. I'm sure you have your own way of addressing your Master.\"",
+      "traduccion": "\"Así me llama mi compañero. Seguro que usted también tiene su propia forma de dirigirse a su Master.\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "44624",
+      "original": "\"And we're both wearing blue robes. I think that all but confirms we are kindred spirits. [wvl canskip=false time=200][hffgchg2 chara=キャスター4th face=笑顔 pos=left time=400 twno=1]In fact...you might be my 2P color.\"",
+      "traduccion": "\"Y los dos llevamos ropas azules. Creo que eso casi confirma que somos almas gemelas. [wvl canskip=false time=200][hffgchg2 chara=キャスター4th face=笑顔 pos=left time=400 twno=1]De hecho... puede que usted sea mi color de jugador 2.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "44625",
+      "original": "\"Hawa, hawawa... I-I've never felt this ashamed... Save me, Master... I've gone beyond anger, straight to tears...\"",
+      "traduccion": "\"Ay, ay, ay... J-jamás había pasado tanta vergüenza... Sálvame, Master... Ya pasé del enojo al llanto...\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "44626",
+      "original": "\"...Caster is under attack.\"",
+      "traduccion": "\"...Están atacando a Caster.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "44627",
+      "original": "\"That she is. It's a bitter pill she needs to swallow. Let's just watch for now.\"",
+      "traduccion": "\"Así es. Es un trago amargo que tiene que pasar. Miremos por ahora.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "44628",
+      "original": "\"But...What's the meaning of this, Archer? That is clearly a man-fish.\"",
+      "traduccion": "\"Pero... ¿Qué significa esto, Archer? Salta a la vista que es un hombre pez.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "44630",
+      "original": "\"That's strange... The Caster I know was an unlucky woman with elf ears. In fact, she was a pathetic wifely character not unlike Casko...\"",
+      "traduccion": "\"Qué extraño... La Caster que conocí era una mujer desafortunada con orejas de elfo. De hecho, era una esposa bastante patética, algo parecida a Casko...\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "44631",
+      "original": "\"Hm? [wvl canskip=false time=300][hffgchg2 chara=キャスター4th face=驚き pos=center time=400 twno=1]Hmm? Hmmmm?\"",
+      "traduccion": "\"¿Mmm? [wvl canskip=false time=300][hffgchg2 chara=キャスター4th face=驚き pos=center time=400 twno=1]¿Mmm? ¿Mmmmm?\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "44632",
+      "original": "\"Hey, Archer. He's looking this way.\"",
+      "traduccion": "\"Oye, Archer. Está mirando hacia aquí.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "44633",
+      "original": "\"Yes, he's staring with those big, round eyes. [wvl canskip=false time=300] At you, not me.\"",
+      "traduccion": "\"Sí, está mirando con esos ojos grandes y redondos. [wvl canskip=false time=300] A ti, no a mí.\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "44634",
+      "original": "\"Can I cut him down?\"",
+      "traduccion": "\"¿Puedo cortarlo?\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "44635",
+      "original": "\"That would be wise. You should fillet him before he hugs you and starts calling you Jeanne.\"",
+      "traduccion": "\"Sería lo más sensato. Filétealo antes de que te abrace y empiece a llamarte Jeanne.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "44636",
+      "original": "\"Very well! Then come at me! I shall turn you into Domus Aurea sashimi!",
+      "traduccion": "\"¡Muy bien! ¡Entonces ven por mí! ¡Te convertiré en sashimi al estilo Domus Aurea!"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "44637",
+      "original": "\"No...that's not her. I don't call every woman with a blonde bun and male clothes Jeanne, you know.\"",
+      "traduccion": "\"No... esa no es ella. No llamo Jeanne a toda mujer rubia con moño y ropa de hombre, ¿sabe?\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "44638",
+      "original": "\"You there, call the next one in. And go home and reevaluate your life.\"",
+      "traduccion": "\"Tú, haz pasar a la siguiente. Y vuelve a casa a replantearte la vida.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "44639",
+      "original": "\"Wha...! [wvl canskip=false time=200]I don't know why exactly, but I've never felt so humiliated!\"",
+      "traduccion": "\"¡Qué...! [wvl canskip=false time=200]No sé exactamente por qué, ¡pero jamás me había sentido tan humillada!\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "44640",
+      "original": "\"Awesome, big man! So you don't go for just any girl with that design, huh!\"",
+      "traduccion": "\"¡Genial, amigo! ¡Así que no vas tras cualquier chica que tenga ese diseño!\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "44641",
+      "original": "\"It's the bust, and the skirt, right? I get it. I'm not into girls who just flaunt it all in the front and back, either.\"",
+      "traduccion": "\"Es por el busto y la falda, ¿no? Lo entiendo. A mí tampoco me gustan las chicas que lo enseñan todo por delante y por detrás.\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "44642",
+      "original": "\"What do you call 'em, exhibitionists? Her body lines aren't bad, but artistically, I think you've got her beat, big man.\"",
+      "traduccion": "\"¿Cómo les dicen? ¿Exhibicionistas? Su silueta no está mal, pero, desde el punto de vista artístico, creo que tú le ganas, amigo.\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "44643",
+      "original": "\"Hehehe. Oh, Ryunosuke, you're making me blush. [wvl canskip=false time=200][hffgchg2 chara=キャスター4th face=笑顔 pos=left time=300 twno=1]While it's true that I have better aesthetic sense...we shouldn't underestimate that Heroic Spirit.\"",
+      "traduccion": "\"Je, je, je. Ay, Ryunosuke, me vas a hacer sonrojar. [wvl canskip=false time=200][hffgchg2 chara=キャスター4th face=笑顔 pos=left time=300 twno=1]Si bien es cierto que tengo mejor sentido de la estética... no debemos subestimar a ese Espíritu Heroico.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "44644",
+      "original": "\"She is one of my forebears[line len=2]a devilish emperor whose perverse art plunged all who saw or heard her into the abyss.\"",
+      "traduccion": "\"Es una de mis predecesoras:[line len=2] una emperatriz diabólica cuyo arte perverso arrastraba al abismo a todo el que la veía o la oía.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "44645",
+      "original": "\"Isn't that right, Your Fifth Imperial Majesty? I wouldn't have understood before losing Jeanne, but now I know what it's like to tread on the fallen path.\"",
+      "traduccion": "\"¿No es así, Quinta Majestad Imperial? No lo habría entendido antes de perder a Jeanne, pero ahora sé lo que es andar por el camino de la perdición.\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "44646",
+      "original": "\"You who sought to create twisted and grotesque things made policies that struck terror into your citizens... Indeed, you were a paragon of the Jaian way!\"",
+      "traduccion": "\"Tú, que buscabas crear cosas retorcidas y grotescas, adoptaste medidas que sembraron el terror entre tus ciudadanos... ¡En efecto, eras un ejemplo del estilo Jaian!\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "44647",
+      "original": "\"While I wouldn't include you among the Jeanne lookalikes, I respect the life you led! Please give me a lesson sometime!\"",
+      "traduccion": "\"Aunque no te pondría entre las que se parecen a Jeanne, ¡respeto la vida que llevaste! ¡Algún día dame una lección!\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "44648",
+      "original": "\"U-unforgivable. I won't fillet you, I'll julienne you and cook you in a stew!\"",
+      "traduccion": "\"I-imperdonable. No voy a filetearte. ¡Te cortaré en tiras y te pondré en un estofado!\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "44649",
+      "original": "\"First of all, only a few of my creations frightened people! A few! 95% of what I made were demons mashed together!\"",
+      "traduccion": "\"Para empezar, ¡solo unas pocas de mis creaciones asustaron a la gente! ¡Unas pocas! ¡El 95 % de lo que hice eran demonios mezclados!\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "44650",
+      "original": "\"Do not lump me in with your cultlike hobbies!\"",
+      "traduccion": "\"¡No me metas en el mismo saco que tus pasatiempos de secta!\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "44651",
+      "original": "\"He must have avoided bringing up the grotesque etymology of Saber's Domus Aurea to be nice...\"",
+      "traduccion": "\"Seguro que por consideración evitó mencionar la etimología grotesca de la Domus Aurea de Saber...\""
+    }
+  ]
+}

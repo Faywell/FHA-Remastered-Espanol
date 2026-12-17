@@ -1,0 +1,441 @@
+{
+  "sha256_origen": "93d153339324058f55932bb77090b8cb128e71ce211e6c1da5aa848cbeb13336",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1quacuji991hqrduv0klhrijl7.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "11089",
+      "original": "\"Emiya, let's have lunch.\"[lr]",
+      "traduccion": "\"Emiya, vamos a almorzar\".[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "11090",
+      "original": "I don't know if something strange happened to him, but Shinji invited me to have lunch.[lr]",
+      "traduccion": "No sé si le habrá pasado algo raro, pero Shinji me invitó a almorzar.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "11091",
+      "original": "It's sudden, but it happens a few times a year so it's not that surprising.",
+      "traduccion": "Me toma por sorpresa, aunque lo hace unas cuantas veces al año, así que tampoco es para tanto."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "11092",
+      "original": "\"Sure, but I have lunch.[lr]",
+      "traduccion": "\"Claro, pero yo traje almuerzo.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "11093",
+      "original": "What about you? Are you going to go buy something?\"[lr]",
+      "traduccion": "¿Y tú? ¿Vas a ir a comprar algo?\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "11094",
+      "original": "\"Buying something, huh? Nah, I'm not in the mood for cheap deli crap. Either the cafeteria, or better yet, do you want to go out to eat?\"[lr]",
+      "traduccion": "\"¿Comprar algo? No. No tengo ganas de comer porquerías baratas de la tienda. Podemos ir a la cafetería o, mejor todavía, ¿quieres salir a comer?\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "11095",
+      "original": "By \"out,\" he must mean the Miyama shopping district.[lr]",
+      "traduccion": "Con «salir» se refiere a la zona comercial de Miyama.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "11096",
+      "original": "It sounds reckless, but we should be able to make it back by fifth period if we hurry.",
+      "traduccion": "Suena arriesgado, pero, si nos damos prisa, deberíamos volver antes de la quinta hora."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "11097",
+      "original": "\"...Why not. I made my lunch, so I can give it to Gotou as a token of my appreciation.\"[lr]",
+      "traduccion": "\"...¿Por qué no? Preparé mi almuerzo, así que se lo puedo dar a Gotou en agradecimiento\".[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "11098",
+      "original": "\"Oh, you're fast for once! All right, I'll introduce a special restaurant to you out of respect for your quick deference. I found this good pasta place near my work.\"",
+      "traduccion": "\"¡Ah, por una vez te decides rápido! Bien. Por haber aceptado tan pronto, te enseñaré un restaurante especial. Encontré un sitio de pasta buenísimo cerca de mi trabajo\"."
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "11099",
+      "original": "\"Huh? Wait, we won't make it back to class on time if we go all the way to Shinto. Let's go to the shopping district in Miyama.\"[lr]",
+      "traduccion": "\"¿Eh? Espera. Si vamos hasta Shinto no volveremos a tiempo para la clase. Vamos a la zona comercial de Miyama\".[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "11100",
+      "original": "\"We can just ditch. You have enough credits, right?\"",
+      "traduccion": "\"Podemos saltarnos la clase. Ya tienes suficientes créditos, ¿no?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "11101",
+      "original": "He pesters me like there's no time to waste.[lr]",
+      "traduccion": "Me apremia como si no hubiera tiempo que perder.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "11102",
+      "original": "...I have my reservations, but there's just something irresistible about the phrase \"good pasta.\"[lr]",
+      "traduccion": "...Tengo mis reservas, pero la expresión «pasta buenísima» tiene algo irresistible.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "11103",
+      "original": "Shinji, who is fussy about food, is going out of his way to bring this up. I might be able to discover a[line len=2]",
+      "traduccion": "Si Shinji, que es tan exigente con la comida, se tomó la molestia de mencionarlo, quizá pueda descubrir un[line len=2]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "11104",
+      "original": "\"You cretin! It isn't enough that you wallow in your own corruption, but you see fit to spread it further!\"[lr]",
+      "traduccion": "\"¡Cretino! ¡No te basta con revolcarte en tu propia corrupción, también te crees con derecho a propagarla!\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "11105",
+      "original": "Issei must've been eavesdropping on us as he swoops in on our conversation like an embodiment of justice.",
+      "traduccion": "Issei debía de estar escuchando a escondidas, porque se mete en la conversación como si fuera la encarnación de la justicia."
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "11106",
+      "original": "\"What now, Ryudou? Where we eat is none of your business. Mind your own business and we'll do as we see fit.\"[lr]",
+      "traduccion": "\"¿Y ahora qué, Ryudou? Dónde comamos no es asunto tuyo. Métete en lo tuyo y nosotros haremos lo que queramos\".[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "11107",
+      "original": "\"This does concern me. I cannot sit by while a friend is deceived[line len=2]no, [font italic=true]seduced[font italic=false] even[line len=2]by a bad influence of a friend. It is only natural I protect him.[lr]",
+      "traduccion": "\"Claro que es asunto mío. No voy a quedarme de brazos cruzados mientras un amigo cae bajo el engaño[line len=2]o, peor aún, la [font italic=true]seducción[font italic=false][line len=2]de un amigo que es una mala influencia. Es natural que lo proteja.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "11108",
+      "original": "And besides, I'm the one who made plans with Emiya first. Right, Emiya?\"",
+      "traduccion": "Y, además, yo hice planes con Emiya primero. ¿Verdad, Emiya?\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "11109",
+      "original": "\"Huh... Sorry, I don't recall...\"[lr]",
+      "traduccion": "\"¿Eh...? Perdón, no recuerdo...\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "11110",
+      "original": "Though, if Issei says so, it must be true.[lr]",
+      "traduccion": "Aunque, si Issei lo dice, debe de ser verdad.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "11111",
+      "original": "Lately, I can't remember things clearly.[lr]",
+      "traduccion": "Últimamente no logro recordar bien las cosas.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "11112",
+      "original": "We must've made plans at the student council room in the morning.[lr]",
+      "traduccion": "Tal vez hicimos planes en la sala del consejo esta mañana.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "11113",
+      "original": "But I really don't remember anything.",
+      "traduccion": "Pero de verdad no recuerdo nada."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "11114",
+      "original": "\"Right? ...Good grief, I was waiting for you to point it out, but he's extremely pushy.[lr]",
+      "traduccion": "\"¿Verdad? ...Por Dios, esperaba que tú se lo señalaras, pero este hombre no para de insistir.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "11115",
+      "original": "Let's go, Emiya. I shall get some special tea leaves out today. Some Italian place in Shinto won't even compare to them.\"[lr]",
+      "traduccion": "Vamos, Emiya. Hoy sacaré unas hojas de té especiales. Ningún restaurante italiano de Shinto podrá compararse\".[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "11116",
+      "original": "\"Oh.\"[lr]",
+      "traduccion": "\"Ah\".[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "11117",
+      "original": "He pulls my arm and starts to drag me to the student council room.",
+      "traduccion": "Me tira del brazo y empieza a arrastrarme hacia la sala del consejo estudiantil."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "11118",
+      "original": "\"Ha, get a load of this guy.[lr]",
+      "traduccion": "\"Ja, miren a este tipo.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "11119",
+      "original": "It's the usual 'come to the student council room if you're so free,' right?[lr]",
+      "traduccion": "Es el mismo ‘si tanto tiempo te sobra, ven a la sala del consejo’ de siempre, ¿no?[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "11120",
+      "original": "That doesn't count as 'lunch plans.' Sounds more like an order to me. Since when is it school policy to eat in the student council room if you have nothing better to do, Mr. Student President?\"",
+      "traduccion": "Eso no cuenta como ‘planes para almorzar’. A mí me suena más a una orden. ¿Desde cuándo es norma de la escuela almorzar en la sala del consejo si no tienes nada mejor que hacer, señor presidente?\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "11121",
+      "original": "\"As if I would make such a rule![lr]",
+      "traduccion": "\"¡Como si yo fuera a dictar semejante norma![lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "11122",
+      "original": "We agreed to have lunch in the office. Tell him, Emiya. We clearly made plans this morning.\"[lr]",
+      "traduccion": "Acordamos almorzar en el despacho. Díselo, Emiya. Esta mañana hicimos planes, está clarísimo\".[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "11123",
+      "original": "\"Huh...did we?\"[lr]",
+      "traduccion": "\"Eh... ¿Ah, sí?\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "11124",
+      "original": "\"We did. Our eyes met at the end of homeroom period.[lr]",
+      "traduccion": "\"Sí. Nuestras miradas se cruzaron al final de la tutoría.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "11125",
+      "original": "Come on, we have an agreement to eat in the student council room if I cough, and if you cough, we eat in the classroom.\"",
+      "traduccion": "Vamos, tenemos el acuerdo de comer en la sala del consejo cuando yo toso, y en el salón cuando toses tú\"."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "11126",
+      "original": "He shakes his head.[lr]",
+      "traduccion": "Niega con la cabeza.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "11127",
+      "original": "\"...Ah...\"[lr]",
+      "traduccion": "\"...Ah...\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "11128",
+      "original": "...Sorry, I didn't realize we had such a rule for three years.[lr]",
+      "traduccion": "...Perdón, no sabía que llevábamos tres años con semejante acuerdo.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "11129",
+      "original": "I thought that he sometimes coughs unnaturally, but I see, so that's how he decided our meeting spot.",
+      "traduccion": "A veces me extrañaba que tosiera de una forma tan poco natural. Conque así decidía dónde nos encontraríamos."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "11130",
+      "original": "\"...Hey.[lr]",
+      "traduccion": "\"...Oye.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "11131",
+      "original": "I've thought this before, but are you a square, Ryudou?\"[lr]",
+      "traduccion": "Ya lo había pensado antes, pero, Ryudou, ¿eres un cuadriculado?\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "11132",
+      "original": "\"That's rude. I don't want to be called that by you, who easily crosses the line.\"",
+      "traduccion": "\"Qué grosero. No quiero que me llame así alguien a quien le resulta tan fácil pasarse de la raya\"."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "11133",
+      "original": "Sparks fly from both sides.[lr]",
+      "traduccion": "Saltan chispas de los dos lados.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "11134",
+      "original": "It's not showy, but it's still a tense battle.[lr]",
+      "traduccion": "No es un espectáculo llamativo, pero el combate está tenso.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "11135",
+      "original": "I even want to open my lunch and enjoy the show, but then I would be the only one that would get full.",
+      "traduccion": "Me dan ganas de abrir mi almuerzo y disfrutar del espectáculo, aunque entonces solo yo terminaría satisfecho."
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "11136",
+      "original": "\"Ah, hello, both of you?[lr]",
+      "traduccion": "\"Eh, ¿hola? ¿Me oyen los dos?[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "11137",
+      "original": "Lunch break isn't that long, so settle this later.[lr]",
+      "traduccion": "El descanso no dura tanto, así que resuelvan esto más tarde.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "11138",
+      "original": "Why don't we just go to the cafeteria with the three of us? Shinji will give up going out to eat, and Issei will give up eating at the student council room. That will balance things out, right?\"",
+      "traduccion": "¿Por qué no vamos los tres a la cafetería? Shinji renuncia a salir a comer e Issei a la sala del consejo. Así queda equilibrado, ¿no?\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "11139",
+      "original": "\"I refuse. I'm gonna go eat out if I say I'm eating out. [cacheimage storage=慎二制服04b(中)][wvl][chgfg textoff=0 time=300 storage=慎二制服04b(中)]Come on, I'll treat you to lunch so let's go, Emiya. Let's hit town afterwards. I have plans to go to a mixer with girls from West campus.\"[lr]",
+      "traduccion": "\"Me niego. Si digo que voy a salir a comer, saldré a comer. [cacheimage storage=慎二制服04b(中)][wvl][chgfg textoff=0 time=300 storage=慎二制服04b(中)]Vamos, Emiya, yo te invito. Después salimos un rato. Tengo planes de reunirme con unas chicas de la sede oeste\".[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "11140",
+      "original": "\"Ah! I don't get you, Matou. I'm telling you not to get Emiya involved down the wrong path. Also, if you like Western food that much, just move to Western Europe forever. And don't invite Emiya to a mixer.\"",
+      "traduccion": "\"¡Ah! No te entiendo, Matou. Te digo que no arrastres a Emiya por el mal camino. Y si tanto te gusta la comida occidental, múdate a Europa occidental para siempre. Y no lo invites a esas reuniones\"."
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "11142",
+      "original": "It seems like my compromise won't work either.[lr]",
+      "traduccion": "Parece que mi propuesta tampoco va a funcionar.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "11143",
+      "original": "It seems like neither of them will budge even a micron to eat lunch with the other.",
+      "traduccion": "Ninguno parece dispuesto a ceder ni un milímetro para almorzar con el otro."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "11144",
+      "original": "\"Whatever. Do what you want. I'm going to go eat at the cafeteria.\"[lr]",
+      "traduccion": "\"Como quieran. Hagan lo que les dé la gana. Yo me voy a comer a la cafetería\".[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "11145",
+      "original": "\"Hold on, Emiya, that's too heartless![cacheimage storage=一成02a(中)][wvl canskip=0 time=200][chgfg textoff=0 time=300 storage=一成02a(中)] Isn't it your duty as a friend to make a clear decision?[lr]",
+      "traduccion": "\"Espera, Emiya, ¡eso es muy cruel![cacheimage storage=一成02a(中)][wvl canskip=0 time=200][chgfg textoff=0 time=300 storage=一成02a(中)] ¿No es tu deber como amigo tomar una decisión clara?[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "11146",
+      "original": "It goes against justice to throw either one away, but you should show your ironclad sincerity now!\"",
+      "traduccion": "Va contra la justicia dejar plantado a cualquiera de los dos, ¡pero ahora tienes que demostrar tu sinceridad inquebrantable!\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "11147",
+      "original": "\"I agree! It makes me want to throw up that my opinion matches Ryudou, but I completely agree![lr]",
+      "traduccion": "\"¡Estoy de acuerdo! Me da náuseas coincidir con Ryudou, ¡pero estoy totalmente de acuerdo![lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "11148",
+      "original": "Come on, hurry up and tell us, Emiya! Tell him who you're picking, and the other will lonesomely eat lunch by themselves!\"",
+      "traduccion": "¡Vamos, dinos de una vez, Emiya! ¡Dile a quién eliges y el otro se quedará almorzando solo y desolado!\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "11149",
+      "original": "\"Then, Issei.\"[lr]",
+      "traduccion": "\"Entonces, Issei\".[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "11150",
+      "original": "\"Why!? It's a pasta place in Shinto![lr]",
+      "traduccion": "\"¡¿Por qué?! ¡Es un restaurante de pasta en Shinto![lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "11151",
+      "original": "And there's a mixer after! It's a dreamy three hours with girls that even I rate as good! It's obvious this one's more fun![lr]",
+      "traduccion": "¡Y después hay una reunión con chicas! ¡Tres horas de ensueño con chicas que hasta yo considero atractivas! ¡Es obvio que lo mío es más divertido![lr]"
+    }
+  ]
+}

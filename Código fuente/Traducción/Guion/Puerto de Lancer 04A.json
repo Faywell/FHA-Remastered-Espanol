@@ -1,0 +1,511 @@
+{
+  "sha256_origen": "c5b0aa44a99fe010065889d3c1a5d5d00c7470c9d62757ea47543e0824b86dd9",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6btbc9sf1pi7fmd5qebvr9ggf8.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "21789",
+      "original": "[font italic=true]...What about the past?[font italic=false][lr]",
+      "traduccion": "[font italic=true]...¿Y el pasado?[font italic=false][lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "21790",
+      "original": "I'm curious what he thinks about the current situation, but I'm also curious about what he thinks about the past.[lr]",
+      "traduccion": "Tengo curiosidad por saber qué piensa de la situación actual, pero también del pasado.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "21791",
+      "original": "Saber has a strong sense of discipline.[lr]",
+      "traduccion": "Saber tiene un fuerte sentido del deber.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "21792",
+      "original": "Lancer may have some regrets from the past despite how cool he plays it.",
+      "traduccion": "Aunque se haga el despreocupado, quizá Lancer se arrepienta de algo."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "21793",
+      "original": "\"Regrets? Little annoyances, sure, but well, I don't have any regrets.\"[wvs][se storage=se545.wav][lr]",
+      "traduccion": "\"¿Arrepentirme? Hay cositas que me molestan, claro. Pero bueno, no me arrepiento de nada\".[wvs][se storage=se545.wav][lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "21794",
+      "original": "And thus...[lr]",
+      "traduccion": "Y así...[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "21795",
+      "original": "This rather underestimated hero of Ireland replies, all while staring at his underperforming fishing rod.",
+      "traduccion": "responde este héroe de Irlanda, bastante subestimado, sin quitarle la vista a su caña de pescar, que no le está dando resultado."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "21796",
+      "original": "\"...I thought so. You really are frank. Other Servants tend to be homesick at the end of the day.\"",
+      "traduccion": "\"...Me lo imaginaba. Sí que eres franco. En el fondo, los demás Servants suelen extrañar su hogar\"."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "21797",
+      "original": "\"Heh, really now? They don't seem like the kind of folks that'd be looking for some magnificent return.[lr]",
+      "traduccion": "\"Je, ¿en serio? No parecen de los que esperan un regreso triunfal.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "21798",
+      "original": "...Oh, Caster has plenty of regrets, huh?[lr]",
+      "traduccion": "...Ah, Caster tiene mucho de qué arrepentirse, ¿eh?[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "21799",
+      "original": "She's originally a sheltered princess; I'm sure she's happier shut away in a castle. That would be better for you and the world's sake.\"",
+      "traduccion": "Antes era una princesa que vivía protegida. Seguro que sería más feliz encerrada en un castillo. A ti y al mundo entero les convendría\"."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "21800",
+      "original": "Lancer yawns.[lr]",
+      "traduccion": "Lancer bosteza.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "21801",
+      "original": "He must either be unhappy that he isn't getting any strikes, or he doesn't like talking about the past.[lr]",
+      "traduccion": "O le molesta que no le pique nada, o no le gusta hablar del pasado.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "21802",
+      "original": "Regardless, he couldn't be bothered any more.",
+      "traduccion": "Sea como sea, no podría importarle menos."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "21803",
+      "original": "\"So, say you obtain the Holy Grail. Do you not have any wishes? Like getting a second life as a human or going back to the past?\"[lr]",
+      "traduccion": "\"Entonces, supongamos que consigues el Holy Grail. ¿No tienes ningún deseo? ¿Una segunda vida como humano o volver al pasado?\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "21804",
+      "original": "\"Who knows? I can't think of anything like that until the time comes.\"",
+      "traduccion": "\"Quién sabe. No se me ocurrirá nada hasta que llegue el momento\"."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "21805",
+      "original": "This is how he is.[lr]",
+      "traduccion": "Así es él.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "21806",
+      "original": "He's the type that's hand-to-mouth.[lr]",
+      "traduccion": "Vive al día.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "21807",
+      "original": "He gets most of what we wants while he's alive. There's no way he leaves any regrets over what he should've done after the party is over.",
+      "traduccion": "Consigue en vida casi todo lo que quiere. Seguro que no se queda pensando en lo que debió hacer una vez terminada la fiesta."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "21808",
+      "original": "\"The life of a hero, I guess... Oh, [wsplinemove canskip=0][splinemove textoff=0 opacity=255 layer=base time=400 path=(9,86,2.000)(295,111,2.000)(533,164,2.000) storage=fd25_ts accel=-2]yeah.[wsplinemove canskip=0][lr]",
+      "traduccion": "\"Supongo que así es la vida de un héroe... Ah, [wsplinemove canskip=0][splinemove textoff=0 opacity=255 layer=base time=400 path=(9,86,2.000)(295,111,2.000)(533,164,2.000) storage=fd25_ts accel=-2]cierto.[wsplinemove canskip=0][lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "21809",
+      "original": "Hey, Lancer. If you don't mind, can you tell me your story? Come to think of it, I don't know much about your tale.\"",
+      "traduccion": "Oye, Lancer, si no te molesta, ¿me cuentas tu historia? Ahora que lo pienso, sé muy poco de ella\"."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "21810",
+      "original": "\"Huh? You won't gain anything from it now even if you listen to something like that. Or what, are you guys actually trying to fight?\"",
+      "traduccion": "\"¿Eh? A estas alturas no vas a ganar nada escuchando algo así. ¿O en realidad ustedes quieren pelear?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "21811",
+      "original": "\"No, Saber and I have no intention to fight.[lr]",
+      "traduccion": "\"No. Saber y yo no tenemos intención de pelear.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "21812",
+      "original": "Didn't I say that I appreciate that you don't try to start stuff?\"",
+      "traduccion": "¿No te dije ya que me alegra que no busques problemas?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "21813",
+      "original": "\"Oh... I feel like I might've heard that. Well, if you say so, then you're probably right.[lr]",
+      "traduccion": "\"Ah... Creo que sí me lo dijiste. Bueno, si tú lo dices, te creo.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "21814",
+      "original": "So, what? Do you simply want to hear the story of another person's life?\"[lr]",
+      "traduccion": "Entonces, ¿solo quieres oír la historia de la vida de otra persona?\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "21815",
+      "original": "\"Yeah. Nothing shady about it, I'm just curious.\"",
+      "traduccion": "\"Sí. No hay trampa. Solo tengo curiosidad\"."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "21816",
+      "original": "\"...Fine.[lr]",
+      "traduccion": "\"...Está bien.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "21817",
+      "original": "I have no strikes, so I guess I can kill some time. I also had something I wanted to hammer into your head.\"[lr]",
+      "traduccion": "Como no pica nada, puedo matar el tiempo. Además, hay algo que quería meterte en la cabeza\".[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "21818",
+      "original": "Before, Lancer's expression seemed uninterested and dull, but something changed.[lr]",
+      "traduccion": "Hasta entonces, Lancer tenía una expresión apagada, de puro desinterés, pero algo cambió.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "21819",
+      "original": "His relaxed shoulders somehow slacken even further, while his gaze turns from the sea to lazily stare up at the sky.[lr]",
+      "traduccion": "Sus hombros, ya relajados, se aflojan aún más y aparta la vista del mar para mirar el cielo con desgano.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "21820",
+      "original": "In other words, he got even more unmotivated.",
+      "traduccion": "O sea que le dieron todavía menos ganas."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "21822",
+      "original": "Cú Chulainn is a hero talked about in ancient Ireland.[lr]",
+      "traduccion": "Cú Chulainn es un héroe del que se habla en la antigua Irlanda.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "21823",
+      "original": "His land is divided into five countries, and Cú Chulainn is a warrior who served the king of northern Ulster, King Conchobar.[lr]",
+      "traduccion": "Su tierra está dividida en cinco reinos. Cú Chulainn fue un guerrero al servicio de Conchobar, rey del norteño Ulster.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "21824",
+      "original": "Since it is a Celtic myth, few here in Japan know of it, but he is a great hero who surpasses King Arthur in his homeland.",
+      "traduccion": "Como es un mito celta, poca gente lo conoce en Japón, pero en su tierra es un gran héroe que supera al rey Arthur."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "21825",
+      "original": "His birth is rather complicated.[lr]",
+      "traduccion": "Su nacimiento es bastante complicado.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "21826",
+      "original": "Cú Chulainn's mother, Deichtire, is a princess born to Maga, the consort of King Ross the Red, and a certain outstanding druid.[lr]",
+      "traduccion": "La madre de Cú Chulainn, Deichtire, era una princesa hija de Maga, consorte del rey Ross el Rojo, y de un druida excepcional.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "21827",
+      "original": "Princess Deichtire disappeared to Tír na nÓg without marrying anyone and had a baby with the sun god, Lugh, while there.[lr]",
+      "traduccion": "La princesa Deichtire se fue a Tír na nÓg sin casarse y, una vez allí, tuvo un hijo con Lugh, el dios del sol.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "21828",
+      "original": "The baby was Sétanta[line len=2]who would later be called Cú Chulainn.",
+      "traduccion": "El bebé era Sétanta[line len=2]quien luego sería conocido como Cú Chulainn."
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "21829",
+      "original": "Sétanta was sent to be a shield to Ulster by joining King Conchobar's army and was to live a life just as his fate suggests.",
+      "traduccion": "Enviaron a Sétanta a unirse al ejército del rey Conchobar para defender a Ulster, y vivió la vida que marcaba su destino."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "21830",
+      "original": "Sétanta started getting called Cú Chulainn from when he accidentally killed the guard dog of Culann, the swordsmith, when he was still a boy.",
+      "traduccion": "Empezaron a llamarlo Cú Chulainn después de que, siendo aún un niño, matara por accidente al perro guardián del herrero Culann."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "21831",
+      "original": "One day, King Conchobar was invited to the house of Culann, the famous swordsmith.[lr]",
+      "traduccion": "Un día, el famoso herrero Culann invitó al rey Conchobar a su casa.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "21832",
+      "original": "The king tried to bring Sétanta, who was still a boy, but Sétanta was in the middle of a hurling match with his friends.[lr]",
+      "traduccion": "El rey quiso llevar a Sétanta, que todavía era niño, pero Sétanta estaba jugando un partido de hurling con sus amigos.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "21833",
+      "original": "\"If I were to withdraw now, I would lose the match. I will catch up once I win the match, so please go ahead.\"[lr]",
+      "traduccion": "\"Si me retiro ahora, perderé el partido. Lo alcanzaré en cuanto gane, así que por favor vaya sin mí\".[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "21834",
+      "original": "The king, pleased by the boy's words, allowed him to come later and headed to Culann's house first.",
+      "traduccion": "Al rey le agradó lo que dijo el niño. Le permitió llegar más tarde y salió primero hacia la casa de Culann."
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "21835",
+      "original": "The misfortune started from when Culann's servant accidentally closed the gate out of carelessness.[lr]",
+      "traduccion": "La desgracia empezó cuando un sirviente de Culann cerró el portón por descuido.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "21836",
+      "original": "Sétanta, who arrived late, was attacked by the guard dog, so he strangled it to death.[lr]",
+      "traduccion": "Cuando llegó Sétanta, el perro guardián lo atacó y el niño lo estranguló hasta matarlo.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "21837",
+      "original": "All those inside the house gathered after hearing the commotion. Upon learning that Sétanta defeated the guard dog, everyone was surprised and praised him.",
+      "traduccion": "Los que estaban en la casa salieron al oír el alboroto. Al enterarse de que Sétanta había vencido al perro guardián, todos se sorprendieron y lo elogiaron."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "21838",
+      "original": "But there was some sadness in Culann's eyes from losing his prized guard dog. Sétanta, ashamed of his thoughtlessness, told him: ",
+      "traduccion": "Pero en los ojos de Culann había tristeza por haber perdido a su preciado guardián. Sétanta, avergonzado de su imprudencia, le dijo: "
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "21839",
+      "original": "\"Does this dog have an offspring? If so, let me care for them. I will raise one to become an excellent guard dog that rivals their father. Until then, I shall be your guard dog.\"[lr]",
+      "traduccion": "\"¿Tuvo crías este perro? Si las tuvo, déjame cuidarlas. Criaré a una para que llegue a ser un guardián tan bueno como su padre. Hasta entonces, yo seré tu guardián\".[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "21840",
+      "original": "Culann, the swordsmith, was impressed by the boy's offer and replied with conviction.",
+      "traduccion": "Culann, impresionado por el ofrecimiento del niño, le respondió con convicción."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "21841",
+      "original": "\"No need for that. I will raise a guard dog that will protect this house. You train yourself. Eventually, you will without a doubt become the guard dog that protects all of Ulster.\"[lr]",
+      "traduccion": "\"No hace falta. Yo criaré un perro que proteja esta casa. Tú sigue entrenando. Con el tiempo, sin duda, serás el perro guardián de todo Ulster\".[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "21842",
+      "original": "All of the warriors who gathered nodded in agreement.",
+      "traduccion": "Todos los guerreros allí reunidos asintieron."
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "21843",
+      "original": "Thereafter, the boy would be called \"Cú Chulainn,\" or Culann's guard dog.[lr]",
+      "traduccion": "En adelante llamarían al niño «Cú Chulainn», el perro guardián de Culann.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "21844",
+      "original": "The boy's first battle.[lr]",
+      "traduccion": "La primera batalla del niño.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "21845",
+      "original": "In honor of the noble offer that followed.",
+      "traduccion": "En honor al noble ofrecimiento que hizo después."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "21846",
+      "original": "\"I knew that much, but... How old were you at that time?\"[lr]",
+      "traduccion": "\"Eso ya lo sabía, pero... ¿Cuántos años tenías?\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "21847",
+      "original": "\"I was younger than you are now. I wasn't a warrior yet. In our country, there was a training group for children before becoming a Knight of the Red Branch. It was a gathering of apprentice youth warriors, and I was one of them.\"",
+      "traduccion": "\"Era menor que tú ahora. Todavía no era guerrero. En nuestro país había un grupo donde los niños se entrenaban antes de convertirse en Knights of the Red Branch. Éramos un grupo de aprendices de guerrero, y yo era uno de ellos\"."
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "21848",
+      "original": "\"Man. So what, you strangled the best guard dog in the country at like twelve or thirteen?\"[lr]",
+      "traduccion": "\"Vaya. ¿Me dices que estrangulaste al mejor perro guardián del país con doce o trece años?\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "21849",
+      "original": "\"It was the adrenaline. It was my first time taking a life. Since then, it became my Geas to never eat a dog though.\"[lr]",
+      "traduccion": "\"Fue la adrenalina. Era la primera vez que mataba. A partir de entonces, mi Geas fue no comer jamás carne de perro\".[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "21850",
+      "original": "I don't know how serious he is, but he cracks a cannibalism joke.",
+      "traduccion": "No sé cuánto habla en serio, pero hace un chiste sobre canibalismo."
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "21851",
+      "original": "\"So, it was a while after my name had changed. The group of apprentices gathered under one druid and were making a ruckus asking him to predict whether they will receive good fate once they become a warrior.[lr]",
+      "traduccion": "\"Bien, ya había pasado un tiempo desde que me cambiaron el nombre. Los aprendices se reunieron alrededor de un druida y armaron un alboroto para que les predijera si tendrían buena fortuna al convertirse en guerreros.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "21852",
+      "original": "That druid was, well, an old man that had rather strong powers. So his fortunes were more like 'deciding the future' than 'seeing the future.' The old man was troubled and decided to only fortune-tell those who would become a warrior that day.\"",
+      "traduccion": "Aquel druida era un anciano con poderes bastante fuertes. Lo suyo se parecía más a 'decidir el futuro' que a 'ver el futuro'. El viejo, acorralado, decidió que solo leería la fortuna de quienes se convirtieran en guerreros ese día\"."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "21853",
+      "original": "\"I see. So, what were the results?\"[lr]",
+      "traduccion": "\"Entiendo. ¿Y cuál fue el resultado?\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "21854",
+      "original": "\"It was so bad, none of the other apprentice knights tried to go through the rites of warriorhood.\"[lr]",
+      "traduccion": "\"Fue tan malo que ninguno de los otros aprendices quiso pasar por el rito de iniciación\".[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "21855",
+      "original": "\"...Hm. What were you doing?\"[lr]",
+      "traduccion": "\"...Mmm. ¿Y tú qué estabas haciendo?\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "21856",
+      "original": "\"I wasn't interested, so I was leaning against a hazel tree and fishing.\"[lr]",
+      "traduccion": "\"No me interesaba, así que estaba pescando, apoyado contra un avellano\".[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "21857",
+      "original": "\"...Sorry. What was the point of that story?\"",
+      "traduccion": "\"...Perdón. ¿A qué venía esa historia?\""
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "21858",
+      "original": "\"You don't get it?[lr]",
+      "traduccion": "\"¿No lo entiendes?[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "21859",
+      "original": "In other words, I went through the rites of warriorhood that day.[lr]",
+      "traduccion": "En otras palabras, me inicié como guerrero ese día.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "21860",
+      "original": "The king was furious. Saying like, 'why would a child like you become a warrior? You should grow up healthily until you're mature' or something.[lr]",
+      "traduccion": "El rey se puso furioso. Dijo algo como '¿Por qué querría convertirse en guerrero un niño como tú? Primero crece sano hasta hacerte mayor'.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "21861",
+      "original": "That got me pissed, so I broke all the spears in the castle, destroyed a chariot, and threatened him.\"",
+      "traduccion": "Me molestó tanto que rompí todas las lanzas del castillo, destrocé un carro y lo amenacé\"."
+    }
+  ]
+}

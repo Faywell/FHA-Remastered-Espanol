@@ -1,0 +1,28 @@
+{
+  "sha256_origen": "1f8b6932dd1e67e9a41897d0de5b34378f63466d6de83f7879507386c5790062",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6u496g03egmvrtenek91tjbqsg.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45049",
+      "original": "\"Hey, Rider. About earlier, um...[wait canskip=false time=50] ...I owe you one.[wait canskip=false time=50] ...[wait canskip=false time=100]Thank you.\"",
+      "traduccion": "\"Oye, Rider. Sobre lo de antes, eh...[wait canskip=false time=50] ...Te debo una.[wait canskip=false time=50] ...[wait canskip=false time=100]Gracias.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45050",
+      "original": "\"If you're going to thank me, then speak up.\"",
+      "traduccion": "\"Si vas a darme las gracias, habla más alto.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "45051",
+      "original": "\"Sh-shut up, you jerk! Nobody's thanking you! If anything, you should be thanking me!\"",
+      "traduccion": "\"¡C-cállate, idiota! ¡Nadie te está dando las gracias! ¡En todo caso, tú deberías dármelas a mí!\""
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "sha256_origen": "b03cf0631689750efdbf8f8534fc1b48cc21065f5c7e757f29d252c952ce0023",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5n5dp54stb58s0ab5c3b4t8lv4.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "27566",
+      "original": "I arrive at Rider's bedroom.[lr]",
+      "traduccion": "Llego a la habitación de Rider.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "27568",
+      "original": "I'm reluctant to be here, but I need to hear Rider's thoughts.[lr]",
+      "traduccion": "Me cuesta venir, pero necesito saber qué piensa Rider.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "27569",
+      "original": "I don't feel quite comfortable asking her during daytime, but it's easier to bring this up a little later at night.",
+      "traduccion": "No me siento muy cómodo preguntándole durante el día. Es más fácil sacar el tema un poco más tarde por la noche."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "27570",
+      "original": "\"Hey, Rider? I'd like to talk.\"[lr]",
+      "traduccion": "\"Oye, Rider. Me gustaría hablar contigo\".[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "27571",
+      "original": "I call her name and open the sliding door.[lr]",
+      "traduccion": "La llamo y abro la puerta corrediza.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "27572",
+      "original": "I'll lead with small talk and see how she reacts before getting down to business.",
+      "traduccion": "Empezaré con una charla casual y veré cómo reacciona antes de ir al grano."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "27573",
+      "original": "\"I see. [cacheimage storage=ライダー私服02a(近)][wvl canskip=0 time=600][movefg textoff=0 opacity=255 pos=r time=1300 accel=0 storage=ライダー私服02a(近)]To be honest, I think it is fine as long as Sakura isn't in any danger. Even if the Holy Grail War intensifies and the town is on the verge of total ruin, it's no concern of mine.\"[wm canskip=0]",
+      "traduccion": "\"Ya veo. [cacheimage storage=ライダー私服02a(近)][wvl canskip=0 time=600][movefg textoff=0 opacity=255 pos=r time=1300 accel=0 storage=ライダー私服02a(近)]Para ser sincera, me parece bien mientras Sakura no corra peligro. Aunque la Holy Grail War se intensifique y la ciudad esté al borde de la ruina total, eso no me incumbe\".[wm canskip=0]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "27574",
+      "original": "   So...[lr]",
+      "traduccion": "   Entonces...[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "27575",
+      "original": "Rider coolly tells me how she really feels. Maybe Sakura's absence is working to my benefit.[lr]",
+      "traduccion": "Rider me dice con toda frialdad lo que siente de verdad. Quizá me conviene que Sakura no esté aquí.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "27576",
+      "original": "I take that back[line len=2]It's anything but a benefit. She says it with such intensity that it makes me feel a chill up my spine. [wm canskip=0][wm canskip=0][rep force=1 textoff=0 fliplr=0 storages=ライダー私服02a(中) time=100 flipud=0 poss=c bg=i衛宮邸_ライダー部屋-(夜) indexes=2000]",
+      "traduccion": "Retiro lo dicho[line len=2]No me conviene en absoluto. Lo dice con tal intensidad que siento un escalofrío por la espalda. [wm canskip=0][wm canskip=0][rep force=1 textoff=0 fliplr=0 storages=ライダー私服02a(中) time=100 flipud=0 poss=c bg=i衛宮邸_ライダー部屋-(夜) indexes=2000]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "27577",
+      "original": "\"...I see. Um, I know it's extremely unlikely, but if Sakura does end up wanting to fight, would you join the war?\"",
+      "traduccion": "\"...Ya veo. Sé que es muy poco probable, pero si Sakura llegara a querer luchar, ¿participarías en la guerra?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "27578",
+      "original": "\"If Sakura desires victory, then yes.[lr]",
+      "traduccion": "\"Si Sakura desea la victoria, sí.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "27579",
+      "original": "I would do everything in my power to help her win the Holy Grail War this time. I'm prepared to deploy a Blood Fort of a scale beyond anything Caster has crafted, just as I did over the school.[lr]",
+      "traduccion": "Haría todo lo que esté en mi mano para ayudarla a ganar la Holy Grail War esta vez. Estoy dispuesta a desplegar un Blood Fort a una escala mayor que cualquier cosa que haya creado Caster, tal como hice en la escuela.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "27580",
+      "original": "If you intend to stop me, Shirou, I won't hold back, not even against you.\"",
+      "traduccion": "Si pretendes detenerme, Shirou, no me contendré ni siquiera contigo\"."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "27582",
+      "original": "...That's tough. It pains me to say that if some tragedy hypothetically[line len=2]just hypothetically, really[line len=2]drove Sakura to such lengths, I'm not sure I wouldn't try to stop her.[lr]",
+      "traduccion": "...Es duro. Me duele admitir que, si alguna tragedia, hipotéticamente[line len=2]solo hipotéticamente, de verdad[line len=2]empujara a Sakura a esos extremos, no estoy seguro de poder quedarme de brazos cruzados.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "27583",
+      "original": "If she steps off the path, then I need to correct her.[lr]",
+      "traduccion": "Si se desvía del camino, me toca ayudarla a corregir el rumbo.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "27584",
+      "original": "Rider knows that, so she isn't asking me to take Sakura's side.",
+      "traduccion": "Rider lo sabe, por eso no me pide que me ponga de parte de Sakura."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "27585",
+      "original": "\"Okay. Let's set aside the what-ifs.[lr]",
+      "traduccion": "\"Bien. Dejemos de lado las suposiciones.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "27586",
+      "original": "I'm surprised, Rider. I thought you were a more passive person.\"[lr]",
+      "traduccion": "Me sorprendes, Rider. Te creía más pasiva\".[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "27587",
+      "original": "I didn't expect her to say she'd be willing to sacrifice every person in Fuyuki.[lr]",
+      "traduccion": "No esperaba oír que estaba dispuesta a sacrificar a todos los habitantes de Fuyuki.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "27588",
+      "original": "My impression of Rider for the last six months has been that of a woman of many interests, yet generally inactive.",
+      "traduccion": "En estos seis meses, Rider me ha parecido una mujer con muchos intereses pero poco dada a actuar."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "27589",
+      "original": "\"I believe your deduction is correct, Shirou. I'm not used to acting on my own volition.[lr]",
+      "traduccion": "\"Creo que tu deducción es correcta, Shirou. No estoy acostumbrada a actuar por iniciativa propia.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "27590",
+      "original": "But that is irrelevant if conflict is thrust upon me. I will do everything I can to win a battle.[lr]",
+      "traduccion": "Pero eso no importa si me obligan a pelear. Haré lo que esté en mi mano para ganar una batalla.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "27591",
+      "original": "I'll kill when it's time to kill, cruelly and mercilessly. I will make sure our enemy can never get up again or attempt to challenge us.\"",
+      "traduccion": "Mataré cuando llegue el momento de matar, con crueldad y sin piedad. Me aseguraré de que nuestro enemigo no pueda levantarse jamás ni volver a desafiarnos\"."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "27592",
+      "original": "\"Rider...\"[lr]",
+      "traduccion": "\"Rider...\".[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "27593",
+      "original": "...I feel a chill coming on, and I don't mean that figuratively.[lr]",
+      "traduccion": "...Me entra un frío que no es figurado.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "27594",
+      "original": "The Mystic Eyes behind her glasses have paralyzed my limbs, even though they're being held back.",
+      "traduccion": "Los Mystic Eyes detrás de sus gafas me han paralizado las extremidades, aunque su poder está contenido."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "27595",
+      "original": "\"...But that's only if someone picks a fight.[lr]",
+      "traduccion": "\"...Pero eso solo pasaría si alguien busca pelea.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "27596",
+      "original": "No, even if Sakura wants to fight, she won't let you use methods like that. Am I wrong?\"[wm canskip=0]",
+      "traduccion": "Es más, aunque Sakura quisiera pelear, no te dejaría usar esos métodos. ¿Me equivoco?\"[wm canskip=0]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "27597",
+      "original": "\"...Most likely. But my approach fundamentally differs from hers. I believe Saber also mentioned how ruthless I can be.[lr]",
+      "traduccion": "\"...Probablemente no. Pero mi forma de actuar es muy distinta de la suya. Creo que Saber también mencionó lo despiadada que puedo ser.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "27598",
+      "original": "I won't deny it. I don't possess a pure, noble soul like she does. My personality morphs in battle. I would probably kill anyone as I please.\"[wm canskip=0]",
+      "traduccion": "No lo negaré. No poseo un alma pura y noble como la de Saber. Mi carácter cambia en combate. Probablemente mataría a quien se me antojara\".[wm canskip=0]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "27599",
+      "original": "...I'm getting a bad sense of déjà vu.[lr]",
+      "traduccion": "...Siento un inquietante déjà vu.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "27600",
+      "original": "Rider's self-deprecating words[lr]",
+      "traduccion": "Las palabras con que Rider se desprecia a sí misma[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "27601",
+      "original": "conjure sinister images in my mind.",
+      "traduccion": "me traen imágenes siniestras a la mente."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "27602",
+      "original": "\"You're wrong... [wvl][shock vmax=20 time=300 count=-3]That won't happen, Rider.[lr]",
+      "traduccion": "\"Te equivocas... [wvl][shock vmax=20 time=300 count=-3]Eso no va a pasar, Rider.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "27603",
+      "original": "We've lived under the same roof for half a year. I can tell what kind of person you are, whether I want to or not. You aren't a... I won't let you say that you haven't changed.\"[lr]",
+      "traduccion": "Llevamos medio año viviendo bajo el mismo techo. Quiera o no, sé qué clase de persona eres. Tú no eres... No voy a dejar que digas que no has cambiado\".[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "27604",
+      "original": "My dizziness must be affecting me.[lr]",
+      "traduccion": "Los mareos me deben estar afectando.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "27605",
+      "original": "I feel like a fool. I'm getting way too emotional.",
+      "traduccion": "Me siento como un tonto. Me estoy dejando llevar demasiado por lo que siento."
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "27606",
+      "original": "\"...Shirou. This is a good time to give you a warning.[lr]",
+      "traduccion": "\"...Shirou. Este es un buen momento para advertirte algo.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "27607",
+      "original": "I am a monster, a being of terror, just as your legends describe.[lr]",
+      "traduccion": "Soy un monstruo, una criatura de terror, tal como dicen sus leyendas.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "27608",
+      "original": "My hands are stained with blood. In the past, many heroes challenged my temple, and I devoured them all without exception.[lr]",
+      "traduccion": "Mis manos están manchadas de sangre. En el pasado, muchos héroes desafiaron a mi templo y los devoré a todos sin excepción.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "27609",
+      "original": "Just because I have taken on a human form doesn't mean my past can be denied.\"",
+      "traduccion": "Que ahora tenga forma humana no borra mi pasado\"."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "27610",
+      "original": "\"...I know the legend of Medusa.[lr]",
+      "traduccion": "\"...Conozco la leyenda de Medusa.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "27611",
+      "original": "But they forced that on you. You were always getting attacked.\"[lr]",
+      "traduccion": "Pero te obligaron a ser así. No dejaban de atacarte\".[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "27612",
+      "original": "It wasn't Rider's fault that they vilified her as a monster, nor that humans kept coming after her.[lr]",
+      "traduccion": "Rider no tuvo la culpa de que la difamaran como un monstruo ni de que los humanos siguieran persiguiéndola.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "27613",
+      "original": "The monster known as Medusa was a victim from start to finish.",
+      "traduccion": "El monstruo conocido como Medusa fue una víctima de principio a fin."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "27614",
+      "original": "\"...The fact you aren't attacking people right now proves it. You cherish Sakura, and you're considerate to the rest of us, too. You're a proper human.\"",
+      "traduccion": "\"...Lo demuestra el hecho de que ahora mismo no atacas a nadie. Quieres a Sakura y tienes consideración con los demás. Eres humana de verdad\"."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "27615",
+      "original": "\"...That's only because I'm here as Medusa the Heroic Spirit.[lr]",
+      "traduccion": "\"...Eso solo se debe a que estoy aquí como Medusa, el Espíritu Heroico.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "27616",
+      "original": "Servants, no, Heroic Spirits are summoned as heroes in the prime of their lives. The version of me that's here is called Medusa, but it's only a representation of me when I still looked like a human.\"",
+      "traduccion": "Los Servants, o mejor dicho, los Espíritus Heroicos, son invocados como héroes en la plenitud de sus vidas. La versión de mí que está aquí se llama Medusa, pero representa cómo era cuando aún tenía aspecto humano\"."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "27617",
+      "original": "\"However, the fact that I am Medusa means that there is an aspect of me that will change into a monster.[lr]",
+      "traduccion": "\"Sin embargo, el mero hecho de ser Medusa significa que hay una parte de mí que se convertirá en un monstruo.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "27618",
+      "original": "I'm not the person you imagine me to be.[lr]",
+      "traduccion": "No soy la persona que imaginas.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "27619",
+      "original": "Medusa is a literal monster, a hideous creature who grew endlessly and became known to humanity as an absolute evil.\"",
+      "traduccion": "Medusa es un monstruo de verdad, una criatura horrenda que creció sin cesar y que la humanidad llegó a conocer como el mal absoluto\"."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "27621",
+      "original": "...I've thought about this before,[lr]",
+      "traduccion": "...Ya había pensado en esto,[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "27622",
+      "original": "the differences between the monster from Greek mythology and the Rider I know.[lr]",
+      "traduccion": "en las diferencias entre el monstruo de la mitología griega y la Rider que conozco.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "27623",
+      "original": "I had a vague notion that the legends were wrong,[lr]",
+      "traduccion": "Tenía la vaga impresión de que las leyendas se equivocaban,[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "27624",
+      "original": "but wishful thinking is no comfort before this very real curse.",
+      "traduccion": "pero mis buenas intenciones no sirven de consuelo ante esta maldición tan real."
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "27625",
+      "original": "\"I killed, and I changed each time I took a life.[lr]",
+      "traduccion": "\"Maté, y cambié cada vez que arrebaté una vida.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "27626",
+      "original": "The greater my reputation became, the more humans came to challenge me.[lr]",
+      "traduccion": "Cuanto más crecía mi fama, más humanos venían a desafiarme.[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "27627",
+      "original": "Humans, monsters, and heroes will always be at odds with each other. Humans cannot defeat monsters. No matter how many thousands of soldiers they send, they will never overcome monsters as long as they remain [font italic=true]human[font italic=false]. That law protected me and allowed my monstrous tendencies to grow.\"[wm canskip=0][wdash canskip=0]",
+      "traduccion": "Los humanos, los monstruos y los héroes siempre estarán enfrentados. Los humanos no pueden vencer a los monstruos. Por muchos miles de soldados que envíen, jamás podrán derrotarlos mientras sigan siendo [font italic=true]humanos[font italic=false]. Esa ley me protegió y dejó que creciera mi lado monstruoso\".[wm canskip=0][wdash canskip=0]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "27628",
+      "original": "Humans, demons, and heroes are deadlocked.[lr]",
+      "traduccion": "Los humanos, los demonios y los héroes están en un punto muerto.[lr]"
+    }
+  ]
+}

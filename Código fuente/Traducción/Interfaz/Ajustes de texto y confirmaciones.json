@@ -1,0 +1,538 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "string",
+      "id": "4",
+      "original": "Are you sure you want to\treturn to the title screen?",
+      "traduccion": "¿Seguro que quieres volver\ta la pantalla de título?"
+    },
+    {
+      "linea": 4,
+      "columna": "string",
+      "id": "5",
+      "original": "Are you sure you want to\toverwrite save data?",
+      "traduccion": "¿Seguro que quieres\tsobrescribir los datos guardados?"
+    },
+    {
+      "linea": 5,
+      "columna": "string",
+      "id": "36",
+      "original": "Are you sure you want to reset text settings to default?",
+      "traduccion": "¿Quieres restablecer los ajustes de texto predeterminados?"
+    },
+    {
+      "linea": 6,
+      "columna": "string",
+      "id": "37",
+      "original": "Are you sure you want to reset sound settings to default?",
+      "traduccion": "¿Quieres restablecer los ajustes de sonido predeterminados?"
+    },
+    {
+      "linea": 7,
+      "columna": "string",
+      "id": "42",
+      "original": "Are you sure you want to\treturn to the title screen?",
+      "traduccion": "¿Seguro que quieres volver\ta la pantalla de título?"
+    },
+    {
+      "linea": 8,
+      "columna": "string",
+      "id": "43",
+      "original": "Are you sure you want to delete this save data?",
+      "traduccion": "¿Seguro que quieres borrar estos datos guardados?"
+    },
+    {
+      "linea": 9,
+      "columna": "string",
+      "id": "53",
+      "original": "A mini-game has been added to the Special menu.",
+      "traduccion": "Se añadió un minijuego al menú Especial."
+    },
+    {
+      "linea": 10,
+      "columna": "string",
+      "id": "54",
+      "original": "Would you like to quit the game?",
+      "traduccion": "¿Quieres salir del juego?"
+    },
+    {
+      "linea": 11,
+      "columna": "string",
+      "id": "58",
+      "original": "Saving system data...",
+      "traduccion": "Guardando datos del sistema..."
+    },
+    {
+      "linea": 12,
+      "columna": "string",
+      "id": "60",
+      "original": "Quick jump to this line?",
+      "traduccion": "¿Saltar a esta línea?"
+    },
+    {
+      "linea": 13,
+      "columna": "string",
+      "id": "61",
+      "original": "Skip this scene?",
+      "traduccion": "¿Omitir esta escena?"
+    },
+    {
+      "linea": 14,
+      "columna": "string",
+      "id": "63",
+      "original": "Replay the selected scene?",
+      "traduccion": "¿Volver a ver la escena seleccionada?"
+    },
+    {
+      "linea": 15,
+      "columna": "string",
+      "id": "64",
+      "original": "End the scene replay?",
+      "traduccion": "¿Terminar la reproducción de la escena?"
+    },
+    {
+      "linea": 16,
+      "columna": "string",
+      "id": "65",
+      "original": "Start from October 8th?\t(You will not be able to resume from where you previously quit.)",
+      "traduccion": "¿Empezar desde el 8 de octubre?\t(No podrás continuar desde donde saliste.)"
+    },
+    {
+      "linea": 17,
+      "columna": "string",
+      "id": "66",
+      "original": "This will copy your save data.\tProceed?",
+      "traduccion": "Se copiarán tus datos guardados.\t¿Continuar?"
+    },
+    {
+      "linea": 18,
+      "columna": "string",
+      "id": "67",
+      "original": "Are you sure you want to\toverwrite save data?",
+      "traduccion": "¿Seguro que quieres\tsobrescribir los datos guardados?"
+    },
+    {
+      "linea": 19,
+      "columna": "string",
+      "id": "68",
+      "original": "Are you sure you want to return\tto the entrance?",
+      "traduccion": "¿Seguro que quieres volver\ta la entrada?"
+    },
+    {
+      "linea": 20,
+      "columna": "string",
+      "id": "69",
+      "original": "You will be unable to continue from your last saved point.\tProceed?",
+      "traduccion": "No podrás continuar desde el último punto de guardado.\t¿Continuar?"
+    },
+    {
+      "linea": 21,
+      "columna": "string",
+      "id": "10001",
+      "original": "CONFIG",
+      "traduccion": "AJUSTES"
+    },
+    {
+      "linea": 22,
+      "columna": "string",
+      "id": "10002",
+      "original": "Text display speed",
+      "traduccion": "Velocidad del texto"
+    },
+    {
+      "linea": 23,
+      "columna": "string",
+      "id": "10003",
+      "original": "Fast",
+      "traduccion": "Rápida"
+    },
+    {
+      "linea": 25,
+      "columna": "string",
+      "id": "10005",
+      "original": "Slow",
+      "traduccion": "Lenta"
+    },
+    {
+      "linea": 26,
+      "columna": "string",
+      "id": "10006",
+      "original": "Custom",
+      "traduccion": "Personalizada"
+    },
+    {
+      "linea": 27,
+      "columna": "string",
+      "id": "10007",
+      "original": "Volume Mix",
+      "traduccion": "Mezcla de audio"
+    },
+    {
+      "linea": 28,
+      "columna": "string",
+      "id": "10008",
+      "original": "Voices",
+      "traduccion": "Voces"
+    },
+    {
+      "linea": 30,
+      "columna": "string",
+      "id": "10010",
+      "original": "BGM",
+      "traduccion": "Música"
+    },
+    {
+      "linea": 31,
+      "columna": "string",
+      "id": "10011",
+      "original": "Custom",
+      "traduccion": "Personalizada"
+    },
+    {
+      "linea": 32,
+      "columna": "string",
+      "id": "10013",
+      "original": "ON",
+      "traduccion": "Sí"
+    },
+    {
+      "linea": 33,
+      "columna": "string",
+      "id": "10014",
+      "original": "OFF",
+      "traduccion": "No"
+    },
+    {
+      "linea": 34,
+      "columna": "string",
+      "id": "10015",
+      "original": "Display Language",
+      "traduccion": "Idioma"
+    },
+    {
+      "linea": 36,
+      "columna": "string",
+      "id": "10017",
+      "original": "English",
+      "traduccion": "Español"
+    },
+    {
+      "linea": 38,
+      "columna": "string",
+      "id": "10019",
+      "original": "Display Mode",
+      "traduccion": "Modo de pantalla"
+    },
+    {
+      "linea": 39,
+      "columna": "string",
+      "id": "10020",
+      "original": "Fullscreen",
+      "traduccion": "Pantalla completa"
+    },
+    {
+      "linea": 40,
+      "columna": "string",
+      "id": "10021",
+      "original": "Windowed",
+      "traduccion": "En ventana"
+    },
+    {
+      "linea": 41,
+      "columna": "string",
+      "id": "10022",
+      "original": "Display Resolution",
+      "traduccion": "Resolución de pantalla"
+    },
+    {
+      "linea": 48,
+      "columna": "string",
+      "id": "10029",
+      "original": "Advanced Settings",
+      "traduccion": "Ajustes avanzados"
+    },
+    {
+      "linea": 49,
+      "columna": "string",
+      "id": "10031",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 50,
+      "columna": "string",
+      "id": "10032",
+      "original": "Control Settings",
+      "traduccion": "Ajustes de controles"
+    },
+    {
+      "linea": 51,
+      "columna": "string",
+      "id": "10033",
+      "original": "Two-Handed Controls",
+      "traduccion": "Controles a dos manos"
+    },
+    {
+      "linea": 52,
+      "columna": "string",
+      "id": "10034",
+      "original": "One-Handed Controls",
+      "traduccion": "Controles a una mano"
+    },
+    {
+      "linea": 53,
+      "columna": "string",
+      "id": "10036",
+      "original": "Skip previously\tread scenes",
+      "traduccion": "Omitir escenas\tya leídas"
+    },
+    {
+      "linea": 54,
+      "columna": "string",
+      "id": "10037",
+      "original": "Display Map Help",
+      "traduccion": "Mostrar ayuda del mapa"
+    },
+    {
+      "linea": 55,
+      "columna": "string",
+      "id": "10038",
+      "original": "ON",
+      "traduccion": "Sí"
+    },
+    {
+      "linea": 56,
+      "columna": "string",
+      "id": "10039",
+      "original": "OFF",
+      "traduccion": "No"
+    },
+    {
+      "linea": 57,
+      "columna": "string",
+      "id": "11001",
+      "original": "Text Settings",
+      "traduccion": "Ajustes de texto"
+    },
+    {
+      "linea": 58,
+      "columna": "string",
+      "id": "11002",
+      "original": "Text display speed",
+      "traduccion": "Velocidad del texto"
+    },
+    {
+      "linea": 59,
+      "columna": "string",
+      "id": "11003",
+      "original": "Fast",
+      "traduccion": "Rápida"
+    },
+    {
+      "linea": 61,
+      "columna": "string",
+      "id": "11005",
+      "original": "Slow",
+      "traduccion": "Lenta"
+    },
+    {
+      "linea": 62,
+      "columna": "string",
+      "id": "11006",
+      "original": "Custom",
+      "traduccion": "Personalizada"
+    },
+    {
+      "linea": 63,
+      "columna": "string",
+      "id": "11007",
+      "original": "Text Display Interval",
+      "traduccion": "Intervalo del texto"
+    },
+    {
+      "linea": 64,
+      "columna": "string",
+      "id": "11008",
+      "original": "Newly read lines",
+      "traduccion": "Líneas nuevas"
+    },
+    {
+      "linea": 66,
+      "columna": "string",
+      "id": "11010",
+      "original": "Auto-play\tLine display delay",
+      "traduccion": "Modo automático\tPausa entre líneas"
+    },
+    {
+      "linea": 68,
+      "columna": "string",
+      "id": "11012",
+      "original": "Auto-play\tPage turn delay",
+      "traduccion": "Modo automático\tPausa al pasar de página"
+    },
+    {
+      "linea": 70,
+      "columna": "string",
+      "id": "11014",
+      "original": "Fast-forward previously read scenes",
+      "traduccion": "Avanzar rápido por las escenas ya leídas"
+    },
+    {
+      "linea": 71,
+      "columna": "string",
+      "id": "11015",
+      "original": "ON",
+      "traduccion": "Sí"
+    },
+    {
+      "linea": 72,
+      "columna": "string",
+      "id": "11016",
+      "original": "OFF",
+      "traduccion": "No"
+    },
+    {
+      "linea": 73,
+      "columna": "string",
+      "id": "11017",
+      "original": "Highlight previously\tread text",
+      "traduccion": "Resaltar texto\tya leído"
+    },
+    {
+      "linea": 74,
+      "columna": "string",
+      "id": "11018",
+      "original": "ON",
+      "traduccion": "Sí"
+    },
+    {
+      "linea": 75,
+      "columna": "string",
+      "id": "11019",
+      "original": "OFF",
+      "traduccion": "No"
+    },
+    {
+      "linea": 76,
+      "columna": "string",
+      "id": "11020",
+      "original": "Reset settings to default",
+      "traduccion": "Restablecer ajustes"
+    },
+    {
+      "linea": 77,
+      "columna": "string",
+      "id": "11021",
+      "original": "Back",
+      "traduccion": "Volver"
+    },
+    {
+      "linea": 78,
+      "columna": "string",
+      "id": "11022",
+      "original": "OK",
+      "traduccion": "Aceptar"
+    },
+    {
+      "linea": 79,
+      "columna": "string",
+      "id": "11024",
+      "original": "Scroll",
+      "traduccion": "Desplazar"
+    },
+    {
+      "linea": 80,
+      "columna": "string",
+      "id": "11027",
+      "original": "He said that the night scares him.",
+      "traduccion": "Dijo que la noche le da miedo."
+    },
+    {
+      "linea": 81,
+      "columna": "string",
+      "id": "11028",
+      "original": "Text fast forward",
+      "traduccion": "Avance rápido del texto"
+    },
+    {
+      "linea": 82,
+      "columna": "string",
+      "id": "11029",
+      "original": "Read text only",
+      "traduccion": "Solo texto ya leído"
+    },
+    {
+      "linea": 83,
+      "columna": "string",
+      "id": "11030",
+      "original": "All",
+      "traduccion": "Todo"
+    },
+    {
+      "linea": 84,
+      "columna": "string",
+      "id": "11031",
+      "original": "Display speed\tfor unread text",
+      "traduccion": "Velocidad del texto\tpor leer"
+    },
+    {
+      "linea": 85,
+      "columna": "string",
+      "id": "11032",
+      "original": "Display speed\tfor read text",
+      "traduccion": "Velocidad del texto\tya leído"
+    },
+    {
+      "linea": 86,
+      "columna": "string",
+      "id": "11033",
+      "original": "Display full page instantly",
+      "traduccion": "Mostrar página al instante"
+    },
+    {
+      "linea": 89,
+      "columna": "string",
+      "id": "11043",
+      "original": "Text window opacity",
+      "traduccion": "Opacidad del cuadro de texto"
+    },
+    {
+      "linea": 91,
+      "columna": "string",
+      "id": "11045",
+      "original": "Text fade-in",
+      "traduccion": "Aparición gradual del texto"
+    },
+    {
+      "linea": 92,
+      "columna": "string",
+      "id": "11046",
+      "original": "Dim previous text",
+      "traduccion": "Atenuar el texto anterior"
+    },
+    {
+      "linea": 93,
+      "columna": "string",
+      "id": "11047",
+      "original": "Time until text \tauto-advances",
+      "traduccion": "Pausa antes de que\tavance el texto"
+    },
+    {
+      "linea": 94,
+      "columna": "string",
+      "id": "11048",
+      "original": "Text shadow",
+      "traduccion": "Sombra del texto"
+    },
+    {
+      "linea": 95,
+      "columna": "string",
+      "id": "11049",
+      "original": "ON",
+      "traduccion": "Sí"
+    }
+  ]
+}

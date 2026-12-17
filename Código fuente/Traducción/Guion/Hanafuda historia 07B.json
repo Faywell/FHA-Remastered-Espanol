@@ -1,0 +1,462 @@
+{
+  "sha256_origen": "fdd9bfbbdc9c31fa2a25d19158eb3a899cb58cb2e87abc71f0cef0e052015eec",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4kov9uodmfd568dnf2n9rn1vpt.epk",
+  "entradas": [
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "44050",
+      "original": "\"It's obvious Kotomine is up to no good, but I didn't expect [font italic=true]him[font italic=false] to be here, too... [hfchance layer=1][say storage=HSTR7_BIR_0030 _name=ブルマイリヤ]What now, Taiga?\"[skip_next_tag len=2][l][br]",
+      "traduccion": "\"Es obvio que Kotomine trama algo, pero no esperaba que [font italic=true]él[font italic=false] también estuviera aquí... [hfchance layer=1][say storage=HSTR7_BIR_0030 _name=ブルマイリヤ]¿Y ahora qué, Taiga?\"[skip_next_tag len=2][l][br]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "44051",
+      "original": "\"You're asking me? What do we do now, Illya!?\"",
+      "traduccion": "\"¿Me lo preguntas a mí? ¡¿Y ahora qué hacemos, Illya?!\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "44052",
+      "original": "[se storage=se023.wav][movefg textoff=0 opacity=200 left=0 top=0 time=100 accel=0 storage=08魔術・電撃][lquake layer=2 wait=0 hmax=0 vmax=25 interval=0][wm canskip=0][wait canskip=0 time=100][movefg textoff=0 opacity=0 left=0 top=0 time=600 accel=0 storage=08魔術・電撃]\"Eek, I'm terrified...![lr]",
+      "traduccion": "[se storage=se023.wav][movefg textoff=0 opacity=200 left=0 top=0 time=100 accel=0 storage=08魔術・電撃][lquake layer=2 wait=0 hmax=0 vmax=25 interval=0][wm canskip=0][wait canskip=0 time=100][movefg textoff=0 opacity=0 left=0 top=0 time=600 accel=0 storage=08魔術・電撃]\"¡Iiiiih, estoy aterrada...![lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "44053",
+      "original": "Why are they just playing daifugo there...!\"[wm canskip=0][hfstopquake layer=2]",
+      "traduccion": "¡¿Por qué están ahí jugando al daifugo?!\"[wm canskip=0][hfstopquake layer=2]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "44054",
+      "original": "\"Oh, is that what bothers you?\"",
+      "traduccion": "\"Ah, ¿eso es lo que te molesta?\""
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "44055",
+      "original": "\"I can't believe it... I-I-I don't think we can win this at all!\"",
+      "traduccion": "\"No me lo puedo creer... ¡N-n-no creo que podamos ganar esto!\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "44056",
+      "original": "\"Especially against that gold one. I'm getting chills, like if we make one wrong move, he'll turn into comic relief just like me.\"",
+      "traduccion": "\"Sobre todo contra el dorado. Me da escalofríos. Si nos equivocamos en un solo movimiento, podría convertirse en alivio cómico como yo.\""
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "44057",
+      "original": "\"Ahh... You haven't gone up against someone as airheaded as you before. It's three versus two, so should we just watch for now?\"",
+      "traduccion": "\"Ah... Nunca te has enfrentado a alguien tan despistado como tú. Son tres contra dos, así que ¿miramos por ahora?\""
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "44058",
+      "original": "\"I have a feeling they'll start fighting amongst themselves if we leave them alone.\"",
+      "traduccion": "\"Tengo la sensación de que, si los dejamos solos, van a empezar a pelear entre ellos.\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "44059",
+      "original": "\"Urgh. Um, tempting as that is, you know me, I'm incapable of leaving someone alone.\"",
+      "traduccion": "\"Uf. Por muy tentador que suene, ya me conoces. Soy incapaz de dejar a alguien en paz.\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "44060",
+      "original": "\"Instead of racking my brains over loopy strategies, [l][hfchance layer=0][say storage=HSTR7_TIG_0080 _name=藤ねえ]I think we should just pick a fight!\"",
+      "traduccion": "\"En vez de rompernos la cabeza con estrategias disparatadas, [l][hfchance layer=0][say storage=HSTR7_TIG_0080 _name=藤ねえ]¡mejor busquemos pelea!\""
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "44061",
+      "original": "\"I figured you'd say that. [l][hfsigh layer=1][say storage=HSTR7_BIR_0090 _name=ブルマイリヤ]You're so foolhardy.\"",
+      "traduccion": "\"Sabía que dirías eso. [l][hfsigh layer=1][say storage=HSTR7_BIR_0090 _name=ブルマイリヤ]Eres una temeraria.\""
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "44062",
+      "original": "\"Mrgh. Are you going to order me to retreat, as my Master?\"",
+      "traduccion": "\"Mmm. ¿Vas a ordenarme que me retire como mi Master?\""
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "44063",
+      "original": "\"Of course not. This is you we're talking about. I'll follow you into the depths of hell if I have to.\"",
+      "traduccion": "\"Por supuesto que no. Estamos hablando de ti. Te seguiré hasta las profundidades del infierno si hace falta.\""
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "44064",
+      "original": "\"As long as you're an idiot, we can take on anyone.\"",
+      "traduccion": "\"Mientras sigas siendo una tonta, podemos enfrentarnos a cualquiera.\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "44065",
+      "original": "\"Mmm, what an enthusiastic pupil.[br]",
+      "traduccion": "\"Mmm, qué alumna tan entusiasta.[br]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "44066",
+      "original": "I might be in love.\"",
+      "traduccion": "Quizá me haya enamorado.\""
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "44067",
+      "original": "\"...But it sounds like you're not really driven yourself, Illya.\"",
+      "traduccion": "\"...Aunque tú no pareces muy motivada, Illya.\""
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "44068",
+      "original": "\"Hmm... You're right, Master.\"",
+      "traduccion": "\"Mmm... Tienes razón, Master.\""
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "44069",
+      "original": "\"When I look at the gold guy, my heart seizes up. Could this be love...?\"",
+      "traduccion": "\"Cuando miro al tipo dorado, se me contrae el corazón. ¿Será amor...?\""
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "44070",
+      "original": "\"It's like...I wanna tear his heart out.\"",
+      "traduccion": "\"Es como si... quisiera arrancarle el corazón.\""
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "44071",
+      "original": "\"I don't think 'love' quite fits. Maybe it's some new take on the suspension bridge effect.\"[nolr][p]",
+      "traduccion": "\"No creo que «amor» sea la palabra. Quizá sea una nueva versión del efecto del puente colgante.\"[nolr][p]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "44072",
+      "original": "\"Argh, she just can't escape her sadistic loli ways... The Holy Grail War is, in the end, a game of passionate murder where love equals killing...\"",
+      "traduccion": "\"Uf, no puede escapar a sus hábitos de loli sádica... La Holy Grail War es, al fin y al cabo, un juego de asesinatos apasionados en el que amar equivale a matar...\""
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "44073",
+      "original": "\"All right, that's quite enough, you jolly three![lr]",
+      "traduccion": "\"¡Muy bien, ya basta, trío de alegres jovencitos![lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "44074",
+      "original": "This is the end of the Holy Grail War. Hand over your star!\"",
+      "traduccion": "Aquí termina la Holy Grail War. ¡Entreguen su estrella!\""
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "44075",
+      "original": "\"Hey Kotomine, what's their deal? Don't tell me you're running some shady side hustle again.\"",
+      "traduccion": "\"Oye, Kotomine, ¿qué quieren? No me digas que estás metido otra vez en algún negocio turbio.\""
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "44076",
+      "original": "\"On the contrary, they're in the same business as we are, Lancer. It's the girl who became a Master the other day, and her Servant.\"",
+      "traduccion": "\"Al contrario. Se dedican a lo mismo que nosotros, Lancer. Es la niña que el otro día se convirtió en Master, y su Servant.\""
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "44077",
+      "original": "\"I'm fairly sure she intends to abandon her rights as a Master and seek my protection...\"",
+      "traduccion": "\"Estoy bastante seguro de que piensa renunciar a sus derechos como Master y buscar mi protección...\""
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "44078",
+      "original": "\"You've got it all wrong, Kotomine.\"",
+      "traduccion": "\"Te equivocas por completo, Kotomine.\""
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "44079",
+      "original": "\"We're here because we survived.[lr]",
+      "traduccion": "\"Estamos aquí porque sobrevivimos.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "44080",
+      "original": "We're not running away. We tracked you to your little hideout and we're going to defeat you.\"",
+      "traduccion": "No estamos huyendo. Los seguimos hasta su escondite y vamos a derrotarlos.\""
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "44081",
+      "original": "\"Now, now. I think you should be clearer.\"",
+      "traduccion": "\"Vamos, vamos. Creo que deberían hablar más claro.\""
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "44082",
+      "original": "\"You're making it sound as if you defeated the other five teams.\"",
+      "traduccion": "\"Suena como si hubieran derrotado a los otros cinco equipos.\""
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "44083",
+      "original": "\"Surely, that's impossible.[lr]",
+      "traduccion": "\"Eso no puede ser.[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "44084",
+      "original": "I'm sorry, but please rephrase your story.\"",
+      "traduccion": "Lo siento, pero tengan la bondad de contarlo de otra manera.\""
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "44085",
+      "original": "\"Like she said, we kicked all the other Masters' butts and you're the only ones left.\"",
+      "traduccion": "\"Como ella dijo, les dimos una patada a todos los demás Masters. Solo quedan ustedes.\""
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "44086",
+      "original": "\"See? Check out these six stars.\"",
+      "traduccion": "\"¿Ven? Miren estas seis estrellas.\""
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "44088",
+      "original": "\"Say what!? [hfchance layer=1]That is [font italic=true]not[font italic=false] how you said this would go, Kotomine!\"",
+      "traduccion": "\"¡¿Cómo dices?! [hfchance layer=1]¡Tú [font italic=true]no[font italic=false] dijiste que iba a pasar esto, Kotomine!\""
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "44089",
+      "original": "\"I thought you said it just started and that there wouldn't be any war!\"",
+      "traduccion": "\"¡Creí que dijiste que apenas empezaba y que no habría ninguna guerra!\""
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "44091",
+      "original": "\"His soul is leaving his body...!\"",
+      "traduccion": "\"¡Se le está saliendo el alma del cuerpo...!\""
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "44092",
+      "original": "\"Heyyy. Come back to us, Kotomine.[lr]",
+      "traduccion": "\"Oyeee. Vuelve con nosotros, Kotomine.[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "44093",
+      "original": "I see why you're shocked, but this is what you get for playing games every day.\"",
+      "traduccion": "Entiendo que estés en choque, pero eso te pasa por jugar todos los días.\""
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "44094",
+      "original": "\"...Huh!?\"",
+      "traduccion": "\"...¡¿Eh?!\""
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "44095",
+      "original": "\".........[hfchance layer=0]Heh. I see.[lr]",
+      "traduccion": "\".........[hfchance layer=0]Je. Entiendo.[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "44096",
+      "original": "I predicted that you might survive until the end, but you actually made it here this quickly.\"",
+      "traduccion": "Predije que podían sobrevivir hasta el final, pero de verdad llegaron aquí muy pronto.\""
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "44097",
+      "original": "\"Let me first commend you, Illyasviel. But this was all within my expectations.\"",
+      "traduccion": "\"Primero, permíteme felicitarte, Illyasviel. Aunque todo esto estaba dentro de lo previsto.\""
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "44099",
+      "original": "\"Okay. Everything's going to be okay. No problem.[lr]",
+      "traduccion": "\"Bien. Todo va a salir bien. Ningún problema.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "44100",
+      "original": "Now, let us see how well you can fight with those battered and broken bodies...!\"",
+      "traduccion": "Ahora veamos cómo combaten con esos cuerpos rotos y maltratados... ¡Vamos!\""
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "44101",
+      "original": "\"...Lancer, I suddenly feel like playing some of my RPG backlog.\"",
+      "traduccion": "\"...Lancer, de pronto me dieron ganas de jugar algunos RPG que tengo pendientes.\""
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "44102",
+      "original": "\"...That's the first time I've ever agreed with you. I just remembered I had some chores to finish in the attic.\"",
+      "traduccion": "\"...Es la primera vez que estoy de acuerdo contigo. Acabo de acordarme de unas tareas que tengo que terminar en el ático.\""
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "44103",
+      "original": "\"Hahaha. That's a death flag, spear fodder.\"",
+      "traduccion": "\"Ja, ja, ja. Esa es una señal de muerte, carne de lanza.\""
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "44104",
+      "original": "\"That goes for you, too!\"",
+      "traduccion": "\"¡Lo mismo digo de ti!\""
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "44105",
+      "original": "\"What are you doing, Lancer, Archer![lr]",
+      "traduccion": "\"¡¿Qué hacen, Lancer, Archer?![lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "44106",
+      "original": "A single unidentified Servant is no match for you!\"",
+      "traduccion": "¡Una sola Servant sin identificar no es rival para ustedes!\""
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "44107",
+      "original": "\"We will finish this Holy Grail War with a perfect victory, just as planned!\"",
+      "traduccion": "\"¡Terminaremos esta Holy Grail War con una victoria perfecta, tal como se planeó!\""
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "44108",
+      "original": "\"What plan?[lr]",
+      "traduccion": "\"¿Qué plan?[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "44109",
+      "original": "...Still, it is my duty to salvage my contractor's failed strategy. I suppose that leaves us no choice but to cooperate, spear fodder!\"",
+      "traduccion": "...Aun así, me corresponde rescatar la estrategia fallida de mi contratante. Supongo que no nos queda otra que cooperar, carne de lanza.\""
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "44110",
+      "original": "\"That's my line! Make sure to keep up, prodigal son!\"[nolr][p]",
+      "traduccion": "\"¡Eso me toca decirlo a mí! ¡Procura seguirme el ritmo, hijo pródigo!\"[nolr][p]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "44111",
+      "original": "\"Ngh...! Kotomine seems kinda desperate, but the two behind him are the real deal![lr]",
+      "traduccion": "\"¡Ngh...! ¡Kotomine parece un poco desesperado, pero los dos que tiene detrás sí que van en serio![lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "44112",
+      "original": "[hffacechg chara=ブルマイリヤ face=真剣 layer=1 left=7 top=397 time=200][hfchance layer=1]Be careful, Taiga!\"",
+      "traduccion": "[hffacechg chara=ブルマイリヤ face=真剣 layer=1 left=7 top=397 time=200][hfchance layer=1]¡Ten cuidado, Taiga!\""
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "44113",
+      "original": "\"I know... I'll have to fight like our lives are on the line to beat these three! [l][hffacechg chara=藤ねえ face=真剣3 index=4000 layer=0 time=200][say storage=HSTR7_TIG_0200 _name=藤ねえ]Here we go, Illya! Watch my back!\"",
+      "traduccion": "\"Lo sé... ¡Para derrotar a estos tres voy a tener que pelear como si nos fuera la vida! [l][hffacechg chara=藤ねえ face=真剣3 index=4000 layer=0 time=200][say storage=HSTR7_TIG_0200 _name=藤ねえ]¡Allá vamos, Illya! ¡Cúbreme la espalda!\""
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "44114",
+      "original": "\"Okay! I'll handle the healing![lr]",
+      "traduccion": "\"¡Bien! ¡Yo me encargo de curarte![lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "44115",
+      "original": "It'll be all right! No matter how badly they beat you up, I'll use my Command Spells to force you to keep fighting!\"",
+      "traduccion": "¡Todo va a estar bien! ¡Por mucho que te apaleen, usaré mis Command Spells para obligarte a seguir peleando!\""
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "44116",
+      "original": "\"Eeeek! I gotta watch [font italic=true]my[font italic=false] back, too![lr]",
+      "traduccion": "\"¡Iiiiih! ¡También tengo que cubrirme [font italic=true]yo[font italic=false] la espalda![lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "44117",
+      "original": "I-I knew lolis were devils to the core!\"[nolr][p]",
+      "traduccion": "¡Y-yo sabía que las lolis eran demonios hasta la médula!\"[nolr][p]"
+    }
+  ]
+}

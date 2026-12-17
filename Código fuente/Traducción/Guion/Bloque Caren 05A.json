@@ -1,0 +1,413 @@
+{
+  "sha256_origen": "ab41cefcc66f53e7188011033172190692dbf6ea6d60f491ce131ccccb81f577",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/70mmrb5bemedn6e4c5s6ai472g.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "20794",
+      "original": "I don't have any business at the church.[lr]",
+      "traduccion": "No tengo ningún asunto que tratar en la iglesia.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "20795",
+      "original": "No unfinished business at all. [move textoff=0 time=300 path=(0,0,255)(0,0,0) storage=fd12 accel=0]Not for Shirou Emiya.",
+      "traduccion": "Nada pendiente que resolver. [move textoff=0 time=300 path=(0,0,255)(0,0,0) storage=fd12 accel=0]Al menos, nada para Shirou Emiya."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "20796",
+      "original": "\"...I can afford to take a detour or two after all this time, right?\"[lr]",
+      "traduccion": "\"...Después de tanto tiempo, puedo permitirme algún desvío, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "20797",
+      "original": "It'll only waste a little bit of time.[lr]",
+      "traduccion": "Solo perderé un rato.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "20798",
+      "original": "All these events piling up are starting to take a toll on my mind and body.[lr]",
+      "traduccion": "Todos estos sucesos que se acumulan empiezan a pasarme factura en el cuerpo y en la mente.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "20799",
+      "original": "It isn't the most productive kind of motivation, but maybe I'll have her share some of her energy with me again.",
+      "traduccion": "Quizá no sea la forma más productiva de motivarme, pero a lo mejor consigo que me contagie un poco de su energía otra vez."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "20800",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "\"...¿Eh?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "20801",
+      "original": "The hymn abruptly stops.[lr]",
+      "traduccion": "El himno se interrumpe de golpe.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "20802",
+      "original": "Caren stares at me, like she's seen a ghost.",
+      "traduccion": "Caren me mira como si hubiera visto un fantasma."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "20803",
+      "original": "\"...What'd you stop for? You've never done that before.\"[lr]",
+      "traduccion": "\"...¿Por qué te detuviste? Nunca lo habías hecho.\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "20804",
+      "original": "[se volume=50 storage=se040.wav][shock vmax=20 time=800 count=2]I return her stare with a glance and take my usual place on the pew.[lr]",
+      "traduccion": "[se volume=50 storage=se040.wav][shock vmax=20 time=800 count=2]Le devuelvo la mirada y ocupo mi sitio de costumbre en el banco.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "20805",
+      "original": "I've grown fond of the long bench after all this time.",
+      "traduccion": "Después de tanto tiempo, le he tomado cariño a este banco largo."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "20806",
+      "original": "\"Hey, what about the rest? Don't mind me, just keep playing like you always do. I'll wait till you're done.\"[lr]",
+      "traduccion": "\"Oye, ¿y el resto? No me hagas caso. Sigue tocando como siempre. Esperaré a que termines.\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "20807",
+      "original": "I jeer.",
+      "traduccion": "Me burlo."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "20808",
+      "original": "\"W-well.[lr]",
+      "traduccion": "\"B-bueno.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "20809",
+      "original": "If you want to talk, I'll be right there.\"[lr]",
+      "traduccion": "Si quieres hablar, voy enseguida.\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "20810",
+      "original": "...That's unusual. Does this cold-blooded girl actually possess the ability to be considerate?[lr]",
+      "traduccion": "...Eso es raro. ¿De verdad esta chica de sangre fría es capaz de ser considerada?[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "20811",
+      "original": "I wish she could've shown that once or twice before now.[lr]",
+      "traduccion": "Ojalá se hubiera mostrado así alguna vez antes.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "20812",
+      "original": "Right now, it just makes me uncomfortable.[lr]",
+      "traduccion": "Ahora mismo solo consigue incomodarme.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "20813",
+      "original": "I'd better teach her how to read the room the next time I get a chance.",
+      "traduccion": "A la próxima oportunidad, tendré que enseñarle a interpretar el ambiente."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "20814",
+      "original": "\"No thanks. I'm tired, so I need to get frustrated. You don't have to worry about me, just keep going.\"[lr]",
+      "traduccion": "\"No, gracias. Estoy cansado y necesito irritarme. No te preocupes por mí, sigue tocando.\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "20815",
+      "original": "\"...I will, then. But what is this about?\"[lr]",
+      "traduccion": "\"...Así lo haré. ¿Pero a qué viene esto?\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "20816",
+      "original": "Oh? She didn't like the way I put that, did she?",
+      "traduccion": "¿Ah, sí? No le gustó cómo lo dije, ¿verdad?"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "20817",
+      "original": "\"It'll wake me up.[lr]",
+      "traduccion": "\"Me va a despertar.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "20818",
+      "original": "Your organ-playing's just the recharge I need. It gives me a ripping headache.\"[lr]",
+      "traduccion": "Escucharte tocar el órgano es justo lo que necesito para recuperar las energías. Me da un dolor de cabeza terrible.\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "20819",
+      "original": "Caren turns back to the organ, looking disgruntled.[lr]",
+      "traduccion": "Caren vuelve al órgano con gesto disgustado.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "20820",
+      "original": "It sounds like she doesn't understand the connection between my temper and my headache.",
+      "traduccion": "Parece que no entiende qué relación hay entre mi humor y el dolor de cabeza."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "20821",
+      "original": "Anyway, she starts playing again.[lr]",
+      "traduccion": "En fin, vuelve a tocar.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "20822",
+      "original": "The nonexistent organ roars back to life.[wt canskip=0][current withback=false][lr]",
+      "traduccion": "El órgano inexistente vuelve a la vida con un bramido.[wt canskip=0][current withback=false][lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "20823",
+      "original": "Her thin, scarred fingers touch the keys.[lr]",
+      "traduccion": "Sus dedos delgados y llenos de cicatrices tocan las teclas.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "20824",
+      "original": "I listen to the ear-grating hymn fill the chapel for the fourth time.",
+      "traduccion": "Por cuarta vez oigo cómo el himno estridente llena la capilla."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "20825",
+      "original": "Then, I realize something's different from before.[lr]",
+      "traduccion": "Entonces me doy cuenta de que algo ha cambiado.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "20826",
+      "original": "Is there more...passion in the performance?[lr]",
+      "traduccion": "¿Hay más... pasión en la interpretación?[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "20827",
+      "original": "The sound waves were just vaguely irritating before, but now they blatantly assault my auditory nerves.[lr]",
+      "traduccion": "Antes, las ondas sonoras apenas me irritaban. Ahora me agreden sin reparos los nervios del oído.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "20828",
+      "original": "Like nails on a chalkboard.[lr]",
+      "traduccion": "Como uñas arañando una pizarra.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "20829",
+      "original": "Deep irritation turns into anger, and before long, my ostentatious intellect begins to melt.[wm canskip=0]",
+      "traduccion": "La irritación profunda se convierte en ira y, al poco rato, mi ostentosa inteligencia empieza a derretirse.[wm canskip=0]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "20830",
+      "original": "                                [font italic=true]\"...Don't you find anything beautiful?\"[font italic=false]",
+      "traduccion": "                                [font italic=true]\"...¿No hay nada que te parezca hermoso?\"[font italic=false]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "20831",
+      "original": "She said something like that to me, once.[lr]",
+      "traduccion": "Una vez me dijo algo así.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "20832",
+      "original": "If I ever had such feelings, they're long gone.[lr]",
+      "traduccion": "Si alguna vez sentí algo parecido, quedó atrás hace mucho.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "20833",
+      "original": "I'm at ease now.[lr]",
+      "traduccion": "Ahora estoy tranquilo.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "20834",
+      "original": "I just exist as I am, watching the world as it is.[lr]",
+      "traduccion": "Me limito a existir tal como soy y a observar el mundo tal como es.[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "20835",
+      "original": "Personal sentiment is just too heavy, y'know?[lr]",
+      "traduccion": "Los sentimientos personales son una carga demasiado pesada, ¿sabes?[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "20836",
+      "original": "And yet, why...?[wm canskip=0]",
+      "traduccion": "Y, aun así, ¿por qué...?[wm canskip=0]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "20837",
+      "original": "                                   [wait canskip=0 time=1000]...Don't fuck with me.",
+      "traduccion": "                                   [wait canskip=0 time=1000]...No me jodas."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "20839",
+      "original": "I catch a glimpse of an unfamiliar scene.[lr]",
+      "traduccion": "Alcanzo a vislumbrar una escena que no reconozco.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "20840",
+      "original": "I don't understand what it means.[lr]",
+      "traduccion": "No entiendo qué significa.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "20841",
+      "original": "A barren wasteland. The air is thin, and the ground is far below.[lr]",
+      "traduccion": "Un páramo estéril. El aire es tenue y el suelo queda muy abajo.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "20842",
+      "original": "Why...why am I remembering this now?",
+      "traduccion": "¿Por qué... por qué lo recuerdo justo ahora?"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "20843",
+      "original": "These invasive thoughts I can't get rid of.[lr]",
+      "traduccion": "Son pensamientos intrusos de los que no me puedo librar.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "20844",
+      "original": "I'm haunted by more than just loathing.[lr]",
+      "traduccion": "Hay algo más que odio persiguiéndome.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "20845",
+      "original": "This very scene is seared into my eyes.",
+      "traduccion": "Esta misma escena se me quedó grabada en los ojos."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "20846",
+      "original": "...Gimme a break.[lr]",
+      "traduccion": "...Ya basta.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "20847",
+      "original": "Why am I remembering this?[lr]",
+      "traduccion": "¿Por qué estoy recordando esto?[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "20848",
+      "original": "It wasn't there.[lr]",
+      "traduccion": "No estaba ahí.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "20849",
+      "original": "There was nothing there!",
+      "traduccion": "¡Ahí no había nada!"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "20850",
+      "original": "I can't let this sway me.[lr]",
+      "traduccion": "No puedo dejarme afectar por esto.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "20851",
+      "original": "It's way too late to let myself get sentimental now.[lr]",
+      "traduccion": "Es demasiado tarde para ponerme sentimental.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "20852",
+      "original": "Remembering it won't change the past.[lr]",
+      "traduccion": "Recordarlo no va a cambiar el pasado.[lr]"
+    }
+  ]
+}

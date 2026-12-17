@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "95fa72d98088b245080f6f37720ee709d1a435e26269f9c5423280f70a5c1b55",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5j3ou22omt3bc63lua4dcf5rj4.epk",
+  "entradas": [
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "14052",
+      "original": "\"Ugh, I said you can't do those kinds of things![lr]",
+      "traduccion": "\"¡Uf, te dije que no podías hacer esas cosas![lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "14053",
+      "original": "It's too early to go traveling overseas with just the two of you![lr]",
+      "traduccion": "¡Todavía es demasiado pronto para que se vayan de viaje al extranjero ustedes dos solos![lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "14054",
+      "original": "Even if you act pure and proper, I always tell you time and time again that you can't do those kinds of things with a girl!\"[wm canskip=0][lr]",
+      "traduccion": "¡Por muy puro y correcto que te hagas, siempre te repito que no puedes hacer esas cosas con una chica!\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "14055",
+      "original": "\"W-What are you saying!?[lr]",
+      "traduccion": "\"¡¿Q-Qué estás diciendo?![lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "14056",
+      "original": "I said to stay calm... [cacheimage storage=携帯電話01a][wvl canskip=0 time=500][sestop storage=se669.wav time=100 nowait=1][se storage=se047.wav][chgfg textoff=0 time=200 storage=携帯電話01a]Wait, ahhh!\"",
+      "traduccion": "Te dije que te tranquilizaras... [cacheimage storage=携帯電話01a][wvl canskip=0 time=500][sestop storage=se669.wav time=100 nowait=1][se storage=se047.wav][chgfg textoff=0 time=200 storage=携帯電話01a]¡Espera, aaah!\""
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "14057",
+      "original": "[line len=3]She hung up.[lr]",
+      "traduccion": "[line len=3]Colgó.[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "14058",
+      "original": "Before I could tell her to come help us...and without ever being able to comprehend it.",
+      "traduccion": "Antes de que pudiera pedirle que viniera a rescatarnos... y sin haber entendido nada."
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "14059",
+      "original": "\"Calling home didn't work.[lr]",
+      "traduccion": "\"Llamar a casa no sirvió.[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "14060",
+      "original": "Fuji-nee was weird, and Saber and Sakura are out.\"[lr]",
+      "traduccion": "Fuji-nee estaba rara, y Saber y Sakura salieron.\"[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "14061",
+      "original": "\"...Could it be...[cacheimage storage=凛私服02a(近)][wvl][chgfg textoff=0 storage=凛私服02a(近) time=300]well, never mind.[lr]",
+      "traduccion": "\"...Será que...[cacheimage storage=凛私服02a(近)][wvl][chgfg textoff=0 storage=凛私服02a(近) time=300]Bueno, da igual.[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "14062",
+      "original": "[chgfg textoff=0 storage=凛私服04a(近) time=300]Is there anywhere else we could contact?\"",
+      "traduccion": "[chgfg textoff=0 storage=凛私服04a(近) time=300]¿Hay algún otro lugar al que podamos llamar?\""
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "14063",
+      "original": "\"If Illya is out, then she might be with the Fujimura Group. Since Grandpa Raiga dotes on her.\"",
+      "traduccion": "\"Si Illya salió, podría estar con el grupo Fujimura. El abuelo Raiga la adora.\""
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "14064",
+      "original": "\"Hello, is this the Fujimura Group?[lr]",
+      "traduccion": "\"¿Hola? ¿Es el grupo Fujimura?[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "14065",
+      "original": "This is Emiya[line len=3]\"",
+      "traduccion": "Soy Emiya[line len=3]\""
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "14066",
+      "original": "\"...You are late by one hour and twenty minutes.[lr]",
+      "traduccion": "\"...Llevas una hora y veinte minutos de retraso.[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "14067",
+      "original": "Goodness, it took you quite a while to contact me, Shero.[lr]",
+      "traduccion": "Por los cielos, sí que tardaste en ponerte en contacto conmigo, Shero.[lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "14068",
+      "original": "You must be inviting new trouble like you tend to do.\"[lr]",
+      "traduccion": "Seguro que estás buscando problemas nuevos, como de costumbre.\"[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "14069",
+      "original": "\"What?\"",
+      "traduccion": "\"¿Qué?\""
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "14070",
+      "original": "An unfamiliar voice echoes from the speaker.[lr]",
+      "traduccion": "Del altavoz sale una voz que no reconozco.[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "14071",
+      "original": "She's super polite, yet her fluent Japanese doesn't make the listener irritated.[lr]",
+      "traduccion": "Habla con mucha formalidad, pero su japonés fluido no suena pesado.[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "14072",
+      "original": "...She has a pure and clear voice that is comparable to Saber's.",
+      "traduccion": "...Tiene una voz pura y clara, comparable con la de Saber."
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "14073",
+      "original": "\"Yeah, um... This is Emiya, but am I talking to the Fujimura Group?\"[lr]",
+      "traduccion": "\"Sí, eh... Soy Emiya. ¿Hablo con el grupo Fujimura?\"[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "14074",
+      "original": "\"...Mister Emiya.[lr]",
+      "traduccion": "\"...Señor Emiya.[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "14075",
+      "original": "I am not a girl that does not mature.[lr]",
+      "traduccion": "Yo no soy de las que no maduran.[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "14076",
+      "original": "I have come to think that your lack of tension that is enough to shoot through the sky at times is endearing now.\"[lr]",
+      "traduccion": "De hecho, ahora hasta me parece entrañable esa falta de tensión tuya que a veces alcanza alturas insospechadas.\"[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "14077",
+      "original": "\"Huh[line len=3]well, thank you.\"",
+      "traduccion": "\"Eh[line len=3]bueno, gracias.\""
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "14078",
+      "original": "I can't help but become formal for some reason.[lr]",
+      "traduccion": "Por algún motivo, también me pongo formal.[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "14079",
+      "original": "The mysterious person on the other side of the phone ostentatiously takes a deep breath.",
+      "traduccion": "La misteriosa persona al otro lado de la línea toma aire de forma ostentosa."
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "14080",
+      "original": "\"By the way, that's the Fujimura Group[line len=3]\"[lr]",
+      "traduccion": "\"Por cierto, ¿ahí es el grupo Fujimura[line len=3]?\"[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "14081",
+      "original": "\"Like I said, I would not yell at you over something like this. Yes, I would never.[lr]",
+      "traduccion": "\"Ya se lo dije. No voy a gritarle por algo así. Sí, jamás lo haría.[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "14082",
+      "original": "You are in enemy territory, so it means that there is a possibility other mages are keeping a close eye on you. Even you understand that much, correct?\"",
+      "traduccion": "Estás en territorio enemigo. Eso significa que es posible que otros magos te vigilen de cerca. Hasta tú entiendes eso, ¿correcto?\""
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "14084",
+      "original": "[font italic=true]Shoot.[font italic=false][lr]",
+      "traduccion": "[font italic=true]Maldición.[font italic=false][lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "14085",
+      "original": "I feel like I'm stepping on a landmine.",
+      "traduccion": "Siento que estoy pisando una mina."
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "14086",
+      "original": "\"Now, there is no second time, Shero.[lr]",
+      "traduccion": "\"Bien, Shero. No habrá una segunda advertencia.[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "14087",
+      "original": "Who do you think you are reporting to?\"[lr]",
+      "traduccion": "¿A quién crees que le estás dando el informe?\"[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "14088",
+      "original": "Some person whose name I don't even know is asking me who she is.[lr]",
+      "traduccion": "Una persona cuyo nombre ni conozco me está preguntando quién es.[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "14089",
+      "original": "\"T-That is[line len=3]u-um[small]m...[rf]\"",
+      "traduccion": "\"E-Es[line len=3]e-eh[small]mmm...[rf]\""
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "14090",
+      "original": "\"Yes, I am Edelfelt.[lr]",
+      "traduccion": "\"Sí, soy Edelfelt.[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "14091",
+      "original": "...My word, please get ahold of yourself.[lr]",
+      "traduccion": "...Por Dios, concéntrate.[lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "14092",
+      "original": "You are participating in \"Fem's Casa\" as my substitute. I will not tell you to gain a great victory, but please at least keep the money on hand.[lr]",
+      "traduccion": "Estás participando en \"Fem's Casa\" en mi lugar. No te pido una gran victoria, pero por lo menos conserva el dinero que llevas encima.[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "14093",
+      "original": "[line len=3]I will not allow a single Euro of unnecessary expenditure.\"[lr]",
+      "traduccion": "[line len=3]No permitiré que malgastes ni un solo euro.\"[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "14094",
+      "original": "...Well, even if she tells me so...",
+      "traduccion": "...Bien, por mucho que me lo diga..."
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "14095",
+      "original": "\"Let me talk.[lr]",
+      "traduccion": "\"Déjame hablar a mí.[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "14096",
+      "original": "Hello? I doubt it, but could this snobby voice be Luvia's?\"[lr]",
+      "traduccion": "¿Hola? Lo dudo, pero ¿será de Luvia esa voz de esnob?\"[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "14097",
+      "original": "\"Wha[line len=2]is that savage voice Miss Tohsaka!?[lr]",
+      "traduccion": "\"Qué[line len=2]¡¿esa voz tan salvaje es la de la señorita Tohsaka?![lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "14098",
+      "original": "W-Why are you with Shero!?[lr]",
+      "traduccion": "¡¿P-Por qué estás con Shero?![lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "14099",
+      "original": "I thought you weren't interested in Monaco, so you chose Las Vegas!\"",
+      "traduccion": "¡Creí que Mónaco no te interesaba y por eso elegiste Las Vegas!\""
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "14100",
+      "original": "\"...[cacheimage storage=凛私服04b(近)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=凛私服04b(近)]I don't know what you're talking about, but of course I'd choose Vegas.[lr]",
+      "traduccion": "\"...[cacheimage storage=凛私服04b(近)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=凛私服04b(近)]No sé de qué hablas, pero claro que elegiría Las Vegas.[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "14101",
+      "original": "You're talking about gambling, right? If making money is your objective, then something more business-like and American would be more like it and better than a refined Western European-style casino.\"",
+      "traduccion": "Hablas de apuestas, ¿verdad? Si lo que quieres es ganar dinero, va mejor un negocio al estilo estadounidense que un refinado casino de Europa occidental.\""
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "14102",
+      "original": "\"There, it seems like you have revealed your true colors, Miss Tohsaka.[lr]",
+      "traduccion": "\"Ahí está, señorita Tohsaka. Parece que ha mostrado su verdadera cara.[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "14103",
+      "original": "Always acting so graceful, aren't you? You are merely a savage. No matter how much you try to pretend, you can never hide your true self.[lr]",
+      "traduccion": "Siempre dándose aires de elegancia, ¿verdad? No es más que una salvaje. Por mucho que finja, jamás podrá ocultar lo que es.[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "14104",
+      "original": "It is unsuitable for someone like you to have a servant.[lr]",
+      "traduccion": "No es propio que alguien como usted tenga un sirviente.[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "14105",
+      "original": "If you want a familiar, then I suppose I shall give you the lizard in my garden, so please dismiss that servant right away.\"",
+      "traduccion": "Si quiere un familiar, supongo que puedo regalarle la lagartija de mi jardín. Despida a ese sirviente de inmediato, por favor.\""
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "14106",
+      "original": "\"I have no idea what you're talking about, but... You're good at Japanese.[lr]",
+      "traduccion": "\"No tengo idea de qué estás hablando, pero... hablas bien japonés.[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "14107",
+      "original": "You were saying something like you were less interested in Japanese culture than a crumb of bread, but what brought that onto you?\"",
+      "traduccion": "Decías que te interesaba menos la cultura japonesa que una miga de pan. ¿Qué te pasó?\""
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "14108",
+      "original": "\"Something magically came upon me. I said there is no strong reason...![lr]",
+      "traduccion": "\"Me vino la inspiración. ¡Ya dije que no hay ningún motivo en particular...![lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "14109",
+      "original": "...Goodness, I cannot believe you brought up something from two years ago.[lr]",
+      "traduccion": "...Por Dios, no puedo creer que me saque algo de hace dos años.[lr]"
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "sha256_origen": "944fa21780673e43fb84986dd830a1bcc50ee2d5e1ad62d2e6bc0a642b1f8a6e",
+  "ruta_interna": "root/data/locale/us/epk/5o4tci0s1o1pmih8j941acjgsq.epk",
+  "entradas": [
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "22514",
+      "original": "It's obvious.[lr]",
+      "traduccion": "Es obvio.[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "22515",
+      "original": "You didn't remember because you don't want to remember.",
+      "traduccion": "No lo recordaste porque no quieres recordarlo."
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "22516",
+      "original": "\"Answer me. What Servant are you?\"[lr]",
+      "traduccion": "«Respóndeme. ¿Qué Servant eres?»[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "22517",
+      "original": "Hostility taints the question.[lr]",
+      "traduccion": "Hay hostilidad en la pregunta.[lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "22518",
+      "original": "Then, I grin like a girl waiting for her lover, and say...[current withback=false][wt canskip=0][stopdash][lr]",
+      "traduccion": "Entonces sonrío como una chica que espera a su amante y digo…[current withback=false][wt canskip=0][stopdash][lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "22519",
+      "original": "\"Avenger. The Servant of vengeance.\"[lr]",
+      "traduccion": "«Avenger. El Servant de la venganza».[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "22520",
+      "original": "With hatred and joy, I declare a class which doesn't exist.",
+      "traduccion": "Con odio y alegría anuncio una clase que no existe."
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "22521",
+      "original": "It's a high-speed combo.[lr]",
+      "traduccion": "Encadena los golpes a toda velocidad.[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "22522",
+      "original": "The right straight mercilessly crushes a monster's skull with inhuman savagery, enough to make one pity the enemy.[lr]",
+      "traduccion": "Un derechazo directo le aplasta el cráneo a un monstruo con una ferocidad tan inhumana que hasta da pena por el enemigo.[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "22523",
+      "original": "Ten of their number have already died to vengeance, but more prey rise to meet her.[lr]",
+      "traduccion": "Diez de ellos ya han caído ante la venganza, pero más presas se alzan para enfrentarla.[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "22524",
+      "original": "Venomous, cursed claws target her during the brief instant after she pulls her right fist back, hoping to wound her before she regains her balance!",
+      "traduccion": "¡Unas garras venenosas y malditas se lanzan contra ella justo cuando retira el puño derecho e intentan herirla antes de que recupere el equilibrio!"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "22525",
+      "original": "She evades them with a light shake of the head, simultaneously lashing out at another monster's temple with her right foot.[lr]",
+      "traduccion": "Las esquiva con un leve movimiento de cabeza y, al mismo tiempo, golpea a otro monstruo en la sien con el pie derecho.[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "22526",
+      "original": "Sharp and heavy.[lr]",
+      "traduccion": "Un golpe seco y contundente.[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "22527",
+      "original": "A head, wet like a tomato, goes flying.[lr]",
+      "traduccion": "Una cabeza, húmeda como un tomate, sale volando.[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "22528",
+      "original": "Without visually confirming the kill, Bazett whirls on another prey approaching from behind, intercepting it with lethal timing.",
+      "traduccion": "Sin mirar si lo mató, Bazett gira hacia la siguiente presa que se le acerca por detrás y la intercepta con precisión letal."
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "22529",
+      "original": "    She's like a bladed comet.[lr]",
+      "traduccion": "    Parece un cometa afilado.[lr]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "22530",
+      "original": "She cuts down attackers from every direction like a ruthless, four-handed danse macabre.",
+      "traduccion": "Abate a quienes la atacan desde todos lados en una despiadada danza macabra a cuatro manos."
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "22531",
+      "original": "\"Hot damn. I barely get to show off at all.\"[wvs][wsplinemove canskip=0][shock vmax=20 hmax=20 time=600 count=3][se storage=se094.wav][lr]",
+      "traduccion": "«Maldita sea. Así apenas puedo lucirme».[wvs][wsplinemove canskip=0][shock vmax=20 hmax=20 time=600 count=3][se storage=se094.wav][lr]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "22532",
+      "original": "I'm doing all right in my corner, but for every one beast I kill, Bazett pulverizes three.[lr]",
+      "traduccion": "En mi rincón no me va mal, pero por cada bestia que mato, Bazett pulveriza a tres.[lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "22533",
+      "original": "I mean, she [font italic=true]literally[font italic=false] pulverizes them. She's a walking meat grinder despite those thin arms and legs.",
+      "traduccion": "Y digo que las pulveriza [font italic=true]literalmente[font italic=false]. Con esos brazos y piernas tan delgados, y aun así es una trituradora de carne ambulante."
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "22534",
+      "original": "I really underestimated her. Who thought that humans could take unarmed combat to this level?[lr]",
+      "traduccion": "La subestimé de verdad. ¿Quién hubiera pensado que los humanos podían llevar el combate sin armas a este nivel?[lr]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "22535",
+      "original": "Her fists, feet, knees, and elbows appear to be inscribed with Runes of hardening, but her basic fighting moves must be based on refined fighting techniques meant for humans to use.[lr]",
+      "traduccion": "Parece llevar Runes de endurecimiento inscritas en puños, pies, rodillas y codos, pero sus movimientos básicos deben de venir de técnicas de combate perfeccionadas para uso humano.[lr]"
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "22536",
+      "original": "It's nothing like the way I give myself over to my instincts to lash out at my enemies.",
+      "traduccion": "No se parece en nada a lo que hago yo cuando me dejo llevar por el instinto y arremeto contra mis enemigos."
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "22537",
+      "original": "Bazett's moves are the result of generations of blood and sweat.[lr]",
+      "traduccion": "Los movimientos de Bazett son fruto de generaciones de sangre y sudor.[lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "22538",
+      "original": "I wonder how much time and effort it took to hone them to this level. She's a young girl, I mean, a mature woman, so has she even had time to learn anything else? Probably not.[lr]",
+      "traduccion": "Me pregunto cuánto tiempo y esfuerzo le tomó pulirlos hasta ese punto. Es una muchacha, digo, una mujer adulta. ¿Habrá tenido tiempo de aprender algo más? Seguramente no.[lr]"
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "22539",
+      "original": "The monsters are no match for this human weapon.[lr]",
+      "traduccion": "Los monstruos no tienen nada que hacer contra esta arma humana.[lr]"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "22540",
+      "original": "They're just sheep to be hunted, prey trying to find safety in numbers. I guess they've just got a rendezvous with fate.[lr]",
+      "traduccion": "Son ovejas listas para la caza, presas que intentan protegerse juntándose. Supongo que tienen una cita con el destino.[lr]"
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "22541",
+      "original": "You ever wonder where the French put their silent letters? Probably up their a[line len=2]",
+      "traduccion": "¿Alguna vez te has preguntado dónde se meten los franceses las letras mudas? Seguro que por el cu[line len=2]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "22542",
+      "original": "\"I see. So this is the 'bizarre bunch' you mentioned.\"[lr]",
+      "traduccion": "«Ya veo. Así que a este grupo te referías cuando dijiste que era extraño».[lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "22543",
+      "original": "Bazett exhales loudly and puts away her gloves.[lr]",
+      "traduccion": "Bazett suelta el aire con fuerza y guarda sus guantes.[lr]"
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "22544",
+      "original": "I can't believe it. She's taken out nearly twenty of those things, and all she has to say is 'whew'...!?",
+      "traduccion": "No lo puedo creer. Acaba con casi veinte de esas cosas, ¿y lo único que se le ocurre es soltar un «uf»…?"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "22545",
+      "original": "\"...They must be familiars of some kind.[lr]",
+      "traduccion": "«…Deben de ser algún tipo de familiar.[lr]"
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "22546",
+      "original": "They seem unintelligent and specialized at killing humans, but are suited to be commanded en masse.[lr]",
+      "traduccion": "Parecen poco inteligentes y especializados en matar humanos, pero es fácil darles órdenes en grupo.[lr]"
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "22547",
+      "original": "Clearly, there is an eighth mage at work who is not a Master... A mage who attacks people indiscriminately with familiars can't be ignored.[lr]",
+      "traduccion": "Está claro que hay un octavo mago detrás de esto y que no es un Master… No podemos pasar por alto a un mago que ataca a la gente indiscriminadamente con sus familiares.[lr]"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "22548",
+      "original": "Do you have any idea who they might be?\"[lr]",
+      "traduccion": "¿Tienes idea de quién podría ser?»[lr]"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "22549",
+      "original": "\"Huh? Me?\"",
+      "traduccion": "«¿Eh? ¿Yo?»"
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "22550",
+      "original": "\"Hmm. No one comes to mind. We'll probably run into them sooner or later, though.\"[lr]",
+      "traduccion": "«Mmm. No se me ocurre nadie. Pero seguro nos cruzamos con esa persona tarde o temprano».[lr]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "22551",
+      "original": "After all, we've got all the time in the world.[lr]",
+      "traduccion": "Después de todo, tenemos todo el tiempo del mundo.[lr]"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "22552",
+      "original": "It won't end no matter what we do, so we're bound to encounter them at some point.",
+      "traduccion": "Esto no terminará, hagamos lo que hagamos, así que acabaremos encontrándonos en algún momento."
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "22553",
+      "original": "\"...Very well. I apologize for doubting you. The abnormalities in this city must be the work of the monsters' master, not you.\"",
+      "traduccion": "«…Muy bien. Te pido disculpas por haber dudado de ti. Lo que sucede en esta ciudad debe de ser obra de quien controla a los monstruos, no tuya»."
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "22554",
+      "original": "\"It's fine. I'm used to false accusations, and we're two birds of a feather anyway.[lr]",
+      "traduccion": "«No pasa nada. Estoy acostumbrado a que me acusen injustamente, y de todos modos somos del mismo tipo.[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "22555",
+      "original": "It's just a matter of whether they acted first or me.[lr]",
+      "traduccion": "La única diferencia es si se adelantó esa persona o me adelanté yo.[lr]"
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "22556",
+      "original": "These things have been killing people all over the city, leaving me with nothing to do.\"",
+      "traduccion": "Esas cosas han estado matando gente por toda la ciudad, y a mí me dejaron sin nada que hacer»."
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "22557",
+      "original": "I'm glad they saved me the work, but it's never a good feeling to have someone steal your job. It impinges on my raison d'etre. I can't bear the thought of being a deadbeat.",
+      "traduccion": "Me alegra que me ahorren el trabajo, pero nunca sienta bien que alguien te quite el tuyo. Es un golpe a mi razón de ser. No soporto la idea de convertirme en un inútil."
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "22558",
+      "original": "\"...Stop that. I don't know what Heroic Spirit you are, but as long as you're my Servant, I will not allow you to involve ordinary people.\"[lr]",
+      "traduccion": "«…Basta. No sé qué Heroic Spirit eres, pero mientras seas mi Servant no te permitiré involucrar a gente común».[lr]"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "22559",
+      "original": "\"Like I said, I didn't kill anyone today. I was drooling over that street stall guy earlier but I still didn't touch him, you know.[lr]",
+      "traduccion": "«Ya te dije que hoy no maté a nadie. Se me hacía agua la boca con el hombre de aquel puesto, pero ni siquiera lo toqué, ¿sabes?[lr]"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "22560",
+      "original": "I sure wanted some of that oden and meat. But I'm a dog who does what he's told. C'mon, tell me I'm a good boy.\"",
+      "traduccion": "Cómo me apetecían ese oden y esa carne. Pero soy un perro que hace lo que le dicen. Anda, dime que soy un buen chico»."
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "22561",
+      "original": "\"That's expected of you. I don't need to compliment you for it.\"[lr]",
+      "traduccion": "«Es lo que se espera de ti. No tengo por qué felicitarte por eso».[lr]"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "22562",
+      "original": "Got me a hard-to-please owner.[lr]",
+      "traduccion": "Me tocó una dueña difícil de complacer.[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "22563",
+      "original": "Makes me wanna rebel at any moment.",
+      "traduccion": "Dan ganas de rebelarse en cualquier momento."
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "22564",
+      "original": "\"More importantly, we need to make something clear.[lr]",
+      "traduccion": "«Más importante aún, tenemos que aclarar algo.[lr]"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "22565",
+      "original": "I know what your Noble Phantasm does, but you still haven't told me your True Name.[lr]",
+      "traduccion": "Sé lo que hace tu Noble Phantasm, pero todavía no me has dicho tu True Name.[lr]"
+    }
+  ]
+}

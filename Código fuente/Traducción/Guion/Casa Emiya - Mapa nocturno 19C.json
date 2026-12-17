@@ -1,0 +1,28 @@
+{
+  "sha256_origen": "9aa29160f52c8aac448424ea2eb889403c04e98a47f66bb6d4ff147eafc2de2a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4s4c515nglonb1a8j1qa3ngbro.epk",
+  "entradas": [
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "27792",
+      "original": "\"We'd better drink the tea before it gets cold.\"[lr]",
+      "traduccion": "\"Más vale que tomemos el té antes de que se enfríe\".[lr]"
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "27793",
+      "original": "\"O-oh, you two...\"",
+      "traduccion": "\"A-ay, ustedes dos...\""
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "927763",
+      "original": "\"There's a lot of them at Verde, over in Shinto. We can browse there. \"",
+      "traduccion": "\"Hay muchas en Verde, en Shinto. Podemos mirar allí. \""
+    }
+  ]
+}

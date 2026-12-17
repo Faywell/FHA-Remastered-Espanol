@@ -1,0 +1,224 @@
+{
+  "sha256_origen": "3a40c457afc5e1812b9d6f3f75bb030ab14b28ecda0e77d84755fabce371a11f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6i9r0kf89d8l2ubpddnhni01j9.epk",
+  "entradas": [
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "43430",
+      "original": "It hurts a little all over, [hfquake layer=message0 time=800 wait=0 hmax=5 vmax=5]but why does it hurt so bad mentally!?\"",
+      "traduccion": "Me duele un poco todo el cuerpo, [hfquake layer=message0 time=800 wait=0 hmax=5 vmax=5]¡¿pero por qué me duele tanto el orgullo?!\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "43431",
+      "original": "\"Hey, useless teacher![lr]",
+      "traduccion": "\"¡Oye, profesora inútil![lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "43432",
+      "original": "What's going on? All I did was lose at hanafuda!\"",
+      "traduccion": "¿Qué pasa? ¡Solo perdí al Hanafuda!\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "43433",
+      "original": "\"Heh heh heh. That damage shows your mental weakness.\"",
+      "traduccion": "\"Je, je, je. Ese daño demuestra tu debilidad mental.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "43434",
+      "original": "\"The mental and physical are connected to the mystic, not the functional, if you will.\"",
+      "traduccion": "\"La mente y el cuerpo están ligados por lo místico, no por lo funcional, por así decirlo.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "43435",
+      "original": "\"In other words, heartbreak will snap your spine like a twig.\"",
+      "traduccion": "\"En otras palabras, un corazón roto te parte la espalda como si fuera una ramita.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "43436",
+      "original": "\"Wow... I'm not sure what just happened, but well done, Taiga. You actually beat him without using your bamboo sword.\"",
+      "traduccion": "\"Vaya... No sé muy bien qué acaba de pasar, pero buen trabajo, Taiga. De verdad lo venciste sin usar tu espada de bambú.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "43437",
+      "original": "\"Well, violence isn't the only way to fight!\"",
+      "traduccion": "\"Bueno, ¡la violencia no es la única forma de luchar!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "43438",
+      "original": "\"I'm not saying I couldn't have beat him the old-fashioned way, [l][hffacechg chara=藤ねえ face=楽2 layer=1 time=200][hffeelgood layer=1][say storage=HSTR1A_TIG_0060 _name=藤ねえ]but sometimes I feel like it would be a waste not to show off my mature wisdom!\"",
+      "traduccion": "\"Podría haberlo vencido a la antigua, claro, [l][hffacechg chara=藤ねえ face=楽2 layer=1 time=200][hffeelgood layer=1][say storage=HSTR1A_TIG_0060 _name=藤ねえ]¡pero a veces me parece un desperdicio no lucir la sabiduría que dan los años!\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "43439",
+      "original": "\"That's it! I must be in some kind of shock. I'd never lose to Fujimura on intellect...!\"",
+      "traduccion": "\"¡Eso es! Debo de estar en estado de choque. ¡Jamás perdería contra Fujimura en un duelo de inteligencia...!\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "43440",
+      "original": "[hffacechg chara=慎二白 face=哀2 time=200][hfquake layer=message0 wait=0 hmax=3 vmax=4]\"W-w-what's happening to my head!?\"",
+      "traduccion": "[hffacechg chara=慎二白 face=哀2 time=200][hfquake layer=message0 wait=0 hmax=3 vmax=4]\"¡¿Q-q-qué me está pasando en la cabeza?!\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "43442",
+      "original": "Just now, that was, well, luck working its way into it. Like a game of instinct rather than intelligence.\"",
+      "traduccion": "Lo de ahora fue, bueno, la suerte metiendo la mano. Más una cuestión de instinto que de inteligencia.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "43443",
+      "original": "\"It's about intelligence! You use your head in this game! You can't win by randomly clicking!\"",
+      "traduccion": "\"¡Es un juego de inteligencia! ¡Hay que usar la cabeza! ¡No se gana haciendo clic a lo loco!\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "43444",
+      "original": "\"Crap, I shouldn't have been so mean to Grandpa for wanting to play hanafuda every New Year...\"",
+      "traduccion": "\"Rayos, no debí tratar tan mal al abuelo cuando quería jugar al Hanafuda cada Año Nuevo...\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "43445",
+      "original": "[hffacechg chara=慎二白 face=怒 layer=0 time=200]\"With enough experience, [hfchance layer=0]even I can make a Aotan or two...!\"",
+      "traduccion": "[hffacechg chara=慎二白 face=怒 layer=0 time=200]\"Con suficiente experiencia [hfchance layer=0]hasta yo puedo formar un Aotan o dos... ¡Eso sí!\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "43446",
+      "original": "\"Hahaha. Keep whining, sore loser![lr]",
+      "traduccion": "\"Ja, ja, ja. ¡Sigue lloriqueando, mal perdedor![lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "43447",
+      "original": "[hffacechg chara=藤ねえ face=楽 layer=1 time=200]Try this...\"",
+      "traduccion": "[hffacechg chara=藤ねえ face=楽 layer=1 time=200]Prueba con esto...\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "43448",
+      "original": "\"'Big sis, they're too strong! Let's go home, read some shoujo manga and sleep together.'\"",
+      "traduccion": "\"«¡Hermanita mayor, son demasiado fuertes! Volvamos a casa, leamos manga shoujo y durmamos juntos».\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "43449",
+      "original": "\"That's the kind of loser's parting shot you should be making, pale one.\"",
+      "traduccion": "\"Esa es la clase de despedida que debería soltar un perdedor como tú, pálido.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "43450",
+      "original": "\"Stop talking about my color!\"",
+      "traduccion": "\"¡Deja de hablar de mi color!\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "43451",
+      "original": "[hffacechg chara=慎二白 face=哀 layer=0 time=200]\"...Tsk, I'm done for today! You'd better watch your backs! Next time I'll learn the rules!\"",
+      "traduccion": "[hffacechg chara=慎二白 face=哀 layer=0 time=200]\"...¡Tsk, por hoy se acabó! ¡Cuídense las espaldas! ¡La próxima vez me aprenderé las reglas!\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "43452",
+      "original": "\"I'll build a deck out of all rare cards and gank you with a disgusting combo on my turn!\"[nolr][fadebgm time=600 volume=30][p]",
+      "traduccion": "\"¡Armaré un mazo de puras cartas raras y les caeré encima con un combo asqueroso en mi turno!\"[nolr][fadebgm time=600 volume=30][p]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "43453",
+      "original": "\"Hanafuda doesn't have rare cards, doofus.\"",
+      "traduccion": "\"En el Hanafuda no hay cartas raras, tarado.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "43454",
+      "original": "\"Well, there goes my appetizer.\"",
+      "traduccion": "\"Bueno, ahí se fue mi aperitivo.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "43455",
+      "original": "\"Ready to move on, Illya?[lr]",
+      "traduccion": "\"¿Lista para seguir, Illya?[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "43456",
+      "original": "There's no turning back on the thorny path ahead. If you're getting second thoughts, speak now or forever hold your peace.\"",
+      "traduccion": "En el camino lleno de espinas que nos espera no hay vuelta atrás. Si tienes alguna duda, habla ahora o calla para siempre.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "43457",
+      "original": "\"That's a silly question, Taiga. We came to this town to win. That's our only goal.\"",
+      "traduccion": "\"Qué pregunta tan tonta, Taiga. Vinimos a esta ciudad a ganar. Es nuestro único objetivo.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "43458",
+      "original": "\"And it's not as if I have any way to get home.\"",
+      "traduccion": "\"Y tampoco es que tenga cómo volver a casa.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "43459",
+      "original": "\"...? Not sure what you meant, but that's what I like to hear!\"",
+      "traduccion": "\"...¿Eh? No sé qué quisiste decir, ¡pero eso me gusta oír!\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "43460",
+      "original": "[hffacechg chara=藤ねえ face=喜2 layer=1 time=200][hfchance layer=1]\"All right, first, let's play half a match![lr]",
+      "traduccion": "[hffacechg chara=藤ねえ face=喜2 layer=1 time=200][hfchance layer=1]\"¡Muy bien, juguemos primero media partida![lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "43461",
+      "original": "Time to beat some sense into this maximum happiness lovey-dovey couple!\"[nolr][p]",
+      "traduccion": "¡Es hora de meterle algo de sentido común a esta parejita empalagosa, feliz de la vida!\"[nolr][p]"
+    }
+  ]
+}

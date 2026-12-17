@@ -1,0 +1,455 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 65,
+      "columna": "string",
+      "id": "11009",
+      "original": "sec",
+      "traduccion": "s"
+    },
+    {
+      "linea": 67,
+      "columna": "string",
+      "id": "11011",
+      "original": "sec",
+      "traduccion": "s"
+    },
+    {
+      "linea": 69,
+      "columna": "string",
+      "id": "11013",
+      "original": "sec",
+      "traduccion": "s"
+    },
+    {
+      "linea": 582,
+      "columna": "string",
+      "id": "1000686",
+      "original": "Resumption Mimicry",
+      "traduccion": "Simulacro de reanudación"
+    },
+    {
+      "linea": 583,
+      "columna": "string",
+      "id": "1000687",
+      "original": "Program Plagiarism",
+      "traduccion": "Plagio del programa"
+    },
+    {
+      "linea": 584,
+      "columna": "string",
+      "id": "1000688",
+      "original": "Roulette Rotation",
+      "traduccion": "Giro de la ruleta"
+    },
+    {
+      "linea": 585,
+      "columna": "string",
+      "id": "1000689",
+      "original": "Endless Crosses Turnless",
+      "traduccion": "Cruces eternos sin turno"
+    },
+    {
+      "linea": 635,
+      "columna": "string",
+      "id": "1000792",
+      "original": "ExcitingMagicalBox-TohsakaBase-DaytimeTown",
+      "traduccion": "CajaMágicaEmocionante-BaseTohsaka-CiudadDeDía"
+    },
+    {
+      "linea": 637,
+      "columna": "string",
+      "id": "1000794",
+      "original": "ExcitingMagicalBox-TohsakaBase-DaytimeTown",
+      "traduccion": "CajaMágicaEmocionante-BaseTohsaka-CiudadDeDía"
+    },
+    {
+      "linea": 639,
+      "columna": "string",
+      "id": "1000796",
+      "original": "ExcitingMagicalBox-TohsakaBase-DaytimeTown",
+      "traduccion": "CajaMágicaEmocionante-BaseTohsaka-CiudadDeDía"
+    },
+    {
+      "linea": 641,
+      "columna": "string",
+      "id": "1000798",
+      "original": "ExcitingMagicalBox-TohsakaBase-DaytimeTown",
+      "traduccion": "CajaMágicaEmocionante-BaseTohsaka-CiudadDeDía"
+    },
+    {
+      "linea": 1829,
+      "columna": "string",
+      "id": "200002",
+      "original": "Illya's Castle",
+      "traduccion": "Castillo de Illya"
+    },
+    {
+      "linea": 1830,
+      "columna": "string",
+      "id": "200003",
+      "original": "~Assault! Einzbern~",
+      "traduccion": "~¡Asalto a los Einzbern!~"
+    },
+    {
+      "linea": 1850,
+      "columna": "string",
+      "id": "210014",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 1852,
+      "columna": "string",
+      "id": "210016",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 1984,
+      "columna": "string",
+      "id": "220099",
+      "original": "Tempest\tIllya's Castle",
+      "traduccion": "Tempest\tCastillo de Illya"
+    },
+    {
+      "linea": 1985,
+      "columna": "string",
+      "id": "220100",
+      "original": "Tempest - Illya's Castle\t~Assault! Einzbern~",
+      "traduccion": "Tempest - Castillo de Illya\t~¡Asalto a los Einzbern!~"
+    },
+    {
+      "linea": 2192,
+      "columna": "string",
+      "id": "230014",
+      "original": "Oh",
+      "traduccion": "Ah"
+    },
+    {
+      "linea": 2214,
+      "columna": "string",
+      "id": "240022",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2215,
+      "columna": "string",
+      "id": "240023",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2216,
+      "columna": "string",
+      "id": "240024",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2217,
+      "columna": "string",
+      "id": "240025",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2218,
+      "columna": "string",
+      "id": "240026",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2219,
+      "columna": "string",
+      "id": "240027",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2220,
+      "columna": "string",
+      "id": "240028",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2221,
+      "columna": "string",
+      "id": "240029",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2222,
+      "columna": "string",
+      "id": "240030",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2223,
+      "columna": "string",
+      "id": "240031",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2224,
+      "columna": "string",
+      "id": "240032",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2225,
+      "columna": "string",
+      "id": "240033",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2226,
+      "columna": "string",
+      "id": "240034",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2227,
+      "columna": "string",
+      "id": "240035",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2228,
+      "columna": "string",
+      "id": "240036",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2229,
+      "columna": "string",
+      "id": "240037",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2230,
+      "columna": "string",
+      "id": "240038",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2231,
+      "columna": "string",
+      "id": "240039",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2232,
+      "columna": "string",
+      "id": "240040",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2233,
+      "columna": "string",
+      "id": "240041",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2234,
+      "columna": "string",
+      "id": "240042",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2256,
+      "columna": "string",
+      "id": "240064",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2257,
+      "columna": "string",
+      "id": "240065",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2258,
+      "columna": "string",
+      "id": "240066",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2259,
+      "columna": "string",
+      "id": "240067",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2260,
+      "columna": "string",
+      "id": "240068",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2261,
+      "columna": "string",
+      "id": "240069",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2262,
+      "columna": "string",
+      "id": "240070",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2263,
+      "columna": "string",
+      "id": "240071",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2264,
+      "columna": "string",
+      "id": "240072",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2265,
+      "columna": "string",
+      "id": "240073",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2266,
+      "columna": "string",
+      "id": "240074",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2267,
+      "columna": "string",
+      "id": "240075",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2268,
+      "columna": "string",
+      "id": "240076",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2269,
+      "columna": "string",
+      "id": "240077",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2270,
+      "columna": "string",
+      "id": "240078",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2271,
+      "columna": "string",
+      "id": "240079",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2272,
+      "columna": "string",
+      "id": "240080",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2273,
+      "columna": "string",
+      "id": "240081",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2274,
+      "columna": "string",
+      "id": "240082",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2275,
+      "columna": "string",
+      "id": "240083",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2276,
+      "columna": "string",
+      "id": "240084",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2343,
+      "columna": "string",
+      "id": "290003",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2345,
+      "columna": "string",
+      "id": "290005",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    },
+    {
+      "linea": 2349,
+      "columna": "string",
+      "id": "290009",
+      "original": "Ryudou Pond",
+      "traduccion": "Estanque Ryudou"
+    },
+    {
+      "linea": 2351,
+      "columna": "string",
+      "id": "290011",
+      "original": "Sella-Liz Strait",
+      "traduccion": "Estrecho Sella-Liz"
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "sha256_origen": "9f460c01df3d3cfb5067671a20a1feea56a812c9ec19ae4c57519bb2344a4086",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/46hree1qsogo6q6us9v41pu4n0.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "3479",
+      "original": "Everyone's having tea in the living room shortly before lunch.[lr]",
+      "traduccion": "Poco antes del almuerzo, todos estamos tomando té en la sala.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "3480",
+      "original": "Suddenly, while we're watching TV...[lr]",
+      "traduccion": "De repente, mientras vemos la televisión...[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "3481",
+      "original": "\"Marriage, huh? Sounds nice...\"[lr]",
+      "traduccion": "\"Casarse, ¿eh? Suena bien...\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "3482",
+      "original": "I hear those words.",
+      "traduccion": "Oigo esas palabras."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "3483",
+      "original": "There's an indescribable tension in the air.[lr]",
+      "traduccion": "En el aire se siente una tensión indescriptible.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "3484",
+      "original": "...Everyone's probably thinking the same thing.[lr]",
+      "traduccion": "...Seguro que todos pensamos lo mismo.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "3485",
+      "original": "\"What? Taiga, you want to get married?\"[lr]",
+      "traduccion": "\"¿Qué? Taiga, ¿te quieres casar?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "3486",
+      "original": "Illya sets her mug of milk tea down with a thud, speaking for everyone.",
+      "traduccion": "Illya deja caer su taza de té con leche sobre la mesa y habla por todos."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "3487",
+      "original": "Sakura speaks up next.[lr]",
+      "traduccion": "Sakura interviene a continuación.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "3488",
+      "original": "\"...It really is quietest right before a bomb goes off.\"",
+      "traduccion": "\"...De verdad que el silencio más profundo se da justo antes de que estalle una bomba.\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "3489",
+      "original": "\"I'll let you use my castle for your wedding ceremony, if you want. [cacheimage storage=イリヤ02b(中)][wvl canskip=false time=300][chgfg time=300 storage=イリヤ02b(中) textoff=0]Assuming you have someone to marry, of course.\"",
+      "traduccion": "\"Si quieres, te presto mi castillo para la boda. [cacheimage storage=イリヤ02b(中)][wvl canskip=false time=300][chgfg time=300 storage=イリヤ02b(中) textoff=0]Suponiendo que tengas con quién casarte, claro.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "3490",
+      "original": "Then, Tohsaka.[lr]",
+      "traduccion": "Luego, Tohsaka.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "3491",
+      "original": "\"...Now it's going to explode.\"",
+      "traduccion": "\"...Y ahora va a estallar.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "3492",
+      "original": "\"There's no way I have someone like that![lr]",
+      "traduccion": "\"¡Claro que no tengo a nadie así![lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "3493",
+      "original": "At first I thought I'd stick around until Shirou can get by on his own, [wvl][se storage=se251.wav]but then two, three more people moved in, and now this girls' school fad has completely taken over my dream of turning Kiritsugu's house into a hot springs inn[line len=2]I swear, it's just a fad[line len=2]oh my god I don't even have time to take my eyes off this den of vice, you know!\"",
+      "traduccion": "Al principio pensé que me quedaría hasta que Shirou pudiera arreglárselas solo, [wvl][se storage=se251.wav]pero luego se mudaron dos o tres personas más, y ahora esta moda de internado de señoritas se tragó mi sueño de convertir la casa de Kiritsugu en una posada con aguas termales[line len=2]juro que es solo una moda[line len=2]¡Dios mío, si no tengo ni tiempo de apartar la vista de este antro de perdición, ¿entienden?!\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "3494",
+      "original": "\"Taiga! Calm down!\"[lr]",
+      "traduccion": "\"¡Taiga! ¡Tranquilízate!\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "3495",
+      "original": "\"W-w-what am I supposed to do now!?[lr]",
+      "traduccion": "\"¡¿Y-Y-Y ahora qué se supone que haga?![lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "3496",
+      "original": "Now I tell myself that I need to keep a strict eye on Shirou as both a teacher and a sister so he doesn't go down the wrong path, but it's getting to be such a pain that I'm considering getting my tubes tied, so to speak, [cacheimage storage=セイバー私服01c(中)][wvl][chgfg storage=セイバー私服01c(中) time=300 textoff=0]and did you know that our country's considering reviving the traditional art of burying the first one or two children in times of austerity[line len=2]\"",
+      "traduccion": "Me digo que, como profesora y hermana, tengo que vigilar de cerca a Shirou para que no se desvíe del buen camino. Pero esto se está volviendo tan pesado que ya estoy pensando en ligarme las trompas, por así decirlo... [cacheimage storage=セイバー私服01c(中)][wvl][chgfg storage=セイバー私服01c(中) time=300 textoff=0]Y ¿sabían que en nuestro país se plantean recuperar la tradición de enterrar a los primeros hijos en tiempos de escasez[line len=2]\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "3497",
+      "original": "\"... Saber, it's ok, go ahead.\"[lr]",
+      "traduccion": "\"... Saber, está bien. Adelante.\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "3498",
+      "original": "\"Hmm? Actually, that sounds kinda interesting now that I mention it! [cacheimage storage=藤fd特殊02c(中)][wvl canskip=0 time=400][shock vmax=20 time=300 count=-3][chgfg textoff=0 time=300 storage=藤fd特殊02c(中)]All right, let's try it! It's best to try things out once before you think about it too much! It's easy!\"",
+      "traduccion": "\"¿Mmm? ¡Pensándolo bien, ahora que lo digo suena interesante! [cacheimage storage=藤fd特殊02c(中)][wvl canskip=0 time=400][shock vmax=20 time=300 count=-3][chgfg textoff=0 time=300 storage=藤fd特殊02c(中)]¡Bien, probemos! ¡Es mejor probar las cosas una vez antes de darles tantas vueltas! ¡Es fácil!\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "3499",
+      "original": "It looks like Saber only lightly tapped her, but Fuji-nee slumps over.[lr]",
+      "traduccion": "Parece que Saber apenas la toca, pero Fuji-nee se desploma.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "3500",
+      "original": "...I feel bad for her, but this was the quickest and most appropriate solution.",
+      "traduccion": "...Me da pena, pero fue lo más rápido y sensato."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "3501",
+      "original": "\"Taiga is asleep. I'm sorry, Shirou. I used forceful measures in the heat of the moment.\"[lr]",
+      "traduccion": "\"Taiga está dormida. Perdón, Shirou. En el calor del momento recurrí a la fuerza.\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "3502",
+      "original": "Saber apologizes to me after carrying Fuji-nee off to her room.",
+      "traduccion": "Saber se disculpa después de llevar a Fuji-nee a su habitación."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "3503",
+      "original": "\"You didn't do anything to apologize for. [cacheimage storage=凛私服02a(中)][wvl][chgfg time=300 storage=凛私服02a(中) textoff=0]Who knows what tragedy might've unfolded if we let her be?\"[lr]",
+      "traduccion": "\"No tienes de qué disculparte. [cacheimage storage=凛私服02a(中)][wvl][chgfg time=300 storage=凛私服02a(中) textoff=0]¿Quién sabe qué tragedia habría ocurrido si la dejábamos seguir?\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "3504",
+      "original": "Tohsaka gave the order, to begin with.",
+      "traduccion": "Para empezar, Tohsaka dio la orden."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "3505",
+      "original": "\"What? Are you saying we should've let Ms. Fujimura run amok?\"[lr]",
+      "traduccion": "\"¿Qué? ¿Dices que debimos dejar que la señorita Fujimura siguiera fuera de control?\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "3506",
+      "original": "\"...No, I'm not criticizing anyone.[lr]",
+      "traduccion": "\"...No estoy criticando a nadie.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "3507",
+      "original": "If Saber hadn't stepped in, I might've needed to risk my life to stop her.\"[lr]",
+      "traduccion": "Si Saber no hubiera intervenido, puede que yo hubiera tenido que arriesgar la vida para detenerla.\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "3508",
+      "original": "Looking at it that way, we got off with the bare minimum of casualties.",
+      "traduccion": "Visto así, salimos con el menor número posible de bajas."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "3509",
+      "original": "\"Taiga's so hopeless. She should be more self-centered if she wants to get married.[lr]",
+      "traduccion": "\"Taiga no tiene remedio. Si quiere casarse, debería pensar un poco más en sí misma.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "3510",
+      "original": "She really is a teacher to the core, always worrying about other people.\"[lr]",
+      "traduccion": "Es profesora hasta la médula. Siempre está preocupada por los demás.\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "3511",
+      "original": "Illya sighs in exasperation as she brews more tea.",
+      "traduccion": "Illya suspira, exasperada, mientras prepara más té."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "3512",
+      "original": "\"Emiya, why don't you marry Ms. Fujimura?\"[lr]",
+      "traduccion": "\"Emiya, ¿por qué no te casas tú con la señorita Fujimura?\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "3513",
+      "original": "\"No!\"[lr]",
+      "traduccion": "\"¡No!\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "3514",
+      "original": "An instantaneous answer.[lr]",
+      "traduccion": "La respuesta es inmediata.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "3515",
+      "original": "Sakura blurted it out on reflex before Tohsaka was even done talking.",
+      "traduccion": "Sakura lo soltó por reflejo antes de que Tohsaka terminara de hablar."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "3516",
+      "original": "\"I'm kidding. Come on, you even made him freeze up.\"[lr]",
+      "traduccion": "\"Es broma. Vamos, hasta hiciste que se quedara paralizado.\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "3517",
+      "original": "\"Ah, Senpai. [cacheimage storage=桜私服12d頬(遠)][wvl canskip=false time=300][chgfg time=200 storage=桜私服12d頬(遠) textoff=0]I didn't really mean it like that.\"[lr]",
+      "traduccion": "\"Ah, Senpai. [cacheimage storage=桜私服12d頬(遠)][wvl canskip=false time=300][chgfg time=200 storage=桜私服12d頬(遠) textoff=0]No quise decirlo así.\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "3518",
+      "original": "[chgfg time=300 storage=セイバー私服04e(中),凛私服03b(中) textoff=0]Then what [font italic=true]did[font italic=false] you mean by it? I have a feeling I shouldn't ask.",
+      "traduccion": "[chgfg time=300 storage=セイバー私服04e(中),凛私服03b(中) textoff=0]Entonces, ¿qué [font italic=true]quisiste[font italic=false] decir? Me da la impresión de que no debo preguntar."
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "3519",
+      "original": "\"Hahaha... Still though, it feels weird to hear her bring up marriage suddenly.\"[lr]",
+      "traduccion": "\"Ja, ja, ja... Aun así, se hace raro oírla hablar de casarse así de repente.\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "3520",
+      "original": "\"That's just normal. It just isn't something the rest of us really need to worry about.\"[lr]",
+      "traduccion": "\"Es normal. Lo que pasa es que los demás no tenemos que preocuparnos por eso.\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "3521",
+      "original": "It's true that everyone else here isn't living a lifestyle that could lead to a traditional married household anytime soon.",
+      "traduccion": "Es verdad que ninguno de los demás lleva una vida que vaya a desembocar pronto en un matrimonio convencional."
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "3522",
+      "original": "...Sakura and I make eye contact.[lr]",
+      "traduccion": "...Sakura y yo cruzamos las miradas.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "3523",
+      "original": "Tohsaka notices and smirks at me unsettlingly from an angle that only I can see.",
+      "traduccion": "Tohsaka lo nota y me dedica una sonrisa inquietante desde un ángulo que solo yo puedo ver."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "3524",
+      "original": "\"What are you talking about, Rin? You had a priest as your legal guardian.\"[lr]",
+      "traduccion": "\"¿De qué estás hablando, Rin? Tu tutor legal era un sacerdote.\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "3525",
+      "original": "\"But I didn't live at the church, and I wasn't that close to him, either.\"",
+      "traduccion": "\"Pero yo no vivía en la iglesia ni tenía mucha confianza con él.\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "3526",
+      "original": "...That's true.[lr]",
+      "traduccion": "...Es verdad.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "3527",
+      "original": "I've never seen one myself, but people do hold wedding ceremonies at the Fuyuki church.",
+      "traduccion": "Nunca he visto una, pero en la iglesia de Fuyuki sí se celebran bodas."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "3528",
+      "original": "\"...Wait, so that guy's been blessing people's marriages?\"[lr]",
+      "traduccion": "\"...Espera, ¿ese hombre bendecía matrimonios?\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "3529",
+      "original": "Uh...I'm not sure if that would be a wedding or a divine tribunal...",
+      "traduccion": "Eh... No sé si eso sería una boda o un juicio divino..."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "3530",
+      "original": "\"Sure he did.[lr]",
+      "traduccion": "\"Claro que sí.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "3531",
+      "original": "...He never missed a beat as a priest, at least. I'm sure that the couples he officiated were happy with his services.\"",
+      "traduccion": "...Como sacerdote, al menos, era impecable. Seguro que las parejas a las que casó quedaron satisfechas con su labor.\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "3532",
+      "original": "...Right.[lr]",
+      "traduccion": "...Cierto.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "3533",
+      "original": "He was a perfect priest, despite his personality. That's what was so terrifying about him.[lr]",
+      "traduccion": "A pesar de su carácter, era un sacerdote perfecto. Eso era lo aterrador.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "3534",
+      "original": "...The people closest to marriage that I know of would be Mr. Kuzuki and Caster... Do they count?",
+      "traduccion": "...De la gente que conozco, quienes más se acercan al matrimonio son el profesor Kuzuki y Caster... ¿Ellos cuentan?"
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "sha256_origen": "ba245b5d12535398eb864a713900fe537cc0b34aa8304c34c0ec80d1051eb732",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1t669ljoiul862stg5g2cc05f2.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "10849",
+      "original": "I still have time until school starts. I'll take a peek at the kyudo club.[lr]",
+      "traduccion": "Todavía tengo tiempo antes de que empiecen las clases. Voy a asomarme al club de kyudo.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "10850",
+      "original": "For the longest time, I've wondered whether Sakura's shyness has affected anything or changed since she was appointed captain.",
+      "traduccion": "Llevo tiempo preguntándome si a Sakura le habrá pesado la timidez desde que la nombraron capitana o si habrá cambiado algo."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "10851",
+      "original": "When I head to the door of the archery range, someone also comes from the opposite side.[lr]",
+      "traduccion": "Cuando voy hacia la puerta del campo de tiro, también se acerca alguien desde el otro lado.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "10852",
+      "original": "And I'd never mistake her striking appearance in uniform and twintails.",
+      "traduccion": "Jamás confundiría esa presencia tan llamativa, con uniforme y dos coletas."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "10853",
+      "original": "\"Oh, it's you, Emiya. You're up early for no reason as usual.\"[lr]",
+      "traduccion": "\"Ah, eres tú, Emiya. Madrugando sin motivo, como siempre\".[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "10854",
+      "original": "\"You too, Tohsaka. Are you trying to join?\"[lr]",
+      "traduccion": "\"Tú también, Tohsaka. ¿Quieres apuntarte al club?\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "10855",
+      "original": "\"That's right. In the half a year until we graduate, we have to make sure to make a splash that resounds in legend for years to come.\"[lr]",
+      "traduccion": "\"Así es. Nos queda medio año para graduarnos, así que hay que hacer algo que se convierta en leyenda y dé que hablar durante años\".[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "10856",
+      "original": "Even while joking around like that, Tohsaka seems to be worrying about Sakura in her own way.",
+      "traduccion": "Incluso cuando bromea así, Tohsaka parece preocuparse por Sakura a su manera."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "10857",
+      "original": "\"You're going to go observe too, right?\"[lr]",
+      "traduccion": "\"Tú también vas a mirar, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "10858",
+      "original": "\"Of course. [cacheimage storage=凛制服03a(中)][wvl][chgfg time=300 storage=凛制服03a(中) textoff=0]Excuse me!\"",
+      "traduccion": "\"Claro. [cacheimage storage=凛制服03a(中)][wvl][chgfg time=300 storage=凛制服03a(中) textoff=0]¡Con permiso!\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "10859",
+      "original": "\"Oh, Senpai... And Tohsaka-senpai as well.\"[lr]",
+      "traduccion": "\"Ah, Senpai... Y Tohsaka-senpai también\".[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "10860",
+      "original": "\"Oh hey, Tohsaka and Emiya. Come in, come in!\"[lr]",
+      "traduccion": "\"¡Hola, Tohsaka y Emiya! ¡Pasen, pasen!\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "10861",
+      "original": "The other members already finished cleaning up and only Sakura and Mitsuzuri were left in the archery range.[lr]",
+      "traduccion": "Los demás miembros ya habían terminado de limpiar. Solo quedaban Sakura y Mitsuzuri en el campo de tiro.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "10862",
+      "original": "[clfg textoff=0 pos=all time=300]It seems like the two of them just happened to be deep in conversation.",
+      "traduccion": "[clfg textoff=0 pos=all time=300]Parece que justo las encontramos en mitad de una conversación seria."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "10863",
+      "original": "\"Morning, Ayako and Miss Matou. Please pardon me.\"[lr]",
+      "traduccion": "\"Buenos días, Ayako y señorita Matou. Con permiso\".[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "10864",
+      "original": "[clfg textoff=0 rule=シャッター左から pos=all time=300]Tohsaka seems comfortable enough to just strut in.[lr]",
+      "traduccion": "[clfg textoff=0 rule=シャッター左から pos=all time=300]Tohsaka entra con toda naturalidad.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "10865",
+      "original": "Seems that she hasn't been here for a bit, but I guess it's okay to just let her take the lead today?",
+      "traduccion": "Parece que hace tiempo que no viene, pero supongo que hoy puedo dejar que tome la iniciativa."
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "10866",
+      "original": "\"Should I head home, then?\"[lr]",
+      "traduccion": "\"¿Me voy a casa, entonces?\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "10867",
+      "original": "\"What are you saying?[lr]",
+      "traduccion": "\"¿Qué dices?[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "10868",
+      "original": "The VIPs associated with the club came at a good time, so you should stay.\"[lr]",
+      "traduccion": "Las personalidades del club han llegado justo a tiempo. Deberías quedarte\".[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "10869",
+      "original": "\"Eh? Is this really the sort of thing to build up like that, Ayako?\"[lr]",
+      "traduccion": "\"¿Eh? ¿De verdad es para tanto, Ayako?\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "10870",
+      "original": "We all sit down in the waiting area.[lr]",
+      "traduccion": "Todos nos sentamos en la zona de espera.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "10871",
+      "original": "[chgfg time=300 storage=桜弓道着03a(中) textoff=0]There's a bit of strength in Sakura's shoulders.",
+      "traduccion": "[chgfg time=300 storage=桜弓道着03a(中) textoff=0]Sakura está algo tensa."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "10872",
+      "original": "\"See, I talked about it with Emiya, asking if he had any good ideas. Even if we ask our members, we don't get any clear answers.\"[lr]",
+      "traduccion": "\"Verás, lo hablé con Emiya para saber si se le ocurría alguna idea. Incluso si les preguntamos a los miembros del club, nadie nos da una respuesta clara\".[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "10873",
+      "original": "\"...Sorry for bothering you two.\"",
+      "traduccion": "\"...Perdón por molestarlos a los dos\"."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "10874",
+      "original": "\"It's fine, I'll lend an ear to any concerns if it means that I can help out Miss Matou.\"[lr]",
+      "traduccion": "\"Está bien. Si puedo ayudar a la señorita Matou, escucharé con gusto lo que le preocupa\".[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "10875",
+      "original": "Beyond her usual posing at school, Tohsaka seems even more confident right now. I guess following her lead was the right decision[line len=2]",
+      "traduccion": "Más allá de su pose habitual en la escuela, en este momento Tohsaka parece más segura de sí misma que nunca. Supongo que hice bien en dejarla tomar la iniciativa[line len=2]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "10876",
+      "original": "\"So, what kind of things did you hear, Shirou?\"[lr]",
+      "traduccion": "\"Entonces, ¿qué oíste tú, Shirou?\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "10877",
+      "original": "\"...You mean you brought it up without actually knowing about it?\"[lr]",
+      "traduccion": "\"...¿Insinúas que sacaste el tema sin saber de qué se trataba?\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "10878",
+      "original": "I beckon Tohsaka to the corner of the room.",
+      "traduccion": "Le hago señas a Tohsaka para que venga a un rincón."
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "10879",
+      "original": "It's really obvious what we're doing, but when the occasion calls...[lr]",
+      "traduccion": "Está clarísimo lo que hacemos, pero la situación lo exige...[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "10880",
+      "original": "\"Sakura mentioned she doesn't have a lot of confidence in leading the club.\"[lr]",
+      "traduccion": "\"Sakura comentó que no se siente muy segura al frente del club\".[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "10881",
+      "original": "\"That's like her. [cacheimage storage=凛制服06b(近)][wvl][chgfg time=300 storage=凛制服06b(近) textoff=0]But, I heard it got much better.\"",
+      "traduccion": "\"Típico de ella. [cacheimage storage=凛制服06b(近)][wvl][chgfg time=300 storage=凛制服06b(近) textoff=0]Aunque oí que la cosa había mejorado mucho\"."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "10882",
+      "original": "\"From who? Fuji-nee?[lr]",
+      "traduccion": "\"¿De quién? ¿De Fuji-nee?[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "10883",
+      "original": "The members who saw what it was like before the tournament said otherwise. Mitsuzuri doesn't let it show, but she's also concerned. The club morale and sense of unity is...not that good.\"[lr]",
+      "traduccion": "Los del club que vieron cómo estaban las cosas antes del torneo dicen lo contrario. Mitsuzuri no lo muestra, pero también está preocupada. El ánimo y la unión del club... dejan bastante que desear\".[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "10884",
+      "original": "It pains me to say such a thing. But in the end, we can't let it continue like that.[lr]",
+      "traduccion": "Me duele decirlo. Pero, al final, no podemos dejar que esto siga así.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "10885",
+      "original": "Tohsaka gives a little hum of contemplation[chgfg time=300 storage=美綴弓道着01a(遠) textoff=0] as she considers while peering at me.",
+      "traduccion": "Tohsaka deja escapar un leve murmullo pensativo[chgfg time=300 storage=美綴弓道着01a(遠) textoff=0] mientras me mira de reojo."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "10886",
+      "original": "\"Isn't her issue more that a certain somebody isn't staying by her side?\"[lr]",
+      "traduccion": "\"¿Y si su problema es más bien que cierta persona no está a su lado?\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "10887",
+      "original": "\"...That's harsh. But you're in the same position, Tohsaka. Besides, you know that we can't just help her out directly, right?\"",
+      "traduccion": "\"...Eso fue cruel. Pero tú estás en las mismas, Tohsaka. Además, sabes que no podemos intervenir para resolverle el problema, ¿verdad?\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "10888",
+      "original": "\"Yeah. She is the club captain and president after all... Then, I have a good idea. [cacheimage storage=凛制服04a(近)][wvl][chgfg time=300 storage=凛制服04a(近) textoff=0]Let me lend a helping hand to my unreliable apprentice and little sister. Leave it to me.\"[lr]",
+      "traduccion": "\"Sí. Al fin y al cabo, ella es la capitana y presidenta del club... Bien, tengo una idea. [cacheimage storage=凛制服04a(近)][wvl][chgfg time=300 storage=凛制服04a(近) textoff=0]Voy a echarles una mano a mi aprendiz, que no da pie con bola, y a mi hermana menor. Déjamelo a mí\".[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "10889",
+      "original": "She nods, then when we get back to the other two...",
+      "traduccion": "Asiente y, en cuanto volvemos con las otras dos..."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "10890",
+      "original": "\"You need to form a relationship where you can eat from the same pot.\"[lr]",
+      "traduccion": "\"Lo que necesitan es tener la confianza de comer de la misma olla\".[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "10891",
+      "original": "...starts working her magic.",
+      "traduccion": "...empieza a hacer de las suyas."
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "10892",
+      "original": "\"The same pot...[cacheimage storage=美綴弓道着01a(中)][wvl][chgfg time=300 storage=美綴弓道着01a(中) textoff=0]you said?\"[lr]",
+      "traduccion": "\"¿De la misma olla...[cacheimage storage=美綴弓道着01a(中)][wvl][chgfg time=300 storage=美綴弓道着01a(中) textoff=0]dijiste?\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "10893",
+      "original": "\"Yes, a sense of unity would form if you had a field trip or barbeque or training camp or something and surround the same dining table.\"[lr]",
+      "traduccion": "\"Sí. Si hacen una excursión, una parrillada, un campamento de entrenamiento o cualquier actividad que los reúna a la misma mesa, se sentirán más unidos\".[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "10894",
+      "original": "\"Oh, that's a good idea, Tohsaka.\"[lr]",
+      "traduccion": "\"Ah, es buena idea, Tohsaka\".[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "10895",
+      "original": "[chgfg time=300 storage=凛制服04c(中) textoff=0]I feel like that's very out of the blue, but she has a point.[lr]",
+      "traduccion": "[chgfg time=300 storage=凛制服04c(中) textoff=0]Es una idea un tanto inesperada, pero tiene razón.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "10896",
+      "original": "[chgfg time=300 storage=凛制服03a(中) textoff=0]For example, we have a lot of people living together at my house, but if we all ate meals at different times, then there would be no sense of unity. [fg textoff=0 opacity=0 left=877 index=500 top=120 time=100 storage=蒔寺ジャージ01e(遠)]",
+      "traduccion": "[chgfg time=300 storage=凛制服03a(中) textoff=0]Por ejemplo, en mi casa vivimos muchos, pero, si cada uno comiera a una hora distinta, no nos sentiríamos unidos. [fg textoff=0 opacity=0 left=877 index=500 top=120 time=100 storage=蒔寺ジャージ01e(遠)]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "10897",
+      "original": "\"In that case, isn't a training camp good? It's a perfect time for intensive training.\"[lr]",
+      "traduccion": "\"En ese caso, ¿qué tal un campamento de entrenamiento? Es el momento perfecto para entrenar a fondo\".[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "10898",
+      "original": "\"Oh... [cacheimage storage=桜弓道着01g(中)][wvl][chgfg time=300 storage=桜弓道着01g(中) textoff=0]Yes, a training camp...\"[lr]",
+      "traduccion": "\"Ah... [cacheimage storage=桜弓道着01g(中)][wvl][chgfg time=300 storage=桜弓道着01g(中) textoff=0]Sí, un campamento de entrenamiento...\"[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "10899",
+      "original": "\"Yeah, if you're going on one, I'll help out. You will too, right, Tohsaka?\"[lr]",
+      "traduccion": "\"Sí, si van a hacer uno, yo ayudo. Tú también, ¿verdad, Tohsaka?\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "10900",
+      "original": "She didn't offer to go herself, but since she did suggest it, I think she should go.[lr]",
+      "traduccion": "Ella no se ofreció a ir, pero, como fue la que lo propuso, creo que debería venir.[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "10901",
+      "original": "...Though I'm not sure why she's looking at me like that.",
+      "traduccion": "...Aunque no sé por qué me está mirando así."
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "10902",
+      "original": "\"You want...[cacheimage storage=凛制服02c(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛制服02c(中) textoff=0]me to go to the training camp?\"[lr]",
+      "traduccion": "\"¿Quieres...[cacheimage storage=凛制服02c(中)][wvl canskip=0 time=400][chgfg time=300 storage=凛制服02c(中) textoff=0]que vaya al campamento de entrenamiento?\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "10903",
+      "original": "\"What, you're not coming even though Emiya says he's going? Outsiders are welcome to participate.\"[lr]",
+      "traduccion": "\"¿Cómo? ¿No vas a venir si hasta Emiya dice que va? La gente de fuera del club también es bienvenida\".[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "10904",
+      "original": "\"Oh... I would be grateful if you also came...\"",
+      "traduccion": "\"Ah... Te agradecería que tú también vinieras...\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "10905",
+      "original": "It's three versus one for her to come along.[lr]",
+      "traduccion": "Tres contra una a favor de que venga.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "10906",
+      "original": "Unfortunately, she's not the type that bows down to the majority in a situation like this...",
+      "traduccion": "Por desgracia, Tohsaka no es de las que ceden ante la mayoría en una situación así..."
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "10907",
+      "original": "\"Ehh, I [font italic=true]suppose[font italic=false] I would tag along if it involves a buffet or barbeque.\"[lr]",
+      "traduccion": "\"Eh, [font italic=true]supongo[font italic=false] que iría si hay un bufé o una parrillada\".[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "10908",
+      "original": "\"They're not gonna go out of their way to invite outsiders to such a fun get-together.\"",
+      "traduccion": "\"No se van a tomar la molestia de invitar a gente de fuera para algo tan divertido\"."
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "10909",
+      "original": "\"What? Really? Do you think good food is all it takes to entice me into going? Well, if it really is [font italic=true]that[font italic=false] important to you, yeah, I'll tag along then. Brace yourselves.\"[lr]",
+      "traduccion": "\"¿Qué? ¿En serio? ¿Creen que basta con buena comida para convencerme? Bueno, si para ustedes es [font italic=true]tan[font italic=false] importante, sí, iré. Ahora prepárense\".[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "10910",
+      "original": "What are we bracing ourselves for?[lr]",
+      "traduccion": "¿Para qué se supone que debemos prepararnos?[lr]"
+    }
+  ]
+}

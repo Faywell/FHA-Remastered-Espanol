@@ -1,0 +1,224 @@
+{
+  "sha256_origen": "5b391eb70496739cc1224a70d38905ccda985c86bab28804e771337980992048",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/02urc2e6ku2kt4io7f9tj14f48.epk",
+  "entradas": [
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "4310",
+      "original": "\"What about you, Shirou?\"[lr]",
+      "traduccion": "\"¿Y tú, Shirou?\"[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "4311",
+      "original": "\"I'll eat after I take all of them out. Go ahead and try one first. They're tasty while they're still hot.\"[lr]",
+      "traduccion": "\"Comeré cuando las haya sacado todas. Adelante, prueba una primero. Están ricas mientras siguen calientes.\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "4312",
+      "original": "\"Very well.\"",
+      "traduccion": "\"Muy bien.\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "4313",
+      "original": "Saber's face lights up in surprise after taking a bite. [chgfg time=300 storage=セイバーfd特殊03_焼き芋a頬(中) textoff=0]She nods in satisfaction.[lr]",
+      "traduccion": "La cara de Saber se ilumina de sorpresa al dar un mordisco. [chgfg time=300 storage=セイバーfd特殊03_焼き芋a頬(中) textoff=0]Asiente satisfecha.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "4314",
+      "original": "\"Does it taste good?\"",
+      "traduccion": "\"¿Está rica?\""
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "4315",
+      "original": "\"Yes, very.\"[lr]",
+      "traduccion": "\"Sí, mucho.\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "4316",
+      "original": "[chgfg time=300 storage=セイバーfd特殊02_焼き芋d頬(中) textoff=0]She looks pleased as pie.[lr]",
+      "traduccion": "[chgfg time=300 storage=セイバーfd特殊02_焼き芋d頬(中) textoff=0]Se la ve encantada.[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "4317",
+      "original": "I'm glad. She went to the trouble of helping me, so this can be my way of thanking her.",
+      "traduccion": "Me alegra. Se tomó la molestia de ayudarme, así que esta puede ser mi manera de darle las gracias."
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "4318",
+      "original": "\"...By the way, Shirou, how did you prepare these potatoes before cooking them?\"[lr]",
+      "traduccion": "\"...Por cierto, Shirou, ¿cómo preparaste estas batatas antes de cocinarlas?\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "4319",
+      "original": "\"Prepare? I just roasted them as is.\"[lr]",
+      "traduccion": "\"¿Prepararlas? Solo las asé tal como estaban.\"[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "4320",
+      "original": "I dig out two or three of the potatoes and wrap them in paper.",
+      "traduccion": "Saco dos o tres batatas más y las envuelvo en papel."
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "4321",
+      "original": "[fg index=1000 time=300 pos=c storage=セイバーfd特殊02_焼き芋c(中)]When I look up, Saber looks even more amazed than before.[lr]",
+      "traduccion": "[fg index=1000 time=300 pos=c storage=セイバーfd特殊02_焼き芋c(中)]Al alzar la vista, Saber se ve todavía más asombrada.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "4322",
+      "original": "\"...What's wrong?\"",
+      "traduccion": "\"...¿Qué pasa?\""
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "4323",
+      "original": "\"No, I just never imagined that these 'sweet potatoes' would be so delicious after merely roasting them.\"[lr]",
+      "traduccion": "\"Nada. Nunca habría imaginado que estas 'batatas' pudieran estar tan deliciosas con solo asarlas.\"[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "4324",
+      "original": "\"Well, they do say that simple cooking methods are best at bringing out the natural flavor of ingredients.\"[lr]",
+      "traduccion": "\"Bueno, dicen que las formas más sencillas de cocinar son las que mejor sacan el sabor natural de los ingredientes.\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "4325",
+      "original": "[clfg textoff=0 pos=all time=300]They actually taste great with just fire and a bit of salt.",
+      "traduccion": "[clfg textoff=0 pos=all time=300]La verdad es que quedan buenísimas con solo fuego y un poco de sal."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "4326",
+      "original": "\"But if that's true...what makes this roasted potato taste so different from that crude manner of cooking?\"[lr]",
+      "traduccion": "\"Pero si es así... ¿por qué esta batata asada sabe tan distinta de lo que se consigue con aquella forma rudimentaria de cocinar?\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "4327",
+      "original": "Saber must be alluding to something she ate during her lifetime.[lr]",
+      "traduccion": "Saber debe de referirse a algo que comía cuando estaba viva.[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "4328",
+      "original": "\"If it tastes different even though you roasted them both times, then maybe it's the ingredients?\"",
+      "traduccion": "\"Si el sabor es distinto aunque se asaran igual, quizá sean los ingredientes.\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "4329",
+      "original": "\"...The difference is absurd.[lr]",
+      "traduccion": "\"...La diferencia es absurda.[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "4330",
+      "original": "If we had this flavor back in my time, our armies could have fought even harder...\"[lr]",
+      "traduccion": "Si en mi época hubiéramos tenido este sabor, nuestros ejércitos podrían haber peleado todavía con más ímpetu...\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "4331",
+      "original": "She seems frustrated. Are the sweet potatoes making her even more emotional than the fire did?[lr]",
+      "traduccion": "Parece frustrada. ¿Será que las batatas le despiertan más emociones que el fuego?[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "4332",
+      "original": "Regardless, she doesn't stop eating the sweet potato. That's Saber for you.",
+      "traduccion": "Sea como sea, no deja de comer la batata. Muy propio de Saber."
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "4333",
+      "original": "\"Food frustrations sound scary.\"[lr]",
+      "traduccion": "\"Eso de frustrarse por la comida suena peligroso.\"[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "4334",
+      "original": "\"What was that, Shirou?\"[lr]",
+      "traduccion": "\"¿Qué dijiste, Shirou?\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "4335",
+      "original": "\"Nothing.\"",
+      "traduccion": "\"Nada.\""
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "4336",
+      "original": "We spend the rest of the day together until the sun goes down.[lr]",
+      "traduccion": "Pasamos juntos el resto del día hasta que se pone el sol.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "4337",
+      "original": "...A humble trail of smoke rises into the autumn sky.[lr]",
+      "traduccion": "...Una modesta columna de humo se eleva hacia el cielo de otoño.[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "4338",
+      "original": "Beneath it, we share a snack together in this completely safe campsite.[lr]",
+      "traduccion": "Debajo, compartimos la merienda en este campamento totalmente seguro.[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "4339",
+      "original": "The peaceful, unremarkable scene lingers in my memories, brighter than any summer sun. ",
+      "traduccion": "La escena, tranquila y corriente, perdura en mi memoria con más brillo que cualquier sol de verano. "
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "904313",
+      "original": "Saber's face lights up in surprise after taking a bite. She nods in satisfaction.[r]",
+      "traduccion": "La cara de Saber se ilumina de sorpresa al dar un mordisco. Asiente satisfecha.[r]"
+    }
+  ]
+}

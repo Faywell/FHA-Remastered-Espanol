@@ -1,0 +1,217 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 2530,
+      "columna": "string",
+      "id": "301142",
+      "original": "Victor!",
+      "traduccion": "¡Victoria!"
+    },
+    {
+      "linea": 2531,
+      "columna": "string",
+      "id": "301143",
+      "original": "January",
+      "traduccion": "Enero"
+    },
+    {
+      "linea": 2532,
+      "columna": "string",
+      "id": "301144",
+      "original": "February",
+      "traduccion": "Febrero"
+    },
+    {
+      "linea": 2533,
+      "columna": "string",
+      "id": "301145",
+      "original": "March",
+      "traduccion": "Marzo"
+    },
+    {
+      "linea": 2534,
+      "columna": "string",
+      "id": "301146",
+      "original": "April",
+      "traduccion": "Abril"
+    },
+    {
+      "linea": 2535,
+      "columna": "string",
+      "id": "301147",
+      "original": "May",
+      "traduccion": "Mayo"
+    },
+    {
+      "linea": 2536,
+      "columna": "string",
+      "id": "301148",
+      "original": "June",
+      "traduccion": "Junio"
+    },
+    {
+      "linea": 2537,
+      "columna": "string",
+      "id": "301149",
+      "original": "July",
+      "traduccion": "Julio"
+    },
+    {
+      "linea": 2538,
+      "columna": "string",
+      "id": "301150",
+      "original": "August",
+      "traduccion": "Agosto"
+    },
+    {
+      "linea": 2539,
+      "columna": "string",
+      "id": "301151",
+      "original": "September",
+      "traduccion": "Septiembre"
+    },
+    {
+      "linea": 2540,
+      "columna": "string",
+      "id": "301152",
+      "original": "October",
+      "traduccion": "Octubre"
+    },
+    {
+      "linea": 2541,
+      "columna": "string",
+      "id": "301153",
+      "original": "November",
+      "traduccion": "Noviembre"
+    },
+    {
+      "linea": 2542,
+      "columna": "string",
+      "id": "301154",
+      "original": "December",
+      "traduccion": "Diciembre"
+    },
+    {
+      "linea": 2543,
+      "columna": "string",
+      "id": "301155",
+      "original": "Opponent",
+      "traduccion": "Rival"
+    },
+    {
+      "linea": 2544,
+      "columna": "string",
+      "id": "301156",
+      "original": "You",
+      "traduccion": "Tú"
+    },
+    {
+      "linea": 2545,
+      "columna": "string",
+      "id": "301222",
+      "original": "Game Over",
+      "traduccion": "Fin de la partida"
+    },
+    {
+      "linea": 2546,
+      "columna": "string",
+      "id": "301223",
+      "original": "Don't use",
+      "traduccion": "No usar"
+    },
+    {
+      "linea": 2547,
+      "columna": "string",
+      "id": "301224",
+      "original": "Koi-Koi?",
+      "traduccion": "¿Koi-Koi?"
+    },
+    {
+      "linea": 2549,
+      "columna": "string",
+      "id": "301226",
+      "original": "Use",
+      "traduccion": "Usar"
+    },
+    {
+      "linea": 2550,
+      "columna": "string",
+      "id": "301227",
+      "original": "View cards",
+      "traduccion": "Ver cartas"
+    },
+    {
+      "linea": 2551,
+      "columna": "string",
+      "id": "301228",
+      "original": "End",
+      "traduccion": "Terminar"
+    },
+    {
+      "linea": 2552,
+      "columna": "string",
+      "id": "301229",
+      "original": "Round Over!",
+      "traduccion": "¡Fin de la ronda!"
+    },
+    {
+      "linea": 2553,
+      "columna": "string",
+      "id": "301230",
+      "original": "Success!",
+      "traduccion": "¡Éxito!"
+    },
+    {
+      "linea": 2554,
+      "columna": "string",
+      "id": "301231",
+      "original": "Failure!",
+      "traduccion": "¡Fallaste!"
+    },
+    {
+      "linea": 2555,
+      "columna": "string",
+      "id": "301232",
+      "original": "Options",
+      "traduccion": "Opciones"
+    },
+    {
+      "linea": 2556,
+      "columna": "string",
+      "id": "301234",
+      "original": "View hands",
+      "traduccion": "Ver combinaciones"
+    },
+    {
+      "linea": 2557,
+      "columna": "string",
+      "id": "301235",
+      "original": "CONTINUE",
+      "traduccion": "CONTINUAR"
+    },
+    {
+      "linea": 2558,
+      "columna": "string",
+      "id": "301236",
+      "original": "Tries remaining: ",
+      "traduccion": "Intentos restantes: "
+    },
+    {
+      "linea": 2559,
+      "columna": "string",
+      "id": "301237",
+      "original": "Continue?",
+      "traduccion": "¿Continuar?"
+    },
+    {
+      "linea": 2570,
+      "columna": "string",
+      "id": "301248",
+      "original": "Use!",
+      "traduccion": "¡Usar!"
+    }
+  ]
+}

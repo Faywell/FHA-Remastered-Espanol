@@ -1,0 +1,385 @@
+{
+  "sha256_origen": "db3f48bf913464caa612d71a98e1827cc56a50081066e71da26d1852d7b26f33",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4b97lf7cn4pegi7guhebho7fhh.epk",
+  "entradas": [
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "32058",
+      "original": "Her expression contorts in pain.[lr]",
+      "traduccion": "Se le contrae el rostro de dolor.[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "32059",
+      "original": "What's going on?[lr]",
+      "traduccion": "¿Qué está pasando?[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "32060",
+      "original": "Nobody's hurt her, but I can smell her bleeding.",
+      "traduccion": "Nadie la ha lastimado, pero puedo oler su sangre."
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "32061",
+      "original": "\"Hey... [wvl][se storage=se202.wav][shock vmax=20 time=300 count=-3]A-are you okay? You don't seem, well, normal.\"[lr]",
+      "traduccion": "\"Oye... [wvl][se storage=se202.wav][shock vmax=20 time=300 count=-3]¿E-estás bien? No pareces estar, bueno, normal.\"[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "32062",
+      "original": "I'm the one under her control, so her pain doesn't add up.",
+      "traduccion": "Ella me tiene sometido, así que no entiendo por qué le duele algo."
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "32063",
+      "original": "\"Damn it, [wvl][shock vmax=20 time=300 count=-3][se storage=se202.wav]just take this thing off! It's hurting you! You'll feel better if you stop...!\"[wvl][shock vmax=20 time=300 count=-3]",
+      "traduccion": "\"Maldición, [wvl][shock vmax=20 time=300 count=-3][se storage=se202.wav]¡quítame esto! ¡Te está haciendo daño! ¡Te sentirás mejor si paras...!\"[wvl][shock vmax=20 time=300 count=-3]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "32064",
+      "original": "I'm not sure she trusts me.[lr]",
+      "traduccion": "No sé si confía en mí.[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "32065",
+      "original": "Slowly, limply, the girl moves, and...[wm canskip=0][lr]",
+      "traduccion": "Despacio, sin fuerzas, la muchacha se mueve y...[wm canskip=0][lr]"
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "32066",
+      "original": "\"They possessed me so easily... I knew it, you're...\"[lr]",
+      "traduccion": "\"Me poseyeron con tanta facilidad... Lo sabía, tú eres...\"[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "32067",
+      "original": "With that cryptic remark, she begins to walk away unsteadily.",
+      "traduccion": "Tras ese comentario enigmático, empieza a alejarse con paso vacilante."
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "32068",
+      "original": "\"Rgh... [wvl][shock vmax=20 time=300 count=-3][se storage=se202.wav]Stop it, stupid! If you're going to run away, at least let me go!\"[wvl][shock vmax=20 time=300 count=-3]",
+      "traduccion": "\"Grr... [wvl][shock vmax=20 time=300 count=-3][se storage=se202.wav]¡Para, idiota! Si vas a huir, ¡al menos suéltame!\"[wvl][shock vmax=20 time=300 count=-3]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "32069",
+      "original": "The red cloth continues fulfilling its task, even without its master to control it.[lr]",
+      "traduccion": "La tela roja sigue cumpliendo su función aunque su dueña ya no la controle.[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "32070",
+      "original": "Unable to move or even breathe, I start to feel my consciousness fade.",
+      "traduccion": "Sin poder moverme ni respirar, empiezo a perder el conocimiento."
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "32071",
+      "original": "\"Are you all right, Shirou?\"[lr]",
+      "traduccion": "\"¿Estás bien, Shirou?\"[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "32072",
+      "original": "Saber's sword cuts the red cloth off.",
+      "traduccion": "La espada de Saber corta la tela roja."
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "32073",
+      "original": "...There are still monsters around us.[se storage=se629.wav][lr]",
+      "traduccion": "...Todavía hay monstruos a nuestro alrededor.[se storage=se629.wav][lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "32074",
+      "original": "Saber must have come to my aid in the middle of her battle. She faces down the monsters, not letting her guard down.",
+      "traduccion": "Saber debió de venir a ayudarme en medio de su batalla. Se mantiene de cara a los monstruos y no baja la guardia."
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "32075",
+      "original": "\"What was that cloth?[lr]",
+      "traduccion": "\"¿Qué era esa tela?[lr]"
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "32076",
+      "original": "These monsters don't seem to have such an ability...\"[lr]",
+      "traduccion": "Los monstruos no parecen tener semejante habilidad...\"[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "32077",
+      "original": "\"I'm not sure, either.[lr]",
+      "traduccion": "\"Yo tampoco lo sé.[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "32078",
+      "original": "Anyway, we need to help[line len=2]I mean, capture that girl to figure out what's happening.\"",
+      "traduccion": "En cualquier caso, tenemos que ayudar[line len=2]digo, capturar a esa chica para averiguar qué está pasando.\""
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "32079",
+      "original": "\"Huh? What girl?\"[lr]",
+      "traduccion": "\"¿Eh? ¿Qué chica?\"[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "32080",
+      "original": "\"She ran off that way. I can still catch up to her. Sorry, Saber. I need you to take care of these things...!\"",
+      "traduccion": "\"Salió corriendo por allá. Todavía puedo alcanzarla. Perdón, Saber. ¡Necesito que te encargues de estas cosas...!\""
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "32081",
+      "original": "I let Saber cover my back and start running.[lr]",
+      "traduccion": "Dejo que Saber me cubra la espalda y echo a correr.[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "32082",
+      "original": "The girl was injured for reasons I don't understand. I want to know who she is, of course, but right now she needs first aid...!",
+      "traduccion": "La chica está herida por motivos que no entiendo. Claro que quiero saber quién es, ¡pero ahora necesita que la atiendan...!"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "32083",
+      "original": "I follow the trail of blood to the grassy riverbank.[lr]",
+      "traduccion": "Sigo el rastro de sangre hasta la orilla del río, cubierta de hierba.[lr]"
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "32084",
+      "original": "She's lost a lot of blood. If she doesn't get help soon, it could endanger her life.[lr]",
+      "traduccion": "Ha perdido mucha sangre. Si no recibe ayuda pronto, podría correr peligro de muerte.[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "32085",
+      "original": "\"...Ngh...ah...!\"[lr]",
+      "traduccion": "\"...Ngh... ¡ah...!\"[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "32086",
+      "original": "...I hear a muffled, pained voice.[lr]",
+      "traduccion": "...Oigo una voz ahogada, llena de dolor.[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "32087",
+      "original": "The girl is on the ground, as if trying to hide in the grass.",
+      "traduccion": "La chica está en el suelo, como si intentara esconderse en la hierba."
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "32088",
+      "original": "\"Hey, are you in there? I won't hurt you, so don't run. I just have some questions, and I want to treat your injuries too.\"[lr]",
+      "traduccion": "\"Oye, ¿estás ahí? No voy a hacerte daño, así que no huyas. Solo tengo unas preguntas y también quiero curarte las heridas.\"[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "32089",
+      "original": "\"Rgh... Stop... Run away...!\"[lr]",
+      "traduccion": "\"Grr... Para... ¡Huye...!\"[lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "32090",
+      "original": "That sound of tearing flesh again.",
+      "traduccion": "Otra vez ese sonido de carne desgarrándose."
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "32091",
+      "original": "\"...!\"[lr]",
+      "traduccion": "\"...¡!\"[lr]"
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "32092",
+      "original": "This is no time to be worried about traps or ambushes.[lr]",
+      "traduccion": "No es momento de preocuparme por trampas ni emboscadas.[lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "32093",
+      "original": "I step into the grass, spurred on by the scent of blood.",
+      "traduccion": "Me adentro en la hierba, empujado por el olor a sangre."
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "32094",
+      "original": "\"Hah... Urgh, ah...!\"[lr]",
+      "traduccion": "\"Ja... Urgh, ¡ah...!\"[lr]"
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "32095",
+      "original": "Her injuries are getting worse.[lr]",
+      "traduccion": "Sus heridas están empeorando.[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "32096",
+      "original": "Something must have happened. I don't know what, exactly, but I can't leave her here.",
+      "traduccion": "Debe de haber pasado algo. No sé exactamente qué, pero no puedo dejarla aquí."
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "32097",
+      "original": "\"Ngh... Don't...look at me...!\"[lr]",
+      "traduccion": "\"Ngh... ¡No... me mires...!\"[lr]"
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "32098",
+      "original": "Her anguish increases.[lr]",
+      "traduccion": "Su angustia aumenta.[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "32099",
+      "original": "It seems to increase with every step closer I take.",
+      "traduccion": "Parece aumentar con cada paso que doy hacia ella."
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "32100",
+      "original": "\"Rgh... Ahh, ha...!\"[lr]",
+      "traduccion": "\"Grr... Aaah, ¡ja...!\"[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "32101",
+      "original": "It reminds me of something else.[lr]",
+      "traduccion": "Me recuerda a otra cosa.[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "32102",
+      "original": "Her pained panting gradually becomes more fevered.[lr]",
+      "traduccion": "Su jadeo de dolor se vuelve cada vez más febril.[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "32103",
+      "original": "It's as if each step I take tramples directly on her body.[lr]",
+      "traduccion": "Es como si con cada paso que doy le pisara directamente el cuerpo.[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "32104",
+      "original": "It exposes her body, bit by bit.[lr]",
+      "traduccion": "Su cuerpo queda expuesto poco a poco.[lr]"
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "32105",
+      "original": "And once I reach her, she'll...",
+      "traduccion": "Y cuando llegue a su lado, ella..."
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "32106",
+      "original": "\"Haah...haah...haah...\"[lr]",
+      "traduccion": "\"Aaah... aaah... aaah...\"[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "32107",
+      "original": "One more step.[lr]",
+      "traduccion": "Un paso más.[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "32108",
+      "original": "Then, I'll be able to take care of her injuries.",
+      "traduccion": "Entonces podré atender sus heridas."
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "32109",
+      "original": "\"You mustn't... No, don't come any closer...!\"[lr]",
+      "traduccion": "\"No debes... No, ¡no te acerques más...!\"[lr]"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "32110",
+      "original": "If it's going to kill her, then I don't want to get any closer.",
+      "traduccion": "Si acercarme va a matarla, no quiero dar un paso más."
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "32111",
+      "original": "\"What...[wvl canskip=false time=1500]the...\"[lr]",
+      "traduccion": "\"Qué...[wvl canskip=false time=1500]demonios...\"[lr]"
+    }
+  ]
+}

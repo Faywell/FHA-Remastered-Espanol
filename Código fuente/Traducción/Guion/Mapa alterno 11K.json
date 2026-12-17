@@ -1,0 +1,462 @@
+{
+  "sha256_origen": "6fab44e50dd3cb14965fb9fbaa074392f5bd9310266576ab930767e0e0f24dd3",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4srpcang4drd31p2frat56b4kl.epk",
+  "entradas": [
+    {
+      "linea": 638,
+      "columna": "text",
+      "id": "37027",
+      "original": "\"That's back when Saber first showed up. Oh, but then I collapsed and went to the hospital, and when I came home, they already...\"",
+      "traduccion": "\"Eso fue cuando apareció Saber. Ah, pero luego me desmayé y fui al hospital. Y cuando volví a casa, ellos ya...\""
+    },
+    {
+      "linea": 639,
+      "columna": "text",
+      "id": "37028",
+      "original": "\"A-already? Already what, Ms. Fujimura!?\"",
+      "traduccion": "\"¿Y-ya? ¡¿Ya qué, profesora Fujimura?!\""
+    },
+    {
+      "linea": 640,
+      "columna": "text",
+      "id": "37029",
+      "original": "Ms. Fujimura lets out a sly, cat-like laugh.[lr]",
+      "traduccion": "La profesora Fujimura suelta una risa astuta, como de gato.[lr]"
+    },
+    {
+      "linea": 641,
+      "columna": "text",
+      "id": "37030",
+      "original": "[chgfg time=300 storage=氷室制服02b(中) textoff=0]...Now I'm not even sure how to steer this back on topic.",
+      "traduccion": "[chgfg time=300 storage=氷室制服02b(中) textoff=0]...Ahora ni siquiera sé cómo volver al tema."
+    },
+    {
+      "linea": 642,
+      "columna": "text",
+      "id": "37031",
+      "original": "\"Well, Shirou's so oblivious that you have to pounce on him hard or he won't even notice. Sakura's just as aggressive, and despite how Saber seems, she can be pretty intense when it comes to it...\"",
+      "traduccion": "\"Bueno, Shirou es tan despistado que hay que lanzarse encima de él para que se dé cuenta. Sakura es igual de decidida y, aunque Saber no lo parezca, también puede ser bastante intensa en esas cosas...\""
+    },
+    {
+      "linea": 643,
+      "columna": "text",
+      "id": "37032",
+      "original": "\"What did I do to Shirou,[cacheimage storage=氷室制服02a(中)][wvl][chgfg time=300 storage=氷室制服02a(中) textoff=0] Taiga?\"",
+      "traduccion": "\"¿Qué le hice a Shirou,[cacheimage storage=氷室制服02a(中)][wvl][chgfg time=300 storage=氷室制服02a(中) textoff=0] Taiga?\""
+    },
+    {
+      "linea": 644,
+      "columna": "text",
+      "id": "37033",
+      "original": "...Who's that?[lr]",
+      "traduccion": "...¿Quién es?[lr]"
+    },
+    {
+      "linea": 645,
+      "columna": "text",
+      "id": "37034",
+      "original": "A pretty voice rings high and clear, like a silver bell.[lr]",
+      "traduccion": "Resuena una voz hermosa, aguda y clara como una campana de plata.[lr]"
+    },
+    {
+      "linea": 646,
+      "columna": "text",
+      "id": "37035",
+      "original": "It's heavenly and beautiful, but oddly, doesn't sound suited to singing.[lr]",
+      "traduccion": "Es celestial y bella, pero, por extraño que parezca, no parece una voz hecha para cantar.[lr]"
+    },
+    {
+      "linea": 647,
+      "columna": "text",
+      "id": "37036",
+      "original": "Still, it seems to resonate with my very bones...[playstop time=4000 nowait=1]",
+      "traduccion": "Y, aun así, siento que me resuena hasta en los huesos...[playstop time=4000 nowait=1]"
+    },
+    {
+      "linea": 649,
+      "columna": "text",
+      "id": "37038",
+      "original": "\"Welcome back, Taiga. And a pleasure to meet the rest of you, I believe.\"",
+      "traduccion": "\"Bienvenida, Taiga. Y, si no me equivoco, es un placer conocer a las demás.\""
+    },
+    {
+      "linea": 650,
+      "columna": "text",
+      "id": "37039",
+      "original": "I turn to see a blonde girl standing there.[lr]",
+      "traduccion": "Me vuelvo y veo a una chica rubia.[lr]"
+    },
+    {
+      "linea": 651,
+      "columna": "text",
+      "id": "37040",
+      "original": "She's so charming that, for a moment, I forget to blink.[lr]",
+      "traduccion": "Tiene tanto encanto que, por un instante, se me olvida parpadear.[lr]"
+    },
+    {
+      "linea": 652,
+      "columna": "text",
+      "id": "37041",
+      "original": "I can't comprehend what such a beautiful girl is doing here.[lr]",
+      "traduccion": "No logro entender qué hace aquí una chica tan hermosa.[lr]"
+    },
+    {
+      "linea": 653,
+      "columna": "text",
+      "id": "37042",
+      "original": "I'm at a loss as to how to respond to her composed expression.",
+      "traduccion": "No sé cómo reaccionar ante su expresión serena."
+    },
+    {
+      "linea": 654,
+      "columna": "text",
+      "id": "37043",
+      "original": "\"H-hello. It's nice to meet you. My name is Yukika Saegusa.\"",
+      "traduccion": "\"H-hola. Mucho gusto. Me llamo Yukika Saegusa.\""
+    },
+    {
+      "linea": 656,
+      "columna": "text",
+      "id": "37045",
+      "original": "\"Oh, Saber. What are you doing here?\"",
+      "traduccion": "\"Ah, Saber. ¿Qué haces aquí?\""
+    },
+    {
+      "linea": 657,
+      "columna": "text",
+      "id": "37046",
+      "original": "\"I was about to leave, when I heard a commotion that sounded like you. I could hear you from inside the house.\"",
+      "traduccion": "\"Estaba a punto de salir cuando oí un alboroto que me pareció tuyo. Se te oía desde dentro de la casa.\""
+    },
+    {
+      "linea": 658,
+      "columna": "text",
+      "id": "37047",
+      "original": "\"...I know how valiantly you struggle in your daily life, but we should try to avoid disturbing the neighbors.\"",
+      "traduccion": "\"...Sé cuán valerosamente luchas en tu vida diaria, pero deberíamos procurar no molestar a los vecinos.\""
+    },
+    {
+      "linea": 659,
+      "columna": "text",
+      "id": "37048",
+      "original": "Her speech is polite yet lofty.[lr]",
+      "traduccion": "Habla con cortesía y cierta solemnidad.[lr]"
+    },
+    {
+      "linea": 660,
+      "columna": "text",
+      "id": "37049",
+      "original": "[chgfg time=300 storage=セイバー私服13a(中) textoff=0]From Ms. Fujimura's reaction, it stands to reason that this is Saber, one of the names I've heard Ryudou and Tohsaka bring up.",
+      "traduccion": "[chgfg time=300 storage=セイバー私服13a(中) textoff=0]Por la reacción de la profesora Fujimura, lo lógico es que esta sea Saber, uno de los nombres que les oí mencionar a Ryudou y a Tohsaka."
+    },
+    {
+      "linea": 661,
+      "columna": "text",
+      "id": "37050",
+      "original": "I...suppose it wouldn't be such an odd name for a foreigner. Maybe. [chgfg time=300 storage=セイバー私服13c(中) textoff=0]I wonder what its etymology is.",
+      "traduccion": "Supongo... que no sería un nombre tan raro para una extranjera. Quizá. [chgfg time=300 storage=セイバー私服13c(中) textoff=0]Me pregunto cuál es su origen."
+    },
+    {
+      "linea": 662,
+      "columna": "text",
+      "id": "37051",
+      "original": "However...[lr]",
+      "traduccion": "Sin embargo...[lr]"
+    },
+    {
+      "linea": 663,
+      "columna": "text",
+      "id": "37052",
+      "original": "I consider myself as baselessly confident as any other person, but somehow, I feel daunted in front of her.",
+      "traduccion": "Me considero tan confiada sin motivo como cualquiera, pero por alguna razón me intimida estar frente a ella."
+    },
+    {
+      "linea": 664,
+      "columna": "text",
+      "id": "37053",
+      "original": "\"Ah-ha-ha! No worries, we're all neighbors here.\"",
+      "traduccion": "\"¡Ja, ja, ja! No hay problema, aquí todos somos vecinos.\""
+    },
+    {
+      "linea": 665,
+      "columna": "text",
+      "id": "37054",
+      "original": "\"Yes, that may always have been true for you, Taiga...[cacheimage storage=セイバー私服06a腕B(中)][wvl canskip=false time=300][chgfg time=300 storage=セイバー私服06a腕B(中) textoff=0] May I ask if these are Shirou's guests?\"[cacheimage storage=藤01a(中)][wvs][chgfg time=300 storage=藤01a(中) textoff=0]",
+      "traduccion": "\"Sí, en tu caso siempre ha sido así, Taiga...[cacheimage storage=セイバー私服06a腕B(中)][wvl canskip=false time=300][chgfg time=300 storage=セイバー私服06a腕B(中) textoff=0] ¿Puedo preguntar si son invitadas de Shirou?\"[cacheimage storage=藤01a(中)][wvs][chgfg time=300 storage=藤01a(中) textoff=0]"
+    },
+    {
+      "linea": 666,
+      "columna": "text",
+      "id": "37055",
+      "original": "She's looking at us now.[lr]",
+      "traduccion": "Ahora nos mira a nosotras.[lr]"
+    },
+    {
+      "linea": 667,
+      "columna": "text",
+      "id": "37056",
+      "original": "While she doesn't seem on edge, her demeanor seems to interrogate each one of us. It's a little intimidating. She also gives off a gravity that goes beyond her beauty.",
+      "traduccion": "No parece estar a la defensiva, pero su porte da la impresión de que nos está interrogando una por una. Intimida un poco. Y desprende una gravedad que va más allá de su belleza."
+    },
+    {
+      "linea": 668,
+      "columna": "text",
+      "id": "37057",
+      "original": "Makidera seems to be avoiding Saber, perhaps out of some sort of instinctual fear.[lr]",
+      "traduccion": "Makidera parece evitar a Saber, quizá por algún temor instintivo.[lr]"
+    },
+    {
+      "linea": 669,
+      "columna": "text",
+      "id": "37058",
+      "original": "Only Yukika takes it in stride and speaks to Lady Saber properly.",
+      "traduccion": "Solo Yukika se lo toma con naturalidad y se dirige como es debido a Lady Saber."
+    },
+    {
+      "linea": 670,
+      "columna": "text",
+      "id": "37059",
+      "original": "\"Um... We're third-year students at Homurahara.\"",
+      "traduccion": "\"Eh... Somos alumnas de tercero de Homurahara.\""
+    },
+    {
+      "linea": 671,
+      "columna": "text",
+      "id": "37060",
+      "original": "\"I see. You're Shirou's schoolmates. I am... You can call me Saber. What about your two companions?\"",
+      "traduccion": "\"Ya veo. Son compañeras de escuela de Shirou. Yo soy... Pueden llamarme Saber. ¿Y tus dos compañeras?\""
+    },
+    {
+      "linea": 672,
+      "columna": "text",
+      "id": "37061",
+      "original": "\"Kane Himuro and Kaede Makidera. You've heard Miss Makidera's name before, right?\"",
+      "traduccion": "\"Kane Himuro y Kaede Makidera. Ya habías oído el nombre de la señorita Makidera, ¿verdad?\""
+    },
+    {
+      "linea": 673,
+      "columna": "text",
+      "id": "37062",
+      "original": "We bow as Ms. Fujimura introduces us. Lady Saber seems to mull the names over, as if to commit them to memory.",
+      "traduccion": "Inclinamos la cabeza cuando la profesora Fujimura nos presenta. Lady Saber parece repasar nuestros nombres, como si quisiera memorizarlos."
+    },
+    {
+      "linea": 674,
+      "columna": "text",
+      "id": "37063",
+      "original": "\"I've heard Rin mention her name. Kaede, correct?\"",
+      "traduccion": "\"He oído a Rin mencionar tu nombre. Kaede, ¿verdad?\""
+    },
+    {
+      "linea": 675,
+      "columna": "text",
+      "id": "37064",
+      "original": "\"Uh...um, ahahaha. Tohsaka and I are friends, yeah, aha...\"",
+      "traduccion": "\"Eh... Eh, ja, ja, ja. Tohsaka y yo somos amigas, sí, ja...\""
+    },
+    {
+      "linea": 676,
+      "columna": "text",
+      "id": "37065",
+      "original": "Overwhelmed, Makidera answers haltingly.[lr]",
+      "traduccion": "Abrumada, Makidera responde entre vacilaciones.[lr]"
+    },
+    {
+      "linea": 677,
+      "columna": "text",
+      "id": "37066",
+      "original": "Normally, she'd be happy to be associated with Lady Tohsaka.",
+      "traduccion": "Por lo general, estaría encantada de que la relacionaran con Lady Tohsaka."
+    },
+    {
+      "linea": 678,
+      "columna": "text",
+      "id": "37067",
+      "original": "\"A pleasure to meet you, Kane. I can tell you're a capable person.[lr]",
+      "traduccion": "\"Un placer conocerte, Kane. Se nota que eres una persona capaz.[lr]"
+    },
+    {
+      "linea": 679,
+      "columna": "text",
+      "id": "37068",
+      "original": "I'm honored to make your acquaintance as well, Yukika.\"",
+      "traduccion": "También me honra conocerte, Yukika.\""
+    },
+    {
+      "linea": 680,
+      "columna": "text",
+      "id": "37069",
+      "original": "\"No...it's no big deal, really...\"",
+      "traduccion": "\"No... No es para tanto, de verdad...\""
+    },
+    {
+      "linea": 681,
+      "columna": "text",
+      "id": "37070",
+      "original": "\"...It's nice to meet you.\"",
+      "traduccion": "\"...Mucho gusto.\""
+    },
+    {
+      "linea": 682,
+      "columna": "text",
+      "id": "37071",
+      "original": "Once again, my thoughts are jumbled.[lr]",
+      "traduccion": "Otra vez se me enredan los pensamientos.[lr]"
+    },
+    {
+      "linea": 683,
+      "columna": "text",
+      "id": "37072",
+      "original": "I knew Lady Saber by name, but I had no idea she was so beautiful.[lr]",
+      "traduccion": "Conocía a Lady Saber de nombre, pero no tenía idea de que fuera tan hermosa.[lr]"
+    },
+    {
+      "linea": 684,
+      "columna": "text",
+      "id": "37073",
+      "original": "That aligns with Ryudou's praise of her... Now, how does her existence affect the questions I've been grappling with?",
+      "traduccion": "Eso encaja con los elogios de Ryudou... Ahora bien, ¿cómo afecta su existencia a las preguntas que me estoy haciendo?"
+    },
+    {
+      "linea": 685,
+      "columna": "text",
+      "id": "37074",
+      "original": "She's connected to all of this, somehow.[lr]",
+      "traduccion": "De algún modo, está relacionada con todo esto.[lr]"
+    },
+    {
+      "linea": 686,
+      "columna": "text",
+      "id": "37075",
+      "original": "An awkward silence passes after our introductions.[lr]",
+      "traduccion": "Tras las presentaciones se hace un silencio incómodo.[lr]"
+    },
+    {
+      "linea": 687,
+      "columna": "text",
+      "id": "37076",
+      "original": "The sound of a snap of fingers breaks the tension.",
+      "traduccion": "Un chasquido de dedos rompe la tensión."
+    },
+    {
+      "linea": 688,
+      "columna": "text",
+      "id": "37077",
+      "original": "\"Sakura and Rider are both here, right? Let's go inside and have some tea.\"",
+      "traduccion": "\"Sakura y Rider están aquí, ¿verdad? Entremos a tomar un té.\""
+    },
+    {
+      "linea": 689,
+      "columna": "text",
+      "id": "37078",
+      "original": "\"Yes. I'm sorry, Taiga, but I was just on the way out.\"",
+      "traduccion": "\"Sí. Lo siento, Taiga, pero justo estaba por salir.\""
+    },
+    {
+      "linea": 690,
+      "columna": "text",
+      "id": "37079",
+      "original": "\"Oh, too bad... [cacheimage storage=藤08e(中)][wvl][chgfg time=300 storage=藤08e(中) textoff=0]And here I was hoping we could share some embarrassing stories about Shirou while it's just us girls here.\"",
+      "traduccion": "\"Ah, qué pena... [cacheimage storage=藤08e(中)][wvl][chgfg time=300 storage=藤08e(中) textoff=0]Yo que esperaba que nos contáramos historias vergonzosas de Shirou ahora que estamos entre chicas.\""
+    },
+    {
+      "linea": 691,
+      "columna": "text",
+      "id": "37080",
+      "original": "Ms. Fujimura nods in disappointment, arms folded.[lr]",
+      "traduccion": "La profesora Fujimura asiente decepcionada, con los brazos cruzados.[lr]"
+    },
+    {
+      "linea": 692,
+      "columna": "text",
+      "id": "37081",
+      "original": "[chgfg time=300 storage=セイバー私服07a(中) textoff=0]Lady Saber seems reluctant to leave as well, but she smiles resignedly.[chgfg time=300 storage=セイバー私服01b(中) textoff=0]",
+      "traduccion": "[chgfg time=300 storage=セイバー私服07a(中) textoff=0]Lady Saber tampoco parece muy dispuesta a irse, pero sonríe con resignación.[chgfg time=300 storage=セイバー私服01b(中) textoff=0]"
+    },
+    {
+      "linea": 693,
+      "columna": "text",
+      "id": "37082",
+      "original": "\"Ayako asked for me... Shirou is with her, I think.\"",
+      "traduccion": "\"Ayako pidió verme... Creo que Shirou está con ella.\""
+    },
+    {
+      "linea": 694,
+      "columna": "text",
+      "id": "37083",
+      "original": "\"Oh. It must be important if Ayako's asking for you. Are you going to see them now?[lr]",
+      "traduccion": "\"Ah. Si Ayako te llamó, tiene que ser importante. ¿Vas a verlos ahora?[lr]"
+    },
+    {
+      "linea": 695,
+      "columna": "text",
+      "id": "37084",
+      "original": "[chgfg time=300 storage=藤02a腕B(中) textoff=0]Let us know if you can't make it back in time for dinner.\"",
+      "traduccion": "[chgfg time=300 storage=藤02a腕B(中) textoff=0]Avísanos si no vas a volver a tiempo para cenar.\""
+    },
+    {
+      "linea": 696,
+      "columna": "text",
+      "id": "37085",
+      "original": "\"All right, then, I'll take my leave.\"",
+      "traduccion": "\"Bien, entonces me retiro.\""
+    },
+    {
+      "linea": 697,
+      "columna": "text",
+      "id": "37086",
+      "original": "She just mentioned Ayako Mitsuzuri's name.[lr]",
+      "traduccion": "Acaba de mencionar a Ayako Mitsuzuri.[lr]"
+    },
+    {
+      "linea": 698,
+      "columna": "text",
+      "id": "37087",
+      "original": "The sight of her bowing and leaving takes my breath away. Her figure looks just as graceful from behind.",
+      "traduccion": "Se me corta el aliento al verla inclinarse y marcharse. Su figura es igual de elegante vista de espaldas."
+    },
+    {
+      "linea": 699,
+      "columna": "text",
+      "id": "37088",
+      "original": "Wait, it can't be...surely that's impossible, but if it were, then it truly would be... It's as if the autumn breeze were sweeping her path clean.",
+      "traduccion": "Espera, no puede ser... Seguro que es imposible, pero, si lo fuera, entonces sí que... Es como si la brisa otoñal le despejara el camino."
+    },
+    {
+      "linea": 700,
+      "columna": "text",
+      "id": "37089",
+      "original": "\"Ah... She's gone...\"",
+      "traduccion": "\"Ah... Ya se fue...\""
+    },
+    {
+      "linea": 701,
+      "columna": "text",
+      "id": "37090",
+      "original": "\"Whew... That scared me. Who knew a girl as pretty as a model lived here...\"",
+      "traduccion": "\"Uf... Me asustó. Quién iba a decir que aquí vivía una chica tan linda como una modelo...\""
+    },
+    {
+      "linea": 702,
+      "columna": "text",
+      "id": "37091",
+      "original": "\"Ufufufu. Saber is as pretty as a doll, but she's amazingly strong.\"",
+      "traduccion": "\"Je, je, je. Saber es bonita como una muñeca, pero es increíblemente fuerte.\""
+    },
+    {
+      "linea": 703,
+      "columna": "text",
+      "id": "37092",
+      "original": "\"She's one of Kiritsugu's relatives. I wonder who trained her.\"",
+      "traduccion": "\"Es pariente de Kiritsugu. Me pregunto quién la entrenó.\""
+    },
+    {
+      "linea": 704,
+      "columna": "text",
+      "id": "37093",
+      "original": "Ms. Fujimura fondly talks about Lady Saber as if they're family. If the Fuyuki Tiger says she's strong, then she must be talking about some form of martial arts.",
+      "traduccion": "La profesora Fujimura habla de Lady Saber con cariño, como si fueran familia. Si el Tigre de Fuyuki dice que es fuerte, debe de hablar de alguna forma de arte marcial."
+    }
+  ]
+}

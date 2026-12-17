@@ -1,0 +1,42 @@
+{
+  "sha256_origen": "038bd59e962f03d010ca9dbd22e4e341a961faea9418da4aa5294655c012c178",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3rhuh69eifn7rot3mqufl29gfn.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "11994",
+      "original": "\"...Exactly. What am I doing?\"[lr]",
+      "traduccion": "\"...Exacto. ¿Qué estoy haciendo?\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "11995",
+      "original": "Apparently the town seems strange, but the only strange thing is my aimlessness.[lr]",
+      "traduccion": "La ciudad parece extraña, pero lo único extraño es que yo ande sin rumbo.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "11996",
+      "original": "There don't seem to be any suspicious signs, but I don't have the slightest intention of entering.[lr]",
+      "traduccion": "No parece haber nada sospechoso, pero no tengo la menor intención de entrar.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "11997",
+      "original": "Now, I'll go back to the town where there's people.",
+      "traduccion": "Ahora volveré a la parte de la ciudad donde hay gente."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "911995",
+      "original": "Apparently the town seems strange, but the only strange thing is my aimlessness.[r]",
+      "traduccion": "La ciudad parece extraña, pero lo único extraño es que yo ande sin rumbo.[r]"
+    }
+  ]
+}

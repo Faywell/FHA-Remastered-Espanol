@@ -1,0 +1,77 @@
+{
+  "sha256_origen": "a99310caaa2a9b21b1df731280f006d48a6a2651950ca8171669f69d7af38596",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4ath2gb48643j0mkp3tb2qqj5i.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45189",
+      "original": "\"Here you go, Kayneth.\"",
+      "traduccion": "\"Aquí tienes, Kayneth.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45190",
+      "original": "\"Th-thank you, Sola-Ui.\"",
+      "traduccion": "\"G-gracias, Sola-Ui.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "45191",
+      "original": "\"Fine wine in an open-air hot spring... I suppose this small island nation has its perks.\"",
+      "traduccion": "\"Buen vino en unas aguas termales al aire libre... Supongo que esta pequeña nación insular tiene sus ventajas.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "45192",
+      "original": "\"Lancer. Come here and soothe your wounds. Don't make Sola-Ui do all the pouring herself.\"",
+      "traduccion": "\"Lancer. Ven a aliviar esas heridas. No dejes que Sola-Ui tenga que servirlo todo sola.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "45193",
+      "original": "\"I couldn't possibly, lord. I am happy simply to be materialized here. Also, this bathhouse is a tad exposed.\"",
+      "traduccion": "\"De ninguna manera, mi señor. Me basta con estar materializado aquí. Además, este baño está un poco expuesto.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "45194",
+      "original": "\"Good grief, even the bath hasn't cured his stubbornness. I appreciate your patience, Sola-Ui.\"",
+      "traduccion": "\"Por todos los cielos, ni el baño le ha curado la terquedad. Agradezco tu paciencia, Sola-Ui.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "45195",
+      "original": "\"Enough about me. You still haven't had enough to drink, have you? Hurry up and get drunk. Get drunk enough to pass out. So we can be alone together.[wvl canskip=false time=100][hffacechg2 chara=ソラウ face=照れ pos=winner time=300 textclear=0] (glance)\"",
+      "traduccion": "\"Basta de hablar de mí. Todavía no has bebido suficiente, ¿verdad? Date prisa y emborráchate. Bebe hasta que te desmayes. Para que podamos quedarnos a solas.[wvl canskip=false time=100][hffacechg2 chara=ソラウ face=照れ pos=winner time=300 textclear=0] (Mira de reojo).\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "45196",
+      "original": "\"Ngh...(shiver)\"",
+      "traduccion": "\"Urgh... (Tiembla).\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "45197",
+      "original": "\"Ha ha ha! I can't win against you.\"",
+      "traduccion": "\"¡Ja, ja, ja! Contigo no hay manera de ganar.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "45198",
+      "original": "\"Whew...\"",
+      "traduccion": "\"Uf...\""
+    }
+  ]
+}

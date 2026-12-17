@@ -1,0 +1,644 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 5501,
+      "columna": "string",
+      "id": "325016",
+      "original": "Mister Lance.",
+      "traduccion": "Señor Lance."
+    },
+    {
+      "linea": 5503,
+      "columna": "string",
+      "id": "325018",
+      "original": "I can rest easy.",
+      "traduccion": "Ya puedo quedarme en calma."
+    },
+    {
+      "linea": 5504,
+      "columna": "string",
+      "id": "325019",
+      "original": "...There are enemies all around, Uncle.",
+      "traduccion": "...Estamos rodeados de enemigos, tío."
+    },
+    {
+      "linea": 5505,
+      "columna": "string",
+      "id": "325020",
+      "original": "...You don't have to get so worked up, Uncle.",
+      "traduccion": "...No tienes que alterarte tanto, tío."
+    },
+    {
+      "linea": 5506,
+      "columna": "string",
+      "id": "325021",
+      "original": "There's a lot, so I'll put them together.",
+      "traduccion": "Hay muchas, así que las voy a juntar."
+    },
+    {
+      "linea": 5507,
+      "columna": "string",
+      "id": "325022",
+      "original": "...I'm glad.",
+      "traduccion": "...Me alegra."
+    },
+    {
+      "linea": 5508,
+      "columna": "string",
+      "id": "325023",
+      "original": "Double, double.",
+      "traduccion": "Doble, doble."
+    },
+    {
+      "linea": 5509,
+      "columna": "string",
+      "id": "325024",
+      "original": "Heave, ho...",
+      "traduccion": "Arriba, arriba..."
+    },
+    {
+      "linea": 5510,
+      "columna": "string",
+      "id": "325025",
+      "original": "...That's mahjong, Uncle.",
+      "traduccion": "...Eso es mahjong, tío."
+    },
+    {
+      "linea": 5511,
+      "columna": "string",
+      "id": "325026",
+      "original": "...Too bad.",
+      "traduccion": "...Qué lástima."
+    },
+    {
+      "linea": 5512,
+      "columna": "string",
+      "id": "325027",
+      "original": "Face reality, Uncle.",
+      "traduccion": "Acepta la realidad, tío."
+    },
+    {
+      "linea": 5513,
+      "columna": "string",
+      "id": "325028",
+      "original": "It doesn't hurt, it doesn't...",
+      "traduccion": "No duele, no duele..."
+    },
+    {
+      "linea": 5514,
+      "columna": "string",
+      "id": "325029",
+      "original": "Next, space.",
+      "traduccion": "Ahora, el espacio."
+    },
+    {
+      "linea": 5515,
+      "columna": "string",
+      "id": "325030",
+      "original": "The match will carry over, right...",
+      "traduccion": "La partida va a continuar, ¿verdad...?"
+    },
+    {
+      "linea": 5516,
+      "columna": "string",
+      "id": "325031",
+      "original": "It's because you got greedy, Uncle...",
+      "traduccion": "Es porque te ganó la codicia, tío..."
+    },
+    {
+      "linea": 5517,
+      "columna": "string",
+      "id": "325032",
+      "original": "...Check this out.",
+      "traduccion": "...Mira esto."
+    },
+    {
+      "linea": 5518,
+      "columna": "string",
+      "id": "325033",
+      "original": "Great Insect Uncle!",
+      "traduccion": "¡Great Insect Uncle!"
+    },
+    {
+      "linea": 5519,
+      "columna": "string",
+      "id": "325034",
+      "original": "Shiny, bright, pretty card.",
+      "traduccion": "Una carta bonita, brillante y reluciente."
+    },
+    {
+      "linea": 5521,
+      "columna": "string",
+      "id": "325036",
+      "original": "That'll come back to bite you, Uncle.",
+      "traduccion": "Eso te va a salir caro, tío."
+    },
+    {
+      "linea": 5523,
+      "columna": "string",
+      "id": "325038",
+      "original": "You took it away...",
+      "traduccion": "Te la llevaste..."
+    },
+    {
+      "linea": 5525,
+      "columna": "string",
+      "id": "325040",
+      "original": "Careful, Uncle.",
+      "traduccion": "Cuidado, tío."
+    },
+    {
+      "linea": 5526,
+      "columna": "string",
+      "id": "325041",
+      "original": "L-let me take care of this...",
+      "traduccion": "D-déjame ocuparme de esto..."
+    },
+    {
+      "linea": 5527,
+      "columna": "string",
+      "id": "325042",
+      "original": "L-let me take care of this...",
+      "traduccion": "D-déjame ocuparme de esto..."
+    },
+    {
+      "linea": 5528,
+      "columna": "string",
+      "id": "325043",
+      "original": "You're drinking too much, Uncle.",
+      "traduccion": "Estás bebiendo demasiado, tío."
+    },
+    {
+      "linea": 5529,
+      "columna": "string",
+      "id": "325044",
+      "original": "...Uncle, calm down.",
+      "traduccion": "...Tío, cálmate."
+    },
+    {
+      "linea": 5530,
+      "columna": "string",
+      "id": "325045",
+      "original": "Are you okay, Uncle Kariya?",
+      "traduccion": "¿Estás bien, tío Kariya?"
+    },
+    {
+      "linea": 5531,
+      "columna": "string",
+      "id": "325046",
+      "original": "Here, Uncle, a blood pack!",
+      "traduccion": "¡Toma, tío, una bolsa de sangre!"
+    },
+    {
+      "linea": 5532,
+      "columna": "string",
+      "id": "325047",
+      "original": "They got us.",
+      "traduccion": "Nos atraparon."
+    },
+    {
+      "linea": 5533,
+      "columna": "string",
+      "id": "325048",
+      "original": "I wanted that one...",
+      "traduccion": "Esa era la que quería..."
+    },
+    {
+      "linea": 5534,
+      "columna": "string",
+      "id": "325049",
+      "original": "...I won't forgive you.",
+      "traduccion": "...No te lo voy a perdonar."
+    },
+    {
+      "linea": 5535,
+      "columna": "string",
+      "id": "325050",
+      "original": "Uncle, you don't even know what a Noble Phantasm is...",
+      "traduccion": "Tío, ni siquiera sabes qué es un Noble Phantasm..."
+    },
+    {
+      "linea": 5536,
+      "columna": "string",
+      "id": "325051",
+      "original": "Go go, Uncle Bugs.",
+      "traduccion": "¡Adelante, bichos del tío!"
+    },
+    {
+      "linea": 5537,
+      "columna": "string",
+      "id": "325052",
+      "original": "...Yes, Uncle.",
+      "traduccion": "...Sí, tío."
+    },
+    {
+      "linea": 5538,
+      "columna": "string",
+      "id": "325053",
+      "original": "...My uncle's a thug. I think you should give up soon.",
+      "traduccion": "...Mi tío es un matón. Creo que será mejor que te rindas pronto."
+    },
+    {
+      "linea": 5539,
+      "columna": "string",
+      "id": "325054",
+      "original": "Mister Lance, my uncle stopped breathing again.",
+      "traduccion": "Señor Lance, mi tío volvió a dejar de respirar."
+    },
+    {
+      "linea": 5540,
+      "columna": "string",
+      "id": "325055",
+      "original": "Aren't you scared, Uncle?",
+      "traduccion": "¿No tienes miedo, tío?"
+    },
+    {
+      "linea": 5541,
+      "columna": "string",
+      "id": "325056",
+      "original": "I understand, Irisviel.",
+      "traduccion": "Entiendo, Irisviel."
+    },
+    {
+      "linea": 5542,
+      "columna": "string",
+      "id": "325057",
+      "original": "(What is this ominous premonition...?)",
+      "traduccion": "(¿Qué es este presagio tan siniestro...?)"
+    },
+    {
+      "linea": 5543,
+      "columna": "string",
+      "id": "325058",
+      "original": "With this victory, I will prove that I am righteous!",
+      "traduccion": "¡Con esta victoria demostraré que actúo con rectitud!"
+    },
+    {
+      "linea": 5544,
+      "columna": "string",
+      "id": "325059",
+      "original": "An opportunity!",
+      "traduccion": "¡Una oportunidad!"
+    },
+    {
+      "linea": 5546,
+      "columna": "string",
+      "id": "325061",
+      "original": "I will set up a formation.",
+      "traduccion": "Prepararé una formación."
+    },
+    {
+      "linea": 5547,
+      "columna": "string",
+      "id": "325062",
+      "original": "Good!",
+      "traduccion": "¡Bien!"
+    },
+    {
+      "linea": 5548,
+      "columna": "string",
+      "id": "325063",
+      "original": "This is going well.",
+      "traduccion": "Esto va bien."
+    },
+    {
+      "linea": 5550,
+      "columna": "string",
+      "id": "325065",
+      "original": "The match begins now.",
+      "traduccion": "La partida comienza ahora."
+    },
+    {
+      "linea": 5551,
+      "columna": "string",
+      "id": "325066",
+      "original": "This will take a while.",
+      "traduccion": "Esto tomará un rato."
+    },
+    {
+      "linea": 5552,
+      "columna": "string",
+      "id": "325067",
+      "original": "How spineless...",
+      "traduccion": "Qué falta de valor..."
+    },
+    {
+      "linea": 5553,
+      "columna": "string",
+      "id": "325068",
+      "original": "This is a formidable opponent...",
+      "traduccion": "Es un rival formidable..."
+    },
+    {
+      "linea": 5554,
+      "columna": "string",
+      "id": "325069",
+      "original": "Could it be...!?",
+      "traduccion": "¿¡Será posible...!?"
+    },
+    {
+      "linea": 5555,
+      "columna": "string",
+      "id": "325070",
+      "original": "The winds favor us!",
+      "traduccion": "¡El viento nos favorece!"
+    },
+    {
+      "linea": 5556,
+      "columna": "string",
+      "id": "325071",
+      "original": "Heaven is on our side.",
+      "traduccion": "El cielo está de nuestro lado."
+    },
+    {
+      "linea": 5557,
+      "columna": "string",
+      "id": "325072",
+      "original": "I will not yield this to you.",
+      "traduccion": "No voy a cedértela."
+    },
+    {
+      "linea": 5559,
+      "columna": "string",
+      "id": "325074",
+      "original": "This isn't enough to beat me!",
+      "traduccion": "¡Esto no basta para derrotarme!"
+    },
+    {
+      "linea": 5560,
+      "columna": "string",
+      "id": "325075",
+      "original": "I seem to have underestimated our foe.",
+      "traduccion": "Parece que subestimé al rival."
+    },
+    {
+      "linea": 5561,
+      "columna": "string",
+      "id": "325076",
+      "original": "Damn you! What is this devilry!?",
+      "traduccion": "¡Maldito seas! ¿¡Qué clase de brujería es esta!?"
+    },
+    {
+      "linea": 5562,
+      "columna": "string",
+      "id": "325077",
+      "original": "So it's come to this...",
+      "traduccion": "Así que hemos llegado a esto..."
+    },
+    {
+      "linea": 5563,
+      "columna": "string",
+      "id": "325078",
+      "original": "Yes, I know!",
+      "traduccion": "¡Sí, ya lo sé!"
+    },
+    {
+      "linea": 5564,
+      "columna": "string",
+      "id": "325079",
+      "original": "Oh, no...",
+      "traduccion": "Ay, no..."
+    },
+    {
+      "linea": 5565,
+      "columna": "string",
+      "id": "325080",
+      "original": "Rrgh! I blundered!",
+      "traduccion": "¡Urgh! ¡Cometí un error!"
+    },
+    {
+      "linea": 5566,
+      "columna": "string",
+      "id": "325081",
+      "original": "If you still refuse to yield, then stand and face me.",
+      "traduccion": "Si aún te niegas a ceder, levántate y enfréntame."
+    },
+    {
+      "linea": 5567,
+      "columna": "string",
+      "id": "325082",
+      "original": "Yes. Is this...a Holy Grail War?",
+      "traduccion": "Sí. ¿Es esto... una Holy Grail War?"
+    },
+    {
+      "linea": 5568,
+      "columna": "string",
+      "id": "325083",
+      "original": "I will hold them here. Use this chance to retreat!",
+      "traduccion": "Yo los contendré aquí. ¡Aprovecha para retirarte!"
+    },
+    {
+      "linea": 5569,
+      "columna": "string",
+      "id": "325084",
+      "original": "You would impugn my chivalry, fiend!?",
+      "traduccion": "¿¡Osas poner en duda mi honor de caballero, canalla!?"
+    },
+    {
+      "linea": 5570,
+      "columna": "string",
+      "id": "325085",
+      "original": "How cowardly!",
+      "traduccion": "¡Qué cobardía!"
+    },
+    {
+      "linea": 5571,
+      "columna": "string",
+      "id": "325086",
+      "original": "Very well, I accept your challenge!",
+      "traduccion": "¡Muy bien, acepto tu desafío!"
+    },
+    {
+      "linea": 5572,
+      "columna": "string",
+      "id": "325087",
+      "original": "Stand back, Irisviel!",
+      "traduccion": "¡Atrás, Irisviel!"
+    },
+    {
+      "linea": 5573,
+      "columna": "string",
+      "id": "325088",
+      "original": "I am not an opponent you can beat so easily.",
+      "traduccion": "No podrás derrotarme tan fácilmente."
+    },
+    {
+      "linea": 5574,
+      "columna": "string",
+      "id": "325089",
+      "original": "Very well. I will run until my very body is ablaze!",
+      "traduccion": "Muy bien. ¡Correré hasta que mi propio cuerpo arda!"
+    },
+    {
+      "linea": 5576,
+      "columna": "string",
+      "id": "325091",
+      "original": "Kiritsugu may intervene if this takes any longer...!",
+      "traduccion": "¡Si esto se alarga, Kiritsugu podría intervenir...!"
+    },
+    {
+      "linea": 5577,
+      "columna": "string",
+      "id": "325092",
+      "original": "All or nothing! I will take a flesh wound to strike a mortal blow!",
+      "traduccion": "¡Todo o nada! ¡Aceptar una herida leve a cambio de asestar un golpe mortal!"
+    },
+    {
+      "linea": 5579,
+      "columna": "string",
+      "id": "325094",
+      "original": "Allow me. Kariya, take a break.",
+      "traduccion": "Permíteme. Kariya, tómate un descanso."
+    },
+    {
+      "linea": 5580,
+      "columna": "string",
+      "id": "325095",
+      "original": "Okay! You want to hear their screams, right, Sakura!?",
+      "traduccion": "¡Bien! ¿Quieres oír cómo gritan, verdad, Sakura?"
+    },
+    {
+      "linea": 5581,
+      "columna": "string",
+      "id": "325096",
+      "original": "A first strike.",
+      "traduccion": "Un primer golpe."
+    },
+    {
+      "linea": 5582,
+      "columna": "string",
+      "id": "325097",
+      "original": "Now, how to move next...",
+      "traduccion": "Ahora, ¿cómo seguimos...?"
+    },
+    {
+      "linea": 5583,
+      "columna": "string",
+      "id": "325098",
+      "original": "Kariya, you have three cards.",
+      "traduccion": "Kariya, tienes tres cartas."
+    },
+    {
+      "linea": 5584,
+      "columna": "string",
+      "id": "325099",
+      "original": "Let us round them up.",
+      "traduccion": "Vamos a reunirlas."
+    },
+    {
+      "linea": 5585,
+      "columna": "string",
+      "id": "325100",
+      "original": "Attacking another opponent immediately after the first, yes?",
+      "traduccion": "Atacar a otro oponente apenas terminas con el primero, ¿eh?"
+    },
+    {
+      "linea": 5586,
+      "columna": "string",
+      "id": "325101",
+      "original": "No wasted movements... How very admirable.",
+      "traduccion": "Ni un solo movimiento de más... Qué admirable."
+    },
+    {
+      "linea": 5587,
+      "columna": "string",
+      "id": "325102",
+      "original": "The tide favors us.",
+      "traduccion": "La corriente nos favorece."
+    },
+    {
+      "linea": 5588,
+      "columna": "string",
+      "id": "325103",
+      "original": "That was a mistake. We'll do better next time.",
+      "traduccion": "Eso fue un error. Lo haremos mejor la próxima vez."
+    },
+    {
+      "linea": 5589,
+      "columna": "string",
+      "id": "325104",
+      "original": "You must face reality, Kariya.",
+      "traduccion": "Debes aceptar la realidad, Kariya."
+    },
+    {
+      "linea": 5590,
+      "columna": "string",
+      "id": "325105",
+      "original": "This isn't a good mood...",
+      "traduccion": "El ambiente no es bueno..."
+    },
+    {
+      "linea": 5591,
+      "columna": "string",
+      "id": "325106",
+      "original": "A mudslinging match, indeed.",
+      "traduccion": "En efecto, esto fue un lodazal."
+    },
+    {
+      "linea": 5592,
+      "columna": "string",
+      "id": "325107",
+      "original": "I chose the wrong moment to withdraw...",
+      "traduccion": "Elegí mal el momento de retirarme..."
+    },
+    {
+      "linea": 5593,
+      "columna": "string",
+      "id": "325108",
+      "original": "It's because Kariya is too greedy...",
+      "traduccion": "Es porque Kariya es demasiado codicioso..."
+    },
+    {
+      "linea": 5594,
+      "columna": "string",
+      "id": "325109",
+      "original": "Behold, my Eternal Arms Mastery...",
+      "traduccion": "Contempla mi Eternal Arms Mastery..."
+    },
+    {
+      "linea": 5595,
+      "columna": "string",
+      "id": "325110",
+      "original": "Ready, set...",
+      "traduccion": "En sus marcas, listos..."
+    },
+    {
+      "linea": 5596,
+      "columna": "string",
+      "id": "325111",
+      "original": "Great Insect Kariya!",
+      "traduccion": "¡Great Insect Kariya!"
+    },
+    {
+      "linea": 5597,
+      "columna": "string",
+      "id": "325112",
+      "original": "I will not give this up.",
+      "traduccion": "No voy a ceder esta."
+    },
+    {
+      "linea": 5598,
+      "columna": "string",
+      "id": "325113",
+      "original": "Let us take that.",
+      "traduccion": "Vamos a quedarnos con esa."
+    },
+    {
+      "linea": 5599,
+      "columna": "string",
+      "id": "325114",
+      "original": "Oh, don't mind him. These are just early symptoms of Tokiomi syndrome.",
+      "traduccion": "Ah, no le hagas caso. Son los primeros síntomas del síndrome de Tokiomi."
+    },
+    {
+      "linea": 5600,
+      "columna": "string",
+      "id": "325115",
+      "original": "To have my weapons taken from me...",
+      "traduccion": "Que me hayan arrebatado mis armas..."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "sha256_origen": "9d67d36936d18c31e086d23b5bc654a2a2890ebd622f919586c82f88484faf24",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7hatv8k9002qpitmd6j8rqb576.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "45007",
+      "original": "\"Damn it. Still, the Einzberns' bodyguard wears that coat really well...\"",
+      "traduccion": "\"Maldición. Aunque al guardaespaldas de los Einzbern sí que le queda bien ese abrigo...\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "45008",
+      "original": "\"One day, I'll be a man who looks good in a dark coat, too! Just imagine, the coattails billowing in the wind...in slow motion!\"",
+      "traduccion": "\"¡Algún día también seré un hombre al que le quede bien un abrigo oscuro! Imagínate los faldones ondeando al viento... ¡en cámara lenta!\""
+    }
+  ]
+}

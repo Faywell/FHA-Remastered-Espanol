@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "7bb62953ca76651b689ebae12a8e672eec192e0fd634253f042645f19dd6d363",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3bg0hknb690so9nl6uhi02755k.epk",
+  "entradas": [
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "11803",
+      "original": "Oh, then we'd have to invite Fuji-nee or else she'll sulk.\"",
+      "traduccion": "Ah, entonces también tendríamos que invitar a Fuji-nee o se va a enfurruñar.\""
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "11804",
+      "original": "\"Hey, Emiya.\"[lr]",
+      "traduccion": "\"Oye, Emiya.\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "11805",
+      "original": "\"Oh yeah, sorry for being inconsiderate.\"[lr]",
+      "traduccion": "\"Ah, sí. Perdón por no tenerlo en cuenta.\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "11806",
+      "original": "\"Ahh, there's a limit to how inconsiderate you can be.\"[lr]",
+      "traduccion": "\"Ah, hay un límite para lo desconsiderado que puedes llegar a ser.\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "11807",
+      "original": "\"You're saying we should invite Mitsuzuri or Makidera and the others. Of course, the more the merrier.\"[lr]",
+      "traduccion": "\"Dices que también invite a Mitsuzuri, a Makidera y a las demás. Claro, cuantos más seamos, mejor.\"[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "11808",
+      "original": "\"No, you blockhead!\"",
+      "traduccion": "\"¡No, cabeza hueca!\""
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "11809",
+      "original": "\"Mrgh, what? We'll clean up. While we're hanging in the pool, you can rest in the house.\"[lr]",
+      "traduccion": "\"Mmm, ¿qué pasa? Nosotros limpiaremos. Mientras estemos en la piscina, tú puedes descansar en la casa.\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "11811",
+      "original": "I don't know what Tohsaka doesn't like, but she goes silent.",
+      "traduccion": "No sé qué le molesta a Tohsaka, pero se queda callada."
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "11812",
+      "original": "\"Oh... Yeah, it might get a bit loud.[lr]",
+      "traduccion": "\"Ah... Sí, quizá hagamos un poco de ruido.[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "11813",
+      "original": "But, it's a private pool, right? We can be noisy without causing trouble to others, so we can let loose and do all sorts of things we can't do in public.\"",
+      "traduccion": "Pero es una piscina privada, ¿no? Podemos hacer ruido sin molestar a nadie, así que podríamos soltarnos y hacer todo lo que no se puede en una pública.\""
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "11814",
+      "original": "You can't float a rubber boat in the pool or have a barbeque party in a public facility.[lr]",
+      "traduccion": "En una piscina pública no puedes meter un bote inflable ni hacer una parrillada.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "11815",
+      "original": "I'm getting excited just thinking about it.",
+      "traduccion": "Me estoy entusiasmando solo de pensarlo."
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "11816",
+      "original": "\"Right? Isn't that fine?\"[lr]",
+      "traduccion": "\"¿Verdad? ¿Qué tiene de malo?\"[lr]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "11817",
+      "original": "\"Of course notttttt![lr]",
+      "traduccion": "\"¡Pues claro que nooooo![lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "11818",
+      "original": "What are you thinking of, you beast!!!!!!\"[rf][lr]",
+      "traduccion": "¡¡¡¡¡¡¿En qué estás pensando, animal?!!!!!!\"[rf][lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "11819",
+      "original": "\"Ah...!\"[lr]",
+      "traduccion": "\"¡Ah...!\"[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "11820",
+      "original": "I wake up from a burning sensation.[lr]",
+      "traduccion": "Una sensación de ardor me hace reaccionar.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "11821",
+      "original": "The asphalt that burns from the sun is hot.",
+      "traduccion": "El asfalto está ardiendo por el sol."
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "11822",
+      "original": "\"Ou...c...h...\"[fadein textoff=0 time=200 storage=white][lr]",
+      "traduccion": "\"Ay... a...y...\"[fadein textoff=0 time=200 storage=white][lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "11823",
+      "original": "I can't bear it and lie on my back.",
+      "traduccion": "No lo soporto y quedo boca arriba."
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "11824",
+      "original": "\"In my yard...[wvl canskip=0 time=300]in front of me...[cacheimage storage=凛私服14a頬(近)]...[wvl canskip=0 time=300][se storage=se054.wav][shock vmax=10 time=300 count=-3][chgfg textoff=0 pos=c time=300 storage=凛私服14a頬(近)]What are you planning to do? I can't believe it, you Archer![lr]",
+      "traduccion": "\"En mi jardín...[wvl canskip=0 time=300]delante de mí...[cacheimage storage=凛私服14a頬(近)]...[wvl canskip=0 time=300][se storage=se054.wav][shock vmax=10 time=300 count=-3][chgfg textoff=0 pos=c time=300 storage=凛私服14a頬(近)]¿Qué piensas hacer? ¡No me lo puedo creer! ¡Eres igual que Archer![lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "11825",
+      "original": "I've decided on it, I won't let anyone other than you inside!\"",
+      "traduccion": "¡Ya lo decidí! ¡No dejaré entrar a nadie más que a ti!\""
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "11826",
+      "original": "\"Wha...!?[lr]",
+      "traduccion": "\"¡¿Qué...?![lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "11827",
+      "original": "Wait, why did you reach such a conclusion!? I don't remember being favored!\"[lr]",
+      "traduccion": "¡¿Cómo llegaste a esa conclusión?! ¡No recuerdo que me tuvieras tanta preferencia!\"[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "11828",
+      "original": "\"Remem...[cacheimage storage=凛私服11f(近)][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=凛私服11f(近)]you...[wvl canskip=0 time=200]you...ugh, [cacheimage storage=凛私服17a頬(近)][wvl canskip=0 time=300][shock vmax=20 time=500 count=7][chgfg textoff=0 pos=c time=200 storage=凛私服17a頬(近)]you're so thickheaded it makes me irritated!\"",
+      "traduccion": "\"Que no recue...[cacheimage storage=凛私服11f(近)][wvl canskip=0 time=400][chgfg textoff=0 time=200 storage=凛私服11f(近)]Tú...[wvl canskip=0 time=200]Tú... Uf, [cacheimage storage=凛私服17a頬(近)][wvl canskip=0 time=300][shock vmax=20 time=500 count=7][chgfg textoff=0 pos=c time=200 storage=凛私服17a頬(近)]¡eres tan corto de entendimiento que me sacas de quicio!\""
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "11829",
+      "original": "\"What do you mean? Calm down and tell me why, Tohsaka.\"[lr]",
+      "traduccion": "\"¿Qué quieres decir? Tranquilízate y dime por qué, Tohsaka.\"[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "11830",
+      "original": "\"Huh? [cacheimage storage=凛私服12b(中)][wvl][chgfg textoff=0 time=300 storage=凛私服12b(中)]...You're acting defiant all of a sudden.\"[lr]",
+      "traduccion": "\"¿Eh? [cacheimage storage=凛私服12b(中)][wvl][chgfg textoff=0 time=300 storage=凛私服12b(中)]...De repente te pones desafiante.\"[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "11831",
+      "original": "\"Yeah. I definitely might be a little thickheaded.\"[lr]",
+      "traduccion": "\"Sí. Puede que sea un poco lento para entender.\"[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "11832",
+      "original": "\"...A little?\"",
+      "traduccion": "\"...¿Un poco?\""
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "11833",
+      "original": "\"Sorry, a lot.[lr]",
+      "traduccion": "\"Perdón, mucho.[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "11834",
+      "original": "Well. That's why, um, I won't know unless you tell me clearly. I need your explanation.\"[lr]",
+      "traduccion": "Bueno. Por eso, eh... si no me lo dices claro, no me voy a enterar. Necesito que me lo expliques.\"[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "11835",
+      "original": "\"S...[wvl canskip=0 time=300]So that...[wvl canskip=0 time=500]means...\"[lr]",
+      "traduccion": "\"E...[wvl canskip=0 time=300]Eso...[wvl canskip=0 time=500]quiere decir...\"[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "11836",
+      "original": "\"I see, so you need to explain this first.\"[lr]",
+      "traduccion": "\"Ya veo. Entonces primero necesitas explicarme eso.\"[lr]"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "11837",
+      "original": "\"Yes, thanks... [cacheimage storage=凛私服14a(中)][wvl][se storage=se054.wav][shock vmax=30 time=400 count=4][chgfg textoff=0 time=300 storage=凛私服14a(中)]No! [wvs][clfg textoff=0 time=100 storage=048_ピカ]No, that's not it!\"[wvs][clfg textoff=0 time=100 storage=048_ピカ]",
+      "traduccion": "\"Sí, gracias... [cacheimage storage=凛私服14a(中)][wvl][se storage=se054.wav][shock vmax=30 time=400 count=4][chgfg textoff=0 time=300 storage=凛私服14a(中)]¡No! [wvs][clfg textoff=0 time=100 storage=048_ピカ]¡Eso no es!\"[wvs][clfg textoff=0 time=100 storage=048_ピカ]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "11838",
+      "original": "\"I-[wvl canskip=0 time=300]I-[wvl canskip=0 time=300]I said you're going to clean my pool, so I'm only going to invite you!\"[lr]",
+      "traduccion": "\"¡Y-[wvl canskip=0 time=300]Y-[wvl canskip=0 time=300]Yo dije que vas a limpiar mi piscina! ¡Por eso solo te voy a invitar a ti!\"[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "11839",
+      "original": "\"...I didn't make a promise like that.\"[lr]",
+      "traduccion": "\"...Yo no prometí nada de eso.\"[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "11840",
+      "original": "Well, I was planning to clean by myself.",
+      "traduccion": "Bueno, pensaba encargarme yo solo de la limpieza."
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "11841",
+      "original": "I recall cleaning before opening the pool at Homurahara.[lr]",
+      "traduccion": "Recuerdo cómo limpiábamos la piscina antes de abrirla en Homurahara.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "11842",
+      "original": "It's a big task of emptying the pool of five hundred meters and eight lanes, picking up trash, washing off the moss with a scrub brush, and disinfecting all sides.[lr]",
+      "traduccion": "Es un trabajo enorme. Hay que vaciar la piscina de quinientos metros y ocho carriles, recoger la basura, quitar el musgo con un cepillo y desinfectar todos los lados.[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "11843",
+      "original": "It was originally the duty of the swimming club, but I'd dealt with it for three whole years before I realized. So I have enough experience.",
+      "traduccion": "En principio era tarea del club de natación, pero cuando me di cuenta llevaba tres años enteros haciéndolo. Así que tengo experiencia de sobra."
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "11844",
+      "original": "\"T-There's no need to make such a promise.[lr]",
+      "traduccion": "\"N-No hace falta prometerlo.[lr]"
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "11845",
+      "original": "Trying to use my pool without any compensation goes against the principle of fair exchange!\"[lr]",
+      "traduccion": "¡Pretender usar mi piscina sin darme nada a cambio va en contra del principio del intercambio justo!\"[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "11846",
+      "original": "Mrgh. Not bad, fooling me from the start and planning to boss me around.[lr]",
+      "traduccion": "Mmm. Nada mal. Desde el principio me estaba engañando y pensaba darme órdenes.[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "11847",
+      "original": "That's why I can't let my guard down in front of Tohsaka.",
+      "traduccion": "Por eso no puedo bajar la guardia con Tohsaka."
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "11848",
+      "original": "\"Fine. Then we'll all clean the pool together, so will you allow it?\"[lr]",
+      "traduccion": "\"De acuerdo. Entonces limpiamos la piscina entre todos. ¿Así nos dejas?\"[lr]"
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "11849",
+      "original": "\"...You really don't get it.[lr]",
+      "traduccion": "\"...De verdad que no lo entiendes.[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "11850",
+      "original": "I'm saying that I don't want to let such a big party into my place!\"",
+      "traduccion": "¡Te estoy diciendo que no quiero que venga tanta gente a mi casa!\""
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "11851",
+      "original": "\"Huh? But you're close with everyone.\"[lr]",
+      "traduccion": "\"¿Eh? Pero si te llevas bien con todos.\"[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "11852",
+      "original": "\"That's a different story![lr]",
+      "traduccion": "\"¡Eso es otra cosa![lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "11853",
+      "original": "Why would you bring so many people even though it's a private pool!?\"",
+      "traduccion": "¡¿Para qué traes a tanta gente si es una piscina privada?!\""
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "11854",
+      "original": "\"Huh? [wvl canskip=0 time=300]Umm, so it's not your style to have fun with a large crowd.[lr]",
+      "traduccion": "\"¿Eh? [wvl canskip=0 time=300]Mmm, así que no es lo tuyo divertirte con tanta gente.[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "11855",
+      "original": "Fine, then I'll look after your house while you're away too.[lr]",
+      "traduccion": "Está bien, entonces también te cuidaré la casa cuando salgas.[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "11856",
+      "original": "As a fair exchange, will you open the pool to Saber and the others? It's fine if they use it quietly, right?\"",
+      "traduccion": "A cambio, ¿les abrirás la piscina a Saber y los demás? Si la usan sin hacer ruido, no hay problema, ¿verdad?\""
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "11857",
+      "original": "\"[cacheimage storage=凛私服14a頬(中)][wvl canskip=0 time=300][se storage=se065.wav][shock vmax=20 time=500 count=5][chgfg textoff=0 time=300 storage=凛私服14a頬(中)]No way!!![cacheimage storage=凛私服17頬(中)][wvl][chgfg textoff=0 time=300 storage=凛私服17頬(中)] Your slowness is hopeless! Dammit, have you gone crazy from this heat!?\"[rf]",
+      "traduccion": "\"[cacheimage storage=凛私服14a頬(中)][wvl canskip=0 time=300][se storage=se065.wav][shock vmax=20 time=500 count=5][chgfg textoff=0 time=300 storage=凛私服14a頬(中)]¡¡¡De ninguna manera!!![cacheimage storage=凛私服17頬(中)][wvl][chgfg textoff=0 time=300 storage=凛私服17頬(中)] ¡Lo tuyo no tiene remedio! ¡Maldita sea! ¡¿Te volviste loco con este calor?!\"[rf]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "11858",
+      "original": "\"Hnng...!?!?!?\"[lr]",
+      "traduccion": "\"¡¿¡¿¡Nngh...!?!?!?\"[lr]"
+    }
+  ]
+}

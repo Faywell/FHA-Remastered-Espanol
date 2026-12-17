@@ -1,0 +1,532 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 6450,
+      "columna": "string",
+      "id": "323035",
+      "original": "Tiger&Shorts - Stage [stage] (Part 1)",
+      "traduccion": "Tiger&Shorts - Etapa [stage] (parte 1)"
+    },
+    {
+      "linea": 6451,
+      "columna": "string",
+      "id": "323036",
+      "original": "Tiger&Shorts - Stage [stage] (Part 2)",
+      "traduccion": "Tiger&Shorts - Etapa [stage] (parte 2)"
+    },
+    {
+      "linea": 6452,
+      "columna": "string",
+      "id": "323037",
+      "original": "[team] - Stage [stage]",
+      "traduccion": "[team] - Etapa [stage]"
+    },
+    {
+      "linea": 6490,
+      "columna": "string",
+      "id": "323201",
+      "original": "Makes your own scoring hand invisible to the opponent.\t(Can only be used on the first turn)",
+      "traduccion": "Oculta tu combinación válida al rival.\t(Solo se puede usar en el primer turno)"
+    },
+    {
+      "linea": 6491,
+      "columna": "string",
+      "id": "323202",
+      "original": "Multiplies damage by [excalibur_power] if calling the match on the turn this is used.",
+      "traduccion": "Multiplica el daño por [excalibur_power] si declaras el cierre en el turno en que se usa."
+    },
+    {
+      "linea": 6492,
+      "columna": "string",
+      "id": "323203",
+      "original": "Limits damage taken to 1/[avalon_power] of remaining points.",
+      "traduccion": "Limita el daño recibido a 1/[avalon_power] de los puntos restantes."
+    },
+    {
+      "linea": 6493,
+      "columna": "string",
+      "id": "323204",
+      "original": "Steals a card from the opponent's scoring hand.",
+      "traduccion": "Roba una carta de la combinación válida del rival."
+    },
+    {
+      "linea": 6494,
+      "columna": "string",
+      "id": "323205",
+      "original": "If played with the Akatan hand, increases damage by [broken_fantasm_point] points.",
+      "traduccion": "Si se juega con la combinación Akatan, aumenta el daño en [broken_fantasm_point] puntos."
+    },
+    {
+      "linea": 6495,
+      "columna": "string",
+      "id": "323206",
+      "original": "Nullifies [row_aias_life] points of damage.",
+      "traduccion": "Anula [row_aias_life] puntos de daño."
+    },
+    {
+      "linea": 6496,
+      "columna": "string",
+      "id": "323207",
+      "original": "Gain [unlimited_min] to [unlimited_max] cards of the Tane, Tan, or Kasu suits from the deck.",
+      "traduccion": "Obtén de [unlimited_min] a [unlimited_max] cartas Tane, Tan o Kasu del mazo."
+    },
+    {
+      "linea": 6497,
+      "columna": "string",
+      "id": "323208",
+      "original": "While you are in Koi-Koi, deals 1 point of damage to the opponent and increases your MP by 1 point each turn.",
+      "traduccion": "Mientras estés en Koi-Koi, inflige 1 punto de daño al rival y aumenta tus MP en 1 punto cada turno."
+    },
+    {
+      "linea": 6498,
+      "columna": "string",
+      "id": "323209",
+      "original": "Forces the opponent to skip 1 turn.",
+      "traduccion": "Obliga al rival a saltarse 1 turno."
+    },
+    {
+      "linea": 6499,
+      "columna": "string",
+      "id": "323210",
+      "original": "Allows you to create the [berrehorn] hand.",
+      "traduccion": "Permite formar la combinación [berrehorn]."
+    },
+    {
+      "linea": 6500,
+      "columna": "string",
+      "id": "323211",
+      "original": "Doubles the point value of Kasu hands.",
+      "traduccion": "Duplica el valor en puntos de las combinaciones Kasu."
+    },
+    {
+      "linea": 6501,
+      "columna": "string",
+      "id": "323212",
+      "original": "1/[rule_breaker_rate] chance to change a loss into a victory.\t(Activates on a loss if you have the required MP)",
+      "traduccion": "Probabilidad de 1/[rule_breaker_rate] de transformar una derrota en victoria.\t(Se activa al perder si tienes los MP necesarios)"
+    },
+    {
+      "linea": 6502,
+      "columna": "string",
+      "id": "323213",
+      "original": "Nullifies [godhand_life] points of damage.",
+      "traduccion": "Anula [godhand_life] puntos de daño."
+    },
+    {
+      "linea": 6504,
+      "columna": "string",
+      "id": "323215",
+      "original": "Changes [gob_min] to [gob_max] Kasu cards into Ko cards.\t(Only when there are Ko cards of the same month in the deck)",
+      "traduccion": "Convierte de [gob_min] a [gob_max] cartas Kasu en cartas Ko.\t(Solo si hay cartas Ko del mismo mes en el mazo)"
+    },
+    {
+      "linea": 6505,
+      "columna": "string",
+      "id": "323216",
+      "original": "Increases damage by [enuma_elish_point] points if calling the match on the turn this is used.",
+      "traduccion": "Aumenta el daño en [enuma_elish_point] puntos si declaras el cierre en el turno en que se usa."
+    },
+    {
+      "linea": 6506,
+      "columna": "string",
+      "id": "323217",
+      "original": "Cancels a called match.",
+      "traduccion": "Anula una declaración de cierre."
+    },
+    {
+      "linea": 6507,
+      "columna": "string",
+      "id": "323218",
+      "original": "When one more card is needed to complete a hand, draws the highest-scoring card from the deck that would complete the hand.\t(Only when an applicable card exists in the deck. Draws the second-highest card if not)",
+      "traduccion": "Si falta una carta para completar una combinación, roba del mazo la carta de mayor valor que la complete.\t(Solo si la carta está en el mazo. Si no, roba la segunda de mayor valor)"
+    },
+    {
+      "linea": 6508,
+      "columna": "string",
+      "id": "323219",
+      "original": "Draws a card that would complete a hand from the deck...if you're lucky.",
+      "traduccion": "Roba del mazo una carta que completaría una combinación... si tienes suerte."
+    },
+    {
+      "linea": 6509,
+      "columna": "string",
+      "id": "323220",
+      "original": "Recovers a random amount of points.",
+      "traduccion": "Recupera una cantidad aleatoria de puntos."
+    },
+    {
+      "linea": 6510,
+      "columna": "string",
+      "id": "323221",
+      "original": "Allows you to see a random number of [grass_giyaman_range] cards in the opponent's hand.",
+      "traduccion": "Permite ver una selección aleatoria de [grass_giyaman_range] cartas de la mano del rival."
+    },
+    {
+      "linea": 6511,
+      "columna": "string",
+      "id": "323222",
+      "original": "Draws a card that would complete a hand from the deck...if you're lucky.",
+      "traduccion": "Roba del mazo una carta que completaría una combinación... si tienes suerte."
+    },
+    {
+      "linea": 6512,
+      "columna": "string",
+      "id": "323223",
+      "original": "Recovers a random amount of points.",
+      "traduccion": "Recupera una cantidad aleatoria de puntos."
+    },
+    {
+      "linea": 6513,
+      "columna": "string",
+      "id": "323224",
+      "original": "Allows you to see a random number of [grass_giyaman_range] cards in the opponent's hand.",
+      "traduccion": "Permite ver una selección aleatoria de [grass_giyaman_range] cartas de la mano del rival."
+    },
+    {
+      "linea": 6514,
+      "columna": "string",
+      "id": "323225",
+      "original": "Nullifies the Noble Phantasm of one male character on the opposing team.",
+      "traduccion": "Anula el Noble Phantasm de un personaje masculino del equipo rival."
+    },
+    {
+      "linea": 6515,
+      "columna": "string",
+      "id": "323226",
+      "original": "Nullifies the called match after the opponent has used their Noble Phantasm, and plays the [fraga_rack] hand.",
+      "traduccion": "Anula la declaración de cierre después de que el rival use su Noble Phantasm y juega la combinación [fraga_rack]."
+    },
+    {
+      "linea": 6516,
+      "columna": "string",
+      "id": "323227",
+      "original": "Deals the damage taken to the opponent.",
+      "traduccion": "Inflige al rival el daño recibido."
+    },
+    {
+      "linea": 6517,
+      "columna": "string",
+      "id": "323228",
+      "original": "If calling the match on the same turn this is used, adds the [unlimited_raise_dead] hand (points = no. of Kasu cards).",
+      "traduccion": "Si declaras el cierre en el mismo turno en que se usa, añade la combinación [unlimited_raise_dead] (sus puntos equivalen al número de cartas Kasu)."
+    },
+    {
+      "linea": 6518,
+      "columna": "string",
+      "id": "323229",
+      "original": "Deals a random amount of MP damage to any Servant.\tIf the target's MP would be negative, the remaining damage is dealt to their score.",
+      "traduccion": "Inflige una cantidad aleatoria de daño a los MP de cualquier Servant.\tSi el daño supera los MP del objetivo, el sobrante se resta de sus puntos."
+    },
+    {
+      "linea": 6519,
+      "columna": "string",
+      "id": "323230",
+      "original": "Creates the [geiborg2] hand, with a point value scaled to the number of players on the opposing team. ([geiborg2_min] to [geiborg2_max] pts per person)",
+      "traduccion": "Forma la combinación [geiborg2], cuyo valor depende del número de integrantes del equipo rival. (De [geiborg2_min] a [geiborg2_max] pts. por persona)"
+    },
+    {
+      "linea": 6520,
+      "columna": "string",
+      "id": "323231",
+      "original": "View the deck or the cards in the opponent's hand.",
+      "traduccion": "Consulta el mazo o las cartas de la mano del rival."
+    },
+    {
+      "linea": 6521,
+      "columna": "string",
+      "id": "323232",
+      "original": "This is for you on those sleepless nights![whitestar]",
+      "traduccion": "¡Para esas noches en que no puedes dormir![whitestar]"
+    },
+    {
+      "linea": 6549,
+      "columna": "string",
+      "id": "323251",
+      "original": "When you are losing, reduces the opponent's points by half of the difference from your score (rounded up).",
+      "traduccion": "Si vas perdiendo, reduce los puntos del rival en la mitad de la diferencia con tu puntuación, redondeada hacia arriba."
+    },
+    {
+      "linea": 6550,
+      "columna": "string",
+      "id": "323252",
+      "original": "When you play a hand containing the August Ko card \"Moon Over Meadow,\" deal [sniping_damage] extra damage.",
+      "traduccion": "Al jugar una combinación con la carta Ko de agosto «Moon Over Meadow», inflige [sniping_damage] puntos de daño extra."
+    },
+    {
+      "linea": 6551,
+      "columna": "string",
+      "id": "323253",
+      "original": "Doubles the value of all players' hands.",
+      "traduccion": "Duplica el valor de las combinaciones de todos los jugadores."
+    },
+    {
+      "linea": 6552,
+      "columna": "string",
+      "id": "323254",
+      "original": "When receiving [hakkyokuken_power] or less damage, deal the same damage to your opponent.",
+      "traduccion": "Si recibes [hakkyokuken_power] puntos de daño o menos, inflige la misma cantidad al rival."
+    },
+    {
+      "linea": 6553,
+      "columna": "string",
+      "id": "323255",
+      "original": "Prevents the opponent from calling Koi-Koi on their turn. Take 1 damage.",
+      "traduccion": "Impide que el rival haga Koi-Koi en su turno. Recibes 1 punto de daño."
+    },
+    {
+      "linea": 6554,
+      "columna": "string",
+      "id": "323256",
+      "original": "Completes a random hand. Take 4 damage.",
+      "traduccion": "Completa una combinación al azar. Recibes 4 puntos de daño."
+    },
+    {
+      "linea": 6557,
+      "columna": "string",
+      "id": "323259",
+      "original": "Nullifies up to [gei_jarg_life] damage.",
+      "traduccion": "Anula hasta [gei_jarg_life] puntos de daño."
+    },
+    {
+      "linea": 6558,
+      "columna": "string",
+      "id": "323260",
+      "original": "Nullifies one enemy's Noble Phantasm.",
+      "traduccion": "Anula un Noble Phantasm del rival."
+    },
+    {
+      "linea": 6559,
+      "columna": "string",
+      "id": "323261",
+      "original": "Forces the enemy to Koi-Koi.",
+      "traduccion": "Obliga al rival a hacer Koi-Koi."
+    },
+    {
+      "linea": 6560,
+      "columna": "string",
+      "id": "323262",
+      "original": "Deal [via_expgnatio_power] extra damage when calling the match on the turn this is used, or deal [via_expgnatio_power] when calling the match on the following round.\t",
+      "traduccion": "Inflige [via_expgnatio_power] puntos de daño extra si declaras el cierre en el turno en que se usa, o [via_expgnatio_power] puntos si declaras el cierre en la ronda siguiente.\t"
+    },
+    {
+      "linea": 6561,
+      "columna": "string",
+      "id": "323263",
+      "original": "Deal [ironion_hetiroy_min] to [ironion_hetiroy_max] damage at the end of the round.",
+      "traduccion": "Inflige de [ironion_hetiroy_min] a [ironion_hetiroy_max] puntos de daño al final de la ronda."
+    },
+    {
+      "linea": 6562,
+      "columna": "string",
+      "id": "323264",
+      "original": "Reduces damage taken from hands by half.",
+      "traduccion": "Reduce a la mitad el daño que recibes de las combinaciones."
+    },
+    {
+      "linea": 6563,
+      "columna": "string",
+      "id": "323265",
+      "original": "The background becomes the Golden Theater, and rose petals scatter.",
+      "traduccion": "El fondo se convierte en el Teatro Dorado y se dispersan pétalos de rosa."
+    },
+    {
+      "linea": 6564,
+      "columna": "string",
+      "id": "323266",
+      "original": "When playing the hand \"Tsukimizake,\" deal [caradborg2_power] extra damage.",
+      "traduccion": "Al jugar la combinación Tsukimizake, inflige [caradborg2_power] puntos de daño extra."
+    },
+    {
+      "linea": 6565,
+      "columna": "string",
+      "id": "323267",
+      "original": "Reduce damage taken by half from hands within the next 2 turns.",
+      "traduccion": "Reduce a la mitad el daño que recibes de las combinaciones durante los próximos 2 turnos."
+    },
+    {
+      "linea": 6566,
+      "columna": "string",
+      "id": "323268",
+      "original": "Deal [excalibur_proto_power] extra damage.",
+      "traduccion": "Inflige [excalibur_proto_power] puntos de daño extra."
+    },
+    {
+      "linea": 6567,
+      "columna": "string",
+      "id": "323269",
+      "original": "Change [gob_min] to [gob_max] Kasu cards into Ko cards.\t(Only when Ko cards of the same month exist in the deck)",
+      "traduccion": "Convierte de [gob_min] a [gob_max] cartas Kasu en cartas Ko.\t(Solo si hay cartas Ko del mismo mes en el mazo)"
+    },
+    {
+      "linea": 6568,
+      "columna": "string",
+      "id": "323270",
+      "original": "Steals a card from the opponent's scoring hand.",
+      "traduccion": "Roba una carta de la combinación válida del rival."
+    },
+    {
+      "linea": 6569,
+      "columna": "string",
+      "id": "323271",
+      "original": "Triples damage from hands.",
+      "traduccion": "Triplica el daño de las combinaciones."
+    },
+    {
+      "linea": 6570,
+      "columna": "string",
+      "id": "323272",
+      "original": "Halves damage for all players from hands.",
+      "traduccion": "Reduce a la mitad el daño de las combinaciones para todos los jugadores."
+    },
+    {
+      "linea": 6571,
+      "columna": "string",
+      "id": "323273",
+      "original": "When used while calling a match, deals the same damage as the hand.",
+      "traduccion": "Si se usa al declarar el cierre, inflige un daño igual al valor de la combinación."
+    },
+    {
+      "linea": 6572,
+      "columna": "string",
+      "id": "323274",
+      "original": "Randomly destroys a random opponent's hand, but also has a [bestshelling_rate]% chance to destroy one of your own hands.",
+      "traduccion": "Destruye una combinación aleatoria de un rival al azar. También hay una probabilidad de [bestshelling_rate]% de que destruya una de tus combinaciones."
+    },
+    {
+      "linea": 6573,
+      "columna": "string",
+      "id": "323275",
+      "original": "Nullifies up to [rowaias_life] damage.",
+      "traduccion": "Anula hasta [rowaias_life] puntos de daño."
+    },
+    {
+      "linea": 6574,
+      "columna": "string",
+      "id": "323276",
+      "original": "Incinerates [gommorrahs_blaze_min] to [gommorrahs_blaze_max] of the opponent's cards.",
+      "traduccion": "Quema de [gommorrahs_blaze_min] a [gommorrahs_blaze_max] cartas del rival."
+    },
+    {
+      "linea": 6575,
+      "columna": "string",
+      "id": "323277",
+      "original": "Absorbs all of the opponent's MP. (Can only be used when your own team has 3 or fewer points)",
+      "traduccion": "Absorbe todos los MP del rival. (Solo se puede usar cuando tu equipo tiene 3 puntos o menos)"
+    },
+    {
+      "linea": 6576,
+      "columna": "string",
+      "id": "323500",
+      "original": "[name]([yaku_name] pts)",
+      "traduccion": "[name]([yaku_name] pts.)"
+    },
+    {
+      "linea": 6577,
+      "columna": "string",
+      "id": "323501",
+      "original": "Collects the November Ko card and any three Ko cards.",
+      "traduccion": "Reúne la carta Ko de noviembre y otras tres cartas Ko cualesquiera."
+    },
+    {
+      "linea": 6578,
+      "columna": "string",
+      "id": "323502",
+      "original": "Collects [yaku_num] [fuda_name] cards.",
+      "traduccion": "Reúne [yaku_num] cartas [fuda_name]."
+    },
+    {
+      "linea": 6579,
+      "columna": "string",
+      "id": "323503",
+      "original": "(Adds 1 point per card)",
+      "traduccion": "(Añade 1 punto por carta)"
+    },
+    {
+      "linea": 6580,
+      "columna": "string",
+      "id": "323504",
+      "original": "Collects all of the following cards",
+      "traduccion": "Reúne todas las cartas siguientes"
+    },
+    {
+      "linea": 6581,
+      "columna": "string",
+      "id": "323505",
+      "original": "Collects [yaku_num] of the following cards",
+      "traduccion": "Reúne [yaku_num] de las cartas siguientes"
+    },
+    {
+      "linea": 6582,
+      "columna": "string",
+      "id": "323506",
+      "original": "(If the November Ko card is obtained instead,",
+      "traduccion": "(Si se consigue la carta Ko de noviembre en su lugar,"
+    },
+    {
+      "linea": 6583,
+      "columna": "string",
+      "id": "323507",
+      "original": "changes into [ameshikou_name] and grants [yaku_ten] points)",
+      "traduccion": "pasa a ser [ameshikou_name] y da [yaku_ten] puntos)"
+    },
+    {
+      "linea": 6584,
+      "columna": "string",
+      "id": "323508",
+      "original": "(Increases by 1 point per other [fuda_name] cards added)",
+      "traduccion": "(Añade 1 punto por cada carta [fuda_name] adicional)"
+    },
+    {
+      "linea": 6602,
+      "columna": "string",
+      "id": "323567",
+      "original": "MP cost",
+      "traduccion": "Costo de MP"
+    },
+    {
+      "linea": 6603,
+      "columna": "string",
+      "id": "323568",
+      "original": "The opponent is ready to call the match. Use a Noble Phantasm?",
+      "traduccion": "El rival está listo para declarar el cierre. ¿Usar un Noble Phantasm?"
+    },
+    {
+      "linea": 6604,
+      "columna": "string",
+      "id": "323569",
+      "original": "MP cost / current MP",
+      "traduccion": "Costo de MP / MP actuales"
+    },
+    {
+      "linea": 6605,
+      "columna": "string",
+      "id": "323570",
+      "original": "Ammo Cost",
+      "traduccion": "Costo de munición"
+    },
+    {
+      "linea": 6606,
+      "columna": "string",
+      "id": "323571",
+      "original": "Use [hougu]?\t  [desc]\t [MP cost: [mp1] / Current MP: [mp2]]",
+      "traduccion": "¿Usar [hougu]?\t  [desc]\t [Costo de MP: [mp1] / MP actuales: [mp2]]"
+    },
+    {
+      "linea": 6607,
+      "columna": "string",
+      "id": "323572",
+      "original": "Use [hougu]?\t  [desc]\t [Ammo cost: [mp1] / Current ammo: [mp2]]",
+      "traduccion": "¿Usar [hougu]?\t  [desc]\t [Costo de munición: [mp1] / Munición actual: [mp2]]"
+    },
+    {
+      "linea": 6608,
+      "columna": "string",
+      "id": "323573",
+      "original": "WP cost",
+      "traduccion": "Costo de WP"
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "46b566ee96ce7870b0cd84f22946c195932f06c42ef3417091c354706752b011",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6shr98doje71in3s6j5u8enp4m.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "15393",
+      "original": "\"Oh, Tohsaka?\"",
+      "traduccion": "\"Ah, ¿Tohsaka?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "15394",
+      "original": "I spot Tohsaka at the port that I stopped by during my walk.[lr]",
+      "traduccion": "Durante el paseo, hago una parada en el puerto y allí veo a Tohsaka.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "15395",
+      "original": "Tohsaka at the wharf is a rare combination.",
+      "traduccion": "Qué raro encontrarse a Tohsaka en el muelle."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "15396",
+      "original": "\"Yo, Tohsaka...are you waiting for someone?\"[lr]",
+      "traduccion": "\"Hola, Tohsaka... ¿Estás esperando a alguien?\"[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "15397",
+      "original": "\"...My fortune said, 'Excellent Luck: the person I'm waiting for will come even if they are late.'\"[lr]",
+      "traduccion": "\"...Mi fortuna decía: 'Suerte excelente. La persona a la que espero llegará, aunque se retrase'.\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "15398",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "15399",
+      "original": "\"Oh, no, it's nothing. [cacheimage storage=凛私服05d(中)][wvl][chgfg time=300 storage=凛私服05d(中) textoff=0]Hello, Emiya. So, why did you think I was waiting for someone?\"[lr]",
+      "traduccion": "\"Ah, no, nada. [cacheimage storage=凛私服05d(中)][wvl][chgfg time=300 storage=凛私服05d(中) textoff=0]Hola, Emiya. ¿Por qué pensaste que estaba esperando a alguien?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "15400",
+      "original": "Tohsaka murmured something like fortune-telling just now.[chgfg time=300 storage=凛私服06b(中) textoff=0]",
+      "traduccion": "Tohsaka acaba de murmurar algo que sonaba a predicción.[chgfg time=300 storage=凛私服06b(中) textoff=0]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "15401",
+      "original": "\"Well, you're at the port, right? I thought you might be waiting for either some luggage or a visitor.\"[lr]",
+      "traduccion": "\"Bueno, estamos en el puerto, ¿verdad? Pensé que tal vez esperabas un equipaje o una visita.\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "15402",
+      "original": "\"This is a regional port. There aren't any eccentric visitors who would come directly.\"[lr]",
+      "traduccion": "\"Este es un puerto regional. No hay visitantes tan excéntricos como para venir directamente hasta aquí.\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "15403",
+      "original": "Yeah... But.",
+      "traduccion": "Sí... Pero..."
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "15404",
+      "original": "\"Kiritsugu departed abroad from here.\"[lr]",
+      "traduccion": "\"Kiritsugu salía del país desde aquí.\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "15405",
+      "original": "\"...No way, what kind of person was your dad... [cacheimage storage=凛私服08a(中)][wvl][chgfg storage=凛私服08a(中) time=300 textoff=0]Oh, I see.\"",
+      "traduccion": "\"...No puede ser. ¿Qué clase de persona era tu padre...? [cacheimage storage=凛私服08a(中)][wvl][chgfg storage=凛私服08a(中) time=300 textoff=0]Ah, ya entiendo.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "15406",
+      "original": "\"Your dad was... [cacheimage storage=凛私服06f(中)][wvl][chgfg storage=凛私服06f(中) time=300 textoff=0]Yeah, by going through the international airport, it's like asking to be found, so you would normally be smuggling yourself.\"[lr]",
+      "traduccion": "\"Tu padre era... [cacheimage storage=凛私服06f(中)][wvl][chgfg storage=凛私服06f(中) time=300 textoff=0]Sí, pasar por un aeropuerto internacional sería como pedir que te descubrieran. Lo normal sería salir de contrabando.\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "15407",
+      "original": "\"...That's some dangerous talk all of a sudden. I thought it was my old man's preference to use a boat.\"",
+      "traduccion": "\"...De pronto esto suena bastante peligroso. Yo pensaba que mi viejo iba en barco porque le gustaba.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "15408",
+      "original": "\"No, mages don't waste anything in their actions. Even if it looks meaningless, there is some meaning... [cacheimage storage=凛私服06b(中)][wvl][chgfg storage=凛私服06b(中) time=300 textoff=0]Yeah, if you think of it that way, this port could be used too.\"[lr]",
+      "traduccion": "\"No, los magos no hacen nada en vano. Aunque parezca que algo no tiene sentido, siempre tiene un fin... [cacheimage storage=凛私服06b(中)][wvl][chgfg storage=凛私服06b(中) time=300 textoff=0]Sí, visto así, este puerto también podría servir.\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "15409",
+      "original": "Tohsaka nods with great interest.[lr]",
+      "traduccion": "Tohsaka asiente con mucho interés.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "15410",
+      "original": "Am I going to end up having to watch over another departure from here?",
+      "traduccion": "¿Será que voy a tener que despedir a alguien más en este puerto?"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "15411",
+      "original": "\"Yeah... Airplane fares are expensive and a hassle.\"[lr]",
+      "traduccion": "\"Sí... Los boletos de avión son caros y dan mucho trabajo.\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "15412",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "\"...¿Eh?\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "15413",
+      "original": "\"I said, airfare, do you get it?[lr]",
+      "traduccion": "\"Dije que volar es caro. ¿Me entiendes?[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "15414",
+      "original": "A roundtrip to London is a lot, so even if you reserve it beforehand and get the cheapest plane ticket, it's still a lot. [cacheimage storage=凛私服05d(中)][wvl][chgfg time=300 storage=凛私服05d(中) textoff=0]If I'm able to, it makes me want to blend in with an off-season package tour and run away in the middle of it.\"",
+      "traduccion": "Un viaje de ida y vuelta a Londres cuesta mucho. Aunque reserves con anticipación y consigas el boleto más barato, sigue siendo mucho dinero. [cacheimage storage=凛私服05d(中)][wvl][chgfg time=300 storage=凛私服05d(中) textoff=0]Dan ganas de colarse en una excursión de temporada baja y escaparse a mitad del recorrido.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "15415",
+      "original": "When I hear Tohsaka's dangerous transportation plan, I'm at a loss for how I should interject.[lr]",
+      "traduccion": "Al oír el peligroso plan de viaje de Tohsaka, no sé ni qué decirle.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "15416",
+      "original": "I get the vibe that she might actually do it, and the fact that she might not be picky about how she could get even a one yen discount scares me.",
+      "traduccion": "Me da la impresión de que de verdad podría hacerlo. Y me asusta hasta dónde podría llegar con tal de ahorrarse un yen."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "15417",
+      "original": "\"It's not good to do things that cause people trouble like that.\"[lr]",
+      "traduccion": "\"No está bien hacer algo que cause problemas a los demás.\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "15418",
+      "original": "I bet the tour guide woman would cry.[lr]",
+      "traduccion": "Seguro que la guía acabaría llorando.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "15419",
+      "original": "\"I know. When I go over there, I get mileage, but it makes me wonder just how much I would have to get to ride for free...[cacheimage storage=凛私服07a腕b(中),凛私服07a腕a(中)][wvl][chgfg time=200 storage=凛私服07a腕b(中) textoff=0][chgfg time=300 storage=凛私服07a腕a(中) textoff=0]so!\"[lr]",
+      "traduccion": "\"Lo sé. Si viajo, acumulo millas, pero ¿cuántas necesitaría para volar gratis...?[cacheimage storage=凛私服07a腕b(中),凛私服07a腕a(中)][wvl][chgfg time=200 storage=凛私服07a腕b(中) textoff=0][chgfg time=300 storage=凛私服07a腕a(中) textoff=0]¡Así que...!\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "15420",
+      "original": "As if to say it's a good idea, a troubled Tohsaka says,",
+      "traduccion": "Como si se le hubiera ocurrido una buena idea, Tohsaka dice, todavía preocupada:"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "15421",
+      "original": "\"I was thinking it would be cheaper if I could go by boat from here.\"[lr]",
+      "traduccion": "\"Pensaba que sería más barato salir de aquí en barco.\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "15422",
+      "original": "\"...Tohsaka. I think a passenger boat would be way more expensive than going by plane.\"[lr]",
+      "traduccion": "\"...Tohsaka. Creo que un barco de pasajeros saldría mucho más caro que un avión.\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "15423",
+      "original": "Because the number of days is fundamentally different.[lr]",
+      "traduccion": "Para empezar, tardaría muchos más días.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "15424",
+      "original": "On top of that, a journey on a passenger boat is a luxury in this day and age.",
+      "traduccion": "Y, hoy en día, viajar en un barco de pasajeros es todo un lujo."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "15425",
+      "original": "\"Oh... That's right...\"[lr]",
+      "traduccion": "\"Ah... Es verdad...\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "15426",
+      "original": "\"Besides, my old man would board fishing boats or cargo ships.\"[lr]",
+      "traduccion": "\"Además, mi viejo se subía a barcos pesqueros o cargueros.\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "15427",
+      "original": "\"...[wait canskip=0 time=400][chgfg time=300 storage=凛私服10c(中) textoff=0][say storage=cty0308_rin_0110 name=凛]That's a good idea, [cacheimage storage=凛私服08a(中)][wvl][chgfg storage=凛私服08a(中) time=300 textoff=0]it would be killing two birds with one stone if I make you work on a fishing boat and send you to London...\"[lr]",
+      "traduccion": "\"...[wait canskip=0 time=400][chgfg time=300 storage=凛私服10c(中) textoff=0][say storage=cty0308_rin_0110 name=凛]Es una buena idea. [cacheimage storage=凛私服08a(中)][wvl][chgfg storage=凛私服08a(中) time=300 textoff=0]Si te pongo a trabajar en un pesquero y te mando a Londres, mato dos pájaros de un tiro...\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "15428",
+      "original": "\"Hold on. That's not possible.\"[lr]",
+      "traduccion": "\"Un momento. Eso no es posible.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "15429",
+      "original": "Can she stop casually talking about things like sending me off to work long hours on a fishing boat?[lr]",
+      "traduccion": "¿Podría dejar de hablar con tanta naturalidad de mandarme a trabajar largas jornadas en un pesquero?[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "15430",
+      "original": "Also, can she stop being so serious about it?",
+      "traduccion": "Y, de paso, ¿podría dejar de tomárselo tan en serio?"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "15431",
+      "original": "\"No way! I thought it was a good idea!\"[lr]",
+      "traduccion": "\"¡No puede ser! ¡A mí me había parecido una buena idea!\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "15432",
+      "original": "\"...I'm the one that should be surprised.[lr]",
+      "traduccion": "\"...El sorprendido debería ser yo.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "15433",
+      "original": "First of all, wouldn't it take like half a year to get there if I do that?\"",
+      "traduccion": "Para empezar, ¿no tardaría como medio año en llegar?\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "15434",
+      "original": "\"...I overlooked that. All that's left is a cargo ship or riding as a stowaway...\"[lr]",
+      "traduccion": "\"...Eso se me pasó. Solo queda un carguero, o viajar de polizón...\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "15435",
+      "original": "\"Please get away from the idea of being a stowaway. If I'm going with you, I want to go normally. I can at least work and save up for my own flight.\"",
+      "traduccion": "\"Olvídate de lo de viajar de polizón, por favor. Si voy contigo, quiero viajar como todo el mundo. Al menos puedo trabajar y ahorrar para pagarme el vuelo.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "15436",
+      "original": "\"...[lr]",
+      "traduccion": "\"...[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "15437",
+      "original": "I take what I said back, I'll cover the travel cost.[lr]",
+      "traduccion": "Retiro lo que dije. Yo pagaré el viaje.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "15438",
+      "original": "I'm the one taking you anyway. It would be pathetic if I don't do that much to take care of you as your mentor.\"",
+      "traduccion": "Después de todo, soy yo quien te lleva. Qué vergüenza de mentora sería si no pudiera hacer ni eso por ti.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "15439",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "15440",
+      "original": "She rephrases it, as if she's regretful about something.[lr]",
+      "traduccion": "Rectifica como si se arrepintiera de algo.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "15441",
+      "original": "...Mrgh. It seems like that struck a chord with Tohsaka.",
+      "traduccion": "...Mmm. Parece que toqué un punto sensible."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "15442",
+      "original": "\"...I was being thoughtless.[lr]",
+      "traduccion": "\"...Hablé sin pensar.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "15443",
+      "original": "I should leave that kind of urgent mode of transportation as a trump card for when I get sloppy and end up being interrogated.\"[lr]",
+      "traduccion": "Debería reservar una salida de emergencia así para cuando me descuide y terminen interrogándome.\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "15444",
+      "original": "\"Please do that. Rather than a fishing boat or a cargo ship, I want to have a normal and luxurious trip if possible.\"[lr]",
+      "traduccion": "\"Haz eso, por favor. Si se puede, prefiero un viaje normal y cómodo, sin pesqueros ni cargueros.\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "15445",
+      "original": "...Even while saying that, I bet we'd be cramped in economy class if we were to go to London together.[lr]",
+      "traduccion": "...Aunque diga eso, si fuéramos juntos a Londres, seguro que acabaríamos apretujados en clase económica.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "15446",
+      "original": "Business class would be a distant dream, let alone first class.",
+      "traduccion": "La clase ejecutiva sería un sueño lejano. De primera clase ni hablar."
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "15447",
+      "original": "\"...Yeah, if we're able to become successful and live comfortably.\"[lr]",
+      "traduccion": "\"...Sí, si nos va bien y podemos vivir con comodidad.\"[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "15448",
+      "original": "Tohsaka makes a grand gesture and then suddenly...[lr]",
+      "traduccion": "Tohsaka hace un gesto grandilocuente y de pronto...[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "15449",
+      "original": "\"Going on a leisurely cruise together also wouldn't be bad.\"[lr]",
+      "traduccion": "\"Tampoco estaría mal hacer juntos un crucero tranquilo.\"[lr]"
+    }
+  ]
+}

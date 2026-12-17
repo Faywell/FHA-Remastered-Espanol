@@ -1,0 +1,504 @@
+{
+  "sha256_origen": "b0c433ece913530eb0dc7c60dbb9ce96cb63d57c1711843b3a11b3e54301f6d6",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6p8vogp2hpbq8qhs1p122jq51e.epk",
+  "entradas": [
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "39552",
+      "original": "\"Yes. I don't know much about swimsuits, so I left it up to Taiga and Sakura. We made it so that I would choose which I liked better out of the ones they picked.[lr]",
+      "traduccion": "\"Sí. Como no sé mucho de trajes de baño, se lo dejé a Taiga y a Sakura. Quedamos en que yo elegiría el que más me gustara de los que me mostraran.[lr]"
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "39553",
+      "original": "It's just...\"[lr]",
+      "traduccion": "Es solo que...\".[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "39554",
+      "original": "She hesitates.",
+      "traduccion": "Duda."
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "39555",
+      "original": "\"Huh? Did something happen?\"[lr]",
+      "traduccion": "\"¿Eh? ¿Pasó algo?\"[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "39556",
+      "original": "\"No. At first, I chose one that was a full one-piece swimsuit, but um... I thought that you would be more happy with the one I'm wearing now...\"",
+      "traduccion": "\"No. Al principio elegí un traje de una pieza, pero, eh... Pensé que el que llevo ahora te haría más ilusión...\"."
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "39557",
+      "original": "Saber looks up at me worriedly.[lr]",
+      "traduccion": "Saber alza la vista, preocupada.[lr]"
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "39558",
+      "original": "I can't freeze like an idiot with her making a face like that.",
+      "traduccion": "No puedo quedarme como un idiota si ella me mira con esa cara."
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "39559",
+      "original": "\"...Yeah, I'm really happy.\"[lr]",
+      "traduccion": "\"...Sí, me hace mucha ilusión\".[lr]"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "39560",
+      "original": "\"...So am I. When you smile, it makes me so happy that I want to jump up and down.\"[lr]",
+      "traduccion": "\"...A mí también. Cuando sonríes, me alegro tanto que me dan ganas de saltar\".[lr]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "39561",
+      "original": "If it's about being happy, she can't beat me![lr]",
+      "traduccion": "¡Si se trata de alegrarse, no me gana![lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "39562",
+      "original": "I want to reply that I want to start running, but I swallow my words since I feel like it would be an unproductive argument.",
+      "traduccion": "Quiero contestar que a mí me dan ganas de salir corriendo, pero me callo porque no creo que sea una discusión productiva."
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "39563",
+      "original": "\"...All right. Where do you want to go then, Saber?\"[lr]",
+      "traduccion": "\"...Bien. Entonces, ¿adónde quieres ir, Saber?\"[lr]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "39564",
+      "original": "\"I can't make a decision even if you ask me to. Please decide, Shirou.\"[lr]",
+      "traduccion": "\"No sabría decidir aunque me preguntes. Elige tú, Shirou\".[lr]"
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "39565",
+      "original": "\"I see. Then...\"",
+      "traduccion": "\"Ya veo. Entonces...\"."
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "39566",
+      "original": "It's probably safest to not go on a slide or any scary rides first.[lr]",
+      "traduccion": "Para empezar, probablemente sea mejor evitar el tobogán o cualquier atracción que dé miedo.[lr]"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "39567",
+      "original": "There are ones that whirl or produce waves, but we should try a regular pool to start with.",
+      "traduccion": "Hay piscinas con remolinos o con olas, pero lo mejor sería probar una normal primero."
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "39568",
+      "original": "\"U-um, Shirou.\"[lr]",
+      "traduccion": "\"E-eh, Shirou\".[lr]"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "39569",
+      "original": "\"Hm? Did you find somewhere you want to go?\"[lr]",
+      "traduccion": "\"¿Mmm? ¿Encontraste un sitio al que quieras ir?\"[lr]"
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "39570",
+      "original": "\"No, that is not it...\"[lr]",
+      "traduccion": "\"No, no es eso...\".[lr]"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "39571",
+      "original": "Huh? Saber seems to be uncomfortable.[lr]",
+      "traduccion": "¿Eh? Saber parece incómoda.[lr]"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "39572",
+      "original": "Though it isn't obvious, I see quite a lot of people looking in our direction when I look around.",
+      "traduccion": "Aunque no es evidente, cuando miro alrededor me doy cuenta de que bastante gente nos está mirando."
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "39573",
+      "original": "\"Sorry, you don't like standing out, right? Why don't we move somewhere else for now?\"[lr]",
+      "traduccion": "\"Perdón. No te gusta llamar la atención, ¿verdad? ¿Por qué no nos movemos de aquí por ahora?\"[lr]"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "39574",
+      "original": "\"No, I was trying not to let myself get bothered by others looking, but... Yes, let's change the subject.[lr]",
+      "traduccion": "\"No, intentaba que no me molestara que me miraran, pero... Sí, cambiemos de tema.[lr]"
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "39575",
+      "original": "This is sudden, but can you swim, Shirou?\"[lr]",
+      "traduccion": "Sé que es repentino, pero ¿sabes nadar, Shirou?\"[lr]"
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "39576",
+      "original": "\"Yeah. Well, to an average extent.\"",
+      "traduccion": "\"Sí. Bueno, lo normal\"."
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "39577",
+      "original": "\"Mrgh... T-that is quite dependable.\"[lr]",
+      "traduccion": "\"Mmm... E-eso me da bastante confianza\".[lr]"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "39578",
+      "original": "\"Oh. Saber, can you not swim?\"[lr]",
+      "traduccion": "\"Ah. Saber, ¿no sabes nadar?\"[lr]"
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "39579",
+      "original": "\"Yes, I am embarrassed to admit it, but probably not.\"[lr]",
+      "traduccion": "\"Así es. Me da vergüenza admitirlo, pero probablemente no\".[lr]"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "39580",
+      "original": "\"...Probably? Is your memory vague like Archer's?\"",
+      "traduccion": "\"...¿Probablemente? ¿Tienes recuerdos confusos, como Archer?\""
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "39581",
+      "original": "\"That is not it.[lr]",
+      "traduccion": "\"No es eso.[lr]"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "39582",
+      "original": "...To be honest, Shirou, I've never been swimming.[lr]",
+      "traduccion": "...La verdad, Shirou, nunca he nadado.[lr]"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "39583",
+      "original": "I have the protection of the Lady of the Lake, so I can walk on water without sinking. I always ran atop water instead of swimming on the battlefield.\"[lr]",
+      "traduccion": "Tengo la protección de la Dama del Lago, así que puedo caminar sobre el agua sin hundirme. En el campo de batalla siempre corría sobre el agua en vez de nadar\".[lr]"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "39584",
+      "original": "\"Wha...\"[lr]",
+      "traduccion": "\"Qué...\".[lr]"
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "39585",
+      "original": "A shocking new truth.[lr]",
+      "traduccion": "Una revelación asombrosa.[lr]"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "39586",
+      "original": "Saber is like a ninja; she can walk on water...!",
+      "traduccion": "¡Saber es como una ninja! ¡Puede caminar sobre el agua...!"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "39587",
+      "original": "\"E-even now?\"[lr]",
+      "traduccion": "\"¿I-incluso ahora?\"[lr]"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "39588",
+      "original": "\"Yes. I can walk on water even if I don't try.\"[lr]",
+      "traduccion": "\"Sí. Puedo caminar sobre el agua sin siquiera proponérmelo\".[lr]"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "39589",
+      "original": "...Wow. The King Arthur myth is as deep as it is wide.[lr]",
+      "traduccion": "...Vaya. El mito del rey Arthur es tan profundo como extenso.[lr]"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "39590",
+      "original": "I wonder if it'd be possible for her to fly or use a stream of lava as a shower... Anyway, putting those delusions aside...",
+      "traduccion": "¿Podrá volar o ducharse bajo un chorro de lava...? En fin, delirios aparte..."
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "39591",
+      "original": "\"Protection from a fairy, huh? But that doesn't mean you can't go in water, right?\"[lr]",
+      "traduccion": "\"La protección de un hada, ¿eh? Pero eso no significa que no puedas meterte al agua, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "39592",
+      "original": "\"Yes. I would not be able to take a bath if that were the case.\"[lr]",
+      "traduccion": "\"Así es. Si fuera el caso, no podría bañarme\".[lr]"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "39593",
+      "original": "Come to think of it, she's right.[lr]",
+      "traduccion": "Ahora que lo pienso, tiene razón.[lr]"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "39594",
+      "original": "Saber was really taking a bath elegantly like a goddess that one time...",
+      "traduccion": "Aquella vez, Saber se bañaba con la elegancia de una diosa..."
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "39595",
+      "original": "...Oh no.[lr]",
+      "traduccion": "...Ay, no.[lr]"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "39596",
+      "original": "I remember that quite vividly.",
+      "traduccion": "Lo recuerdo con demasiada claridad."
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "39597",
+      "original": "\"Shirou?\"[lr]",
+      "traduccion": "\"¿Shirou?\"[lr]"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "39598",
+      "original": "\"Well...\"[lr]",
+      "traduccion": "\"Bueno...\".[lr]"
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "39599",
+      "original": "I need to stay as calm as possible. I need to try not to remember it and focus only on the conversation.[lr]",
+      "traduccion": "Tengo que mantener la calma. Procurar no acordarme y concentrarme solo en la conversación.[lr]"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "39600",
+      "original": "\"So that means you've never swum in a river or lake then.\"",
+      "traduccion": "\"Entonces nunca has nadado en un río ni en un lago\"."
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "39601",
+      "original": "\"I've submerged myself before, but I don't have any experience actually swimming.[lr]",
+      "traduccion": "\"He llegado a sumergirme, pero nunca he nadado propiamente.[lr]"
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "39602",
+      "original": "Besides, I have never taken my clothes off in front of people ever since I became King.\"",
+      "traduccion": "Además, desde que me convertí en rey, nunca me he quitado la ropa delante de otras personas\"."
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "39603",
+      "original": "That's why Saber used the word \"probably.\"[lr]",
+      "traduccion": "Por eso Saber dijo «probablemente».[lr]"
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "39604",
+      "original": "She's never swum before, so she doesn't know if she can.",
+      "traduccion": "Nunca ha nadado, así que no sabe si es capaz."
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "39605",
+      "original": "\"I am sorry. I should have mentioned that in the beginning.\"[lr]",
+      "traduccion": "\"Lo siento. Debí mencionarlo desde el principio\".[lr]"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "39606",
+      "original": "\"No, you're not at fault. I'm the one who forced you to come in the first place.\"[lr]",
+      "traduccion": "\"No, no es culpa tuya. Para empezar, fui yo quien insistió en que vinieras\".[lr]"
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "39607",
+      "original": "\"No, [wvl][shock vmax=20 time=300 count=-3]I was not forced to do anything.[lr]",
+      "traduccion": "\"No, [wvl][shock vmax=20 time=300 count=-3]no me obligaste a nada.[lr]"
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "39608",
+      "original": "I was elated that you invited me, so it is my fault for forgetting to communicate that!\"",
+      "traduccion": "¡Me hizo tanta ilusión que me invitaras que olvidé mencionarlo! ¡La culpa es mía!\""
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "39609",
+      "original": "\"Wait, you were elated too?\"[lr]",
+      "traduccion": "\"Espera, ¿a ti también te hizo ilusión?\"[lr]"
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "39610",
+      "original": "\"Huh...? [cacheimage storage=セイバーfd特殊01g(中)][wvl canskip=0 time=700][chgfg textoff=0 time=100 storage=セイバーfd特殊01g(中)][cacheimage storage=セイバーfd特殊05g(中)][wvl canskip=0 time=500][chgfg textoff=0 time=300 storage=セイバーfd特殊05g(中)]Oh, no, that was a figure of speech![lr]",
+      "traduccion": "\"¿Eh...? [cacheimage storage=セイバーfd特殊01g(中)][wvl canskip=0 time=700][chgfg textoff=0 time=100 storage=セイバーfd特殊01g(中)][cacheimage storage=セイバーfd特殊05g(中)][wvl canskip=0 time=500][chgfg textoff=0 time=300 storage=セイバーfd特殊05g(中)]¡Ah, no, era una forma de hablar![lr]"
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "39611",
+      "original": "It was more like I was bracing myself for the unknown in front of me, instead of being excited!\"[lr]",
+      "traduccion": "¡Más bien me estaba preparando para lo desconocido, no es que estuviera entusiasmada!\"[lr]"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "39612",
+      "original": "She totally wants to go in the pool already.",
+      "traduccion": "Se muere de ganas de meterse en la piscina."
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "39613",
+      "original": "\"All right, all right. Then, let's jump into the pool, Saber!\"[lr]",
+      "traduccion": "\"Está bien, está bien. ¡Entonces vamos a lanzarnos al agua, Saber!\"[lr]"
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "39614",
+      "original": "\"...Oh. No, it's good to be in high spirits, but before that, Shirou...\"[lr]",
+      "traduccion": "\"...Ah. No, está bien tener tantas ganas, pero antes de eso, Shirou...\".[lr]"
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "39615",
+      "original": "\"Hm? Should we eat before we swim?\"",
+      "traduccion": "\"¿Mmm? ¿Comemos antes de nadar?\""
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "39616",
+      "original": "\"No, that is not it. [cacheimage storage=セイバーfd特殊01f(中)][wvl canskip=0 time=400][chgfg time=300 textoff=0 storage=セイバーfd特殊01f(中)]If it is all right with you, can you please teach me how to swim?\"[lr]",
+      "traduccion": "\"No, no es eso. [cacheimage storage=セイバーfd特殊01f(中)][wvl canskip=0 time=400][chgfg time=300 textoff=0 storage=セイバーfd特殊01f(中)]Si no te molesta, ¿podrías enseñarme a nadar?\"[lr]"
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "39617",
+      "original": "\"How to swim?\"",
+      "traduccion": "\"¿A nadar?\""
+    },
+    {
+      "linea": 224,
+      "columna": "text",
+      "id": "39618",
+      "original": "\"Yes. I thought that I might as well use this opportunity to learn so that it can help later.\"[lr]",
+      "traduccion": "\"Sí. Pensé en aprovechar esta ocasión para aprender, por si más adelante me sirve\".[lr]"
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "39619",
+      "original": "\"I see... Yeah, you would be able to have more fun that way when you come next time.\"[lr]",
+      "traduccion": "\"Ya veo... Sí. La próxima vez que vengas podrás divertirte más así\".[lr]"
+    },
+    {
+      "linea": 226,
+      "columna": "text",
+      "id": "39620",
+      "original": "\"Then, will you teach me?\"",
+      "traduccion": "\"Entonces, ¿me enseñarás?\""
+    },
+    {
+      "linea": 227,
+      "columna": "text",
+      "id": "39621",
+      "original": "\"Of course. I'm always the one learning how to use a sword from you, so there's no need to hold back on asking me for anything.\"[lr]",
+      "traduccion": "\"Claro. Siempre eres tú quien me enseña a usar la espada, así que puedes pedirme lo que quieras\".[lr]"
+    },
+    {
+      "linea": 228,
+      "columna": "text",
+      "id": "39622",
+      "original": "\"All right. Then I will be depending on you, Shirou.\"[lr]",
+      "traduccion": "\"Muy bien. Entonces cuento contigo, Shirou\".[lr]"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "sha256_origen": "27e72aaf14049205f05a62b8d145ad70aa8782810c59c0099172ff3f7e55ded4",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2lc8tpv03p01g3mnoae7vvee22.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "2310",
+      "original": "\"Hey Tohsaka. I want to ask you something.\"[lr]",
+      "traduccion": "\"Oye, Tohsaka. Quiero preguntarte algo\".[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "2312",
+      "original": "I hear what sounds like a reply, but I can't quite make it out.",
+      "traduccion": "Me parece oír que responde, pero no entiendo lo que dice."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "2313",
+      "original": "\"Sorry, I couldn't hear you.\"[lr]",
+      "traduccion": "\"Perdón, no te oí\".[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "2314",
+      "original": "\"Oh, please! It's unlocked.\"[lr]",
+      "traduccion": "\"¡Ay, por favor! La puerta está abierta\".[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "2315",
+      "original": "She raises her voice, and it sounds angry.",
+      "traduccion": "Levanta la voz y parece enojada."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "2316",
+      "original": "Tohsaka doesn't seem to be in a good mood.[lr]",
+      "traduccion": "Tohsaka no parece estar de buen humor.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "2317",
+      "original": "Is it really okay for me to open this door, then?[lr]",
+      "traduccion": "Entonces, ¿está bien que abra la puerta?[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "2318",
+      "original": "Still, it can't be worse than running away after calling out to her.",
+      "traduccion": "De todas formas, no puede ser peor que salir corriendo después de llamarla."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "2319",
+      "original": "\"[shock vmax=10 time=300 count=-3]Whoa, what the? When did you make such a mess?\"[lr]",
+      "traduccion": "\"[shock vmax=10 time=300 count=-3]Vaya, ¿qué pasó aquí? ¿Cuándo hiciste tanto desastre?\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "2320",
+      "original": "Tohsaka's belongings are strewn all over the floor of her room. [lr]",
+      "traduccion": "Las cosas de Tohsaka están esparcidas por el piso de su cuarto. [lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "2321",
+      "original": "I wouldn't have expected it to get this disorderly in the few days she's been home.",
+      "traduccion": "No esperaba que pudiera desordenarlo tanto en los pocos días que lleva en casa."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "2322",
+      "original": "\"Is that all you came to say to me?\"[lr]",
+      "traduccion": "\"¿Solo viniste a decirme eso?\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "2323",
+      "original": "She glares at me, daring me to say more. She's in a [font italic=true]really[font italic=false] bad mood.[lr]",
+      "traduccion": "Me fulmina con la mirada, como retándome a decir una palabra más. Está de [font italic=true]muy[font italic=false] mal humor.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "2324",
+      "original": "\"No, that's not why I'm here.\"",
+      "traduccion": "\"No, no vine por eso\"."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "2325",
+      "original": "\"Then what do you want? As you can see, I'm really busy cleaning up.\"",
+      "traduccion": "\"Entonces, ¿qué quieres? Como ves, estoy muy ocupada ordenando\"."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "2326",
+      "original": "\"...Cleaning?\"",
+      "traduccion": "\"...¿Ordenando?\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "2327",
+      "original": "\"...And what's that supposed to mean, Emiya?\"[lr]",
+      "traduccion": "\"...¿Y eso qué significa, Emiya?\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "2328",
+      "original": "Crap, I said that aloud.[lr]",
+      "traduccion": "Rayos, lo dije en voz alta.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "2329",
+      "original": "The red devil smirks at me, having shed the skin of Rin Tohsaka the honor student.",
+      "traduccion": "La diablesa roja me sonríe con malicia. Ya se despojó del disfraz de alumna modelo de Rin Tohsaka."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "2330",
+      "original": "\"Um, never mind.[cacheimage storage=凛私服05b(中)][wvl][chgfg time=300 storage=凛私服05b(中) textoff=0] I just had something quick to ask you.\"[lr]",
+      "traduccion": "\"Eh, olvídalo.[cacheimage storage=凛私服05b(中)][wvl][chgfg time=300 storage=凛私服05b(中) textoff=0] Solo venía a preguntarte algo rápido\".[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "2331",
+      "original": "\"Okay. Then can it wait?\"[lr]",
+      "traduccion": "\"Bien. ¿Puede esperar?\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "2332",
+      "original": "\"Yeah. Sorry for interrupting you.\"[lr]",
+      "traduccion": "\"Sí. Perdón por interrumpirte\".[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "2333",
+      "original": "I back away slowly without breaking eye contact, and close the door.",
+      "traduccion": "Retrocedo lentamente sin apartar los ojos de ella y cierro la puerta."
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "2334",
+      "original": "\"Man...\"[lr]",
+      "traduccion": "\"Vaya...\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "2335",
+      "original": "Both making a mess that big in the name of cleaning, and actually cleaning a mess that big takes talent.",
+      "traduccion": "Hace falta talento para armar semejante desastre con la excusa de ordenar, y también para ordenar semejante desastre."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "902319",
+      "original": "\"Whoa, what the? When did you make such a mess?\"[r]",
+      "traduccion": "\"Vaya, ¿qué pasó aquí? ¿Cuándo hiciste tanto desastre?\"[r]"
+    }
+  ]
+}

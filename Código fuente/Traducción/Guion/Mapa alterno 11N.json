@@ -1,0 +1,448 @@
+{
+  "sha256_origen": "6fab44e50dd3cb14965fb9fbaa074392f5bd9310266576ab930767e0e0f24dd3",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4srpcang4drd31p2frat56b4kl.epk",
+  "entradas": [
+    {
+      "linea": 835,
+      "columna": "text",
+      "id": "37224",
+      "original": "\"Yes. I think it's uncommon to make a friend like Ayako.\"",
+      "traduccion": "\"Sí. Creo que es poco común encontrar una amiga como Ayako.\""
+    },
+    {
+      "linea": 836,
+      "columna": "text",
+      "id": "37225",
+      "original": "Her words are just too pure.[lr]",
+      "traduccion": "Sus palabras son demasiado puras.[lr]"
+    },
+    {
+      "linea": 837,
+      "columna": "text",
+      "id": "37226",
+      "original": "Her answer is completely devoid of any undertones, like tasting distilled water.[lr]",
+      "traduccion": "No hay ni rastro de segunda intención en su respuesta. Es como probar agua destilada.[lr]"
+    },
+    {
+      "linea": 838,
+      "columna": "text",
+      "id": "37227",
+      "original": "Her smile is so vibrant, it's almost blinding.[lr]",
+      "traduccion": "Su sonrisa es tan luminosa que casi ciega.[lr]"
+    },
+    {
+      "linea": 839,
+      "columna": "text",
+      "id": "37228",
+      "original": "She just means it as a gesture of goodwill, but I can't feel anything else from it.",
+      "traduccion": "Solo quiere mostrar su buena voluntad. No percibo nada más."
+    },
+    {
+      "linea": 840,
+      "columna": "text",
+      "id": "37229",
+      "original": "\"Hey.\"",
+      "traduccion": "\"Oye.\""
+    },
+    {
+      "linea": 841,
+      "columna": "text",
+      "id": "37230",
+      "original": "Makidera pokes me in the side, whispering.[lr]",
+      "traduccion": "Makidera me da un codazo en el costado y susurra.[lr]"
+    },
+    {
+      "linea": 842,
+      "columna": "text",
+      "id": "37231",
+      "original": "I wonder if she senses what I do.",
+      "traduccion": "Me pregunto si percibe lo mismo que yo."
+    },
+    {
+      "linea": 843,
+      "columna": "text",
+      "id": "37232",
+      "original": "\"...I really don't think she and Mitsuzuri are a thing.\"",
+      "traduccion": "\"...De verdad que no creo que ella y Mitsuzuri tengan algo.\""
+    },
+    {
+      "linea": 844,
+      "columna": "text",
+      "id": "37233",
+      "original": "\"So you think so too... Well, there's still a possibility of unrequited feelings, but it seems unlikely.\"",
+      "traduccion": "\"Así que tú también lo piensas... Bueno, todavía puede haber sentimientos no correspondidos, pero parece poco probable.\""
+    },
+    {
+      "linea": 845,
+      "columna": "text",
+      "id": "37234",
+      "original": "\"Life's running out on your hypothesis, Himuro. I don't think it's even got an hour left.\"",
+      "traduccion": "\"Tu hipótesis se está muriendo, Himuro. No creo que le quede ni una hora.\""
+    },
+    {
+      "linea": 846,
+      "columna": "text",
+      "id": "37235",
+      "original": "There's not much I can say to that.[lr]",
+      "traduccion": "No tengo mucho que decir al respecto.[lr]"
+    },
+    {
+      "linea": 847,
+      "columna": "text",
+      "id": "37236",
+      "original": "Well, now we're at a complete stalemate. At this point, Mitsuzuri-Tohsaka is as valid a theory as any. Only a complete dark horse could solve this now.[lr]",
+      "traduccion": "Pues bien, estamos en un punto muerto. A estas alturas, Mitsuzuri con Tohsaka es una teoría tan válida como cualquier otra. Solo una sorpresa total podría resolver esto.[lr]"
+    },
+    {
+      "linea": 848,
+      "columna": "text",
+      "id": "37237",
+      "original": "[chgfg time=300 storage=氷室制服02a(近) textoff=0]If anything, maybe she isn't with anyone...",
+      "traduccion": "[chgfg time=300 storage=氷室制服02a(近) textoff=0]Es más, quizá no esté con nadie..."
+    },
+    {
+      "linea": 849,
+      "columna": "text",
+      "id": "37238",
+      "original": "\"What are you doing after this, Yukika?\"",
+      "traduccion": "\"¿Qué vas a hacer después de esto, Yukika?\""
+    },
+    {
+      "linea": 850,
+      "columna": "text",
+      "id": "37239",
+      "original": "\"Uh... I'm sorry for making you talk with me when you already have plans...\"",
+      "traduccion": "\"Eh... Perdón por hacerla conversar conmigo cuando usted ya tenía planes...\""
+    },
+    {
+      "linea": 851,
+      "columna": "text",
+      "id": "37240",
+      "original": "\"Please don't be. I enjoyed this. [cacheimage storage=セイバー私服05c(遠)][wvl][chgfg time=300 storage=セイバー私服05c(遠) textoff=0]I know. Perhaps you could let me try your cooking sometime, along with Rin and Shirou.\"",
+      "traduccion": "\"No te disculpes, por favor. Lo disfruté. [cacheimage storage=セイバー私服05c(遠)][wvl][chgfg time=300 storage=セイバー私服05c(遠) textoff=0]Ya sé. Quizá algún día puedas dejarme probar lo que cocinas, junto con Rin y Shirou.\""
+    },
+    {
+      "linea": 852,
+      "columna": "text",
+      "id": "37241",
+      "original": "\"I'll do my best! Please let me know if there's anything you'd like to eat.\"",
+      "traduccion": "\"¡Haré lo mejor que pueda! Por favor, avíseme si hay algo que le gustaría comer.\""
+    },
+    {
+      "linea": 853,
+      "columna": "text",
+      "id": "37242",
+      "original": "Ahh... Yukika's smile is so nice.",
+      "traduccion": "Ah... Qué bonita es la sonrisa de Yukika."
+    },
+    {
+      "linea": 855,
+      "columna": "text",
+      "id": "37244",
+      "original": "What is going on...[lr]",
+      "traduccion": "¿Qué está pasando...?[lr]"
+    },
+    {
+      "linea": 856,
+      "columna": "text",
+      "id": "37245",
+      "original": "By the time I realized, I'd been thrown into a side alley.",
+      "traduccion": "Cuando me doy cuenta, me han arrojado a un callejón lateral."
+    },
+    {
+      "linea": 857,
+      "columna": "text",
+      "id": "37246",
+      "original": "\"Wha!?\"",
+      "traduccion": "\"¡¿Qué?!\""
+    },
+    {
+      "linea": 858,
+      "columna": "text",
+      "id": "37247",
+      "original": "\"Shh, shh, quiet! They're coming!\"",
+      "traduccion": "\"¡Shh, shh, silencio! ¡Ya vienen!\""
+    },
+    {
+      "linea": 859,
+      "columna": "text",
+      "id": "37248",
+      "original": "What on earth is going on?[lr]",
+      "traduccion": "¿Qué demonios está pasando?[lr]"
+    },
+    {
+      "linea": 860,
+      "columna": "text",
+      "id": "37249",
+      "original": "Makidera pushes me down and sticks to the corner of the wall.",
+      "traduccion": "Makidera me empuja hacia abajo y se pega a la esquina del muro."
+    },
+    {
+      "linea": 861,
+      "columna": "text",
+      "id": "37250",
+      "original": "\"Oh, if it isn't Saber. And Miss Saegusa, too.\"",
+      "traduccion": "\"Ah, si es Saber. Y la señorita Saegusa también.\""
+    },
+    {
+      "linea": 862,
+      "columna": "text",
+      "id": "37251",
+      "original": "\"Ah... Hello, Miss Tohsaka.\"",
+      "traduccion": "\"Ah... Hola, señorita Tohsaka.\""
+    },
+    {
+      "linea": 863,
+      "columna": "text",
+      "id": "37252",
+      "original": "\"Welcome back, Rin.\"",
+      "traduccion": "\"Bienvenida, Rin.\""
+    },
+    {
+      "linea": 864,
+      "columna": "text",
+      "id": "37253",
+      "original": "Is Lady Tohsaka here?[lr]",
+      "traduccion": "¿Está aquí Lady Tohsaka?[lr]"
+    },
+    {
+      "linea": 865,
+      "columna": "text",
+      "id": "37254",
+      "original": "I can tell by their voices. Lady Saber's voice is calm, while Yukika sounds surprised.[lr]",
+      "traduccion": "Lo deduzco por sus voces. Lady Saber suena tranquila. Yukika, sorprendida.[lr]"
+    },
+    {
+      "linea": 866,
+      "columna": "text",
+      "id": "37255",
+      "original": "And Makidera is panicking in a suspicious manner.",
+      "traduccion": "Y Makidera está entrando en pánico de un modo sospechoso."
+    },
+    {
+      "linea": 867,
+      "columna": "text",
+      "id": "37256",
+      "original": "\"What an unusual duo. Are you two friends?\"",
+      "traduccion": "\"Qué dúo tan peculiar. ¿Son amigas?\""
+    },
+    {
+      "linea": 868,
+      "columna": "text",
+      "id": "37257",
+      "original": "\"No, we just met earlier. Are you on the way home, Rin?\"",
+      "traduccion": "\"No, nos acabamos de conocer. ¿Vas a casa, Rin?\""
+    },
+    {
+      "linea": 869,
+      "columna": "text",
+      "id": "37258",
+      "original": "\"And you're going out, Saber?\"",
+      "traduccion": "\"¿Y tú vas a salir, Saber?\""
+    },
+    {
+      "linea": 870,
+      "columna": "text",
+      "id": "37259",
+      "original": "Lady Tohsaka's speech sounds rather informal.[lr]",
+      "traduccion": "Lady Tohsaka habla de manera bastante informal.[lr]"
+    },
+    {
+      "linea": 871,
+      "columna": "text",
+      "id": "37260",
+      "original": "So this is how the school's perfect honors student behaves when she is speaking normally.",
+      "traduccion": "Así se comporta la alumna ejemplar de la escuela cuando habla con naturalidad."
+    },
+    {
+      "linea": 872,
+      "columna": "text",
+      "id": "37261",
+      "original": "\"...Maki. Is Lady Tohsaka there?\"",
+      "traduccion": "\"...Maki. ¿Está ahí Lady Tohsaka?\""
+    },
+    {
+      "linea": 874,
+      "columna": "text",
+      "id": "37263",
+      "original": "She doesn't answer.[lr]",
+      "traduccion": "No responde.[lr]"
+    },
+    {
+      "linea": 875,
+      "columna": "text",
+      "id": "37264",
+      "original": "I'll just have to get next to her and watch, too...[lr]",
+      "traduccion": "Tendré que ponerme a su lado y mirar yo también...[lr]"
+    },
+    {
+      "linea": 876,
+      "columna": "text",
+      "id": "37265",
+      "original": "Lady Tohsaka's looking as graceful as always, with Yukika acting embarrassed in front of her.",
+      "traduccion": "Lady Tohsaka se ve tan elegante como siempre, y Yukika se muestra cohibida en su presencia."
+    },
+    {
+      "linea": 877,
+      "columna": "text",
+      "id": "37266",
+      "original": "\"Yes, I'm going with Ayako to Shinto. Yukika is accompanying me, that's all.\"",
+      "traduccion": "\"Sí, voy a Shinto con Ayako. Yukika solo me está acompañando.\""
+    },
+    {
+      "linea": 878,
+      "columna": "text",
+      "id": "37267",
+      "original": "\"...I, um, I don't have any business with Miss Mitsuzuri. I was just having a chat with Saber on the way.\"",
+      "traduccion": "\"...Yo, eh, no tengo nada que hablar con la señorita Mitsuzuri. Solo conversaba con Saber por el camino.\""
+    },
+    {
+      "linea": 879,
+      "columna": "text",
+      "id": "37268",
+      "original": "\"Uh-huh... [cacheimage storage=凛私服03b(遠)][wvl][chgfg time=300 storage=凛私服03b(遠) textoff=0]Hey Saber, can I borrow you for a second?\"",
+      "traduccion": "\"Ajá... [cacheimage storage=凛私服03b(遠)][wvl][chgfg time=300 storage=凛私服03b(遠) textoff=0]Oye, Saber, ¿puedo robarte un segundo?\""
+    },
+    {
+      "linea": 880,
+      "columna": "text",
+      "id": "37269",
+      "original": "A scheming smile crosses [chgfg time=300 storage=凛私服05c(遠) textoff=0]Lady Tohsaka's face.[lr]",
+      "traduccion": "Una sonrisa calculadora cruza el rostro de [chgfg time=300 storage=凛私服05c(遠) textoff=0]Lady Tohsaka.[lr]"
+    },
+    {
+      "linea": 881,
+      "columna": "text",
+      "id": "37270",
+      "original": "And I think she glanced this way...[chgfg time=300 storage=凛私服03a(遠) textoff=0] Did she notice us here? I suppose she might've, by now.",
+      "traduccion": "Y creo que miró hacia aquí...[chgfg time=300 storage=凛私服03a(遠) textoff=0] ¿Habrá notado que estamos aquí? Supongo que ya pudo darse cuenta."
+    },
+    {
+      "linea": 882,
+      "columna": "text",
+      "id": "37271",
+      "original": "\"No, um, I said I'm on the way to Shinto.\"",
+      "traduccion": "\"No, eh, te dije que voy camino a Shinto.\""
+    },
+    {
+      "linea": 883,
+      "columna": "text",
+      "id": "37272",
+      "original": "\"Oh, come on. I'm going that way, too.\"",
+      "traduccion": "\"Anda, vamos. Yo también voy para allá.\""
+    },
+    {
+      "linea": 884,
+      "columna": "text",
+      "id": "37273",
+      "original": "\"Ah, I'll leave now, then. Goodbye, Miss Saber, Miss Tohsaka.\"",
+      "traduccion": "\"Ah, entonces me retiro. Adiós, señorita Saber, señorita Tohsaka.\""
+    },
+    {
+      "linea": 885,
+      "columna": "text",
+      "id": "37274",
+      "original": "Sensing something amiss, Yukika bows and tries to leave.[lr]",
+      "traduccion": "Al notar que algo no va bien, Yukika inclina la cabeza e intenta marcharse.[lr]"
+    },
+    {
+      "linea": 886,
+      "columna": "text",
+      "id": "37275",
+      "original": "Even I'd find it hard to stay in that genial atmosphere with Ladies Tohsaka and Saber.[lr]",
+      "traduccion": "Hasta a mí me costaría quedarme en ese ambiente tan cordial con Lady Tohsaka y Lady Saber.[lr]"
+    },
+    {
+      "linea": 887,
+      "columna": "text",
+      "id": "37276",
+      "original": "But then, Tohsaka chuckles and looks at Yukika.",
+      "traduccion": "Pero entonces Tohsaka se ríe por lo bajo y mira a Yukika."
+    },
+    {
+      "linea": 888,
+      "columna": "text",
+      "id": "37277",
+      "original": "\"Miss Saegusa, would you like to join us?\"",
+      "traduccion": "\"Señorita Saegusa, ¿le gustaría acompañarnos?\""
+    },
+    {
+      "linea": 889,
+      "columna": "text",
+      "id": "37278",
+      "original": "\"Wuh?\"[rf]",
+      "traduccion": "\"¿Eh?\"[rf]"
+    },
+    {
+      "linea": 890,
+      "columna": "text",
+      "id": "37279",
+      "original": "Someone gulps. It's Makidera, not Yukika.[lr]",
+      "traduccion": "Alguien traga saliva. Es Makidera, no Yukika.[lr]"
+    },
+    {
+      "linea": 891,
+      "columna": "text",
+      "id": "37280",
+      "original": "Did Lady Tohsaka just casually invite Yukika along as a friend? I can't get a read on her intentions.[lr]",
+      "traduccion": "¿Lady Tohsaka acaba de invitar a Yukika con toda naturalidad, como a una amiga? No consigo leer sus intenciones.[lr]"
+    },
+    {
+      "linea": 892,
+      "columna": "text",
+      "id": "37281",
+      "original": "I'm also curious why she's being so pushy with Saber.",
+      "traduccion": "También me intriga por qué insiste tanto con Saber."
+    },
+    {
+      "linea": 893,
+      "columna": "text",
+      "id": "37282",
+      "original": "\"[large]Huh? [rf]Um, [large]Y-[rf]you want [font italic=true]me[font italic=false] to join you?\"",
+      "traduccion": "\"[large]¿Eh? [rf]Eh... [large]¿Q-[rf]quiere que [font italic=true]yo[font italic=false] las acompañe?\""
+    },
+    {
+      "linea": 894,
+      "columna": "text",
+      "id": "37283",
+      "original": "\"Sure. You treated me to lunch, so please let me return the favor.\"",
+      "traduccion": "\"Por supuesto. Me convidó al almuerzo, así que permítame devolverle el gesto.\""
+    },
+    {
+      "linea": 895,
+      "columna": "text",
+      "id": "37284",
+      "original": "\"While I'm returning your lunchbox, I was thinking of offering you my lunch next time.\"",
+      "traduccion": "\"Ya que voy a devolverle la lonchera, pensaba ofrecerle mi almuerzo la próxima vez.\""
+    },
+    {
+      "linea": 896,
+      "columna": "text",
+      "id": "37285",
+      "original": "\"Really!?\"",
+      "traduccion": "\"¡¿De verdad?!\""
+    },
+    {
+      "linea": 897,
+      "columna": "text",
+      "id": "37286",
+      "original": "Lady Tohsaka's invitation is truly flawless.[lr]",
+      "traduccion": "La invitación de Lady Tohsaka es impecable.[lr]"
+    },
+    {
+      "linea": 898,
+      "columna": "text",
+      "id": "37287",
+      "original": "Lady Saber looks surprised. She's surely noticed by now that Lady Tohsaka is behaving strangely, going as far as to pressure Yukika into coming along.",
+      "traduccion": "Lady Saber parece sorprendida. Seguro que ya notó que Lady Tohsaka está actuando de forma extraña, hasta el punto de presionar a Yukika para que las acompañe."
+    },
+    {
+      "linea": 899,
+      "columna": "text",
+      "id": "37288",
+      "original": "\"Rin...are you sure? I still have an appointment to keep with Ayako.\"",
+      "traduccion": "\"Rin... ¿Estás segura? Todavía tengo que reunirme con Ayako.\""
+    }
+  ]
+}

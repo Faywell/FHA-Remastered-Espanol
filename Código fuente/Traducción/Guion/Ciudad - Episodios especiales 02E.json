@@ -1,0 +1,483 @@
+{
+  "sha256_origen": "6fbc109f5ffc0556fc797f1180c05de45afaf2cd10c2628f66672a8191d62250",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1d8t58fa10afv0ci87ogfqs1u5.epk",
+  "entradas": [
+    {
+      "linea": 306,
+      "columna": "text",
+      "id": "38121",
+      "original": "...I can't hear well.[lr]",
+      "traduccion": "...No oigo bien.[lr]"
+    },
+    {
+      "linea": 307,
+      "columna": "text",
+      "id": "38122",
+      "original": "A foreign soundscape, cut off from the buzz of the pool.[lr]",
+      "traduccion": "Todo suena extraño, aislado del bullicio de la piscina.[lr]"
+    },
+    {
+      "linea": 308,
+      "columna": "text",
+      "id": "38123",
+      "original": "I can't hear any noisy voices, but I can hear the sounds of fluttering kicks from close by.",
+      "traduccion": "No oigo el ruido de las voces, pero sí el aleteo de unas piernas cerca."
+    },
+    {
+      "linea": 309,
+      "columna": "text",
+      "id": "38124",
+      "original": "There's the sensation of water pressure that envelopes my skin.[lr]",
+      "traduccion": "Siento la presión del agua en toda la piel.[lr]"
+    },
+    {
+      "linea": 310,
+      "columna": "text",
+      "id": "38125",
+      "original": "I wonder how much time has passed.[lr]",
+      "traduccion": "Me pregunto cuánto tiempo habrá pasado.[lr]"
+    },
+    {
+      "linea": 311,
+      "columna": "text",
+      "id": "38126",
+      "original": "I let out air little by little, without taking in any.[lr]",
+      "traduccion": "Suelto el aire poco a poco, sin poder tomar más.[lr]"
+    },
+    {
+      "linea": 312,
+      "columna": "text",
+      "id": "38127",
+      "original": "The moment I let out air, it gets easier and I feel a sense of relief, but the need for oxygen slowly closes in around me with each exhale.",
+      "traduccion": "En cuanto suelto un poco, se hace más fácil y siento alivio, pero con cada exhalación se me va haciendo más difícil aguantar sin oxígeno."
+    },
+    {
+      "linea": 314,
+      "columna": "text",
+      "id": "38129",
+      "original": "...It's starting to seriously get tough.[lr]",
+      "traduccion": "...Esto empieza a ponerse difícil de verdad.[lr]"
+    },
+    {
+      "linea": 315,
+      "columna": "text",
+      "id": "38130",
+      "original": "...I can hold out a bit longer.[lr]",
+      "traduccion": "...Puedo aguantar un poco más.[lr]"
+    },
+    {
+      "linea": 316,
+      "columna": "text",
+      "id": "38131",
+      "original": "...If it's Sakura's area of expertise, then I want to give my all in opposing her. That sheer determination pushes my lungs to their limits[line len=2]",
+      "traduccion": "...Si esto se le da bien a Sakura, quiero darlo todo al competir con ella. La pura determinación lleva mis pulmones al límite[line len=2]"
+    },
+    {
+      "linea": 317,
+      "columna": "text",
+      "id": "38132",
+      "original": "Sakura... Wow, her expression doesn't change at all.[lr]",
+      "traduccion": "Sakura... Vaya, no le cambia la expresión para nada.[lr]"
+    },
+    {
+      "linea": 318,
+      "columna": "text",
+      "id": "38133",
+      "original": "Even when underwater, she's the same as when she's on land. [se storage=se553.wav volume=70]I make eye contact with her, but I don't have the composure to make her laugh.[lr]",
+      "traduccion": "Bajo el agua es la misma que en tierra firme. [se storage=se553.wav volume=70]Nuestras miradas se cruzan, pero me falta la calma para hacerla reír.[lr]"
+    },
+    {
+      "linea": 319,
+      "columna": "text",
+      "id": "38134",
+      "original": "On the other hand, Sakura is looking over here mischievously.",
+      "traduccion": "Sakura, en cambio, me mira con picardía."
+    },
+    {
+      "linea": 321,
+      "columna": "text",
+      "id": "38136",
+      "original": "...It's starting to get real tough at last.[lr]",
+      "traduccion": "...Ahora sí empieza a ponerse muy difícil.[lr]"
+    },
+    {
+      "linea": 322,
+      "columna": "text",
+      "id": "38137",
+      "original": "...I regret the air that I let out and want to take back the oxygen bubbles that are floating away.[lr]",
+      "traduccion": "...Me arrepiento de haber soltado aire y quiero recuperar las burbujas de oxígeno que se alejan flotando.[lr]"
+    },
+    {
+      "linea": 323,
+      "columna": "text",
+      "id": "38138",
+      "original": "...I don't have enough air. I'm tempted to breathe in water.[lr]",
+      "traduccion": "...No tengo aire suficiente. Me entran ganas de respirar agua.[lr]"
+    },
+    {
+      "linea": 324,
+      "columna": "text",
+      "id": "38139",
+      "original": "...Sakura is looking over here in delight.",
+      "traduccion": "...Sakura me mira encantada."
+    },
+    {
+      "linea": 325,
+      "columna": "text",
+      "id": "38140",
+      "original": "...I can't go up first.[lr]",
+      "traduccion": "...No puedo ser el primero en salir.[lr]"
+    },
+    {
+      "linea": 326,
+      "columna": "text",
+      "id": "38141",
+      "original": "...If Sakura is pleased over such a simple game like this, then I need to stay with her a few seconds longer.[lr]",
+      "traduccion": "...Si Sakura se divierte tanto con un juego tan sencillo, tengo que acompañarla unos segundos más.[lr]"
+    },
+    {
+      "linea": 328,
+      "columna": "text",
+      "id": "38143",
+      "original": "...Damn it, I can't take it anymore... I'm going to suffocate.[lr]",
+      "traduccion": "...Maldición, no aguanto más... Me voy a asfixiar.[lr]"
+    },
+    {
+      "linea": 329,
+      "columna": "text",
+      "id": "38144",
+      "original": "...But just a bit more; I have to keep Sakura company for at least ten more seconds[line len=2]",
+      "traduccion": "...Pero un poco más. Tengo que acompañar a Sakura al menos diez segundos más[line len=2]"
+    },
+    {
+      "linea": 330,
+      "columna": "text",
+      "id": "38145",
+      "original": "\"...Senpai.\"[lr]",
+      "traduccion": "\"...Senpai\".[lr]"
+    },
+    {
+      "linea": 331,
+      "columna": "text",
+      "id": "38146",
+      "original": "A sound underwater [se storage=se554.wav]that I shouldn't be able to hear. [sestop storage=se554.wav time=500 nowait=true][lr]",
+      "traduccion": "Un sonido bajo el agua [se storage=se554.wav]que no debería poder oír. [sestop storage=se554.wav time=500 nowait=true][lr]"
+    },
+    {
+      "linea": 332,
+      "columna": "text",
+      "id": "38147",
+      "original": "Sakura moves to swim closer to me.[lr]",
+      "traduccion": "Sakura se acerca nadando.[lr]"
+    },
+    {
+      "linea": 333,
+      "columna": "text",
+      "id": "38148",
+      "original": "She should be bad at swimming, but her movements are as smooth as a mermaid's.[wm canskip=0]",
+      "traduccion": "Se supone que no es buena nadadora, pero se mueve con la gracia de una sirena.[wm canskip=0]"
+    },
+    {
+      "linea": 334,
+      "columna": "text",
+      "id": "38149",
+      "original": "A warm hand touches my cheek.[lr]",
+      "traduccion": "Una mano cálida me toca la mejilla.[lr]"
+    },
+    {
+      "linea": 335,
+      "columna": "text",
+      "id": "38150",
+      "original": "Lips cover mine.[lr]",
+      "traduccion": "Sus labios cubren los míos.[lr]"
+    },
+    {
+      "linea": 336,
+      "columna": "text",
+      "id": "38151",
+      "original": "Air passes into my lungs despite this world of water.",
+      "traduccion": "El aire me llega a los pulmones en medio de este mundo de agua."
+    },
+    {
+      "linea": 338,
+      "columna": "text",
+      "id": "38153",
+      "original": "It was warm. A gift that I wanted to savor.[lr]",
+      "traduccion": "Era cálido. Un regalo que quería saborear.[lr]"
+    },
+    {
+      "linea": 339,
+      "columna": "text",
+      "id": "38154",
+      "original": "My lungs devour the air provided to me, the relief of breathing in more oxygen is even more vivid and intense than the softness of her lips.",
+      "traduccion": "Mis pulmones devoran el aire que me ha dado. El alivio de respirar más oxígeno es todavía más intenso y claro que la suavidad de sus labios."
+    },
+    {
+      "linea": 340,
+      "columna": "text",
+      "id": "38155",
+      "original": "Sakura smiles underwater.[lr]",
+      "traduccion": "Sakura sonríe bajo el agua.[lr]"
+    },
+    {
+      "linea": 341,
+      "columna": "text",
+      "id": "38156",
+      "original": "She surfaces before I do...",
+      "traduccion": "Sale a la superficie antes que yo..."
+    },
+    {
+      "linea": 343,
+      "columna": "text",
+      "id": "38158",
+      "original": "I can't process what just happened.[lr]",
+      "traduccion": "No consigo procesar lo que acaba de pasar.[lr]"
+    },
+    {
+      "linea": 344,
+      "columna": "text",
+      "id": "38159",
+      "original": "Sakura's surprising act.[lr]",
+      "traduccion": "El gesto inesperado de Sakura.[lr]"
+    },
+    {
+      "linea": 345,
+      "columna": "text",
+      "id": "38160",
+      "original": "Sakura's intention to help me even though it's a match.[lr]",
+      "traduccion": "Que quisiera ayudarme, aunque estábamos compitiendo.[lr]"
+    },
+    {
+      "linea": 346,
+      "columna": "text",
+      "id": "38161",
+      "original": "Sakura's soft lips, and the breath that filled my lungs like fire.",
+      "traduccion": "Sus labios suaves y el aliento que me llenó los pulmones como fuego."
+    },
+    {
+      "linea": 348,
+      "columna": "text",
+      "id": "38163",
+      "original": "I felt like I was being called.[lr]",
+      "traduccion": "Me pareció que me llamaban.[lr]"
+    },
+    {
+      "linea": 349,
+      "columna": "text",
+      "id": "38164",
+      "original": "That's right, Sakura is above the water. There's no need to stay longer.[lr]",
+      "traduccion": "Es cierto, Sakura ya está fuera del agua. No tengo por qué quedarme más.[lr]"
+    },
+    {
+      "linea": 350,
+      "columna": "text",
+      "id": "38165",
+      "original": "I kick to return to the surface of the water, my mind still fuzzy.",
+      "traduccion": "Doy una patada y vuelvo a la superficie. Todavía tengo la cabeza confusa."
+    },
+    {
+      "linea": 351,
+      "columna": "text",
+      "id": "38166",
+      "original": "\"Ah... I lost, Senpai.\"[lr]",
+      "traduccion": "\"Ah... Perdí, Senpai\".[lr]"
+    },
+    {
+      "linea": 353,
+      "columna": "text",
+      "id": "38168",
+      "original": "I take a deep breath and savor the fresh air.[lr]",
+      "traduccion": "Respiro hondo y saboreo el aire fresco.[lr]"
+    },
+    {
+      "linea": 354,
+      "columna": "text",
+      "id": "38169",
+      "original": "Sakura already has her breathing under control.",
+      "traduccion": "Sakura ya ha recuperado el aliento."
+    },
+    {
+      "linea": 355,
+      "columna": "text",
+      "id": "38170",
+      "original": "\"...Fuu... Fuu, fuu...[lr]",
+      "traduccion": "\"...Uf... Uf, uf...[lr]"
+    },
+    {
+      "linea": 356,
+      "columna": "text",
+      "id": "38171",
+      "original": "No, I'm the one who lost.\"[lr]",
+      "traduccion": "No, yo fui el que perdió\".[lr]"
+    },
+    {
+      "linea": 357,
+      "columna": "text",
+      "id": "38172",
+      "original": "\"But the rule was whoever surfaced first lost.\"[lr]",
+      "traduccion": "\"Pero la regla era que perdía quien saliera primero\".[lr]"
+    },
+    {
+      "linea": 358,
+      "columna": "text",
+      "id": "38173",
+      "original": "\"Haah... It's unfair, I lasted longer than I should have. Sakura, you gave me air... But, uh, why did you do that?\"[lr]",
+      "traduccion": "\"Aah... No es justo. Aguanté más de lo que debía. Sakura, me diste aire... Pero, eh, ¿por qué lo hiciste?\"[lr]"
+    },
+    {
+      "linea": 360,
+      "columna": "text",
+      "id": "38175",
+      "original": "It was a question that I'm not supposed to ask.[lr]",
+      "traduccion": "Era una pregunta que no debía hacer.[lr]"
+    },
+    {
+      "linea": 361,
+      "columna": "text",
+      "id": "38176",
+      "original": "A question so tough that, if I were forced to figure out the answer myself, I'd have to dive back down and contemplate it at the bottom of the pool for a while.",
+      "traduccion": "Tan difícil que, si tuviera que encontrar la respuesta por mi cuenta, tendría que sumergirme otra vez y pensar un rato en el fondo de la piscina."
+    },
+    {
+      "linea": 362,
+      "columna": "text",
+      "id": "38177",
+      "original": "\"...Um, Senpai... Are you mad?\"[lr]",
+      "traduccion": "\"...Eh, Senpai... ¿Estás enojado?\"[lr]"
+    },
+    {
+      "linea": 363,
+      "columna": "text",
+      "id": "38178",
+      "original": "\"I'm not mad. To be honest, it helped and it made me happy.[lr]",
+      "traduccion": "\"No estoy enojado. La verdad es que me ayudó y me hizo feliz.[lr]"
+    },
+    {
+      "linea": 364,
+      "columna": "text",
+      "id": "38179",
+      "original": "But, that's why I'm curious. Why did you do such a thing, Sakura?\"",
+      "traduccion": "Pero por eso tengo curiosidad. ¿Por qué lo hiciste, Sakura?\""
+    },
+    {
+      "linea": 365,
+      "columna": "text",
+      "id": "38180",
+      "original": "\"...Uh. Since you seemed to be suffering.\"[lr]",
+      "traduccion": "\"...Eh. Porque parecía que estabas sufriendo\".[lr]"
+    },
+    {
+      "linea": 366,
+      "columna": "text",
+      "id": "38181",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 367,
+      "columna": "text",
+      "id": "38182",
+      "original": "\"...I'm sorry. It was really on a whim.[lr]",
+      "traduccion": "\"...Perdón. Fue un impulso.[lr]"
+    },
+    {
+      "linea": 368,
+      "columna": "text",
+      "id": "38183",
+      "original": "Seeing you endure it made me think I have to help you, and I couldn't help it... [cacheimage storage=桜fd特殊01c頬(中)][wvl][haze_back][chgfg time=300 storage=桜fd特殊01c頬(中) textoff=0]I'm sorry.\"",
+      "traduccion": "Cuando te vi aguantando, pensé que tenía que ayudarte y no pude evitarlo... [cacheimage storage=桜fd特殊01c頬(中)][wvl][haze_back][chgfg time=300 storage=桜fd特殊01c頬(中) textoff=0]Perdón\"."
+    },
+    {
+      "linea": 369,
+      "columna": "text",
+      "id": "38184",
+      "original": "Sakura apologizes.[lr]",
+      "traduccion": "Sakura se disculpa.[lr]"
+    },
+    {
+      "linea": 370,
+      "columna": "text",
+      "id": "38185",
+      "original": "In other words, Sakura forgot about the match and did that because she wanted to help me.",
+      "traduccion": "En otras palabras, Sakura se olvidó de la competencia e hizo eso porque quería ayudarme."
+    },
+    {
+      "linea": 372,
+      "columna": "text",
+      "id": "38187",
+      "original": "There's no way I wouldn't be happy.[lr]",
+      "traduccion": "¿Cómo no iba a alegrarme?[lr]"
+    },
+    {
+      "linea": 373,
+      "columna": "text",
+      "id": "38188",
+      "original": "Sakura must've also remembered as well, as she blushes and starts to panic.[lr]",
+      "traduccion": "Sakura también debe de haberse acordado, porque se sonroja y empieza a ponerse nerviosa.[lr]"
+    },
+    {
+      "linea": 374,
+      "columna": "text",
+      "id": "38189",
+      "original": "Kissing underwater is so embarrassing I don't even know what to do anymore.",
+      "traduccion": "Besarla bajo el agua me da tanta vergüenza que ya no sé qué hacer."
+    },
+    {
+      "linea": 375,
+      "columna": "text",
+      "id": "38190",
+      "original": "\"B-but I lost, so I'll go buy lunch!\"[lr]",
+      "traduccion": "\"¡P-pero perdí, así que voy a comprar el almuerzo!\"[lr]"
+    },
+    {
+      "linea": 376,
+      "columna": "text",
+      "id": "38191",
+      "original": "\"No, I lost from disqualification, so I'll treat you!\"[wm canskip=0][lr]",
+      "traduccion": "\"¡No! Yo quedé descalificado, ¡así que invito yo!\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 377,
+      "columna": "text",
+      "id": "38192",
+      "original": "\"But even if you'd cheated, no one was watching, so I wouldn't protest!\"[cacheimage storage=セイバーfd特殊01d(遠)][wvs][haze_back][se storage=se552.wav][se storage=se608.wav][fg opacity=0 opacity=0 left=-83 index=400 top=268 time=100 storage=セイバーfd特殊01d(遠) textoff=0][move textoff=0 time=120 path=(-41,240,150)(-19,225,200)(-14,210,255)(-16,198,255)(-35,203,255)(-35,190,255) storage=セイバーfd特殊01d(遠) accel=-2 spline=1]",
+      "traduccion": "\"¡Aunque hubieras hecho trampa, nadie estaba mirando! ¡Yo no protestaría!\"[cacheimage storage=セイバーfd特殊01d(遠)][wvs][haze_back][se storage=se552.wav][se storage=se608.wav][fg opacity=0 opacity=0 left=-83 index=400 top=268 time=100 storage=セイバーfd特殊01d(遠) textoff=0][move textoff=0 time=120 path=(-41,240,150)(-19,225,200)(-14,210,255)(-16,198,255)(-35,203,255)(-35,190,255) storage=セイバーfd特殊01d(遠) accel=-2 spline=1]"
+    },
+    {
+      "linea": 378,
+      "columna": "text",
+      "id": "38193",
+      "original": "\"Yes, Sakura lost because she went up first...\"[wm canskip=0]",
+      "traduccion": "\"Sí, Sakura perdió porque salió primero...\".[wm canskip=0]"
+    },
+    {
+      "linea": 379,
+      "columna": "text",
+      "id": "38194",
+      "original": "...?[lr]",
+      "traduccion": "¿...?[lr]"
+    },
+    {
+      "linea": 380,
+      "columna": "text",
+      "id": "38195",
+      "original": "\"Oh, while I had taken my eyes off of her[line len=2]I'm terribly sorry.\"[lr]",
+      "traduccion": "\"Ah, mientras aparté la mirada[line len=2]Lo siento muchísimo\".[lr]"
+    },
+    {
+      "linea": 381,
+      "columna": "text",
+      "id": "38196",
+      "original": "What...was that?",
+      "traduccion": "¿Qué... fue eso?"
+    },
+    {
+      "linea": 382,
+      "columna": "text",
+      "id": "38197",
+      "original": "\"...Sakura. Was that...?\"[lr]",
+      "traduccion": "\"...Sakura. ¿Esa era...?\"[lr]"
+    }
+  ]
+}

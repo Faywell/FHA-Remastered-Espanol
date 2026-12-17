@@ -1,0 +1,105 @@
+{
+  "sha256_origen": "b7f456220ceba5f081c92406cac2ed72e55980ec865efe9a4e7ff34b1fd45a71",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/565gmufloh8uooli1empehhrql.epk",
+  "entradas": [
+    {
+      "linea": 320,
+      "columna": "text",
+      "id": "13707",
+      "original": "\"It's fixed...\"[wvs][say storage=cty0209_bya_0150 name=少年Ａ]\"How scary.\"[lr]",
+      "traduccion": "\"Está arreglado...\"[wvs][say storage=cty0209_bya_0150 name=少年Ａ]\"Da miedo.\"[lr]"
+    },
+    {
+      "linea": 321,
+      "columna": "text",
+      "id": "13708",
+      "original": "\"That's a surprise! Miss, are you a magician!?\"[lr]",
+      "traduccion": "\"¡Qué sorpresa! ¡¿Eres maga, señorita?!\"[lr]"
+    },
+    {
+      "linea": 322,
+      "columna": "text",
+      "id": "13709",
+      "original": "\"N-No. I am not good at magecraft.\"[lr]",
+      "traduccion": "\"N-No. La hechicería no se me da bien.\"[lr]"
+    },
+    {
+      "linea": 323,
+      "columna": "text",
+      "id": "13710",
+      "original": "\"See, it came back! See!?\"[wm canskip=0][lr]",
+      "traduccion": "\"¡Miren, volvió! ¡¿Ven?!\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 324,
+      "columna": "text",
+      "id": "13711",
+      "original": "\"It's alive? Or should I say it got revived?\"[lr]",
+      "traduccion": "\"¿Está vivo? ¿O más bien resucitó?\"[lr]"
+    },
+    {
+      "linea": 325,
+      "columna": "text",
+      "id": "13712",
+      "original": "\"This is...\"[lr]",
+      "traduccion": "\"Esto es...\"[lr]"
+    },
+    {
+      "linea": 326,
+      "columna": "text",
+      "id": "13713",
+      "original": "\"Yes. It must be magic.\"[lr]",
+      "traduccion": "\"Sí. Debe de ser magia.\"[lr]"
+    },
+    {
+      "linea": 327,
+      "columna": "text",
+      "id": "13714",
+      "original": "Saber holds onto the ball carefully.",
+      "traduccion": "Saber sostiene el balón con cuidado."
+    },
+    {
+      "linea": 328,
+      "columna": "text",
+      "id": "13715",
+      "original": "\"...All right.\"[lr]",
+      "traduccion": "\"...Bien.\"[lr]"
+    },
+    {
+      "linea": 329,
+      "columna": "text",
+      "id": "13716",
+      "original": "It seems like she found out that I was taking a peek, so I should retreat soon.[lr]",
+      "traduccion": "Parece que se dio cuenta de que estaba mirando a escondidas. Mejor me voy pronto.[lr]"
+    },
+    {
+      "linea": 330,
+      "columna": "text",
+      "id": "13717",
+      "original": "Saber seems to genuinely be having fun playing soccer with the children. That would be ruined if she made eye contact with me.",
+      "traduccion": "Saber parece estar disfrutando de verdad al jugar al fútbol con los niños. Si nuestras miradas se cruzan, se arruinará el momento."
+    },
+    {
+      "linea": 331,
+      "columna": "text",
+      "id": "13718",
+      "original": "\"I'll ask her what the result of the game was like next time.\"[lr]",
+      "traduccion": "\"La próxima vez le preguntaré cómo terminó el partido.\"[lr]"
+    },
+    {
+      "linea": 332,
+      "columna": "text",
+      "id": "13719",
+      "original": "I sneakily distance myself from the field.[lr]",
+      "traduccion": "Me alejo de la cancha sin hacer ruido.[lr]"
+    },
+    {
+      "linea": 333,
+      "columna": "text",
+      "id": "13720",
+      "original": "Now[line len=3]I wonder where I should go in the afternoon...",
+      "traduccion": "Ahora[line len=3]¿adónde podría ir por la tarde...?"
+    }
+  ]
+}

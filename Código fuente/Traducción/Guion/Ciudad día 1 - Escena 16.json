@@ -1,0 +1,364 @@
+{
+  "sha256_origen": "90b660980cef452931ee8843b52d2af63efa7328e7b15fc269a29c33e5361855",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/25i9em67k9sc67fl1ojv27rgv3.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "11998",
+      "original": "I walk while pushing Bicycle No.2 and its front basket.[lr]",
+      "traduccion": "Camino empujando la bicicleta número 2, con su canasta delantera.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "11999",
+      "original": "The first one that was mine was being ridden by Rider before I knew it.",
+      "traduccion": "Cuando me di cuenta, Rider ya andaba en mi primera bicicleta."
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "12000",
+      "original": "\"Now, I'm mostly done with shopping... Oh, yeah.\"[lr]",
+      "traduccion": "\"Bueno, ya hice casi todas las compras... Ah, cierto.\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "12001",
+      "original": "I have to replenish things related to refreshments.[lr]",
+      "traduccion": "Tengo que reponer lo que guardábamos para picar.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "12002",
+      "original": "Fuji-nee devoured the snacks we had stored, Rider ran away riding my bicycle... Those are fine, but my body feels heavy and sluggish[line len=2]it's a series of unfortunate events.",
+      "traduccion": "Fuji-nee devoró lo que teníamos guardado, Rider se escapó en mi bicicleta... Eso lo puedo soportar, pero además me pesa el cuerpo y me siento sin fuerzas[line len=2]qué racha de mala suerte."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "12003",
+      "original": "\"Fuji-nee said she'd get more snacks later, but I don't know when that'll be. Hmm... All right.\"[lr]",
+      "traduccion": "\"Fuji-nee dijo que luego traería algo para picar, pero quién sabe cuándo. Mmm... Bueno.\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "12004",
+      "original": "I check the inside of my wallet.[lr]",
+      "traduccion": "Reviso cuánto dinero tengo en la billetera.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "12005",
+      "original": "I was able to make it in time for the sale today, so I still have a lot of money left. I guess I'll go stop by Edomaeya for now.",
+      "traduccion": "Hoy llegué a tiempo para la oferta, así que todavía me queda bastante dinero. Por ahora pasaré por Edomaeya."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "12006",
+      "original": "Now, is Edomaeya[line len=2]huh?",
+      "traduccion": "A ver, Edomaeya queda[line len=2]¿eh?"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "12007",
+      "original": "\"Ah, ayu hopping ho hinner?\"[lr]",
+      "traduccion": "\"Ah, ¿etá comprando pa la cena?\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "12008",
+      "original": "\"...Saber, [wvl canskip=0 time=300]calm down and swallow your food first.\"",
+      "traduccion": "\"...Saber, [wvl canskip=0 time=300]tranquila. Primero traga lo que tienes en la boca.\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "12009",
+      "original": "...How rare.[lr]",
+      "traduccion": "...Qué raro.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "12010",
+      "original": "It's rare for Saber, who draws attention, to go outside and snack on food.",
+      "traduccion": "Saber llama la atención, pero no es común verla por ahí comiendo entre horas."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "12011",
+      "original": "\"Om nom... [wvl canskip=0 time=300]Hm? [cacheimage storage=セイバー私服01b(中)][wvl][chgfg textoff=0 time=300 storage=セイバー私服01b(中) last=セイバーfd特殊03_大判a(中)]Shirou, are you shopping for dinner?\"[lr]",
+      "traduccion": "\"Ñam, ñam... [wvl canskip=0 time=300]¿Mmm? [cacheimage storage=セイバー私服01b(中)][wvl][chgfg textoff=0 time=300 storage=セイバー私服01b(中) last=セイバーfd特殊03_大判a(中)]Shirou, ¿estás comprando para la cena?\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "12012",
+      "original": "\"Yeah. It's rare for you to come shopping at the shopping district by yourself.\"",
+      "traduccion": "\"Sí. Qué raro verte haciendo compras sola en la zona comercial.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "12013",
+      "original": "I usually give Saber my wallet when she goes grocery shopping, but I'm pretty sure I didn't give it to her today.[lr]",
+      "traduccion": "Normalmente le doy mi billetera cuando sale a comprar comida, pero estoy casi seguro de que hoy no se la di.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "12014",
+      "original": "Hmm, I wonder how she's paying for things...",
+      "traduccion": "Mmm, ¿con qué estará pagando...?"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "12015",
+      "original": "\"Oh... Um, this is[line len=2]\"[lr]",
+      "traduccion": "\"Ah... Eh, esto es[line len=2]\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "12016",
+      "original": "\"I have to shop at Edomaeya too. Eat it while it's warm.\"[lr]",
+      "traduccion": "\"Yo también tengo que comprar en Edomaeya. Cómetelo mientras está caliente.\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "12017",
+      "original": "I order an equal amount of obanyaki at the counter of Edomaeya.",
+      "traduccion": "Pido la misma cantidad de obanyaki en el mostrador de Edomaeya."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "12018",
+      "original": "\"...I'm sorry for eating first by myself.\"[lr]",
+      "traduccion": "\"...Perdón por empezar a comer sola.\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "12019",
+      "original": "\"Well, that's yours... Wait, [cacheimage storage=セイバー私服01a(中)][wvl][chgfg textoff=0 time=300 storage=セイバー私服01a(中)]I hadn't given you my wallet, but were you okay?\"",
+      "traduccion": "\"Bueno, eso es tuyo... Espera, [cacheimage storage=セイバー私服01a(中)][wvl][chgfg textoff=0 time=300 storage=セイバー私服01a(中)]no te había dado mi billetera. ¿Te las arreglaste?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "12020",
+      "original": "\"Yes, Taiga gave me some money.\"[lr]",
+      "traduccion": "\"Sí, Taiga me dio algo de dinero.\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "12021",
+      "original": "\"Fuji-nee did? Wow, how generous of her to give you an allowance.\"[lr]",
+      "traduccion": "\"¿Fuji-nee? Vaya, qué generosa al darte dinero para tus gastos.\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "12022",
+      "original": "...Her payday was quite a while ago, right?[lr]",
+      "traduccion": "...Le pagaron hace bastante, ¿no?[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "12023",
+      "original": "\"Yes. Taiga was in an unusually good mood at home.[lr]",
+      "traduccion": "\"Sí. En casa Taiga estaba de un humor sorprendentemente bueno.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "12024",
+      "original": "She said to go buy snacks with this[line len=2]\"",
+      "traduccion": "Me dijo que fuera a comprar algo para picar con esto[line len=2]\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "12025",
+      "original": "Oh, I see...?[lr]",
+      "traduccion": "Ah, entiendo... ¿o no?[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "12026",
+      "original": "\"...Shirou, you are pale. Is something wrong?\"[lr]",
+      "traduccion": "\"...Shirou, estás pálido. ¿Te pasa algo?\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "12027",
+      "original": "\"No... It's nothing. I see, Fuji-nee, huh...\"",
+      "traduccion": "\"No... No es nada. Ya veo. Conque Fuji-nee, ¿eh...?\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "12028",
+      "original": "So that's what this is about.[lr]",
+      "traduccion": "Así que eso era.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "12029",
+      "original": "Fuji-nee found our secret stock of emergency snacks and was having a party.[lr]",
+      "traduccion": "Fuji-nee encontró nuestra reserva secreta para emergencias y se dio un banquete.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "12030",
+      "original": "Fuji-nee who was in a good mood from being full, [rep textoff=0 fliplr=0 storages=藤06a(中),セイバー私服11a頬(近) time=300 flipud=0 poss=r,lc indexes=1000,2000]happily gave Saber a generous allowance.",
+      "traduccion": "De tan buen humor que estaba con el estómago lleno, [rep textoff=0 fliplr=0 storages=藤06a(中),セイバー私服11a頬(近) time=300 flipud=0 poss=r,lc indexes=1000,2000]Fuji-nee le dio muy contenta un buen dinero a Saber."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "12031",
+      "original": "Saber has no way of knowing how Fuji-nee will be scolded by me and Sakura.[lr]",
+      "traduccion": "Saber no tiene forma de imaginar el regaño que le espera a Fuji-nee de mi parte y de la de Sakura.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "12032",
+      "original": "She looks at me worriedly from the side, and I wave my hand to tell her that it's nothing.",
+      "traduccion": "Me mira de reojo con preocupación y hago un gesto con la mano para decirle que no es nada."
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "12033",
+      "original": "\"Did something happen to Taiga?\"[lr]",
+      "traduccion": "\"¿Le pasó algo a Taiga?\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "12034",
+      "original": "\"No, it's the usual Taiga.[lr]",
+      "traduccion": "\"No, es la Taiga de siempre.[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "12035",
+      "original": "But... Come to think of it, I've never received any allowance from her...\"",
+      "traduccion": "Pero... Ahora que lo pienso, a mí nunca me ha dado dinero para mis gastos...\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "12036",
+      "original": "I reminisce about the past for a bit.[lr]",
+      "traduccion": "Por un momento me pongo a recordar el pasado.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "12037",
+      "original": "Me, a kid who was stubborn but clinging onto my old man, and Fuji-nee, who was attached to my old man.[lr]",
+      "traduccion": "Yo era un niño terco que no se despegaba de mi viejo, y Fuji-nee también estaba muy apegada a él.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "12038",
+      "original": "He played with me... Or rather, I was being played with, but I never really received any allowance.",
+      "traduccion": "Él jugaba conmigo... O más bien se divertía a mi costa, pero nunca me dio dinero para mis gastos."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "12039",
+      "original": "\"...Is that true?\"[lr]",
+      "traduccion": "\"...¿Es verdad?\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "12040",
+      "original": "\"Fuji-nee always complained when it came to money.[lr]",
+      "traduccion": "\"Fuji-nee siempre se quejaba cuando se trataba de dinero.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "12041",
+      "original": "Even once she got a job, I feel like she didn't change mu[cacheimage storage=セイバー私服06b腕b(中)][wvl][chgfg textoff=0 time=300 storage=セイバー私服06b腕b(中)]... Hm?\"",
+      "traduccion": "Aunque empezó a trabajar, me parece que no cambió mu[cacheimage storage=セイバー私服06b腕b(中)][wvl][chgfg textoff=0 time=300 storage=セイバー私服06b腕b(中)]... ¿Mmm?\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "12042",
+      "original": "Saber pauses.[lr]",
+      "traduccion": "Saber se detiene.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "12043",
+      "original": "When I look back and follow her gaze...[lr]",
+      "traduccion": "Me vuelvo y sigo su mirada...[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "12044",
+      "original": "It's almost the season for Chinese steamed buns.[lr]",
+      "traduccion": "Ya casi empieza la temporada de los bollos chinos al vapor.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "12045",
+      "original": "From the steam that leaks out and the scent of meat buns, I'm also deeply moved that it's become that time of year.",
+      "traduccion": "El vapor que se escapa y el olor de los bollos de carne también me emocionan. Ya llegó esa época del año."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "12046",
+      "original": "Saber touches her pocket with her hand.[lr]",
+      "traduccion": "Saber se lleva una mano al bolsillo.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "12047",
+      "original": "I hear the sound of coins clinking.",
+      "traduccion": "Oigo el tintineo de las monedas."
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "12048",
+      "original": "\"...Mrgh, it is not quite enough.[lr]",
+      "traduccion": "\"...Mmm, no me alcanza.[lr]"
+    }
+  ]
+}

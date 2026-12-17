@@ -1,0 +1,308 @@
+{
+  "sha256_origen": "a812555be5281194b0f6d947e384d0d69639c19307d3160fa277e7ff276b860f",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1pdldo0vcr2ptg3i441ksdbid6.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "13158",
+      "original": "Tohsaka's mansion is at the very top of the residential area.[lr]",
+      "traduccion": "La mansión de Tohsaka está en lo más alto del barrio residencial.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "13159",
+      "original": "The owner is away, and Fuyuki's haunted mansion is just that in both name and reality[line len=3][lr]",
+      "traduccion": "Con la dueña fuera, la mansión embrujada de Fuyuki hace honor a su nombre[line len=3][lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "13160",
+      "original": "\"...I didn't think I'd have to clean up here.\"[lr]",
+      "traduccion": "\"...No pensé que me tocaría limpiar aquí.\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "13161",
+      "original": "I mutter as I look up, in front of the door by myself.[lr]",
+      "traduccion": "Lo murmuro mientras levanto la vista, solo ante la puerta.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "13162",
+      "original": "It can't be helped since Tohsaka, who's traveling to England right now, asked me to come clean up sometimes.",
+      "traduccion": "No hay remedio. Tohsaka está de viaje en Inglaterra y me pidió que viniera a limpiar de vez en cuando."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "13163",
+      "original": "...I think she should at least keep the shutter and door closed during that time, but I should do as I was told.",
+      "traduccion": "...Podría al menos haber dejado cerradas las contraventanas y la puerta mientras está fuera, pero mejor hago lo que me pidió."
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "13164",
+      "original": "\"Let's get this over with... Umm.\"[lr]",
+      "traduccion": "\"Terminemos con esto de una vez... Mmm.\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "13165",
+      "original": "I get the house key out and recall the incantation to lift the seal.[lr]",
+      "traduccion": "Saco la llave de la casa y recuerdo el conjuro para romper el sello.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "13166",
+      "original": "The lock is doubled when she's not home, so it's a struggle when someone other than Tohsaka tries to go in.",
+      "traduccion": "Cuando no está, la cerradura tiene doble protección. Entrar es complicado si no eres Tohsaka."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "13167",
+      "original": "\"Abzug Bedienung Mittelstand[line len=3]\"[wvs][sestop time=1500 nowait=true][lr]",
+      "traduccion": "\"Abzug Bedienung Mittelstand[line len=3]\"[wvs][sestop time=1500 nowait=true][lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "13168",
+      "original": "[font italic=true]...Did it get lifted?[font italic=false][lr]",
+      "traduccion": "[font italic=true]...¿Se habrá roto el sello?[font italic=false][lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "13169",
+      "original": "I unlock the door [se storage=se511.wav]and take out the mountain of newspapers and letters from the mailbox.[lr]",
+      "traduccion": "Abro la cerradura [se storage=se511.wav]y saco del buzón una montaña de periódicos y cartas.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "13170",
+      "original": "\"Woah, there are so many [wvl][se storage=se521.wav][se storage=se359.wav]attempted delivery notices... She should just forward them to my place.\"",
+      "traduccion": "\"Vaya, cuántos [wvl][se storage=se521.wav][se storage=se359.wav]avisos de entrega fallida... Debería pedir que los manden a mi casa.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "13171",
+      "original": "If I can't get in with this, this would become[line len=3]a big joke.[lr]",
+      "traduccion": "Si ni así puedo entrar, esto va a ser[line len=3]una broma de mal gusto.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "13172",
+      "original": "No, I bet I'd get scolded by Tohsaka if I told her that I couldn't clean because I couldn't unlock the door.",
+      "traduccion": "Bueno, seguro que Tohsaka me regañaría si le digo que no pude limpiar porque no conseguí abrir la puerta."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "13173",
+      "original": "\"Oh[line len=3]it opened, excuse me.\"",
+      "traduccion": "\"Ah[line len=3]se abrió. Con permiso.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "13174",
+      "original": "...I'm stunned for a while.[lr]",
+      "traduccion": "...Me quedo paralizado un momento.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "13175",
+      "original": "A room surrounded with expensive-looking antique household furnishing on top of a fluffy carpet.",
+      "traduccion": "La habitación está llena de muebles antiguos que parecen caros, sobre una alfombra mullida."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "13176",
+      "original": "\"Well... Where should I start cleaning from?\"[lr]",
+      "traduccion": "\"Bueno... ¿Por dónde empiezo a limpiar?\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "13177",
+      "original": "I'm at a loss for what to do, as someone who is so used to a traditional Japanese-style environment.[lr]",
+      "traduccion": "Tan acostumbrado como estoy a las casas de estilo japonés tradicional, no sé qué hacer.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "13178",
+      "original": "I feel like I'm going to break that totally expensive-looking Art Nouveau light stand if I mess up how to handle it. There's a bunch of those kinds of things all around.[lr]",
+      "traduccion": "Esa lámpara Art Nouveau parece carísima. Si la agarro mal, seguro que la rompo. Hay un montón de cosas así alrededor.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "13179",
+      "original": "I regretfully think that I should've brought Sakura, who had gotten used to cleaning the mansion.",
+      "traduccion": "Lamento no haber traído a Sakura, que ya está acostumbrada a limpiar la mansión."
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "13180",
+      "original": "\"I could've cleaned more efficiently if Rider was here... I'm shorthanded.\"[lr]",
+      "traduccion": "\"Si Rider estuviera aquí, podría limpiar más rápido... Me faltan manos.\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "13181",
+      "original": "I should at least be able to ventilate and brush away the dust.[lr]",
+      "traduccion": "Por lo menos podré ventilar y quitar el polvo.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "13182",
+      "original": "I go around the room and open the shutters [se volume=30 storage=se263.wav]and the windows.[lr]",
+      "traduccion": "Doy la vuelta a la habitación y abro las contraventanas [se volume=30 storage=se263.wav]y las ventanas.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "13183",
+      "original": "Hmm, it's dusty after all[line len=3]",
+      "traduccion": "Mmm, sí que hay polvo[line len=3]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "13184",
+      "original": "\"All right... The cleaning tools are downstairs.\"[lr]",
+      "traduccion": "\"Bien... Los utensilios de limpieza están abajo.\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "13185",
+      "original": "There should be a cupboard under the stairs.[lr]",
+      "traduccion": "Debería haber un armario bajo la escalera.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "13186",
+      "original": "Come to think of it, Tohsaka was saying something horrible like I could live in the cupboard under the stairs if I become her live-in apprentice... That's like how you would treat a maid or a genius boy mage or something.",
+      "traduccion": "Ahora que lo pienso, Tohsaka me dijo una cosa horrible: que si me iba a vivir con ella como aprendiz, podía instalarme en el armario de la escalera... Así se trataría a una sirvienta o a un niño prodigio de la magia, supongo."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "13187",
+      "original": "\"All right, I should give it a try[line len=3]\"[lr]",
+      "traduccion": "\"Bien, voy a probar[line len=3]\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "13188",
+      "original": "I brush away the dust.[lr]",
+      "traduccion": "Quito el polvo.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "13189",
+      "original": "Rather than cleaning, [se volume=50 storage=se312.wav][se volume=50 storage=se190.wav]it's like I'm sightseeing while holding a duster.",
+      "traduccion": "Más que estar limpiando, [se volume=50 storage=se312.wav][se volume=50 storage=se190.wav]parece que estoy de visita turística con un plumero en la mano."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "13190",
+      "original": "\"Oh yeah, there's a basement[line len=3]\"[lr]",
+      "traduccion": "\"Ah, cierto, hay un sótano[line len=3]\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "13191",
+      "original": "I look through the bundle of keys and[line len=3]find the basement key.[lr]",
+      "traduccion": "Reviso el manojo y[line len=3]encuentro la llave del sótano.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "13192",
+      "original": "Western-style mansions are so luxurious, having a basement.[lr]",
+      "traduccion": "Las mansiones de estilo occidental derrochan lujo. Hasta tienen sótano.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "13193",
+      "original": "There would be a wine cellar or something in the basement in the mansions that appear in movies or books.[lr]",
+      "traduccion": "En las mansiones que salen en las películas o los libros, abajo suele haber una bodega o algo así.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "13194",
+      "original": "...As I wonder what will happen if there's a dungeon...",
+      "traduccion": "...Mientras me pregunto qué haré si resulta que tiene una mazmorra..."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "13195",
+      "original": "\"...Here it is.\"[lr]",
+      "traduccion": "\"...Aquí está.\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "13196",
+      "original": "Even if I pretend that it's something like the shed at my house, I nervously hold my breath from the mysterious and secretive atmosphere.[lr]",
+      "traduccion": "Por más que intento imaginarme que es como el cobertizo de mi casa, ese aire tan misterioso y secreto me pone nervioso y me hace contener la respiración.[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "13197",
+      "original": "I'm also deeply moved when I think that Tohsaka also...",
+      "traduccion": "También me invade la emoción al pensar que Tohsaka aquí también..."
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "13198",
+      "original": "But, what catches my eye more than that...[lr]",
+      "traduccion": "Pero lo que de verdad me llama la atención...[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "13199",
+      "original": "\"There are dumbbells here, it's weirdly...\"[lr]",
+      "traduccion": "\"Hay mancuernas aquí. Es un poco raro...\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "13200",
+      "original": "I wonder why this sort of stuff would be down here.[lr]",
+      "traduccion": "Me pregunto por qué guardaría cosas así aquí abajo.[lr]"
+    }
+  ]
+}

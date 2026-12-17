@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "a77a392a0e7a175b265c216ba66869a2ca07349ffd651c65d83bda11cb7a8bad",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3t683gffe394p4e319o390p58h.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "2336",
+      "original": "I leave the shed.[lr]",
+      "traduccion": "Salgo del cobertizo.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "2337",
+      "original": "I did everything I meant to do in there, so now to go back to my room...[lr]",
+      "traduccion": "Ya hice todo lo que pensaba hacer aquí. Ahora puedo volver a mi cuarto...[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "2338",
+      "original": "\"...Oh.\"[lr]",
+      "traduccion": "\"...Ah\".[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "2339",
+      "original": "Rider's in the yard.[lr]",
+      "traduccion": "Rider está en el patio.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "2340",
+      "original": "At first I think she's on the way out, but she's acting a little strange.",
+      "traduccion": "Al principio creo que va de salida, pero se comporta de una forma un poco extraña."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "2341",
+      "original": "...What's Rider up to?[lr]",
+      "traduccion": "...¿Qué estará tramando Rider?[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "2342",
+      "original": "I climb the scaffold and watch her from the skylight.",
+      "traduccion": "Subo al andamio y la observo desde la claraboya."
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "2343",
+      "original": "She seems to be concerned with the house, but it also looks like she doesn't want to be seen.[movefg opacity=0 time=600 pos=rc accel=2 storage=ライダー私服01e(遠) textoff=0][movefg opacity=255 time=600 pos=rc accel=-2 storage=ライダー私服04b(遠) textoff=0][wm canskip=0][wm canskip=0]",
+      "traduccion": "Parece pendiente de la casa, como si no quisiera que la vieran.[movefg opacity=0 time=600 pos=rc accel=2 storage=ライダー私服01e(遠) textoff=0][movefg opacity=255 time=600 pos=rc accel=-2 storage=ライダー私服04b(遠) textoff=0][wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "2344",
+      "original": "It's unusual to see Rider acting this suspiciously.[lr]",
+      "traduccion": "Es raro que Rider actúe de una forma tan sospechosa.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "2345",
+      "original": "Is she sneaking out to go shopping...?[lr]",
+      "traduccion": "¿Estará saliendo a escondidas para ir de compras...?[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "2346",
+      "original": "I could imagine Sakura or Saber doing that, but why would Rider be this cautious about leaving the house...?",
+      "traduccion": "Podría imaginar a Sakura o a Saber haciendo algo así. Pero ¿por qué Rider se cuidaría tanto al salir de casa...?"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "2347",
+      "original": "\"...No. She isn't trying to leave.\"[lr]",
+      "traduccion": "\"...No. No está intentando salir\".[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "2348",
+      "original": "If Rider wanted to sneak out, she could just jump up on the roof.[lr]",
+      "traduccion": "Si Rider quisiera escaparse, podría saltar directamente al techo.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "2349",
+      "original": "Only Saber would be able to follow her then, and nobody else would even notice.[lr]",
+      "traduccion": "Solo Saber sería capaz de seguirla y nadie más se daría cuenta.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "2350",
+      "original": "Meaning that her goal is inside, not outside...",
+      "traduccion": "Eso quiere decir que lo que busca está dentro..."
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "2351",
+      "original": "\"...I see.\"[lr]",
+      "traduccion": "\"...Ya veo\".[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "2352",
+      "original": "Rider has certain interests.[lr]",
+      "traduccion": "Rider tiene ciertos intereses.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "2353",
+      "original": "I know for a fact that one of them is in the bicycle parking area.",
+      "traduccion": "Y sé a ciencia cierta que uno está donde dejamos las bicicletas."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "2354",
+      "original": "\"Honestly, Rider...\"[lr]",
+      "traduccion": "\"En serio, Rider...\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "2355",
+      "original": "I leave the shed and hurry over to the gate.",
+      "traduccion": "Salgo del cobertizo y me apresuro hacia la entrada."
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "2356",
+      "original": "\"Hey, Rider!\"[lr]",
+      "traduccion": "\"¡Oye, Rider!\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "2357",
+      "original": "I get her attention.[lr]",
+      "traduccion": "Capto su atención.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "2358",
+      "original": "As expected, Rider is examining Bicycle No.1...my favorite bike.",
+      "traduccion": "Tal como esperaba, Rider examina la bicicleta número uno... mi favorita."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "2359",
+      "original": "\"Sh-Shirou? Are you leaving?\"[lr]",
+      "traduccion": "\"¿Sh-Shirou? ¿Vas a salir?\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "2360",
+      "original": "\"No, I just came out of the shed. What about you? If you're going shopping, Bike No.2 is over there.\"[lr]",
+      "traduccion": "\"No, acabo de salir del cobertizo. ¿Y tú? Si vas a hacer compras, la bici número dos está allá\".[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "2362",
+      "original": "No.2 is used for shopping. It's what you'd call a granny bike with a front basket.[lr]",
+      "traduccion": "La número dos es para hacer las compras. Es lo que llamarías una bici de abuela con canasta delantera.[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "2363",
+      "original": "And the flat-handled hybrid bike is No.1.",
+      "traduccion": "Y la número uno es la bicicleta híbrida de manubrio recto."
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "2364",
+      "original": "\"...There's an explanation for this, Shirou.\"[lr]",
+      "traduccion": "\"...Esto tiene una explicación, Shirou\".[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "2365",
+      "original": "\"Okay, let's hear it.\"[lr]",
+      "traduccion": "\"Bien, te escucho\".[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "2366",
+      "original": "\"Yes. I'll only tell you.[lr]",
+      "traduccion": "\"Sí. Solo te lo diré a ti.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "2367",
+      "original": "I've never even said this to Sakura before, [wvl canskip=0 time=500]but despite appearances, I actually prefer faster vehicles.\"[lr]",
+      "traduccion": "Nunca se lo he dicho ni a Sakura, [wvl canskip=0 time=500]pero, por más que no lo parezca, prefiero los vehículos más rápidos\".[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "2368",
+      "original": "\"Uh, I know that.\"[lr]",
+      "traduccion": "\"Eh, eso ya lo sé\".[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "2369",
+      "original": "Was that supposed to be a secret?",
+      "traduccion": "¿Se suponía que era un secreto?"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "2370",
+      "original": "\"...Let me finish.[lr]",
+      "traduccion": "\"...Déjame terminar.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "2371",
+      "original": "I'm impressed by your perceptiveness, but you still don't know why I'm here.\"[lr]",
+      "traduccion": "Me impresiona tu perspicacia, pero todavía no sabes por qué estoy aquí\".[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "2373",
+      "original": "I think the reason couldn't be clearer, but I keep my mouth shut.[lr]",
+      "traduccion": "Me parece que no podría estar más claro, pero me quedo callado.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "2374",
+      "original": "As Rider says, I should let her finish speaking.",
+      "traduccion": "Como dice Rider, debería dejarla terminar."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "2375",
+      "original": "\"Listen.[lr]",
+      "traduccion": "\"Escucha.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "2376",
+      "original": "It's true that No.2 has cargo space and is low maintenance. For light outings or shopping, it is an ideal vehicle.\"",
+      "traduccion": "Es cierto que la número dos puede llevar carga y necesita poco mantenimiento. Para paseos tranquilos o para ir de compras es un vehículo ideal\"."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "2377",
+      "original": "\"But...a vehicle that doesn't go any faster no matter how hard I pedal doesn't fit my tastes.[lr]",
+      "traduccion": "\"Pero... Un vehículo que no va más rápido por mucho que pedalee no es de mi gusto.[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "2378",
+      "original": "No, this isn't just about my personal preferences. I feel that I would break it if I pedaled any harder, so I question its value as a vehicle. A vehicle should give you just as much speed as the energy you put into it.[lr]",
+      "traduccion": "Es algo más que una preferencia personal. Siento que la rompería si pedaleara con más fuerza, así que pongo en duda su valor como vehículo. Un vehículo debe darte una velocidad acorde con la energía que le das.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "2379",
+      "original": "What I'm saying is, it's unclear if No.2's speed abides by the law of conservation of energy.\"",
+      "traduccion": "Lo que quiero decir es que no está claro que la velocidad de la número dos respete la ley de conservación de la energía\"."
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "2381",
+      "original": "Um. That's how the laws of physics are supposed to work.[lr]",
+      "traduccion": "Eh. Así se supone que funcionan las leyes de la física.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "2382",
+      "original": "If you pedal a hundred kilometers per hour on a bike that can only go twenty kilometers per hour, then yeah, of course it's going to break.",
+      "traduccion": "Si pedaleas a cien kilómetros por hora en una bicicleta que solo aguanta veinte, claro que la vas a romper."
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "2383",
+      "original": "\"Unlike No.2, No.1 is designed to travel at higher speeds.[lr]",
+      "traduccion": "\"A diferencia de la número dos, la número uno está diseñada para ir más rápido.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "2384",
+      "original": "I think all of my concerns would be addressed if I had such vehicle.[lr]",
+      "traduccion": "Creo que un vehículo así resolvería todos mis problemas.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "2385",
+      "original": "It would improve my energy management.\"[lr]",
+      "traduccion": "Me permitiría administrar mejor mi energía\".[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "2386",
+      "original": "...And now I have no idea what she's thinking.",
+      "traduccion": "...Y ahora sí que no sé qué estará pensando."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "2387",
+      "original": "\"...Phew. [cacheimage storage=ライダー私服01b(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=ライダー私服01b(中)]What do you think, Shirou?[lr]",
+      "traduccion": "\"...Uf. [cacheimage storage=ライダー私服01b(中)][wvl canskip=0 time=400][chgfg textoff=0 time=300 storage=ライダー私服01b(中)]¿Qué te parece, Shirou?[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "2388",
+      "original": "I'm sure you more or less understand what my desire is.\"[lr]",
+      "traduccion": "Seguro que más o menos entiendes lo que deseo\".[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "2390",
+      "original": "Sorry, I don't have a clue. But I still know what my answer is.",
+      "traduccion": "Lo siento, no tengo ni idea. Pero sí sé qué voy a responder."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "2391",
+      "original": "\"Um...sorry, but no.\"[lr]",
+      "traduccion": "\"Eh... Lo siento, pero no\".[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "2392",
+      "original": "\"...[wait canskip=0 time=400][chgfg textoff=0 time=300 storage=ライダー私服04g(中)][say storage=emi0137_rad_0090 name=ライダー]You answered that so quickly, I don't sense any sympathy from you.\"[lr]",
+      "traduccion": "\"...[wait canskip=0 time=400][chgfg textoff=0 time=300 storage=ライダー私服04g(中)][say storage=emi0137_rad_0090 name=ライダー]Respondiste tan rápido que no percibo la menor comprensión de tu parte\".[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "2393",
+      "original": "Of course not.[lr]",
+      "traduccion": "Claro que no.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "2394",
+      "original": "I will not let a neighborhood menace like that come out of our garage.",
+      "traduccion": "No voy a dejar que de nuestro garaje salga semejante peligro para el vecindario."
+    }
+  ]
+}

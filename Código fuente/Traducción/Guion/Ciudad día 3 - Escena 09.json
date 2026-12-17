@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "d171fd60b95a5e25d010519a792421ae68b1de9fb0cc031b3a073ef82841d369",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5l28b0m187svrpn8ki207vnsgk.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "15467",
+      "original": "\"...Woah.\"[lr]",
+      "traduccion": "\"...Vaya.\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "15468",
+      "original": "As soon as she exclaims happily, [clfg textoff=0 rule=シャッター左から time=300 pos=all]Illya runs inside the store.[lr]",
+      "traduccion": "Apenas suelta esa exclamación de alegría, [clfg textoff=0 rule=シャッター左から time=300 pos=all]Illya entra corriendo en la tienda.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "15469",
+      "original": "\"Illya, it's dangerous to run.\"[lr]",
+      "traduccion": "\"Illya, es peligroso correr.\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "15470",
+      "original": "My warning doesn't reach her.",
+      "traduccion": "Mi advertencia ni le llega."
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "15471",
+      "original": "Now, I'm going to be left behind by myself at the storefront...[lr]",
+      "traduccion": "Y ahora me van a dejar solo frente a la tienda...[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "15472",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "15473",
+      "original": "The stares of those around me pierce into me. As expected from being in a fancy goods shop that doesn't allow boys, my level of discomfort is tremendous.[lr]",
+      "traduccion": "Las miradas de todos los presentes me atraviesan. Como era de esperar, me siento tremendamente incómodo en esta tienda de regalos donde no admiten chicos.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "15474",
+      "original": "I have the sudden urge to run away, but I can't leave Illya behind.",
+      "traduccion": "Me entran ganas de salir corriendo, pero no puedo dejar a Illya aquí."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "15475",
+      "original": "\"Ahh...\"[lr]",
+      "traduccion": "\"Aaah...\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "15476",
+      "original": "\"Shirou, you're still here? [wvl][move textoff=0 time=120 path=(521,95,255)(520,71,255)(518,90,255)(518,77,255) storage=イリヤ03a(遠) accel=0 spline=1]You're slow.\"[wm canskip=0][lr]",
+      "traduccion": "\"¿Shirou, sigues aquí? [wvl][move textoff=0 time=120 path=(521,95,255)(520,71,255)(518,90,255)(518,77,255) storage=イリヤ03a(遠) accel=0 spline=1]Qué lento eres.\"[wm canskip=0][lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "15477",
+      "original": "[chgfg textoff=0 time=300 storage=イリヤ04a(近) textoff=0 left=418 top=170][move textoff=0 time=100 path=(405,161,255)(381,161,255)(375,167,255)(370,173,255)(348,156,255) storage=イリヤ04a(近) accel=0 spline=1]Illya comes back and pulls my hand. Just from that, I feel like the stares around me have softened up somewhat.[wm canskip=0]",
+      "traduccion": "[chgfg textoff=0 time=300 storage=イリヤ04a(近) textoff=0 left=418 top=170][move textoff=0 time=100 path=(405,161,255)(381,161,255)(375,167,255)(370,173,255)(348,156,255) storage=イリヤ04a(近) accel=0 spline=1]Illya regresa y me lleva de la mano. Solo con eso, siento que las miradas de los demás se suavizan un poco.[wm canskip=0]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "15478",
+      "original": "...First of all, to explain why I'm here with Illya, it's just because Illya begged me to.",
+      "traduccion": "...Para empezar, la única razón por la que estoy aquí con Illya es porque me lo suplicó."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "15479",
+      "original": "During Illya's surprise attack, she found Saber's usual stuffed lion.[lr]",
+      "traduccion": "Durante su visita sorpresa, Illya encontró el león de peluche de Saber.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "15480",
+      "original": "And after Illya teased Saber for some time,[lr]",
+      "traduccion": "Y, después de burlarse de Saber un buen rato,[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "15481",
+      "original": "\"I want one, too.\"[rf]",
+      "traduccion": "\"Yo también quiero uno.\"[rf]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "15482",
+      "original": "...Thus, I came to shop for a stuffed toy with Illya.[lr]",
+      "traduccion": "...Y así acabé acompañando a Illya a comprar un peluche.[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "15483",
+      "original": "Saber's lion is one of a kind, or rather, since Fuji-nee got it from an arcade, I can't get the same one.[lr]",
+      "traduccion": "El león de Saber es único o, mejor dicho, como Fuji-nee se lo ganó en un salón de juegos, no puedo conseguir uno igual.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "15484",
+      "original": "So instead, I'm buying Illya the stuffed toy that she wants.[fg textoff=0 opacity=0 left=283 index=3000 top=154 time=150 storage=イリヤ02a(中)]",
+      "traduccion": "Así que le voy a comprar a Illya el peluche que ella quiera.[fg textoff=0 opacity=0 left=283 index=3000 top=154 time=150 storage=イリヤ02a(中)]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "15485",
+      "original": "\"Hmm, which one should I get?\"[lr]",
+      "traduccion": "\"Mmm, ¿cuál me llevo?\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "15486",
+      "original": "[chgfg time=300 storage=イリヤ04b(中) textoff=0]Well, putting the situation aside...[lr]",
+      "traduccion": "[chgfg time=300 storage=イリヤ04b(中) textoff=0]Bueno, dejando de lado la situación...[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "15487",
+      "original": "[chgfg time=300 storage=イリヤ10c(中) textoff=0]Watching her check out the stuffed toys one after another is endearing.[chgfg time=300 storage=イリヤ04a(中) textoff=0]",
+      "traduccion": "[chgfg time=300 storage=イリヤ10c(中) textoff=0]Da ternura verla examinar los peluches uno por uno.[chgfg time=300 storage=イリヤ04a(中) textoff=0]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "15488",
+      "original": "\"Hey Shirou, I wonder what kind of relationship it looks like we have.\"[lr]",
+      "traduccion": "\"Oye, Shirou, ¿qué crees que somos el uno del otro a ojos de los demás?\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "15489",
+      "original": "\"What kind? Hmm...\"[lr]",
+      "traduccion": "\"¿Qué somos? Mmm...\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "15490",
+      "original": "[chgfg time=300 storage=イリヤ07a(中) textoff=0]Siblings is a stretch. The color of our hair and eyes are completely different, so we definitely don't look like that.[lr]",
+      "traduccion": "[chgfg time=300 storage=イリヤ07a(中) textoff=0]Dudo que nos tomen por hermanos. Tenemos el pelo y los ojos de colores totalmente distintos, así que no nos parecemos en nada.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "15491",
+      "original": "Our ages aren't that far apart, so the most reasonable line of thinking would be...",
+      "traduccion": "Tampoco nos llevamos tantos años, así que lo más razonable sería..."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "15492",
+      "original": "\"We're like a cute girl and a big brother that's looking after her, aren't we?\"[lr]",
+      "traduccion": "\"Parecemos una chica linda y un hermano mayor que la cuida, ¿no?\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "15493",
+      "original": "\"C-Cute? [cacheimage storage=イリヤ08h(中)][wvl][chgfg time=300 storage=イリヤ08h(中) textoff=0]Really?\"[lr]",
+      "traduccion": "\"¿L-linda? [cacheimage storage=イリヤ08h(中)][wvl][chgfg time=300 storage=イリヤ08h(中) textoff=0]¿De verdad?\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "15494",
+      "original": "\"Yeah, I think you're cute, Illya.\"[lr]",
+      "traduccion": "\"Sí, Illya. Me pareces linda.\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "15495",
+      "original": "[chgfg time=300 storage=イリヤ08d(中) textoff=0]Flattery aside, I just think Illya looks cute.",
+      "traduccion": "[chgfg time=300 storage=イリヤ08d(中) textoff=0]No lo digo por halagarla. Illya me parece linda de verdad."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "15496",
+      "original": "...That is, as long as she's not saying that she'll kill you with Berserker behind her.[lr]",
+      "traduccion": "...Siempre y cuando no esté diciendo que va a matarte con Berserker a sus espaldas.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "15497",
+      "original": "The fear surpasses that by far.",
+      "traduccion": "Ahí sí que el miedo puede con todo."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "15498",
+      "original": "\"Hmm, then you have it hard too since you're escorting such a cute girl.\"[lr]",
+      "traduccion": "\"Mmm, entonces a ti también te toca difícil, acompañando a una chica tan linda.\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "15499",
+      "original": "\"With what?\"[lr]",
+      "traduccion": "\"¿Cómo?\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "15500",
+      "original": "\"Mm, what is it again? Won't you be mistaken as one of those men who likes little girls?[l][say storage=cty0309_iri_0071 name=イリヤ] I heard about it from Rin before, but I forgot what they're called.\"[lr]",
+      "traduccion": "\"Mmm, ¿cómo era? ¿No te confundirán con uno de esos hombres a los que les gustan las niñas pequeñas?[l][say storage=cty0309_iri_0071 name=イリヤ] Rin me habló de ellos, pero olvidé cómo se llaman.\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "15501",
+      "original": "...Oh wow. I wonder what on earth Tohsaka drilled into Illya's head.",
+      "traduccion": "...Vaya. ¿Qué demonios le habrá metido Tohsaka en la cabeza a Illya?"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "15502",
+      "original": "[chgfg time=300 storage=イリヤ11a(中) textoff=0]...But, it isn't strange that I would be seen like that if I was taking Illya and walking in a place like this.[lr]",
+      "traduccion": "[chgfg time=300 storage=イリヤ11a(中) textoff=0]...Aunque, si voy de un lado a otro con Illya en un sitio como este, no sería raro que alguien pensara eso.[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "15503",
+      "original": "I wonder what kind of misunderstanding this would cause if I were to run into one of my classmates here.[lr]",
+      "traduccion": "¿Qué clase de malentendido se armaría si me cruzara aquí con alguien de clase?[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "15504",
+      "original": "[chgfg time=300 storage=イリヤ10c(中) textoff=0]Well, it's only a groundless rumor in the end, so I guess I can keep my head held high.",
+      "traduccion": "[chgfg time=300 storage=イリヤ10c(中) textoff=0]Bueno, al final sería un rumor sin fundamento, así que puedo ir con la cabeza en alto."
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "15505",
+      "original": "\"Or Shirou, do you really want to be mine?\"[lr]",
+      "traduccion": "\"¿O es que de verdad quieres ser mío, Shirou?\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "15506",
+      "original": "Illya clings to my arm.[lr]",
+      "traduccion": "Illya se aferra a mi brazo.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "15507",
+      "original": "...I take back what I said. I can't hold my head high.",
+      "traduccion": "...Retiro lo dicho. No puedo ir con la cabeza en alto."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "15508",
+      "original": "\"N-No, I can't! F-First of all, you can't treat people like objects.\"[lr]",
+      "traduccion": "\"¡N-no, no puedo! P-para empezar, no puedes tratar a las personas como objetos.\"[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "15509",
+      "original": "[chgfg time=300 storage=イリヤ06i(近) textoff=0]I try to unwrap Illya's arm from me as gently as possible, hiding my agitation in as roundabout a way as I can.",
+      "traduccion": "[chgfg time=300 storage=イリヤ06i(近) textoff=0]Intento soltarme del brazo de Illya con toda la delicadeza posible, dando rodeos para ocultar lo nervioso que estoy."
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "15510",
+      "original": "\"Mrgh, fine.[lr]",
+      "traduccion": "\"Mmm, está bien.[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "15511",
+      "original": "You're going to regret this. You're going to wish you became mine when you had the chance.\"[lr]",
+      "traduccion": "Te vas a arrepentir. Vas a desear haber sido mío cuando tuviste la oportunidad.\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "15512",
+      "original": "\"Haha. Yeah, I hope so.\"[lr]",
+      "traduccion": "\"Ja, ja. Sí, ojalá.\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "15513",
+      "original": "[chgfg time=300 storage=イリヤ05b(中) textoff=0]She must be unsatisfied with my answer, as she starts choosing stuffed toys again while pouting.[lr]",
+      "traduccion": "[chgfg time=300 storage=イリヤ05b(中) textoff=0]Mi respuesta no debe de haberla convencido, porque vuelve a elegir peluches con un puchero.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "15514",
+      "original": "[chgfg time=300 storage=イリヤ05d(中) textoff=0]Eventually, she finds a cat-like stuffed toy and looks at me again.",
+      "traduccion": "[chgfg time=300 storage=イリヤ05d(中) textoff=0]Al rato encuentra un peluche parecido a un gato y vuelve a mirarme."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "15515",
+      "original": "\"Hey Shirou, what about this?\"[lr]",
+      "traduccion": "\"Oye, Shirou, ¿qué tal este?\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "15516",
+      "original": "She holds up a stuffed toy that could even be called a human cat. It's stretching its limbs and hanging from Illya's arms.",
+      "traduccion": "Levanta un peluche al que hasta se podría llamar gato humano. Tiene las extremidades estiradas y cuelga de los brazos de Illya."
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "15517",
+      "original": "\"...It only looks like a lazy cat.[lr]",
+      "traduccion": "\"...Solo parece un gato perezoso.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "15518",
+      "original": "I don't know what makes a good stuffed toy. Isn't that fine if that's what you like?\"",
+      "traduccion": "No sé qué hace bueno a un peluche. Si a ti te gusta, ¿no basta con eso?\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "15519",
+      "original": "\"What are you saying? It's going to be your new body, so you have to choose seriously.\"[lr]",
+      "traduccion": "\"¿Qué dices? Va a ser tu nuevo cuerpo, así que tienes que elegirlo en serio.\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "15520",
+      "original": "[chgfg time=300 storage=イリヤ02a(中) textoff=0][monocro target=all time=100][fadebgm time=100 volume=0][line len=4]What?[lr]",
+      "traduccion": "[chgfg time=300 storage=イリヤ02a(中) textoff=0][monocro target=all time=100][fadebgm time=100 volume=0][line len=4]¿Qué?[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "15521",
+      "original": "What did Illya say just now?",
+      "traduccion": "¿Qué acaba de decir Illya?"
+    }
+  ]
+}

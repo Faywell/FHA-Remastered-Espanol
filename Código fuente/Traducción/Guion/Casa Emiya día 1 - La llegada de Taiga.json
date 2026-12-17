@@ -1,0 +1,399 @@
+{
+  "sha256_origen": "d3fcf3a695a2441d4d3d3ff8d515fe1f06a58587d3b8afbcdfd38572983d21f5",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/36pfpl28n034nv1h9ip8rjhueq.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "1680",
+      "original": "\"Okay, Saber. For now, I'll...\"[lr]",
+      "traduccion": "\"Bien, Saber. Por ahora voy a...\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "1681",
+      "original": "\"Yes, I'll change right away, so could you wait here, Shirou?\"[lr]",
+      "traduccion": "\"Sí, me cambiaré enseguida. ¿Podrías esperar aquí, Shirou?\"[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "1682",
+      "original": "\"Huh!? Right here!?\"",
+      "traduccion": "\"¡¿Eh?! ¡¿Aquí mismo?!\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "1683",
+      "original": "\"Yes. I'll be done right away.[lr]",
+      "traduccion": "\"Sí. Acabaré enseguida.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "1684",
+      "original": "I have a feeling that once you leave, you'll find some reason to avoid me...\"[lr]",
+      "traduccion": "Me da la impresión de que, si sales, encontrarás alguna excusa para evitarme...\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "1685",
+      "original": "\"N-no I won't.\"[lr]",
+      "traduccion": "\"N-no voy a hacer eso\".[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "1686",
+      "original": "\"Please stay,\"",
+      "traduccion": "\"Por favor, quédate\","
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "1687",
+      "original": "...she insists. Actually, it's pretty unlike Saber to make such a fuss over changing clothes.",
+      "traduccion": "insiste. La verdad, no es propio de Saber armar tanto alboroto por cambiarse de ropa."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "1688",
+      "original": "\"Sh-Shirou...!\"[lr]",
+      "traduccion": "\"¡Sh-Shirou...!\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "1689",
+      "original": "\"W-what?\"",
+      "traduccion": "\"¿Q-qué pasa?\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "1690",
+      "original": "\"My ribbon came loose...[lr]",
+      "traduccion": "\"Se me soltó la cinta...[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "1691",
+      "original": "Do you know where it's supposed to go?\"[lr]",
+      "traduccion": "¿Sabes dónde va?\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "1692",
+      "original": "\"A ribbon!? How am I supposed to know!?\"",
+      "traduccion": "\"¡¿Una cinta?! ¡¿Y cómo voy a saberlo?!\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "1693",
+      "original": "\"Don't be like that. I just want you to look...\"[lr]",
+      "traduccion": "\"No te pongas así. Solo quiero que mires...\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "1694",
+      "original": "\"I can't do it!\"",
+      "traduccion": "\"¡No puedo!\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "1695",
+      "original": "\"Gah, I can't take this![lr]",
+      "traduccion": "\"¡Agh, no aguanto más![lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "1696",
+      "original": "Look, just put something on... Th-that's right!\"",
+      "traduccion": "Mira, ponte cualquier cosa... ¡E-eso es!\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "1697",
+      "original": "\"Saber, put your armor on.\"[lr]",
+      "traduccion": "\"Saber, ponte la armadura\".[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "1698",
+      "original": "\"Eh...? Why? There's no enemy to fight here.\"[lr]",
+      "traduccion": "\"¿Eh...? ¿Por qué? Aquí no hay ningún enemigo con quien luchar\".[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "1699",
+      "original": "\"Just wear something...\"",
+      "traduccion": "\"Solo ponte algo...\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "1700",
+      "original": "\"...Will this do?\"[lr]",
+      "traduccion": "\"...¿Esto está bien?\"[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "1701",
+      "original": "\"...Ahhh...thank god.\"[lr]",
+      "traduccion": "\"...Aaah... Gracias a Dios\".[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "1702",
+      "original": "My tension drains out of me all at once, and I want to slump to the ground.",
+      "traduccion": "Se me va toda la tensión de golpe y me entran ganas de desplomarme."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "1703",
+      "original": "\"...Shirou?\"[lr]",
+      "traduccion": "\"...¿Shirou?\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "1704",
+      "original": "\"Hm?\"[lr]",
+      "traduccion": "\"¿Mmm?\"[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "1705",
+      "original": "\"I suppose this battle garb suits me after all.\"",
+      "traduccion": "\"Supongo que, después de todo, la ropa de combate es lo que mejor me queda\"."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "1706",
+      "original": "\"What?\"[lr]",
+      "traduccion": "\"¿Qué?\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "1707",
+      "original": "\"This is what I've always been.[lr]",
+      "traduccion": "\"Esto es lo que siempre he sido.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "1708",
+      "original": "I was never meant to wear splendor such as swimsuits and dresses...\"",
+      "traduccion": "Nunca estuve hecha para lucir esas galas, como los trajes de baño y los vestidos...\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "1709",
+      "original": "\"H-[wvl][shock vmax=20 time=400 count=-3]hold on!\"[lr]",
+      "traduccion": "\"¡E-[wvl][shock vmax=20 time=400 count=-3]espera!\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "1710",
+      "original": "\"No, don't try to comfort me.[lr]",
+      "traduccion": "\"No trates de consolarme.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "1711",
+      "original": "After seeing your consternation and subsequent relief, it's as plain as day to me.\"",
+      "traduccion": "Después de ver cómo te alteraste y cómo te calmaste enseguida, me queda clarísimo\"."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "1712",
+      "original": "\"You're misunderstanding. Anyone would panic seeing you nude!\"[lr]",
+      "traduccion": "\"Lo entendiste mal. ¡Cualquiera se pondría nervioso al verte desnuda!\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "1713",
+      "original": "\"Is that so? I don't...\"",
+      "traduccion": "\"¿Ah, sí? Yo no...\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "1714",
+      "original": "Her not knowing how she looks to others has me dumbstruck.[lr]",
+      "traduccion": "Me deja sin palabras que no sepa cómo la ven los demás.[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "1715",
+      "original": "Damn it, what can I say to appease her?",
+      "traduccion": "Rayos, ¿qué puedo decirle para tranquilizarla?"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "1716",
+      "original": "[font italic=1]\"Hmm hm hmm, oh yay, Big Brother is watching us, Big Brother is listening to us~\"[rf]",
+      "traduccion": "[font italic=1]\"Mmm, mmm, mmm. Qué bien, el Gran Hermano nos mira, el Gran Hermano nos escucha~\"[rf]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "1717",
+      "original": "...What the heck is that humming?[lr]",
+      "traduccion": "...¿Qué rayos está tarareando?[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "1718",
+      "original": "Wait. The only person who would hum something like this is obviously...[lr]",
+      "traduccion": "Un momento. La única persona que tararearía algo así es...[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "1719",
+      "original": "\"It's Taiga. She's on her way here.\"[lr]",
+      "traduccion": "\"Es Taiga. Viene hacia aquí\".[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "1720",
+      "original": "\"Wha...\"",
+      "traduccion": "\"Qué...\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "1721",
+      "original": "[font italic=1]\"We're all sons of Big Brother, so we love Big Brother, but we all know that the night we talk about our love, a black car will come~\"[rf]",
+      "traduccion": "[font italic=1]\"Todos somos hijos del Gran Hermano, y por eso lo queremos. Pero todos sabemos que, la noche en que hablemos de nuestro amor, vendrá un auto negro~\"[rf]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "1722",
+      "original": "\"S-S-Saber! Your outfit!\"[lr]",
+      "traduccion": "\"¡S-S-Saber! ¡Tu ropa!\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "1723",
+      "original": "\"Yes...? [cacheimage storage=セイバー鎧08a(中)][wvl][chgfg textoff=0 time=200 storage=セイバー鎧08a(中)]Oh no, she can't see me like this!\"",
+      "traduccion": "\"¿Sí...? [cacheimage storage=セイバー鎧08a(中)][wvl][chgfg textoff=0 time=200 storage=セイバー鎧08a(中)]¡Ay, no! ¡No me puede ver así!\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "1724",
+      "original": "[font italic=1]\"We'll all go to jail, and we learned in the gray walls, that we're all human, we're not Big Brother's sons, but...\"[rf]",
+      "traduccion": "[font italic=1]\"Todos iremos a la cárcel. Entre sus muros grises aprendimos que somos humanos, que no somos hijos del Gran Hermano, pero...\"[rf]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "1725",
+      "original": "\"Saber! Hide in here!\"[lr]",
+      "traduccion": "\"¡Saber! ¡Escóndete aquí!\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "1726",
+      "original": "I shove Saber into the closet.[lr]",
+      "traduccion": "Empujo a Saber dentro del armario.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "1727",
+      "original": "\"Shirou!?\"",
+      "traduccion": "\"¡¿Shirou?!\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "1728",
+      "original": "\"Oh no oh no, rats, stop the rats, rats rats! Oh no! Rats![lr]",
+      "traduccion": "\"¡Ay, no, ay, no! ¡Ratas! ¡Detengan a las ratas! ¡Ratas, ratas! ¡Ay, no! ¡Ratas![lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "1729",
+      "original": "Saber, are you here!?\"",
+      "traduccion": "¡¿Saber, estás aquí?!\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "1730",
+      "original": "\"...Huh? Shirou?\"[lr]",
+      "traduccion": "\"...¿Eh? ¿Shirou?\"[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "1731",
+      "original": "\"[shock vmax=20 time=300 count=-3]Hey. Saber isn't here.\"[lr]",
+      "traduccion": "\"[shock vmax=20 time=300 count=-3]Hola. Saber no está aquí\".[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "1732",
+      "original": "My nervous voice nearly cracks.",
+      "traduccion": "De los nervios, casi se me quiebra la voz."
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "1733",
+      "original": "\"Really? I wanted to talk to her about shopping today.[lr]",
+      "traduccion": "\"¿En serio? Quería hablar con ella sobre las compras de hoy.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "1734",
+      "original": "[chgfg textoff=0 storage=藤05b(中) time=300]You seem to think we just go on an epic adventure trying food around town, though.\"[lr]",
+      "traduccion": "[chgfg textoff=0 storage=藤05b(中) time=300]Aunque tú pareces creer que lo único que hacemos es recorrer la ciudad en una aventura épica para probar comida\".[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "1735",
+      "original": "\"Uh-huh. But isn't that nice to do once in a while?\"",
+      "traduccion": "\"Ajá. Pero da gusto hacer eso de vez en cuando, ¿no?\""
+    }
+  ]
+}

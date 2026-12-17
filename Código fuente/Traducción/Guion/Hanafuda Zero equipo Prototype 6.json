@@ -1,0 +1,287 @@
+{
+  "sha256_origen": "4d6c939920cda94b4a454133d689e0e9ba75ab47a1bcaae19868b43e4a2d882a",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/35bdnkaebuitf7d1vmsdvfbofa.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44845",
+      "original": "\"Is this...Fuyuki's Holy Grail Onsen? It's more like...\"",
+      "traduccion": "\"¿Este es... el Onsen del Holy Grail de Fuyuki? Se parece más a...\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44846",
+      "original": "\"It's exactly like our Greater Grail, right? Did we just fall for a trap?\"",
+      "traduccion": "\"Es igualito a nuestro Greater Grail, ¿verdad? ¿Acabamos de caer en una trampa?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44847",
+      "original": "\"No, we probably just took a wrong turn. I have a hunch we would be at the onsen now if we'd gone the other way at the fork.\"",
+      "traduccion": "\"No, probablemente tomamos el camino equivocado. Tengo el presentimiento de que ya estaríamos en el onsen si hubiéramos tomado el otro camino en la bifurcación.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "44848",
+      "original": "\"Really? Archer, I know you have a great nose for money and treasure...but I'm pretty sure this is where the ticket says to go.\"",
+      "traduccion": "\"¿En serio? Archer, sé que tienes buen olfato para el dinero y los tesoros... pero me parece que el boleto indica este sitio.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "44849",
+      "original": "\"Let me see... [wvl canskip=false time=200][hffgchg2 chara=アーチャーprt face=笑顔 pos=right time=400 twno=1][hfsigh layer=1]Ah, I see. We certainly are on the right path.\"",
+      "traduccion": "\"A ver... [wvl canskip=false time=200][hffgchg2 chara=アーチャーprt face=笑顔 pos=right time=400 twno=1][hfsigh layer=1]Ah, entiendo. Desde luego, vamos por el camino correcto.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "44850",
+      "original": "\"But enough about us. Saber! This is only about you.\"",
+      "traduccion": "\"Pero basta de hablar de nosotros. ¡Saber! Esto solo tiene que ver contigo.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "44851",
+      "original": "\"What? Why me?\"",
+      "traduccion": "\"¿Qué? ¿Por qué conmigo?\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "44853",
+      "original": "\"Mwahahaha! You still don't get it, you oaf!? This ticket isn't addressed to Ayaka!\"",
+      "traduccion": "\"¡Muajajajaja! ¿¡Todavía no lo entiendes, bruto!? ¡Este boleto no va dirigido a Ayaka!\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "44855",
+      "original": "\"It's a love letter aimed squarely at you!\"",
+      "traduccion": "\"¡Es una carta de amor con tu nombre!\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "44856",
+      "original": "\"Say what!? [wvl canskip=false time=150][wm canskip=0][hffgchg2 chara=セイバーprt face=哀 pos=left time=300 twno=2][hfsweat layer=0 ox=0 oy=0][hfangry layer=0][playstop time=1000 storage=bgm35.ogg]That means the person waiting for us is...!\"",
+      "traduccion": "\"¿¡Qué dices!? [wvl canskip=false time=150][wm canskip=0][hffgchg2 chara=セイバーprt face=哀 pos=left time=300 twno=2][hfsweat layer=0 ox=0 oy=0][hfangry layer=0][playstop time=1000 storage=bgm35.ogg]¡Eso significa que quien nos espera es...!\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "44857",
+      "original": "\"Saber! You finally came to see me!\"",
+      "traduccion": "\"¡Saber! ¡Por fin viniste a verme!\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "44860",
+      "original": "\"Aww, you look so pale. You must be so happy to see me your cheeks are spasming...\"",
+      "traduccion": "\"Ay, estás tan pálido. Debes de estar tan feliz de verme que hasta te tiemblan las mejillas...\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "44861",
+      "original": "\"I knew you were my Prince Charming, Saber! [wvl][hfpop layer=1]I love you! I love you so much I'd trade every life on Earth to be with you!\"",
+      "traduccion": "\"¡Sabía que eras mi príncipe azul, Saber! [wvl][hfpop layer=1]¡Te amo! ¡Te amo tanto que daría todas las vidas del planeta por estar contigo!\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "44862",
+      "original": "\"All right, let's bounce. Have fun, playboy.\"",
+      "traduccion": "\"Bien, vámonos. Diviértete, galán.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "44863",
+      "original": "\"Heh. Dropping out already? Time to pay the piper, Saber.\"",
+      "traduccion": "\"Je. ¿Ya te retiras? Es hora de pagar lo que debes, Saber.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "44865",
+      "original": "(Manaka Sajyou, my big sister of six years. She was also Saber's Master in the previous war, where she was pretty much invincible.)",
+      "traduccion": "(Manaka Sajyou. Mi hermana, seis años mayor que yo. También fue la Master de Saber en la guerra anterior, en la que fue prácticamente invencible)."
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "44866",
+      "original": "(I'd rather not talk about her, but to sum her up, she's a transcendentally gifted demon who won't die even when she's killed.)",
+      "traduccion": "(Preferiría no hablar de ella, pero en resumen es un demonio con un talento sobrenatural que ni siquiera muere cuando lo matan)."
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "44867",
+      "original": "\"Come here, Saber. I've prepared the most special bath ever for you.\"",
+      "traduccion": "\"Ven aquí, Saber. Te preparé el baño más especial de todos.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "44868",
+      "original": "\"Oh, would you like dinner first? Or...would you like [font italic=true]me[font italic=false] instead, just like last time with the Greater Grail?\"",
+      "traduccion": "\"Ah, ¿prefieres cenar primero? O... ¿me prefieres [font italic=true]a mí[font italic=false], como la última vez con el Greater Grail?\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "44869",
+      "original": "\"...Huh, you never told me about that, Saber. What happened between you and my sister in front of the Greater Grail?\"",
+      "traduccion": "\"...Vaya, nunca me contaste eso, Saber. ¿Qué pasó entre mi hermana y tú delante del Greater Grail?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "44870",
+      "original": "\"Th-this is all a misunderstanding! [wvl]You could say I backstabbed Manaka (with my sacred sword) when she was all twirly...\"",
+      "traduccion": "\"¡T-todo es un malentendido! [wvl]Podría decirse que apuñalé a Manaka por la espalda (con mi espada sagrada) cuando daba vueltas...\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "44871",
+      "original": "\"Huh? Y-you stabbed her in the back!? Really!?\"",
+      "traduccion": "\"¿Eh? ¿¡L-la apuñalaste por la espalda!? ¿¡En serio!?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "44872",
+      "original": "\"That's right![heart] It was a once-in-a-lifetime, passionate embrace. So...\"",
+      "traduccion": "\"¡Así es![heart] Fue un abrazo apasionado de los que solo se dan una vez en la vida. Por eso...\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "44873",
+      "original": "\"I'll do the same for you, Saber. Not from behind, but all over every nook and cranny of your body.\"",
+      "traduccion": "\"Haré lo mismo contigo, Saber. No por detrás, sino por todos los rincones de tu cuerpo.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "44874",
+      "original": "\"Like a big wreath of flowers. No, like the sparkling stars in the sky. I'll caress you with my tentacles until you're all sparkly and slurpy.[heart]\"",
+      "traduccion": "\"Como una gran corona de flores. No, como las estrellas brillantes del cielo. Te acariciaré con mis tentáculos hasta dejarte resplandeciente y cubierto de baba.[heart]\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "44875",
+      "original": "\"...Mrgh. That's not good, Manaka. I did betray you twice.\"",
+      "traduccion": "\"...Mmm. Eso no está bien, Manaka. Es verdad que te traicioné dos veces.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "44877",
+      "original": "\"The first time was from behind. The second time was when I made a pact with Ayaka. So I'm prepared for you to take revenge.\"",
+      "traduccion": "\"La primera fue por la espalda. La segunda fue cuando hice un pacto con Ayaka. Estoy preparado para que te vengues.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "44879",
+      "original": "\"Still, you should learn how to speak more like a heroine. A girl your age shouldn't be talking about tentacles, okay?[whitestar]\"",
+      "traduccion": "\"Aun así, deberías aprender a hablar más como una heroína. Una chica de tu edad no debería hablar de tentáculos, ¿de acuerdo?[whitestar]\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "44881",
+      "original": "\"Saber...! Yes, I'll do my best! How about a romantic Manaka slaughter flogging!?\"",
+      "traduccion": "\"¡Saber...! ¡Sí, haré todo lo que pueda! ¿¡Qué tal una romántica paliza mortal al estilo de Manaka!?\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "44882",
+      "original": "\"...You know, I've been thinking this for a while, but maybe you and my sister were meant for each other.\"",
+      "traduccion": "\"...Sabes, llevo un rato pensándolo, pero quizá mi hermana y tú estén hechos el uno para el otro.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "44883",
+      "original": "\"...They are both natural airheads. They might form an equally silly couple.\"",
+      "traduccion": "\"...Los dos son despistados por naturaleza. Harían una pareja igual de boba.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "44884",
+      "original": "\"That's right, people I don't really know. Saber and I are soulmates, and I won't let anyone get in the way of that.\"",
+      "traduccion": "\"Eso es, gente que apenas conozco. Saber y yo somos almas gemelas, y no dejaré que nadie se interponga.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "44885",
+      "original": "\"Actually...I don't need any of you here. I'll feed you all to the Greater Grail when I'm finished.\"",
+      "traduccion": "\"La verdad... no necesito que ninguno de ustedes esté aquí. Cuando termine, se los daré de comer al Greater Grail.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "44887",
+      "original": "\"...! So everyone looks all dead-eyed because of you!\"",
+      "traduccion": "\"¡...! ¡Así que por tu culpa todos tienen la mirada tan apagada!\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "44889",
+      "original": "\"That's right. I had nothing better to do while I was waiting for Saber, so I took over Fuyuki. We need a lot of guests to come to our wedding, anyway.\"",
+      "traduccion": "\"Así es. No tenía nada mejor que hacer mientras esperaba a Saber, así que me apoderé de Fuyuki. De todos modos, necesitamos muchos invitados para la boda.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "44890",
+      "original": "\"I'll turn them all into zombies afterward, of course.\"",
+      "traduccion": "\"Después los convertiré a todos en zombis, por supuesto.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "44891",
+      "original": "\"Ngh... I can't just let her do whatever she wants... I feel bad for her, but her very existence is evil...\"",
+      "traduccion": "\"Tsk... No puedo dejar que haga lo que quiera... Me da pena, pero su sola existencia es maligna...\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "44892",
+      "original": "\"Saber, Lancer, Archer! Let's go! This time, I'm putting my family shame to rest for good!\"",
+      "traduccion": "\"¡Saber, Lancer, Archer! ¡Vamos! ¡Esta vez acabaré para siempre con la vergüenza de mi familia!\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "44893",
+      "original": "\"Hehehe. Okay. Welcome to my world, you little nuisance. I'll kill some time with[line len=2][wvl canskip=false time=200][hfchance layer=0][hffgchg2 chara=愛歌 face=ジト目 pos=left time=400 twno=1][hfsweat layer=0 ox=0 oy=0]Huh? Family? You are? Even though you have such a plain design?\"",
+      "traduccion": "\"Je, je, je. Bien. Te doy la bienvenida a mi mundo, fastidio de niña. Pasaré un rato con[line len=2][wvl canskip=false time=200][hfchance layer=0][hffgchg2 chara=愛歌 face=ジト目 pos=left time=400 twno=1][hfsweat layer=0 ox=0 oy=0] ¿Eh? ¿Familia? ¿Tú? ¿Con ese diseño tan insípido?\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "44894",
+      "original": "\"Oh, gimme a break. You don't even recognize me!? [wvl][hfwww layer=1]How self-centered [font italic=true]are[font italic=false] you, big sister!?\"",
+      "traduccion": "\"Ay, por favor. ¿¡Ni siquiera me reconoces!? [wvl][hfwww layer=1]¿¡Qué tan egocéntrica [font italic=true]puedes ser[font italic=false], hermana!?\""
+    }
+  ]
+}

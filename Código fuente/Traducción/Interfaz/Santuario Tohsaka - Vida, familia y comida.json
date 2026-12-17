@@ -1,0 +1,567 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 1311,
+      "columna": "string",
+      "id": "150210",
+      "original": "Illness: Long",
+      "traduccion": "Enfermedad: Larga"
+    },
+    {
+      "linea": 1312,
+      "columna": "string",
+      "id": "150211",
+      "original": "Illness: Severe. Choose your doctor carefully",
+      "traduccion": "Enfermedad: Grave. Elige bien a tu médico"
+    },
+    {
+      "linea": 1313,
+      "columna": "string",
+      "id": "150212",
+      "original": "Illness: Long but no harm",
+      "traduccion": "Enfermedad: Larga, pero sin consecuencias"
+    },
+    {
+      "linea": 1314,
+      "columna": "string",
+      "id": "150213",
+      "original": "Illness: Will linger long",
+      "traduccion": "Enfermedad: Durará mucho tiempo"
+    },
+    {
+      "linea": 1315,
+      "columna": "string",
+      "id": "150214",
+      "original": "Illness: Long, but you'll get better",
+      "traduccion": "Enfermedad: Larga, pero te recuperarás"
+    },
+    {
+      "linea": 1316,
+      "columna": "string",
+      "id": "150215",
+      "original": "Illness: Severe",
+      "traduccion": "Enfermedad: Grave"
+    },
+    {
+      "linea": 1317,
+      "columna": "string",
+      "id": "150216",
+      "original": "Illness: Calm yourself first",
+      "traduccion": "Enfermedad: Primero cálmate"
+    },
+    {
+      "linea": 1318,
+      "columna": "string",
+      "id": "150217",
+      "original": "Illness: Not good",
+      "traduccion": "Enfermedad: Nada buena"
+    },
+    {
+      "linea": 1319,
+      "columna": "string",
+      "id": "150218",
+      "original": "Illness: Rich people beware",
+      "traduccion": "Enfermedad: Los ricos deben tener cuidado"
+    },
+    {
+      "linea": 1320,
+      "columna": "string",
+      "id": "150219",
+      "original": "Illness: Poor people will be fine",
+      "traduccion": "Enfermedad: A los pobres les irá bien"
+    },
+    {
+      "linea": 1321,
+      "columna": "string",
+      "id": "150220",
+      "original": "Illness: Don't wait until it's too late",
+      "traduccion": "Enfermedad: No esperes hasta que sea demasiado tarde"
+    },
+    {
+      "linea": 1322,
+      "columna": "string",
+      "id": "150221",
+      "original": "Illness: Sickness starts in the mind",
+      "traduccion": "Enfermedad: La enfermedad empieza en la mente"
+    },
+    {
+      "linea": 1323,
+      "columna": "string",
+      "id": "150222",
+      "original": "Illness: Ill health will creep up on you",
+      "traduccion": "Enfermedad: La mala salud te tomará por sorpresa"
+    },
+    {
+      "linea": 1324,
+      "columna": "string",
+      "id": "150223",
+      "original": "Mortality: A plenty long life",
+      "traduccion": "Vida y muerte: Una vida bastante larga"
+    },
+    {
+      "linea": 1325,
+      "columna": "string",
+      "id": "150224",
+      "original": "Mortality: Poor people will live",
+      "traduccion": "Vida y muerte: Los pobres vivirán"
+    },
+    {
+      "linea": 1326,
+      "columna": "string",
+      "id": "150225",
+      "original": "Mortality: Rich people beware",
+      "traduccion": "Vida y muerte: Los ricos deben tener cuidado"
+    },
+    {
+      "linea": 1327,
+      "columna": "string",
+      "id": "150226",
+      "original": "Mortality: Full and short",
+      "traduccion": "Vida y muerte: Plena y breve"
+    },
+    {
+      "linea": 1328,
+      "columna": "string",
+      "id": "150227",
+      "original": "Mortality: Live on",
+      "traduccion": "Vida y muerte: Sigue viviendo"
+    },
+    {
+      "linea": 1329,
+      "columna": "string",
+      "id": "150228",
+      "original": "Mortality: Die fighting",
+      "traduccion": "Vida y muerte: Muere peleando"
+    },
+    {
+      "linea": 1330,
+      "columna": "string",
+      "id": "150229",
+      "original": "Mortality: Vent the brain damage",
+      "traduccion": "Vida y muerte: Desahoga el daño cerebral"
+    },
+    {
+      "linea": 1331,
+      "columna": "string",
+      "id": "150230",
+      "original": "Mortality: I'll give you an easy death",
+      "traduccion": "Vida y muerte: Te daré una muerte sin sufrimiento"
+    },
+    {
+      "linea": 1332,
+      "columna": "string",
+      "id": "150231",
+      "original": "Mortality: It's alive!",
+      "traduccion": "Vida y muerte: ¡Está vivo!"
+    },
+    {
+      "linea": 1333,
+      "columna": "string",
+      "id": "150232",
+      "original": "Mortality: Junk?",
+      "traduccion": "Vida y muerte: ¿Chatarra?"
+    },
+    {
+      "linea": 1334,
+      "columna": "string",
+      "id": "150233",
+      "original": "Mortality: Zombies are people, too",
+      "traduccion": "Vida y muerte: Los zombis también son personas"
+    },
+    {
+      "linea": 1335,
+      "columna": "string",
+      "id": "150234",
+      "original": "Birth: Easy, a son",
+      "traduccion": "Nacimiento: Parto fácil, un hijo"
+    },
+    {
+      "linea": 1336,
+      "columna": "string",
+      "id": "150235",
+      "original": "Birth: Blessed with a son",
+      "traduccion": "Nacimiento: Tendrás la dicha de un hijo"
+    },
+    {
+      "linea": 1337,
+      "columna": "string",
+      "id": "150236",
+      "original": "Birth: Easy, a daughter",
+      "traduccion": "Nacimiento: Parto fácil, una hija"
+    },
+    {
+      "linea": 1338,
+      "columna": "string",
+      "id": "150237",
+      "original": "Birth: Blessed with a daughter",
+      "traduccion": "Nacimiento: Tendrás la dicha de una hija"
+    },
+    {
+      "linea": 1339,
+      "columna": "string",
+      "id": "150238",
+      "original": "Birth: Relax, it'll be easy",
+      "traduccion": "Nacimiento: Tranquilidad, será fácil"
+    },
+    {
+      "linea": 1340,
+      "columna": "string",
+      "id": "150239",
+      "original": "Birth: A little late",
+      "traduccion": "Nacimiento: Un poco tarde"
+    },
+    {
+      "linea": 1341,
+      "columna": "string",
+      "id": "150240",
+      "original": "Birth: Reason to worry",
+      "traduccion": "Nacimiento: Motivo de preocupación"
+    },
+    {
+      "linea": 1342,
+      "columna": "string",
+      "id": "150241",
+      "original": "Birth: Bring a lucky charm",
+      "traduccion": "Nacimiento: Lleva un amuleto"
+    },
+    {
+      "linea": 1343,
+      "columna": "string",
+      "id": "150242",
+      "original": "Birth: Be careful after delivery",
+      "traduccion": "Nacimiento: Ten cuidado después del parto"
+    },
+    {
+      "linea": 1344,
+      "columna": "string",
+      "id": "150243",
+      "original": "Birth: Raise your son right",
+      "traduccion": "Nacimiento: Cría bien a tu hijo"
+    },
+    {
+      "linea": 1345,
+      "columna": "string",
+      "id": "150244",
+      "original": "Birth: Raise your daughter right",
+      "traduccion": "Nacimiento: Cría bien a tu hija"
+    },
+    {
+      "linea": 1346,
+      "columna": "string",
+      "id": "150245",
+      "original": "Birth: Beware of the ninth month",
+      "traduccion": "Nacimiento: Cuidado con el noveno mes"
+    },
+    {
+      "linea": 1347,
+      "columna": "string",
+      "id": "150246",
+      "original": "Birth: A healthy child",
+      "traduccion": "Nacimiento: Un bebé sano"
+    },
+    {
+      "linea": 1348,
+      "columna": "string",
+      "id": "150247",
+      "original": "Birth: Tend to the mother",
+      "traduccion": "Nacimiento: Cuida a la madre"
+    },
+    {
+      "linea": 1349,
+      "columna": "string",
+      "id": "150248",
+      "original": "Birth: Name it carefully",
+      "traduccion": "Nacimiento: Elige bien su nombre"
+    },
+    {
+      "linea": 1350,
+      "columna": "string",
+      "id": "150249",
+      "original": "Birth: Healthy mother and child",
+      "traduccion": "Nacimiento: Madre y bebé sanos"
+    },
+    {
+      "linea": 1351,
+      "columna": "string",
+      "id": "150250",
+      "original": "Birth: Let me have a baby",
+      "traduccion": "Nacimiento: Déjame tener un bebé"
+    },
+    {
+      "linea": 1352,
+      "columna": "string",
+      "id": "150251",
+      "original": "Birth: Maybe it's your imagination",
+      "traduccion": "Nacimiento: Quizá sea tu imaginación"
+    },
+    {
+      "linea": 1353,
+      "columna": "string",
+      "id": "150252",
+      "original": "Birth: I will give birth to a monkey child",
+      "traduccion": "Nacimiento: Daré a luz a un monito"
+    },
+    {
+      "linea": 1354,
+      "columna": "string",
+      "id": "150253",
+      "original": "Birth: Twins, please",
+      "traduccion": "Nacimiento: Gemelos, por favor"
+    },
+    {
+      "linea": 1355,
+      "columna": "string",
+      "id": "150254",
+      "original": "Birth: Alternative",
+      "traduccion": "Nacimiento: Alternativa"
+    },
+    {
+      "linea": 1356,
+      "columna": "string",
+      "id": "150255",
+      "original": "Birth: EX-PLO-SION",
+      "traduccion": "Nacimiento: EX-PLO-SIÓN"
+    },
+    {
+      "linea": 1357,
+      "columna": "string",
+      "id": "150256",
+      "original": "Birth: I'm your child, you know",
+      "traduccion": "Nacimiento: Soy tu hijo, ¿sabes?"
+    },
+    {
+      "linea": 1358,
+      "columna": "string",
+      "id": "150257",
+      "original": "Birth: Love can start there",
+      "traduccion": "Nacimiento: El amor puede empezar ahí"
+    },
+    {
+      "linea": 1359,
+      "columna": "string",
+      "id": "150258",
+      "original": "Household: Harmony",
+      "traduccion": "Hogar: Armonía"
+    },
+    {
+      "linea": 1360,
+      "columna": "string",
+      "id": "150259",
+      "original": "Household: Discord",
+      "traduccion": "Hogar: Discordia"
+    },
+    {
+      "linea": 1361,
+      "columna": "string",
+      "id": "150260",
+      "original": "Household: New things bring chaos",
+      "traduccion": "Hogar: Las novedades traen caos"
+    },
+    {
+      "linea": 1362,
+      "columna": "string",
+      "id": "150261",
+      "original": "Household: Depends on the marriage",
+      "traduccion": "Hogar: Depende del matrimonio"
+    },
+    {
+      "linea": 1363,
+      "columna": "string",
+      "id": "150262",
+      "original": "Household: Depends on parent-child bond",
+      "traduccion": "Hogar: Depende del vínculo entre padres e hijos"
+    },
+    {
+      "linea": 1364,
+      "columna": "string",
+      "id": "150263",
+      "original": "Household: Like a boat on the open sea",
+      "traduccion": "Hogar: Como un barco en mar abierto"
+    },
+    {
+      "linea": 1365,
+      "columna": "string",
+      "id": "150264",
+      "original": "Household: Fights can be healthy",
+      "traduccion": "Hogar: Discutir puede ser sano"
+    },
+    {
+      "linea": 1366,
+      "columna": "string",
+      "id": "150265",
+      "original": "Household: Peaceful as always",
+      "traduccion": "Hogar: En paz como siempre"
+    },
+    {
+      "linea": 1367,
+      "columna": "string",
+      "id": "150266",
+      "original": "Household: Bonds will deepen",
+      "traduccion": "Hogar: Los lazos se estrecharán"
+    },
+    {
+      "linea": 1368,
+      "columna": "string",
+      "id": "150267",
+      "original": "Household: Crumble like a sand castle",
+      "traduccion": "Hogar: Se derrumbará como un castillo de arena"
+    },
+    {
+      "linea": 1369,
+      "columna": "string",
+      "id": "150268",
+      "original": "Household: See you in court",
+      "traduccion": "Hogar: Nos vemos en los tribunales"
+    },
+    {
+      "linea": 1370,
+      "columna": "string",
+      "id": "150269",
+      "original": "Care: Big drawbacks",
+      "traduccion": "Cuidados: Grandes desventajas"
+    },
+    {
+      "linea": 1371,
+      "columna": "string",
+      "id": "150270",
+      "original": "Care: Not for you",
+      "traduccion": "Cuidados: No es para ti"
+    },
+    {
+      "linea": 1372,
+      "columna": "string",
+      "id": "150271",
+      "original": "Care: Make the effort for good luck",
+      "traduccion": "Cuidados: Esfuérzate para tener buena suerte"
+    },
+    {
+      "linea": 1373,
+      "columna": "string",
+      "id": "150272",
+      "original": "Care: They need tough love",
+      "traduccion": "Cuidados: Necesitan cariño con firmeza"
+    },
+    {
+      "linea": 1374,
+      "columna": "string",
+      "id": "150273",
+      "original": "Care: Pep talk for good luck",
+      "traduccion": "Cuidados: Unas palabras de ánimo traen buena suerte"
+    },
+    {
+      "linea": 1375,
+      "columna": "string",
+      "id": "150274",
+      "original": "Care: Happy for your encouragement",
+      "traduccion": "Cuidados: Le alegra tu apoyo"
+    },
+    {
+      "linea": 1376,
+      "columna": "string",
+      "id": "150275",
+      "original": "Care: Master",
+      "traduccion": "Cuidados: Master"
+    },
+    {
+      "linea": 1377,
+      "columna": "string",
+      "id": "150276",
+      "original": "Care: All for nothing",
+      "traduccion": "Cuidados: Todo en vano"
+    },
+    {
+      "linea": 1378,
+      "columna": "string",
+      "id": "150277",
+      "original": "Food & drink: Abstain",
+      "traduccion": "Comida y bebida: Abstente"
+    },
+    {
+      "linea": 1379,
+      "columna": "string",
+      "id": "150278",
+      "original": "Food & drink: Careful not to drink too much",
+      "traduccion": "Comida y bebida: Cuidado con beber demasiado"
+    },
+    {
+      "linea": 1380,
+      "columna": "string",
+      "id": "150279",
+      "original": "Food & drink: Avoid spoiled food",
+      "traduccion": "Comida y bebida: Evita la comida en mal estado"
+    },
+    {
+      "linea": 1381,
+      "columna": "string",
+      "id": "150280",
+      "original": "Food & drink: Seconds, good luck",
+      "traduccion": "Comida y bebida: Repetir plato trae buena suerte"
+    },
+    {
+      "linea": 1382,
+      "columna": "string",
+      "id": "150281",
+      "original": "Food & drink: Free food, good luck",
+      "traduccion": "Comida y bebida: La comida gratis trae buena suerte"
+    },
+    {
+      "linea": 1383,
+      "columna": "string",
+      "id": "150282",
+      "original": "Food & drink: Gluttony is bad luck",
+      "traduccion": "Comida y bebida: La gula trae mala suerte"
+    },
+    {
+      "linea": 1384,
+      "columna": "string",
+      "id": "150283",
+      "original": "Food & drink: Convenience store food is enough",
+      "traduccion": "Comida y bebida: Con comida de la tienda basta"
+    },
+    {
+      "linea": 1385,
+      "columna": "string",
+      "id": "150284",
+      "original": "Food & drink: Udon day",
+      "traduccion": "Comida y bebida: Día de udon"
+    },
+    {
+      "linea": 1386,
+      "columna": "string",
+      "id": "150285",
+      "original": "Food & drink: Soba day",
+      "traduccion": "Comida y bebida: Día de soba"
+    },
+    {
+      "linea": 1387,
+      "columna": "string",
+      "id": "150286",
+      "original": "Food & drink: Settle for spaghetti and salt",
+      "traduccion": "Comida y bebida: Confórmate con espaguetis y sal"
+    },
+    {
+      "linea": 1388,
+      "columna": "string",
+      "id": "150287",
+      "original": "Food & drink: Flour's the real deal",
+      "traduccion": "Comida y bebida: La harina es lo que importa"
+    },
+    {
+      "linea": 1389,
+      "columna": "string",
+      "id": "150288",
+      "original": "Food & drink: Drink milk to grow, huh",
+      "traduccion": "Comida y bebida: Para crecer hay que tomar leche, ¿eh?"
+    },
+    {
+      "linea": 1390,
+      "columna": "string",
+      "id": "150289",
+      "original": "Food & drink: Okonomiyaki bowl",
+      "traduccion": "Comida y bebida: Tazón de okonomiyaki"
+    }
+  ]
+}

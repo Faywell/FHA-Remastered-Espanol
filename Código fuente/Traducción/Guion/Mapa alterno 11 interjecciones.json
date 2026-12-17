@@ -1,0 +1,21 @@
+{
+  "sha256_origen": "6fab44e50dd3cb14965fb9fbaa074392f5bd9310266576ab930767e0e0f24dd3",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4srpcang4drd31p2frat56b4kl.epk",
+  "entradas": [
+    {
+      "linea": 475,
+      "columna": "text",
+      "id": "36864",
+      "original": "\"Huh?\"",
+      "traduccion": "\"¿Eh?\""
+    },
+    {
+      "linea": 648,
+      "columna": "text",
+      "id": "37037",
+      "original": "\"Huh?\"",
+      "traduccion": "\"¿Eh?\""
+    }
+  ]
+}

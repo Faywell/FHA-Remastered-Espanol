@@ -1,0 +1,532 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4700,
+      "columna": "string",
+      "id": "324213",
+      "original": "体は手役でできている……",
+      "traduccion": "Mi cuerpo está hecho de combinaciones..."
+    },
+    {
+      "linea": 4701,
+      "columna": "string",
+      "id": "324214",
+      "original": "得意だと言っただろう？",
+      "traduccion": "¿No te dije que se me daba bien?"
+    },
+    {
+      "linea": 4702,
+      "columna": "string",
+      "id": "324215",
+      "original": "キー札だな、もらっていくぞ",
+      "traduccion": "Es una carta clave. Me la quedo."
+    },
+    {
+      "linea": 4703,
+      "columna": "string",
+      "id": "324216",
+      "original": "貴様らにはすぎた札だ",
+      "traduccion": "Esa carta les queda grande."
+    },
+    {
+      "linea": 4704,
+      "columna": "string",
+      "id": "324217",
+      "original": "そう来るだろうよ",
+      "traduccion": "Sabía que harías eso."
+    },
+    {
+      "linea": 4705,
+      "columna": "string",
+      "id": "324218",
+      "original": "手の早いヤツだ",
+      "traduccion": "Qué rápido eres con las manos."
+    },
+    {
+      "linea": 4706,
+      "columna": "string",
+      "id": "324219",
+      "original": "チッ、持っていけ",
+      "traduccion": "Tsk, llévatela."
+    },
+    {
+      "linea": 4707,
+      "columna": "string",
+      "id": "324220",
+      "original": "……まずい事になったな……",
+      "traduccion": "...Esto se ha puesto feo..."
+    },
+    {
+      "linea": 4708,
+      "columna": "string",
+      "id": "324221",
+      "original": "フッ、甘いな",
+      "traduccion": "Je. Qué ingenuos."
+    },
+    {
+      "linea": 4709,
+      "columna": "string",
+      "id": "324222",
+      "original": "言われるまでもない！",
+      "traduccion": "¡No hace falta que me lo digas!"
+    },
+    {
+      "linea": 4710,
+      "columna": "string",
+      "id": "324223",
+      "original": "覆水、盆に返らずか……",
+      "traduccion": "No se puede devolver el agua derramada a su cuenco..."
+    },
+    {
+      "linea": 4711,
+      "columna": "string",
+      "id": "324224",
+      "original": "それだ、いただこう",
+      "traduccion": "Esa misma. Me la llevo."
+    },
+    {
+      "linea": 4712,
+      "columna": "string",
+      "id": "324225",
+      "original": "どうかな、キャス狐くん？",
+      "traduccion": "¿Qué te parece, Casko?"
+    },
+    {
+      "linea": 4713,
+      "columna": "string",
+      "id": "324226",
+      "original": "いちいち腹黒いな、君は……",
+      "traduccion": "Qué retorcida eres en todo..."
+    },
+    {
+      "linea": 4714,
+      "columna": "string",
+      "id": "324227",
+      "original": "この調子でいこう",
+      "traduccion": "Sigamos así."
+    },
+    {
+      "linea": 4715,
+      "columna": "string",
+      "id": "324228",
+      "original": "く、ぬかった……！",
+      "traduccion": "U-uf, metí la pata..."
+    },
+    {
+      "linea": 4716,
+      "columna": "string",
+      "id": "324230",
+      "original": "……いいから働きなさい",
+      "traduccion": "...Deja de hablar y ponte a trabajar."
+    },
+    {
+      "linea": 4717,
+      "columna": "string",
+      "id": "324231",
+      "original": "……まあ、仕方あるまい",
+      "traduccion": "...Bueno, no hay más remedio."
+    },
+    {
+      "linea": 4718,
+      "columna": "string",
+      "id": "324232",
+      "original": "アイアスがあれば防げるのだが……",
+      "traduccion": "Si tuviera Rho Aias, podría detenerlo..."
+    },
+    {
+      "linea": 4719,
+      "columna": "string",
+      "id": "324233",
+      "original": "最終形じゃないのでね",
+      "traduccion": "Es que esta no es la forma final."
+    },
+    {
+      "linea": 4720,
+      "columna": "string",
+      "id": "324234",
+      "original": "我が骨子は捻れ狂う―――",
+      "traduccion": "Mi estructura se retuerce sin control..."
+    },
+    {
+      "linea": 4721,
+      "columna": "string",
+      "id": "324235",
+      "original": "下手の考え休むに……いや失敬",
+      "traduccion": "Cuando un torpe se pone a pensar... No, disculpa."
+    },
+    {
+      "linea": 4722,
+      "columna": "string",
+      "id": "324236",
+      "original": "花札はフィーリングだよ",
+      "traduccion": "El Hanafuda es cuestión de intuición."
+    },
+    {
+      "linea": 4723,
+      "columna": "string",
+      "id": "324237",
+      "original": "一発逆転がお好きなようで",
+      "traduccion": "Se ve que te gusta dar vuelta la partida de un golpe."
+    },
+    {
+      "linea": 4724,
+      "columna": "string",
+      "id": "324238",
+      "original": "勝負師と言ってほしいね",
+      "traduccion": "Prefiero que me llames un jugador de verdad."
+    },
+    {
+      "linea": 4725,
+      "columna": "string",
+      "id": "324239",
+      "original": "いざ尋常に、勝負です～♪",
+      "traduccion": "¡Ahora sí, a jugar limpio! ♪"
+    },
+    {
+      "linea": 4726,
+      "columna": "string",
+      "id": "324240",
+      "original": "ふふふ、私の独壇場とみました！",
+      "traduccion": "Je, je, je. ¡Este es mi terreno!"
+    },
+    {
+      "linea": 4727,
+      "columna": "string",
+      "id": "324241",
+      "original": "アチャ男さん、花札の腕前は？",
+      "traduccion": "Señor Archer, ¿qué tal se le da el Hanafuda?"
+    },
+    {
+      "linea": 4728,
+      "columna": "string",
+      "id": "324242",
+      "original": "分かってなかったんですかぁ！？",
+      "traduccion": "¿¡No lo habías entendido!?"
+    },
+    {
+      "linea": 4729,
+      "columna": "string",
+      "id": "324243",
+      "original": "ふふふ、ちょろいですねぇ",
+      "traduccion": "Je, je, je. Qué fácil."
+    },
+    {
+      "linea": 4730,
+      "columna": "string",
+      "id": "324244",
+      "original": "一役、いただきです♪",
+      "traduccion": "Me llevo una combinación ♪"
+    },
+    {
+      "linea": 4731,
+      "columna": "string",
+      "id": "324245",
+      "original": "おや、これは吉兆",
+      "traduccion": "Vaya, esto es un buen augurio."
+    },
+    {
+      "linea": 4732,
+      "columna": "string",
+      "id": "324246",
+      "original": "可憐な手さばき、ご堪能くださいませ[heart]",
+      "traduccion": "Disfruten de mi delicada destreza con las cartas.[heart]"
+    },
+    {
+      "linea": 4733,
+      "columna": "string",
+      "id": "324247",
+      "original": "ではでは、遠慮なく[heart]",
+      "traduccion": "Bueno, bueno, con su permiso.[heart]"
+    },
+    {
+      "linea": 4734,
+      "columna": "string",
+      "id": "324248",
+      "original": "ふふふ、ごめんあそばせ？",
+      "traduccion": "Je, je, je. ¿Me disculpan?"
+    },
+    {
+      "linea": 4735,
+      "columna": "string",
+      "id": "324249",
+      "original": "ほほほ。良妻のたしなみです",
+      "traduccion": "Jo, jo, jo. Es parte de ser una buena esposa."
+    },
+    {
+      "linea": 4736,
+      "columna": "string",
+      "id": "324250",
+      "original": "はい、イカサマは自重しています♪",
+      "traduccion": "Sí, me estoy conteniendo para no hacer trampa ♪"
+    },
+    {
+      "linea": 4737,
+      "columna": "string",
+      "id": "324251",
+      "original": "ありゃりゃ",
+      "traduccion": "Uy, uy."
+    },
+    {
+      "linea": 4738,
+      "columna": "string",
+      "id": "324252",
+      "original": "無駄骨ですか……",
+      "traduccion": "Así que fue en vano..."
+    },
+    {
+      "linea": 4739,
+      "columna": "string",
+      "id": "324253",
+      "original": "んー、タマモちゃん、ファイ！",
+      "traduccion": "Mmm, ¡vamos, Tamamo-chan!"
+    },
+    {
+      "linea": 4740,
+      "columna": "string",
+      "id": "324254",
+      "original": "パッとしませんねぇ",
+      "traduccion": "No es gran cosa, ¿verdad?"
+    },
+    {
+      "linea": 4741,
+      "columna": "string",
+      "id": "324255",
+      "original": "口ほどではありません？",
+      "traduccion": "¿No era para tanto como decían?"
+    },
+    {
+      "linea": 4742,
+      "columna": "string",
+      "id": "324256",
+      "original": "欲まるだしな私たちでした[heart]",
+      "traduccion": "Ya no podíamos disimular nuestra codicia.[heart]"
+    },
+    {
+      "linea": 4743,
+      "columna": "string",
+      "id": "324257",
+      "original": "ああ、もったいのうございます……",
+      "traduccion": "Ah, qué desperdicio..."
+    },
+    {
+      "linea": 4744,
+      "columna": "string",
+      "id": "324258",
+      "original": "バリバリ呪うぞ[heart]",
+      "traduccion": "Te voy a maldecir con todas mis fuerzas.[heart]"
+    },
+    {
+      "linea": 4745,
+      "columna": "string",
+      "id": "324259",
+      "original": "王様も素敵ですー☆",
+      "traduccion": "¡Su Majestad también es genial! ☆"
+    },
+    {
+      "linea": 4746,
+      "columna": "string",
+      "id": "324260",
+      "original": "お高いの、ゲット～♪",
+      "traduccion": "¡Me llevo la cara! ♪"
+    },
+    {
+      "linea": 4747,
+      "columna": "string",
+      "id": "324261",
+      "original": "これは譲れませんねぇ",
+      "traduccion": "Esta no la voy a ceder."
+    },
+    {
+      "linea": 4748,
+      "columna": "string",
+      "id": "324262",
+      "original": "あー、それですかー！？",
+      "traduccion": "Ah, ¿¡esa!?"
+    },
+    {
+      "linea": 4749,
+      "columna": "string",
+      "id": "324263",
+      "original": "抜け目ないですねぇ……",
+      "traduccion": "No se te escapa una..."
+    },
+    {
+      "linea": 4750,
+      "columna": "string",
+      "id": "324264",
+      "original": "持っていっちゃうんですかぁ！？",
+      "traduccion": "¿¡Se la va a llevar!?"
+    },
+    {
+      "linea": 4751,
+      "columna": "string",
+      "id": "324265",
+      "original": "手加減してくださーい！",
+      "traduccion": "¡Téngame un poco de consideración!"
+    },
+    {
+      "linea": 4752,
+      "columna": "string",
+      "id": "324266",
+      "original": "王様、これそういうゲームじゃないですよ",
+      "traduccion": "Majestad, el juego no va de eso."
+    },
+    {
+      "linea": 4753,
+      "columna": "string",
+      "id": "324267",
+      "original": "遠慮なくいただきます[heart]",
+      "traduccion": "Me la llevo, con permiso.[heart]"
+    },
+    {
+      "linea": 4754,
+      "columna": "string",
+      "id": "324268",
+      "original": "赤王様、あれあれ",
+      "traduccion": "Majestad de Rojo, mire eso."
+    },
+    {
+      "linea": 4755,
+      "columna": "string",
+      "id": "324269",
+      "original": "そんなぁ、せっかくの月見花見なのに～",
+      "traduccion": "No puede ser... ¡Y justo cuando podía apreciar la luna y las flores!"
+    },
+    {
+      "linea": 4756,
+      "columna": "string",
+      "id": "324270",
+      "original": "私の勝ちですねぇ！",
+      "traduccion": "¡Gané yo!"
+    },
+    {
+      "linea": 4757,
+      "columna": "string",
+      "id": "324271",
+      "original": "すごく……キザ男です……",
+      "traduccion": "Qué... presumido..."
+    },
+    {
+      "linea": 4758,
+      "columna": "string",
+      "id": "324272",
+      "original": "ふふふ、お粗末さまでした[heart]",
+      "traduccion": "Je, je, je. Era poca cosa.[heart]"
+    },
+    {
+      "linea": 4759,
+      "columna": "string",
+      "id": "324273",
+      "original": "まだまだここからです！",
+      "traduccion": "¡Lo mejor empieza ahora!"
+    },
+    {
+      "linea": 4760,
+      "columna": "string",
+      "id": "324274",
+      "original": "いまだ、ワガママシールド！",
+      "traduccion": "¡Ahora! ¡Escudo del Capricho!"
+    },
+    {
+      "linea": 4761,
+      "columna": "string",
+      "id": "324275",
+      "original": "あいたたたたたた！",
+      "traduccion": "¡Ay, ay, ay, ay, ay!"
+    },
+    {
+      "linea": 4762,
+      "columna": "string",
+      "id": "324276",
+      "original": "ええ、明日から本気だす、んですよね？",
+      "traduccion": "Sí, mañana empezarás a tomártelo en serio, ¿no?"
+    },
+    {
+      "linea": 4763,
+      "columna": "string",
+      "id": "324277",
+      "original": "なんかずるーい！",
+      "traduccion": "¡Eso no se vale!"
+    },
+    {
+      "linea": 4764,
+      "columna": "string",
+      "id": "324278",
+      "original": "ひゃー、痛いのはイヤですぅー！",
+      "traduccion": "¡Ay! ¡No quiero que me duela!"
+    },
+    {
+      "linea": 4765,
+      "columna": "string",
+      "id": "324279",
+      "original": "そこ、スペックが落ちてないか！？",
+      "traduccion": "¿¡Eso no perdió potencia!?"
+    },
+    {
+      "linea": 4766,
+      "columna": "string",
+      "id": "324280",
+      "original": "ふふふ、この程度では済ませません",
+      "traduccion": "Je, je, je. No lo voy a dejar así."
+    },
+    {
+      "linea": 4767,
+      "columna": "string",
+      "id": "324281",
+      "original": "天照らす　朔月満ちて　天隠す―――\tようはバリアーです、はい！",
+      "traduccion": "El cielo se ilumina, la luna nueva se llena y el cielo se oculta...\t¡En resumen, es una barrera!"
+    },
+    {
+      "linea": 4768,
+      "columna": "string",
+      "id": "324282",
+      "original": "時は金なり……金言ですねぇ",
+      "traduccion": "El tiempo es oro... Nunca mejor dicho."
+    },
+    {
+      "linea": 4769,
+      "columna": "string",
+      "id": "324283",
+      "original": "ふぁ～あ……私、眠っちゃいましたぁ～",
+      "traduccion": "Aaah... Me quedé dormida..."
+    },
+    {
+      "linea": 4770,
+      "columna": "string",
+      "id": "324284",
+      "original": "はりあっぷ、ハリーフォックス！",
+      "traduccion": "¡Date prisa, zorro veloz!"
+    },
+    {
+      "linea": 4771,
+      "columna": "string",
+      "id": "324285",
+      "original": "みこ～ん♪　……って、なにやらせるんですかぁ！？",
+      "traduccion": "¡Micooon! ♪ ...¿¡Qué me haces hacer!?"
+    },
+    {
+      "linea": 4772,
+      "columna": "string",
+      "id": "324286",
+      "original": "あら、破れかぶれです？",
+      "traduccion": "Vaya, ¿ya juegas a la desesperada?"
+    },
+    {
+      "linea": 4773,
+      "columna": "string",
+      "id": "324287",
+      "original": "開幕だ、始めよう！",
+      "traduccion": "¡Se alza el telón! ¡Empecemos!"
+    },
+    {
+      "linea": 4774,
+      "columna": "string",
+      "id": "324288",
+      "original": "うむ、花魁というヤツだな！　似合うぞ！",
+      "traduccion": "¡Mmm, así que esto es una oiran! ¡Te queda bien!"
+    }
+  ]
+}

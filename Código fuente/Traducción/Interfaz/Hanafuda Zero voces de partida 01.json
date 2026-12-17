@@ -1,0 +1,609 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4518,
+      "columna": "string",
+      "id": "324031",
+      "original": "With my apologies...",
+      "traduccion": "Con mis disculpas..."
+    },
+    {
+      "linea": 4519,
+      "columna": "string",
+      "id": "324032",
+      "original": "This is good.",
+      "traduccion": "Esto va bien."
+    },
+    {
+      "linea": 4520,
+      "columna": "string",
+      "id": "324033",
+      "original": "Huh? No...",
+      "traduccion": "¿Eh? No..."
+    },
+    {
+      "linea": 4521,
+      "columna": "string",
+      "id": "324034",
+      "original": "What a dilemma...",
+      "traduccion": "Qué dilema..."
+    },
+    {
+      "linea": 4522,
+      "columna": "string",
+      "id": "324035",
+      "original": "Ruthless, aren't you?",
+      "traduccion": "Qué implacable, ¿no?"
+    },
+    {
+      "linea": 4523,
+      "columna": "string",
+      "id": "324036",
+      "original": "What's going on?",
+      "traduccion": "¿Qué está pasando?"
+    },
+    {
+      "linea": 4524,
+      "columna": "string",
+      "id": "324037",
+      "original": "You wanted that?",
+      "traduccion": "¿Querías esa?"
+    },
+    {
+      "linea": 4525,
+      "columna": "string",
+      "id": "324038",
+      "original": "Now's our chance, Saber!",
+      "traduccion": "¡Es nuestra oportunidad, Saber!"
+    },
+    {
+      "linea": 4526,
+      "columna": "string",
+      "id": "324039",
+      "original": "Well, it doesn't pay to be greedy.",
+      "traduccion": "Bueno, la codicia no ayuda."
+    },
+    {
+      "linea": 4527,
+      "columna": "string",
+      "id": "324040",
+      "original": "Oh, no...",
+      "traduccion": "Ay, no..."
+    },
+    {
+      "linea": 4528,
+      "columna": "string",
+      "id": "324041",
+      "original": "Hanafuda is fun, Saber.",
+      "traduccion": "El Hanafuda es divertido, Saber."
+    },
+    {
+      "linea": 4529,
+      "columna": "string",
+      "id": "324042",
+      "original": "Thank you, Saber. I survived thanks to you.",
+      "traduccion": "Gracias, Saber. Sobreviví gracias a ti."
+    },
+    {
+      "linea": 4530,
+      "columna": "string",
+      "id": "324043",
+      "original": "O-oh... I'm sorry, my love.",
+      "traduccion": "A-ah... Lo siento, amor mío."
+    },
+    {
+      "linea": 4531,
+      "columna": "string",
+      "id": "324044",
+      "original": "It's all right, Saber. Trust your Master.",
+      "traduccion": "Está bien, Saber. Confía en tu Master."
+    },
+    {
+      "linea": 4532,
+      "columna": "string",
+      "id": "324045",
+      "original": "That was rather rude.",
+      "traduccion": "Eso fue bastante grosero."
+    },
+    {
+      "linea": 4533,
+      "columna": "string",
+      "id": "324046",
+      "original": "Be careful, Saber!",
+      "traduccion": "¡Ten cuidado, Saber!"
+    },
+    {
+      "linea": 4534,
+      "columna": "string",
+      "id": "324047",
+      "original": "I'm not done yet!",
+      "traduccion": "¡Aún no he terminado!"
+    },
+    {
+      "linea": 4535,
+      "columna": "string",
+      "id": "324048",
+      "original": "Is this our chance, my love?",
+      "traduccion": "¿Es nuestra oportunidad, amor mío?"
+    },
+    {
+      "linea": 4536,
+      "columna": "string",
+      "id": "324049",
+      "original": "Please, take your time.",
+      "traduccion": "Por favor, tómate tu tiempo."
+    },
+    {
+      "linea": 4537,
+      "columna": "string",
+      "id": "324050",
+      "original": "It looks like you've been caught in Kiritsugu's stratagem.",
+      "traduccion": "Parece que caíste en la trampa de Kiritsugu."
+    },
+    {
+      "linea": 4538,
+      "columna": "string",
+      "id": "324051",
+      "original": "Go with good fortune, Saber!",
+      "traduccion": "¡Que la suerte te acompañe, Saber!"
+    },
+    {
+      "linea": 4539,
+      "columna": "string",
+      "id": "324052",
+      "original": "Please... Come to me, Saber!",
+      "traduccion": "Por favor... ¡Ven a mí, Saber!"
+    },
+    {
+      "linea": 4540,
+      "columna": "string",
+      "id": "324053",
+      "original": "It's a battle of speed this time, Lancer!",
+      "traduccion": "¡Esta vez gana el más rápido, Lancer!"
+    },
+    {
+      "linea": 4541,
+      "columna": "string",
+      "id": "324054",
+      "original": "I'm counting on you, Archer!",
+      "traduccion": "¡Cuento contigo, Archer!"
+    },
+    {
+      "linea": 4542,
+      "columna": "string",
+      "id": "324055",
+      "original": "Hey, stop bickering!",
+      "traduccion": "¡Oigan, dejen de pelear!"
+    },
+    {
+      "linea": 4543,
+      "columna": "string",
+      "id": "324056",
+      "original": "Let's get started, everyone!",
+      "traduccion": "¡Vamos a empezar, todos!"
+    },
+    {
+      "linea": 4544,
+      "columna": "string",
+      "id": "324057",
+      "original": "One thing at a time...",
+      "traduccion": "Una cosa a la vez..."
+    },
+    {
+      "linea": 4545,
+      "columna": "string",
+      "id": "324058",
+      "original": "Okay, that's one.",
+      "traduccion": "Bien, ya tengo una."
+    },
+    {
+      "linea": 4546,
+      "columna": "string",
+      "id": "324059",
+      "original": "Oh, three cards, Saber.",
+      "traduccion": "Ah, tres cartas, Saber."
+    },
+    {
+      "linea": 4547,
+      "columna": "string",
+      "id": "324060",
+      "original": "It's lopsided.",
+      "traduccion": "Está desequilibrado."
+    },
+    {
+      "linea": 4548,
+      "columna": "string",
+      "id": "324061",
+      "original": "You like these, right, Archer?",
+      "traduccion": "Te gustan estas, ¿no, Archer?"
+    },
+    {
+      "linea": 4549,
+      "columna": "string",
+      "id": "324062",
+      "original": "Yay!",
+      "traduccion": "¡Bien!"
+    },
+    {
+      "linea": 4550,
+      "columna": "string",
+      "id": "324063",
+      "original": "Too bad.",
+      "traduccion": "Qué lástima."
+    },
+    {
+      "linea": 4551,
+      "columna": "string",
+      "id": "324064",
+      "original": "Going smoothly![humming]",
+      "traduccion": "¡Todo va sobre ruedas![humming]"
+    },
+    {
+      "linea": 4552,
+      "columna": "string",
+      "id": "324065",
+      "original": "Th-thanks. This is just normal, though.",
+      "traduccion": "G-gracias. Pero esto es normal."
+    },
+    {
+      "linea": 4553,
+      "columna": "string",
+      "id": "324066",
+      "original": "Huh, I can't take it?",
+      "traduccion": "¿Eh? ¿No la puedo tomar?"
+    },
+    {
+      "linea": 4554,
+      "columna": "string",
+      "id": "324067",
+      "original": "Ugh, wow... Stupid mistake...",
+      "traduccion": "Uf, vaya... Qué error más tonto..."
+    },
+    {
+      "linea": 4555,
+      "columna": "string",
+      "id": "324068",
+      "original": "I'm just average, you know.",
+      "traduccion": "Soy de lo más normal, ¿sabes?"
+    },
+    {
+      "linea": 4557,
+      "columna": "string",
+      "id": "324070",
+      "original": "Argh, what a waste!",
+      "traduccion": "¡Uf, qué desperdicio!"
+    },
+    {
+      "linea": 4558,
+      "columna": "string",
+      "id": "324071",
+      "original": "Watch this, Saber!",
+      "traduccion": "¡Mira esto, Saber!"
+    },
+    {
+      "linea": 4559,
+      "columna": "string",
+      "id": "324072",
+      "original": "Hehe. Changed your opinion of me yet?",
+      "traduccion": "Je, je. ¿Ya cambiaste de opinión sobre mí?"
+    },
+    {
+      "linea": 4560,
+      "columna": "string",
+      "id": "324073",
+      "original": "Wow, that's flashy.",
+      "traduccion": "Vaya, qué llamativo."
+    },
+    {
+      "linea": 4561,
+      "columna": "string",
+      "id": "324074",
+      "original": "Yay, this is what I wanted!",
+      "traduccion": "¡Bien, esta era la que quería!"
+    },
+    {
+      "linea": 4562,
+      "columna": "string",
+      "id": "324075",
+      "original": "Someone grab that!",
+      "traduccion": "¡Que alguien la tome!"
+    },
+    {
+      "linea": 4563,
+      "columna": "string",
+      "id": "324076",
+      "original": "Aw, I had it...",
+      "traduccion": "Ay, ya la tenía..."
+    },
+    {
+      "linea": 4564,
+      "columna": "string",
+      "id": "324077",
+      "original": "Huh? I failed...?",
+      "traduccion": "¿Eh? ¿Fallé...?"
+    },
+    {
+      "linea": 4566,
+      "columna": "string",
+      "id": "324079",
+      "original": "This doesn't feel good.",
+      "traduccion": "Esto no me da buena espina."
+    },
+    {
+      "linea": 4567,
+      "columna": "string",
+      "id": "324080",
+      "original": "Now's our chance, Saber!",
+      "traduccion": "¡Es nuestra oportunidad, Saber!"
+    },
+    {
+      "linea": 4568,
+      "columna": "string",
+      "id": "324081",
+      "original": "Finish them off, Lancer!",
+      "traduccion": "¡Acaba con ellos, Lancer!"
+    },
+    {
+      "linea": 4569,
+      "columna": "string",
+      "id": "324082",
+      "original": "You've always got such sharp eyes, Archer!",
+      "traduccion": "¡No se te escapa nada, Archer!"
+    },
+    {
+      "linea": 4570,
+      "columna": "string",
+      "id": "324083",
+      "original": "No getting drunk!",
+      "traduccion": "¡Nada de emborracharse!"
+    },
+    {
+      "linea": 4571,
+      "columna": "string",
+      "id": "324084",
+      "original": "You had something up your sleeve...!",
+      "traduccion": "¡Tenías un as bajo la manga...!"
+    },
+    {
+      "linea": 4572,
+      "columna": "string",
+      "id": "324085",
+      "original": "Thanks, Saber.",
+      "traduccion": "Gracias, Saber."
+    },
+    {
+      "linea": 4573,
+      "columna": "string",
+      "id": "324086",
+      "original": "Good work, Lancer.",
+      "traduccion": "Buen trabajo, Lancer."
+    },
+    {
+      "linea": 4574,
+      "columna": "string",
+      "id": "324087",
+      "original": "Um... I don't really have anything to say to you, Archer.",
+      "traduccion": "Eh... No tengo nada que decirte, Archer."
+    },
+    {
+      "linea": 4575,
+      "columna": "string",
+      "id": "324088",
+      "original": "Y-yeah. I meant to do that!",
+      "traduccion": "¡S-sí! ¡Lo hice a propósito!"
+    },
+    {
+      "linea": 4576,
+      "columna": "string",
+      "id": "324089",
+      "original": "A-are you okay, Saber?",
+      "traduccion": "¿E-estás bien, Saber?"
+    },
+    {
+      "linea": 4577,
+      "columna": "string",
+      "id": "324090",
+      "original": "Here, Lancer. I'll put ointment on that!",
+      "traduccion": "Ven, Lancer. ¡Te pondré pomada!"
+    },
+    {
+      "linea": 4578,
+      "columna": "string",
+      "id": "324091",
+      "original": "Uh, yes... Thank you.",
+      "traduccion": "Eh, sí... Gracias."
+    },
+    {
+      "linea": 4579,
+      "columna": "string",
+      "id": "324092",
+      "original": "Ahh! No fair!",
+      "traduccion": "¡Ah! ¡No es justo!"
+    },
+    {
+      "linea": 4580,
+      "columna": "string",
+      "id": "324093",
+      "original": "I can keep going a little longer!",
+      "traduccion": "¡Aguanto un poco más!"
+    },
+    {
+      "linea": 4581,
+      "columna": "string",
+      "id": "324094",
+      "original": "Are you taking a break?",
+      "traduccion": "¿Estás descansando?"
+    },
+    {
+      "linea": 4582,
+      "columna": "string",
+      "id": "324095",
+      "original": "...Hello? Anyone home?",
+      "traduccion": "...¿Hola? ¿Hay alguien?"
+    },
+    {
+      "linea": 4583,
+      "columna": "string",
+      "id": "324096",
+      "original": "You're taking a long time... Are you planning a big move?",
+      "traduccion": "Te estás tardando mucho... ¿Estás preparando una gran jugada?"
+    },
+    {
+      "linea": 4584,
+      "columna": "string",
+      "id": "324097",
+      "original": "Saber, did you remember to lock the doors and windows?",
+      "traduccion": "Saber, ¿te acordaste de cerrar las puertas y las ventanas?"
+    },
+    {
+      "linea": 4585,
+      "columna": "string",
+      "id": "324098",
+      "original": "I-I'm okay. I got this!",
+      "traduccion": "E-estoy bien. ¡Puedo con esto!"
+    },
+    {
+      "linea": 4586,
+      "columna": "string",
+      "id": "324099",
+      "original": "I won't let it end like this!",
+      "traduccion": "¡No dejaré que termine así!"
+    },
+    {
+      "linea": 4602,
+      "columna": "string",
+      "id": "324115",
+      "original": "Unlucky bunch...",
+      "traduccion": "Qué mala suerte tienen..."
+    },
+    {
+      "linea": 4603,
+      "columna": "string",
+      "id": "324116",
+      "original": "Time for a massacre.",
+      "traduccion": "Hora de la masacre."
+    },
+    {
+      "linea": 4604,
+      "columna": "string",
+      "id": "324117",
+      "original": "Take this seriously, Manaka.",
+      "traduccion": "Tómatelo en serio, Manaka."
+    },
+    {
+      "linea": 4605,
+      "columna": "string",
+      "id": "324118",
+      "original": "One hand, one kill.",
+      "traduccion": "Una mano, una muerte."
+    },
+    {
+      "linea": 4606,
+      "columna": "string",
+      "id": "324119",
+      "original": "There's so much.",
+      "traduccion": "Hay muchísimo."
+    },
+    {
+      "linea": 4607,
+      "columna": "string",
+      "id": "324120",
+      "original": "...Score.",
+      "traduccion": "...Un punto."
+    },
+    {
+      "linea": 4608,
+      "columna": "string",
+      "id": "324121",
+      "original": "Don't mind Manaka.",
+      "traduccion": "No le hagas caso a Manaka."
+    },
+    {
+      "linea": 4609,
+      "columna": "string",
+      "id": "324122",
+      "original": "That's life.",
+      "traduccion": "Así es la vida."
+    },
+    {
+      "linea": 4610,
+      "columna": "string",
+      "id": "324123",
+      "original": "...I'm getting annoyed.",
+      "traduccion": "...Está empezando a molestarme."
+    },
+    {
+      "linea": 4611,
+      "columna": "string",
+      "id": "324124",
+      "original": "They're all no good.",
+      "traduccion": "No sirve ninguna."
+    },
+    {
+      "linea": 4612,
+      "columna": "string",
+      "id": "324125",
+      "original": "Couldn't get any worse.",
+      "traduccion": "Esto no puede empeorar."
+    },
+    {
+      "linea": 4613,
+      "columna": "string",
+      "id": "324126",
+      "original": "I-I was taking it easy on you.",
+      "traduccion": "S-solo estaba siendo amable contigo."
+    },
+    {
+      "linea": 4614,
+      "columna": "string",
+      "id": "324127",
+      "original": "We're teetering on a cliff's edge.",
+      "traduccion": "Estamos al borde del abismo."
+    },
+    {
+      "linea": 4615,
+      "columna": "string",
+      "id": "324128",
+      "original": "Double score.",
+      "traduccion": "Doble puntuación."
+    },
+    {
+      "linea": 4616,
+      "columna": "string",
+      "id": "324129",
+      "original": "Pardon me. I'll be taking that.",
+      "traduccion": "Con permiso. Me llevo esa."
+    },
+    {
+      "linea": 4617,
+      "columna": "string",
+      "id": "324130",
+      "original": "...Unforgivable.",
+      "traduccion": "...Imperdonable."
+    },
+    {
+      "linea": 4618,
+      "columna": "string",
+      "id": "324131",
+      "original": "...Ultra [whitestar] unforgivable.",
+      "traduccion": "...Súper [whitestar] imperdonable."
+    },
+    {
+      "linea": 4619,
+      "columna": "string",
+      "id": "324132",
+      "original": "I hope your head comes off...",
+      "traduccion": "Espero que se te caiga la cabeza..."
+    },
+    {
+      "linea": 4620,
+      "columna": "string",
+      "id": "324133",
+      "original": "It finally showed up.",
+      "traduccion": "Por fin salió."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "sha256_origen": "42dfde82244223031e9bb83ea9536cc499b95b76eacf7af540384dc3f57a3d34",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2kj0iudot276j9i7i3dnc0ib98.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "41641",
+      "original": "\"Promo art #3.\"",
+      "traduccion": "\"Arte promocional n.º 3.\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "41642",
+      "original": "\"Hmmm, Caren looks even weirder from the side.\"",
+      "traduccion": "\"Mmm. Caren se ve aún más rara de perfil.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "41643",
+      "original": "\"...Don't tell me you see her as competition?\"",
+      "traduccion": "\"...No me digas que la ves como competencia.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "41644",
+      "original": "\"No way. [wvl canskip=0 time=400]Deliberately not covering up isn't the same as failing to cover up...\"",
+      "traduccion": "\"Para nada. [wvl canskip=0 time=400]Una cosa es no cubrirse a propósito y otra es no conseguir cubrirse...\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "41645",
+      "original": "\"Did I just say something deep? [wvl canskip=0 time=400]Was that insightful?\"",
+      "traduccion": "\"¿Acabo de decir algo profundo? [wvl canskip=0 time=400]¿Estuvo lúcido eso?\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "41646",
+      "original": "\"You remind me that youth can sometimes bring even greater harm than negligence.\"",
+      "traduccion": "\"Me recuerdas que la juventud a veces puede causar más estragos que el descuido.\""
+    }
+  ]
+}

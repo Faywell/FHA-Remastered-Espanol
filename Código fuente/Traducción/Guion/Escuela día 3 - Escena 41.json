@@ -1,0 +1,392 @@
+{
+  "sha256_origen": "1f3cce4f8ade7a1c65e17a85e67be5eaf8ad5fb9edbcaab6030df58c23f84b9c",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1bo0mll4r8apvv0dq37irsff6l.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "9176",
+      "original": "I had made a promise to go home with Rider and Sakura.[lr]",
+      "traduccion": "Había quedado en regresar a casa con Rider y Sakura.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "9177",
+      "original": "\"Now... I wonder if they're waiting already.\"",
+      "traduccion": "\"Bueno... ¿Ya estarán esperando?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "9178",
+      "original": "There is only Rider waiting at the gate.[lr]",
+      "traduccion": "Solo Rider espera en la entrada.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "9179",
+      "original": "\"Oh? Rider, where's Sakura?\"",
+      "traduccion": "\"¿Eh? Rider, ¿dónde está Sakura?\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "9180",
+      "original": "\"...I have a message from Sakura.\"[lr]",
+      "traduccion": "\"...Tengo un mensaje de Sakura.\"[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "9181",
+      "original": "A message must mean...[lr]",
+      "traduccion": "Si me dejó un mensaje, debe de ser que...[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "9182",
+      "original": "\"It seems that she has some miscellaneous duties for the upcoming kyudo club tournament.[lr]",
+      "traduccion": "\"Parece que tiene varios pendientes para el próximo torneo del club de kyudo.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "9183",
+      "original": "She said that she is sorry and to go home ahead of her.\"",
+      "traduccion": "Dice que lo siente y que nos vayamos sin ella.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "9184",
+      "original": "\"I see. Sakura seems to be busy with her duties as the captain.\"[lr]",
+      "traduccion": "\"Ya veo. Sakura parece ocupada con sus deberes de capitana.\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "9185",
+      "original": "\"There is more to the message, but may I continue?\"[lr]",
+      "traduccion": "\"Hay más. ¿Puedo seguir?\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "9186",
+      "original": "[font italic=true]Huh? There's more?[font italic=false][lr]",
+      "traduccion": "[font italic=true]¿Eh? ¿Hay más?[font italic=false][lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "9187",
+      "original": "Like she wants us to get milk and eggs, or there's not enough tofu?[lr]",
+      "traduccion": "¿Que compremos leche y huevos, o que ya casi no queda tofu?[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "9188",
+      "original": "[chgfg time=300 storage=ライダー私服01e(中) textoff=0]When I prompt Rider to continue, she continues talking in a begrudging tone.",
+      "traduccion": "[chgfg time=300 storage=ライダー私服01e(中) textoff=0]Le hago un gesto para que siga y Rider continúa de mala gana."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "9189",
+      "original": "\"She said that she will be late, so she said to go ahead with me.\"[lr]",
+      "traduccion": "\"Dijo que se le hará tarde y que te fueras conmigo.\"[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "9190",
+      "original": "\"...Is that really okay?\"[lr]",
+      "traduccion": "\"...¿De verdad está bien?\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "9191",
+      "original": "Rider should go home with Sakura, not me. She must know that too, as she continues mumbling inarticulately.",
+      "traduccion": "Rider debería volver a casa con Sakura. Ella también debe saberlo, porque sigue murmurando entre dientes."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "9192",
+      "original": "\"I said I would wait for her, but Sakura would not listen to me. She said that she does not know what time she will be done, and that 'Senpai' would be waiting for no reason if I do not take you home.\"",
+      "traduccion": "\"Dije que la esperaría, pero Sakura no quiso escucharme. Dijo que no sabe a qué hora terminará y que, si no te acompaño a casa, 'Senpai' se quedará esperando en vano.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "9193",
+      "original": "\"...So, please give up and promptly return home with me.[lr]",
+      "traduccion": "\"...Así que, por favor, date por vencido y regresa a casa conmigo de una vez.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "9194",
+      "original": "I do not wish to make Sakura worried.\"[lr]",
+      "traduccion": "No quiero preocupar a Sakura.\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "9195",
+      "original": "\"Got it, let's go home. I think I'll come get Sakura later.\"[lr]",
+      "traduccion": "\"Entendido, vamos a casa. Supongo que más tarde vendré por Sakura.\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "9196",
+      "original": "\"Please leave the night escorting to me, Shirou.\"",
+      "traduccion": "\"Por favor, déjame a mí acompañarla cuando oscurezca, Shirou.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "9197",
+      "original": "...Come to think of it, nothing like this has ever happened.[lr]",
+      "traduccion": "...Ahora que lo pienso, nunca había pasado algo así.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "9198",
+      "original": "[splinemove textoff=0 opacity=120 layer=base nospline=1 time=60000 path=(860,63,2.000)(-150,92,2.000) storage=o冬木市俯瞰(秋)-(夕) accel=-1.5]I've gone down this path with Sakura or Tohsaka, or even Issei, but I've never walked here with Rider.[lr]",
+      "traduccion": "[splinemove textoff=0 opacity=120 layer=base nospline=1 time=60000 path=(860,63,2.000)(-150,92,2.000) storage=o冬木市俯瞰(秋)-(夕) accel=-1.5]He recorrido este camino con Sakura, con Tohsaka e incluso con Issei, pero nunca con Rider.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "9199",
+      "original": "And we're even returning home together today.[lr]",
+      "traduccion": "Y encima hoy regresamos juntos a casa.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "9200",
+      "original": "Of course it's refreshing.",
+      "traduccion": "Es natural que se sienta distinto."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "9201",
+      "original": "...Also, I'm glad it's a weekend.[lr]",
+      "traduccion": "...Y qué suerte que sea fin de semana.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "9202",
+      "original": "If this was a weekday, I'm sure I would be interrogated on what kind of relationship I have with this beauty.",
+      "traduccion": "Si fuera un día de clases, seguro me interrogarían sobre qué relación tengo con esta belleza."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "9203",
+      "original": "\"Does it trouble you for me to accompany you, Shirou?\"[lr]",
+      "traduccion": "\"¿Te incomoda que te acompañe, Shirou?\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "9204",
+      "original": "\"No, I'm just a bit at a loss, since this is new.\"",
+      "traduccion": "\"No, solo estoy un poco desorientado. Es la primera vez.\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "9205",
+      "original": "\"Then, does what Sakura has left to do bother you, Shirou?\"[lr]",
+      "traduccion": "\"Entonces, ¿te preocupa lo que Sakura tiene pendiente, Shirou?\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "9206",
+      "original": "\"...Yeah. I do wish there was something I could do to help.[lr]",
+      "traduccion": "\"...Sí. Ojalá pudiera hacer algo para ayudarla.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "9207",
+      "original": "But Sakura is the kyudo club president, so it wouldn't be good for me to interfere.\"",
+      "traduccion": "Pero Sakura está al frente del club de kyudo, así que no me corresponde intervenir.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "9208",
+      "original": "Quite a lot of time has passed since I left the club.[lr]",
+      "traduccion": "Ya ha pasado bastante tiempo desde que dejé el club.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "9209",
+      "original": "Even if I'm Sakura's acquaintance, I must be just some outsider to the current first-years.[lr]",
+      "traduccion": "Aunque conozca a Sakura, para los de primer año de ahora debo de ser un extraño.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "9210",
+      "original": "My position is way different from the former captain, Mitsuzuri... Well, come to think of it, something that I've been wondering about is right next to me.",
+      "traduccion": "Mi situación es muy distinta a la de Mitsuzuri, la antigua capitana... Bueno, ahora que lo pienso, tengo justo al lado a la persona a quien quería preguntarle algo."
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "9211",
+      "original": "\"How have you been introduced to the kyudo club, Rider?\"[lr]",
+      "traduccion": "\"¿Cómo te presentaron en el club de kyudo, Rider?\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "9212",
+      "original": "\"Oh... [cacheimage storage=ライダー私服01a(中)][wvl canskip=0 time=400][chgfg storage=ライダー私服01a(中) time=300 textoff=0]That I'm someone who is being taken care of by Sakura's family.\"[lr]",
+      "traduccion": "\"Ah... [cacheimage storage=ライダー私服01a(中)][wvl canskip=0 time=400][chgfg storage=ライダー私服01a(中) time=300 textoff=0]Como alguien a quien la familia de Sakura está acogiendo.\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "9213",
+      "original": "\"Like a relative from overseas?\"[lr]",
+      "traduccion": "\"¿Como una pariente del extranjero?\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "9214",
+      "original": "\"There have been precedents like Illyasviel and Saber, so they do not seem to pry any further even if I am there.\"[lr]",
+      "traduccion": "\"Ya hubo casos como los de Illyasviel y Saber, así que no parece que hagan más preguntas cuando estoy allí.\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "9215",
+      "original": "That's right.[lr]",
+      "traduccion": "Es verdad.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "9216",
+      "original": "Come to think of it, there have been more and more foreign outsiders coming in and out of Homurahara's kyudo club.",
+      "traduccion": "Ahora que lo pienso, cada vez pasan más extranjeras por el club de kyudo de Homurahara."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "9217",
+      "original": "[chgfg time=300 storage=ライダー私服01a(中) textoff=0]Illya's appearance left quite the impact... She's like a silver-haired child from a picture book or a movie, someone from a completely different world.",
+      "traduccion": "[chgfg time=300 storage=ライダー私服01a(中) textoff=0]Illya sí que causó impresión... Parece una niña de pelo plateado sacada de un libro ilustrado o de una película, alguien de otro mundo."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "9218",
+      "original": "\"If there is a problem, it would be that whenever I happen to be near Ayako Mitsuzuri, she always seems to be uncomfortable.[lr]",
+      "traduccion": "\"Si hay algún problema, es que Ayako Mitsuzuri siempre parece incómoda cuando estoy cerca.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "9219",
+      "original": "...Geez, she's not a deer in headlights. I must teach Ayako a lesson.\"",
+      "traduccion": "...Caray, tampoco es para quedarse como un ciervo deslumbrado por los faros. Tendré que darle una lección a Ayako.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "9220",
+      "original": "\"Well... That's not Mitsuzuri's fault...\"[lr]",
+      "traduccion": "\"Bueno... Tampoco es culpa de Mitsuzuri...\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "9221",
+      "original": "If anything, she's looking at her like that because it's her.[lr]",
+      "traduccion": "Si pone esa cara, es precisamente porque está frente a ella.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "9222",
+      "original": "She has some memory that she was attacked by something and had her blood sucked, but she doesn't know who it was.[lr]",
+      "traduccion": "Recuerda vagamente que algo la atacó y le chupó la sangre, pero no sabe quién fue.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "9223",
+      "original": "And.[lr]",
+      "traduccion": "Y...[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "9224",
+      "original": "That criminal is unmistakably Rider.[lr]",
+      "traduccion": "La culpable es, sin duda, Rider.[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "9225",
+      "original": "\"...A deer in headlights? That's exactly how it was.\"",
+      "traduccion": "\"...¿Como un ciervo deslumbrado? Sí, se quedó exactamente así.\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "9226",
+      "original": "\"That is rude of you too, Shirou. I would never do anything as boorish as crashing into what I took a liking to.[lr]",
+      "traduccion": "\"Tú también eres descortés, Shirou. Nunca haría algo tan vulgar como atropellar a alguien que me agrada.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "9227",
+      "original": "Also, Ayako is not a deer, but a mouse. Or should I say a fox cub.\"[lr]",
+      "traduccion": "Y Ayako se parece más a un ratón que a un ciervo. O quizá a un cachorro de zorro.\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "9228",
+      "original": "\"...You're the one who said a deer.\"",
+      "traduccion": "\"...Tú fuiste quien dijo lo del ciervo.\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "9229",
+      "original": "\"It is a figure of speech.[lr]",
+      "traduccion": "\"Es una forma de hablar.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "9230",
+      "original": "...Anyway, I have had an unfortunate course of events with her, but I would like to reconcile with her.[lr]",
+      "traduccion": "...En fin, hubo una serie de sucesos desafortunados entre ella y yo, pero me gustaría reconciliarme con ella.[lr]"
+    }
+  ]
+}

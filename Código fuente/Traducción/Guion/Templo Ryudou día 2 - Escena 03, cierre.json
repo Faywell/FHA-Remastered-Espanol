@@ -1,0 +1,336 @@
+{
+  "sha256_origen": "beee1db06ff750c0997f232cf1ea8f7d70d2adb58489652d3c320de0effe35db",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/348c4h6l919cmvqtfv1bfmqjf1.epk",
+  "entradas": [
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "6287",
+      "original": "\"I believe we still have some of the snacks left. Do you want to take some home?\"[lr]",
+      "traduccion": "\"Creo que nos quedan unos cuantos bocaditos. ¿Quieres llevarte algunos a casa?\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "6288",
+      "original": "\"I feel bad, though. All I did was wipe your floors a little.\"[lr]",
+      "traduccion": "\"Me da pena. Solo les limpié un poco el suelo.\"[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "6289",
+      "original": "\"We don't mind at all.\"[lr]",
+      "traduccion": "\"No nos molesta en absoluto.\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "6290",
+      "original": "[chgfg time=300 storage=葛木01a眼鏡(中) textoff=0]Just as I'm about to accept [se storage=se188.wav]his goodwill, the door slides open.",
+      "traduccion": "[chgfg time=300 storage=葛木01a眼鏡(中) textoff=0]Justo cuando voy a aceptar [se storage=se188.wav]su gesto, la puerta corrediza se abre."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "6291",
+      "original": "\"Souichirou, your meal is ready[line len=2][cacheimage storage=キャスターローブ無し03b(遠)][wvl canskip=0 time=200][chgfg time=300 storage=キャスターローブ無し03b(遠) textoff=0]Oh.\"[lr]",
+      "traduccion": "\"Souichirou, tu comida está lista[line len=2][cacheimage storage=キャスターローブ無し03b(遠)][wvl canskip=0 time=200][chgfg time=300 storage=キャスターローブ無し03b(遠) textoff=0]Ah.\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "6292",
+      "original": "Caster appears holding a tray. She looks confused to see me.",
+      "traduccion": "Caster aparece con una bandeja. Se desconcierta al verme."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "6293",
+      "original": "\"Issei, I can understand...but what is that boy doing here?\"[lr]",
+      "traduccion": "\"A Issei lo entiendo... ¿Pero qué hace aquí ese muchacho?\"[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "6294",
+      "original": "\"Uh, stuff happened.\"[lr]",
+      "traduccion": "\"Eh, pasaron unas cosas.\"[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "6295",
+      "original": "That's all I feel like saying. It would be a hassle to explain the sequence of events all over again.[lr]",
+      "traduccion": "Es todo lo que tengo ganas de decir. Sería un lío contar de nuevo todo lo que pasó.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "6296",
+      "original": "[clfg rule=シャッター左から storage=キャスターローブ無し02b(遠) time=300]More importantly, I'm curious what's on the tray she set down on the table next to us. It's probably today's lunch.",
+      "traduccion": "[clfg rule=シャッター左から storage=キャスターローブ無し02b(遠) time=300]Me da más curiosidad lo que hay en la bandeja que dejó en la mesa junto a nosotros. Seguramente sea el almuerzo de hoy."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "6297",
+      "original": "\"...Did you make that, Caster?\"[lr]",
+      "traduccion": "\"...¿Preparaste eso tú, Caster?\"[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "6298",
+      "original": "\"Yes. Do you have something to say about it?\"[lr]",
+      "traduccion": "\"Sí. ¿Quieres decir algo al respecto?\"[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "6299",
+      "original": "I was just asking...",
+      "traduccion": "Solo estaba preguntando..."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "6300",
+      "original": "\"Is cooking, uh, difficult for you?\"[lr]",
+      "traduccion": "\"¿Te cuesta un poco, eh... eso de cocinar?\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "6301",
+      "original": "The food's burned, the juices are making a mess all over the plate... I won't get into the details, but it's a spectacle, to say the least.[lr]",
+      "traduccion": "La comida está quemada y los jugos han manchado todo el plato... No voy a entrar en detalles, pero por decirlo suavemente, es todo un espectáculo.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "6302",
+      "original": "There's yellow and red where there shouldn't be, and I'm not even sure how to respond to the purple.",
+      "traduccion": "Hay amarillo y rojo donde no debería, y con lo morado ya ni sé cómo reaccionar."
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "6303",
+      "original": "\"S-so what, boy!? You talk as if [font italic=true]you[font italic=false] know how to cook!\"[lr]",
+      "traduccion": "\"¡¿Y-Y qué, muchacho?! ¡Hablas como si [font italic=true]tú[font italic=false] supieras cocinar!\"[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "6304",
+      "original": "\"Yeah. Emiya's cooking is delicious.\"[lr]",
+      "traduccion": "\"Sí. Emiya cocina delicioso.\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "6305",
+      "original": "Issei doesn't hesitate to interject.",
+      "traduccion": "Issei no duda en intervenir."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "6306",
+      "original": "\"...[wait canskip=0 time=300][say storage=ryu0203_cas_0040 name=キャスター][chgfg time=300 storage=キャスターローブ無し01c怒り(中) textoff=0]Why are you answering for him, Issei?\"[lr]",
+      "traduccion": "\"...[wait canskip=0 time=300][say storage=ryu0203_cas_0040 name=キャスター][chgfg time=300 storage=キャスターローブ無し01c怒り(中) textoff=0]¿Por qué respondes tú por él, Issei?\"[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "6307",
+      "original": "\"Ah, well, I've eaten Emiya's cooking before.\"[lr]",
+      "traduccion": "\"Ah, bueno, ya he comido lo que prepara Emiya.\"[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "6308",
+      "original": "It would be more accurate to say he enjoys it all the time in the student council room. ",
+      "traduccion": "Más bien, lo disfruta a cada rato en la sala del consejo estudiantil. "
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "6309",
+      "original": "Still, I can believe that Caster isn't good at cooking.[lr]",
+      "traduccion": "Aun así, entiendo que a Caster no se le dé bien cocinar.[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "6310",
+      "original": "She was originally a princess. As royalty, she would never have cooked for herself, so she must be trying really hard now.[lr]",
+      "traduccion": "Antes era princesa. Como pertenecía a la realeza, nunca habría tenido que cocinar para ella misma, así que ahora debe de estar esforzándose mucho.[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "6311",
+      "original": "What kind of hero is known for their cooking skills, anyway?[lr]",
+      "traduccion": "Y, de todos modos, ¿a qué héroe se lo conoce por su destreza en la cocina?[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "6312",
+      "original": "I guess that red one. The one with the tan skin and white hair.",
+      "traduccion": "Supongo que al de rojo. El de piel morena y cabello blanco."
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "6313",
+      "original": "\"Hm. Are you a skilled cook, Emiya?\"[lr]",
+      "traduccion": "\"Mmm. ¿Se te da bien cocinar, Emiya?\"[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "6314",
+      "original": "\"Um, I guess you could say that. I've always lived on my own, so I can at least manage the basics.\"[lr]",
+      "traduccion": "\"Eh, supongo que sí. Siempre he vivido por mi cuenta, así que al menos me defiendo con lo básico.\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "6315",
+      "original": "Mr. Kuzuki looks unusually contemplative for a moment...",
+      "traduccion": "El profesor Kuzuki se queda pensativo un momento, algo poco común en él..."
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "6316",
+      "original": "\"Caster. If you feel that your skills are inadequate, why don't you have Emiya give you lessons?\"[lr]",
+      "traduccion": "\"Caster. Si crees que todavía te falta práctica, ¿por qué no le pides a Emiya que te dé clases?\"[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "6317",
+      "original": "...and drops a bombshell of a suggestion.",
+      "traduccion": "...y suelta una sugerencia explosiva."
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "6318",
+      "original": "\"[large]Huh?[rf]\"[lr]",
+      "traduccion": "\"[large]¿Qué?[rf]\"[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "6319",
+      "original": "The rest of us gasp in unison, unintentionally.[lr]",
+      "traduccion": "A los demás se nos escapa una exclamación al unísono.[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "6320",
+      "original": "\"Only if you're both willing, of course.\"[lr]",
+      "traduccion": "\"Solo si los dos quieren, claro.\"[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "6321",
+      "original": "He continues as if he didn't even notice our reaction.",
+      "traduccion": "Sigue hablando como si ni siquiera hubiera visto nuestra reacción."
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "6322",
+      "original": "\"...I don't mind, if that's what you want, Souichirou...\"[lr]",
+      "traduccion": "\"...No me molesta, si es lo que quieres, Souichirou...\"[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "6323",
+      "original": "\"Uh.\"[rf][lr]",
+      "traduccion": "\"Eh.\"[rf][lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "6324",
+      "original": "This time, only two jaws drop. Issei and I didn't expect Caster to agree.[lr]",
+      "traduccion": "Esta vez solo nos quedamos boquiabiertos dos. Ni Issei ni yo esperábamos que Caster accediera.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "6325",
+      "original": "All eyes turn to focus on me. They're still waiting for my answer.",
+      "traduccion": "Todas las miradas se vuelven hacia mí. Siguen esperando mi respuesta."
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "6326",
+      "original": "\"...I don't particularly mind.\"[lr]",
+      "traduccion": "\"...Por mí no hay problema.\"[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "6327",
+      "original": "\"Then it's agreed. Please teach my wife well, Emiya.\"",
+      "traduccion": "\"Entonces queda acordado. Por favor, enséñale bien a mi esposa, Emiya.\""
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "6328",
+      "original": "I leave Ryudou Temple with the snacks Issei gifted me.[lr]",
+      "traduccion": "Salgo del templo Ryudou con los bocaditos que me regaló Issei.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "6329",
+      "original": "\"...Hm.\"[lr]",
+      "traduccion": "\"...Mmm.\"[lr]"
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "6330",
+      "original": "How do I put this...[lr]",
+      "traduccion": "¿Cómo decirlo...?[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "6331",
+      "original": "\"...Life sure comes at you fast, huh?\"[lr]",
+      "traduccion": "\"...La vida cambia de golpe, ¿eh?\"[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "6332",
+      "original": "What should I teach her, then...?",
+      "traduccion": "Y bien, ¿qué debería enseñarle...?"
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "906304",
+      "original": "\"Yeah. Emiya's cooking is delicious.\"[r]",
+      "traduccion": "\"Sí. Emiya cocina delicioso.\"[r]"
+    }
+  ]
+}

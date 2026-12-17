@@ -1,0 +1,399 @@
+{
+  "sha256_origen": "fdebadbcce50eac6a279659637c08f1f0c8848608adbb719123ab916761f2955",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7f83bgn1djjvq58osl96bdtdoi.epk",
+  "entradas": [
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "5653",
+      "original": "\"[movefg opacity=255 time=400 pos=lc accel=-2 storage=セイバー私服10a(遠) textoff=0][movefg opacity=255 left=-650 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=528 top=0 time=500 accel=-2 layer=4 textoff=0]No, we can't determine that until we look inside.\"[cacheimage storage=凛私服03b(遠)][wvs][wm canskip=0][wm canskip=0][wm canskip=0][chgfg time=200 storage=凛私服03b(遠) textoff=0][lr]",
+      "traduccion": "\"[movefg opacity=255 time=400 pos=lc accel=-2 storage=セイバー私服10a(遠) textoff=0][movefg opacity=255 left=-650 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=528 top=0 time=500 accel=-2 layer=4 textoff=0]No, no podemos saberlo hasta ver qué hay dentro.\"[cacheimage storage=凛私服03b(遠)][wvs][wm canskip=0][wm canskip=0][wm canskip=0][chgfg time=200 storage=凛私服03b(遠) textoff=0][lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "5654",
+      "original": "\"[movefg opacity=255 time=400 pos=rc accel=-2 storage=凛私服03b(遠) textoff=0][movefg opacity=255 time=400 pos=l accel=-2 storage=セイバー私服10a(遠) textoff=0][movefg opacity=255 left=-515 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=685 top=0 time=500 accel=-2 layer=4 textoff=0]You don't know when to give up, Saber... Okay, let's see.[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][cacheimage storage=凛私服09e(遠)][wvl canskip=false time=300][chgfg time=200 storage=凛私服09e(遠) textoff=0] Wow.\"[cacheimage storage=セイバー私服06b腕b(遠)][wvs][chgfg time=200 storage=セイバー私服06b腕b(遠) textoff=0][lr]",
+      "traduccion": "\"[movefg opacity=255 time=400 pos=rc accel=-2 storage=凛私服03b(遠) textoff=0][movefg opacity=255 time=400 pos=l accel=-2 storage=セイバー私服10a(遠) textoff=0][movefg opacity=255 left=-515 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=685 top=0 time=500 accel=-2 layer=4 textoff=0]No sabes cuándo rendirte, Saber... Bien, a ver.[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][cacheimage storage=凛私服09e(遠)][wvl canskip=false time=300][chgfg time=200 storage=凛私服09e(遠) textoff=0] Vaya.\"[cacheimage storage=セイバー私服06b腕b(遠)][wvs][chgfg time=200 storage=セイバー私服06b腕b(遠) textoff=0][lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "5655",
+      "original": "\"[movefg opacity=255 time=400 pos=lc accel=-2 storage=セイバー私服06b腕b(遠) textoff=0][movefg opacity=255 time=400 pos=r accel=-2 storage=凛私服09e(遠) textoff=0][movefg opacity=255 left=-695 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=495 top=0 time=500 accel=-2 layer=4 textoff=0]Shirou has something like this...\"[wvs][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][lr]",
+      "traduccion": "\"[movefg opacity=255 time=400 pos=lc accel=-2 storage=セイバー私服06b腕b(遠) textoff=0][movefg opacity=255 time=400 pos=r accel=-2 storage=凛私服09e(遠) textoff=0][movefg opacity=255 left=-695 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=495 top=0 time=500 accel=-2 layer=4 textoff=0]Shirou tiene algo así...\"[wvs][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "5656",
+      "original": "[movefg opacity=255 time=400 pos=l accel=-2 storage=セイバー私服06b腕b(遠) textoff=0][movefg opacity=255 left=-538 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=599 top=0 time=500 accel=-2 layer=4 textoff=0][line len=3]I remember now.[wm canskip=0][wm canskip=0][wm canskip=0]",
+      "traduccion": "[movefg opacity=255 time=400 pos=l accel=-2 storage=セイバー私服06b腕b(遠) textoff=0][movefg opacity=255 left=-538 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=599 top=0 time=500 accel=-2 layer=4 textoff=0][line len=3]Ahora me acuerdo.[wm canskip=0][wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "5657",
+      "original": "I didn't want to leave it lying around, so I put it in a random box.[lr]",
+      "traduccion": "Como no quería dejarlo por ahí, lo guardé en la primera caja que encontré.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "5658",
+      "original": "And I put it all the way inside in case Saber or someone else opened it by accident...[lr]",
+      "traduccion": "Y lo metí al fondo por si Saber o alguien más abría la caja por accidente...[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "5659",
+      "original": "It was a[shock vmax=10 time=1200 count=10] photo album...for viewers aged 18 and up...[wshock canskip=0]",
+      "traduccion": "Era un[shock vmax=10 time=1200 count=10] álbum de fotos... para mayores de dieciocho años...[wshock canskip=0]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "5660",
+      "original": "\"[chgfg time=200 storage=凛私服09a(遠) textoff=0][movefg opacity=255 time=400 pos=rc accel=-2 storage=凛私服09a(遠) textoff=0][movefg opacity=255 left=-510 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=680 top=0 time=500 accel=-2 layer=4 textoff=0]Wow, this is pretty intense...[lr]",
+      "traduccion": "\"[chgfg time=200 storage=凛私服09a(遠) textoff=0][movefg opacity=255 time=400 pos=rc accel=-2 storage=凛私服09a(遠) textoff=0][movefg opacity=255 left=-510 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=680 top=0 time=500 accel=-2 layer=4 textoff=0]Vaya, esto es bastante fuerte...[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "5661",
+      "original": "I always thought Emiya might be some closet freak...\"[cacheimage storage=セイバー私服10c頬(遠)][wvs][wm canskip=0][wm canskip=0][wm canskip=0][chgfg time=200 storage=セイバー私服10c頬(遠) textoff=0][lr]",
+      "traduccion": "Siempre pensé que Emiya podía esconder su lado raro...\"[cacheimage storage=セイバー私服10c頬(遠)][wvs][wm canskip=0][wm canskip=0][wm canskip=0][chgfg time=200 storage=セイバー私服10c頬(遠) textoff=0][lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "5662",
+      "original": "\"[movefg opacity=255 time=400 pos=r accel=-2 storage=凛私服09a(遠) textoff=0][movefg opacity=255 time=400 pos=lc accel=0 storage=セイバー私服10c頬(遠) textoff=0][movefg opacity=255 left=-689 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=535 top=0 time=500 accel=-2 layer=4 textoff=0]I refuse to believe it. Shirou would never have such vulgar feelings for obscene material like this!\"[wvs][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][lr]",
+      "traduccion": "\"[movefg opacity=255 time=400 pos=r accel=-2 storage=凛私服09a(遠) textoff=0][movefg opacity=255 time=400 pos=lc accel=0 storage=セイバー私服10c頬(遠) textoff=0][movefg opacity=255 left=-689 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=535 top=0 time=500 accel=-2 layer=4 textoff=0]Me niego a creerlo. ¡Shirou jamás sentiría algo tan vulgar por un material tan obsceno!\"[wvs][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "5663",
+      "original": "...Thanks for believing in me, Saber.[lr]",
+      "traduccion": "...Gracias por confiar en mí, Saber.[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "5664",
+      "original": "But you're giving me too much credit. And...ah, I remember how I got it now.[se storage=se522.wav][chgfg time=200 storage=凛私服08c(遠) textoff=0]",
+      "traduccion": "Pero me tienes en demasiada estima. Y... ah, ahora recuerdo cómo lo conseguí.[se storage=se522.wav][chgfg time=200 storage=凛私服08c(遠) textoff=0]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "5665",
+      "original": "\"[movefg opacity=255 time=400 pos=l accel=-2 storage=セイバー私服10c頬(遠) textoff=0][movefg opacity=255 time=400 pos=rc accel=-2 storage=凛私服08c(遠) textoff=0][movefg opacity=255 left=-505 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=709 top=0 time=500 accel=-2 layer=4 textoff=0]Ah-ha... I know what he's into now.[wvs][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][lr]",
+      "traduccion": "\"[movefg opacity=255 time=400 pos=l accel=-2 storage=セイバー私服10c頬(遠) textoff=0][movefg opacity=255 time=400 pos=rc accel=-2 storage=凛私服08c(遠) textoff=0][movefg opacity=255 left=-505 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 left=709 top=0 time=500 accel=-2 layer=4 textoff=0]Ajá... Ahora sé qué le gusta.[wvs][wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "5666",
+      "original": "[chgfg time=300 storage=凛私服08e頬(遠) textoff=0][move time=150 path=(422,151,255)(422,146,255)(426,154,255)(422,146,255)(427,151,255)(419,144,255) storage=凛私服08e頬(遠) accel=-2 textoff=0]Shirou likes big sister types. Oh, this one's more little sister-like.[lr]",
+      "traduccion": "[chgfg time=300 storage=凛私服08e頬(遠) textoff=0][move time=150 path=(422,151,255)(422,146,255)(426,154,255)(422,146,255)(427,151,255)(419,144,255) storage=凛私服08e頬(遠) accel=-2 textoff=0]A Shirou le atraen las chicas que dan el aire de hermana mayor. Ah, esta tiene más aire de hermana menor.[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "5667",
+      "original": "I don't see any blondes, though...\"[wvs][wm canskip=0][lr]",
+      "traduccion": "Aunque no veo ninguna rubia...\"[wvs][wm canskip=0][lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "5668",
+      "original": "\"[chgfg time=200 storage=セイバー私服07b(遠) textoff=0][movefg opacity=255 left=-662 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 time=500 pos=lc accel=-2 storage=セイバー私服07b(遠) textoff=0][movefg opacity=255 left=683 top=0 time=500 accel=-2 layer=4 textoff=0]...Is that true?\"[wvs][wm canskip=0][se storage=se522.wav][wm canskip=0][wm canskip=0][wm canskip=0][lr]",
+      "traduccion": "\"[chgfg time=200 storage=セイバー私服07b(遠) textoff=0][movefg opacity=255 left=-662 top=0 time=500 accel=-2 layer=3 textoff=0][movefg opacity=255 time=500 pos=lc accel=-2 storage=セイバー私服07b(遠) textoff=0][movefg opacity=255 left=683 top=0 time=500 accel=-2 layer=4 textoff=0]...¿De verdad?\"[wvs][wm canskip=0][se storage=se522.wav][wm canskip=0][wm canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "5669",
+      "original": "\"[chgfg time=300 storage=凛私服06e(遠) textoff=0]See, I knew you'd be curious.\"[lr]",
+      "traduccion": "\"[chgfg time=300 storage=凛私服06e(遠) textoff=0]¿Ves? Sabía que te daba curiosidad.\"[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "5670",
+      "original": "[chgfg time=300 storage=セイバー私服05d頬(遠) textoff=0]I don't know what else she's going to insinuate about me, so I'd better step in.[movefg opacity=255 left=-526 top=0 time=800 accel=-2 layer=3 textoff=0][movefg opacity=255 left=516 top=0 time=800 accel=-2 layer=4 textoff=0][lr]",
+      "traduccion": "[chgfg time=300 storage=セイバー私服05d頬(遠) textoff=0]No sé qué más se le ocurrirá insinuar de mí, así que mejor intervengo.[movefg opacity=255 left=-526 top=0 time=800 accel=-2 layer=3 textoff=0][movefg opacity=255 left=516 top=0 time=800 accel=-2 layer=4 textoff=0][lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "5671",
+      "original": "It would be safest to clear up this misunderstanding as soon as I can.[wm canskip=0][wm canskip=0]",
+      "traduccion": "Lo más seguro será aclarar este malentendido cuanto antes.[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "5672",
+      "original": "\"[chgfg time=200 storage=凛私服08a(遠),セイバー私服20d(遠) textoff=0][se storage=se188.wav][movefg opacity=255 left=-1010 top=0 time=800 accel=2 layer=3 textoff=0][movefg opacity=255 left=1010 top=0 time=800 accel=2 layer=4 textoff=0]That's Shinji's.\"[wvs][wm canskip=0][wm canskip=0][lr]",
+      "traduccion": "\"[chgfg time=200 storage=凛私服08a(遠),セイバー私服20d(遠) textoff=0][se storage=se188.wav][movefg opacity=255 left=-1010 top=0 time=800 accel=2 layer=3 textoff=0][movefg opacity=255 left=1010 top=0 time=800 accel=2 layer=4 textoff=0]Eso es de Shinji.\"[wvs][wm canskip=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "5673",
+      "original": "\"[line len=8]!!!\"",
+      "traduccion": "\"[line len=8]!!!\""
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "5674",
+      "original": "\"[move time=300 path=(144,132,255)(154,136,255)(125,135,255)(132,136,255) storage=セイバー私服10c(遠) accel=-1 textoff=0]Shirou!?\"[cacheimage storage=凛私服13a(遠)][wvs][wm canskip=0][chgfg time=300 storage=凛私服13a(遠) textoff=0][lr]",
+      "traduccion": "\"[move time=300 path=(144,132,255)(154,136,255)(125,135,255)(132,136,255) storage=セイバー私服10c(遠) accel=-1 textoff=0]¡¿Shirou?!\"[cacheimage storage=凛私服13a(遠)][wvs][wm canskip=0][chgfg time=300 storage=凛私服13a(遠) textoff=0][lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "5675",
+      "original": "\"Shinji said I would like those and pushed them onto me. I knew it would be awkward to have them out in the open, so I only hid them.\"[lr]",
+      "traduccion": "\"Shinji dijo que me gustarían y me los encajó. Sabía que sería incómodo dejarlos a la vista, así que solo los escondí.\"[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "5676",
+      "original": "\"Wha...\"",
+      "traduccion": "\"Qué...\""
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "5677",
+      "original": "Yeah. [chgfg time=300 storage=セイバー私服01c(遠) textoff=0]Shinji's such a busybody from time to time.[lr]",
+      "traduccion": "Sí. [chgfg time=300 storage=セイバー私服01c(遠) textoff=0]Shinji es muy entrometido a veces.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "5678",
+      "original": "It isn't good to push your hobbies on other people... But if you told me he likes older girls, I'd believe you.",
+      "traduccion": "No está bien imponer tus aficiones a los demás... Aunque, si me dijeras que le gustan las chicas mayores, me lo creería."
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "5679",
+      "original": "\"I totally forgot about them. Thanks, Tohsaka.\"[lr]",
+      "traduccion": "\"Me había olvidado por completo. Gracias, Tohsaka.\"[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "5680",
+      "original": "I thank her and flash the biggest grin I can manage. Of course, the veins are bulging in my temples.[lr]",
+      "traduccion": "Le doy las gracias y esbozo la sonrisa más grande que puedo. Por supuesto, se me hinchan las venas de las sienes.[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "5681",
+      "original": "Heh heh heh. She needs a taste of her own medicine sometimes.",
+      "traduccion": "Je, je, je. De vez en cuando le hace falta probar su propia medicina."
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "5682",
+      "original": "\"Ah...\"[lr]",
+      "traduccion": "\"Ah...\"[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "5683",
+      "original": "\"Sorry. I guess I got your hopes up.[lr]",
+      "traduccion": "\"Perdón. Supongo que te hice ilusiones.[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "5684",
+      "original": "But I wouldn't buy stuff like this.\"[lr]",
+      "traduccion": "Pero yo no compraría cosas así.\"[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "5685",
+      "original": "It's a waste of money. And I could get them for free at work.[lr]",
+      "traduccion": "Es un desperdicio de dinero. Y en el trabajo podría conseguirlas gratis.[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "5686",
+      "original": "...That last part's really a secret, though, so I won't mention it.[lr]",
+      "traduccion": "...Aunque eso último sí que es un secreto, así que no se lo voy a contar.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "5687",
+      "original": "Tohsaka's hands shake, as if embarrassed she jumped to conclusions.",
+      "traduccion": "A Tohsaka le tiemblan las manos, como avergonzada de haber sacado conclusiones precipitadas."
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "5688",
+      "original": "\"W-why do you have something from Shinji's collection!?\"[lr]",
+      "traduccion": "\"¡¿P-por qué tienes algo de la colección de Shinji?!\"[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "5689",
+      "original": "She flies into a rage all on her own.",
+      "traduccion": "Monta en cólera ella sola."
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "5690",
+      "original": "\"W-what? You're the one who snuck in here to look for it. I didn't do anything wrong!\"[lr]",
+      "traduccion": "\"¡¿Q-qué?! Tú te metiste a escondidas en mi cuarto a buscarlo. ¡Yo no hice nada malo!\"[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "5691",
+      "original": "\"Shut up! All mages are on a quest for hidden truths!\"[lr]",
+      "traduccion": "\"¡Cállate! ¡Todos los magos buscamos verdades ocultas!\"[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "5692",
+      "original": "[chgfg time=300 storage=セイバー私服04e(遠) textoff=0]That is some impressive mental gymnastics.[lr]",
+      "traduccion": "[chgfg time=300 storage=セイバー私服04e(遠) textoff=0]Qué manera tan impresionante de retorcer la lógica.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "5693",
+      "original": "[chgfg time=200 storage=凛私服14b(近) textoff=0]And if it were true, then all such seekers of the known would need to worry about friendly fire.",
+      "traduccion": "[chgfg time=200 storage=凛私服14b(近) textoff=0]Y, si fuera cierto, todos los buscadores de la verdad tendrían que cuidarse del fuego amigo."
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "5694",
+      "original": "\"Rin... Does this mean I won our wager?\"[lr]",
+      "traduccion": "\"Rin... ¿Eso significa que gané la apuesta?\"[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "5695",
+      "original": "\"But we just caught Shirou with them.\"[lr]",
+      "traduccion": "\"Pero acabamos de encontrar a Shirou con las fotos.\"[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "5696",
+      "original": "\"He said that these belong to Shinji Matou, not him. [cacheimage storage=セイバー私服01a(遠)][wvl][chgfg time=300 storage=セイバー私服01a(遠) textoff=0][line len=3]Please treat me to dorayaki from Edomaeya.\"",
+      "traduccion": "\"Dijo que son de Shinji Matou. [cacheimage storage=セイバー私服01a(遠)][wvl][chgfg time=300 storage=セイバー私服01a(遠) textoff=0][line len=3]Por favor, invítame a unos dorayaki de Edomaeya.\""
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "5697",
+      "original": "Saber's tone doesn't leave room for disagreement.[lr]",
+      "traduccion": "El tono de Saber no admite discusión.[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "5698",
+      "original": "It doesn't seem to be just because food is involved either.",
+      "traduccion": "Y no parece que sea solo porque hay comida de por medio."
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "5699",
+      "original": "\"Hmph. Fine, I'll go buy it right now.[lr]",
+      "traduccion": "\"Hum. Está bien, iré a comprarlos ahora mismo.[lr]"
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "5700",
+      "original": "[chgfg time=300 storage=凛私服16c(近) textoff=0]Ugh, I need some fresh air after seeing that...\"",
+      "traduccion": "[chgfg time=300 storage=凛私服16c(近) textoff=0]Uf, necesito aire fresco después de ver eso...\""
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "5701",
+      "original": "[movefg opacity=0 left=482 top=65 time=300 accel=2 storage=凛私服16c(近) textoff=0]Tohsaka leaves, grumbling all the while.[se storage=se444.wav][wm canskip=0][lr]",
+      "traduccion": "[movefg opacity=0 left=482 top=65 time=300 accel=2 storage=凛私服16c(近) textoff=0]Tohsaka se va refunfuñando.[se storage=se444.wav][wm canskip=0][lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "5702",
+      "original": "The typhoon has passed.[lr]",
+      "traduccion": "Ya pasó el tifón.[lr]"
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "5703",
+      "original": "If[line len=2]and I mean this purely hypothetically[line len=2]I had chosen those myself, I would've felt so ashamed of myself I'd want to die.[lr]",
+      "traduccion": "Si[line len=2]y esto es puramente hipotético[line len=2]yo hubiera escogido esas fotos, me habría dado tanta vergüenza que habría querido morirme.[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "5704",
+      "original": "The same way I'd feel if they found my [font italic=true]actual[font italic=false] secret stash even deeper in my drawers.",
+      "traduccion": "Como me sentiría si encontraran mi escondite [font italic=true]de verdad[font italic=false], todavía más al fondo de los cajones."
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "5705",
+      "original": "\"Saved by the skin of my teeth... Thanks, Shinji.\"[lr]",
+      "traduccion": "\"Me salvé por un pelo... Gracias, Shinji.\"[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "5706",
+      "original": "\"I'm relieved. I was sure that you're a pure and virtuous Master, Shirou.\"[lr]",
+      "traduccion": "\"Qué alivio. Estaba convencida de que eras un Master puro y virtuoso, Shirou.\"[lr]"
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "5707",
+      "original": "\"[shock vmax=20 time=300 count=-3]Huh!? Uh...yeah, I'll do my best to avoid misunderstandings like that.\"[lr]",
+      "traduccion": "\"[shock vmax=20 time=300 count=-3]¡¿Eh?! Eh... sí, haré lo posible para evitar malentendidos así.\"[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "5708",
+      "original": "\"But you don't find blonde hair...[cacheimage storage=セイバー私服04c(遠)][wvl canskip=false time=300][chgfg time=300 storage=セイバー私服04c(遠) textoff=0]no, never mind.\"",
+      "traduccion": "\"Pero ¿el cabello rubio no te parece...[cacheimage storage=セイバー私服04c(遠)][wvl canskip=false time=300][chgfg time=300 storage=セイバー私服04c(遠) textoff=0]no, olvídalo.\""
+    }
+  ]
+}

@@ -1,0 +1,945 @@
+{
+  "sha256_origen": "7791100839f17ffbda974c53a2201f188d19a7df0f604a722b2346fce5b6a2e1",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/statictext.epk",
+  "entradas": [
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "110",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "111",
+      "original": "Sakura, Mitsuzuri, and the Kyudo Club",
+      "traduccion": "Sakura, Mitsuzuri y el club de kyudo"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "112",
+      "original": "Track Club's Lunch",
+      "traduccion": "El almuerzo del club de atletismo"
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "113",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "115",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 171,
+      "columna": "text",
+      "id": "116",
+      "original": "Invisible Servant",
+      "traduccion": "El Servant invisible"
+    },
+    {
+      "linea": 172,
+      "columna": "text",
+      "id": "117",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 173,
+      "columna": "text",
+      "id": "118",
+      "original": "Twilight Serpent Princess",
+      "traduccion": "La princesa serpiente del crepúsculo"
+    },
+    {
+      "linea": 174,
+      "columna": "text",
+      "id": "121",
+      "original": "Sticky 3",
+      "traduccion": "Pegajoso 3"
+    },
+    {
+      "linea": 175,
+      "columna": "text",
+      "id": "122",
+      "original": "放課後。誰と帰る？",
+      "traduccion": "Después de clases. ¿Con quién regreso?"
+    },
+    {
+      "linea": 176,
+      "columna": "text",
+      "id": "123",
+      "original": "Shogi and Crossword Puzzles",
+      "traduccion": "Shogi y crucigramas"
+    },
+    {
+      "linea": 177,
+      "columna": "text",
+      "id": "124",
+      "original": "Training Camp Approved",
+      "traduccion": "Campamento de entrenamiento aprobado"
+    },
+    {
+      "linea": 178,
+      "columna": "text",
+      "id": "125",
+      "original": "約束はない。一人で。",
+      "traduccion": "No quedé con nadie. Volveré por mi cuenta."
+    },
+    {
+      "linea": 179,
+      "columna": "text",
+      "id": "126",
+      "original": "Sticky 2",
+      "traduccion": "Pegajoso 2"
+    },
+    {
+      "linea": 180,
+      "columna": "text",
+      "id": "127",
+      "original": "School Maid",
+      "traduccion": "La sirvienta en la escuela"
+    },
+    {
+      "linea": 181,
+      "columna": "text",
+      "id": "128",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 182,
+      "columna": "text",
+      "id": "129",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 183,
+      "columna": "text",
+      "id": "130",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 184,
+      "columna": "text",
+      "id": "131",
+      "original": "Kittens and Justice",
+      "traduccion": "Gatitos y justicia"
+    },
+    {
+      "linea": 185,
+      "columna": "text",
+      "id": "132",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 186,
+      "columna": "text",
+      "id": "133",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 187,
+      "columna": "text",
+      "id": "135",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 188,
+      "columna": "text",
+      "id": "136",
+      "original": "Going Home",
+      "traduccion": "De regreso a casa"
+    },
+    {
+      "linea": 189,
+      "columna": "text",
+      "id": "134",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 190,
+      "columna": "text",
+      "id": "141",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 191,
+      "columna": "text",
+      "id": "142",
+      "original": "Visiting the Grave",
+      "traduccion": "Visita a la tumba"
+    },
+    {
+      "linea": 192,
+      "columna": "text",
+      "id": "143",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 193,
+      "columna": "text",
+      "id": "139",
+      "original": "夕方～衛宮邸・夜へ",
+      "traduccion": "Al anochecer, a la residencia Emiya"
+    },
+    {
+      "linea": 194,
+      "columna": "text",
+      "id": "146",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 195,
+      "columna": "text",
+      "id": "147",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 196,
+      "columna": "text",
+      "id": "148",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 197,
+      "columna": "text",
+      "id": "149",
+      "original": "A Dream Right Before",
+      "traduccion": "Un sueño justo antes"
+    },
+    {
+      "linea": 198,
+      "columna": "text",
+      "id": "140",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 199,
+      "columna": "text",
+      "id": "154",
+      "original": "Caster's Cooking Lesson",
+      "traduccion": "La clase de cocina de Caster"
+    },
+    {
+      "linea": 200,
+      "columna": "text",
+      "id": "155",
+      "original": "Dowsing Housing",
+      "traduccion": "En busca de casa con la radiestesia"
+    },
+    {
+      "linea": 201,
+      "columna": "text",
+      "id": "156",
+      "original": "夕方～衛宮邸・夜へ",
+      "traduccion": "Al anochecer, a la residencia Emiya"
+    },
+    {
+      "linea": 202,
+      "columna": "text",
+      "id": "144",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 203,
+      "columna": "text",
+      "id": "159",
+      "original": "Countless Tribute Warriors",
+      "traduccion": "Incontables guerreros como tributo"
+    },
+    {
+      "linea": 204,
+      "columna": "text",
+      "id": "160",
+      "original": "A Gallery of Husks",
+      "traduccion": "Una galería de cascarones"
+    },
+    {
+      "linea": 205,
+      "columna": "text",
+      "id": "161",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 206,
+      "columna": "text",
+      "id": "162",
+      "original": "Dream of Paradise",
+      "traduccion": "Sueño del paraíso"
+    },
+    {
+      "linea": 207,
+      "columna": "text",
+      "id": "145",
+      "original": "Fuji-nee Worships",
+      "traduccion": "Fuji-nee va a rezar"
+    },
+    {
+      "linea": 208,
+      "columna": "text",
+      "id": "167",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 209,
+      "columna": "text",
+      "id": "168",
+      "original": "Rider Explores",
+      "traduccion": "Rider explora"
+    },
+    {
+      "linea": 210,
+      "columna": "text",
+      "id": "169",
+      "original": "夕方～衛宮邸・夜へ",
+      "traduccion": "Al anochecer, a la residencia Emiya"
+    },
+    {
+      "linea": 211,
+      "columna": "text",
+      "id": "152",
+      "original": "Kane Himuro's Adventure",
+      "traduccion": "La aventura de Kane Himuro"
+    },
+    {
+      "linea": 212,
+      "columna": "text",
+      "id": "172",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 213,
+      "columna": "text",
+      "id": "173",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 214,
+      "columna": "text",
+      "id": "174",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 215,
+      "columna": "text",
+      "id": "175",
+      "original": "Wildflower and Samurai",
+      "traduccion": "Flor silvestre y samurái"
+    },
+    {
+      "linea": 216,
+      "columna": "text",
+      "id": "153",
+      "original": "A Cat, a Monk, and a Stubborn Teacher",
+      "traduccion": "Un gato, un monje y una maestra obstinada"
+    },
+    {
+      "linea": 217,
+      "columna": "text",
+      "id": "180",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 218,
+      "columna": "text",
+      "id": "181",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 219,
+      "columna": "text",
+      "id": "182",
+      "original": "National and Leisure",
+      "traduccion": "Nacional y recreativo"
+    },
+    {
+      "linea": 220,
+      "columna": "text",
+      "id": "157",
+      "original": "夕方～衛宮邸・夜へ",
+      "traduccion": "Al anochecer, a la residencia Emiya"
+    },
+    {
+      "linea": 221,
+      "columna": "text",
+      "id": "185",
+      "original": "Did You Come to Worship?",
+      "traduccion": "¿Viniste a rezar?"
+    },
+    {
+      "linea": 222,
+      "columna": "text",
+      "id": "186",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 223,
+      "columna": "text",
+      "id": "187",
+      "original": "Rin's Pilgrimage",
+      "traduccion": "La peregrinación de Rin"
+    },
+    {
+      "linea": 224,
+      "columna": "text",
+      "id": "188",
+      "original": "Curse Collector",
+      "traduccion": "Coleccionista de maldiciones"
+    },
+    {
+      "linea": 225,
+      "columna": "text",
+      "id": "191",
+      "original": "ゲームスタート",
+      "traduccion": "Comenzar partida"
+    },
+    {
+      "linea": 226,
+      "columna": "text",
+      "id": "192",
+      "original": "Restart",
+      "traduccion": "Reiniciar"
+    },
+    {
+      "linea": 227,
+      "columna": "text",
+      "id": "193",
+      "original": "Nighttime Holy Grail War 2",
+      "traduccion": "Holy Grail War nocturna 2"
+    },
+    {
+      "linea": 228,
+      "columna": "text",
+      "id": "194",
+      "original": "Nighttime Holy Grail War 3",
+      "traduccion": "Holy Grail War nocturna 3"
+    },
+    {
+      "linea": 229,
+      "columna": "text",
+      "id": "195",
+      "original": "Nighttime Holy Grail War 4",
+      "traduccion": "Holy Grail War nocturna 4"
+    },
+    {
+      "linea": 230,
+      "columna": "text",
+      "id": "196",
+      "original": "Nighttime Holy Grail War 5",
+      "traduccion": "Holy Grail War nocturna 5"
+    },
+    {
+      "linea": 231,
+      "columna": "text",
+      "id": "197",
+      "original": "Nighttime Holy Grail War 6",
+      "traduccion": "Holy Grail War nocturna 6"
+    },
+    {
+      "linea": 232,
+      "columna": "text",
+      "id": "198",
+      "original": "Prologue: Scary Stories at Ryudou Temple",
+      "traduccion": "Prólogo: historias de terror en el templo Ryudou"
+    },
+    {
+      "linea": 233,
+      "columna": "text",
+      "id": "199",
+      "original": "A Morning Moment",
+      "traduccion": "Un momento por la mañana"
+    },
+    {
+      "linea": 234,
+      "columna": "text",
+      "id": "200",
+      "original": "Rin Comes Home",
+      "traduccion": "Rin vuelve a casa"
+    },
+    {
+      "linea": 235,
+      "columna": "text",
+      "id": "201",
+      "original": "Forest",
+      "traduccion": "Bosque"
+    },
+    {
+      "linea": 236,
+      "columna": "text",
+      "id": "202",
+      "original": "Nighttime Holy Grail War 7",
+      "traduccion": "Holy Grail War nocturna 7"
+    },
+    {
+      "linea": 237,
+      "columna": "text",
+      "id": "203",
+      "original": "フラグ管理",
+      "traduccion": "Control de indicadores"
+    },
+    {
+      "linea": 238,
+      "columna": "text",
+      "id": "204",
+      "original": "Nighttime Holy Grail War 1",
+      "traduccion": "Holy Grail War nocturna 1"
+    },
+    {
+      "linea": 239,
+      "columna": "text",
+      "id": "205",
+      "original": "ムービー2再生",
+      "traduccion": "Reproducir vídeo 2"
+    },
+    {
+      "linea": 240,
+      "columna": "text",
+      "id": "206",
+      "original": "誰と外出する？",
+      "traduccion": "¿Con quién saldrás?"
+    },
+    {
+      "linea": 241,
+      "columna": "text",
+      "id": "212",
+      "original": "どんな約束？",
+      "traduccion": "¿Qué planes hicieron?"
+    },
+    {
+      "linea": 242,
+      "columna": "text",
+      "id": "216",
+      "original": "Sisters' Summer (Lemon)",
+      "traduccion": "El verano de las hermanas (limón)"
+    },
+    {
+      "linea": 243,
+      "columna": "text",
+      "id": "217",
+      "original": "どんな約束？",
+      "traduccion": "¿Qué planes hicieron?"
+    },
+    {
+      "linea": 244,
+      "columna": "text",
+      "id": "221",
+      "original": "Siblings Playing",
+      "traduccion": "Juegos entre hermanos"
+    },
+    {
+      "linea": 245,
+      "columna": "text",
+      "id": "222",
+      "original": "Quartet",
+      "traduccion": "Cuarteto"
+    },
+    {
+      "linea": 246,
+      "columna": "text",
+      "id": "223",
+      "original": "十三番目の試練",
+      "traduccion": "La decimotercera prueba"
+    },
+    {
+      "linea": 247,
+      "columna": "text",
+      "id": "224",
+      "original": "King of the Waterfront",
+      "traduccion": "El rey de la costa"
+    },
+    {
+      "linea": 248,
+      "columna": "text",
+      "id": "225",
+      "original": "Wish",
+      "traduccion": "Deseo"
+    },
+    {
+      "linea": 249,
+      "columna": "text",
+      "id": "226",
+      "original": "なし(日付分岐)",
+      "traduccion": "Ninguno (según la fecha)"
+    },
+    {
+      "linea": 250,
+      "columna": "text",
+      "id": "227",
+      "original": "おわりの日",
+      "traduccion": "El último día"
+    },
+    {
+      "linea": 251,
+      "columna": "text",
+      "id": "228",
+      "original": "Medical Medicine",
+      "traduccion": "Medicina"
+    },
+    {
+      "linea": 252,
+      "columna": "text",
+      "id": "229",
+      "original": "Sister's Summer (Apple)",
+      "traduccion": "El verano de la hermana (manzana)"
+    },
+    {
+      "linea": 253,
+      "columna": "text",
+      "id": "230",
+      "original": "どんな約束？",
+      "traduccion": "¿Qué planes hicieron?"
+    },
+    {
+      "linea": 254,
+      "columna": "text",
+      "id": "234",
+      "original": "どんな約束？",
+      "traduccion": "¿Qué planes hicieron?"
+    },
+    {
+      "linea": 255,
+      "columna": "text",
+      "id": "238",
+      "original": "選択肢。「外へは、」",
+      "traduccion": "Opción: «Para salir...»"
+    },
+    {
+      "linea": 256,
+      "columna": "text",
+      "id": "241",
+      "original": "条件分岐",
+      "traduccion": "Rama condicional"
+    },
+    {
+      "linea": 257,
+      "columna": "text",
+      "id": "158",
+      "original": "登校する？",
+      "traduccion": "¿Ir a la escuela?"
+    },
+    {
+      "linea": 258,
+      "columna": "text",
+      "id": "244",
+      "original": "Her Villa",
+      "traduccion": "Su villa"
+    },
+    {
+      "linea": 259,
+      "columna": "text",
+      "id": "247",
+      "original": "Big Showdown Between the Three Great Female Servants",
+      "traduccion": "El gran duelo entre las tres grandes Servants"
+    },
+    {
+      "linea": 260,
+      "columna": "text",
+      "id": "250",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 261,
+      "columna": "text",
+      "id": "251",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 262,
+      "columna": "text",
+      "id": "252",
+      "original": "Bridge of Eternity / Right",
+      "traduccion": "Puente de la eternidad / Derecha"
+    },
+    {
+      "linea": 263,
+      "columna": "text",
+      "id": "253",
+      "original": "Sea of Memories",
+      "traduccion": "Mar de recuerdos"
+    },
+    {
+      "linea": 264,
+      "columna": "text",
+      "id": "254",
+      "original": "Road to Zabuun",
+      "traduccion": "Camino a Zabuun"
+    },
+    {
+      "linea": 265,
+      "columna": "text",
+      "id": "255",
+      "original": "To You Whom I Will Never Forget",
+      "traduccion": "Para ti, a quien nunca olvidaré"
+    },
+    {
+      "linea": 266,
+      "columna": "text",
+      "id": "256",
+      "original": "Sage's Return",
+      "traduccion": "El regreso del sabio"
+    },
+    {
+      "linea": 267,
+      "columna": "text",
+      "id": "170",
+      "original": "Wabi × Sabi × Appetizers",
+      "traduccion": "Wabi × sabi × aperitivos"
+    },
+    {
+      "linea": 268,
+      "columna": "text",
+      "id": "259",
+      "original": "After Returning Home",
+      "traduccion": "Después de volver a casa"
+    },
+    {
+      "linea": 269,
+      "columna": "text",
+      "id": "260",
+      "original": "The Matous",
+      "traduccion": "Los Matou"
+    },
+    {
+      "linea": 270,
+      "columna": "text",
+      "id": "261",
+      "original": "Working Lancer (Florist Episode)",
+      "traduccion": "Lancer en el trabajo (episodio de la florería)"
+    },
+    {
+      "linea": 271,
+      "columna": "text",
+      "id": "262",
+      "original": "Caster Goes Shopping (Hobby Episode)",
+      "traduccion": "Caster va de compras (episodio del pasatiempo)"
+    },
+    {
+      "linea": 272,
+      "columna": "text",
+      "id": "263",
+      "original": "Murderer at the Twin Mansion",
+      "traduccion": "Un asesino en la mansión gemela"
+    },
+    {
+      "linea": 273,
+      "columna": "text",
+      "id": "171",
+      "original": "Murderer at the Empty Mansion",
+      "traduccion": "Un asesino en la mansión vacía"
+    },
+    {
+      "linea": 274,
+      "columna": "text",
+      "id": "265",
+      "original": "Murderer at the Empty Mansion",
+      "traduccion": "Un asesino en la mansión vacía"
+    },
+    {
+      "linea": 275,
+      "columna": "text",
+      "id": "178",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 276,
+      "columna": "text",
+      "id": "271",
+      "original": "Rider Running Errands, Hasn't Returned",
+      "traduccion": "Rider salió a hacer recados y aún no vuelve"
+    },
+    {
+      "linea": 277,
+      "columna": "text",
+      "id": "179",
+      "original": "Cleaning Alone",
+      "traduccion": "Limpiar a solas"
+    },
+    {
+      "linea": 278,
+      "columna": "text",
+      "id": "273",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 279,
+      "columna": "text",
+      "id": "274",
+      "original": "A Familiar Child",
+      "traduccion": "Una niña conocida"
+    },
+    {
+      "linea": 280,
+      "columna": "text",
+      "id": "275",
+      "original": "This is not Heaven.",
+      "traduccion": "Esto no es el Cielo."
+    },
+    {
+      "linea": 281,
+      "columna": "text",
+      "id": "276",
+      "original": "Angels and Diamonds",
+      "traduccion": "Ángeles y diamantes"
+    },
+    {
+      "linea": 282,
+      "columna": "text",
+      "id": "277",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 283,
+      "columna": "text",
+      "id": "278",
+      "original": "Cleaning with Everyone",
+      "traduccion": "Limpiar entre todos"
+    },
+    {
+      "linea": 284,
+      "columna": "text",
+      "id": "279",
+      "original": "Mimic Tohsaka LV 2",
+      "traduccion": "Imitar a Tohsaka, nivel 2"
+    },
+    {
+      "linea": 285,
+      "columna": "text",
+      "id": "183",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 286,
+      "columna": "text",
+      "id": "184",
+      "original": "Mimic Tohsaka LV 1",
+      "traduccion": "Imitar a Tohsaka, nivel 1"
+    },
+    {
+      "linea": 287,
+      "columna": "text",
+      "id": "242",
+      "original": "A Visitor",
+      "traduccion": "Una visita"
+    },
+    {
+      "linea": 289,
+      "columna": "text",
+      "id": "287",
+      "original": "Caster Goes Shopping (Good Wife Episode)",
+      "traduccion": "Caster va de compras (episodio de la buena esposa)"
+    },
+    {
+      "linea": 290,
+      "columna": "text",
+      "id": "288",
+      "original": "Mimic Tohsaka LV 3",
+      "traduccion": "Imitar a Tohsaka, nivel 3"
+    },
+    {
+      "linea": 291,
+      "columna": "text",
+      "id": "243",
+      "original": "Caster Tries Her Best to Cook",
+      "traduccion": "Caster se esfuerza por cocinar"
+    },
+    {
+      "linea": 292,
+      "columna": "text",
+      "id": "257",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 293,
+      "columna": "text",
+      "id": "297",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 294,
+      "columna": "text",
+      "id": "298",
+      "original": "Smuggling, Fishing Boat, Around the World",
+      "traduccion": "Contrabando, barco pesquero, vuelta al mundo"
+    },
+    {
+      "linea": 295,
+      "columna": "text",
+      "id": "299",
+      "original": "Killing & Fancy Bear",
+      "traduccion": "Matanza y Fancy Bear"
+    },
+    {
+      "linea": 296,
+      "columna": "text",
+      "id": "300",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    },
+    {
+      "linea": 297,
+      "columna": "text",
+      "id": "301",
+      "original": "Two Detectives",
+      "traduccion": "Dos detectives"
+    },
+    {
+      "linea": 298,
+      "columna": "text",
+      "id": "302",
+      "original": "Kane Himuro's Inquiry",
+      "traduccion": "La investigación de Kane Himuro"
+    },
+    {
+      "linea": 299,
+      "columna": "text",
+      "id": "303",
+      "original": "Rin's Magecraft Lesson",
+      "traduccion": "La clase de magia de Rin"
+    },
+    {
+      "linea": 300,
+      "columna": "text",
+      "id": "258",
+      "original": "なし",
+      "traduccion": "Ninguno"
+    }
+  ]
+}

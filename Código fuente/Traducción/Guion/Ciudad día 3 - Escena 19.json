@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "37c17950e1812241ed87ffc419cbd1a94fc08e246a03a90a861fceeb69be46db",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6iknp19pdgi16dcv7uk9i6sk23.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "15887",
+      "original": "I've finished my lunch, so maybe I'll try taking a stroll.[lr]",
+      "traduccion": "Ya almorcé, así que tal vez salga a dar un paseo.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "15888",
+      "original": "The number one leisure spot in the city, Waterfront Park.[lr]",
+      "traduccion": "El parque junto al agua, el lugar de recreo más popular de la ciudad.[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "15889",
+      "original": "It's the perfect date spot for couples.",
+      "traduccion": "Es el sitio perfecto para una cita en pareja."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "15890",
+      "original": "...Date? Couples?[lr]",
+      "traduccion": "...¿Una cita? ¿En pareja?[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "15891",
+      "original": "No, it's my precious alone time. I shouldn't think about unnecessary things. I just need to relax.[lr]",
+      "traduccion": "No, este rato para mí vale oro. No debería pensar en cosas innecesarias. Solo tengo que relajarme.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "15892",
+      "original": "It's a bright and good day for a nap, but it starts getting windy and chilly in the afternoon. The pleasure of being able to waste this valuable time[line len=3]",
+      "traduccion": "Hace sol, ideal para una siesta, aunque por la tarde empieza a soplar el viento y refresca. El placer de poder desperdiciar este tiempo tan valioso[line len=3]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "15893",
+      "original": "\"Hey, Emiya. What a coincidence.\"[lr]",
+      "traduccion": "\"Hola, Emiya. Qué casualidad.\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "15894",
+      "original": "I hear a familiar voice.",
+      "traduccion": "Oigo una voz conocida."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "15895",
+      "original": "\"Mitsuzuri. Are you ditching?\"[lr]",
+      "traduccion": "\"Mitsuzuri. ¿Te escapaste?\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "15896",
+      "original": "\"What, practice? You talk as if I practice all the time.[lr]",
+      "traduccion": "\"¿De qué, de la práctica? Hablas como si entrenara todo el tiempo.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "15897",
+      "original": "That being said, you were way more serious about it than I was in the past.\"[lr]",
+      "traduccion": "Y eso que antes tú te lo tomabas mucho más en serio que yo.\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "15898",
+      "original": "\"And you were the one who was working hard so that you wouldn't lose to me.\"[lr]",
+      "traduccion": "\"Y eras tú la que se esforzaba para que no le ganara.\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "15899",
+      "original": "[font italic=true]Was I that passionate?[font italic=false] I was so busy with my part-time job and housework that my impression of the archery range is faint to be honest.",
+      "traduccion": "[font italic=true]¿Tanto me entusiasmaba?[font italic=false] Entre el trabajo de medio tiempo y las tareas de la casa, la verdad es que apenas recuerdo el campo de tiro."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "15900",
+      "original": "\"Really? Even among the main current members, there is no one that comes out to the archery range more than you and I did.[lr]",
+      "traduccion": "\"¿De verdad? Ni siquiera entre los titulares de ahora hay alguien que vaya al campo de tiro más de lo que íbamos tú y yo.[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "15901",
+      "original": "You're working a part-time job, and you're helping out the student council for some reason, so we were wondering when you have time to have fun.\"",
+      "traduccion": "Tienes un trabajo de medio tiempo y, por alguna razón, también ayudas al consejo estudiantil. Nos preguntábamos cuándo tenías tiempo de divertirte.\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "15902",
+      "original": "\"Aren't you also like that, too?\"[lr]",
+      "traduccion": "\"¿Tú no eres igual?\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "15903",
+      "original": "\"My work and play mode are distinct, so I get refreshed where people won't see me.[cacheimage storage=美綴私服01a(中)][wvl][chgfg storage=美綴私服01a(中) time=300 textoff=0]\"",
+      "traduccion": "\"Yo separo bien el trabajo de la diversión. Descanso donde nadie me vea.[cacheimage storage=美綴私服01a(中)][wvl][chgfg storage=美綴私服01a(中) time=300 textoff=0]\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "15904",
+      "original": "\"I also keep my studying, part-time job, and free time separate.\"[lr]",
+      "traduccion": "\"Yo también tengo mis ratos de estudio, de trabajo y de descanso bien separados.\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "15905",
+      "original": "\"I don't know about that.[lr]",
+      "traduccion": "\"No sé yo.[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "15906",
+      "original": "Instead of work and play, you're like work, work, work.\"[lr]",
+      "traduccion": "Lo tuyo es trabajo, más trabajo y todavía más trabajo.\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "15907",
+      "original": "Mitsuzuri laughs in a refreshing manner.[lr]",
+      "traduccion": "Mitsuzuri se ríe con una soltura contagiosa.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "15908",
+      "original": "People say to keep a good work-life balance, but in actuality, I don't really know how. Resting is also part of work[line len=3]",
+      "traduccion": "La gente dice que hay que equilibrar el trabajo con la vida personal, pero la verdad es que no sé muy bien cómo. Descansar también es parte del trabajo[line len=3]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "15909",
+      "original": "\"That's what I thought, but...you seem to be having fun like a different person. Do you have a date or something today? You waiting for someone? Hm?\"[lr]",
+      "traduccion": "\"Eso pensaba, pero... hoy pareces otra persona, como si te estuvieras divirtiendo. ¿Tienes una cita o algo? ¿Estás esperando a alguien? ¿Hm?\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "15910",
+      "original": "\"Mrgh.\"[lr]",
+      "traduccion": "\"Mmm.\"[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "15911",
+      "original": "Just as I was thinking she's unnecessarily sharp, she says that.[lr]",
+      "traduccion": "Justo cuando pensaba que es más perspicaz de lo necesario, me sale con eso.[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "15912",
+      "original": "Going on a date? Well, I can't say that I don't go on them.",
+      "traduccion": "¿Una cita? Bueno, tampoco puedo decir que nunca las tenga."
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "15913",
+      "original": "\"Hold on. Doesn't the way you say that make me sound like Shinji?\"[lr]",
+      "traduccion": "\"Un momento. Dicho así, ¿no me haces sonar como Shinji?\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "15914",
+      "original": "\"Hahaha, he has too much fun.[lr]",
+      "traduccion": "\"Ja, ja, ja. Él sí que se divierte demasiado.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "15915",
+      "original": "Well, if you act a bit more like Shinji, that would make me feel a bit better.\"[lr]",
+      "traduccion": "Aunque si te parecieras un poquito más a Shinji, me quedaría más tranquila.\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "15916",
+      "original": "The difference between being disgusted and relieved is subtle.[lr]",
+      "traduccion": "Entre sentir asco y alivio hay una diferencia muy sutil.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "15917",
+      "original": "...Well, she's also by herself even while saying that, too.",
+      "traduccion": "...Bueno, que diga lo que quiera. Ella también está sola."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "15918",
+      "original": "\"So you're in the middle of meeting up with someone for a date.\"[lr]",
+      "traduccion": "\"Conque tú estás por encontrarte con alguien para una cita.\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "15919",
+      "original": "\"Me? With who? Where?\"[lr]",
+      "traduccion": "\"¿Yo? ¿Con quién? ¿Dónde?\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "15920",
+      "original": "\"...Why don't you try bluffing and act like you have a partner...can't you react in a cute way like that?\"",
+      "traduccion": "\"...¿No podrías fingir que tienes pareja... o poner una cara linda, por lo menos?\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "15921",
+      "original": "\"What's with you, Emiya? Before, you would just act cool and say, 'I see.' [cacheimage storage=美綴私服02b(中)][wvl][chgfg storage=美綴私服02b(中) time=300 textoff=0]Do you now love soft girls that are into dates or something?\"[lr]",
+      "traduccion": "\"¿Y a ti qué te pasa, Emiya? Antes te habrías hecho el frío y me habrías dicho: 'Ya veo'. [cacheimage storage=美綴私服02b(中)][wvl][chgfg storage=美綴私服02b(中) time=300 textoff=0]¿Ahora te encantan las chicas tiernas a las que les gustan las citas o algo así?\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "15922",
+      "original": "\"...That's not what I meant. Either way, you're by yourself.\"[lr]",
+      "traduccion": "\"...No quise decir eso. En todo caso, estás sola.\"[lr]"
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "15923",
+      "original": "\"Likewise. But... I see.\"[lr]",
+      "traduccion": "\"Igual que tú. Pero... ya veo.\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "15924",
+      "original": "Mitsuzuri nods repeatedly.[lr]",
+      "traduccion": "Mitsuzuri asiente varias veces.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "15925",
+      "original": "As though eventually convinced...she claps her hands together.",
+      "traduccion": "Como si por fin hubiera llegado a una conclusión... junta las manos de una palmada."
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "15926",
+      "original": "\"All right, this is also fate. Go out with me instead of Tohsaka.\"[lr]",
+      "traduccion": "\"Bien, esto también es cosa del destino. Sal conmigo en vez de con Tohsaka.\"[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "15927",
+      "original": "\"What... Me g-going out with you?\"[lr]",
+      "traduccion": "\"Qué... ¿S-salir contigo?\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "15928",
+      "original": "\"I'm saying to go out shopping with me. [cacheimage storage=美綴私服01b(中)][wvl][chgfg storage=美綴私服01b(中) time=300 textoff=0]Well, it's rare for you and me to be together, so keeping me company like this isn't bad once in a while, right?\"",
+      "traduccion": "\"Digo que me acompañes a hacer compras. [cacheimage storage=美綴私服01b(中)][wvl][chgfg storage=美綴私服01b(中) time=300 textoff=0]No solemos andar juntos, así que no te hará mal acompañarme de vez en cuando, ¿verdad?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "15929",
+      "original": "What came back in response to my murmur is a rather manly reply. In fact, I feel like Issei has more feminine euphemisms.[lr]",
+      "traduccion": "A mi murmullo le sigue una respuesta bastante varonil. Hasta Issei sabe decir las cosas con más delicadeza, creo.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "15930",
+      "original": "As I'm convinced about that, Mitsuzuri pouts in dissatisfaction.",
+      "traduccion": "Mientras me convenzo de eso, Mitsuzuri hace un puchero, inconforme."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "15931",
+      "original": "\"...What, am I not good enough for you?\"[lr]",
+      "traduccion": "\"...¿Qué? ¿No soy lo bastante buena para ti?\"[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "15932",
+      "original": "\"No one said that.\"[lr]",
+      "traduccion": "\"Nadie dijo eso.\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "15933",
+      "original": "\"Yeah, you always have Matou, Tohsaka, or Saber by your side. So I'm not enough to fill their place. You're too picky, Emiya. Do you understand that much? Here's to giving up on you, kid.\"",
+      "traduccion": "\"Claro. Siempre tienes a Matou, a Tohsaka o a Saber al lado. No doy la talla para ocupar su lugar. Eres demasiado exigente, Emiya. ¿Eso al menos lo entiendes? Contigo me doy por vencida, muchacho.\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "15934",
+      "original": "\"If you desire someone beautiful, I'll introduce you to Rider.\"[lr]",
+      "traduccion": "\"Si buscas a alguien hermosa, te presento a Rider.\"[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "15935",
+      "original": "\"Wah.\"[lr]",
+      "traduccion": "\"Ah.\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "15936",
+      "original": "She shuts up, as I mention her weak subject.[lr]",
+      "traduccion": "Se queda callada en cuanto le toco el punto débil.[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "15937",
+      "original": "How do I say this? It's more like Rider wants to rent Mitsuzuri.",
+      "traduccion": "¿Cómo decirlo? Más bien sería Rider la que querría pedir prestada a Mitsuzuri."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "15938",
+      "original": "\"T-That's fine. F-First of all, Rider isn't yours, but Matou's chaperone.\"[lr]",
+      "traduccion": "\"N-no hace falta. P-para empezar, Rider no es tuya. Es la acompañante de Matou.\"[lr]"
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "15939",
+      "original": "\"I'm sure Sakura would agree without hesitating if I ask.[lr]",
+      "traduccion": "\"Si se lo pido a Sakura, seguro que acepta sin pensarlo.[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "15940",
+      "original": "Well, lending and borrowing aside, what are we doing today? Where are we going?\"[lr]",
+      "traduccion": "Bueno, dejando de lado los préstamos, ¿qué vamos a hacer hoy? ¿Adónde iremos?\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "15941",
+      "original": "The conversation seems to be going in a weird direction, so I turn the steering wheel with force, or rather, turn it back.",
+      "traduccion": "La conversación parece ir en una dirección rara, así que doy un volantazo. O, mejor dicho, la enderezo."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "15942",
+      "original": "\"All right, well, I'm sure you ate already, so keep me company while I get some tea. After that, we're going through records at the CD store and then going to the arcade.\"[lr]",
+      "traduccion": "\"Bueno, seguro que ya comiste, así que acompáñame a tomar un té. Después miramos discos en la tienda de CD y vamos al salón de juegos.\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "15943",
+      "original": "\"Is that invite knowing that I'm not good with the blip bleep atmosphere of those game playing facilities?\"[lr]",
+      "traduccion": "\"¿Me invitas sabiendo que no me llevo bien con el ambiente de pitidos y lucecitas de esos sitios?\"[lr]"
+    }
+  ]
+}

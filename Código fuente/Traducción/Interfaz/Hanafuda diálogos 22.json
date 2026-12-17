@@ -1,0 +1,476 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 6204,
+      "columna": "string",
+      "id": "325759",
+      "original": "チ、取られたか―――",
+      "traduccion": "Tsk, conque se la llevaron..."
+    },
+    {
+      "linea": 6205,
+      "columna": "string",
+      "id": "325760",
+      "original": "よいよい、その程度はくれてやるわ",
+      "traduccion": "Bien, bien. Por esa no me importa que te la quedes."
+    },
+    {
+      "linea": 6206,
+      "columna": "string",
+      "id": "325761",
+      "original": "あ、どうぞどうぞ",
+      "traduccion": "Ah, adelante, adelante."
+    },
+    {
+      "linea": 6207,
+      "columna": "string",
+      "id": "325762",
+      "original": "……なんか面白くないのぅ……",
+      "traduccion": "...Esto no tiene gracia..."
+    },
+    {
+      "linea": 6208,
+      "columna": "string",
+      "id": "325763",
+      "original": "フ、在庫処分だ",
+      "traduccion": "Je, una liquidación de inventario."
+    },
+    {
+      "linea": 6209,
+      "columna": "string",
+      "id": "325764",
+      "original": "ワシのフダ……大事にしてほしいのう",
+      "traduccion": "Mi carta... Espero que la cuides."
+    },
+    {
+      "linea": 6210,
+      "columna": "string",
+      "id": "325765",
+      "original": "持っていけ",
+      "traduccion": "Llévatela."
+    },
+    {
+      "linea": 6211,
+      "columna": "string",
+      "id": "325766",
+      "original": "呵々、まだ若いのぅ！",
+      "traduccion": "¡Je, je, cuánta juventud!"
+    },
+    {
+      "linea": 6212,
+      "columna": "string",
+      "id": "325767",
+      "original": "好機じゃな。拾えアサシン。",
+      "traduccion": "Es una oportunidad. Tómala, Assassin."
+    },
+    {
+      "linea": 6213,
+      "columna": "string",
+      "id": "325768",
+      "original": "落とし物だ",
+      "traduccion": "Se te cayó algo."
+    },
+    {
+      "linea": 6214,
+      "columna": "string",
+      "id": "325769",
+      "original": "その緩み、許せんな―――！",
+      "traduccion": "No puedo perdonar semejante descuido... ¡Tsk!"
+    },
+    {
+      "linea": 6215,
+      "columna": "string",
+      "id": "325770",
+      "original": "おや、ワシの酒はどこかのぅ？",
+      "traduccion": "Vaya, ¿dónde quedó mi sake?"
+    },
+    {
+      "linea": 6216,
+      "columna": "string",
+      "id": "325771",
+      "original": "流れました。雨ですので。",
+      "traduccion": "Se anuló por la lluvia."
+    },
+    {
+      "linea": 6217,
+      "columna": "string",
+      "id": "325772",
+      "original": "……私の楽しみが……",
+      "traduccion": "...Adiós a mi diversión..."
+    },
+    {
+      "linea": 6218,
+      "columna": "string",
+      "id": "325773",
+      "original": "このワシを謀りおったな……！",
+      "traduccion": "¡Te atreviste a engañarme a mí...!"
+    },
+    {
+      "linea": 6219,
+      "columna": "string",
+      "id": "325774",
+      "original": "む、モチモチじゃったか",
+      "traduccion": "Mmm. El que tenías estaba blandito."
+    },
+    {
+      "linea": 6220,
+      "columna": "string",
+      "id": "325775",
+      "original": "あ、お持ちだったんですね",
+      "traduccion": "Ah, conque tú la tenías."
+    },
+    {
+      "linea": 6221,
+      "columna": "string",
+      "id": "325776",
+      "original": "年の功、というヤツじゃよ",
+      "traduccion": "A eso le llaman la sabiduría de los años."
+    },
+    {
+      "linea": 6222,
+      "columna": "string",
+      "id": "325777",
+      "original": "呵々、まだまだこれからよ！",
+      "traduccion": "¡Je, je, esto apenas empieza!"
+    },
+    {
+      "linea": 6223,
+      "columna": "string",
+      "id": "325778",
+      "original": "こちらに分があったようだ",
+      "traduccion": "Parece que teníamos la ventaja."
+    },
+    {
+      "linea": 6224,
+      "columna": "string",
+      "id": "325779",
+      "original": "魔術師殿の勝ちですな",
+      "traduccion": "La victoria es suya, mago-dono."
+    },
+    {
+      "linea": 6225,
+      "columna": "string",
+      "id": "325780",
+      "original": "衰えたのぅ……",
+      "traduccion": "Cómo he decaído..."
+    },
+    {
+      "linea": 6226,
+      "columna": "string",
+      "id": "325781",
+      "original": "あ、おめでとうございます",
+      "traduccion": "Ah, mis felicitaciones."
+    },
+    {
+      "linea": 6227,
+      "columna": "string",
+      "id": "325782",
+      "original": "もう一度じゃ",
+      "traduccion": "Una vez más."
+    },
+    {
+      "linea": 6228,
+      "columna": "string",
+      "id": "325783",
+      "original": "……あっけないものなのだな……",
+      "traduccion": "...Así que termina de un modo tan insulso..."
+    },
+    {
+      "linea": 6229,
+      "columna": "string",
+      "id": "325784",
+      "original": "うむ。おぬし、明日死ぬぞ",
+      "traduccion": "Mmm. Tú vas a morir mañana."
+    },
+    {
+      "linea": 6230,
+      "columna": "string",
+      "id": "325785",
+      "original": "ままま待て、他のを取れ他のを！",
+      "traduccion": "E-e-espera, ¡toma otra, toma otra!"
+    },
+    {
+      "linea": 6231,
+      "columna": "string",
+      "id": "325786",
+      "original": "こーろーしーまーすーぞー！",
+      "traduccion": "¡Te-voy-a-ma-tar!"
+    },
+    {
+      "linea": 6232,
+      "columna": "string",
+      "id": "325787",
+      "original": "―――さて",
+      "traduccion": "...Veamos."
+    },
+    {
+      "linea": 6233,
+      "columna": "string",
+      "id": "325788",
+      "original": "アサシン、防御じゃ！",
+      "traduccion": "¡Defiende, Assassin!"
+    },
+    {
+      "linea": 6234,
+      "columna": "string",
+      "id": "325789",
+      "original": "そういうシャレた宝具、ありません",
+      "traduccion": "No tengo un Noble Phantasm tan elegante."
+    },
+    {
+      "linea": 6235,
+      "columna": "string",
+      "id": "325790",
+      "original": "どっか余所でやれ余所で！",
+      "traduccion": "¡Vayan a hacer eso a otra parte!"
+    },
+    {
+      "linea": 6236,
+      "columna": "string",
+      "id": "325791",
+      "original": "んー、今なんかあったかのぅ",
+      "traduccion": "Mmm, ¿acaba de pasar algo?"
+    },
+    {
+      "linea": 6237,
+      "columna": "string",
+      "id": "325792",
+      "original": "ファイトですよ",
+      "traduccion": "Ánimo."
+    },
+    {
+      "linea": 6238,
+      "columna": "string",
+      "id": "325793",
+      "original": "吠え面をかくのはおぬしだぞ？",
+      "traduccion": "El que va a acabar llorando eres tú, ¿sabes?"
+    },
+    {
+      "linea": 6239,
+      "columna": "string",
+      "id": "325794",
+      "original": "よかろう、これからじゃ！",
+      "traduccion": "¡Muy bien, esto apenas comienza!"
+    },
+    {
+      "linea": 6240,
+      "columna": "string",
+      "id": "325795",
+      "original": "……………………",
+      "traduccion": "..."
+    },
+    {
+      "linea": 6241,
+      "columna": "string",
+      "id": "325796",
+      "original": "まだ足りないってコトですね……",
+      "traduccion": "Eso significa que todavía no basta..."
+    },
+    {
+      "linea": 6242,
+      "columna": "string",
+      "id": "325797",
+      "original": "見るがよい、我が秘奥！",
+      "traduccion": "¡Contempla mi técnica secreta!"
+    },
+    {
+      "linea": 6243,
+      "columna": "string",
+      "id": "325798",
+      "original": "遊びはここまでじゃ！",
+      "traduccion": "¡Se acabaron los juegos!"
+    },
+    {
+      "linea": 6244,
+      "columna": "string",
+      "id": "325799",
+      "original": "……また、前提から覆すようなコトを……",
+      "traduccion": "...Otra vez haciendo algo que echa por tierra las reglas desde el principio..."
+    },
+    {
+      "linea": 6245,
+      "columna": "string",
+      "id": "325800",
+      "original": "抜き取ろう、その心音―――！",
+      "traduccion": "Te arrancaré ese latido... ¡Ahí voy!"
+    },
+    {
+      "linea": 6246,
+      "columna": "string",
+      "id": "325801",
+      "original": "魔術師殿、茶を",
+      "traduccion": "Mago-dono, té."
+    },
+    {
+      "linea": 6247,
+      "columna": "string",
+      "id": "325802",
+      "original": "うむ",
+      "traduccion": "Mmm."
+    },
+    {
+      "linea": 6248,
+      "columna": "string",
+      "id": "325803",
+      "original": "そんなに見つめるでない",
+      "traduccion": "No me mires tanto."
+    },
+    {
+      "linea": 6249,
+      "columna": "string",
+      "id": "325804",
+      "original": "沈黙が痛い……",
+      "traduccion": "El silencio duele..."
+    },
+    {
+      "linea": 6250,
+      "columna": "string",
+      "id": "325805",
+      "original": "あ、トイレですか？",
+      "traduccion": "Ah, ¿va al baño?"
+    },
+    {
+      "linea": 6251,
+      "columna": "string",
+      "id": "325806",
+      "original": "なんと！",
+      "traduccion": "¡Pero qué...!"
+    },
+    {
+      "linea": 6252,
+      "columna": "string",
+      "id": "325807",
+      "original": "うむ、出戻りしてまいれ年増！",
+      "traduccion": "¡Mmm! ¡Vuelve a casa de tus padres, vieja!"
+    },
+    {
+      "linea": 6253,
+      "columna": "string",
+      "id": "325808",
+      "original": "出直して、ですよ魔術師殿",
+      "traduccion": "Querrá decir que vuelva a empezar, mago-dono."
+    },
+    {
+      "linea": 6254,
+      "columna": "string",
+      "id": "325809",
+      "original": "まあ、めでたいのう。",
+      "traduccion": "Bueno, felicitaciones."
+    },
+    {
+      "linea": 6255,
+      "columna": "string",
+      "id": "325810",
+      "original": "……（いい絵だなあ……！）",
+      "traduccion": "...(Qué bonita ilustración...)"
+    },
+    {
+      "linea": 6256,
+      "columna": "string",
+      "id": "325811",
+      "original": "一応もらっておけアサシン",
+      "traduccion": "Tómala por si acaso, Assassin."
+    },
+    {
+      "linea": 6257,
+      "columna": "string",
+      "id": "325812",
+      "original": "別におぬしのためじゃないんだからね！",
+      "traduccion": "¡Que no lo hago por ti ni nada parecido!"
+    },
+    {
+      "linea": 6258,
+      "columna": "string",
+      "id": "325813",
+      "original": "……",
+      "traduccion": "..."
+    },
+    {
+      "linea": 6259,
+      "columna": "string",
+      "id": "325814",
+      "original": "なんと！",
+      "traduccion": "¡Qué...!"
+    },
+    {
+      "linea": 6260,
+      "columna": "string",
+      "id": "325815",
+      "original": "これだからカッコイイ宝具は！",
+      "traduccion": "¡Eso es lo malo de los Noble Phantasms espectaculares!"
+    },
+    {
+      "linea": 6261,
+      "columna": "string",
+      "id": "325816",
+      "original": "つまらぬ小細工をしおって……",
+      "traduccion": "Y pensar que recurriste a un truquito tan barato..."
+    },
+    {
+      "linea": 6262,
+      "columna": "string",
+      "id": "325817",
+      "original": "友達だと思ったのにー！",
+      "traduccion": "¡Y yo que creía que éramos amigos!"
+    },
+    {
+      "linea": 6263,
+      "columna": "string",
+      "id": "325818",
+      "original": "これ、老人にはやさしくせんか",
+      "traduccion": "Oye, ¿no puedes ser amable con un anciano?"
+    },
+    {
+      "linea": 6264,
+      "columna": "string",
+      "id": "325819",
+      "original": "こ、これが養護施設の痛みかー！",
+      "traduccion": "¡¿E-este es el dolor de vivir en un asilo?!"
+    },
+    {
+      "linea": 6265,
+      "columna": "string",
+      "id": "325820",
+      "original": "く、なんの……！",
+      "traduccion": "¡Tsk! ¡Esto no es nada...!"
+    },
+    {
+      "linea": 6266,
+      "columna": "string",
+      "id": "325821",
+      "original": "なんじゃとー！",
+      "traduccion": "¡¿Qué dijiste?!"
+    },
+    {
+      "linea": 6267,
+      "columna": "string",
+      "id": "325822",
+      "original": "夢じゃな。これ夢じゃろ？",
+      "traduccion": "Estoy soñando. Esto es un sueño, ¿verdad?"
+    },
+    {
+      "linea": 6268,
+      "columna": "string",
+      "id": "325823",
+      "original": "うむ！ざぶとん取ってやれアサシンくん！",
+      "traduccion": "¡Mmm! ¡Quítale el cojín, Assassin-kun!"
+    },
+    {
+      "linea": 6269,
+      "columna": "string",
+      "id": "325824",
+      "original": "……この情熱を他のコトに使えばいいのに……",
+      "traduccion": "...Ojalá empleara esa pasión en otra cosa..."
+    },
+    {
+      "linea": 6270,
+      "columna": "string",
+      "id": "325825",
+      "original": "見事じゃ。明日にも出て行ってくれ。",
+      "traduccion": "Magnífico. Quiero que te vayas mañana mismo."
+    }
+  ]
+}

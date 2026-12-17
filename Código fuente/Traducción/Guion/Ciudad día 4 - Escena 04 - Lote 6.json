@@ -1,0 +1,378 @@
+{
+  "sha256_origen": "fd5a90332303fb201ad254a51be7bb28816a65379e97fa61efe7ff65dd1f6264",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0pvqrlnf0an9aj0a27pmc5sdds.epk",
+  "entradas": [
+    {
+      "linea": 279,
+      "columna": "text",
+      "id": "16557",
+      "original": "The one pinching the tip of Caster's ear is definitely Lancer.",
+      "traduccion": "El que le pellizca la punta de la oreja a Caster es, sin duda, Lancer."
+    },
+    {
+      "linea": 280,
+      "columna": "text",
+      "id": "16558",
+      "original": "\"Yo. You guys are some pretty smooth operators.[lr]",
+      "traduccion": "\"Hola. Vaya par de discretos.[lr]"
+    },
+    {
+      "linea": 281,
+      "columna": "text",
+      "id": "16559",
+      "original": "Are you leaving behind your man and meeting in secret?\"[lr]",
+      "traduccion": "¿Le estás dando esquinazo a tu marido para verte con él en secreto?\"[lr]"
+    },
+    {
+      "linea": 282,
+      "columna": "text",
+      "id": "16560",
+      "original": "\"No, that's not it.\"[lr]",
+      "traduccion": "\"No, no es eso.\"[lr]"
+    },
+    {
+      "linea": 283,
+      "columna": "text",
+      "id": "16561",
+      "original": "\"What abusive language. U-Unbelievable.\"",
+      "traduccion": "\"Qué palabras tan ofensivas. I-increíble.\""
+    },
+    {
+      "linea": 284,
+      "columna": "text",
+      "id": "16562",
+      "original": "\"...Lancer. Did you change jobs again?\"[lr]",
+      "traduccion": "\"...Lancer. ¿Otra vez cambiaste de trabajo?\"[lr]"
+    },
+    {
+      "linea": 285,
+      "columna": "text",
+      "id": "16563",
+      "original": "My memory is very vague, but I thought Lancer had another part-time job.",
+      "traduccion": "No lo recuerdo muy bien, pero creía que Lancer trabajaba en otro sitio."
+    },
+    {
+      "linea": 286,
+      "columna": "text",
+      "id": "16564",
+      "original": "\"Since the manager of the last store came to me begging in tears.[lr]",
+      "traduccion": "\"El encargado del último local vino a suplicármelo entre lágrimas.[lr]"
+    },
+    {
+      "linea": 287,
+      "columna": "text",
+      "id": "16565",
+      "original": "There's a bunch of flowers and stuffed toys rolling around my lair in place of severance pay.\"[lr]",
+      "traduccion": "Tengo mi guarida llena de flores y peluches en vez de indemnización.\"[lr]"
+    },
+    {
+      "linea": 288,
+      "columna": "text",
+      "id": "16566",
+      "original": "\"I see.\"[lr]",
+      "traduccion": "\"Ya veo.\"[lr]"
+    },
+    {
+      "linea": 289,
+      "columna": "text",
+      "id": "16567",
+      "original": "[font italic=true]Isn't that just making him clean up?[font italic=false]",
+      "traduccion": "[font italic=true]¿Eso no es obligarlo a limpiar el local?[font italic=false]"
+    },
+    {
+      "linea": 290,
+      "columna": "text",
+      "id": "16568",
+      "original": "\"I don't care, but get that dirty finger away from me!\"[lr]",
+      "traduccion": "\"¡Me da igual! ¡Aparta ese dedo sucio de mí!\"[lr]"
+    },
+    {
+      "linea": 291,
+      "columna": "text",
+      "id": "16569",
+      "original": "\"Oh, sorry.[lr]",
+      "traduccion": "\"Ah, perdón.[lr]"
+    },
+    {
+      "linea": 292,
+      "columna": "text",
+      "id": "16570",
+      "original": "I wanted to try touching those ears at least once.\"[lr]",
+      "traduccion": "Quería tocarte esas orejas al menos una vez.\"[lr]"
+    },
+    {
+      "linea": 293,
+      "columna": "text",
+      "id": "16571",
+      "original": "\"Agreed, Lancer.\"[lr]",
+      "traduccion": "\"Te entiendo, Lancer.\"[lr]"
+    },
+    {
+      "linea": 294,
+      "columna": "text",
+      "id": "16572",
+      "original": "\"Right?\"",
+      "traduccion": "\"¿Verdad?\""
+    },
+    {
+      "linea": 295,
+      "columna": "text",
+      "id": "16573",
+      "original": "When I reach my arm out without thinking, Caster's ears twitch.[lr]",
+      "traduccion": "Cuando extiendo el brazo sin pensar, las orejas de Caster se mueven.[lr]"
+    },
+    {
+      "linea": 296,
+      "columna": "text",
+      "id": "16574",
+      "original": "\"It moved!\"",
+      "traduccion": "\"¡Se movió!\""
+    },
+    {
+      "linea": 297,
+      "columna": "text",
+      "id": "16575",
+      "original": "\"Of course. [l][say storage=cty0404_cas_0591 name=キャスター]Only Souichirou can touch my ears!\"[lr]",
+      "traduccion": "\"Por supuesto. [l][say storage=cty0404_cas_0591 name=キャスター]¡Solo Souichirou puede tocarme las orejas!\"[lr]"
+    },
+    {
+      "linea": 298,
+      "columna": "text",
+      "id": "16576",
+      "original": "\"Oh, he's touched them before?\"[lr]",
+      "traduccion": "\"Ah, ¿ya te las ha tocado?\"[lr]"
+    },
+    {
+      "linea": 299,
+      "columna": "text",
+      "id": "16577",
+      "original": "\"Shut up, you stray dog! Mongrel! Halfwit![lr]",
+      "traduccion": "\"¡Cállate, perro callejero! ¡Mestizo! ¡Imbécil![lr]"
+    },
+    {
+      "linea": 300,
+      "columna": "text",
+      "id": "16578",
+      "original": "If you bite at me carelessly, I'll shred you up and turn you into shark bait!\"",
+      "traduccion": "¡Si se te ocurre morderme, te haré trizas y te usaré de carnada para tiburones!\""
+    },
+    {
+      "linea": 301,
+      "columna": "text",
+      "id": "16579",
+      "original": "\"You'd get sent to a gas chamber nowadays.\"[lr]",
+      "traduccion": "\"Hoy en día te mandarían a la cámara de gas por eso.\"[lr]"
+    },
+    {
+      "linea": 302,
+      "columna": "text",
+      "id": "16580",
+      "original": "\"That's fine, then.\"[lr]",
+      "traduccion": "\"Pues muy bien.\"[lr]"
+    },
+    {
+      "linea": 303,
+      "columna": "text",
+      "id": "16581",
+      "original": "\"Hahaha. That's the spirit, Mrs. Witch! That's more like you.[lr]",
+      "traduccion": "\"Ja, ja, ja. ¡Esa es la actitud, señora bruja! Así te reconozco.[lr]"
+    },
+    {
+      "linea": 304,
+      "columna": "text",
+      "id": "16582",
+      "original": "[line len=3]So you didn't actually come to drink water, did you?\"",
+      "traduccion": "[line len=3]Entonces, ¿no vinieron a beber agua, verdad?\""
+    },
+    {
+      "linea": 305,
+      "columna": "text",
+      "id": "16583",
+      "original": "I come to my senses and make eye contact with Caster.[lr]",
+      "traduccion": "Vuelvo en mí y cruzo la mirada con Caster.[lr]"
+    },
+    {
+      "linea": 306,
+      "columna": "text",
+      "id": "16584",
+      "original": "I open the only menu to use it as a shield, and we both stick our faces into it.",
+      "traduccion": "Abro el único menú para usarlo de escudo y los dos nos escondemos detrás."
+    },
+    {
+      "linea": 307,
+      "columna": "text",
+      "id": "16585",
+      "original": "\"Hm? There's some quite loud customers.[lr]",
+      "traduccion": "\"¿Hm? Hay unos clientes bastante ruidosos.[lr]"
+    },
+    {
+      "linea": 308,
+      "columna": "text",
+      "id": "16586",
+      "original": "Even though we chose a store that would be quiet.\"[lr]",
+      "traduccion": "Y eso que escogimos un local tranquilo.\"[lr]"
+    },
+    {
+      "linea": 309,
+      "columna": "text",
+      "id": "16587",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 310,
+      "columna": "text",
+      "id": "16588",
+      "original": "\"By the way, Mr. Kuzuki. How does the Nail Gear taste?\"[lr]",
+      "traduccion": "\"Por cierto, señor Kuzuki, ¿a qué sabe el Nilguiriño?\"[lr]"
+    },
+    {
+      "linea": 311,
+      "columna": "text",
+      "id": "16589",
+      "original": "\"It's Nilgiri.\"",
+      "traduccion": "\"Es Nilgiri.\""
+    },
+    {
+      "linea": 312,
+      "columna": "text",
+      "id": "16590",
+      "original": "\"They didn't notice us... I think?\"[lr]",
+      "traduccion": "\"No nos vieron... ¿creo?\"[lr]"
+    },
+    {
+      "linea": 313,
+      "columna": "text",
+      "id": "16591",
+      "original": "\"...Seems like it...\"[lr]",
+      "traduccion": "\"...Eso parece...\"[lr]"
+    },
+    {
+      "linea": 314,
+      "columna": "text",
+      "id": "16592",
+      "original": "Caster's face, which is breaking out in a cold sweat, is very close.[lr]",
+      "traduccion": "La cara de Caster, bañada en sudor frío, está muy cerca.[lr]"
+    },
+    {
+      "linea": 315,
+      "columna": "text",
+      "id": "16593",
+      "original": "I've been making her cry or getting her mad, but she's unbelievably gorgeous. Would he leave behind such a wife and actually cheat on her...?",
+      "traduccion": "Llevo un rato haciéndola llorar o enfadar, pero es increíblemente hermosa. ¿De verdad dejaría de lado a una esposa así para engañarla...?"
+    },
+    {
+      "linea": 316,
+      "columna": "text",
+      "id": "16594",
+      "original": "\"...What are you guys doing?[lr]",
+      "traduccion": "\"...¿Qué están haciendo?[lr]"
+    },
+    {
+      "linea": 317,
+      "columna": "text",
+      "id": "16595",
+      "original": "Huh? Is there some customer that you don't want to be seen by?\"[lr]",
+      "traduccion": "¿Eh? ¿Hay algún cliente que no quieren que los vea?\"[lr]"
+    },
+    {
+      "linea": 318,
+      "columna": "text",
+      "id": "16596",
+      "original": "Lancer is looking over here while smiling.[lr]",
+      "traduccion": "Lancer nos mira sonriendo.[lr]"
+    },
+    {
+      "linea": 319,
+      "columna": "text",
+      "id": "16597",
+      "original": "\"Yeah. Actually[line len=2]\"[lr]",
+      "traduccion": "\"Sí. En realidad[line len=2]\"[lr]"
+    },
+    {
+      "linea": 320,
+      "columna": "text",
+      "id": "16598",
+      "original": "\"...That's none of your business.\"",
+      "traduccion": "\"...No es asunto tuyo.\""
+    },
+    {
+      "linea": 321,
+      "columna": "text",
+      "id": "16599",
+      "original": "\"Fine, boy, go ahead and order something. Otherwise, we'll look suspicious.\"[lr]",
+      "traduccion": "\"Bien, muchacho, pide algo. Si no, vamos a levantar sospechas.\"[lr]"
+    },
+    {
+      "linea": 322,
+      "columna": "text",
+      "id": "16600",
+      "original": "\"You're going to actually treat me this time, right?\"[lr]",
+      "traduccion": "\"Esta vez sí vas a invitarme, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 323,
+      "columna": "text",
+      "id": "16601",
+      "original": "\"We're splitting the bill, of course.[lr]",
+      "traduccion": "\"Pagamos a medias, por supuesto.[lr]"
+    },
+    {
+      "linea": 324,
+      "columna": "text",
+      "id": "16602",
+      "original": "I didn't come to go on a date with you, boy.\"[lr]",
+      "traduccion": "No vine a tener una cita contigo, muchacho.\"[lr]"
+    },
+    {
+      "linea": 325,
+      "columna": "text",
+      "id": "16603",
+      "original": "What did we come here to do, then?[lr]",
+      "traduccion": "¿Entonces a qué vinimos?[lr]"
+    },
+    {
+      "linea": 326,
+      "columna": "text",
+      "id": "16604",
+      "original": "Commit a crime?",
+      "traduccion": "¿A cometer un delito?"
+    },
+    {
+      "linea": 327,
+      "columna": "text",
+      "id": "16605",
+      "original": "\"What about this?[lr]",
+      "traduccion": "\"¿Qué tal este?[lr]"
+    },
+    {
+      "linea": 328,
+      "columna": "text",
+      "id": "16606",
+      "original": "A blend between Kenyan tea and Rwandan tea. I drank it too, and it's actually pretty good.\"[lr]",
+      "traduccion": "Una mezcla de té de Kenia y de Ruanda. Yo ya la probé y la verdad es que está bastante bien.\"[lr]"
+    },
+    {
+      "linea": 329,
+      "columna": "text",
+      "id": "16607",
+      "original": "\"That's fine, then. Make that two.\"[lr]",
+      "traduccion": "\"Muy bien, entonces. Dos de esos.\"[lr]"
+    },
+    {
+      "linea": 330,
+      "columna": "text",
+      "id": "16608",
+      "original": "Caster shoos him away with her hand.[lr]",
+      "traduccion": "Caster lo despacha con un gesto.[lr]"
+    },
+    {
+      "linea": 331,
+      "columna": "text",
+      "id": "16609",
+      "original": "How incredibly rude.",
+      "traduccion": "Qué falta de modales tan increíble."
+    }
+  ]
+}

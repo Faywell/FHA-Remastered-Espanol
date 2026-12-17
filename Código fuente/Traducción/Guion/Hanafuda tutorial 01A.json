@@ -1,0 +1,427 @@
+{
+  "sha256_origen": "c63ad9b70a099fa39da6058f6b9f73fac9ef233d5eaf53201ac0552c129c0752",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7huj0fgrsa3fam4d0ol4ppdqqp.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44367",
+      "original": "\"It's time for your private lesson.[br]Please be patient with us.[br]The lecture topic is hanafuda, of course.\"[stoptrans]",
+      "traduccion": "\"Ya es hora de tu clase particular.[br]Ten un poco de paciencia con nosotras.[br]Por supuesto, hablaremos de Hanafuda.\"[stoptrans]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44368",
+      "original": "\"You'd do well to listen too, Leysritt.\"",
+      "traduccion": "\"A ti también te conviene escuchar, Leysritt.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44369",
+      "original": "\"Okay.\"",
+      "traduccion": "\"Bien.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "44370",
+      "original": "\"Hanafuda is a type of card game in which players build hands using cards decorated with flora associated with each of the twelve months. Each month has 4 cards, for a total of 48 cards.\"[stoptrans]",
+      "traduccion": "\"Hanafuda es un juego de cartas en el que se forman combinaciones con cartas ilustradas con plantas asociadas a los doce meses del año. Hay 4 cartas por mes, 48 en total.\"[stoptrans]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "44371",
+      "original": "\"It's said to have developed from the kai'ooi shell-matching game from the Heian period, and the Portuguese-inspired Tenshou karuta card game from the Edo period.\"",
+      "traduccion": "\"Se cree que surgió del kai'ooi, un juego de emparejar conchas del período Heian, y del Tenshou karuta, un juego de cartas de influencia portuguesa del período Edo.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "44372",
+      "original": "\"...Like the playing cards that go from ace to queen?\"",
+      "traduccion": "\"...¿Como las cartas que van del as a la reina?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "44373",
+      "original": "\"Yes, close enough.\"",
+      "traduccion": "\"Sí, más o menos.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "44374",
+      "original": "\"The differences from common playing cards are that they are illustrated with nature themes for each season, and that each card has a point value.\"",
+      "traduccion": "\"Se diferencian de las cartas comunes en que sus ilustraciones representan la naturaleza de cada estación y cada carta tiene un valor en puntos.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "44375",
+      "original": "\"Whoever eats the most cards wins.[br]Animal cards get double-double points!\"[stoptrans]",
+      "traduccion": "\"Gana quien se coma más cartas.[br]¡Y las que tienen animales valen el doble del doble!\"[stoptrans]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "44376",
+      "original": "\"That's completely wrong.[lr]",
+      "traduccion": "\"Eso es completamente falso.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "44377",
+      "original": "Allow me to show you how to play.\"[stoptrans]",
+      "traduccion": "Permíteme explicarte cómo se juega.\"[stoptrans]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "44378",
+      "original": "\"I'll begin with the most well-known game:[br][movefg opacity=255 left=186 top=16 time=300 accel=2 storage=こいこいとはタイトル textoff=0 nowait=1]Koi-Koi.\"",
+      "traduccion": "\"Empezaré con el juego más conocido:[br][movefg opacity=255 left=186 top=16 time=300 accel=2 storage=こいこいとはタイトル textoff=0 nowait=1] Koi-Koi.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "44379",
+      "original": "\"Koi-Koi is a two-player game.[br]As each player plays cards, they combine them into hands.\"",
+      "traduccion": "\"Koi-Koi se juega entre dos personas.[br]A medida que juegan sus cartas, las reúnen en combinaciones.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "44380",
+      "original": "\"Hands have various scores, and after several rounds, the player who takes all of their opponent's points wins.\"",
+      "traduccion": "\"Cada combinación vale cierta cantidad de puntos. Tras varias rondas, gana quien le quite todos los puntos a su oponente.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "44381",
+      "original": "\"...Will that summary do?\"",
+      "traduccion": "\"...¿Basta con ese resumen?\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "44382",
+      "original": "\"Pretty much.\"",
+      "traduccion": "\"Más o menos.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "44383",
+      "original": "\"Then I'll continue.\"",
+      "traduccion": "\"Entonces continuaré.\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "44384",
+      "original": "\"The first step is to decide the dealer.[lr]",
+      "traduccion": "\"Primero hay que decidir quién reparte.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "44385",
+      "original": "Each player draws a card, and the player who draws the earliest month is the dealer. The dealer goes first.\"",
+      "traduccion": "Cada jugador saca una carta. Quien saque la del mes más temprano reparte y juega primero.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "44386",
+      "original": "\"So if one player draws May and the other draws November, [wait time=400 canskip=true][hfchance pos=lower]the player with May is the dealer.\"[br]",
+      "traduccion": "\"Entonces, si uno saca mayo y el otro noviembre, [wait time=400 canskip=true][hfchance pos=lower]reparte quien sacó mayo.\"[br]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "44387",
+      "original": "\"Yes.\"",
+      "traduccion": "\"Sí.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "44388",
+      "original": "\"Once the dealer is assigned, the cards are dealt.[br][fig left=188 index=1000 top=64 time=300 storage=山札配置]As for how many cards are dealt...\"[stoptrans]",
+      "traduccion": "\"Una vez decidido quién reparte, se distribuyen las cartas.[br][fig left=188 index=1000 top=64 time=300 storage=山札配置]En cuanto a cuántas cartas se reparten...\"[stoptrans]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "44389",
+      "original": "\"Each player gets 8 cards in their [hfkw]hand[hfekw].[br]8 cards go face-up on the [hfkw]field[hfekw].[br]The remaining 24 stay face-down in the [hfkw]deck[hfekw].\"[stoptrans]",
+      "traduccion": "\"Cada jugador recibe 8 cartas en su [hfkw]mano[hfekw].[br] Se colocan 8 cartas boca arriba en la [hfkw]mesa[hfekw].[br] Las 24 restantes se dejan boca abajo en el [hfkw]mazo[hfekw].\"[stoptrans]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "44390",
+      "original": "\"Once all cards are dealt, you're ready to play.\"[stoptrans]",
+      "traduccion": "\"Con las cartas repartidas, ya podemos empezar.\"[stoptrans]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "44391",
+      "original": "\"Let the tragedy begin, scallywags!\"",
+      "traduccion": "\"¡Que comience la tragedia, granujas!\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "44392",
+      "original": "\"...Let us begin the game.[lr][hfstopsweat][hffacechg2 chara=セラ face=楽 layer=1 time=200][say storage=htut2_ser_0230 _name=セラ]The dealer plays first.\"[fig left=188 index=1000 top=64 time=800 storage=プレイヤーターン ][stoptrans]",
+      "traduccion": "\"...Comencemos la partida.[lr][hfstopsweat][hffacechg2 chara=セラ face=楽 layer=1 time=200][say storage=htut2_ser_0230 _name=セラ] Quien reparte juega primero.\"[fig left=188 index=1000 top=64 time=800 storage=プレイヤーターン ][stoptrans]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "44393",
+      "original": "\"Choose one card from your [hfkw]hand[hfekw] to play on the [hfkw]field[hfekw].\"[fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン2][stoptrans]",
+      "traduccion": "\"Elige una carta de tu [hfkw]mano[hfekw] y juégala en la [hfkw]mesa[hfekw].\"[fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン2][stoptrans]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "44394",
+      "original": "\"If any cards of the same month are present, take them from the field. [wait canskip=true time=2000][l][say storage=HTUT2_SER_0270 _name=セラ]The cards you take are set aside, not returned to your [hfkw]hand[hfekw].\"[fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン3][stoptrans]",
+      "traduccion": "\"Si hay cartas del mismo mes, tómalas de la mesa. [wait canskip=true time=2000][l][say storage=HTUT2_SER_0270 _name=セラ]Las cartas que recojas se apartan y no vuelven a tu [hfkw]mano[hfekw].\"[fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン3][stoptrans]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "44395",
+      "original": "\"Next, draw 1 card from the [hfkw]deck[hfekw] [fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン4][wait canskip=true time=2000][l][say storage=HTUT2_SER_0300 _name=セラ]and play it on the field. [fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン5][wait canskip=true time=2000][l][say storage=HTUT2_SER_0310 _name=セラ]If it belongs to the same month as any other cards, take them from the field.\"[fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン6][stoptrans]",
+      "traduccion": "\"Luego, roba 1 carta del [hfkw]mazo[hfekw] [fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン4][wait canskip=true time=2000][l][say storage=HTUT2_SER_0300 _name=セラ]y juégala en la mesa. [fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン5][wait canskip=true time=2000][l][say storage=HTUT2_SER_0310 _name=セラ]Si es del mismo mes que alguna de las otras cartas, tómalas de la mesa.\"[fig left=188 index=1000 top=64 time=500 storage=プレイヤーターン6][stoptrans]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "44396",
+      "original": "\"In other words you could gain 4 cards at once if you're lucky, but you might also gain nothing at all.\"",
+      "traduccion": "\"En otras palabras, con suerte puedes conseguir 4 cartas de una vez, aunque también puedes quedarte sin ninguna.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "44397",
+      "original": "\"If neither of the cards you play from your [hfkw]hand[hfekw] nor draw from the [hfkw]deck[hfekw] are the same month card, then the cards on the [hfkw]field[hfekw] will stay where they are.\"",
+      "traduccion": "\"Si ni la carta que juegas de tu [hfkw]mano[hfekw] ni la que robas del [hfkw]mazo[hfekw] coincide en mes con las de la [hfkw]mesa[hfekw], las cartas se quedan donde están.\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "44398",
+      "original": "\"Is the dealer's turn over?\"[stoptrans]",
+      "traduccion": "\"¿Ahí termina el turno de quien reparte?\"[stoptrans]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "44399",
+      "original": "\"No, there's still a bit more to explain.[br]You've acquired some cards, but you haven't scored yet.\"",
+      "traduccion": "\"No, aún queda algo por explicar.[br]Ya reuniste algunas cartas, pero todavía no has sumado puntos.\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "44400",
+      "original": "\"You need to combine cards into [hfkw]scoring hands[hfekw] to gain points.\"",
+      "traduccion": "\"Para sumar puntos tienes que formar [hfkw]combinaciones válidas[hfekw] con las cartas.\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "44401",
+      "original": "\"What kind of hands?[br]  The kind that make butterflies flutter [lr][stopmove][hfsigh pos=lower][say storage=HTUT2_RIZ_0110 _name=リズ]and get you high on the magic water?\"[stoptrans]",
+      "traduccion": "\"¿Qué clase de combinaciones?[br]  ¿De las que alborotan a las mariposas [lr][stopmove][hfsigh pos=lower][say storage=HTUT2_RIZ_0110 _name=リズ]y te marean con agua mágica?\"[stoptrans]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "44402",
+      "original": "\"...What is going through that head of yours?[lr][hfstopsweat][hffacechg chara=セラ face=楽 layer=1 time=200][say storage=HTUT2_SER_0380 _name=セラ]Here's an overview of the combinations. We'll start with the simple ones.\"",
+      "traduccion": "\"...¿Qué se te estará pasando por la cabeza?[lr][hfstopsweat][hffacechg chara=セラ face=楽 layer=1 time=200][say storage=HTUT2_SER_0380 _name=セラ]Veamos las combinaciones a grandes rasgos. Empezaremos con las sencillas.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "44403",
+      "original": "\"...[wait canskip=true time=400]...[wait canskip=true time=400][resumevoice]I can't remember all that.\"",
+      "traduccion": "\"...[wait canskip=true time=400]...[wait canskip=true time=400][resumevoice]No puedo acordarme de todo eso.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "44404",
+      "original": "\"True, it is a lot to take in at once. The combinations may seem complicated at first, but you'll gradually learn them as you play.\"",
+      "traduccion": "\"Es verdad, cuesta asimilarlo todo de golpe. Las combinaciones quizá parezcan complicadas al principio, pero las aprenderás poco a poco al jugar.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "44405",
+      "original": "\"But don't worry[line len=2]the game will let you know when you have a scoring hand, or when you're one card away from making one.\"[stoptrans]",
+      "traduccion": "\"Pero no te preocupes: [line len=2]el juego te avisará cuando tengas una combinación válida o te falte una sola carta para formarla.\"[stoptrans]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "44406",
+      "original": "\"Good to know.\"",
+      "traduccion": "\"Eso está bien.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "44407",
+      "original": "If you complete a scoring hand with the cards you've acquired, you can [hfkw]call the match[hfekw][stoptrans][fg left=655 absindex=65281 top=52 time=600 storage=勝負 textoff=0 layer=4 nowait=1].[stoptrans]",
+      "traduccion": "Si completas una combinación válida con las cartas que has reunido, puedes [hfkw]declarar el cierre[hfekw][stoptrans][fg left=655 absindex=65281 top=52 time=600 storage=勝負 textoff=0 layer=4 nowait=1].[stoptrans]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "44408",
+      "original": "\"...What if I don't want to call it yet?\"",
+      "traduccion": "\"...¿Y si todavía no quiero cerrar?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "44409",
+      "original": "\"If you choose to continue the game without [hfkw]calling the match[hfekw], it will lead to a [hfkw]Koi-Koi[hfekw][stoptrans][fg left=106 absindex=65281 top=47 time=500 storage=こいこい textoff=0 layer=4 nowait=1].\"[stoptrans]",
+      "traduccion": "\"Si eliges seguir jugando sin [hfkw]declarar el cierre[hfekw], harás un [hfkw]Koi-Koi[hfekw][stoptrans][fg left=106 absindex=65281 top=47 time=500 storage=こいこい textoff=0 layer=4 nowait=1].\"[stoptrans]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "44411",
+      "original": "\"If you're aiming for a high-scoring [hfkw]hand[hfekw] and want to deal heavy damage to your opponent, then a [hfkw]Koi-Koi[hfekw] can be effective.\"",
+      "traduccion": "\"Si buscas una [hfkw]combinación[hfekw] que valga muchos puntos y quieres hacerle mucho daño a tu oponente, te conviene hacer [hfkw]Koi-Koi[hfekw].\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "44413",
+      "original": "\"If you still don't have a scoring hand and can't [hfkw]call the match[hfekw], or if you choose to [hfkw]Koi-Koi[hfekw], the turn will end.\"",
+      "traduccion": "\"Si aún no tienes una combinación válida y no puedes [hfkw]declarar el cierre[hfekw], o si eliges hacer [hfkw]Koi-Koi[hfekw], tu turno terminará.\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "44415",
+      "original": "\"Yes, yes.\"[stoptrans]",
+      "traduccion": "\"Sí, sí.\"[stoptrans]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "44416",
+      "original": "\"The other player's turn is exactly like the dealer's.\"",
+      "traduccion": "\"El turno del otro jugador funciona igual que el de quien reparte.\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "44417",
+      "original": "\"Players keep taking turns until someone [hfkw]calls the match[hfekw] or runs out of cards in their hand.\"",
+      "traduccion": "\"Los jugadores se turnan hasta que alguien [hfkw]declara el cierre[hfekw] o se queda sin cartas en la mano.\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "44418",
+      "original": "\"Got it.\"",
+      "traduccion": "\"Entendido.\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "44419",
+      "original": "\"...What if neither player can make a scoring hand?\"",
+      "traduccion": "\"...¿Y si ninguno de los dos logra formar una combinación válida?\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "44420",
+      "original": "\"Then the cards will be dealt again, and you'll start over.[br]Even if the players have points left, you can deal the cards and keep playing.\"",
+      "traduccion": "\"Se vuelven a repartir las cartas y se empieza de nuevo.[br]Si los jugadores todavía tienen puntos, pueden volver a repartir y seguir jugando.\""
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "44421",
+      "original": "\"In Koi-Koi,[br]the counter for points is 'mon.'\"",
+      "traduccion": "\"En Koi-Koi,[br] los puntos se cuentan en «mon».\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "44422",
+      "original": "\"Both players begin the game with 12 points, and the player who gets the match called on them will lose points according to the scoring hand.\"[stoptrans]",
+      "traduccion": "\"Ambos jugadores empiezan con 12 puntos. Cuando uno declara el cierre, su oponente pierde los puntos que vale la combinación.\"[stoptrans]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "44423",
+      "original": "\"If either players' points reach zero, the game ends. Whoever has at least 1 point will win, of course.\"",
+      "traduccion": "\"Si uno se queda sin puntos, la partida termina. Por supuesto, gana quien aún tenga al menos 1 punto.\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "44424",
+      "original": "\"My name is Death. Heh heh heh.\"[stoptrans]",
+      "traduccion": "\"Me llamo Muerte. Je, je, je.\"[stoptrans]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "44425",
+      "original": "\"Be aware that if you're the [hfkw]second player[hfekw] and the last card you obtain completes a scoring hand, the match will automatically [hfkw]be called[hfekw].\"",
+      "traduccion": "\"Ten presente que, si juegas [hfkw]en segundo lugar[hfekw] y la última carta que consigues completa una combinación válida, el cierre [hfkw]se declara automáticamente[hfekw].\""
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "44426",
+      "original": "\"So you can't Koi-Koi.\"",
+      "traduccion": "\"O sea que no puedes hacer Koi-Koi.\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "44427",
+      "original": "\"Have you grasped the general flow now?\"",
+      "traduccion": "\"¿Ya tienes una idea de cómo va la partida?\""
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "44428",
+      "original": "\"Yeah. Totally. [lr][hfsigh pos=lower][say storage=HTUT2_RIZ_0270 _name=リズ]Mostly. Probably. Gotcha.\"",
+      "traduccion": "\"Sí. Claro. [lr][hfsigh pos=lower][say storage=HTUT2_RIZ_0270 _name=リズ]Más o menos. Creo. Entendido.\""
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "44429",
+      "original": "\"...Then I'll take you at your word and move on.[cl time=400 layer=3][movefg opacity=255 left=185 top=17 time=300 accel=0 storage=役･札について layer=5 textoff=0][lr][lr]",
+      "traduccion": "\"...Entonces confiaré en tu palabra y seguiré.[cl time=400 layer=3][movefg opacity=255 left=185 top=17 time=300 accel=0 storage=役･札について layer=5 textoff=0][lr][lr]"
+    }
+  ]
+}

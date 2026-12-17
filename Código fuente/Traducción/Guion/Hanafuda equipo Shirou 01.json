@@ -1,0 +1,105 @@
+{
+  "sha256_origen": "64d0001611ac1e54a460650c6aadd6e761376fbed88f1977450a283dfabc6f74",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/74ka9p8jraqds59k98apkki4ik.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42544",
+      "original": "\"Shirou. This may be a foolish question, but what are onsen eggs supposed to be?\"",
+      "traduccion": "\"Shirou. Quizá sea una pregunta tonta, pero ¿qué se supone que son los huevos de onsen?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42545",
+      "original": "\"They're eggs boiled in a literal onsen[line len=2]a hot spring bath. Not actual bathwater people use, of course.\"",
+      "traduccion": "\"Son huevos cocidos en un onsen de verdad,[line len=2] es decir, en aguas termales. Claro que no en el agua donde se baña la gente.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42546",
+      "original": "\"...Does it taste good?\"",
+      "traduccion": "\"...¿Son ricos?\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42547",
+      "original": "\"Ah... [wait time=600][l][hffacechg chara=士郎 face=楽2 time=200][say storage=HSHI1_SHI_0030 _name=士郎]Well, there is a different...aura to them than regular boiled eggs.\"",
+      "traduccion": "\"Ah... [wait time=600][l][hffacechg chara=士郎 face=楽2 time=200][say storage=HSHI1_SHI_0030 _name=士郎]Bueno, tienen un... aura distinta a la de los huevos cocidos normales.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42548",
+      "original": "\"I see. It's just boiling an egg, and yet...[l][hfsigh layer=0][say storage=HSHI1_SAV_0040 _name=セイバー] Your country's cuisine is quite profound.\"",
+      "traduccion": "\"Entiendo. Solo es cocer un huevo y, aun así...[l][hfsigh layer=0][say storage=HSHI1_SAV_0040 _name=セイバー] La cocina de tu país tiene mucha profundidad.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42549",
+      "original": "\"...I get the feeling that cooking was a little rough in your day.\"",
+      "traduccion": "\"...Tengo la impresión de que en tu época la cocina dejaba un poco que desear.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42550",
+      "original": "\"Shirou. If I may be frank, that topic is off-limits. If these were less peaceful times, a verbal apology would not be enough to make amends for broaching it.\"",
+      "traduccion": "\"Shirou. Si me permites hablar con franqueza, ese tema está prohibido. En tiempos menos pacíficos, una disculpa de palabra no bastaría para reparar la ofensa.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42551",
+      "original": "\"Um... Even asking about boiled eggs?\"",
+      "traduccion": "\"Eh... ¿Hasta por preguntar por un huevo cocido?\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42552",
+      "original": "\"Yes. I would require a particularly fervent apology, in that case.\"",
+      "traduccion": "\"Sí. En ese caso, exigiría una disculpa particularmente fervorosa.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42553",
+      "original": "\"Huh. Well, it'll be a trip, but do you want to try onsen eggs?\"",
+      "traduccion": "\"Vaya. Bueno, habrá que hacer un viaje, pero ¿quieres probar los huevos de onsen?\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42554",
+      "original": "\"...Can we?\"",
+      "traduccion": "\"...¿Podemos?\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42555",
+      "original": "\"Yeah. I can tell you're curious.\"",
+      "traduccion": "\"Sí. Se nota que te da curiosidad.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42556",
+      "original": "\"Y-[wvs][wait canskip=0 time=200][hfsigh layer=0][say storage=HSHI1_SAV_0100 _name=セイバー]yes, I am.\"",
+      "traduccion": "\"S-[wvs][wait canskip=0 time=200][hfsigh layer=0][say storage=HSHI1_SAV_0100 _name=セイバー]sí, me da curiosidad.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42557",
+      "original": "\"Cool. Then let's go.\"",
+      "traduccion": "\"Genial. Entonces vamos.\""
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "sha256_origen": "3d2409c93058e5d8244b16f3f7871f858e9d5b9017fae35b374507580d4ca572",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 6410,
+      "columna": "string",
+      "id": "322667",
+      "original": "ざんねん。",
+      "traduccion": "Qué pena."
+    },
+    {
+      "linea": 6411,
+      "columna": "string",
+      "id": "322668",
+      "original": "引き分けでは持ち点は減らず、\t親も交代しない。",
+      "traduccion": "En caso de empate no se pierden puntos\ty reparte la misma persona."
+    },
+    {
+      "linea": 6412,
+      "columna": "string",
+      "id": "322669",
+      "original": "チュートリアルは１ラウンドのみだが、\t実際のプレイでは相手の点数が０文になる\tまで続けられる。[cpupoint]",
+      "traduccion": "El tutorial solo tiene una ronda,\tpero en el juego puedes seguir hasta que la puntuación\tdel rival llegue a 0 mon.[cpupoint]"
+    },
+    {
+      "linea": 6413,
+      "columna": "string",
+      "id": "322670",
+      "original": "なるほど。",
+      "traduccion": "Ya entiendo."
+    },
+    {
+      "linea": 6414,
+      "columna": "string",
+      "id": "322671",
+      "original": "最初はわかりづらいかもしれないが、\t札や役をおぼえながら楽しむと良い。",
+      "traduccion": "Quizá al principio parezca complicado,\tpero diviértete mientras aprendes las cartas y las combinaciones."
+    },
+    {
+      "linea": 6415,
+      "columna": "string",
+      "id": "322672",
+      "original": "うん。",
+      "traduccion": "Sí."
+    },
+    {
+      "linea": 6416,
+      "columna": "string",
+      "id": "323001",
+      "original": "第[round]ラウンド開始",
+      "traduccion": "Comienza la ronda [round]"
+    },
+    {
+      "linea": 6417,
+      "columna": "string",
+      "id": "323002",
+      "original": "対戦をスキップしますか？",
+      "traduccion": "¿Quieres saltar la partida?"
+    },
+    {
+      "linea": 6418,
+      "columna": "string",
+      "id": "323003",
+      "original": "令呪を使用して対戦をスキップしますか？",
+      "traduccion": "¿Usar un Command Spell para saltar la partida?"
+    },
+    {
+      "linea": 6419,
+      "columna": "string",
+      "id": "323004",
+      "original": "「[ks]」を\tスキップしますか？",
+      "traduccion": "¿Quieres saltar\t«[ks]»?"
+    },
+    {
+      "linea": 6420,
+      "columna": "string",
+      "id": "323005",
+      "original": "ゲームの途中ですが、タイトルへ戻ってもよろしいですか？",
+      "traduccion": "La partida sigue en curso. ¿Quieres volver a la pantalla de título?"
+    },
+    {
+      "linea": 6421,
+      "columna": "string",
+      "id": "323006",
+      "original": "相手が「勝負」の構え。\t『[hougu]』を使用しますか？\t  [desc]\t  [消費MP/現在MP: [mp]]",
+      "traduccion": "El rival se dispone a cerrar.\t¿Usar «[hougu]»?\t  [desc]\t  [Costo en MP/MP actuales: [mp]]"
+    },
+    {
+      "linea": 6422,
+      "columna": "string",
+      "id": "323007",
+      "original": "シナリオをスキップしますか？",
+      "traduccion": "¿Quieres saltar la historia?"
+    },
+    {
+      "linea": 6423,
+      "columna": "string",
+      "id": "323008",
+      "original": "引き分けです。",
+      "traduccion": "Empate."
+    },
+    {
+      "linea": 6424,
+      "columna": "string",
+      "id": "323009",
+      "original": "前回の続きから始めますか？",
+      "traduccion": "¿Quieres continuar la partida anterior?"
+    },
+    {
+      "linea": 6425,
+      "columna": "string",
+      "id": "323010",
+      "original": "前回のゲームデータは失われます。\tよろしいですか？",
+      "traduccion": "Se perderán los datos de la partida anterior.\t¿Quieres continuar?"
+    },
+    {
+      "linea": 6426,
+      "columna": "string",
+      "id": "323011",
+      "original": "勝者‼",
+      "traduccion": "¡Victoria!"
+    },
+    {
+      "linea": 6427,
+      "columna": "string",
+      "id": "323012",
+      "original": "げーむおーばー",
+      "traduccion": "Fin de la partida"
+    },
+    {
+      "linea": 6428,
+      "columna": "string",
+      "id": "323013",
+      "original": "筋肉少女隊",
+      "traduccion": "Escuadrón de chicas musculosas"
+    },
+    {
+      "linea": 6429,
+      "columna": "string",
+      "id": "323014",
+      "original": "教師と夢見る若奥様（+1）",
+      "traduccion": "El profesor y la joven esposa soñadora (+1)"
+    },
+    {
+      "linea": 6430,
+      "columna": "string",
+      "id": "323015",
+      "original": "洋風建築",
+      "traduccion": "Arquitectura occidental"
+    },
+    {
+      "linea": 6431,
+      "columna": "string",
+      "id": "323016",
+      "original": "神父と愉快な仲間たち",
+      "traduccion": "El sacerdote y sus alegres amigos"
+    },
+    {
+      "linea": 6432,
+      "columna": "string",
+      "id": "323017",
+      "original": "穂群原にゃーにゃー団",
+      "traduccion": "La pandilla miau miau de Homurahara"
+    },
+    {
+      "linea": 6433,
+      "columna": "string",
+      "id": "323018",
+      "original": "チェリー・ブロッサム・セルシアン",
+      "traduccion": "Cherry Blossom Celsian"
+    },
+    {
+      "linea": 6434,
+      "columna": "string",
+      "id": "323019",
+      "original": "食いしん王万歳",
+      "traduccion": "¡Viva la reina glotona!"
+    },
+    {
+      "linea": 6435,
+      "columna": "string",
+      "id": "323020",
+      "original": "穂群原にゃーにゃーズ",
+      "traduccion": "Los miau miau de Homurahara"
+    },
+    {
+      "linea": 6436,
+      "columna": "string",
+      "id": "323021",
+      "original": "僕のワカメ　～死んでもいい2006～",
+      "traduccion": "Mi Wakame ~Aunque me muera, 2006~"
+    },
+    {
+      "linea": 6437,
+      "columna": "string",
+      "id": "323022",
+      "original": "トラぶる血夜呼零怒",
+      "traduccion": "Trouble Bloody Chocolate"
+    },
+    {
+      "linea": 6438,
+      "columna": "string",
+      "id": "323023",
+      "original": "絶対領域黙示録",
+      "traduccion": "Apocalipsis de la Zettai Ryouiki"
+    },
+    {
+      "linea": 6439,
+      "columna": "string",
+      "id": "323024",
+      "original": "盗んだステッキで走り出す魔法少女の夜",
+      "traduccion": "La noche en que la chica mágica salió corriendo con una varita robada"
+    },
+    {
+      "linea": 6440,
+      "columna": "string",
+      "id": "323025",
+      "original": "ウェーニー・ウィーディー・ウィーキー",
+      "traduccion": "Veni, Vidi, Wiki"
+    },
+    {
+      "linea": 6441,
+      "columna": "string",
+      "id": "323026",
+      "original": "時計塔の☆フィアンセさまっ♪",
+      "traduccion": "El prometido de la Clock Tower☆♪"
+    },
+    {
+      "linea": 6442,
+      "columna": "string",
+      "id": "323027",
+      "original": "電子の海から豪華絢爛",
+      "traduccion": "Con todo lujo desde el mar electrónico"
+    },
+    {
+      "linea": 6443,
+      "columna": "string",
+      "id": "323028",
+      "original": "大聖杯の花嫁たち",
+      "traduccion": "Las novias del Greater Grail"
+    },
+    {
+      "linea": 6444,
+      "columna": "string",
+      "id": "323029",
+      "original": "回るマナカグラス",
+      "traduccion": "La copa giratoria de Manaka"
+    },
+    {
+      "linea": 6445,
+      "columna": "string",
+      "id": "323030",
+      "original": "綾香さんと三人の騎士",
+      "traduccion": "Ayaka-san y los tres caballeros"
+    },
+    {
+      "linea": 6446,
+      "columna": "string",
+      "id": "323031",
+      "original": "間桐の夏、貧血の夏",
+      "traduccion": "Verano Matou, verano de anemia"
+    },
+    {
+      "linea": 6447,
+      "columna": "string",
+      "id": "323032",
+      "original": "優雅なる愉悦倶楽部",
+      "traduccion": "Club del placer elegante"
+    },
+    {
+      "linea": 6448,
+      "columna": "string",
+      "id": "323033",
+      "original": "卑劣必勝ハズバンド",
+      "traduccion": "El marido rastrero que gana a toda costa"
+    },
+    {
+      "linea": 6449,
+      "columna": "string",
+      "id": "323034",
+      "original": "屍の錬金術師",
+      "traduccion": "El alquimista de los cadáveres"
+    },
+    {
+      "linea": 6450,
+      "columna": "string",
+      "id": "323035",
+      "original": "トラぶる編 第[stage]話(前編)",
+      "traduccion": "Ruta Trouble, episodio [stage] (primera parte)"
+    },
+    {
+      "linea": 6451,
+      "columna": "string",
+      "id": "323036",
+      "original": "トラぶる編 第[stage]話(後編)",
+      "traduccion": "Ruta Trouble, episodio [stage] (segunda parte)"
+    },
+    {
+      "linea": 6452,
+      "columna": "string",
+      "id": "323037",
+      "original": "[team]編 第[stage]ステージ",
+      "traduccion": "Ruta [team], nivel [stage]"
+    },
+    {
+      "linea": 6453,
+      "columna": "string",
+      "id": "323038",
+      "original": "陸釣スターシリーズ\t新生・聖女と愉快な仲間たち",
+      "traduccion": "Serie estelar de pesca desde la orilla\tLa santa renacida y sus alegres amigos"
+    },
+    {
+      "linea": 6454,
+      "columna": "string",
+      "id": "323039",
+      "original": "封印執行・鉄腕ブリーカー",
+      "traduccion": "Ejecutora del Sealing Designation, la rompedora de brazo de hierro"
+    },
+    {
+      "linea": 6455,
+      "columna": "string",
+      "id": "323040",
+      "original": "おじいちゃんと心肺停止\t口臭老人 蟲死キング",
+      "traduccion": "El abuelo y el paro cardiorrespiratorio\tEl viejo del mal aliento, rey de los bichos muertos"
+    },
+    {
+      "linea": 6456,
+      "columna": "string",
+      "id": "323041",
+      "original": "タイガ",
+      "traduccion": "Taiga"
+    },
+    {
+      "linea": 6457,
+      "columna": "string",
+      "id": "323042",
+      "original": "ブルマ",
+      "traduccion": "Bloomers"
+    },
+    {
+      "linea": 6458,
+      "columna": "string",
+      "id": "323101",
+      "original": "インヴィジブルエア",
+      "traduccion": "Invisible Air"
+    },
+    {
+      "linea": 6459,
+      "columna": "string",
+      "id": "323102",
+      "original": "エクスカリバー",
+      "traduccion": "Excalibur"
+    },
+    {
+      "linea": 6460,
+      "columna": "string",
+      "id": "323103",
+      "original": "アヴァロン",
+      "traduccion": "Avalon"
+    },
+    {
+      "linea": 6461,
+      "columna": "string",
+      "id": "323104",
+      "original": "ゲイボルク",
+      "traduccion": "Gáe Bolg"
+    },
+    {
+      "linea": 6462,
+      "columna": "string",
+      "id": "323105",
+      "original": "ブロークンファンタズム",
+      "traduccion": "Broken Phantasm"
+    },
+    {
+      "linea": 6463,
+      "columna": "string",
+      "id": "323106",
+      "original": "ロー・アイアス",
+      "traduccion": "Rho Aias"
+    },
+    {
+      "linea": 6464,
+      "columna": "string",
+      "id": "323107",
+      "original": "無限の剣製",
+      "traduccion": "Unlimited Blade Works"
+    },
+    {
+      "linea": 6465,
+      "columna": "string",
+      "id": "323108",
+      "original": "ブラッドフォート・アンドロメダ",
+      "traduccion": "Blood Fort Andromeda"
+    },
+    {
+      "linea": 6466,
+      "columna": "string",
+      "id": "323109",
+      "original": "ブレーカー・ゴルゴーン",
+      "traduccion": "Breaker Gorgon"
+    },
+    {
+      "linea": 6467,
+      "columna": "string",
+      "id": "323110",
+      "original": "ベルレフォーン",
+      "traduccion": "Bellerophon"
+    },
+    {
+      "linea": 6468,
+      "columna": "string",
+      "id": "323111",
+      "original": "ヘカティック・グライアー",
+      "traduccion": "Hecatic Graea"
+    },
+    {
+      "linea": 6469,
+      "columna": "string",
+      "id": "323112",
+      "original": "ルールブレイカー",
+      "traduccion": "Rule Breaker"
+    },
+    {
+      "linea": 6470,
+      "columna": "string",
+      "id": "323113",
+      "original": "ゴッドハンド",
+      "traduccion": "God Hand"
+    },
+    {
+      "linea": 6471,
+      "columna": "string",
+      "id": "323114",
+      "original": "燕返し",
+      "traduccion": "Tsubame Gaeshi"
+    },
+    {
+      "linea": 6472,
+      "columna": "string",
+      "id": "323115",
+      "original": "ゲートオブバビロン",
+      "traduccion": "Gate of Babylon"
+    }
+  ]
+}

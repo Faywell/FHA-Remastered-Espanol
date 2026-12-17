@@ -1,0 +1,49 @@
+{
+  "sha256_origen": "ed23901cf44f3836f946829bf504c29a5cce95d50abf4580d898d2098b426aad",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5dmclpf959je2dvrjervqjaubv.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "18512",
+      "original": "\"Huh? It's already over? Where's your spine?[lr]",
+      "traduccion": "\"¿Eh? ¿Ya se acabó? ¿Dónde quedó tu coraje?[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "18513",
+      "original": "I guess you need to rest if you're tired.\"",
+      "traduccion": "Supongo que necesitas descansar si estás cansado.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "18514",
+      "original": "\"Okay, let's call it a night. Come back when you feel like it, ya hear?[humming][lr]",
+      "traduccion": "\"Muy bien, por hoy terminamos. Vuelve cuando tengas ganas, ¿me oyes?[humming][lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "18515",
+      "original": "I'll always be waiting for your next challenge![lr]",
+      "traduccion": "¡Siempre estaré esperando tu próximo desafío![lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "18517",
+      "original": "\"...Huh, what's that?[lr]",
+      "traduccion": "\"...Eh, ¿qué es eso?[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "18518",
+      "original": "What's that, some classified intel? Hmm, I don't get it so I'll feed it into the sweet potato bonfire!\"",
+      "traduccion": "¿Son datos secretos? Mmm, no lo entiendo, ¡así que lo voy a echar en la fogata donde aso los camotes!\""
+    }
+  ]
+}

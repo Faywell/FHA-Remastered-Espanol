@@ -1,0 +1,56 @@
+{
+  "sha256_origen": "fed1255d8302bf40a9db7ca45f9587cb1e43a6204bd1fd77cc1d242e13f1a5a9",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/20102472hug47drbrq849l8ql2.epk",
+  "entradas": [
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "15881",
+      "original": "...Well, if I can quickly make progress with that, the pain would be a small price to pay.",
+      "traduccion": "...Bueno, si con eso puedo avanzar rápido, el sufrimiento será un precio pequeño."
+    },
+    {
+      "linea": 164,
+      "columna": "text",
+      "id": "15882",
+      "original": "\"...Why are you making that face again, Shirou?\"[lr]",
+      "traduccion": "\"...¿Por qué vuelves a poner esa cara, Shirou?\"[lr]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "15883",
+      "original": "\"All right. I just need to come to your place, right?\"[lr]",
+      "traduccion": "\"Está bien. Solo tengo que venir a tu casa, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "15884",
+      "original": "\"Yeah, I'll train you thoroughly, so brace yourself.\"[lr]",
+      "traduccion": "\"Sí, voy a entrenarte a fondo, así que prepárate.\"[lr]"
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "15885",
+      "original": "Now, we've made another promise.[lr]",
+      "traduccion": "Y así quedamos de nuevo.[lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "15886",
+      "original": "Although I'm not sure whether this will be good or bad.",
+      "traduccion": "Aunque no sé si eso será bueno o malo."
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "915805",
+      "original": "\"BLEGHHHHHHHHH!\"[r]",
+      "traduccion": "\"¡BLAAARGH!\"[r]"
+    }
+  ]
+}

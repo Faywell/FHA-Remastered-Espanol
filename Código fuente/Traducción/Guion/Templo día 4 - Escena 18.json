@@ -1,0 +1,161 @@
+{
+  "sha256_origen": "b4e133d1116f23bd1b773757d6d3c84cf8fd9e630a8f61bb29ce77bd8e4cb6e2",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/5r4l16kc2i5bb010cgbq5op93v.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "8081",
+      "original": "\"Hm... That's odd. I had a feeling it was around here...[lr]",
+      "traduccion": "\"Mmm... Qué raro. Tenía la impresión de que estaba por aquí...[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "8082",
+      "original": "Maybe I shouldn't bother if I can't find it... It's always the things that are hard to locate that end up bringing me trouble once I find them.\"",
+      "traduccion": "Tal vez no valga la pena insistir si no lo encuentro... Lo que más cuesta encontrar siempre acaba metiéndome en problemas cuando por fin lo hallo.\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "8083",
+      "original": "...?[lr]",
+      "traduccion": "...¿?[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "8084",
+      "original": "There's a boy in the temple grounds.[lr]",
+      "traduccion": "Hay un niño en el patio del templo.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "8085",
+      "original": "With 24-carat gold hair and ruby-red eyes, he's sure to stand out in a crowd.",
+      "traduccion": "Con ese pelo de oro de veinticuatro quilates y esos ojos rojos como rubíes, seguro que destaca en medio de cualquier multitud."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "8086",
+      "original": "He's walking around the courtyard, seemingly looking for something he's dropped.[clfg textoff=0 pos=all rule=シャッター左から time=400][lr]",
+      "traduccion": "Va de un lado a otro por el patio, como si buscara algo que se le cayó.[clfg textoff=0 pos=all rule=シャッター左から time=400][lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "8087",
+      "original": "\"Hello, mister. Nice weather today, isn't it?\"[lr]",
+      "traduccion": "\"Hola, señor. Hace buen día, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "8088",
+      "original": "He greets me amiably.",
+      "traduccion": "Me saluda con amabilidad."
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "8089",
+      "original": "\"Oh. H-hi. Hello.\"[lr]",
+      "traduccion": "\"Ah. H-hola. Buen día.\"[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "8090",
+      "original": "\"Hi. I mean, it's good to see you. You're very polite, aren't you?[lr]",
+      "traduccion": "\"Hola. Digo, qué gusto verte. Eres muy educado, ¿no?[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "8091",
+      "original": "That's very pleasing to see. I hope you keep up that simple candor.\"[lr]",
+      "traduccion": "Me alegra verlo. Espero que conserves esa franqueza tan sencilla.\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "8092",
+      "original": "The blond boy bids me farewell.",
+      "traduccion": "El muchacho rubio se despide de mí."
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "8093",
+      "original": "\"...Huh?\"[lr]",
+      "traduccion": "\"...¿Eh?\"[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "8094",
+      "original": "Um...what?[lr]",
+      "traduccion": "Eh... ¿qué?[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "8095",
+      "original": "\"It's still too soon for me to come here.[lr]",
+      "traduccion": "\"Aún es demasiado pronto para que venga aquí.[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "8096",
+      "original": "Hmm... I know. Once you learn my name and obtain a meaningful item, try visiting the area behind the temple at the same time as today.\"",
+      "traduccion": "Mmm... Ya sé. Cuando averigües cómo me llamo y consigas un objeto importante, intenta venir detrás del templo a la misma hora que hoy.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "8097",
+      "original": "He leaves, his footsteps echoing lightly.[lr]",
+      "traduccion": "Se va y sus pasos resuenan suavemente.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "8098",
+      "original": "The sound is soft, but his pace is like that of a hunting dog.[lr]",
+      "traduccion": "Se oyen poco, pero lleva el paso de un perro de caza.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "8099",
+      "original": "\"...What was that all about?\"[lr]",
+      "traduccion": "\"...¿Y eso a qué vino?\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "8100",
+      "original": "Thus ends the strange encounter,[lr]",
+      "traduccion": "Así acaba este encuentro extraño,[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "8101",
+      "original": "in the early afternoon at Ryudou Temple.",
+      "traduccion": "a primera hora de la tarde en el templo Ryudou."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "908081",
+      "original": "\"Hm... That's odd. I had a feeling it was around here...\"",
+      "traduccion": "\"Mmm... Qué raro. Tenía la impresión de que estaba por aquí...\""
+    }
+  ]
+}

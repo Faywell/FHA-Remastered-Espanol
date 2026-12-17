@@ -1,0 +1,224 @@
+{
+  "sha256_origen": "cbb1ed8a2833f4ed01f32cc4d1c0bf0506e93dfdb251ec25ae452f298b52a3fd",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/0s7tl74g5l311umv72tdhggd87.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "42630",
+      "original": "\".........(Heh.)\"",
+      "traduccion": "\".........(Je).\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "42631",
+      "original": "\"......[wait canskip=0 time=300][se storage=se101.wav]......(grins)\"",
+      "traduccion": "\"......[wait canskip=0 time=300][se storage=se101.wav]......(Sonríe).\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "42632",
+      "original": "\"......[se storage=se044.wav]...(toothy smile)\"[se storage=se038.wav]",
+      "traduccion": "\"......[se storage=se044.wav]...(Sonríe mostrando los dientes).\"[se storage=se038.wav]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "42633",
+      "original": "\"...Whew. That's that.\"",
+      "traduccion": "\"...Uf. Ya está.\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "42634",
+      "original": "\"It's tough being handsome.[lr]",
+      "traduccion": "\"Ser guapo cuesta.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "42635",
+      "original": "I gotta keep training even when no one's watching.\"",
+      "traduccion": "Tengo que seguir entrenando aunque nadie me mire.\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "42636",
+      "original": "\"Impressive, Shinji.[lr]",
+      "traduccion": "\"Impresionante, Shinji.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "42637",
+      "original": "You're just like me when I was younger.\"",
+      "traduccion": "Eres igualito a mí a tu edad.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "42638",
+      "original": "\"G-[hfchance layer=1]Grandfather!?[lr]",
+      "traduccion": "\"¿¡A-[hfchance layer=1]abuelo!?[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "42639",
+      "original": "A-aw, shucks. How long have you been watching?\"",
+      "traduccion": "A-ay, caramba. ¿Desde cuándo me estás viendo?\""
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "42640",
+      "original": "\"This entire time, ever since you started your image training.[lr]",
+      "traduccion": "\"Desde el principio, desde que empezaste a practicar tus poses.[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "42641",
+      "original": "Haha. At first, I thought you'd lost your mind.\"",
+      "traduccion": "Ja, ja. Al principio creí que te habías vuelto loco.\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "42642",
+      "original": "\"Hahaha. Man, you sure love to tease!\"",
+      "traduccion": "\"¡Ja, ja, ja! ¡Cómo te gusta tomarme el pelo!\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "42643",
+      "original": "\"I'm actually just getting warmed up. I can show you the full set if you want!\"",
+      "traduccion": "\"En realidad apenas estoy calentando. ¡Te puedo mostrar la rutina completa si quieres!\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "42644",
+      "original": "\"The older sister is nice...\"",
+      "traduccion": "\"La hermana mayor está bien...\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "42645",
+      "original": "\"Hm? Oh, Grandfather.\"",
+      "traduccion": "\"¿Mmm? Ah, abuelo.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "42646",
+      "original": "\"You must be here with some plan in mind. Can I help you with anything?\"",
+      "traduccion": "\"Seguro que viniste con algún plan. ¿Puedo ayudarte en algo?\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "42647",
+      "original": "\"Indeed.[lr]",
+      "traduccion": "\"En efecto.[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "42648",
+      "original": "Shinji, have you heard of the Delusional Onsen lurking behind Ryudou Temple?\"",
+      "traduccion": "Shinji, ¿has oído hablar del Onsen de los Delirios que se esconde detrás del templo Ryudou?\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "42649",
+      "original": "\"Each year, it lets just one person in and grants their wish. Think of it as radiation leaking from the fusion reactor we call the Greater Grail.\"",
+      "traduccion": "\"Cada año admite a una sola persona y le concede su deseo. Imagínalo como la radiación que se escapa del reactor de fusión que llamamos Greater Grail.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "42650",
+      "original": "\"No, I haven't. But...[hfsigh layer=1]I think I know what you're trying to say.[lr]",
+      "traduccion": "\"No, nunca. Pero...[hfsigh layer=1]Creo que ya sé lo que tratas de decirme.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "42651",
+      "original": "You want me to visit the maid cafe in front of the train station.\"",
+      "traduccion": "Quieres que visite el maid café frente a la estación.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "42652",
+      "original": "\"Hahaha! Your ears are positively Avalon-grade!\"",
+      "traduccion": "\"¡Ja, ja, ja! ¡Tienes un oído digno de Avalon!\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "42653",
+      "original": "\"Aww, stop! Hahaha!\"",
+      "traduccion": "\"Ay, ¡ya basta! ¡Ja, ja, ja!\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "42654",
+      "original": "\"To put it more simply, I want you to go to the onsen and have your wish granted.\"",
+      "traduccion": "\"Dicho de forma más sencilla, quiero que vayas al onsen para que se cumpla tu deseo.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "42655",
+      "original": "\"What do you think? The maid cafe is but a fleeting dream. You can obtain a more lasting utopia, no?\"",
+      "traduccion": "\"¿Qué dices? El maid café es un sueño pasajero. Puedes conseguir una utopía más duradera, ¿no?\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "42656",
+      "original": "\"Imagine...once you're victorious, all of the girls you defeat on the way will become yours.\"",
+      "traduccion": "\"Imagina... cuando salgas victorioso, todas las chicas que derrotes por el camino serán tuyas.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "42657",
+      "original": "\"I-is that true, Grandfather!?\"",
+      "traduccion": "\"¿¡D-de verdad, abuelo!?\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "42658",
+      "original": "\"It is. Now go.\"",
+      "traduccion": "\"Así es. Ahora ve.\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "42660",
+      "original": "\"...(sigh)[lr]",
+      "traduccion": "\"...(Suspira).[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "42661",
+      "original": "Where did I go wrong, I wonder...\"",
+      "traduccion": "Me pregunto en qué me equivoqué...\""
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "sha256_origen": "37418721d7541c293d59575d6be68325d2540453978837abd8fa62803fc45382",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/2n9mnjcc2ivubn8att4mp8ed0u.epk",
+  "entradas": [
+    {
+      "linea": 360,
+      "columna": "text",
+      "id": "358",
+      "original": "The kyudo and track & field clubs will do a joint performance of a standard fairy tale.[lr]",
+      "traduccion": "Los clubes de kyudo y atletismo representarán juntos un cuento tradicional.[lr]"
+    },
+    {
+      "linea": 361,
+      "columna": "text",
+      "id": "359",
+      "original": "It's a story of something that happened long ago, that everyone's heard at least once...",
+      "traduccion": "Es una historia de algo que ocurrió hace mucho, y que todos han escuchado al menos una vez..."
+    },
+    {
+      "linea": 362,
+      "columna": "text",
+      "id": "360",
+      "original": "\"Ahem. [wvs][shock vmax=20 time=200 count=2][wait canskip=0 time=300][move time=350 path=(310,182,180)(274,192,0) storage=020_溜息 accel=-2 spline=1 textoff=0][wm canskip=0][lr]",
+      "traduccion": "\"Ejem. [wvs][shock vmax=20 time=200 count=2][wait canskip=0 time=300][move time=350 path=(310,182,180)(274,192,0) storage=020_溜息 accel=-2 spline=1 textoff=0][wm canskip=0][lr]"
+    },
+    {
+      "linea": 363,
+      "columna": "text",
+      "id": "361",
+      "original": "Gather round. It's already been ten years since Momotarou and his three companions defeated the oni...\"",
+      "traduccion": "Acérquense. Ya han pasado diez años desde que Momotarou y sus tres compañeros vencieron a los oni...\"."
+    },
+    {
+      "linea": 364,
+      "columna": "text",
+      "id": "362",
+      "original": "\"Momotarou lives a peaceful life with his grandparents, when news reaches his ears of the supposedly vanquished oni.[lr]",
+      "traduccion": "\"Momotarou lleva una vida tranquila con sus abuelos cuando llegan a sus oídos noticias de los oni que creía vencidos.[lr]"
+    },
+    {
+      "linea": 365,
+      "columna": "text",
+      "id": "363",
+      "original": "Rumors speak of oni coming back to life on the distant island of Onigashima. Unsettled by this revelation, Momotarou rises to the occasion once again.[lr]",
+      "traduccion": "Corren rumores de que los oni han vuelto a la vida en la lejana isla de Onigashima. Inquieto por la noticia, Momotarou se dispone una vez más a enfrentarlos.[lr]"
+    },
+    {
+      "linea": 366,
+      "columna": "text",
+      "id": "364",
+      "original": "Of course, we mustn't forget that he carried his grandmother's homemade millet dumplings!\"",
+      "traduccion": "¡Claro está, no olvidemos que se llevó los bocadillos de mijo que le preparó su abuela!\""
+    },
+    {
+      "linea": 367,
+      "columna": "text",
+      "id": "365",
+      "original": "\"The dumplings filled the mouth with a nostalgic flavor, but they also brought images of his admirable companions to mind.[lr]",
+      "traduccion": "\"Los bocadillos le llenaron la boca de un sabor nostálgico. También le trajeron a la memoria a sus admirables compañeros.[lr]"
+    },
+    {
+      "linea": 368,
+      "columna": "text",
+      "id": "366",
+      "original": "What could they be doing right now, while he travels alone? [cacheimage storage=諸葛凛01a(中),諸葛凛01b(中)][wvl][chgfg time=300 storage=諸葛凛01a(中) textoff=0]Right [wait canskip=0 time=100]no[wait canskip=0 time=200]w~[humming][lr]",
+      "traduccion": "¿Qué estarían haciendo en ese momento, mientras él viajaba solo? [cacheimage storage=諸葛凛01a(中),諸葛凛01b(中)][wvl][chgfg time=300 storage=諸葛凛01a(中) textoff=0]Justo [wait canskip=0 time=100]aho[wait canskip=0 time=200]ra~[humming][lr]"
+    },
+    {
+      "linea": 369,
+      "columna": "text",
+      "id": "367",
+      "original": "Once, Momotarou traveled in search of three retainers, but now his adventure with the Five Tarous begins...\"",
+      "traduccion": "En otro tiempo, Momotarou salió en busca de tres vasallos. Ahora comienza su aventura con los Cinco Tarou...\"."
+    },
+    {
+      "linea": 370,
+      "columna": "text",
+      "id": "368",
+      "original": "\"Hear ye, hear ye, distant listeners![lr]",
+      "traduccion": "\"¡Oigan, oigan, quienes estén lejos![lr]"
+    },
+    {
+      "linea": 371,
+      "columna": "text",
+      "id": "369",
+      "original": "And if ye be near, then see with your eyes![lr]",
+      "traduccion": "¡Y quienes estén cerca, miren con sus propios ojos![lr]"
+    },
+    {
+      "linea": 372,
+      "columna": "text",
+      "id": "370",
+      "original": "I am the famed Momotarou, known all across the land of Kibi!\"",
+      "traduccion": "¡Soy el célebre Momotarou, conocido en toda la tierra de Kibi!\""
+    },
+    {
+      "linea": 373,
+      "columna": "text",
+      "id": "371",
+      "original": "\"Fiends of Onigashima![lr]",
+      "traduccion": "\"¡Demonios de Onigashima![lr]"
+    },
+    {
+      "linea": 374,
+      "columna": "text",
+      "id": "372",
+      "original": "How insolent of you to return from the underworld! You still haven't learned your lesson![lr]",
+      "traduccion": "¡Qué insolencia la suya, volver del inframundo! ¡Todavía no han aprendido la lección![lr]"
+    },
+    {
+      "linea": 375,
+      "columna": "text",
+      "id": "373",
+      "original": "Whatever foul sorcery brought you back...[lr]",
+      "traduccion": "Sea cual sea la hechicería vil que los trajo de vuelta...[lr]"
+    },
+    {
+      "linea": 376,
+      "columna": "text",
+      "id": "374",
+      "original": "I, Momotarou, will root you out and purge Onigashima anew![lr]",
+      "traduccion": "¡Yo, Momotarou, los sacaré de sus escondites y purgaré Onigashima otra vez![lr]"
+    },
+    {
+      "linea": 377,
+      "columna": "text",
+      "id": "375",
+      "original": "Hip [shock vmax=10 time=200 count=2][wvl canskip=0 time=400][shock vmax=10 time=200 count=2]hip, [wvl canskip=0 time=400][shock vmax=10 time=300 count=8]hooray!!!\"",
+      "traduccion": "¡Hip [shock vmax=10 time=200 count=2][wvl canskip=0 time=400][shock vmax=10 time=200 count=2]hip, [wvl canskip=0 time=400][shock vmax=10 time=300 count=8]hurra!\""
+    },
+    {
+      "linea": 379,
+      "columna": "text",
+      "id": "377",
+      "original": "...Y'know, I think we could amp this up another notch.[lr]",
+      "traduccion": "...Oigan, creo que podríamos darle un poco más de intensidad.[lr]"
+    },
+    {
+      "linea": 380,
+      "columna": "text",
+      "id": "378",
+      "original": "I can't do anything on my own.[lr]",
+      "traduccion": "No puedo hacer nada por mi cuenta.[lr]"
+    },
+    {
+      "linea": 381,
+      "columna": "text",
+      "id": "379",
+      "original": "[chgfg time=300 storage=蒔寺私服02c(遠) textoff=0][shock vmax=20 time=400 count=8][resumevoice]I'm so lonely![lr]",
+      "traduccion": "[chgfg time=300 storage=蒔寺私服02c(遠) textoff=0][shock vmax=20 time=400 count=8][resumevoice]¡Qué solo estoy![lr]"
+    },
+    {
+      "linea": 382,
+      "columna": "text",
+      "id": "380",
+      "original": "Oh, dear Dog! Monkey! Pheasant![lr]",
+      "traduccion": "¡Ay, querido Perro! ¡Mono! ¡Faisán![lr]"
+    },
+    {
+      "linea": 383,
+      "columna": "text",
+      "id": "381",
+      "original": "Where could they be now? What are they up to?\"",
+      "traduccion": "¿Dónde estarán ahora? ¿Qué estarán haciendo?\""
+    },
+    {
+      "linea": 384,
+      "columna": "text",
+      "id": "382",
+      "original": "\"Hear ye, hear ye. Is that the noble Momotarou I see?[lr]",
+      "traduccion": "\"Oigan, oigan. ¿Es el noble Momotarou quien está ante mí?[lr]"
+    },
+    {
+      "linea": 385,
+      "columna": "text",
+      "id": "383",
+      "original": "We finally meet.\"[lr]",
+      "traduccion": "Por fin nos conocemos\".[lr]"
+    },
+    {
+      "linea": 386,
+      "columna": "text",
+      "id": "384",
+      "original": "\"...I am the Bear of Mount Ashigara![lr]",
+      "traduccion": "\"...¡Soy el Oso del monte Ashigara![lr]"
+    },
+    {
+      "linea": 387,
+      "columna": "text",
+      "id": "385",
+      "original": "I come bear-ing tidings from my master!\"[lr]",
+      "traduccion": "¡Me atrevo a traeros un mensaje de mi amo!\"[lr]"
+    },
+    {
+      "linea": 388,
+      "columna": "text",
+      "id": "386",
+      "original": "\"Oh no, the puns are un-bearable!\"",
+      "traduccion": "\"¡Ay, qué chiste tan osado!\""
+    },
+    {
+      "linea": 389,
+      "columna": "text",
+      "id": "387",
+      "original": "\"Dear Lord Momotarou,[lr]",
+      "traduccion": "\"Estimado señor Momotarou:[lr]"
+    },
+    {
+      "linea": 390,
+      "columna": "text",
+      "id": "388",
+      "original": "News of Onigashima's revival should have reached you by now.[lr]",
+      "traduccion": "Ya habréis recibido noticias del resurgir de Onigashima.[lr]"
+    },
+    {
+      "linea": 391,
+      "columna": "text",
+      "id": "389",
+      "original": "The capital grows restless. Witnesses report monstrosities in the night, and the forces of darkness grow stronger.[lr]",
+      "traduccion": "La capital está inquieta. Los testigos hablan de monstruos en la noche, y las fuerzas de la oscuridad cobran fuerza.[lr]"
+    },
+    {
+      "linea": 392,
+      "columna": "text",
+      "id": "390",
+      "original": "We must answer Onigashima's malign influence.[lr]",
+      "traduccion": "Debemos responder a la influencia maligna de Onigashima.[lr]"
+    },
+    {
+      "linea": 393,
+      "columna": "text",
+      "id": "391",
+      "original": "The time has come to assemble all five Tarous and slay the fiends. We eagerly await your arrival.[lr]",
+      "traduccion": "Ha llegado la hora de reunir a los cinco Tarou y abatir a los demonios. Aguardamos vuestra llegada con impaciencia.[lr]"
+    },
+    {
+      "linea": 394,
+      "columna": "text",
+      "id": "392",
+      "original": "                                                    Warm regards, Kintarou of Mount Ashigara.\"",
+      "traduccion": "                                                    Con afecto, Kintarou del monte Ashigara\"."
+    },
+    {
+      "linea": 395,
+      "columna": "text",
+      "id": "393",
+      "original": "\"...That's all.\"[lr]",
+      "traduccion": "\"...Eso es todo\".[lr]"
+    },
+    {
+      "linea": 396,
+      "columna": "text",
+      "id": "394",
+      "original": "\"They're [wait canskip=0 time=300]gathering...[wvl canskip=0 time=400][shock vmax=10 time=300 count=8]the Five Tarous!\"[lr]",
+      "traduccion": "\"Se están [wait canskip=0 time=300]reuniendo...[wvl canskip=0 time=400][shock vmax=10 time=300 count=8] ¡los Cinco Tarou!\"[lr]"
+    },
+    {
+      "linea": 397,
+      "columna": "text",
+      "id": "395",
+      "original": "\"I see now, Bear. You're Kintarou's messenger!\"[lr]",
+      "traduccion": "\"Ahora entiendo, Oso. ¡Eres el mensajero de Kintarou!\"[lr]"
+    },
+    {
+      "linea": 398,
+      "columna": "text",
+      "id": "396",
+      "original": "\"Bear-y astute.\"",
+      "traduccion": "\"Una conclusión de mucho peso\"."
+    },
+    {
+      "linea": 399,
+      "columna": "text",
+      "id": "397",
+      "original": "\"We will be waiting for you in the capital.[lr]",
+      "traduccion": "\"Os esperaremos en la capital.[lr]"
+    },
+    {
+      "linea": 400,
+      "columna": "text",
+      "id": "398",
+      "original": "Please come as soon as you can.\"[lr]",
+      "traduccion": "Venid en cuanto podáis\".[lr]"
+    },
+    {
+      "linea": 401,
+      "columna": "text",
+      "id": "399",
+      "original": "\"I'll set out right away.[lr]",
+      "traduccion": "\"Saldré de inmediato.[lr]"
+    },
+    {
+      "linea": 402,
+      "columna": "text",
+      "id": "400",
+      "original": "Give my regards to Kintarou.\"",
+      "traduccion": "Dale mis saludos a Kintarou\"."
+    },
+    {
+      "linea": 403,
+      "columna": "text",
+      "id": "401",
+      "original": "\"It's true that I am no human. I was born from dragons.\"[lr]",
+      "traduccion": "\"Es verdad que no soy humano. Nací de dragones\".[lr]"
+    },
+    {
+      "linea": 404,
+      "columna": "text",
+      "id": "402",
+      "original": "\"A dragon? Then, those are dragon horns!\"[lr]",
+      "traduccion": "\"¿Un dragón? ¡Entonces esos son cuernos de dragón!\"[lr]"
+    },
+    {
+      "linea": 406,
+      "columna": "text",
+      "id": "404",
+      "original": "\"So strong!\"[lr]",
+      "traduccion": "\"¡Qué fuerza!\"[lr]"
+    },
+    {
+      "linea": 407,
+      "columna": "text",
+      "id": "405",
+      "original": "\"My father is the White Dragon of the Mountain, and my mother is the Horned Dragon of the Lake.[lr]",
+      "traduccion": "\"Mi padre es el Dragón Blanco de la Montaña y mi madre es el Dragón Cornudo del Lago.[lr]"
+    },
+    {
+      "linea": 408,
+      "columna": "text",
+      "id": "406",
+      "original": "They call me Ryuu-no-Kotarou[line len=2]dragon child.\"[stoplquake layer=all][lr]",
+      "traduccion": "Me llaman Ryuu-no-Kotarou[line len=2]el niño dragón\".[stoplquake layer=all][lr]"
+    },
+    {
+      "linea": 409,
+      "columna": "text",
+      "id": "407",
+      "original": "\"Ooh... Ryuu-no-Kotarou?[lr]",
+      "traduccion": "\"Ah... ¿Ryuu-no-Kotarou?[lr]"
+    },
+    {
+      "linea": 410,
+      "columna": "text",
+      "id": "408",
+      "original": "Are you a Tarou, too?[lr]",
+      "traduccion": "¿Tú también eres un Tarou?[lr]"
+    },
+    {
+      "linea": 411,
+      "columna": "text",
+      "id": "409",
+      "original": "Not some kind of...oni?\"",
+      "traduccion": "¿No eres alguna clase de... oni?\""
+    },
+    {
+      "linea": 412,
+      "columna": "text",
+      "id": "410",
+      "original": "\"All oni who menace the villagers are my enemies.\"[lr]",
+      "traduccion": "\"Todos los oni que amenazan a los aldeanos son enemigos míos\".[lr]"
+    },
+    {
+      "linea": 413,
+      "columna": "text",
+      "id": "411",
+      "original": "\"Eeeep! I'm so sorry! [wait canskip=0 time=400][lr]",
+      "traduccion": "\"¡Ay! ¡Lo siento muchísimo! [wait canskip=0 time=400][lr]"
+    },
+    {
+      "linea": 414,
+      "columna": "text",
+      "id": "412",
+      "original": "I'll apologize on my knees! [stoplquake layer=all][wvl canskip=0 time=400][wshock canskip=0][loopmove both=1 time=600 path=(524,208,255,1000)(515,222,255,1000)(524,208,255,1000)(552,239,255,1000)(524,208,255,1000) mover=RestiveMover storage=蒔寺私服02e(遠) accel=0 frame=1 decel=2 spline=1]Like this! SORRY! SO SORRY!\"",
+      "traduccion": "¡Voy a disculparme de rodillas! [stoplquake layer=all][wvl canskip=0 time=400][wshock canskip=0][loopmove both=1 time=600 path=(524,208,255,1000)(515,222,255,1000)(524,208,255,1000)(552,239,255,1000)(524,208,255,1000) mover=RestiveMover storage=蒔寺私服02e(遠) accel=0 frame=1 decel=2 spline=1]¡Así! ¡PERDÓN! ¡MIL PERDONES!\""
+    },
+    {
+      "linea": 415,
+      "columna": "text",
+      "id": "413",
+      "original": "\"Thus did Momotarou meet his companion Ryuu-no-Kotarou and embark on a perilous journey.[lr]",
+      "traduccion": "\"Así conoció Momotarou a su compañero Ryuu-no-Kotarou y emprendió un viaje peligroso.[lr]"
+    },
+    {
+      "linea": 416,
+      "columna": "text",
+      "id": "414",
+      "original": "But no matter where they went, they found no signs of Dog, Monkey, or Pheasant.[lr]",
+      "traduccion": "Pero fueran adonde fueran, no había rastro del Perro, el Mono ni el Faisán.[lr]"
+    },
+    {
+      "linea": 417,
+      "columna": "text",
+      "id": "415",
+      "original": "Momotarou was at his wits' end. \"Then I will retake Onigashima on my own! I would rather die a thousand honorable deaths than stop here,\" he roared, but the calm and rational Ryuu-no-Kotarou calmed his passions.\"",
+      "traduccion": "Momotarou estaba desesperado. «¡Entonces reconquistaré Onigashima yo solo! ¡Prefiero morir mil muertes honrosas antes que rendirme aquí!», rugió. Pero el sereno y sensato Ryuu-no-Kotarou aplacó sus ánimos\"."
+    },
+    {
+      "linea": 418,
+      "columna": "text",
+      "id": "416",
+      "original": "\"Wait! This is no fiend!\"[lr]",
+      "traduccion": "\"¡Esperad! ¡No es un demonio!\"[lr]"
+    },
+    {
+      "linea": 419,
+      "columna": "text",
+      "id": "417",
+      "original": "\"I am Momotarou of Kibi![lr]",
+      "traduccion": "\"¡Soy Momotarou de Kibi![lr]"
+    },
+    {
+      "linea": 420,
+      "columna": "text",
+      "id": "418",
+      "original": "I am the hero who will conquer Onigashima, and gain an audience with the Emperor himself!\"[lr]",
+      "traduccion": "¡Soy el héroe que conquistará Onigashima y a quien recibirá el mismísimo Emperador!\"[lr]"
+    },
+    {
+      "linea": 421,
+      "columna": "text",
+      "id": "419",
+      "original": "\"Yeah, [font italic=true]sure[font italic=false] you will.\"[lr]",
+      "traduccion": "\"Sí, [font italic=true]cómo no[font italic=false]\".[lr]"
+    },
+    {
+      "linea": 422,
+      "columna": "text",
+      "id": "420",
+      "original": "\"This sarcasm...!\"",
+      "traduccion": "\"¡Ese sarcasmo...!\""
+    },
+    {
+      "linea": 423,
+      "columna": "text",
+      "id": "421",
+      "original": "\"...Dog! It's you, Dog![wvl canskip=0 time=400][shock vmax=20 time=300 count=2] Dog![wvl canskip=0 time=400][shock vmax=20 time=300 count=2] Dog!\"[lr]",
+      "traduccion": "\"...¡Perro! ¡Eres tú, Perro![wvl canskip=0 time=400][shock vmax=20 time=300 count=2] ¡Perro![wvl canskip=0 time=400][shock vmax=20 time=300 count=2] ¡Perro!\"[lr]"
+    },
+    {
+      "linea": 424,
+      "columna": "text",
+      "id": "422",
+      "original": "\"So the gatekeeper was Dog.\"[lr]",
+      "traduccion": "\"Así que el guardián de la puerta era el Perro\".[lr]"
+    },
+    {
+      "linea": 425,
+      "columna": "text",
+      "id": "423",
+      "original": "\"You're doggone right,[wvl canskip=0 time=400] Dog![wvl canskip=0 time=400] Daw[wait canskip=0 time=100]w[wait canskip=0 time=100]w[wait canskip=0 time=100]g[wait canskip=0 time=100]!\"[lr]",
+      "traduccion": "\"¡Has dado en el clavo,[wvl canskip=0 time=400] Perro![wvl canskip=0 time=400] ¡Perr[wait canskip=0 time=100]r[wait canskip=0 time=100]rr[wait canskip=0 time=100]o[wait canskip=0 time=100]!\"[lr]"
+    },
+    {
+      "linea": 426,
+      "columna": "text",
+      "id": "424",
+      "original": "\"Quit it already!\"",
+      "traduccion": "\"¡Ya basta!\""
+    },
+    {
+      "linea": 428,
+      "columna": "text",
+      "id": "426",
+      "original": "Tarou~ is a good boy~ Nen neshina~[humming][lr]",
+      "traduccion": "Tarou~ es un niño bueno~ Nen neshina~[humming][lr]"
+    },
+    {
+      "linea": 429,
+      "columna": "text",
+      "id": "427",
+      "original": "...Can't we cut this musical part out...grumble grumble...\"[lr]",
+      "traduccion": "...¿No podemos quitar esta parte musical...? Grumble, grumble...\".[lr]"
+    },
+    {
+      "linea": 430,
+      "columna": "text",
+      "id": "428",
+      "original": "\"My name is San'nen'netarou of Shinano![lr]",
+      "traduccion": "\"¡Me llamo San'nen'netarou de Shinano![lr]"
+    }
+  ]
+}

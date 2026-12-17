@@ -1,0 +1,448 @@
+{
+  "sha256_origen": "46d39cb8f06f79021801a6561f6a5b73f5a81db4e717976daf7f22666a26bc7d",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3nti3r3srrg1ufsmtps4lc01ag.epk",
+  "entradas": [
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "18952",
+      "original": "Wahh, I'm such a pathetic big brother.[lr]",
+      "traduccion": "Uf, soy un hermano mayor patético.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "18953",
+      "original": "But Illya's the only one I can ask.[lr]",
+      "traduccion": "Pero Illya es la única a la que puedo pedírselo.[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "18954",
+      "original": "I'll humbly accept the label and ask my noble little sister for help.",
+      "traduccion": "Aceptaré humildemente el título y le pediré ayuda a mi noble hermanita."
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "18955",
+      "original": "\"So, does that mean it's okay?\"[lr]",
+      "traduccion": "\"Entonces, ¿eso significa que puedo?\"[lr]"
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "18956",
+      "original": "\"Yeah, then let's hold a dinner party tonight.[lr]",
+      "traduccion": "\"Sí. En ese caso, demos una cena esta noche.[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "18957",
+      "original": "I should have some dresses, so I'll lend them to her.\"[lr]",
+      "traduccion": "Debo de tener algunos vestidos. Se los prestaré.\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "18958",
+      "original": "\"Really!?\"",
+      "traduccion": "\"¡¿En serio?!\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "18959",
+      "original": "The conversation takes a sudden turn and we come to an agreement.[lr]",
+      "traduccion": "La conversación da un giro repentino y llegamos a un acuerdo.[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "18960",
+      "original": "I see, so there are dresses in this castle. That would also solve the issue of dressing up.",
+      "traduccion": "Así que hay vestidos en el castillo. Eso también resuelve lo de vestirnos de gala."
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "18961",
+      "original": "Thank you, Illya...! I'm so happy I want to lift her up and hug her, but...[lr]",
+      "traduccion": "Gracias, Illya... Estoy tan feliz que quisiera levantarla en brazos y abrazarla, pero...[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "18962",
+      "original": "...Illya is chuckling strangely.",
+      "traduccion": "...Illya se ríe de un modo extraño."
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "18963",
+      "original": "\"...Did I do something weird?\"[lr]",
+      "traduccion": "\"...¿Hice algo raro?\"[lr]"
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "18964",
+      "original": "\"Heheh, oh, you still haven't noticed, Shirou?\"[cacheimage storage=イリヤ11a(近)][wvs][fg opacity=0 left=610 index=2000 top=155 time=200 storage=イリヤ11a(近) textoff=0][lr]",
+      "traduccion": "\"Je, je. Ah, ¿todavía no te has dado cuenta, Shirou?\"[cacheimage storage=イリヤ11a(近)][wvs][fg opacity=0 left=610 index=2000 top=155 time=200 storage=イリヤ11a(近) textoff=0][lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "18965",
+      "original": "\"Noticed what?\"[lr]",
+      "traduccion": "\"¿De qué?\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "18966",
+      "original": "Illya circles around me and observes me.[wm canskip=0][lr]",
+      "traduccion": "Illya da una vuelta a mi alrededor y me examina.[wm canskip=0][lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "18967",
+      "original": "[move time=100 path=(509,185,255)(488,202,255)(471,196,255)(360,165,255)(265,189,255)(253,199,255)(231,155,255) storage=イリヤ11a(近) accel=-2 spline=1 textoff=0]...I get a bad feeling from her laugh.[wm canskip=0]",
+      "traduccion": "[move time=100 path=(509,185,255)(488,202,255)(471,196,255)(360,165,255)(265,189,255)(253,199,255)(231,155,255) storage=イリヤ11a(近) accel=-2 spline=1 textoff=0]...Esa risa me da mala espina.[wm canskip=0]"
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "18968",
+      "original": "\"Shirou? Do you plan to attend my dinner party like that?\"[lr]",
+      "traduccion": "\"¿Shirou? ¿Piensas venir a mi cena vestido así?\"[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "18969",
+      "original": "\"Huh?\"[lr]",
+      "traduccion": "\"¿Eh?\"[lr]"
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "18970",
+      "original": "Of course I plan to wear something decent for a meal like that[line len=2]I think to myself and check my own outfit.[lr]",
+      "traduccion": "Claro que pienso ponerme algo decente para una cena así[line len=2]me digo mientras me miro la ropa.[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "18971",
+      "original": "A sweatshirt, jeans, and sneakers...",
+      "traduccion": "Una sudadera, jeans y tenis..."
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "18972",
+      "original": "\"Do I have to change, too!?\"[lr]",
+      "traduccion": "\"¡¿Yo también tengo que cambiarme?!\"[lr]"
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "18973",
+      "original": "\"Don't get surprised now. It's meaningless if Sakura is in a dress and you're like that, right?\"",
+      "traduccion": "\"No te sorprendas ahora. ¿De qué sirve que Sakura se ponga un vestido si tú vas así?\""
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "18974",
+      "original": "\"Well, I'm fine...\"[lr]",
+      "traduccion": "\"Bueno, yo estoy bien...\"[lr]"
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "18975",
+      "original": "I don't even own any suits.[lr]",
+      "traduccion": "Ni siquiera tengo traje.[lr]"
+    },
+    {
+      "linea": 88,
+      "columna": "text",
+      "id": "18976",
+      "original": "Should I just wear my school uniform? That would at least look better.",
+      "traduccion": "¿Me pongo el uniforme escolar? Al menos se vería mejor."
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "18977",
+      "original": "\"Hey, Shirou. I said yes because, just like how you want to dress Sakura up, [cacheimage storage=イリヤ01f(近)][wvl][chgfg time=200 storage=イリヤ01f(近) textoff=0]I also want to play dress-up with you.\"",
+      "traduccion": "\"Oye, Shirou. Te dije que sí porque, así como tú quieres ver a Sakura vestida de gala, [cacheimage storage=イリヤ01f(近)][wvl][chgfg time=200 storage=イリヤ01f(近) textoff=0]yo también quiero jugar a vestirte.\""
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "18978",
+      "original": "Illya laughs jovially.[lr]",
+      "traduccion": "Illya se ríe con alegría.[lr]"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "18979",
+      "original": "She's giving off that vibe like she's going to put my consciousness into a strange container and play with it... Did I dig my own grave?",
+      "traduccion": "Me da la impresión de que va a poner mi conciencia en un recipiente extraño para jugar con ella... ¿Cavé mi propia tumba?"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "18980",
+      "original": "\"Shirou, I'm not telling you to wear palace attire to my dinner party, but I need you to at least show a modicum of manners.\"[lr]",
+      "traduccion": "\"Shirou, no te estoy pidiendo que vengas vestido para la corte, pero sí que tengas un mínimo de modales.\"[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "18981",
+      "original": "\"Right, it's a dinner party at a castle. But I...\"",
+      "traduccion": "\"Cierto, es una cena en un castillo. Pero yo...\""
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "18982",
+      "original": "\"I'm sure Sakura wants to see you in a suit, too. [cacheimage storage=イリヤ01c(近)][wvl canskip=false time=300][chgfg time=300 storage=イリヤ01c(近) textoff=0]That settles it. Sella! Leys!\"",
+      "traduccion": "\"Seguro que Sakura también quiere verte de traje. [cacheimage storage=イリヤ01c(近)][wvl canskip=false time=300][chgfg time=300 storage=イリヤ01c(近) textoff=0]Está decidido. ¡Sella! ¡Leys!\""
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "18983",
+      "original": "The maids appear swiftly at the clap of her hands.[lr]",
+      "traduccion": "Aparecen de inmediato cuando Illya da una palmada.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "18984",
+      "original": "They're so alert it makes me wonder if guarding the garden is all they do.",
+      "traduccion": "Están tan atentas que me pregunto si se dedican a algo más que vigilar el jardín."
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "18985",
+      "original": "\"What do you require, Mistress?\"[lr]",
+      "traduccion": "\"¿Qué necesita, señora?\"[lr]"
+    },
+    {
+      "linea": 98,
+      "columna": "text",
+      "id": "18986",
+      "original": "\"Prepare Shirou a tuxedo. A black bow tie, a white collared shirt, and leather shoes.[lr]",
+      "traduccion": "\"Prepárenle un esmoquin a Shirou. Un corbatín negro, una camisa blanca con cuello y zapatos de cuero.[lr]"
+    },
+    {
+      "linea": 99,
+      "columna": "text",
+      "id": "18987",
+      "original": "Once that's done, get a dress ready for Sakura and prepare tonight's dinner.\"",
+      "traduccion": "Cuando terminen, alisten un vestido para Sakura y preparen la cena de esta noche.\""
+    },
+    {
+      "linea": 100,
+      "columna": "text",
+      "id": "18988",
+      "original": "\"Understood, my lady.\"[lr]",
+      "traduccion": "\"Entendido, mi señora.\"[lr]"
+    },
+    {
+      "linea": 101,
+      "columna": "text",
+      "id": "18989",
+      "original": "\"...Illya, that sounds hard...\"[lr]",
+      "traduccion": "\"...Illya, eso suena difícil...\"[lr]"
+    },
+    {
+      "linea": 102,
+      "columna": "text",
+      "id": "18990",
+      "original": "\"Yeah, Shirou might not like it, but make him change, even if you have to use force to do it.\"",
+      "traduccion": "\"Sí, puede que a Shirou no le guste, pero háganlo cambiarse aunque tengan que usar la fuerza.\""
+    },
+    {
+      "linea": 103,
+      "columna": "text",
+      "id": "18991",
+      "original": "Things are moving quickly in front of my eyes.[lr]",
+      "traduccion": "Las cosas se precipitan ante mis ojos.[lr]"
+    },
+    {
+      "linea": 104,
+      "columna": "text",
+      "id": "18992",
+      "original": "I didn't think I would end up having to wear a tuxedo.[lr]",
+      "traduccion": "No pensé que acabaría vistiendo un esmoquin.[lr]"
+    },
+    {
+      "linea": 105,
+      "columna": "text",
+      "id": "18993",
+      "original": "I should've expected the Einzberns to not only have dresses, but men's suits too... Well, this is hardly the time to be impressed.",
+      "traduccion": "Debí haber supuesto que los Einzbern tendrían trajes de hombre además de vestidos... Bueno, no es el momento de maravillarme."
+    },
+    {
+      "linea": 106,
+      "columna": "text",
+      "id": "18994",
+      "original": "\"...We need to take Master Emiya's measurements first. Leysritt!\"[lr]",
+      "traduccion": "\"...Primero tenemos que tomarle las medidas a Master Emiya. ¡Leysritt!\"[lr]"
+    },
+    {
+      "linea": 107,
+      "columna": "text",
+      "id": "18995",
+      "original": "\"...I know, Sella.\"",
+      "traduccion": "\"...Lo sé, Sella.\""
+    },
+    {
+      "linea": 108,
+      "columna": "text",
+      "id": "18996",
+      "original": "Leys produces a measuring tape. I have no idea where she keeps it in her dress.[lr]",
+      "traduccion": "Leys saca una cinta métrica. No tengo idea de dónde la guarda en el vestido.[lr]"
+    },
+    {
+      "linea": 109,
+      "columna": "text",
+      "id": "18997",
+      "original": "Sella takes it in her hands and takes my measurements as if surveying some unpleasant obstacle.",
+      "traduccion": "Sella la toma y procede a medirme como si estuviera inspeccionando un obstáculo desagradable."
+    },
+    {
+      "linea": 110,
+      "columna": "text",
+      "id": "18998",
+      "original": "\"...Do I have to, Illya?\"[lr]",
+      "traduccion": "\"...¿De verdad tengo que hacerlo, Illya?\"[lr]"
+    },
+    {
+      "linea": 111,
+      "columna": "text",
+      "id": "18999",
+      "original": "\"Suck it up already. You also want to see Sakura in a dress, right? [cacheimage storage=リズ01c(近)][wvl][chgfg time=300 storage=リズ01c(近) textoff=0]It's an equivalent exchange.\"",
+      "traduccion": "\"Aguántate. Tú también tienes ganas de ver a Sakura en vestido, ¿verdad? [cacheimage storage=リズ01c(近)][wvl][chgfg time=300 storage=リズ01c(近) textoff=0]Es un intercambio equivalente.\""
+    },
+    {
+      "linea": 112,
+      "columna": "text",
+      "id": "19000",
+      "original": "Here, she speaks as a mage would.[lr]",
+      "traduccion": "Ahora sí habla como maga.[lr]"
+    },
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "19001",
+      "original": "...Well, if you put it that way, wearing a tuxedo is a cheap price to pay.",
+      "traduccion": "...Bueno, si lo dice así, ponerme un esmoquin es un precio bajo."
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "19002",
+      "original": "\"That's right, I need to let Sakura know.\"[lr]",
+      "traduccion": "\"Cierto, tengo que avisarle a Sakura.\"[lr]"
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "19003",
+      "original": "\"No need to worry, I'll send her an invitation. Pretend you're here because you got one, too.\"",
+      "traduccion": "\"No te preocupes. Le mandaré una invitación. Haz como si hubieras venido porque también recibiste una.\""
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "19004",
+      "original": "An invitation... It's getting into full swing.[lr]",
+      "traduccion": "Una invitación... Esto ya va en serio.[lr]"
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "19005",
+      "original": "Invitations would be sent out beforehand if it were a real dinner party, but I didn't think I'd actually be directly involved in something like that.",
+      "traduccion": "Para una cena de verdad se mandarían invitaciones con antelación. No pensé que realmente me vería metido en algo así."
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "19006",
+      "original": "\"Sorry for the trouble.\"[lr]",
+      "traduccion": "\"Perdón por las molestias.\"[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "19007",
+      "original": "\"It's fine, if it's for you and Sakura. [cacheimage storage=イリヤ06b(遠)][wvl][chgfg time=200 storage=イリヤ06b(遠) textoff=0]Hehehe.\"[lr]",
+      "traduccion": "\"No hay problema si es por ti y por Sakura. [cacheimage storage=イリヤ06b(遠)][wvl][chgfg time=200 storage=イリヤ06b(遠) textoff=0]Je, je, je.\"[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "19008",
+      "original": "Illya seems to be very pleased about her own plan.[lr]",
+      "traduccion": "Illya parece encantada con su propio plan.[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "19009",
+      "original": "Leys and Sella seem to be quickly preparing our clothes, so I can only prepare myself.",
+      "traduccion": "Leys y Sella se apuran a preparar la ropa. A mí solo me queda prepararme mentalmente."
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "19010",
+      "original": "\"Master Emiya, [cacheimage storage=リズ01c(近)][wvl][chgfg time=300 storage=リズ01c(近) textoff=0]we have finished preparing your clothes. Please come this way.\"[lr]",
+      "traduccion": "\"Master Emiya, [cacheimage storage=リズ01c(近)][wvl][chgfg time=300 storage=リズ01c(近) textoff=0]tu ropa está lista. Ven por aquí, por favor.\"[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "19011",
+      "original": "\"Yeah... Illya, you're going to laugh once you see me looking my best.\"[lr]",
+      "traduccion": "\"Sí... Illya, vas a reírte cuando me veas en todo mi esplendor.\"[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "19012",
+      "original": "\"I don't know about that. I'm looking forward to it.\"",
+      "traduccion": "\"No sé si me reiré. Tengo ganas de verte.\""
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "19014",
+      "original": "It's tiring to wear something you're not used to wearing.[lr]",
+      "traduccion": "Cansa llevar algo que uno no está acostumbrado a ponerse.[lr]"
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "19015",
+      "original": "I feel like I'm constantly being choked in this shirt and bow tie.",
+      "traduccion": "Siento que esta camisa y el corbatín me estrangulan todo el tiempo."
+    }
+  ]
+}

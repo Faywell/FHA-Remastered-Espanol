@@ -1,0 +1,413 @@
+{
+  "sha256_origen": "4949b0bd4dcbcefffa19f17fe4b449e39e74833fde13aff2960c9e3c9dc133a6",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/4jrtkpjfmv8rrru07vj4bqkb4v.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "44541",
+      "original": "\"Bwah! [wvl canskip=false time=500][hffgchg2 chara=セイバーext face=ぐぬぬ pos=center time=300][hfangry layer=2]Wh-what is happening!? Did I get spit out from the electronic sea into the actual sea!?\"",
+      "traduccion": "\"¡Aaah! [wvl canskip=false time=500][hffgchg2 chara=セイバーext face=ぐぬぬ pos=center time=300][hfangry layer=2]¿¡Q-qué está pasando!? ¿¡Salí despedida del mar electrónico al mar de verdad!?\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "44542",
+      "original": "\"Maestro, what absurd teleportation have we...[wvl canskip=false time=150][hffgchg2 chara=セイバーext face=楽 pos=center time=200]Hm?\"",
+      "traduccion": "\"Maestro, vaya teletransporte tan absurdo nos ha...[wvl canskip=false time=150][hffgchg2 chara=セイバーext face=楽 pos=center time=200] ¿Mmm?\""
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "44543",
+      "original": "\"This wide-open location... The rough yet meticulously calculated design of these stones... And above all, this water temperature.\"",
+      "traduccion": "\"Este espacio abierto... El diseño rústico y meticulosamente calculado de estas piedras... Y, por encima de todo, la temperatura del agua.\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "44544",
+      "original": "\"It's clearly hot. Uncomfortably so. And yet, my body yearns to soak in it, and it makes the skin glow...\"",
+      "traduccion": "\"Está caliente, sin duda. Caliente hasta resultar incómoda. Y, aun así, mi cuerpo ansía sumergirse en ella y me deja la piel radiante...\""
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "44545",
+      "original": "\"Plaudere! There is no doubt that this is the famous 20th-century Japanese onsen! I've only seen it in the databases!\"",
+      "traduccion": "\"¡Plaudere! ¡No cabe duda de que este es el famoso onsen japonés del siglo XX! ¡Solo lo había visto en las bases de datos!\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "44546",
+      "original": "\"We've done it, Maestro! I am so happy! Oh scions of the flat-faced folk, your ingenuity never fails to impress. If I can bring this technology back to my people, then they will surely...[wvl canskip=false time=200][hffgchg2 chara=セイバーext face=楽 pos=center time=300] Hm?\"",
+      "traduccion": "\"¡Lo conseguimos, Maestro! ¡Qué alegría! Ah, descendientes de los rostros planos, su ingenio nunca deja de impresionarme. Si llevo esta tecnología a mi pueblo, seguramente...[wvl canskip=false time=200][hffgchg2 chara=セイバーext face=楽 pos=center time=300] ¿Mmm?\""
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "44547",
+      "original": "\"Where are you, Maestro...? [wvl canskip=false time=400][hffgchg2 chara=セイバーext face=泣き pos=center time=600 twno=1][se storage=SE_0008.wav][hfangry layer=2]Come, show yourself. It would be lonely to enjoy this onsen without you.\"",
+      "traduccion": "\"¿Dónde estás, Maestro...? [wvl canskip=false time=400][hffgchg2 chara=セイバーext face=泣き pos=center time=600 twno=1][se storage=SE_0008.wav][hfangry layer=2]Anda, aparece. Sería muy solitario disfrutar de este onsen sin ti.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "44548",
+      "original": "\"YEOWCH, that's hot! [wvl canskip=false time=200][hffgchg2 chara=キャスターext face=涙 pos=center time=300 twno=2][hfangry layer=2]It's so hot, Master!\"",
+      "traduccion": "\"¡AY, cómo quema! [wvl canskip=false time=200][hffgchg2 chara=キャスターext face=涙 pos=center time=300 twno=2][hfangry layer=2]¡Esto está hirviendo, Master!\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "44549",
+      "original": "\"We've roamed far across SE.RA.PH in search of a private bath. How amusing that it's only three tatami mats wide.\"",
+      "traduccion": "\"Recorrimos todo SE.RA.PH en busca de un baño privado. Qué curioso que solo mida lo que tres tatamis.\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "44550",
+      "original": "But while I can tolerate its size, the heat is too much!",
+      "traduccion": "Puedo soportar el tamaño, ¡pero este calor es demasiado!"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "44551",
+      "original": "\"Tamamo, since you're basically an animal, please keep the bath mild, around 40°C; that would be gentle on your body!\"",
+      "traduccion": "\"Tamamo, como básicamente eres un animal, pon el baño templado, a unos 40 °C. ¡Así será más suave para tu cuerpo!\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "44552",
+      "original": "\"...Huh? Where am I? What is this place? Isn't it bigger than the Izumo onsen?\"",
+      "traduccion": "\"...¿Eh? ¿Dónde estoy? ¿Qué lugar es este? ¿No es más grande que el onsen de Izumo?\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "44553",
+      "original": "\"Um, Master? Where have you gone? I was hugging you so tight just a moment ago... [wvl canskip=false time=200][hffgchg2 chara=キャスターext face=怒 pos=center time=300 twno=1]Are you getting ready to make love in the bath?\"",
+      "traduccion": "\"Eh, ¿Master? ¿Adónde fuiste? Hace un momento te estaba abrazando muy fuerte... [wvl canskip=false time=200][hffgchg2 chara=キャスターext face=怒 pos=center time=300 twno=1]¿Te estás preparando para hacer el amor en el baño?\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "44554",
+      "original": "\"Mrgh. I've got you dead to rights, you lawless fox.\"",
+      "traduccion": "\"Mmm. Te atrapé con las manos en la masa, zorra sin ley.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "44555",
+      "original": "\"Ugh. Is that Red Saber I spy?\"",
+      "traduccion": "\"Uf. ¿Es Red Saber lo que veo?\""
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "44556",
+      "original": "\"Yes, it is I. Saber, the main Servant of Fate/EXTRA and universally recognized star of the stage.\"",
+      "traduccion": "\"Sí, soy yo. Saber, Servant principal de Fate/EXTRA y estrella del escenario reconocida en todo el mundo.\""
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "44557",
+      "original": "\"Call me Red Saber... Wait, [wvl canskip=false time=200][hffgchg2 chara=セイバーext face=笑顔 pos=left time=300 twno=1]you just did, didn't you? Mind if I call you Casko?\"",
+      "traduccion": "\"Llámame Red Saber... Un momento, [wvl canskip=false time=200][hffgchg2 chara=セイバーext face=笑顔 pos=left time=300 twno=1]ya lo hiciste, ¿verdad? ¿Te importa si te llamo Casko?\""
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "44558",
+      "original": "\"Sure, go ahead.[heart] You know the reasons. It's going to be a little confusing to use our standard class names.\"",
+      "traduccion": "\"Sí, adelante.[heart] Ya sabes por qué. Si usamos los nombres normales de nuestras clases, habrá algo de confusión.\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "44559",
+      "original": "\"Then I will. You're a clever woman, even though I wonder if your brain is made of clouds.\"",
+      "traduccion": "\"Entonces lo haré. Eres una mujer lista, aunque me pregunto si tu cerebro está hecho de nubes.\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "44560",
+      "original": "\"Hehehe. I play the role of a young maiden in front of Master, but in the shadows, I am like a secretary plotting against my rivals.\"",
+      "traduccion": "\"Je, je, je. Ante Master hago el papel de una doncella, pero en las sombras soy como una secretaria que conspira contra sus rivales.\""
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "44561",
+      "original": "\"That's what it means to be a capable woman. I'm devoted to my husband.\"",
+      "traduccion": "\"Eso es ser una mujer capaz. Estoy entregada a mi esposo.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "44562",
+      "original": "\"And yet you keep losing. What happened to your Master? Did they run away again?\"",
+      "traduccion": "\"Y aun así siempre pierdes. ¿Qué pasó con tu Master? ¿Volvió a huir?\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "44563",
+      "original": "\"No, he didn't run away, we just got separated!\"",
+      "traduccion": "\"¡No huyó, solo nos separamos!\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "44564",
+      "original": "\"Aren't you alone too? I don't know who or what your Master is, but where are they?\"",
+      "traduccion": "\"¿Tú no estás sola también? No sé quién o qué es tu Master, pero ¿dónde está?\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "44565",
+      "original": "\"Umu. Well, they were gone when I woke up. Actually I think I was sent here by myself.\"",
+      "traduccion": "\"Umu. Bueno, cuando desperté ya no estaba. De hecho, creo que me enviaron aquí sola.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "44566",
+      "original": "\"Oh, dear. Oh, my! Only one in six billion people would want to contract with you, so I think you ought to take better care of your Master.\"",
+      "traduccion": "\"Vaya. ¡Ay, Dios! Solo una persona entre seis mil millones querría hacer un contrato contigo, así que te convendría cuidar mejor a tu Master.\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "44567",
+      "original": "\"I could say the same. I know nothing about your Master other than that it's someone who can put up with your black heart. They must be one of a kind.\"",
+      "traduccion": "\"Podría decir lo mismo de ti. Solo sé que tu Master es capaz de aguantar ese corazón negro que tienes. Debe de ser alguien único.\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "44568",
+      "original": "\"You should value that bond. This might be your last chance to.\"",
+      "traduccion": "\"Deberías cuidar ese vínculo. Quizá esta sea tu última oportunidad.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "44569",
+      "original": "\"We're doing just fine, thank you very much!\"",
+      "traduccion": "\"¡Estamos de maravilla, muchas gracias!\""
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "44570",
+      "original": "\"But it's true I don't have time to waste on you. I need to find my Master[line len=2][wvl canskip=false time=400][hffgchg2 chara=キャスターext face=驚き pos=right time=400 twno=1][hfsigh layer=1][se storage=SE_0006.wav]Oh, miss bath-loving emperor? Do you see someone over there?\"",
+      "traduccion": "\"Pero es verdad que no tengo tiempo que perder contigo. Tengo que encontrar a mi Master[line len=2][wvl canskip=false time=400][hffgchg2 chara=キャスターext face=驚き pos=right time=400 twno=1][hfsigh layer=1][se storage=SE_0006.wav] Ah, ¿señorita emperatriz amante de los baños? ¿Ves a alguien por ahí?\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "44571",
+      "original": "\"Hm, I do... Beyond the mist, it's clearly a male silhouette. Could it be!?\"[skip_next_tag][br]",
+      "traduccion": "\"Mmm, sí... Detrás del vapor se ve claramente una silueta masculina. ¿¡Será...!?\"[skip_next_tag][br]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "44572",
+      "original": "\"Master!? Ahhh! I was so worried! Casko's scared!\"",
+      "traduccion": "\"¿¡Master!? ¡Aaah! ¡Estaba tan preocupada! ¡Casko tiene miedo!\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "44573",
+      "original": "\"It's just me, obviously.\"",
+      "traduccion": "\"Soy yo, obviamente.\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "44574",
+      "original": "\"Achao!\"",
+      "traduccion": "\"¡Achao!\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "44575",
+      "original": "\"Bwah! That was close, I almost looked straight at you...! [wvl canskip=false time=160][hffgchg2 chara=キャスターext face=ぐぬぬ pos=right time=300 twno=1][hfangry layer=1][se storage=SE_0008.wav][hfsweat layer=1 ox=-170 oy=60]Oh, what do you mean, 'obviously'!?\"",
+      "traduccion": "\"¡Aaah! ¡Por poco te miro de frente...! [wvl canskip=false time=160][hffgchg2 chara=キャスターext face=ぐぬぬ pos=right time=300 twno=1][hfangry layer=1][se storage=SE_0008.wav][hfsweat layer=1 ox=-170 oy=60]Oye, ¿¡qué quieres decir con «obviamente»!?\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "44576",
+      "original": "\"Well, we always show up together in crossovers. It's happened before. Looks like Sakura won't be joining us this time, though.\"",
+      "traduccion": "\"Bueno, siempre aparecemos juntos en los cruces. Ya pasó antes. Aunque parece que esta vez Sakura no nos acompañará.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "44577",
+      "original": "\"Ms. Blossom? ...Hm. Meaning that someone summoned us here as a set, too.\"",
+      "traduccion": "\"¿La señorita Blossom? ...Mmm. Eso quiere decir que alguien también nos invocó como conjunto.\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "44578",
+      "original": "\"That's a swift conclusion. What makes you think that?\"",
+      "traduccion": "\"Llegaste rápido a esa conclusión. ¿Qué te hace pensarlo?\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "44579",
+      "original": "\"It's very clear! My Maestro would never voluntarily leave my side!\"",
+      "traduccion": "\"¡Es muy claro! ¡Mi Maestro jamás se alejaría de mi lado por voluntad propia!\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "44580",
+      "original": "\"We are always together! The premier couple of the Moon Cell! It must be someone jealous of our relationship!\"",
+      "traduccion": "\"¡Siempre estamos juntos! ¡Somos la pareja principal de la Moon Cell! ¡Debe de ser alguien que envidia nuestra relación!\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "44581",
+      "original": "\"Um, actually, that honor goes to me and my Master. [wvl canskip=false time=200][hffgchg2 chara=キャスターext face=喜 pos=right time=300 twno=1]Anyway, we're mostly in agreement.\"",
+      "traduccion": "\"Eh, en realidad ese honor nos corresponde a mi Master y a mí. [wvl canskip=false time=200][hffgchg2 chara=キャスターext face=喜 pos=right time=300 twno=1]En fin, en lo demás estamos de acuerdo.\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "44582",
+      "original": "\"What about you, Archer? Did you also get separated from your Master?\"",
+      "traduccion": "\"¿Y tú, Archer? ¿También te separaste de tu Master?\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "44583",
+      "original": "\"Yeah... After selfishly complaining that our room only has a shower, and that they want a bathtub.\"",
+      "traduccion": "\"Sí... Después de que se quejara por capricho de que en nuestro cuarto solo hay ducha y de que quería una bañera.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "44584",
+      "original": "\"A shower is enough for me, but I can't win against my Master when they're all weepy and unreasonable.\"",
+      "traduccion": "\"A mí me basta con una ducha, pero cuando mi Master empieza a llorar y no entra en razón, no tengo cómo ganar.\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "44585",
+      "original": "\"So I went exploring the Arena to find a bathtub, when I suddenly found myself in this onsen. [wvl canskip=false time=100][hffgchg2 chara=アーチャーext face=笑顔 pos=center time=300 twno=1]The temperature is quite something.\"",
+      "traduccion": "\"Así que salí a explorar la Arena en busca de una bañera y de repente aparecí en este onsen. [wvl canskip=false time=100][hffgchg2 chara=アーチャーext face=笑顔 pos=center time=300 twno=1]La temperatura es impresionante.\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "44586",
+      "original": "\"I'm sure now. The culprit is the one who summoned us. In order to return to our world, we'll have to find this crazed, jealous villain and teach them a lesson.\"",
+      "traduccion": "\"Ahora lo tengo claro. El culpable es quien nos invocó. Para volver a nuestro mundo, tendremos que encontrar a ese celoso desquiciado y darle una lección.\""
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "44587",
+      "original": "\"Our goals align. Will you join hands to help us return home, Archer, Casko?\"",
+      "traduccion": "\"Tenemos el mismo objetivo. ¿Unirán fuerzas conmigo para que regresemos a casa, Archer y Casko?\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "44588",
+      "original": "\"I don't love the idea, but it looks like I don't have a choice. We don't know left from right in this land, so we should work together.\"",
+      "traduccion": "\"La idea no me entusiasma, pero parece que no tengo alternativa. En este lugar no sabemos ni para dónde queda el norte. Deberíamos colaborar.\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "44589",
+      "original": "\"Huh? Oh, I know this place. This is Fuyuki, Japan, right?\"",
+      "traduccion": "\"¿Eh? Ah, yo conozco este lugar. Esto es Fuyuki, Japón, ¿verdad?\""
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "44590",
+      "original": "\"What!?[br]",
+      "traduccion": "\"¿¡Qué!?[br]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "44591",
+      "original": "You're familiar with it, Achao!?\"",
+      "traduccion": "¿¡Conoces el lugar, Achao!?\""
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "44592",
+      "original": "\"The things you know! Is that why your hair's gone gray, from studying too much!?\"",
+      "traduccion": "\"¡Cuántas cosas sabes! ¿¡Por eso se te puso gris el pelo, de tanto estudiar!?\""
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "44593",
+      "original": "\"...My hair didn't get bleached by stress... But anyway, come with me. I can give you a tour.\"",
+      "traduccion": "\"...El estrés no me decoloró el pelo... En fin, síganme. Puedo enseñarles el lugar.\""
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "44594",
+      "original": "\"First, we'll stop by the Mount Miyama shopping district to eat and shop.\"",
+      "traduccion": "\"Primero pasaremos por la zona comercial del monte Miyama para comer y hacer compras.\""
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "44595",
+      "original": "\"Then we can have a fishing contest at the docks. Finally, we can visit an izakaya pub in Shinto. They've got quite a selection of outlets there.\"",
+      "traduccion": "\"Luego podemos hacer un concurso de pesca en los muelles. Por último, podemos visitar una izakaya en Shinto. Hay muchos locales para elegir.\""
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "44596",
+      "original": "\"Oooh... I've never felt so reassured... Archer, your support has always been this reliable, huh...\"",
+      "traduccion": "\"Oooh... Nunca me había sentido tan tranquila... Archer, siempre se pudo contar contigo, ¿eh?...\""
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "44597",
+      "original": "\"Umu. You truly are a seasoned warrior. I'll leave this to you, even if you are looking a little smug. [wvl canskip=false time=150][hffgchg2 chara=セイバーext face=喜 pos=left time=300 twno=2]Take it away, Uncle Fuyuki!\"",
+      "traduccion": "\"Umu. De verdad eres un guerrero experimentado. Lo dejo en tus manos, aunque se te vea un poco engreído. [wvl canskip=false time=150][hffgchg2 chara=セイバーext face=喜 pos=left time=300 twno=2]¡Adelante, tío Fuyuki!\""
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "44598",
+      "original": "\"I'm really more of a big brother than an uncle!\"",
+      "traduccion": "\"¡En todo caso soy más un hermano mayor que un tío!\""
+    }
+  ]
+}

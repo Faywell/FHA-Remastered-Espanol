@@ -1,0 +1,511 @@
+{
+  "sha256_origen": "4ad7e95a6baf228a5fb3ca5ae13dbcf87738e48ed8940039bd1d586206372908",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/uistring.epk",
+  "entradas": [
+    {
+      "linea": 4621,
+      "columna": "string",
+      "id": "324134",
+      "original": "I don't like drunk people...",
+      "traduccion": "No me gusta la gente borracha..."
+    },
+    {
+      "linea": 4622,
+      "columna": "string",
+      "id": "324135",
+      "original": "Hidden bank accounts? Smells like death.",
+      "traduccion": "¿Cuentas bancarias ocultas? Huele a muerte."
+    },
+    {
+      "linea": 4623,
+      "columna": "string",
+      "id": "324136",
+      "original": "Take this! Kanji Attack!",
+      "traduccion": "¡Toma! ¡Kanji Attack!"
+    },
+    {
+      "linea": 4624,
+      "columna": "string",
+      "id": "324137",
+      "original": "It's not that kind of game, Manaka.",
+      "traduccion": "No es esa clase de juego, Manaka."
+    },
+    {
+      "linea": 4625,
+      "columna": "string",
+      "id": "324138",
+      "original": "I see...",
+      "traduccion": "Ya veo..."
+    },
+    {
+      "linea": 4626,
+      "columna": "string",
+      "id": "324139",
+      "original": "You're not ready for tentacles yet, Manaka.",
+      "traduccion": "Todavía no estás lista para los tentáculos, Manaka."
+    },
+    {
+      "linea": 4627,
+      "columna": "string",
+      "id": "324140",
+      "original": "I'm...used to pain.",
+      "traduccion": "Estoy... acostumbrado al dolor."
+    },
+    {
+      "linea": 4628,
+      "columna": "string",
+      "id": "324141",
+      "original": "The scale is just too big...",
+      "traduccion": "Esto es demasiado para mí..."
+    },
+    {
+      "linea": 4629,
+      "columna": "string",
+      "id": "324142",
+      "original": "...Shit.",
+      "traduccion": "...Mierda."
+    },
+    {
+      "linea": 4630,
+      "columna": "string",
+      "id": "324143",
+      "original": "Manaka, you never die no matter what happens...",
+      "traduccion": "Manaka, a ti no hay nada que te mate..."
+    },
+    {
+      "linea": 4631,
+      "columna": "string",
+      "id": "324144",
+      "original": "Drop your weapon and come at me.",
+      "traduccion": "Suelta el arma y ven por mí."
+    },
+    {
+      "linea": 4632,
+      "columna": "string",
+      "id": "324145",
+      "original": "Give up. All your magical energy belongs to me.",
+      "traduccion": "Ríndete. Toda tu energía mágica me pertenece."
+    },
+    {
+      "linea": 4633,
+      "columna": "string",
+      "id": "324146",
+      "original": "...Are you asleep?",
+      "traduccion": "...¿Estás durmiendo?"
+    },
+    {
+      "linea": 4634,
+      "columna": "string",
+      "id": "324147",
+      "original": "What a deadbeat. Please get to work.",
+      "traduccion": "Qué bueno para nada. Por favor, ponte a trabajar."
+    },
+    {
+      "linea": 4635,
+      "columna": "string",
+      "id": "324148",
+      "original": "This is the final showdown.",
+      "traduccion": "Este es el enfrentamiento final."
+    },
+    {
+      "linea": 4636,
+      "columna": "string",
+      "id": "324149",
+      "original": "You face the unworthy Gilles de Rais!",
+      "traduccion": "¡Te enfrentas al indigno Gilles de Rais!"
+    },
+    {
+      "linea": 4637,
+      "columna": "string",
+      "id": "324150",
+      "original": "Watch over me, dear Jeanne!",
+      "traduccion": "¡Vela por mí, querida Jeanne!"
+    },
+    {
+      "linea": 4638,
+      "columna": "string",
+      "id": "324151",
+      "original": "Hm. Perhaps I can feed you to my monsters.",
+      "traduccion": "Mmm. Quizá pueda darte de comer a mis monstruos."
+    },
+    {
+      "linea": 4639,
+      "columna": "string",
+      "id": "324152",
+      "original": "Rejoice. We will grant you an extravagant end.",
+      "traduccion": "Regocíjate. Te concederemos un final extravagante."
+    },
+    {
+      "linea": 4640,
+      "columna": "string",
+      "id": "324153",
+      "original": "Shall we try this game?",
+      "traduccion": "¿Probamos este juego?"
+    },
+    {
+      "linea": 4641,
+      "columna": "string",
+      "id": "324154",
+      "original": "Oh, a full hand.",
+      "traduccion": "Ah, una combinación completa."
+    },
+    {
+      "linea": 4642,
+      "columna": "string",
+      "id": "324155",
+      "original": "That was wonderful.",
+      "traduccion": "Eso fue maravilloso."
+    },
+    {
+      "linea": 4643,
+      "columna": "string",
+      "id": "324156",
+      "original": "I'll put them together.",
+      "traduccion": "Las voy a juntar."
+    },
+    {
+      "linea": 4644,
+      "columna": "string",
+      "id": "324157",
+      "original": "I will take that.",
+      "traduccion": "Me llevo esa."
+    },
+    {
+      "linea": 4645,
+      "columna": "string",
+      "id": "324158",
+      "original": "Well, well!",
+      "traduccion": "¡Vaya, vaya!"
+    },
+    {
+      "linea": 4646,
+      "columna": "string",
+      "id": "324159",
+      "original": "Jeanne's blessings!",
+      "traduccion": "¡La bendición de Jeanne!"
+    },
+    {
+      "linea": 4647,
+      "columna": "string",
+      "id": "324160",
+      "original": "Splendid!",
+      "traduccion": "¡Espléndido!"
+    },
+    {
+      "linea": 4648,
+      "columna": "string",
+      "id": "324161",
+      "original": "Damn you, damn you, DAMN YOU!",
+      "traduccion": "¡Maldito, maldito, MALDITO!"
+    },
+    {
+      "linea": 4649,
+      "columna": "string",
+      "id": "324162",
+      "original": "You dare... You would stand before me!?",
+      "traduccion": "Cómo te atreves... ¿¡Te interpondrás en mi camino!?"
+    },
+    {
+      "linea": 4650,
+      "columna": "string",
+      "id": "324163",
+      "original": "H-how humiliating!",
+      "traduccion": "¡Q-qué humillación!"
+    },
+    {
+      "linea": 4651,
+      "columna": "string",
+      "id": "324164",
+      "original": "How could you play such cruel tricks on me!?",
+      "traduccion": "¿¡Cómo pudiste jugarme una treta tan cruel!?"
+    },
+    {
+      "linea": 4652,
+      "columna": "string",
+      "id": "324165",
+      "original": "Time to reset.",
+      "traduccion": "Es hora de empezar de nuevo."
+    },
+    {
+      "linea": 4654,
+      "columna": "string",
+      "id": "324167",
+      "original": "You make me sad.",
+      "traduccion": "Me entristeces."
+    },
+    {
+      "linea": 4655,
+      "columna": "string",
+      "id": "324168",
+      "original": "You damned, beastly philistine!",
+      "traduccion": "¡Maldita bestia ignorante!"
+    },
+    {
+      "linea": 4656,
+      "columna": "string",
+      "id": "324169",
+      "original": "Novel, indeed...",
+      "traduccion": "Una novedad, en efecto..."
+    },
+    {
+      "linea": 4657,
+      "columna": "string",
+      "id": "324170",
+      "original": "Very well!",
+      "traduccion": "¡Muy bien!"
+    },
+    {
+      "linea": 4658,
+      "columna": "string",
+      "id": "324171",
+      "original": "Let victory go to us!",
+      "traduccion": "¡Que la victoria sea nuestra!"
+    },
+    {
+      "linea": 4659,
+      "columna": "string",
+      "id": "324172",
+      "original": "Wait!",
+      "traduccion": "¡Espera!"
+    },
+    {
+      "linea": 4661,
+      "columna": "string",
+      "id": "324174",
+      "original": "Nrgh, that won't...",
+      "traduccion": "Urgh, eso no va a..."
+    },
+    {
+      "linea": 4662,
+      "columna": "string",
+      "id": "324175",
+      "original": "Very well, you may have it.",
+      "traduccion": "Muy bien, puedes llevártela."
+    },
+    {
+      "linea": 4663,
+      "columna": "string",
+      "id": "324176",
+      "original": "Oh, no...",
+      "traduccion": "Ay, no..."
+    },
+    {
+      "linea": 4664,
+      "columna": "string",
+      "id": "324177",
+      "original": "Feel free to take the refuse.",
+      "traduccion": "Puedes quedarte con los desperdicios."
+    },
+    {
+      "linea": 4665,
+      "columna": "string",
+      "id": "324178",
+      "original": "It's here, Ryunosuke!",
+      "traduccion": "¡Ya llegó, Ryunosuke!"
+    },
+    {
+      "linea": 4666,
+      "columna": "string",
+      "id": "324179",
+      "original": "Good, the goddess of victory, my Jeanne, has smiled upon us!",
+      "traduccion": "¡Bien! ¡Mi Jeanne, la diosa de la victoria, nos ha sonreído!"
+    },
+    {
+      "linea": 4667,
+      "columna": "string",
+      "id": "324180",
+      "original": "This is an opportunity!",
+      "traduccion": "¡Es una oportunidad!"
+    },
+    {
+      "linea": 4668,
+      "columna": "string",
+      "id": "324181",
+      "original": "So it went that way.",
+      "traduccion": "Así que fue por ahí."
+    },
+    {
+      "linea": 4669,
+      "columna": "string",
+      "id": "324182",
+      "original": "Urgh, that's...!",
+      "traduccion": "¡Urgh, eso es...!"
+    },
+    {
+      "linea": 4670,
+      "columna": "string",
+      "id": "324183",
+      "original": "Devour them!",
+      "traduccion": "¡Devoren a esos...!"
+    },
+    {
+      "linea": 4671,
+      "columna": "string",
+      "id": "324184",
+      "original": "Now, I shall finish you off!",
+      "traduccion": "¡Ahora acabaré contigo!"
+    },
+    {
+      "linea": 4672,
+      "columna": "string",
+      "id": "324185",
+      "original": "Dastardly!",
+      "traduccion": "¡Canalla!"
+    },
+    {
+      "linea": 4673,
+      "columna": "string",
+      "id": "324186",
+      "original": "Can you overcome this sea of monsters!?",
+      "traduccion": "¿¡Podrás vencer a este mar de monstruos!?"
+    },
+    {
+      "linea": 4674,
+      "columna": "string",
+      "id": "324187",
+      "original": "This is a critical juncture, Ryunosuke.",
+      "traduccion": "Es un momento decisivo, Ryunosuke."
+    },
+    {
+      "linea": 4675,
+      "columna": "string",
+      "id": "324188",
+      "original": "Let us have an honorable duel.",
+      "traduccion": "Tengamos un duelo honorable."
+    },
+    {
+      "linea": 4676,
+      "columna": "string",
+      "id": "324189",
+      "original": "Behold, my dear friend Prelati!\tThis is the power of the grimoire you bequeathed to me!",
+      "traduccion": "¡Contempla, querido amigo Prelati!\t¡Este es el poder del grimorio que me legaste!"
+    },
+    {
+      "linea": 4677,
+      "columna": "string",
+      "id": "324190",
+      "original": "Now, hunger! Trample!\tMy beloved monsters!",
+      "traduccion": "¡Ahora, mueran de hambre! ¡Aplástenlos!\t¡Mis monstruos amados!"
+    },
+    {
+      "linea": 4678,
+      "columna": "string",
+      "id": "324191",
+      "original": "That doesn't seem to be an advantageous move...",
+      "traduccion": "No parece una jugada que te convenga..."
+    },
+    {
+      "linea": 4679,
+      "columna": "string",
+      "id": "324192",
+      "original": "Is your courage flagging?",
+      "traduccion": "¿Estás perdiendo el valor?"
+    },
+    {
+      "linea": 4680,
+      "columna": "string",
+      "id": "324193",
+      "original": "Ahh, how deplorable. You shame your heroic name.",
+      "traduccion": "Ah, qué deplorable. Deshonras tu nombre de héroe."
+    },
+    {
+      "linea": 4681,
+      "columna": "string",
+      "id": "324194",
+      "original": "I have overcome many hardships with Jeanne!\tDefeat is not in my vocabulary!",
+      "traduccion": "¡He superado muchas penurias con Jeanne!\t¡La derrota no existe en mi vocabulario!"
+    },
+    {
+      "linea": 4682,
+      "columna": "string",
+      "id": "324195",
+      "original": "Now, it's two versus two. Let's have a fair contest.",
+      "traduccion": "Ahora es dos contra dos. Tengamos una contienda justa."
+    },
+    {
+      "linea": 4683,
+      "columna": "string",
+      "id": "324196",
+      "original": "Well, let's get into it.",
+      "traduccion": "Bueno, vamos a ello."
+    },
+    {
+      "linea": 4684,
+      "columna": "string",
+      "id": "324197",
+      "original": "Leave it to me. I inherited this from my father.",
+      "traduccion": "Déjamelo a mí. Esto lo heredé de mi padre."
+    },
+    {
+      "linea": 4685,
+      "columna": "string",
+      "id": "324198",
+      "original": "Well, just think of it as any other card game.",
+      "traduccion": "Bueno, piénsalo como un juego de cartas cualquiera."
+    },
+    {
+      "linea": 4686,
+      "columna": "string",
+      "id": "324199",
+      "original": "Hm. Not bad.",
+      "traduccion": "Mmm. Nada mal."
+    },
+    {
+      "linea": 4687,
+      "columna": "string",
+      "id": "324200",
+      "original": "I'm just getting started.",
+      "traduccion": "Apenas estoy empezando."
+    },
+    {
+      "linea": 4688,
+      "columna": "string",
+      "id": "324201",
+      "original": "I'll round them all up.",
+      "traduccion": "Las reuniré todas."
+    },
+    {
+      "linea": 4689,
+      "columna": "string",
+      "id": "324202",
+      "original": "Just as I visualized.",
+      "traduccion": "Tal como lo imaginé."
+    },
+    {
+      "linea": 4690,
+      "columna": "string",
+      "id": "324203",
+      "original": "I won't show you any openings.",
+      "traduccion": "No te dejaré ningún flanco abierto."
+    },
+    {
+      "linea": 4691,
+      "columna": "string",
+      "id": "324204",
+      "original": "I'll take the shortest route.",
+      "traduccion": "Tomaré el camino más corto."
+    },
+    {
+      "linea": 4692,
+      "columna": "string",
+      "id": "324205",
+      "original": "...You aren't using any underhanded moves, are you?",
+      "traduccion": "...No estarás recurriendo a trucos sucios, ¿verdad?"
+    },
+    {
+      "linea": 4693,
+      "columna": "string",
+      "id": "324206",
+      "original": "So I miscalculated...",
+      "traduccion": "Así que calculé mal..."
+    },
+    {
+      "linea": 4694,
+      "columna": "string",
+      "id": "324207",
+      "original": "It's cold...",
+      "traduccion": "Hace frío..."
+    }
+  ]
+}

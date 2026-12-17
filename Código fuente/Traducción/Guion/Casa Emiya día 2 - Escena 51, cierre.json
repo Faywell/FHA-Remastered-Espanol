@@ -1,0 +1,294 @@
+{
+  "sha256_origen": "aba954d4dd0ccd37716d186fa99efb90b297b34b1787d12b84d6896e4015158e",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/55ljb765uman3m939ekt60jb1d.epk",
+  "entradas": [
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "3438",
+      "original": "Is it really all right for a regular student to be a tour guide...?",
+      "traduccion": "¿De verdad está bien que un estudiante cualquiera haga de guía...?"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "3439",
+      "original": "\"Sure. You don't want to?\"[lr]",
+      "traduccion": "\"Claro. ¿No quieres?\"[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "3440",
+      "original": "\"Of course, I'm fine with it.\"[lr]",
+      "traduccion": "\"Por supuesto que quiero.\"[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "3441",
+      "original": "In fact, I wanted to do it all along, but I didn't think it was possible.",
+      "traduccion": "De hecho, quería hacerlo desde el principio, pero no creí que fuera posible."
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "3442",
+      "original": "\"Then there's no problem. [l][say storage=emi0251_tig_0101 name=藤ねえ]You worry about the strangest things sometimes.\"",
+      "traduccion": "\"Entonces no hay problema. [l][say storage=emi0251_tig_0101 name=藤ねえ]A veces te preocupas por las cosas más raras.\""
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "3443",
+      "original": "\"...Taiga, is this really all right?[lr]",
+      "traduccion": "\"...Taiga, ¿de verdad está bien?[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "3444",
+      "original": "I feel that it could be troublesome if I went.\"[lr]",
+      "traduccion": "Siento que podría causar problemas si voy.\"[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "3445",
+      "original": "\"Saber, when a grown-up says it's okay, children don't need to worry so much.\"[lr]",
+      "traduccion": "\"Saber, cuando un adulto dice que está bien, los niños no tienen que preocuparse tanto.\"[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "3446",
+      "original": "Wow, Fuji-nee's in full grown-up mode this morning.[lr]",
+      "traduccion": "Vaya, esta mañana Fuji-nee está en pleno modo adulto.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "3447",
+      "original": "It's a good thing only Saber and I are here to see it.",
+      "traduccion": "Menos mal que solo Saber y yo estamos aquí para verlo."
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "3448",
+      "original": "\"And you're fine giving me a tour, Shirou?\"[lr]",
+      "traduccion": "\"¿Y a ti no te molesta mostrarme la escuela, Shirou?\"[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "3449",
+      "original": "\"Yeah. You'd want to go with someone you know, right?\"",
+      "traduccion": "\"Claro que no. Preferirías ir con alguien que conoces, ¿verdad?\""
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "3450",
+      "original": "\"Well, yes.\"[lr]",
+      "traduccion": "\"Bueno, sí.\"[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "3451",
+      "original": "\"...Hey, Fuji-nee. [cacheimage storage=藤01d(中)][wvl][chgfg time=200 storage=藤01d(中) textoff=0]What are you grinning at?\"[lr]",
+      "traduccion": "\"...Oye, Fuji-nee. [cacheimage storage=藤01d(中)][wvl][chgfg time=200 storage=藤01d(中) textoff=0]¿De qué te ríes?\"[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "3452",
+      "original": "Gah, I let my guard down.[lr]",
+      "traduccion": "Uf, bajé la guardia.[lr]"
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "3453",
+      "original": "Fuji-nee changes from grown-up mode to tiger mode at the drop of a hat!",
+      "traduccion": "¡Fuji-nee pasa del modo adulto al modo tigresa en un abrir y cerrar de ojos!"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "3454",
+      "original": "\"I'm just thinking, what's the point if it isn't you?[lr]",
+      "traduccion": "\"Solo pienso que, si no eres tú, ¿qué gracia tiene?[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "3455",
+      "original": "Saber's interested in [font italic=true]your[font italic=false] school, so it would be no fun if someone else gave her the tour.\"",
+      "traduccion": "A Saber le interesa [font italic=true]tu[font italic=false] escuela. No sería divertido que se la enseñara otra persona.\""
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "3456",
+      "original": "\"T-[shock vmax=20 time=300 count=-3]Taiga, what is this nonsense!?[lr]",
+      "traduccion": "\"¡T-[shock vmax=20 time=300 count=-3]Taiga! ¡¿Qué tonterías estás diciendo?![lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "3457",
+      "original": "I am curious about Shirou's place of learning, not some specific part of his lifestyle[line len=2]\"",
+      "traduccion": "Me da curiosidad el lugar donde estudia Shirou. No se trata de cosas personales de su vida[line len=2]\""
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "3458",
+      "original": "\"Uh-huh, no need to blush. I get it, I do. Really.\"[lr]",
+      "traduccion": "\"Ajá, no hace falta que te sonrojes. Te entiendo. De verdad.\"[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "3459",
+      "original": "\"No you don't! Even if you were right, it would be rude of me to be choosy about my guide!\"",
+      "traduccion": "\"¡No, no entiendes! ¡Aunque tuvieras razón, sería descortés de mi parte ponerme exigente con quien me acompañe!\""
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "3460",
+      "original": "\"Taiga, I'm grateful for your suggestion, but I don't like that you connect everything I say to Shirou.[lr]",
+      "traduccion": "\"Taiga, agradezco tu propuesta, pero no me gusta que relaciones con Shirou todo lo que digo.[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "3461",
+      "original": "I'm happy to see where he goes to school, but anyone can be my guide...\"",
+      "traduccion": "Me alegra poder ver dónde estudia, pero cualquiera puede hacer de guía...\""
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "3462",
+      "original": "...This is starting to turn into a petty argument.[lr]",
+      "traduccion": "...Esto está empezando a convertirse en una discusión por nada.[lr]"
+    },
+    {
+      "linea": 81,
+      "columna": "text",
+      "id": "3463",
+      "original": "If I leave things be, things are undoubtedly going to go in a bad direction.",
+      "traduccion": "Si las dejo seguir, seguro que la cosa se pone peor."
+    },
+    {
+      "linea": 82,
+      "columna": "text",
+      "id": "3464",
+      "original": "\"Okay, that's enough.[lr]",
+      "traduccion": "\"Bien, ya basta.[lr]"
+    },
+    {
+      "linea": 83,
+      "columna": "text",
+      "id": "3465",
+      "original": "So when's this happening?\"[lr]",
+      "traduccion": "Entonces, ¿cuándo será?\"[lr]"
+    },
+    {
+      "linea": 84,
+      "columna": "text",
+      "id": "3466",
+      "original": "\"Hm? Well, I have some business at the kyudo club later, so I can just ask while I'm there.\"",
+      "traduccion": "\"¿Mmm? Bueno, luego tengo que pasar por el club de kyudo, así que puedo preguntar cuando esté allí.\""
+    },
+    {
+      "linea": 85,
+      "columna": "text",
+      "id": "3467",
+      "original": "\"All right. That good with you, Saber?[lr]",
+      "traduccion": "\"Bien. ¿Te parece, Saber?[lr]"
+    },
+    {
+      "linea": 86,
+      "columna": "text",
+      "id": "3468",
+      "original": "I guess a weekday...wouldn't work. Next time, I'll make plenty of time to show you around on a holiday. If you're okay with me being your guide, that is.\"",
+      "traduccion": "Supongo que un día de clase... no serviría. Me haré tiempo el próximo día libre para enseñarte la escuela con calma. Si te parece bien que yo te acompañe, claro.\""
+    },
+    {
+      "linea": 87,
+      "columna": "text",
+      "id": "3469",
+      "original": "\"Ah, yes... I would feel easier having you as my guide.\"[lr]",
+      "traduccion": "\"Ah, sí... Me quedaría más tranquila si tú fueras mi guía.\"[lr]"
+    },
+    {
+      "linea": 89,
+      "columna": "text",
+      "id": "3471",
+      "original": "Somehow, it sounds like Saber's heart isn't in it.[lr]",
+      "traduccion": "Por alguna razón, no suena muy convencida.[lr]"
+    },
+    {
+      "linea": 90,
+      "columna": "text",
+      "id": "3472",
+      "original": "...I wonder if Fuji-nee's assumption really put her off.",
+      "traduccion": "...¿Habrá sido porque le molestó lo que dio por sentado Fuji-nee?"
+    },
+    {
+      "linea": 91,
+      "columna": "text",
+      "id": "3473",
+      "original": "\"...Let us go on a holiday, then.[lr]",
+      "traduccion": "\"...Entonces vayamos un día libre.[lr]"
+    },
+    {
+      "linea": 92,
+      "columna": "text",
+      "id": "3474",
+      "original": "Please make the plans soon, Taiga.\"[lr]",
+      "traduccion": "Por favor, haz los arreglos pronto, Taiga.\"[lr]"
+    },
+    {
+      "linea": 93,
+      "columna": "text",
+      "id": "3475",
+      "original": "Okay, I'm glad that Saber isn't actually against it, at least.[lr]",
+      "traduccion": "Bueno, al menos me alegra que Saber no se oponga.[lr]"
+    },
+    {
+      "linea": 94,
+      "columna": "text",
+      "id": "3476",
+      "original": "I breathe a sigh of relief.[lr]",
+      "traduccion": "Suspiro aliviado.[lr]"
+    },
+    {
+      "linea": 95,
+      "columna": "text",
+      "id": "3477",
+      "original": "That's another plan made.[lr]",
+      "traduccion": "Ya queda otro plan hecho.[lr]"
+    },
+    {
+      "linea": 96,
+      "columna": "text",
+      "id": "3478",
+      "original": "Once, I'm ready and fired up, I'll give Saber a proper tour of the school...",
+      "traduccion": "Cuando esté preparado y con ganas, le enseñaré a Saber la escuela como es debido..."
+    },
+    {
+      "linea": 97,
+      "columna": "text",
+      "id": "903456",
+      "original": "\"T-Taiga, what is this nonsense!?\"[r]",
+      "traduccion": "\"¡T-Taiga! ¡¿Qué tonterías estás diciendo?!\"[r]"
+    }
+  ]
+}

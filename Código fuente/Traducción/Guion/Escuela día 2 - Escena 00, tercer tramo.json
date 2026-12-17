@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "c36ffe0e6e2f9076d5c12149afe50e291afebc3dbb9784c46180ee49f1debff7",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/36hikg3gl1uoikiuh8cnvppfak.epk",
+  "entradas": [
+    {
+      "linea": 113,
+      "columna": "text",
+      "id": "8212",
+      "original": "\"The fall tournament, huh... It's already that time of the year, isn't it?\"[lr]",
+      "traduccion": "\"El torneo de otoño, ¿eh?... Ya estamos en esa época del año, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 114,
+      "columna": "text",
+      "id": "8213",
+      "original": "I quit the kyudo club in the summer of my first year, so one of the regrets I had was that I couldn't be in the tournament.",
+      "traduccion": "Dejé el club de kyudo en el verano de mi primer año, y no haber podido participar en el torneo fue una de las cosas que lamenté."
+    },
+    {
+      "linea": 115,
+      "columna": "text",
+      "id": "8214",
+      "original": "\"Who's going to be the representative this year?\"[lr]",
+      "traduccion": "\"¿Quién representará al club este año?\"[lr]"
+    },
+    {
+      "linea": 116,
+      "columna": "text",
+      "id": "8215",
+      "original": "\"Oh, you're curious too?\"",
+      "traduccion": "\"Ah, ¿a ti también te da curiosidad?\""
+    },
+    {
+      "linea": 117,
+      "columna": "text",
+      "id": "8216",
+      "original": "\"From the third years, Mitsuzuri-senpai, Kudou-senpai, and Kumehara-senpai!\"[lr]",
+      "traduccion": "\"¡De tercero irán Mitsuzuri-senpai, Kudou-senpai y Kumehara-senpai!\"[lr]"
+    },
+    {
+      "linea": 118,
+      "columna": "text",
+      "id": "8217",
+      "original": "\"Oh, those members should be a safe bet... The only problem is Mitsuzuri's inconsistency.\"[lr]",
+      "traduccion": "\"Ah, con ese grupo deberían ir sobre seguro... El único problema es lo irregular que es Mitsuzuri.\"[lr]"
+    },
+    {
+      "linea": 119,
+      "columna": "text",
+      "id": "8218",
+      "original": "\"And from the second years are Igaki as well as me!\"[lr]",
+      "traduccion": "\"¡Y de segundo vamos Igaki y yo!\"[lr]"
+    },
+    {
+      "linea": 120,
+      "columna": "text",
+      "id": "8219",
+      "original": "\"Oh, you're a representative, too. Good, good.\"[lr]",
+      "traduccion": "\"Ah, tú también vas a representar al club. Bien, bien.\"[lr]"
+    },
+    {
+      "linea": 121,
+      "columna": "text",
+      "id": "8220",
+      "original": "\"Yes, I am the captain after all.\"",
+      "traduccion": "\"Sí, al fin y al cabo soy la capitana.\""
+    },
+    {
+      "linea": 122,
+      "columna": "text",
+      "id": "8221",
+      "original": "\"I see. Didn't Fuji-nee also say that becoming national champions is her dream?\"[lr]",
+      "traduccion": "\"Ya veo. ¿Fuji-nee no dijo también que sueña con que ganen el campeonato nacional?\"[lr]"
+    },
+    {
+      "linea": 123,
+      "columna": "text",
+      "id": "8222",
+      "original": "\"Ms. Fujimura is, you know, overly positive.\"[lr]",
+      "traduccion": "\"La señorita Fujimura es, ya sabes, demasiado positiva.\"[lr]"
+    },
+    {
+      "linea": 124,
+      "columna": "text",
+      "id": "8223",
+      "original": "\"You can also say she's optimistic. So, what about your confidence as captain?\"[lr]",
+      "traduccion": "\"También se le puede decir optimista. Y tú, como capitana, ¿qué tan segura te sientes?\"[lr]"
+    },
+    {
+      "linea": 125,
+      "columna": "text",
+      "id": "8224",
+      "original": "\"My confidence? Let's see...\"[lr]",
+      "traduccion": "\"¿Qué tan segura? A ver...\"[lr]"
+    },
+    {
+      "linea": 126,
+      "columna": "text",
+      "id": "8225",
+      "original": "Sakura bites on an obanyaki and thinks.",
+      "traduccion": "Sakura le da un mordisco al obanyaki y se lo piensa."
+    },
+    {
+      "linea": 127,
+      "columna": "text",
+      "id": "8226",
+      "original": "\"I think we can somehow make regionals.\"[lr]",
+      "traduccion": "\"Creo que de algún modo podemos llegar al regional.\"[lr]"
+    },
+    {
+      "linea": 128,
+      "columna": "text",
+      "id": "8227",
+      "original": "\"That's bold, Sakura. I'll be watching over you from below the platform when you get awarded at the schoolwide assembly.\"[lr]",
+      "traduccion": "\"Eso es ambicioso, Sakura. Te estaré viendo desde abajo cuando te den el premio en el escenario, delante de toda la escuela.\"[lr]"
+    },
+    {
+      "linea": 129,
+      "columna": "text",
+      "id": "8228",
+      "original": "\"Uh... M-me in front of all the students?\"[lr]",
+      "traduccion": "\"Eh... ¿Y-Yo delante de todos los estudiantes?\"[lr]"
+    },
+    {
+      "linea": 130,
+      "columna": "text",
+      "id": "8229",
+      "original": "\"Well, you are the captain.[lr]",
+      "traduccion": "\"Bueno, eres la capitana.[lr]"
+    },
+    {
+      "linea": 131,
+      "columna": "text",
+      "id": "8230",
+      "original": "Oh yeah, Shinji isn't one of the third years' representatives. What happened to him?\"",
+      "traduccion": "Por cierto, Shinji no está entre los representantes de tercero. ¿Qué pasó con él?\""
+    },
+    {
+      "linea": 132,
+      "columna": "text",
+      "id": "8231",
+      "original": "\"My big brother?\"[lr]",
+      "traduccion": "\"¿Mi hermano mayor?\"[lr]"
+    },
+    {
+      "linea": 133,
+      "columna": "text",
+      "id": "8232",
+      "original": "\"Yeah, he was last year's representative player, right?\"[lr]",
+      "traduccion": "\"Sí. Él representó al club el año pasado, ¿no?\"[lr]"
+    },
+    {
+      "linea": 134,
+      "columna": "text",
+      "id": "8233",
+      "original": "\"He's deciding to retire because he's a third year, so he doesn't come to practice anymore.\"[lr]",
+      "traduccion": "\"Como está en tercero, ha decidido retirarse. Ya no viene a entrenar.\"[lr]"
+    },
+    {
+      "linea": 135,
+      "columna": "text",
+      "id": "8234",
+      "original": "\"Oh... I didn't know.\"[lr]",
+      "traduccion": "\"Ah... No lo sabía.\"[lr]"
+    },
+    {
+      "linea": 136,
+      "columna": "text",
+      "id": "8235",
+      "original": "Come to think of it, I haven't seen Shinji at the archery range since this summer.",
+      "traduccion": "Ahora que lo pienso, no he visto a Shinji en el campo de tiro desde este verano."
+    },
+    {
+      "linea": 137,
+      "columna": "text",
+      "id": "8236",
+      "original": "\"I invited him suggesting he show up once in a while, but he's been like that.\"[lr]",
+      "traduccion": "\"Le sugerí que se dejara ver de vez en cuando, pero sigue igual.\"[lr]"
+    },
+    {
+      "linea": 138,
+      "columna": "text",
+      "id": "8237",
+      "original": "She talks about Shinji with a laid-back smile.[lr]",
+      "traduccion": "Habla de Shinji con una sonrisa tranquila.[lr]"
+    },
+    {
+      "linea": 139,
+      "columna": "text",
+      "id": "8238",
+      "original": "Even the fact that she is able to voice her opinions on Shinji is hard to believe compared to the old Sakura.",
+      "traduccion": "Si pienso en la Sakura de antes, cuesta creer hasta que sea capaz de decir lo que piensa de Shinji."
+    },
+    {
+      "linea": 140,
+      "columna": "text",
+      "id": "8239",
+      "original": "\"...No getting mad and throwing hands, right?\"[lr]",
+      "traduccion": "\"...Pero sin enojarse y llegar a los golpes, ¿no?\"[lr]"
+    },
+    {
+      "linea": 141,
+      "columna": "text",
+      "id": "8240",
+      "original": "\"No, of course not...[lr]",
+      "traduccion": "\"No, claro que no...[lr]"
+    },
+    {
+      "linea": 142,
+      "columna": "text",
+      "id": "8241",
+      "original": "Mitsuzuri-senpai says that I'm still too soft and that I need to be harder on him, but I'm not that strong, yet.\"[lr]",
+      "traduccion": "Mitsuzuri-senpai me dice que sigo siendo demasiado blanda y que debo ponerme más firme con él, pero todavía no soy tan fuerte.\"[lr]"
+    },
+    {
+      "linea": 143,
+      "columna": "text",
+      "id": "8242",
+      "original": "...No, not you, Sakura.",
+      "traduccion": "...No lo decía por ti, Sakura."
+    },
+    {
+      "linea": 144,
+      "columna": "text",
+      "id": "8243",
+      "original": "\"Hehe, it's okay.[lr]",
+      "traduccion": "\"Je, je. No pasa nada.[lr]"
+    },
+    {
+      "linea": 145,
+      "columna": "text",
+      "id": "8244",
+      "original": "My big brother isn't the person he used to be, and I'm not the person I used to be.\"[lr]",
+      "traduccion": "Mi hermano mayor ya no es el de antes, y yo tampoco soy la misma.\"[lr]"
+    },
+    {
+      "linea": 146,
+      "columna": "text",
+      "id": "8245",
+      "original": "Sakura smiles, as she munches on her obanyaki.[lr]",
+      "traduccion": "Sakura sonríe mientras mordisquea su obanyaki.[lr]"
+    },
+    {
+      "linea": 147,
+      "columna": "text",
+      "id": "8246",
+      "original": "She shows no signs of the days she was frightened and cowered.",
+      "traduccion": "No queda rastro de los días en que vivía asustada y se encogía de miedo."
+    },
+    {
+      "linea": 148,
+      "columna": "text",
+      "id": "8247",
+      "original": "Sakura talked about a lot of occurrences to me as we walked.[lr]",
+      "traduccion": "Sakura me cuenta un montón de cosas mientras caminamos.[lr]"
+    },
+    {
+      "linea": 149,
+      "columna": "text",
+      "id": "8248",
+      "original": "The time she surprised the club members at their training camp with her cooking skills.[lr]",
+      "traduccion": "La vez que impresionó a los del club con sus dotes de cocina en un campamento de entrenamiento.[lr]"
+    },
+    {
+      "linea": 150,
+      "columna": "text",
+      "id": "8249",
+      "original": "The time she was invited by her underclassmen to go bowling for the first time.",
+      "traduccion": "La primera vez que los compañeros de un curso inferior la invitaron a jugar a los bolos."
+    },
+    {
+      "linea": 151,
+      "columna": "text",
+      "id": "8250",
+      "original": "The time after practice, when she taught the club members the massage she was good at, and how they were pleased.[lr]",
+      "traduccion": "La vez que, después de entrenar, les enseñó a los del club a dar el masaje que tan bien le sale y lo contentos que quedaron.[lr]"
+    },
+    {
+      "linea": 152,
+      "columna": "text",
+      "id": "8251",
+      "original": "The time they captured Mitsuzuri's little brother, who was embarrassed of getting massaged, and made sure he got a thorough one.[lr]",
+      "traduccion": "La vez que atraparon al hermano menor de Mitsuzuri, que se moría de vergüenza de que lo masajearan, y se aseguraron de darle un masaje a fondo.[lr]"
+    },
+    {
+      "linea": 153,
+      "columna": "text",
+      "id": "8252",
+      "original": "The time Mitsuzuri reported gleefully about how her little brother was tossing about from being sore all over.",
+      "traduccion": "Y la vez que Mitsuzuri contó, encantada, que su hermano menor no paraba de revolverse porque le dolía todo el cuerpo."
+    },
+    {
+      "linea": 154,
+      "columna": "text",
+      "id": "8253",
+      "original": "Sakura stops suddenly.[lr]",
+      "traduccion": "De repente Sakura se detiene.[lr]"
+    },
+    {
+      "linea": 155,
+      "columna": "text",
+      "id": "8254",
+      "original": "I also stop, and we overlook the town in the sunset from above together.",
+      "traduccion": "Me detengo yo también y contemplamos juntos la ciudad desde lo alto, a la luz del atardecer."
+    },
+    {
+      "linea": 156,
+      "columna": "text",
+      "id": "8255",
+      "original": "\"...This is the first time, Senpai.\"[lr]",
+      "traduccion": "\"...Es la primera vez, Senpai.\"[lr]"
+    },
+    {
+      "linea": 157,
+      "columna": "text",
+      "id": "8256",
+      "original": "\"The first time?\"[lr]",
+      "traduccion": "\"¿La primera vez?\"[lr]"
+    },
+    {
+      "linea": 158,
+      "columna": "text",
+      "id": "8257",
+      "original": "\"Yes, going home with you like this, making small talk together, eating while walking together... Everything is a first.\"",
+      "traduccion": "\"Sí. Volver a casa contigo así, hablar de cualquier cosa, ir comiendo juntos por el camino... Todo es nuevo.\""
+    },
+    {
+      "linea": 159,
+      "columna": "text",
+      "id": "8258",
+      "original": "I see.[lr]",
+      "traduccion": "Ya veo.[lr]"
+    },
+    {
+      "linea": 160,
+      "columna": "text",
+      "id": "8259",
+      "original": "Sakura coming over has become a daily occurrence, but we had never gone home together since we both have club practice or work.",
+      "traduccion": "Que Sakura venga a casa se ha vuelto cosa de todos los días, pero nunca habíamos vuelto juntos. Siempre teníamos algún entrenamiento o trabajo."
+    },
+    {
+      "linea": 161,
+      "columna": "text",
+      "id": "8260",
+      "original": "\"My wish has been granted.\"[lr]",
+      "traduccion": "\"Se cumplió mi deseo.\"[lr]"
+    },
+    {
+      "linea": 162,
+      "columna": "text",
+      "id": "8261",
+      "original": "\"Your wish?\"[lr]",
+      "traduccion": "\"¿Tu deseo?\"[lr]"
+    },
+    {
+      "linea": 163,
+      "columna": "text",
+      "id": "8262",
+      "original": "\"Yes, talking to you about myself, like my friends and club... That was my dream.\"[lr]",
+      "traduccion": "\"Sí. Soñaba con hablarte de mí, de mis amigos y del club...\"[lr]"
+    },
+    {
+      "linea": 165,
+      "columna": "text",
+      "id": "8264",
+      "original": "\"I have a lot of dreams like that. All kinds of things that I want to do with you, the dreams that I've wished for... Am I greedy?\"[lr]",
+      "traduccion": "\"Tengo muchos sueños así. Quiero hacer todo tipo de cosas contigo. Son sueños que llevo tiempo deseando cumplir... ¿Pido demasiado?\"[lr]"
+    },
+    {
+      "linea": 166,
+      "columna": "text",
+      "id": "8265",
+      "original": "\"No, you're not. I'm glad that you have dreams that you can attain.\"",
+      "traduccion": "\"No. Me alegra que tengas sueños que puedes cumplir.\""
+    },
+    {
+      "linea": 167,
+      "columna": "text",
+      "id": "8266",
+      "original": "\"Hehe...\"[lr]",
+      "traduccion": "\"Je, je...\"[lr]"
+    },
+    {
+      "linea": 168,
+      "columna": "text",
+      "id": "8267",
+      "original": "She must be blushing, as she sticks a piece of her obanyaki out to me as if to cover my mouth.[lr]",
+      "traduccion": "Debe de estar sonrojándose, porque me ofrece un trozo de su obanyaki como para taparme la boca.[lr]"
+    },
+    {
+      "linea": 169,
+      "columna": "text",
+      "id": "8268",
+      "original": "\"Mrgh, this is cream...\"[lr]",
+      "traduccion": "\"Mmmgh, este es de crema...\"[lr]"
+    },
+    {
+      "linea": 170,
+      "columna": "text",
+      "id": "8269",
+      "original": "Sakura is too focused on stepping on the long shadows cast by the sunset to notice.[lr]",
+      "traduccion": "Sakura está demasiado ocupada pisando las sombras alargadas del atardecer para darse cuenta.[lr]"
+    }
+  ]
+}

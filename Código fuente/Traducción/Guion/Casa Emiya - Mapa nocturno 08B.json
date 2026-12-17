@@ -1,0 +1,70 @@
+{
+  "sha256_origen": "c8d33315dd338e6f8431c4067b6f21eaf9b588e75f00e2e086265b36bbb8403c",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/7k5m32c7b89ckniuqsjr8cofec.epk",
+  "entradas": [
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "26519",
+      "original": "\"Ah...yes. Good night, Shirou... [cacheimage storage=セイバー私服07a(中)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=セイバー私服07a(中)]We still have time, but you must be tired.\"[lr]",
+      "traduccion": "\"Ah... sí. Buenas noches, Shirou... [cacheimage storage=セイバー私服07a(中)][wvl canskip=0 time=300][chgfg textoff=0 time=300 storage=セイバー私服07a(中)]Todavía tenemos tiempo, pero debes de estar cansado\".[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "26520",
+      "original": "\"Yeah. Good night, Saber.\"",
+      "traduccion": "\"Sí. Buenas noches, Saber\"."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "26521",
+      "original": "We exchange our farewells, and I close the door.[lr]",
+      "traduccion": "Nos despedimos y cierro la puerta.[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "26522",
+      "original": "It's dark outside.[lr]",
+      "traduccion": "Afuera está oscuro.[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "26523",
+      "original": "I gaze up at the ominously shaped moon through my window.[lr]",
+      "traduccion": "Miro por la ventana la forma inquietante de la luna.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "26524",
+      "original": "\"...Well, I'm glad that all worked out for me.\"",
+      "traduccion": "\"...Bueno, me alegra que todo haya salido bien\"."
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "26525",
+      "original": "Absently, I speak as if I'm inviting the moon here. I didn't learn anything new, but the time spent was worth it.[lr]",
+      "traduccion": "Hablo distraído, como si estuviera invitando a la luna a venir. No aprendí nada nuevo, pero valió la pena.[lr]"
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "26526",
+      "original": "Now, I'll go back to my room and sleep.",
+      "traduccion": "Ahora volveré a mi habitación a dormir."
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "926489",
+      "original": "\"That is all I think. If nothing is amiss, we can continue to live this way. If someone bares their fangs at us, then we will strike them down.\"[r]",
+      "traduccion": "\"Eso es todo lo que pienso. Si no ocurre nada extraño, podemos seguir viviendo así. Si alguien nos enseña los colmillos, lo abatiremos\".[r]"
+    }
+  ]
+}

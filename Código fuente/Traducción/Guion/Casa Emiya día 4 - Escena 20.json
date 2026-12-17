@@ -1,0 +1,371 @@
+{
+  "sha256_origen": "6f161722d8d1d59f6682194b666dcd559982a3d57cb694d528473b8f1160d701",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6ljqauv19mc5ugu9rkagrebhv8.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "5716",
+      "original": "\"Thank you for taking the trouble, Shirou.\"[lr]",
+      "traduccion": "\"Gracias por tomarte la molestia, Shirou.\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "5717",
+      "original": "\"Hey, I barged in on you, so the least I could do is bring tea.\"[lr]",
+      "traduccion": "\"Oye, entré sin avisar. Lo menos que podía hacer era traer té.\"[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "5718",
+      "original": "Rider bows her head in thanks, taking her teacup from the tray.[lr]",
+      "traduccion": "Rider inclina la cabeza en agradecimiento y toma su taza de la bandeja.[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "5719",
+      "original": "Each teacup reflects its owner's preferences. Tohsaka has a cat print, Sakura's is fancy china, Saber's has wavy patterns, and Rider's is a large Bizen-style cup.[lr]",
+      "traduccion": "Cada taza refleja los gustos de su dueño. La de Tohsaka tiene un estampado de gatos, la de Sakura es de porcelana fina, la de Saber tiene un dibujo de olas y la de Rider es una taza grande de cerámica Bizen.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "5720",
+      "original": "[chgfg time=300 storage=ライダー私服03a(中) textoff=0]It goes without saying that Fuji-nee's has a bold tiger stripe pattern.",
+      "traduccion": "[chgfg time=300 storage=ライダー私服03a(中) textoff=0]Sobra decir que la de Fuji-nee lleva unas vistosas rayas de tigre."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "5721",
+      "original": "\"Okay...\"[lr]",
+      "traduccion": "\"Bien...\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "5722",
+      "original": "I'll spend the afternoon reading for leisure.[lr]",
+      "traduccion": "Pasaré la tarde leyendo por gusto.[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "5723",
+      "original": "...That said, it would be rude to just barge in, borrow a book, and leave.[lr]",
+      "traduccion": "...Dicho esto, sería descortés entrar sin avisar, pedir un libro prestado y marcharme.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "5724",
+      "original": "Rider's the biggest bookworm in the house, and she doesn't seem to mind when I do that. But I start innocently thinking of other ways to kill the time.",
+      "traduccion": "Rider es quien más lee en la casa y no parece molestarle que haga eso. Aun así, empiezo a pensar, sin segundas intenciones, en otras formas de matar el tiempo."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "5725",
+      "original": "\"...Something seems to be on your mind.\"[lr]",
+      "traduccion": "\"...Parece que algo te ronda la cabeza.\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "5726",
+      "original": "\"No, I'm actually pretty relaxed right now.\"[lr]",
+      "traduccion": "\"No, la verdad es que ahora estoy bastante tranquilo.\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "5727",
+      "original": "\"...You want to invite me to go somewhere?\"[lr]",
+      "traduccion": "\"...¿Quieres invitarme a algún sitio?\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "5728",
+      "original": "I'm not sure how to answer that.[lr]",
+      "traduccion": "No sé bien qué contestar.[lr]"
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "5729",
+      "original": "I'd be lying if I said I didn't want to go somewhere with her.",
+      "traduccion": "Mentiría si dijera que no me gustaría ir con ella a algún sitio."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "5730",
+      "original": "\"Mrgh. Don't tease me like that.\"[lr]",
+      "traduccion": "\"Mmm. No te burles así de mí.\"[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "5731",
+      "original": "\"I didn't mean to. [cacheimage storage=ライダー私服02a(中)][wvl canskip=false time=300][chgfg time=300 storage=ライダー私服02a(中) textoff=0]By the way, Shirou.\"[lr]",
+      "traduccion": "\"No era mi intención. [cacheimage storage=ライダー私服02a(中)][wvl canskip=false time=300][chgfg time=300 storage=ライダー私服02a(中) textoff=0]Por cierto, Shirou.\"[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "5732",
+      "original": "\"What?\"[lr]",
+      "traduccion": "\"¿Qué?\"[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "5733",
+      "original": "\"Do you know of the pool in Shinto?\"[lr]",
+      "traduccion": "\"¿Conoces la piscina de Shinto?\"[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "5734",
+      "original": "\"Ahh... Waku Waku Zabuun, right?\"",
+      "traduccion": "\"Ah... Waku Waku Zabuun, ¿verdad?\""
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "5735",
+      "original": "Waku Waku Zabuun markets itself as an all-weather, all-inclusive indoor water park and resort. The way it's marked reminds me of okonomiyaki made with the most expensive flour and eggs, coated with gold leaf and wrapped in a fancy box with a ribbon. In short, it's a pool.[lr]",
+      "traduccion": "Waku Waku Zabuun se anuncia como un complejo turístico con parque acuático cubierto, abierto todo el año y con todo incluido. La forma en que lo venden me recuerda a un okonomiyaki hecho con la harina y los huevos más caros, cubierto de pan de oro y envuelto en una caja elegante con un lazo. En pocas palabras, es una piscina.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "5736",
+      "original": "[chgfg time=300 storage=ライダー私服01b(中) textoff=0]At some point, construction on it finished in Shinto. I wonder what all the buzz is about it.",
+      "traduccion": "[chgfg time=300 storage=ライダー私服01b(中) textoff=0]En algún momento terminaron de construirla en Shinto. No entiendo por qué tanto revuelo."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "5737",
+      "original": "\"It's been a while since it opened, right?\"[lr]",
+      "traduccion": "\"Hace tiempo que abrió, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "5738",
+      "original": "\"Yes. I was also surprised when I found it. It's convenient that it's open in all seasons, rain or shine.\"[lr]",
+      "traduccion": "\"Sí. Yo también me sorprendí al encontrarla. Es práctico que abra en todas las estaciones, llueva o haga sol.\"[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "5739",
+      "original": "I nod. It's certainly a high-handed concept.[lr]",
+      "traduccion": "Asiento. No deja de ser una idea bastante pretenciosa.[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "5740",
+      "original": "I'm a little surprised to hear Rider bring it up, though.",
+      "traduccion": "Aunque me sorprende un poco que Rider saque el tema."
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "5741",
+      "original": "\"Have you been, Rider?\"[lr]",
+      "traduccion": "\"¿Ya fuiste, Rider?\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "5742",
+      "original": "\"Yes, twice.\"[lr]",
+      "traduccion": "\"Sí, dos veces.\"[lr]"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "5743",
+      "original": "Oh, another surprise.[lr]",
+      "traduccion": "Ah, otra sorpresa.[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "5744",
+      "original": "[chgfg time=300 storage=ライダー私服01b(中) textoff=0]Which means the most adult person in the Emiya household, Rider, wore a swimsuit. Now that sounds like a sight worth seeing.",
+      "traduccion": "[chgfg time=300 storage=ライダー私服01b(中) textoff=0]Eso significa que Rider, la persona más adulta de la casa Emiya, se puso un traje de baño. Eso sí que valdría la pena verlo."
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "5745",
+      "original": "\"Huh... You have a swimsuit, Rider?\"[lr]",
+      "traduccion": "\"Vaya... ¿Tienes traje de baño, Rider?\"[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "5746",
+      "original": "\"Sakura and I picked it out together when we went shopping. [cacheimage storage=ライダー私服01d(中)][wvl canskip=false time=400][chgfg time=300 storage=ライダー私服01d(中) textoff=0]Are you interested in it, Shirou?\"[lr]",
+      "traduccion": "\"Sakura y yo lo elegimos juntas cuando fuimos de compras. [cacheimage storage=ライダー私服01d(中)][wvl canskip=false time=400][chgfg time=300 storage=ライダー私服01d(中) textoff=0]¿Te interesa, Shirou?\"[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "5747",
+      "original": "...H-her flirtatious glance leaves me unable to play it cool.[lr]",
+      "traduccion": "...C-con esa mirada coqueta no hay manera de que conserve la calma.[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "5748",
+      "original": "[chgfg time=200 storage=ライダー私服01c(中) textoff=0]Rider in a swimsuit would be like an oni and an iron club, or Saber with Excalibur. Utterly invincible.",
+      "traduccion": "[chgfg time=200 storage=ライダー私服01c(中) textoff=0]Rider en traje de baño sería como un oni con una maza de hierro o Saber con Excalibur. Invencible."
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "5749",
+      "original": "\"I am, but...[lr]",
+      "traduccion": "\"Sí, pero...[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "5750",
+      "original": "Was there a commotion at all when you went to Zabuun?\"[lr]",
+      "traduccion": "¿Se armó revuelo cuando fuiste a Zabuun?\"[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "5751",
+      "original": "[chgfg time=300 storage=ライダー私服01e(中) textoff=0]I know I'd make one.",
+      "traduccion": "[chgfg time=300 storage=ライダー私服01e(中) textoff=0]Sé que yo haría revuelo."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "5752",
+      "original": "\"Yes... Many men tried to talk to me.\"[lr]",
+      "traduccion": "\"Sí... Muchos hombres intentaron hablarme.\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "5753",
+      "original": "\"That's what I'd expect... You went to the pool alone, huh...\"",
+      "traduccion": "\"Era de esperar... Así que fuiste sola a la piscina, ¿eh...?\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "5754",
+      "original": "\"Well... I get nostalgic for swimming from time to time.\"[lr]",
+      "traduccion": "\"Bueno... De vez en cuando extraño nadar.\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "5755",
+      "original": "I nod.[lr]",
+      "traduccion": "Asiento.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "5756",
+      "original": "I imagine the deep blue Aegean Sea and the stark white temples of her homeland.",
+      "traduccion": "Me imagino el azul profundo del mar Egeo y el blanco resplandeciente de los templos de su tierra."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "5757",
+      "original": "\"It was still an interesting place. Perhaps a good spot to invite a woman,\"[lr]",
+      "traduccion": "\"Aun así, el sitio era interesante. Quizá sea un buen lugar al que invitar a una mujer\",[lr]"
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "5758",
+      "original": "[chgfg time=300 storage=ライダー私服03e(中) textoff=0]she suggests, smiling.[lr]",
+      "traduccion": "[chgfg time=300 storage=ライダー私服03e(中) textoff=0]sugiere con una sonrisa.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "5759",
+      "original": "A pool date with a girl. It's so clichéd it feels illegal.",
+      "traduccion": "Una cita en la piscina con una chica. Un cliché tan grande que parece ilegal."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "5760",
+      "original": "But...[lr]",
+      "traduccion": "Pero...[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "5761",
+      "original": "\"...\"[lr]",
+      "traduccion": "\"...\"[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "5762",
+      "original": "She's talking about it like it doesn't even concern her, yet she's curious. I decide to shoot for the moon.[lr]",
+      "traduccion": "Habla como si el asunto no fuera con ella y, aun así, se nota que le da curiosidad. Decido arriesgarme.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "5763",
+      "original": "\"Mm, do you want to go together, Rider?\"",
+      "traduccion": "\"Mmm, ¿quieres que vayamos juntos, Rider?\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "5764",
+      "original": "\"Together?[lr]",
+      "traduccion": "\"¿Juntos?[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "5765",
+      "original": "Well...[cacheimage storage=ライダー私服03c(中)][wvl canskip=false time=300][chgfg storage=ライダー私服03c(中) time=200 textoff=0] No, we'd better not. I feel that it would be a disservice to many other people.\"",
+      "traduccion": "Bueno...[cacheimage storage=ライダー私服03c(中)][wvl canskip=false time=300][chgfg storage=ライダー私服03c(中) time=200 textoff=0] No, mejor no. Siento que le haríamos un flaco favor a mucha gente.\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "5766",
+      "original": "[chgfg time=300 storage=ライダー私服03a(中) textoff=0]...I knew it was a long shot, and in the end I didn't get the answer I wanted. Figures.",
+      "traduccion": "[chgfg time=300 storage=ライダー私服03a(中) textoff=0]...Ya sabía que era difícil, y al final no obtuve la respuesta que quería. Era de esperar."
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "5767",
+      "original": "\"So you're okay if Sakura comes along?\"[lr]",
+      "traduccion": "\"¿Y si viene Sakura, sí te parece bien?\"[lr]"
+    }
+  ]
+}

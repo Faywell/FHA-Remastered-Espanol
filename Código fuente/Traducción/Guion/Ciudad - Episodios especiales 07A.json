@@ -1,0 +1,525 @@
+{
+  "sha256_origen": "b0c433ece913530eb0dc7c60dbb9ce96cb63d57c1711843b3a11b3e54301f6d6",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/6p8vogp2hpbq8qhs1p122jq51e.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "39397",
+      "original": "I'll go to the pool with Saber.[lr]",
+      "traduccion": "Voy a ir a la piscina con Saber.[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "39398",
+      "original": "Saber was looking forward to it, so I need to fulfill the promise as soon as I can.",
+      "traduccion": "Estaba deseando ir, así que tengo que cumplir la promesa cuanto antes."
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "39400",
+      "original": "I stand in front of Saber's room.[lr]",
+      "traduccion": "Me paro frente al cuarto de Saber.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "39401",
+      "original": "...Hmmm.[lr]",
+      "traduccion": "...Mmm.[lr]"
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "39402",
+      "original": "W-when I think about it like this, isn't going to the pool with Saber a crazy idea?",
+      "traduccion": "P-pensándolo así, ¿no es una locura ir a la piscina con Saber?"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "39403",
+      "original": "\"[shock vmax=10 time=600 count=-3]Hrrk... It's okay, it's easy, calm down...\"[lr]",
+      "traduccion": "\"[shock vmax=10 time=600 count=-3]Uf... Está bien, es fácil. Cálmate...\".[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "39404",
+      "original": "I take a deep breath and cool down the heat in my cheeks.[lr]",
+      "traduccion": "Respiro hondo para que se me enfríen las mejillas.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "39405",
+      "original": "I'll act natural and make it concise.[lr]",
+      "traduccion": "Hablaré con naturalidad e iré al grano.[lr]"
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "39406",
+      "original": "Saber would be troubled if the one inviting her is flustered too.[lr]",
+      "traduccion": "A Saber le incomodaría que hasta quien la invita esté nervioso.[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "39407",
+      "original": "\"All right... Hey Saber, can we talk for a bit?\"",
+      "traduccion": "\"Bien... Oye, Saber, ¿podemos hablar un momento?\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "39408",
+      "original": "\"Y-[cacheimage storage=セイバー私服01e(中),i衛宮邸_セイバー部屋][wvl canskip=0 time=500][rep textoff=0 fliplr=0 storages=セイバー私服01e(中) time=100 flipud=0 poss=c bg=i衛宮邸_セイバー部屋 indexes=1000]yes.[lr]",
+      "traduccion": "\"S-[cacheimage storage=セイバー私服01e(中),i衛宮邸_セイバー部屋][wvl canskip=0 time=500][rep textoff=0 fliplr=0 storages=セイバー私服01e(中) time=100 flipud=0 poss=c bg=i衛宮邸_セイバー部屋 indexes=1000]sí.[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "39409",
+      "original": "I-I have been waiting on that matter, so I shall gladly accept, Shirou.\"",
+      "traduccion": "Y-yo estaba esperando que mencionaras el tema, así que acepto con gusto, Shirou\"."
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "39410",
+      "original": "And...[lr]",
+      "traduccion": "Y...[lr]"
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "39411",
+      "original": "After ten minutes of flailing around like an idiot...[lr]",
+      "traduccion": "Después de diez minutos de hacer el ridículo...[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "39412",
+      "original": "Saber responded right away to the invitation that I was finally able to bring up.",
+      "traduccion": "Saber respondió enseguida a la invitación que al fin conseguí hacerle."
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "39413",
+      "original": "\"I-I see. Sorry for making you wait.[lr]",
+      "traduccion": "\"Y-ya veo. Perdón por hacerte esperar.[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "39414",
+      "original": "I'll be waiting in the living room then, so come when you're ready.\"[lr]",
+      "traduccion": "Entonces te espero en la sala. Ven cuando estés lista\".[lr]"
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "39415",
+      "original": "\"N-[cacheimage storage=セイバー私服05d(中),i衛宮邸_セイバー部屋][wvl canskip=0 time=500][rep force=1 textoff=0 fliplr=0 storages=セイバー私服05d(中) time=100 flipud=0 poss=c bg=i衛宮邸_セイバー部屋 indexes=1000 cleardash=1]no, I have been ready for a while now, so I am ready...\"[lr]",
+      "traduccion": "\"N-[cacheimage storage=セイバー私服05d(中),i衛宮邸_セイバー部屋][wvl canskip=0 time=500][rep force=1 textoff=0 fliplr=0 storages=セイバー私服05d(中) time=100 flipud=0 poss=c bg=i衛宮邸_セイバー部屋 indexes=1000 cleardash=1]no, ya me preparé hace rato, así que estoy lista...\".[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "39416",
+      "original": "...Saber freezes for some reason there.[lr]",
+      "traduccion": "...Por algún motivo, Saber se queda quieta en ese punto.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "39417",
+      "original": "It seems like she remembered something important.",
+      "traduccion": "Parece que recordó algo importante."
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "39418",
+      "original": "\"Saber?\"[lr]",
+      "traduccion": "\"¿Saber?\"[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "39419",
+      "original": "\"No, I would like some time after all.[lr]",
+      "traduccion": "\"No. Después de todo, quisiera un poco de tiempo.[lr]"
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "39420",
+      "original": "P-please wait in the living room.\"[lr]",
+      "traduccion": "P-por favor, espera en la sala\".[lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "39421",
+      "original": "\"O-okay. I'll be waiting in the living room then.\"[lr]",
+      "traduccion": "\"E-está bien. Entonces te espero en la sala\".[lr]"
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "39422",
+      "original": "I get pushed by some odd willpower and go out into the hallway.[lr]",
+      "traduccion": "Una extraña determinación me empuja hacia el pasillo.[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "39423",
+      "original": "...I wonder what Saber remembered.",
+      "traduccion": "...¿De qué se habrá acordado Saber?"
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "39424",
+      "original": "\"Are you going to the pool with Saber? Good, you're finally taking action.\"[lr]",
+      "traduccion": "\"¿Vas a la piscina con Saber? Bien, por fin estás tomando la iniciativa\".[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "39426",
+      "original": "\"Oh, no Rider, don't go and get Sakura. Can you turn a blind eye for today?\"",
+      "traduccion": "\"Ah, no, Rider, no vayas a buscar a Sakura. ¿Puedes hacer la vista gorda por hoy?\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "39427",
+      "original": "\"...[wait canskip=0 time=600][say storage=ctyex07_rad_0010 name=ライダー][chgfg textoff=0 time=300 storage=ライダー私服04d(中)]Understood.[lr]",
+      "traduccion": "\"...[wait canskip=0 time=600][say storage=ctyex07_rad_0010 name=ライダー][chgfg textoff=0 time=300 storage=ライダー私服04d(中)]Entendido.[lr]"
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "39428",
+      "original": "You are right; it is a special occasion. I would think that you can get closer to each other if you go individually instead of having you go as a three.\"",
+      "traduccion": "Tienes razón. Es una ocasión especial. Creo que podrán acercarse más si van solos, en vez de salir los tres\"."
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "39429",
+      "original": "...Just like this, there are two devils in the living room that don't have anything to do.[lr]",
+      "traduccion": "...Así, sin más, hay dos diablas en la sala que no tienen nada que hacer.[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "39430",
+      "original": "I half-listen to the conversation of the two who won't seem to get out of the living room no matter what, and prepare our lunches for twenty minutes.[lr]",
+      "traduccion": "Escucho a medias la conversación de esas dos, que no piensan salir de la sala por nada del mundo, y me paso veinte minutos preparando nuestros almuerzos.[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "39431",
+      "original": "\"Thank you for waiting, Shirou.\"[lr]",
+      "traduccion": "\"Gracias por esperar, Shirou\".[lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "39432",
+      "original": "The sliding door opens, and Saber appears.",
+      "traduccion": "Se abre la puerta corrediza y aparece Saber."
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "39434",
+      "original": "My mind goes blank with my face still raised.[lr]",
+      "traduccion": "Me quedo en blanco, con la vista todavía levantada.[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "39435",
+      "original": "In response to her different appearance...[lr]",
+      "traduccion": "Al verla tan distinta...[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "39436",
+      "original": "\"Ahhh! Yaaa! Hooo![lr]",
+      "traduccion": "\"¡Aaah! ¡Yaaa! ¡Uuuh![lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "39437",
+      "original": "C-c-could those clothes be...!?\"[lr]",
+      "traduccion": "¿¡E-e-esa ropa será...!?\"[lr]"
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "39438",
+      "original": "Fuji-nee pretty much speaks on my behalf.",
+      "traduccion": "Fuji-nee prácticamente habla por mí."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "39439",
+      "original": "\"Yes, this is what you bought for me.[lr]",
+      "traduccion": "\"Sí, es la que me compraste.[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "39440",
+      "original": "I figured that I might as well use this opportunity to spend today in this.\"",
+      "traduccion": "Pensé que podía aprovechar la ocasión para ponérmela hoy\"."
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "39441",
+      "original": "Saber smiles.[lr]",
+      "traduccion": "Saber sonríe.[lr]"
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "39442",
+      "original": "Fuji-nee jumps around in joy.[lr]",
+      "traduccion": "Fuji-nee salta de alegría.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "39443",
+      "original": "Rider is staring like she's jealous and somewhat sulking.[lr]",
+      "traduccion": "Rider observa con cierta envidia y un poco de fastidio.[lr]"
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "39445",
+      "original": "...Dammit, I missed my chance to get emotional over it.",
+      "traduccion": "...Rayos, perdí la oportunidad de emocionarme."
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "39446",
+      "original": "\"H-how do I look, Shirou? It does not seem as if there will be any battles today, so I am thinking of going like this.\"[lr]",
+      "traduccion": "\"¿C-cómo me veo, Shirou? No parece que hoy vaya a haber batallas, así que pensaba ir vestida así\".[lr]"
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "39447",
+      "original": "\"I-I think it's fine. I-i-i-it looks really good on you too.\"[lr]",
+      "traduccion": "\"C-creo que está bien. T-t-t-te queda muy bien, además\".[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "39448",
+      "original": "\"I am glad. I also think that they are very nice clothes.\"",
+      "traduccion": "\"Me alegra. A mí también me parece ropa muy bonita\"."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "39449",
+      "original": "\"Oof...\"[lr]",
+      "traduccion": "\"Uf...\".[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "39450",
+      "original": "I can't help but turn red from Saber's smile.[lr]",
+      "traduccion": "No puedo evitar sonrojarme al ver sonreír a Saber.[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "39451",
+      "original": "...This is going to be a long journey.[lr]",
+      "traduccion": "...Esto va a ser un viaje largo.[lr]"
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "39452",
+      "original": "If I'm turning red just from Saber's outfit, then I might die at the pool...",
+      "traduccion": "Si ya me pongo rojo con solo ver cómo va vestida Saber, quizá me muera en la piscina..."
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "39453",
+      "original": "\"We're heading out. Look after the house for me.\"[lr]",
+      "traduccion": "\"Ya nos vamos. Cuídenme la casa\".[lr]"
+    },
+    {
+      "linea": 60,
+      "columna": "text",
+      "id": "39454",
+      "original": "\"I got you. Leave it to me.[lr]",
+      "traduccion": "\"Entendido. Déjamelo a mí.[lr]"
+    },
+    {
+      "linea": 61,
+      "columna": "text",
+      "id": "39455",
+      "original": "Saber is in her long-awaited uniform too, so you can take it easy today.[lr]",
+      "traduccion": "Saber lleva el uniforme que tanto esperabas, así que puedes relajarte hoy.[lr]"
+    },
+    {
+      "linea": 62,
+      "columna": "text",
+      "id": "39456",
+      "original": "I can even make dinner in your place today and wait for your return!\"",
+      "traduccion": "¡Hasta puedo preparar la cena en tu lugar y esperarlos!\""
+    },
+    {
+      "linea": 63,
+      "columna": "text",
+      "id": "39457",
+      "original": "Fuji-nee smiles in glee, full of enthusiasm.[lr]",
+      "traduccion": "Fuji-nee sonríe con entusiasmo, encantada.[lr]"
+    },
+    {
+      "linea": 64,
+      "columna": "text",
+      "id": "39458",
+      "original": "That consideration makes me really happy.[lr]",
+      "traduccion": "Me alegra mucho que sea tan considerada.[lr]"
+    },
+    {
+      "linea": 65,
+      "columna": "text",
+      "id": "39459",
+      "original": "\"Okay, I'm counting on you, Rider. Make sure you don't let Fuji-nee in the kitchen no matter what.\"[lr]",
+      "traduccion": "\"Bien, cuento contigo, Rider. Asegúrate de que Fuji-nee no entre a la cocina pase lo que pase\".[lr]"
+    },
+    {
+      "linea": 66,
+      "columna": "text",
+      "id": "39460",
+      "original": "\"I know, Shirou.\"[lr]",
+      "traduccion": "\"Lo sé, Shirou\".[lr]"
+    },
+    {
+      "linea": 67,
+      "columna": "text",
+      "id": "39461",
+      "original": "\"Guh!? Hey Shirou, what does that mean!?\"",
+      "traduccion": "\"¡¿Guh?! Oye, Shirou, ¿¡qué significa eso!?\""
+    },
+    {
+      "linea": 68,
+      "columna": "text",
+      "id": "39462",
+      "original": "\"Thanks for waiting, Saber.\"[lr]",
+      "traduccion": "\"Gracias por esperar, Saber\".[lr]"
+    },
+    {
+      "linea": 69,
+      "columna": "text",
+      "id": "39463",
+      "original": "\"Shirou, that is going too far. It is understandable for Taiga to feel hurt.\"[lr]",
+      "traduccion": "\"Shirou, eso es pasarse. Es comprensible que Taiga se sienta herida\".[lr]"
+    },
+    {
+      "linea": 70,
+      "columna": "text",
+      "id": "39464",
+      "original": "\"Oof... W-well, I need to say it or else it'll be a catastrophe. That was for Fuji-nee's sake too[line len=2]\"",
+      "traduccion": "\"Uf... B-bueno, tengo que decirlo o será una catástrofe. También lo hice por el bien de Fuji-nee[line len=2]\""
+    },
+    {
+      "linea": 71,
+      "columna": "text",
+      "id": "39465",
+      "original": "\"What do you mean exactly by catastrophe?\"[lr]",
+      "traduccion": "\"¿A qué te refieres exactamente con catástrofe?\"[lr]"
+    },
+    {
+      "linea": 72,
+      "columna": "text",
+      "id": "39466",
+      "original": "\"...You've experienced it before, Saber. It would be bringing in a new tragedy following the okonomiyaki bowl.\"[lr]",
+      "traduccion": "\"...Ya lo viviste, Saber. Sería otra tragedia después de la del tazón de okonomiyaki\".[lr]"
+    },
+    {
+      "linea": 73,
+      "columna": "text",
+      "id": "39467",
+      "original": "Then when we come back, there'll be Sakura and the others lying on the floor like dead bodies.[lr]",
+      "traduccion": "Cuando volviéramos, encontraríamos a Sakura y las demás tendidas en el suelo como cadáveres.[lr]"
+    },
+    {
+      "linea": 74,
+      "columna": "text",
+      "id": "39468",
+      "original": "\"...That was thoughtless of me. A tragedy like that cannot be allowed to occur again.\"[lr]",
+      "traduccion": "\"...No lo había pensado. No podemos permitir que vuelva a ocurrir semejante tragedia\".[lr]"
+    },
+    {
+      "linea": 75,
+      "columna": "text",
+      "id": "39469",
+      "original": "Yeah, that's right. Lord have mercy on me.",
+      "traduccion": "Sí, eso mismo. Que Dios se apiade de mí."
+    },
+    {
+      "linea": 76,
+      "columna": "text",
+      "id": "39470",
+      "original": "\"By the way, it's your first time going to the pool, right?\"[lr]",
+      "traduccion": "\"Por cierto, es la primera vez que vas a una piscina, ¿verdad?\"[lr]"
+    },
+    {
+      "linea": 77,
+      "columna": "text",
+      "id": "39471",
+      "original": "\"Yes. What kind of place is the pool?\"[lr]",
+      "traduccion": "\"Sí. ¿Qué clase de lugar es una piscina?\"[lr]"
+    },
+    {
+      "linea": 78,
+      "columna": "text",
+      "id": "39472",
+      "original": "\"Huh? Saber, did you agree to go to the pool without knowing what it is?\"[lr]",
+      "traduccion": "\"¿Eh? Saber, ¿aceptaste ir a la piscina sin saber qué es?\"[lr]"
+    },
+    {
+      "linea": 79,
+      "columna": "text",
+      "id": "39473",
+      "original": "\"It is a place that you invited me to, so it is not the kind of place that I should hold malice towards.\"",
+      "traduccion": "\"Como tú me invitaste, no es una clase de lugar del que deba desconfiar\"."
+    },
+    {
+      "linea": 80,
+      "columna": "text",
+      "id": "39474",
+      "original": "My pulse climbs at her trusting gaze.[lr]",
+      "traduccion": "Se me acelera el pulso ante su mirada confiada.[lr]"
+    }
+  ]
+}

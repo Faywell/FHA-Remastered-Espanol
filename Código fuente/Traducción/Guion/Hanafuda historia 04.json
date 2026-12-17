@@ -1,0 +1,350 @@
+{
+  "sha256_origen": "84dfe4e6c135508e7afe0b37f16c9cc10251caded16a5ecb2631248678f9f4c2",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/1b4lrdptvdphep1mfc39g5269n.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "43676",
+      "original": "\"I give you the strongest duo in both name and reality: [wvs][hfchance layer=0][say storage=HSTR4_RIN_0020 _name=凛]Rin Tohsaka and her Servant, Archer!\"",
+      "traduccion": "\"Les presento al dúo más fuerte, tanto de nombre como en la práctica: [wvs][hfchance layer=0][say storage=HSTR4_RIN_0020 _name=凛]¡Rin Tohsaka y su Servant, Archer!\""
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "43677",
+      "original": "\"The real game starts now, you two![lr]",
+      "traduccion": "\"¡Ahora empieza el verdadero juego, ustedes dos![lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "43678",
+      "original": "[se storage=se060.wav]Say your prayers!\"",
+      "traduccion": "[se storage=se060.wav]¡Recen sus oraciones!\""
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "43679",
+      "original": "\"...Um, [l][hfwww layer=0][say storage=HSTR4_RIN_0080 _name=凛]what are you doing, Archer?[lr]",
+      "traduccion": "\"...Eh, [l][hfwww layer=0][say storage=HSTR4_RIN_0080 _name=凛]¿qué estás haciendo, Archer?[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "43680",
+      "original": "Come on, do the pose like we practiced.\"",
+      "traduccion": "Vamos, haz la pose como la ensayamos.\""
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "43681",
+      "original": "\"R-right... Venus in the sky, purgatory on Earth.[lr]",
+      "traduccion": "\"C-cierto... Venus en el cielo, el purgatorio en la Tierra.[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "43682",
+      "original": "We are the crimson tempest who gallantly redefine the impossible.\"",
+      "traduccion": "Somos la tempestad carmesí que redefine con gallardía lo imposible.\""
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "43683",
+      "original": "\"...Uhh, they call us the Guardians of Fuyuki...[wait canskip=0 time=300][l][hffacechg chara=アーチャー face=哀 layer=0 time=200][say storage=HSTR4_ARC_0040 _name=アーチャー] Yeah.\"",
+      "traduccion": "\"...Eeeh, nos llaman los Guardianes de Fuyuki...[wait canskip=0 time=300][l][hffacechg chara=アーチャー face=哀 layer=0 time=200][say storage=HSTR4_ARC_0040 _name=アーチャー] Sí.\""
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "43684",
+      "original": "\"(He's so not into it!)\"",
+      "traduccion": "\"(¡No le pone nada de ganas!)\""
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "43685",
+      "original": "\"C'mon, where's the [font italic=true]fire[font italic=false]!?[lr]",
+      "traduccion": "\"Vamos, ¡¿dónde están las [font italic=true]ganas[font italic=false]?![lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "43686",
+      "original": "You need to like, thrust your right hand toward the heavens, as if impaling our foes on a pillar of light!\"",
+      "traduccion": "¡Tienes que lanzar la mano derecha hacia el cielo, como si ensartaras a nuestros enemigos en un pilar de luz!\""
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "43687",
+      "original": "\"And since we've got the high ground, you've gotta maximize the effect of having them look up at us[hfchance layer=0]![l][say storage=HSTR4_RIN_0140 _name=凛] Try to peer down your nose at them a little. It's best if your chin dips into your neck!\"",
+      "traduccion": "\"Y como estamos en alto, ¡tienes que aprovechar al máximo que tengan que alzar la vista para vernos[hfchance layer=0]![l][say storage=HSTR4_RIN_0140 _name=凛] Trata de mirarlas por encima del hombro. ¡Mejor si bajas la barbilla hasta el cuello!\""
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "43688",
+      "original": "\"...Sorry, Master. I'm already doing the best I can to stay in character.\"",
+      "traduccion": "\"...Lo siento, Master. Ya hago todo lo que puedo para no salirme del papel.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "43689",
+      "original": "\"Hm. [l][hfwww layer=0][say storage=HSTR4_RIN_0170 _name=凛]Look, just copy Goldy and act all high and mighty. That's close enough.\"",
+      "traduccion": "\"Mmm. [l][hfwww layer=0][say storage=HSTR4_RIN_0170 _name=凛]Mira, copia al Doradito y ponte todo arrogante. Eso basta.\""
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "43690",
+      "original": "\"Okay, let's try a [l][hfchance layer=0][say storage=HSTR4_RIN_0200 _name=凛]take two...\"[nolr][p]",
+      "traduccion": "\"Bien, probemos una [l][hfchance layer=0][say storage=HSTR4_RIN_0200 _name=凛]segunda toma...\"[nolr][p]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "43691",
+      "original": "\"We are the crimson flash cleaving through the dark night![lr]",
+      "traduccion": "\"¡Somos el destello carmesí que parte la noche oscura![lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "43692",
+      "original": "The rumored protectors of chaotic Fuyuki, champions of money who collect the mental tax!\"[wm canskip=0][wm canskip=0]",
+      "traduccion": "¡Los célebres protectores de la caótica Fuyuki, campeones del dinero que cobran el impuesto mental!\"[wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "43693",
+      "original": "\"They call us the wandering misers, [wm canskip=0][wm canskip=0][movefg textoff=0 opacity=255 left=398 top=27 time=400 accel=3 layer=4][se storage=se084.wav][movefg textoff=0 opacity=255 left=-198 top=33 time=400 accel=3 layer=2][se storage=se085.wav][wvs][say storage=HSTR4_RIN_0250 _name=凛]ArcheRin Mix [wm canskip=0][wm canskip=0][wait canskip=0 time=200][move textoff=0 spread=1 mx=541 magnify=1 time=300 my=605 path=(522,548,255,2) layer=5 accel=-2][move textoff=0 spread=1 mx=541 magnify=1 time=300 my=605 path=(522,548,0,2) layer=4 accel=-2][movefg textoff=0 opacity=0 left=-198 top=33 time=300 accel=3 layer=2][movefg textoff=0 opacity=255 left=-198 top=33 time=300 accel=0 layer=3][se storage=se086.wav][wvs][say storage=HSTR4_RIN_0260 _name=凛]Remi[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wait canskip=0 time=200][move textoff=0 spread=1 mx=185 magnify=1 time=600 my=320 path=(340,506,255,2) layer=3 accel=3][move textoff=0 spread=1 mx=517 magnify=1.42 time=150 my=563 path=(523,508,255,1.35)(600,339,255,0.71)(604,490,255,0.78)(635,335,255,0.71) layer=5 accel=2 spline=1][se storage=se087.wav][se storage=se088.wav][wvs][say storage=HSTR4_RIN_0270 _name=凛] the Revelation...!!!\"[wm canskip=0][wm canskip=0][se storage=se371.wav][wait canskip=0 time=200][movefg textoff=0 opacity=20 left=390 top=47 time=20 accel=0 layer=5][movefg textoff=0 opacity=20 left=-423 top=-34 time=20 accel=0 layer=3][se storage=se238.wav][se storage=se430.wav][se storage=se276.wav][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=255 left=334 top=-50 time=3300 accel=0 layer=5][movefg textoff=0 opacity=255 left=-440 top=50 time=3300 accel=0 layer=3][dash textoff=0 hidefg=0 mx=0 opacity=100 layer=base irot=-0.0 cx=400 imag=3.15 time=500 cy=300 mag=1 my=0 storage=08魔術・攻撃b rot=-0.0 accel=-2][wdash canskip=0][dash textoff=0 hidefg=0 mx=0 opacity=100 layer=base irot=-0.0 cx=400 imag=3.15 time=500 cy=300 mag=1 my=0 storage=07衝撃 rot=-0.0 accel=-2][wdash canskip=0][dash textoff=0 hidefg=0 mx=0 opacity=255 layer=base irot=-0.0 cx=400 imag=4 time=2800 cy=300 mag=1.8 my=0 storage=08魔術・攻撃b rot=5 accel=-4][wdash canskip=0][wm canskip=0][wm canskip=0]",
+      "traduccion": "\"¡Nos llaman los avaros errantes, [wm canskip=0][wm canskip=0][movefg textoff=0 opacity=255 left=398 top=27 time=400 accel=3 layer=4][se storage=se084.wav][movefg textoff=0 opacity=255 left=-198 top=33 time=400 accel=3 layer=2][se storage=se085.wav][wvs][say storage=HSTR4_RIN_0250 _name=凛]ArcheRin Mix [wm canskip=0][wm canskip=0][wait canskip=0 time=200][move textoff=0 spread=1 mx=541 magnify=1 time=300 my=605 path=(522,548,255,2) layer=5 accel=-2][move textoff=0 spread=1 mx=541 magnify=1 time=300 my=605 path=(522,548,0,2) layer=4 accel=-2][movefg textoff=0 opacity=0 left=-198 top=33 time=300 accel=3 layer=2][movefg textoff=0 opacity=255 left=-198 top=33 time=300 accel=0 layer=3][se storage=se086.wav][wvs][say storage=HSTR4_RIN_0260 _name=凛]Remi[wm canskip=0][wm canskip=0][wm canskip=0][wm canskip=0][wait canskip=0 time=200][move textoff=0 spread=1 mx=185 magnify=1 time=600 my=320 path=(340,506,255,2) layer=3 accel=3][move textoff=0 spread=1 mx=517 magnify=1.42 time=150 my=563 path=(523,508,255,1.35)(600,339,255,0.71)(604,490,255,0.78)(635,335,255,0.71) layer=5 accel=2 spline=1][se storage=se087.wav][se storage=se088.wav][wvs][say storage=HSTR4_RIN_0270 _name=凛] la Revelación...!!!\"[wm canskip=0][wm canskip=0][se storage=se371.wav][wait canskip=0 time=200][movefg textoff=0 opacity=20 left=390 top=47 time=20 accel=0 layer=5][movefg textoff=0 opacity=20 left=-423 top=-34 time=20 accel=0 layer=3][se storage=se238.wav][se storage=se430.wav][se storage=se276.wav][wm canskip=0][wm canskip=0][movefg textoff=0 opacity=255 left=334 top=-50 time=3300 accel=0 layer=5][movefg textoff=0 opacity=255 left=-440 top=50 time=3300 accel=0 layer=3][dash textoff=0 hidefg=0 mx=0 opacity=100 layer=base irot=-0.0 cx=400 imag=3.15 time=500 cy=300 mag=1 my=0 storage=08魔術・攻撃b rot=-0.0 accel=-2][wdash canskip=0][dash textoff=0 hidefg=0 mx=0 opacity=100 layer=base irot=-0.0 cx=400 imag=3.15 time=500 cy=300 mag=1 my=0 storage=07衝撃 rot=-0.0 accel=-2][wdash canskip=0][dash textoff=0 hidefg=0 mx=0 opacity=255 layer=base irot=-0.0 cx=400 imag=4 time=2800 cy=300 mag=1.8 my=0 storage=08魔術・攻撃b rot=5 accel=-4][wdash canskip=0][wm canskip=0][wm canskip=0]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "43695",
+      "original": "\"...Hey.[lr]",
+      "traduccion": "\"...Oigan.[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "43696",
+      "original": "Say something, you lot.\"",
+      "traduccion": "Digan algo.\""
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "43697",
+      "original": "\"...Huh? Uh, [l][hfchance layer=1][say storage=HSTR4_TIG_0020 _name=藤ねえ]crap, I forgot everything.\"",
+      "traduccion": "\"...¿Eh? Eh, [l][hfchance layer=1][say storage=HSTR4_TIG_0020 _name=藤ねえ]rayos, se me olvidó todo.\""
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "43698",
+      "original": "\"Um, look out, Illya. Tohsaka's being weird today. Actually, she's practically a whole different person...!\"",
+      "traduccion": "\"Eh, ten cuidado, Illya. Tohsaka está rara hoy. De hecho, parece otra persona... ¡Sí!\""
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "43699",
+      "original": "\"So she wasn't a straight shooter after all!\"",
+      "traduccion": "\"¡Conque al final no era tan recta!\""
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "43700",
+      "original": "\"I think you could both compete for that honor... Though yeah, Rin's unexpectedly hara-kiri.\"",
+      "traduccion": "\"Creo que las dos podrían disputarse ese honor... Aunque sí, Rin está sorprendentemente hara-kiri.\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "43701",
+      "original": "\"Is she here for payback too because she didn't get enough screen time in the main story?\"",
+      "traduccion": "\"¿También viene a desquitarse porque no salió lo suficiente en la historia principal?\""
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "43702",
+      "original": "\"Ahahaha. You mean [font italic=true]harikiri[font italic=false], Illya. It means 'excited.' But I gotta say, either one fits!\"",
+      "traduccion": "\"Ja, ja, ja. Querrás decir [font italic=true]harikiri[font italic=false], Illya. Significa que está «animada». ¡Aunque debo decir que las dos palabras le quedan bien!\""
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "43703",
+      "original": "\"Tohsaka, don't get ahead of yourself just because you've stepped down from being a heroine.\"",
+      "traduccion": "\"Tohsaka, no te creas tanto solo porque hayas dejado de ser heroína.\""
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "43704",
+      "original": "\"I never said I was doing that![lr]",
+      "traduccion": "\"¡Nunca dije que iba a hacer eso![lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "43705",
+      "original": "I'm just here to beat you up as a Master!\"",
+      "traduccion": "¡Solo vine a darles una paliza como Master!\""
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "43706",
+      "original": "\"I-it's not as if I intend to use the Holy Grail to cram a London subplot into the story!\"",
+      "traduccion": "\"¡N-no es que piense usar el Holy Grail para meter a la fuerza una trama secundaria en Londres!\""
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "43707",
+      "original": "\"Well, well. How selfless of you. As your former teacher, I'm touched.\"",
+      "traduccion": "\"Vaya, vaya. Qué desinteresada. Como tu antigua profesora, estoy conmovida.\""
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "43708",
+      "original": "\"Hardly. She might be the greediest person in all of Fuyuki. Wouldn't you say, Archer?\"",
+      "traduccion": "\"Sí, claro. Quizá sea la persona más codiciosa de todo Fuyuki. ¿No te parece, Archer?\""
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "43709",
+      "original": "\"Now now, impossible ambitions are harmless, you know.\"",
+      "traduccion": "\"Calma, calma. Las ambiciones imposibles son inofensivas, ¿sabes?\""
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "43710",
+      "original": "\"Besides, even if she was somehow the last woman standing, she'd bungle it at the last minute somehow. Hardly a threat to Fuyuki's peace and quiet.\"",
+      "traduccion": "\"Además, aunque por algún milagro fuera la última en pie, acabaría metiendo la pata en el último momento. Difícilmente amenaza la tranquilidad de Fuyuki.\""
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "43711",
+      "original": "\"Aha, you sure know her well, Archer.\"",
+      "traduccion": "\"Ajá. Sí que la conoces bien, Archer.\""
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "43712",
+      "original": "\"Hey, stop fraternizing with the enemy!\"",
+      "traduccion": "\"¡Oye, deja de confraternizar con el enemigo!\""
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "43713",
+      "original": "[hffacechg chara=凛 face=楽 pos=upper time=200]\"Hmph! That's enough chitchat. I more or less know how strong you are.\"",
+      "traduccion": "[hffacechg chara=凛 face=楽 pos=upper time=200]\"¡Hum! Basta de charla. Ya tengo una idea de lo fuertes que son.\""
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "43714",
+      "original": "\"You've got an odd Servant, but I don't think she can outdo Archer in a match of Reality Marbles.\"",
+      "traduccion": "\"Tienes una Servant rara, pero no creo que pueda superar a Archer en un duelo de Reality Marbles.\""
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "43715",
+      "original": "\"Mrgh. Now that you mention it, I do feel a certain kinship.\"",
+      "traduccion": "\"Mmm. Ahora que lo mencionas, sí que siento cierta afinidad.\""
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "43716",
+      "original": "[hffacechg chara=藤ねえ face=まったく2 layer=1 time=200]\"Hmm. You know, I feel like I've seen you somewhere before. Have we met somewhere, Mister Tall, Dark, and Handsome?\"",
+      "traduccion": "[hffacechg chara=藤ねえ face=まったく2 layer=1 time=200]\"Mmm. ¿Sabes? Me da la impresión de haberte visto antes. ¿Nos conocemos de algún sitio, señor alto, moreno y apuesto?\""
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "43717",
+      "original": "\"Well, if you don't remember, then we must not be acquainted. Maybe I just have one of those faces. Don't worry about it and come at me.\"",
+      "traduccion": "\"Bueno, si no lo recuerdas, no debemos de conocernos. Tal vez solo tenga una cara común. No te preocupes por eso y ven a por mí.\""
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "43718",
+      "original": "\"...I've always had a feeling you were soft on Taiga.\"",
+      "traduccion": "\"...Siempre he tenido la impresión de que tienes debilidad por Taiga.\""
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "43719",
+      "original": "\"I know all about it, you know. [l][hfpop layer=1][say storage=HSTR4_BIR_0080 _name=ブルマイリヤ]After you escaped from Caster in Rin's route and asked if she was okay, was that really directed at Rin?\"",
+      "traduccion": "\"Lo sé todo, ¿sabes? [l][hfpop layer=1][say storage=HSTR4_BIR_0080 _name=ブルマイリヤ]Cuando escapaste de Caster en la ruta de Rin y preguntaste si estaba bien, ¿de verdad se lo preguntabas a Rin?\""
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "43720",
+      "original": "\"Oh, I don't know. I'll leave it to your imagination.\"",
+      "traduccion": "\"Ah, no sé. Lo dejo a tu imaginación.\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "43721",
+      "original": "\"I said, no fraternizing![lr]",
+      "traduccion": "\"¡Ya dije que nada de confraternizar![lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "43722",
+      "original": "Saber and Sakura are out of the fight, and Emiya's just laid out over there. You're the only one left, Illya.\"",
+      "traduccion": "Saber y Sakura están fuera de combate y Emiya está tirado por ahí. Solo quedas tú, Illya.\""
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "43723",
+      "original": "\"It's time to settle once and for all who's the strongest in the Emiya household!\"",
+      "traduccion": "\"¡Es hora de decidir de una vez por todas quién es la más fuerte de la casa Emiya!\""
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "43724",
+      "original": "\"You got it! [l][hffacechg chara=藤ねえ face=うーん layer=1 time=200][hfchance layer=1][say storage=HSTR4_TIG_0120 _name=藤ねえ]Wait, what about me!?[lr]",
+      "traduccion": "\"¡Entendido! [l][hffacechg chara=藤ねえ face=うーん layer=1 time=200][hfchance layer=1][say storage=HSTR4_TIG_0120 _name=藤ねえ]¡¿Un momento, y yo qué?![lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "43725",
+      "original": "[hfwww layer=1]How come I don't count as a rival heroine, Tohsaka!?\"[nolr][p]",
+      "traduccion": "[hfwww layer=1]¡¿Por qué yo no cuento como heroína rival, Tohsaka?!\"[nolr][p]"
+    }
+  ]
+}

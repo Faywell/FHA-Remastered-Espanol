@@ -1,0 +1,406 @@
+{
+  "sha256_origen": "003ca85edd54d8ec2e69fb597ced6f383da5ac7d51e99d5a58aa467f3c8356bd",
+  "contenedor": "obb/pack00m.bin",
+  "ruta_interna": "root/data/locale/us/epk/3uboilfq09jq35v4a2sljpi6j0.epk",
+  "entradas": [
+    {
+      "linea": 3,
+      "columna": "text",
+      "id": "16006",
+      "original": "\"Oh, it's Emiya.\"[lr]",
+      "traduccion": "\"Ah, es Emiya.\"[lr]"
+    },
+    {
+      "linea": 4,
+      "columna": "text",
+      "id": "16007",
+      "original": "\"Well, if it isn't Emiya.\"[lr]",
+      "traduccion": "\"Vaya, pero si es Emiya.\"[lr]"
+    },
+    {
+      "linea": 5,
+      "columna": "text",
+      "id": "16008",
+      "original": "\"Guh, Emiya...\"[lr]",
+      "traduccion": "\"Uf, Emiya...\"[lr]"
+    },
+    {
+      "linea": 6,
+      "columna": "text",
+      "id": "16009",
+      "original": "All three of them greet me in different ways.[lr]",
+      "traduccion": "Las tres me saludan de distinta manera.[lr]"
+    },
+    {
+      "linea": 7,
+      "columna": "text",
+      "id": "16010",
+      "original": "...I feel like the degree of affection is gradually going down.",
+      "traduccion": "...Me parece que cada saludo tiene menos cariño que el anterior."
+    },
+    {
+      "linea": 8,
+      "columna": "text",
+      "id": "16011",
+      "original": "\"H-Hey, Miss Saegusa, Miss Himuro, and Makidera.\"[lr]",
+      "traduccion": "\"H-hola, señorita Saegusa, señorita Himuro y Makidera.\"[lr]"
+    },
+    {
+      "linea": 9,
+      "columna": "text",
+      "id": "16012",
+      "original": "\"I-I'm the only one being called casually!?\"[lr]",
+      "traduccion": "\"¡¿S-soy la única a la que tuteas así, sin más?!\"[lr]"
+    },
+    {
+      "linea": 10,
+      "columna": "text",
+      "id": "16013",
+      "original": "It definitely wasn't intentional.[lr]",
+      "traduccion": "Desde luego, no fue a propósito.[lr]"
+    },
+    {
+      "linea": 11,
+      "columna": "text",
+      "id": "16014",
+      "original": "It's just that \"Miss Makidera\" sounded too unnatural to come out of my mouth.",
+      "traduccion": "Es que \"señorita Makidera\" me sonaba tan raro que no me salió decirlo."
+    },
+    {
+      "linea": 12,
+      "columna": "text",
+      "id": "16015",
+      "original": "\"Hmm. Should I call you Maki then?\"[lr]",
+      "traduccion": "\"Mmm. ¿Entonces te digo Maki?\"[lr]"
+    },
+    {
+      "linea": 13,
+      "columna": "text",
+      "id": "16016",
+      "original": "\"Guh, g-[cacheimage storage=蒔寺私服04b(中)][wvl][chgfg time=300 storage=蒔寺私服04b(中) textoff=0]gross! Yukicchi is the only one who can call me that!\"[lr]",
+      "traduccion": "\"¡Guh, qué[cacheimage storage=蒔寺私服04b(中)][wvl][chgfg time=300 storage=蒔寺私服04b(中) textoff=0]asco! ¡Solo Yukicchi puede llamarme así!\"[lr]"
+    },
+    {
+      "linea": 14,
+      "columna": "text",
+      "id": "16017",
+      "original": "\"Really? I think it's cute.\"[lr]",
+      "traduccion": "\"¿De verdad? A mí me parece lindo.\"[lr]"
+    },
+    {
+      "linea": 15,
+      "columna": "text",
+      "id": "16018",
+      "original": "\"Unfortunately, it doesn't suit you to say that. You should endure being called casually, Makidera.\"",
+      "traduccion": "\"Por desgracia, no te queda bien decir eso. Tendrás que conformarte con que te llame Makidera.\""
+    },
+    {
+      "linea": 16,
+      "columna": "text",
+      "id": "16019",
+      "original": "The decision is made by Himuro, the adult, or more like a magistrate.",
+      "traduccion": "Himuro, que es la adulta del grupo, o más bien la juez, dicta sentencia."
+    },
+    {
+      "linea": 17,
+      "columna": "text",
+      "id": "16020",
+      "original": "\"Dammit, I only see enemies around me for some reason. Is this my fate as a capable woman?[lr]",
+      "traduccion": "\"Rayos. Por alguna razón, estoy rodeada de enemigos. ¿Será este mi destino por ser una mujer tan capaz?[lr]"
+    },
+    {
+      "linea": 18,
+      "columna": "text",
+      "id": "16021",
+      "original": "But Emiya, what are you doing here?[lr]",
+      "traduccion": "Pero Emiya, ¿qué haces aquí?[lr]"
+    },
+    {
+      "linea": 19,
+      "columna": "text",
+      "id": "16022",
+      "original": "[chgfg time=300 storage=蒔寺私服01e(中),氷室私服02a(中),由紀香私服02c(中) textoff=0]That is...[lr]",
+      "traduccion": "[chgfg time=300 storage=蒔寺私服01e(中),氷室私服02a(中),由紀香私服02c(中) textoff=0]Eso es...[lr]"
+    },
+    {
+      "linea": 20,
+      "columna": "text",
+      "id": "16023",
+      "original": "\"W-[wvl][shock vmax=20 time=400 count=-4]Why am I here!?\"",
+      "traduccion": "\"¡¿Q-[wvl][shock vmax=20 time=400 count=-4]qué hago aquí?!\""
+    },
+    {
+      "linea": 21,
+      "columna": "text",
+      "id": "16024",
+      "original": "\"That is also our line.\"[lr]",
+      "traduccion": "\"Eso mismo podríamos preguntarte nosotras.\"[lr]"
+    },
+    {
+      "linea": 22,
+      "columna": "text",
+      "id": "16025",
+      "original": "\"Could it be that you also like this kind of thing, Emiya?\"[lr]",
+      "traduccion": "\"¿Será que a ti también te gustan estas cosas, Emiya?\"[lr]"
+    },
+    {
+      "linea": 23,
+      "columna": "text",
+      "id": "16026",
+      "original": "Saegusa points to a fluffy stuffed toy.[lr]",
+      "traduccion": "Saegusa señala un peluche esponjoso.[lr]"
+    },
+    {
+      "linea": 24,
+      "columna": "text",
+      "id": "16027",
+      "original": "I've never even thought of whether I like or hate stuffed toys.[lr]",
+      "traduccion": "Nunca me he puesto a pensar si me gustan los peluches o si los odio.[lr]"
+    },
+    {
+      "linea": 25,
+      "columna": "text",
+      "id": "16028",
+      "original": "As I look around my surroundings, Makidera is talking like she's clearly dissatisfied with my existence itself.",
+      "traduccion": "Mientras miro alrededor, Makidera habla como si le molestara mi mera existencia."
+    },
+    {
+      "linea": 26,
+      "columna": "text",
+      "id": "16029",
+      "original": "\"Could it be that you're secretly choosing a present for Tohsaka by yourself!?\"[cacheimage storage=氷室私服02d(中)][wvs][chgfg time=300 storage=氷室私服02d(中) textoff=0][lr]",
+      "traduccion": "\"¡¿Será que estás escogiendo a escondidas un regalo para Tohsaka?!\"[cacheimage storage=氷室私服02d(中)][wvs][chgfg time=300 storage=氷室私服02d(中) textoff=0][lr]"
+    },
+    {
+      "linea": 27,
+      "columna": "text",
+      "id": "16030",
+      "original": "\"Oh, Tohsaka likes this sort of thing? [cacheimage storage=由紀香私服01f(中)][wvl][chgfg time=300 storage=由紀香私服01f(中) textoff=0]Ahh...\"",
+      "traduccion": "\"Ah, ¿a Tohsaka le gustan estas cosas? [cacheimage storage=由紀香私服01f(中)][wvl][chgfg time=300 storage=由紀香私服01f(中) textoff=0]Aaah...\""
+    },
+    {
+      "linea": 28,
+      "columna": "text",
+      "id": "16031",
+      "original": "\"No, Emiya is making a face like we're off the mark.\"[lr]",
+      "traduccion": "\"No, por la cara de Emiya diría que no hemos acertado.\"[lr]"
+    },
+    {
+      "linea": 29,
+      "columna": "text",
+      "id": "16032",
+      "original": "[chgfg time=300 storage=蒔寺私服01c(中),由紀香私服02c(中) textoff=0]Exactly. More than stuffed toys, jewels are more directly linked with Tohsaka's hobbies and profits.",
+      "traduccion": "[chgfg time=300 storage=蒔寺私服01c(中),由紀香私服02c(中) textoff=0]Exacto. A Tohsaka le interesan las joyas mucho más que los peluches, tanto por afición como por provecho."
+    },
+    {
+      "linea": 30,
+      "columna": "text",
+      "id": "16033",
+      "original": "\"No, it's not Tohsaka, but there's someone that I know that likes this kind of thing.\"[lr]",
+      "traduccion": "\"No, no es Tohsaka. Es alguien que conozco a quien le gustan estas cosas.\"[lr]"
+    },
+    {
+      "linea": 31,
+      "columna": "text",
+      "id": "16034",
+      "original": "\"Oh okay, do you come here often, Emiya?\"[lr]",
+      "traduccion": "\"Ah, bueno. ¿Vienes seguido, Emiya?\"[lr]"
+    },
+    {
+      "linea": 32,
+      "columna": "text",
+      "id": "16035",
+      "original": "I nod, thinking that I have once before.[lr]",
+      "traduccion": "Asiento al recordar que ya vine una vez.[lr]"
+    },
+    {
+      "linea": 33,
+      "columna": "text",
+      "id": "16036",
+      "original": "[chgfg time=300 storage=蒔寺私服02d(中) textoff=0]When I do, Makidera exclaims in an overexaggerated way.",
+      "traduccion": "[chgfg time=300 storage=蒔寺私服02d(中) textoff=0]Al verme, Makidera suelta una exclamación exagerada."
+    },
+    {
+      "linea": 34,
+      "columna": "text",
+      "id": "16037",
+      "original": "\"You're quite diligent despite how you look.\"[lr]",
+      "traduccion": "\"Eres bastante atento, aunque no lo parezcas.\"[lr]"
+    },
+    {
+      "linea": 35,
+      "columna": "text",
+      "id": "16038",
+      "original": "\"How naïve, Makino-G. This secret good deed is his unexpected charm point. It's a charm that would appeal to wives.\"[lr]",
+      "traduccion": "\"Qué ingenua, Makino-G. Esos detalles que tiene en secreto forman parte de su encanto insospechado. Es de los que les gustan a las esposas.\"[lr]"
+    },
+    {
+      "linea": 36,
+      "columna": "text",
+      "id": "16039",
+      "original": "\"Yeah, Emiya is a kind person.\"[lr]",
+      "traduccion": "\"Sí, Emiya es muy amable.\"[lr]"
+    },
+    {
+      "linea": 37,
+      "columna": "text",
+      "id": "16040",
+      "original": "[font italic=true]...What kind of turn of events is this?[font italic=false][lr]",
+      "traduccion": "[font italic=true]...¿En qué momento tomó este rumbo la conversación?[font italic=false][lr]"
+    },
+    {
+      "linea": 38,
+      "columna": "text",
+      "id": "16041",
+      "original": "[chgfg time=300 storage=氷室私服02a(中) textoff=0]And the pressure of being at a stuffed toy store also weighs on my shoulders.",
+      "traduccion": "[chgfg time=300 storage=氷室私服02a(中) textoff=0]Y estar en una tienda de peluches solo aumenta la presión."
+    },
+    {
+      "linea": 39,
+      "columna": "text",
+      "id": "16042",
+      "original": "\"Yukicchi, was there anything good today?\"[lr]",
+      "traduccion": "\"Yukicchi, ¿encontraste algo bueno hoy?\"[lr]"
+    },
+    {
+      "linea": 40,
+      "columna": "text",
+      "id": "16043",
+      "original": "\"Yeah, there was a kinda cute one, but maybe I'll get it next time...\"[lr]",
+      "traduccion": "\"Sí, había uno bastante lindo, pero tal vez lo compre la próxima vez...\"[lr]"
+    },
+    {
+      "linea": 41,
+      "columna": "text",
+      "id": "16044",
+      "original": "\"I see. Then why don't we go to the next one...\"[lr]",
+      "traduccion": "\"Ya veo. Entonces vayamos a la siguiente tienda...\"[lr]"
+    },
+    {
+      "linea": 42,
+      "columna": "text",
+      "id": "16045",
+      "original": "[clfg rule=シャッター左から time=400 pos=all]The three girls start walking.[lr]",
+      "traduccion": "[clfg rule=シャッター左から time=400 pos=all]Las tres chicas se ponen en marcha.[lr]"
+    },
+    {
+      "linea": 43,
+      "columna": "text",
+      "id": "16046",
+      "original": "Good, I can run away here... I quickly escape from the store.",
+      "traduccion": "Bien, ahora puedo escabullirme... Salgo de la tienda a toda prisa."
+    },
+    {
+      "linea": 44,
+      "columna": "text",
+      "id": "16047",
+      "original": "I need to make sure I don't wander in here from now on.",
+      "traduccion": "Tengo que procurar no volver a entrar aquí por despiste."
+    },
+    {
+      "linea": 45,
+      "columna": "text",
+      "id": "16048",
+      "original": "\"Oh, this month's track and field magazine came out... [cacheimage storage=蒔寺私服01f(近)][wvl][chgfg storage=蒔寺私服01f(近) time=300 textoff=0]Oh, international track and field, and balance ball training.\"[lr]",
+      "traduccion": "\"Ah, ya salió la revista de atletismo de este mes... [cacheimage storage=蒔寺私服01f(近)][wvl][chgfg storage=蒔寺私服01f(近) time=300 textoff=0]Ah, atletismo internacional y entrenamiento con pelota de equilibrio.\"[lr]"
+    },
+    {
+      "linea": 46,
+      "columna": "text",
+      "id": "16049",
+      "original": "\"So you actually check that too, huh, Makidera?\"[lr]",
+      "traduccion": "\"Así que también lees esas cosas, Makidera.\"[lr]"
+    },
+    {
+      "linea": 47,
+      "columna": "text",
+      "id": "16050",
+      "original": "\"It's only natural as an athlete... [cacheimage storage=蒔寺私服01g(近)][wvl canskip=false time=200][chgfg time=300 storage=蒔寺私服01g(近) textoff=0]Why are you here?\"",
+      "traduccion": "\"Es lo normal para una atleta... [cacheimage storage=蒔寺私服01g(近)][wvl canskip=false time=200][chgfg time=300 storage=蒔寺私服01g(近) textoff=0]¿Qué haces aquí?\""
+    },
+    {
+      "linea": 48,
+      "columna": "text",
+      "id": "16051",
+      "original": "I run into Makidera again at the same bookstore.[lr]",
+      "traduccion": "Vuelvo a encontrarme con Makidera en la misma librería.[lr]"
+    },
+    {
+      "linea": 49,
+      "columna": "text",
+      "id": "16052",
+      "original": "...We happened to be going the same direction, so we ended up here inside Verde.[lr]",
+      "traduccion": "...Casualmente íbamos en la misma dirección y terminamos aquí, en Verde.[lr]"
+    },
+    {
+      "linea": 50,
+      "columna": "text",
+      "id": "16053",
+      "original": "We were miraculously side-by-side in the same magazine area.",
+      "traduccion": "Por algún milagro, acabamos uno junto al otro en la misma sección de revistas."
+    },
+    {
+      "linea": 51,
+      "columna": "text",
+      "id": "16054",
+      "original": "\"Are you with Himuro and Saegusa again?\"[lr]",
+      "traduccion": "\"¿Sigues con Himuro y Saegusa?\"[lr]"
+    },
+    {
+      "linea": 52,
+      "columna": "text",
+      "id": "16055",
+      "original": "\"Yukicchi is over there...\"",
+      "traduccion": "\"Yukicchi está por allá...\""
+    },
+    {
+      "linea": 53,
+      "columna": "text",
+      "id": "16056",
+      "original": "There certainly is Saegusa reading a rather thick comic magazine.[lr]",
+      "traduccion": "En efecto, ahí está Saegusa leyendo una revista de manga bastante gruesa.[lr]"
+    },
+    {
+      "linea": 54,
+      "columna": "text",
+      "id": "16057",
+      "original": "She isn't reading thoroughly, but more like skimming through it.",
+      "traduccion": "No la está leyendo con detenimiento. Más bien la hojea."
+    },
+    {
+      "linea": 55,
+      "columna": "text",
+      "id": "16058",
+      "original": "\"Himuro is there. [cacheimage storage=蒔寺私服01c(近)][wvl][chgfg time=300 storage=蒔寺私服01c(近) textoff=0]I wonder what she's reading.[lr]",
+      "traduccion": "\"Himuro está ahí. [cacheimage storage=蒔寺私服01c(近)][wvl][chgfg time=300 storage=蒔寺私服01c(近) textoff=0]¿Qué estará leyendo?[lr]"
+    },
+    {
+      "linea": 56,
+      "columna": "text",
+      "id": "16059",
+      "original": "It's probably some psychology book or something.\"[lr]",
+      "traduccion": "Seguramente un libro de psicología o algo así.\"[lr]"
+    },
+    {
+      "linea": 57,
+      "columna": "text",
+      "id": "16060",
+      "original": "Himuro, on the other hand, is looking through the area with new books.",
+      "traduccion": "Himuro, por su parte, mira la sección de novedades."
+    },
+    {
+      "linea": 58,
+      "columna": "text",
+      "id": "16061",
+      "original": "\"What did you come to look for?[lr]",
+      "traduccion": "\"¿Tú qué viniste a buscar?[lr]"
+    },
+    {
+      "linea": 59,
+      "columna": "text",
+      "id": "16062",
+      "original": "Oh, a kyudo book?\"[lr]",
+      "traduccion": "Ah, ¿un libro de kyudo?\"[lr]"
+    }
+  ]
+}
