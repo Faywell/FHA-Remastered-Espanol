@@ -28,7 +28,7 @@ Algunos botones y encabezados que antes aparecían en inglés comparten el mismo
 
 ## Descargar
 
-**Archivo** `Fate-hollow-ataraxia-ES.exe` · [Release de GitHub](https://github.com/Faywell/FHA-Remastered-Espanol/releases/latest) · [MediaFire](https://www.mediafire.com/file/pg4qyn6ihyws6in/Fate-hollow-ataraxia-ES.exe/file)
+**Archivo** `Fate-hollow-ataraxia-ES.exe` · [GitHub v1.0.1](https://github.com/Faywell/FHA-Remastered-Espanol/releases/tag/v1.0.1) · [MediaFire v1.0.1](https://www.mediafire.com/file/pg4qyn6ihyws6in/Fate-hollow-ataraxia-ES.exe/file)
 
 ## Créditos
 
